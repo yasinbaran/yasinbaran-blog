@@ -1,0 +1,362 @@
+(() => {
+  "use strict";
+
+  const ENTRIES_KEY = "yasinbaran-awareness-entries-v1";
+  const THEME_KEY = "yasinbaran-theme";
+  const questions = [
+    { id: 1, text: "Dün akşam saat kaçta yattınız?", options: ["22:00'den önce", "22:00'den sonra"] },
+    { id: 2, text: "Bu sabah kalkış saati?", options: ["05:30'ten önce", "05:30'ten sonra"] },
+    { id: 3, text: "Kalktığınızdan sonra yağ çekmeyi yaptınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 4, text: "Sabah uyandığınızda ballı limonlu suyu içtiniz mi?", options: ["EVET", "HAYIR"] },
+    { id: 5, text: "Sabah duş aldınız mı? (veya akşam yatmadan önce)", options: ["EVET", "HAYIR"] },
+    { id: 6, text: "Sabah yoga yaptınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 7, text: "Nefes çalışması arkasında meditasyon yaptınız mı?", options: ["EVET", "HAYIR"], fields: [{ key: "duration", label: "Meditasyon süresi (dk)", placeholder: "Süre (dk)", type: "number", min: 0 }] },
+    { id: 8, text: "Başka egzersiz yaptınız mı? (Yürüyüş, yüzme, pilates vb. sabah veya akşam)", options: ["EVET", "HAYIR"], fields: [{ key: "activity", label: "Hangi egzersizler?", placeholder: "Hangi egzersizler?" }, { key: "duration", label: "Süre (dk/saat)", placeholder: "Süre (dk/saat)" }] },
+    { id: 9, text: "Bugün 'Mouna' veya ses orucu yaptınız mı?", options: ["EVET", "HAYIR"], fields: [{ key: "duration", label: "Süre (dk/saat)", placeholder: "Süre (dk/saat)" }] },
+    { id: 10, text: "Bugün kızgın / öfkeli yaşadınız mı?", options: ["HAYIR", "EVET"] },
+    { id: 11, text: "Kendinizden ve karşıdakinden af dilediniz mi?", options: ["EVET", "HAYIR"] },
+    { id: 12, text: "Bugün kıskandınız mı?", options: ["HAYIR", "EVET"] },
+    { id: 13, text: "Bugün egonuz öne çıktı mı?", options: ["HAYIR", "EVET"] },
+    { id: 14, text: "Fark ettiğinizde kontrol edebildiniz mi?", options: ["EVET", "HAYIR"] },
+    { id: 15, text: "Bugün birisini kandırdınız mı?", options: ["HAYIR", "EVET"] },
+    { id: 16, text: "Pişman olup doğruyu yaptınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 17, text: "Bugün korktunuz mu?", options: ["HAYIR", "EVET"] },
+    { id: 18, text: "Bugün iftira yaptınız mı? (hem düşünce hem sözle - suizan/gıybet gibi)", options: ["HAYIR", "EVET"] },
+    { id: 19, text: "Bugün dedikoduya katıldınız mı ve/veya başkasını yargıladınız mı?", options: ["HAYIR", "EVET"] },
+    { id: 20, text: "Bugün küfür veya agresif sözler söylediniz mi?", options: ["HAYIR", "EVET"] },
+    { id: 21, text: "Fark ettiğinizde toparladınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 22, text: "Bugün uzak ve/veya uzun zaman görmediğiniz veya haberleşmediğiniz ailenizi aradınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 23, text: "Eski ve yeni hocalarınızı, arkadaşlarınızı aradınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 24, text: "İradeniz bugün kuvvetli mi yoksa daha zayıf mı?", options: ["EVET", "HAYIR"] },
+    { id: 25, text: "Bugün doymadan sofradan kalktınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 26, text: "Bugün (yarım veya tam) oruç yaptınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 27, text: "Bugün ödevleriniz + yoga hakkında araştırdınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 28, text: "Ödevlerinizi yaparken kendinizde tembellik veya \"neden kendimi zorluyorum?\" gibi bir düşünce ve duygu oluştu mu?", options: ["HAYIR", "EVET"] },
+    { id: 29, text: "Bugün birisi için karşılıksız iyilik (Karma Yoga) yaptınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 30, text: "Bugün yemek veya başka bir şey iyi niyetle paylaştınız mı?", options: ["EVET", "HAYIR"] },
+    { id: 31, text: "Bugün bir olayda ses tonunuzu yükselttiniz mi?", options: ["HAYIR", "EVET"] },
+    { id: 32, text: "Bugün yürüyüşe katıldınız mı?", options: ["EVET", "HAYIR"] }
+  ];
+
+  const dateInput = document.querySelector("#selected-date");
+  if (dateInput) initializeTracker();
+  initializeTheme();
+  document.querySelectorAll("[data-current-year]").forEach((element) => {
+    element.textContent = String(new Date().getFullYear());
+  });
+
+  function initializeTheme() {
+    const savedTheme = localStorage.getItem(THEME_KEY);
+    if (savedTheme === "dark") document.body.classList.add("dark-theme");
+    updateThemeButtons();
+    document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+      button.addEventListener("click", () => {
+        document.body.classList.toggle("dark-theme");
+        localStorage.setItem(THEME_KEY, document.body.classList.contains("dark-theme") ? "dark" : "light");
+        updateThemeButtons();
+      });
+    });
+  }
+
+  function updateThemeButtons() {
+    const isDark = document.body.classList.contains("dark-theme");
+    document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+      button.setAttribute("aria-label", isDark ? "Açık temaya geç" : "Koyu temaya geç");
+      const icon = button.querySelector(".theme-icon");
+      const label = button.querySelector(".theme-label");
+      if (icon) icon.textContent = isDark ? "☀" : "☾";
+      if (label) label.textContent = isDark ? "Açık tema" : "Koyu tema";
+    });
+  }
+
+  function initializeTracker() {
+    const today = toDateKey(new Date());
+    dateInput.value = today;
+    renderQuestions();
+    updateDay();
+
+    dateInput.addEventListener("change", updateDay);
+    document.querySelector("#previous-day").addEventListener("click", () => shiftSelectedDay(-1));
+    document.querySelector("#next-day").addEventListener("click", () => shiftSelectedDay(1));
+    document.querySelector("#daily-tab").addEventListener("click", () => setView("daily"));
+    document.querySelector("#weekly-tab").addEventListener("click", () => setView("weekly"));
+    document.querySelector("#question-list").addEventListener("click", handleAnswerClick);
+    document.querySelector("#question-list").addEventListener("input", handleDetailInput);
+    document.querySelector("#weekly-rows").addEventListener("click", handleWeekDayClick);
+    document.querySelector("#reset-data").addEventListener("click", resetEntries);
+    document.querySelector("#export-data").addEventListener("click", exportEntries);
+  }
+
+  function renderQuestions() {
+    const list = document.querySelector("#question-list");
+    const fragment = document.createDocumentFragment();
+
+    questions.forEach((question) => {
+      const card = document.createElement("article");
+      card.className = "question-card";
+      card.dataset.questionId = String(question.id);
+      if (question.fields) card.classList.add("has-details");
+
+      const main = document.createElement("div");
+      main.className = "question-main";
+      const number = document.createElement("span");
+      number.className = "question-number";
+      number.textContent = String(question.id);
+      const text = document.createElement("span");
+      text.className = "question-text";
+      text.textContent = question.text;
+      main.append(number, text);
+
+      const answerArea = document.createElement("div");
+      answerArea.className = "answer-area";
+      const options = document.createElement("div");
+      options.className = "answer-options";
+      options.setAttribute("role", "group");
+      options.setAttribute("aria-label", `Madde ${question.id} yanıtı`);
+      question.options.forEach((option, index) => {
+        const button = document.createElement("button");
+        button.className = `answer-button ${index === 0 ? "positive" : "neutral"}`;
+        button.type = "button";
+        button.dataset.answer = option;
+        button.setAttribute("aria-pressed", "false");
+        button.textContent = option;
+        options.append(button);
+      });
+      answerArea.append(options);
+
+      if (question.fields) {
+        const fields = document.createElement("div");
+        fields.className = "optional-fields";
+        fields.hidden = true;
+        question.fields.forEach((field) => {
+          const input = document.createElement("input");
+          input.type = field.type || "text";
+          input.placeholder = field.placeholder;
+          input.setAttribute("aria-label", field.label);
+          input.dataset.detail = field.key;
+          input.autocomplete = "off";
+          if (field.min !== undefined) input.min = String(field.min);
+          fields.append(input);
+        });
+        answerArea.append(fields);
+      }
+
+      card.append(main, answerArea);
+      fragment.append(card);
+    });
+    list.replaceChildren(fragment);
+  }
+
+  function handleAnswerClick(event) {
+    const button = event.target.closest(".answer-button");
+    if (!button) return;
+    const card = button.closest(".question-card");
+    const id = card.dataset.questionId;
+    const entries = readEntries();
+    const entry = entries[dateInput.value] || {};
+    entry[id] = button.dataset.answer;
+    entries[dateInput.value] = entry;
+    writeEntries(entries);
+    updateDay();
+  }
+
+  function handleDetailInput(event) {
+    const input = event.target.closest("[data-detail]");
+    if (!input) return;
+    const card = input.closest(".question-card");
+    const entries = readEntries();
+    const entry = entries[dateInput.value] || {};
+    entry[`${card.dataset.questionId}.${input.dataset.detail}`] = input.value;
+    entries[dateInput.value] = entry;
+    writeEntries(entries);
+    renderWeek();
+  }
+
+  function updateDay() {
+    if (!dateInput.value) return;
+    const entries = readEntries();
+    const entry = entries[dateInput.value] || {};
+    document.querySelectorAll(".question-card").forEach((card) => {
+      const id = card.dataset.questionId;
+      const question = questions[Number(id) - 1];
+      const answer = entry[id];
+      card.querySelectorAll(".answer-button").forEach((button) => {
+        const isSelected = button.dataset.answer === answer;
+        button.classList.toggle("selected", isSelected);
+        button.setAttribute("aria-pressed", String(isSelected));
+      });
+      const fields = card.querySelector(".optional-fields");
+      if (fields) {
+        const showFields = answer === "EVET";
+        fields.hidden = !showFields;
+        question.fields.forEach((field) => {
+          const input = fields.querySelector(`[data-detail="${field.key}"]`);
+          input.value = entry[`${id}.${field.key}`] || "";
+        });
+      }
+    });
+
+    const completed = questions.filter((question) => Boolean(entry[String(question.id)])).length;
+    const percent = Math.round((completed / questions.length) * 100);
+    document.querySelector("#completion-count").textContent = `${completed} / ${questions.length} tamamlandı`;
+    document.querySelector("#completion-percent").textContent = `${percent}%`;
+    document.querySelector("#progress-bar").setAttribute("aria-valuenow", String(completed));
+    document.querySelector("#progress-fill").style.width = `${percent}%`;
+    document.querySelector("#selected-day-heading").textContent = dateInput.value === toDateKey(new Date()) ? "Bugünün niyeti" : formatDate(dateInput.value);
+    renderWeek();
+  }
+
+  function shiftSelectedDay(amount) {
+    const date = parseDateKey(dateInput.value);
+    date.setDate(date.getDate() + amount);
+    dateInput.value = toDateKey(date);
+    updateDay();
+  }
+
+  function setView(view) {
+    const isDaily = view === "daily";
+    document.querySelector("#daily-view").hidden = !isDaily;
+    document.querySelector("#weekly-view").hidden = isDaily;
+    document.querySelector("#daily-tab").classList.toggle("active", isDaily);
+    document.querySelector("#weekly-tab").classList.toggle("active", !isDaily);
+    document.querySelector("#daily-tab").setAttribute("aria-selected", String(isDaily));
+    document.querySelector("#weekly-tab").setAttribute("aria-selected", String(!isDaily));
+    if (!isDaily) renderWeek();
+  }
+
+  function renderWeek() {
+    const selected = parseDateKey(dateInput.value);
+    const monday = new Date(selected);
+    const day = (monday.getDay() + 6) % 7;
+    monday.setDate(monday.getDate() - day);
+    const weekDates = Array.from({ length: 7 }, (_, index) => {
+      const date = new Date(monday);
+      date.setDate(monday.getDate() + index);
+      return date;
+    });
+    const start = weekDates[0];
+    const end = weekDates[6];
+    document.querySelector("#week-range").textContent = `${start.getDate()} ${monthName(start)} — ${end.getDate()} ${monthName(end)}`;
+
+    const entries = readEntries();
+    const body = document.querySelector("#weekly-rows");
+    const fragment = document.createDocumentFragment();
+    weekDates.forEach((date) => {
+      const key = toDateKey(date);
+      const entry = entries[key] || {};
+      const completed = questions.filter((question) => Boolean(entry[String(question.id)])).length;
+      const percent = Math.round((completed / questions.length) * 100);
+      const row = document.createElement("tr");
+      if (key === dateInput.value) row.classList.add("is-selected");
+      const dayCell = document.createElement("td");
+      const dayButton = document.createElement("button");
+      dayButton.className = "weekly-day-button";
+      dayButton.type = "button";
+      dayButton.dataset.date = key;
+      dayButton.textContent = `${weekdayName(date)} · ${date.getDate()} ${monthName(date)}`;
+      dayCell.append(dayButton);
+      const countCell = document.createElement("td");
+      countCell.textContent = `${completed} / 32`;
+      const progressCell = document.createElement("td");
+      const progress = document.createElement("div");
+      progress.className = "week-progress";
+      progress.setAttribute("aria-label", `${percent}% tamamlandı`);
+      const track = document.createElement("span");
+      track.className = "week-progress-track";
+      const fill = document.createElement("span");
+      fill.className = "week-progress-fill";
+      fill.style.display = "block";
+      fill.style.width = `${percent}%`;
+      track.append(fill);
+      progress.append(track);
+      progressCell.append(progress);
+      const statusCell = document.createElement("td");
+      statusCell.textContent = completed === 0 ? "Başlanmadı" : completed === questions.length ? "Tamamlandı" : "Devam ediyor";
+      row.append(dayCell, countCell, progressCell, statusCell);
+      fragment.append(row);
+    });
+    body.replaceChildren(fragment);
+  }
+
+  function handleWeekDayClick(event) {
+    const button = event.target.closest(".weekly-day-button");
+    if (!button) return;
+    dateInput.value = button.dataset.date;
+    updateDay();
+    setView("daily");
+  }
+
+  function resetEntries() {
+    if (!window.confirm("Bu tarayıcıda saklanan tüm günlük kayıtlar silinsin mi? Bu işlem geri alınamaz.")) return;
+    localStorage.removeItem(ENTRIES_KEY);
+    updateDay();
+    showStatus("Tüm günlük kayıtlar silindi.");
+  }
+
+  function exportEntries() {
+    const payload = {
+      app: "Yasin Baran — Günlük Farkındalık Defteri",
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      entries: readEntries()
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `yasin-baran-farkindalik-${toDateKey(new Date())}.json`;
+    document.body.append(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    showStatus("JSON yedeğin indirildi.");
+  }
+
+  function readEntries() {
+    const raw = localStorage.getItem(ENTRIES_KEY);
+    if (!raw) return {};
+    try {
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+    } catch (error) {
+      console.error("Günlük kayıtları okunamadı:", error);
+      return {};
+    }
+  }
+
+  function writeEntries(entries) {
+    localStorage.setItem(ENTRIES_KEY, JSON.stringify(entries));
+  }
+
+  function showStatus(message) {
+    const status = document.querySelector("#status-message");
+    status.textContent = message;
+    window.setTimeout(() => {
+      if (status.textContent === message) status.textContent = "";
+    }, 3500);
+  }
+
+  function parseDateKey(value) {
+    const [year, month, day] = value.split("-").map(Number);
+    return new Date(year, month - 1, day, 12);
+  }
+
+  function toDateKey(date) {
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, "0");
+    const day = String(date.getDate()).padStart(2, "0");
+    return `${year}-${month}-${day}`;
+  }
+
+  function formatDate(key) {
+    return parseDateKey(key).toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
+  }
+
+  function monthName(date) {
+    return date.toLocaleDateString("tr-TR", { month: "short" }).replace(".", "");
+  }
+
+  function weekdayName(date) {
+    return date.toLocaleDateString("tr-TR", { weekday: "short" }).replace(".", "");
+  }
+})();
