@@ -1,0 +1,9 @@
+node_modules/
+public/
+.wrangler/
+wrangler.jsonc
+.env*
+.dev.vars*
+*.pem
+*.sqlite*
+bulut-giris.txt
