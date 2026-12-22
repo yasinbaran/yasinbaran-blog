@@ -45,6 +45,7 @@
     ["İletişim ve ilişkiler", [18,19,20,21,22,23,31]],
     ["Beslenme, öğrenme ve paylaşım", [25,26,27,28,29,30]]
   ];
+  let sync;
   const dateInput = document.querySelector("#selected-date");
   if (dateInput) initializeTracker();
   initializeTheme();
@@ -80,6 +81,7 @@
     const today = toDateKey(new Date());
     dateInput.value = today;
     renderQuestions();
+    sync = window.journalAccount?.(updateDay);
     updateDay();
 
     dateInput.addEventListener("change", () => {
@@ -189,6 +191,7 @@
   }
 
   function handleDetailInput(event) {
+    sync?.clearAnalysis();
     const input = event.target.closest("[data-detail]");
     if (!input) return;
     const card = input.closest(".question-card");
@@ -202,6 +205,7 @@
 
   function updateDay() {
     if (!dateInput.value) return;
+    sync?.clearAnalysis();
     const entries = readEntries();
     const entry = entries[dateInput.value] || {};
     document.querySelectorAll(".question-card").forEach((card) => {
@@ -410,8 +414,9 @@
   }
 
   function resetEntries() {
-    if (!window.confirm("Bu tarayıcıda saklanan tüm günlük kayıtlar silinsin mi? Bu işlem geri alınamaz.")) return;
-    localStorage.removeItem(ENTRIES_KEY);
+    if (!window.confirm(sync?.active() ? "Hesabındaki günlük tüm cihazlardan silinsin mi? Geri alınamaz." : "Bu tarayıcıdaki misafir kayıtları silinsin mi?")) return;
+    if (sync?.active()) sync.write({});
+    else localStorage.removeItem(ENTRIES_KEY);
     updateDay();
     showStatus("Tüm günlük kayıtlar silindi.");
   }
@@ -436,6 +441,7 @@
   }
 
   function readEntries() {
+    if (sync?.active()) return sync.read();
     const raw = localStorage.getItem(ENTRIES_KEY);
     if (!raw) return {};
     try {
@@ -448,6 +454,7 @@
   }
 
   function writeEntries(entries) {
+    if (sync?.active()) return sync.write(entries);
     localStorage.setItem(ENTRIES_KEY, JSON.stringify(entries));
   }
 

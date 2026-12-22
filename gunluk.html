@@ -7,12 +7,16 @@
   <meta name="description" content="Yasin Baran'ın günlük farkındalık defteri ve Yama-Niyama rutin takip sistemi.">
   <title>Günlük Farkındalık Defteri — Yasin Baran</title>
   <link rel="stylesheet" href="style.css">
+  <script src="account.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="index.html">Yasin Baran<span class="brand-mark" aria-hidden="true">.</span></a>
+      <div class="brand-area">
+        <a class="brand" href="index.html">Yasin Baran<span class="brand-mark" aria-hidden="true">.</span></a>
+        <a class="ai-entry" href="index.html#ask"><span aria-hidden="true">✦</span> Yasin AI</a>
+      </div>
       <nav class="site-nav" aria-label="Ana menü">
         <a class="nav-link" href="index.html">Ana sayfa</a>
         <a class="nav-link" href="kesifler.html">Keşifler</a>
@@ -40,6 +44,22 @@
       <p class="intro-copy">Kendine dönmek için küçük bir alan. Bugünün farkındalık ve rutin takibi.</p>
     </section>
 
+    <section id="account" hidden>
+      <div class="tools"><strong id="identity">Misafir günlüğü</strong><button id="signout" hidden>Çıkış yap</button></div>
+      <form id="signin">
+        <label>Kullanıcı adı<input name="user" autocomplete="username" minlength="3" maxlength="40" required></label>
+        <label>Parola · en az 10 karakter<input type="password" name="pass" minlength="10" maxlength="128" autocomplete="current-password" required></label>
+        <button value="login" class="pill">Giriş yap</button><button value="register">Hesap oluştur</button>
+      </form>
+      <p id="state" role="status"></p>
+      <div id="resolve" hidden><button id="retry">Tekrar dene</button> <button id="remote">Sunucudaki sürümü al</button></div>
+      <div id="ai" hidden>
+        <h3>Haftalık farkındalık</h3>
+        <p>Seçtiğin günle biten 7 günün yoga, meditasyon, egzersiz ve yürüyüş sayılarını bu Mac’te çalışan Qwen yorumlar. Yazdığın notlar modele gönderilmez.</p>
+        <button id="analyze">Haftamı yorumla</button>
+        <p id="insight" aria-live="polite"></p>
+      </div>
+    </section>
     <section class="tracker-panel" aria-label="Günlük farkındalık takibi">
       <div class="tracker-top">
         <div class="date-navigation">
@@ -92,7 +112,7 @@
             <tbody id="weekly-rows"></tbody>
           </table>
         </div>
-        <p class="week-note">Hafta görünümü kayıtlarını yalnızca bu tarayıcıda saklar.</p>
+        <p class="week-note">Haftalık tablo yanıtladığın soru sayısını gösterir.</p>
       </section>
 
       <section id="stats-view" class="view-content" role="tabpanel" aria-labelledby="stats-tab" hidden>
