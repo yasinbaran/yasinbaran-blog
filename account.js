@@ -1,6 +1,6 @@
 window.journalAccount = refresh => {
   const el = id => document.getElementById(id);
-  if (location.protocol === 'https:') el('signin').querySelector('[value=register]').hidden = true;
+  if (location.protocol === 'https:' && location.port === '8788') el('signin').querySelector('[value=register]').hidden = true;
   const status = text => el('state').textContent = text;
   const privacy = document.querySelector('.privacy-note');
   const panel = document.querySelector('.tracker-panel');
@@ -22,6 +22,11 @@ window.journalAccount = refresh => {
     el('analyze').disabled = false;
   }
   function load(data) {
+    if (user !== data?.name) {
+      for (const id of ['metrics','habits','calendar']) el(id).replaceChildren();
+      el('status-message').textContent = '';
+      el('backup').value = '';
+    }
     user = data?.name;
     entries = data?.entries;
     rev = data?.rev;
@@ -49,6 +54,7 @@ window.journalAccount = refresh => {
       }
       if (!dirty) status('Senkronize · Bu Mac’te');
     } catch (error) {
+      if(error.code===401 && !dirty){load(null);return}
       failed = true;
       el('resolve').hidden = false;
       status((error.code ? error.message : 'Sunucuya ulaşılamadı.') +
@@ -70,8 +76,9 @@ window.journalAccount = refresh => {
     const form = event.target;
     form.inert = panel.inert = true;
     try {
-      load(await api(event.submitter.value,{name:form.elements.user.value.trim(),password:form.elements.pass.value}));
+      load(await api(event.submitter?.value || 'login',{name:form.elements.user.value.trim(),password:form.elements.pass.value}));
       form.reset();
+      localStorage.setItem('journal-account-event',crypto.randomUUID());
     } catch(error) {status(error.code ? error.message : 'Sunucuya ulaşılamadı.')}
     finally {form.inert=panel.inert=false}
   };
@@ -79,7 +86,7 @@ window.journalAccount = refresh => {
     if (dirty) return status('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.');
     if (busy) return;
     busy = panel.inert = true;
-    try {await api('logout');load(null)} catch {status('Çıkış tamamlanamadı.')}
+    try {await api('logout');load(null);localStorage.setItem('journal-account-event',crypto.randomUUID())} catch {status('Çıkış tamamlanamadı.')}
     finally {busy=panel.inert=false}
   };
   el('analyze').onclick = async () => {
@@ -127,6 +134,14 @@ window.journalAccount = refresh => {
     } finally {if (id === analysis) el('analyze').disabled=false}
   };
   window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});
+  window.addEventListener('storage',event=>{
+    if(event.key==='journal-account-event'){
+      panel.inert=true;
+      dirty=false;
+      location.reload();
+    }
+  });
+  window.addEventListener('pageshow',event=>{if(event.persisted) location.reload()});
   panel.inert = true;
   api('session').then(load).catch(error=>{
     if (error.code === 401) load(null);

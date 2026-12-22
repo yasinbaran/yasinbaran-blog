@@ -1,5 +1,14 @@
 const model = '@cf/ibm-granite/granite-4.0-h-micro';
 const hash = async s => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s))),b=>b.toString(16).padStart(2,'0')).join('');
+const owner='baranlarinyasin';
+const encode=s=>new TextEncoder().encode(s);
+async function verifier(password,salt,pepper){
+  if(!pepper)throw Error('Missing secret');
+  const key=await crypto.subtle.importKey('raw',encode(password),'PBKDF2',false,['deriveBits']);
+  const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:encode(salt),iterations:100000},key,256);
+  const mac=await crypto.subtle.importKey('raw',encode(pepper),{name:'HMAC',hash:'SHA-256'},false,['sign']);
+  return Array.from(new Uint8Array(await crypto.subtle.sign('HMAC',mac,bits)),b=>b.toString(16).padStart(2,'0')).join('');
+}
 const object = o=>o && typeof o==='object' && !Array.isArray(o);
 function valid(entries){
   return object(entries)&&Object.entries(entries).every(([day,row])=>
@@ -41,23 +50,53 @@ export default {async fetch(request,env) {
     }
     const id=request.headers.get('cookie')?.match(/(?:^|; )__Host-journal=([a-f0-9-]{36})/)?.[1];
     const cookie=value=>headers['Set-Cookie']='__Host-journal='+value+'; Secure; HttpOnly; SameSite=Strict; Path=/; Max-Age='+(value?604800:0);
+    const sessionId=id?await hash(id):null;
+    const session=sessionId?await db('SELECT name FROM member_sessions WHERE id=? AND expires>?',sessionId,now).first():null;
+    let name=session?.name;
     if(route==='logout'){
-      if(id)await db('DELETE FROM sessions WHERE id=?',await hash(id)).run();
+      if(sessionId)await db('DELETE FROM member_sessions WHERE id=?',sessionId).run();
       cookie('');return send(200,{});
     }
-    if(route==='login'){
-      if(!await limit('login',60000,15))return send(429,'Bir dakika sonra tekrar dene.');
-      if(data.name!=='baranlarinyasin'||typeof data.password!=='string'||await hash(data.password)!==env.OWNER_HASH)return send(401,'Kullanıcı adı veya parola hatalı.');
+    if(route==='login'||route==='register'){
+      const registering=route==='register';
+      if(typeof data.name!=='string'||typeof data.password!=='string')return send(400,'Geçersiz bilgi.');
+      name=data.name.trim().normalize('NFKC').toLowerCase().replaceAll('i̇','i');
+      if(!/^[-.a-z0-9_çğıöşü]{3,40}$/u.test(name)||data.password.length<10||data.password.length>128)
+        return send(400,'Kullanıcı adı 3–40 karakter olmalı. Harf, rakam, nokta, tire veya alt çizgi kullan. Parola 10–128 karakter olmalı.');
+      const ip=await hash(request.headers.get('CF-Connecting-IP')||'unknown');
+      if(!await limit('auth:'+ip,60000,15) || (registering && !await limit('signup:'+ip,3600000,8)))
+        return send(429,'Çok fazla deneme yaptın. Lütfen daha sonra tekrar dene.');
+      const denied=()=>send(401,'Kullanıcı adı veya parola hatalı.');
+      if(name===owner){
+        if(registering)return send(409,'Bu kullanıcı adı alınmış.');
+        if(await hash(data.password)!==env.OWNER_HASH)return denied();
+      }else{
+        const member=await db('SELECT salt,verifier FROM members WHERE name=?',name).first();
+        const salt=member?.salt||crypto.randomUUID();
+        const value=await verifier(data.password,salt,env.PASSWORD_PEPPER);
+        if(registering){
+          const inserted=await db('INSERT OR IGNORE INTO members(name,salt,verifier) VALUES(?,?,?)',name,salt,value).run();
+          if(!inserted.meta.changes)return send(409,'Bu kullanıcı adı alınmış.');
+        }else if(!member||!crypto.subtle.timingSafeEqual(encode(member.verifier),encode(value)))return denied();
+      }
       const sid=crypto.randomUUID();
-      await env.DB.batch([db('DELETE FROM sessions WHERE expires<?',now),db('INSERT INTO sessions VALUES(?,?)',await hash(sid),now+604800000)]);
+      await env.DB.batch([db('DELETE FROM member_sessions WHERE expires<? OR id=?',now,sessionId),
+        db('INSERT INTO member_sessions(id,name,expires) VALUES(?,?,?)',await hash(sid),name,now+604800000)]);
       cookie(sid);
-    }else if(!id||!await db('SELECT 1 FROM sessions WHERE id=? AND expires>?',await hash(id),now).first())return send(401,'Tekrar giriş yap.');
+    }else if(!name || (data.account!==undefined && data.account!==name)){
+      return send(401,'Oturum değişti. Tekrar giriş yap.');
+    }
     if(route==='save'){
-      if(!valid(data.entries)||!Number.isInteger(data.rev))return send(400,'Geçersiz kayıt.');
-      const result=await db('UPDATE journal SET entries=?,rev=rev+1 WHERE id=1 AND rev=?',JSON.stringify(data.entries),data.rev).run();
+      if(data.account!==name||!valid(data.entries)||!Number.isInteger(data.rev))return send(400,'Geçersiz kayıt.');
+      const json=JSON.stringify(data.entries);
+      const result=name===owner
+        ? await db('UPDATE journal SET entries=?,rev=rev+1 WHERE id=1 AND rev=?',json,data.rev).run()
+        : await db('UPDATE members SET entries=?,rev=rev+1 WHERE name=? AND rev=?',json,name,data.rev).run();
       return result.meta.changes?send(200,{rev:data.rev+1}):send(409,'Diğer cihazda değişiklik var.');
     }
-    const row=await env.DB.prepare('SELECT rev,entries FROM journal WHERE id=1').first();
+    const row=name===owner
+      ? await env.DB.prepare('SELECT rev,entries FROM journal WHERE id=1').first()
+      : await db('SELECT rev,entries FROM members WHERE name=?',name).first();
     const entries=JSON.parse(row.entries);
     if(route==='analysis'){
       const counts={};
@@ -67,14 +106,14 @@ export default {async fetch(request,env) {
         if(answers.length)counts[label]=answers.filter(d=>d[key]==='EVET').length+'/'+answers.length;
       }
       if(!Object.keys(counts).length)return send(422,'Henüz yanıt yok.');
-      if(!await limit('analysis',86400000,30))return send(429,'Günlük sınır doldu.');
+      if(!await limit('analysis:'+name,86400000,10))return send(429,'Günlük sınır doldu.');
       const text=await question(env,'Son 7 gün için evet sayısı / yanıt sayısı verildi. Yalnızca bir pratiğe ilişkin kısa, destekleyici, açık uçlu tek bir Türkçe soru yaz. Sayı verme, sağlık önerisi yapma.',JSON.stringify(counts));
       const prompt=text.split('?')[0].trim();
       const fallback=Object.keys(counts).length>1 ? 'Bu hafta hangi pratiğe yeniden zaman ayırmak istersin, neden?' : Object.keys(counts)[0]+' için günün hangi anında kendine küçük bir alan açabilirsin?';
       return send(200,{text:text.includes('?') && !/[.!0-9]/.test(prompt) && prompt.length>10 ? prompt+'?' : fallback});
     }
-    if(!['login','session'].includes(route))return send(404,'Geçersiz işlem.');
-    return send(200,{name:'baranlarinyasin',entries,rev:row.rev});
+    if(!['login','register','session'].includes(route))return send(404,'Geçersiz işlem.');
+    return send(200,{name,entries,rev:row.rev});
   }catch(e){
     const reason=String(e.message).match(/^(?:[0-9]{3,6}|format:[a-zA-Z_,]*)/);
     return send(503,'Servis şu an yanıt veremiyor. '+(reason?.[0]||e.name))

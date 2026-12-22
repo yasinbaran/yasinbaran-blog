@@ -1,0 +1,575 @@
+{
+  "UKR": {
+    "name": "Ukrayna",
+    "city": "Kiev",
+    "title": "Altın kubbeler ve Dinyeper kıyısı",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kiev_Opera.jpg",
+    "author": "thisisbossi (Andrew Bossi)",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "days": [
+      [
+        "Kiev",
+        "Aziz Sofya Katedrali",
+        "Aziz Mihail Manastırı",
+        "İki meydan arasındaki kısa yürüyüşte çan kulelerini ve kubbeleri karşılaştır."
+      ],
+      [
+        "Kiev",
+        "Aziz Andreas Kilisesi",
+        "Kontraktova Meydanı",
+        "Andriyivskyy Yokuşu boyunca Podil semtine inen tarihi sokakları keşfet."
+      ]
+    ]
+  },
+  "NLD": {
+    "name": "Hollanda",
+    "city": "Amsterdam",
+    "title": "Kanallardan müze meydanına",
+    "photo": "https://commons.wikimedia.org/wiki/File:KeizersgrachtReguliersgrachtAmsterdam.jpg",
+    "author": "Massimo Catarinella",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "days": [
+      [
+        "Amsterdam",
+        "Anne Frank Evi",
+        "Westerkerk",
+        "Prinsengracht kıyısını izle, ardından Jordaan’ın küçük avlularına zaman ayır."
+      ],
+      [
+        "Amsterdam",
+        "Rijksmuseum",
+        "Van Gogh Müzesi",
+        "İki müzede de her salonu görmeye çalışmak yerine birer koleksiyon seç."
+      ],
+      [
+        "Amsterdam",
+        "Albert Cuypmarkt",
+        "Sarphatipark",
+        "De Pijp’te pazar tezgâhlarını dolaş, parkta su kenarında mola ver."
+      ]
+    ]
+  },
+  "MLT": {
+    "name": "Malta",
+    "city": "Valletta",
+    "title": "Bal rengi surlar ve liman kentleri",
+    "photo": "https://commons.wikimedia.org/wiki/File:Stadtbefestigung_Valetta.JPG",
+    "author": "Afr66",
+    "license": "CC0",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Stadtbefestigung_Valetta.JPG#Licensing",
+    "days": [
+      [
+        "Valletta",
+        "Upper Barrakka Gardens",
+        "St John's Co-Cathedral",
+        "Büyük Liman’a yukarıdan bakıp taş balkonlu sokaklardan katedrale geç."
+      ],
+      [
+        "Birgu",
+        "Inquisitor’s Palace",
+        "Fort St Angelo",
+        "Dar sokaklardan yat limanına in ve karşı kıyıdaki Valletta siluetini seyret."
+      ],
+      [
+        "Mdina",
+        "Mdina Gate",
+        "Bastion Square",
+        "Surların içindeki sessiz geçitlerden yürüyerek manzara terasına ulaş."
+      ]
+    ]
+  },
+  "GRC": {
+    "name": "Yunanistan",
+    "city": "Atina",
+    "title": "Akropolis’in iki yamacı",
+    "photo": "https://commons.wikimedia.org/wiki/File:The_Stoa_of_Attalus_in_Athens_%2850823740763%29.jpg",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "days": [
+      [
+        "Atina",
+        "Akropolis",
+        "Akropolis Müzesi",
+        "Önce tepedeki yapıları gör, sonra müzede heykellerin ayrıntılarına dön."
+      ],
+      [
+        "Atina",
+        "Antik Agora",
+        "Monastiraki Meydanı",
+        "Attalos Stoası’ndan çıkıp pazar sokaklarında gezintiye devam et."
+      ],
+      [
+        "Atina",
+        "Syntagma Meydanı",
+        "Panathenaic Stadium",
+        "Ulusal Bahçe’nin gölgeli yollarından geçip mermer stadyuma ulaş."
+      ]
+    ]
+  },
+  "ITA": {
+    "name": "İtalya",
+    "city": "Roma",
+    "title": "Antik Roma’dan Arno kıyısına",
+    "photo": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "days": [
+      [
+        "Roma",
+        "Kolezyum",
+        "Roma Forumu",
+        "Arena çevresinden başlayıp antik kentin meydanları ve yürüyüş yolları için birkaç saat ayır."
+      ],
+      [
+        "Roma",
+        "Pantheon",
+        "Piazza Navona",
+        "Kubbenin ortasından düşen ışığı izle, ardından meydandaki çeşmeleri dolaş."
+      ],
+      [
+        "Floransa",
+        "Santa Maria del Fiore",
+        "Ponte Vecchio",
+        "Sabah tren yolculuğundan sonra katedralden Piazza della Signoria üzerinden Arno’ya in."
+      ],
+      [
+        "Floransa",
+        "Uffizi Galerisi",
+        "Piazzale Michelangelo",
+        "Galeride seçtiğin eserleri gördükten sonra nehri geçip şehir manzarasına çık."
+      ]
+    ]
+  },
+  "PRT": {
+    "name": "Portekiz",
+    "city": "Lizbon",
+    "title": "Tepeler, tramvaylar ve Atlas Okyanusu",
+    "photo": "https://commons.wikimedia.org/wiki/File:Lisboa_-_Vista_Geral2.jpg",
+    "author": "António M.L. Cabral",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "days": [
+      [
+        "Lizbon",
+        "São Jorge Kalesi",
+        "Miradouro de Santa Luzia",
+        "Alfama’nın merdivenli sokaklarından kiremit çatıları gören terasa in."
+      ],
+      [
+        "Belém, Lizbon",
+        "Jerónimos Manastırı",
+        "Belém Kulesi",
+        "Manastırın taş işçiliğine bak, ardından nehir kıyısından kuleye yürü."
+      ],
+      [
+        "Sintra",
+        "Sintra Ulusal Sarayı",
+        "Quinta da Regaleira",
+        "Merkezdeki saraydan sonra bahçelerdeki tünelleri ve kuyuyu keşfet."
+      ]
+    ]
+  },
+  "ESP": {
+    "name": "İspanya",
+    "city": "Barselona",
+    "title": "Gaudí’nin izinde Akdeniz’e",
+    "photo": "https://commons.wikimedia.org/wiki/File:Casa_Mil%C3%A0_-_Barcelona%2C_Spain_-_Jan_2007.jpg",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "days": [
+      [
+        "Barselona",
+        "Casa Batlló",
+        "Casa Milà",
+        "Passeig de Gràcia boyunca iki yapının cephelerini ve balkonlarını karşılaştır."
+      ],
+      [
+        "Barselona",
+        "Sagrada Família",
+        "Hospital de Sant Pau",
+        "Bazilikanın vitraylarından sonra Avinguda de Gaudí boyunca renkli pavyonlara yürü."
+      ],
+      [
+        "Barselona",
+        "Barselona Katedrali",
+        "Barceloneta Plajı",
+        "Gotik mahalleden eski limana in, günü sahilde tamamla."
+      ]
+    ]
+  },
+  "FRA": {
+    "name": "Fransa",
+    "city": "Paris",
+    "title": "Seine kıyısında üç gün",
+    "photo": "https://commons.wikimedia.org/wiki/File:View_of_the_Seine_in_Paris_in_september_2006.jpg",
+    "author": "Skyguy414 at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:View_of_the_Seine_in_Paris_in_september_2006.jpg#Licensing",
+    "days": [
+      [
+        "Paris",
+        "Notre-Dame de Paris",
+        "Sainte-Chapelle",
+        "Île de la Cité’de taş cepheleri incele ve şapelin vitraylarına zaman ayır."
+      ],
+      [
+        "Paris",
+        "Louvre Müzesi",
+        "Tuileries Bahçesi",
+        "Müzede bir kanat seç, sonra bahçedeki havuz başında dinlen."
+      ],
+      [
+        "Paris",
+        "Orsay Müzesi",
+        "Eyfel Kulesi",
+        "Empresyonist tabloların ardından Seine’in sol kıyısını izleyerek kuleye ilerle."
+      ]
+    ]
+  },
+  "BEL": {
+    "name": "Belçika",
+    "city": "Brüksel",
+    "title": "Meydanlardan kanal kıyılarına",
+    "photo": "https://commons.wikimedia.org/wiki/File:Brussels_skyline_gp.jpg",
+    "author": "User: (WT-shared) Cayla at wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Brussels_skyline_gp.jpg#Licensing",
+    "days": [
+      [
+        "Brüksel",
+        "Grand Place",
+        "Galeries Royales Saint-Hubert",
+        "Lonca evlerinin cephelerinden cam çatılı pasajlara geç, çikolata dükkânlarına uğra."
+      ],
+      [
+        "Brugge",
+        "Markt",
+        "Rozenhoedkaai",
+        "Çan kulesinden kanalların kıyısına inip köprülerden yansımaları izle."
+      ],
+      [
+        "Gent",
+        "Gravensteen",
+        "Graslei",
+        "Kaleden çıktıktan sonra Leie kıyısındaki tarihî ticaret evlerini takip et."
+      ]
+    ]
+  },
+  "MKD": {
+    "name": "Kuzey Makedonya",
+    "city": "Ohri",
+    "title": "Göl kıyısında Bizans izleri",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ohrid_from_Samuel%27s_Fortress_2.jpg",
+    "author": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "days": [
+      [
+        "Ohri",
+        "Samuel Kalesi",
+        "Saint John at Kaneo",
+        "Kaleden gölü seyret, Plaošnik üzerinden kıyıdaki kiliseye doğru in."
+      ],
+      [
+        "Ohri",
+        "Saint Sophia Church",
+        "Ancient Theatre of Ohrid",
+        "Taş evlerin arasından tiyatroya çıkıp akşamüstü göl kıyısına dön."
+      ]
+    ]
+  },
+  "ALB": {
+    "name": "Arnavutluk",
+    "city": "Berat",
+    "title": "Osumi’nin iki yakası",
+    "photo": "https://commons.wikimedia.org/wiki/File:Berat_Albania.jpg",
+    "author": "godo godaj",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "days": [
+      [
+        "Berat",
+        "Berat Kalesi",
+        "Onufri Müzesi",
+        "Kale içindeki yerleşimi dolaş, ikon koleksiyonunu görmek için müzeye uğra."
+      ],
+      [
+        "Berat",
+        "Mangalem",
+        "Gorica Köprüsü",
+        "Yamaçtaki beyaz evleri önce yakından, sonra köprüyü geçerek karşıdan gör."
+      ]
+    ]
+  },
+  "MNE": {
+    "name": "Karadağ",
+    "city": "Kotor",
+    "title": "Körfez boyunca taş kasabalar",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kotor%2C_Montenegro.jpg",
+    "author": "User: (WT-shared) Ronnie Pander at wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kotor%2C_Montenegro.jpg#Licensing",
+    "days": [
+      [
+        "Kotor",
+        "Sea Gate",
+        "Saint Tryphon Cathedral",
+        "Surlardan geçip küçük meydanlar arasında katedrale uzanan bir yürüyüş yap."
+      ],
+      [
+        "Perast",
+        "Saint Nicholas Church",
+        "Perast Museum",
+        "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
+      ]
+    ]
+  },
+  "BIH": {
+    "name": "Bosna-Hersek",
+    "city": "Mostar",
+    "title": "Neretva’dan Saraybosna’ya",
+    "photo": "https://commons.wikimedia.org/wiki/File:Mostar_Old_Town_Panorama_2007.jpg",
+    "author": "Ramirez",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "days": [
+      [
+        "Mostar",
+        "Koski Mehmed Paşa Camii",
+        "Stari Most",
+        "Çarşıdan köprüye ilerle, kemeri görmek için nehir kıyısına in."
+      ],
+      [
+        "Saraybosna",
+        "Sebilj",
+        "Latin Köprüsü",
+        "Başçarşı’nın bakırcılar sokağına uğrayıp Miljacka üzerindeki köprüye yürü."
+      ],
+      [
+        "Saraybosna",
+        "Vijećnica",
+        "Yellow Fortress",
+        "Belediye binasının renkli cephesinden başlayıp gün batımı için yamaca çık."
+      ]
+    ]
+  },
+  "SRB": {
+    "name": "Sırbistan",
+    "city": "Belgrad",
+    "title": "İki nehrin buluştuğu şehir",
+    "photo": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B5_%D0%A1%D0%BA%D1%83%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5.jpg",
+    "author": "Boris Dimitrov",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "days": [
+      [
+        "Belgrad",
+        "Cumhuriyet Meydanı",
+        "Kalemegdan",
+        "Knez Mihailova boyunca kaleye yürüyüp Sava ile Tuna’nın birleştiği noktaya bak."
+      ],
+      [
+        "Belgrad",
+        "Nikola Tesla Müzesi",
+        "Aziz Sava Kilisesi",
+        "Müzedeki deney gösterilerine zaman ayırıp Vračar sokaklarını keşfet."
+      ],
+      [
+        "Zemun",
+        "Gardoš Kulesi",
+        "Zemunski Kej",
+        "Kırmızı çatıların üzerinden Tuna’ya bak ve kıyı boyunca yürüyüşle bitir."
+      ]
+    ]
+  },
+  "CHE": {
+    "name": "İsviçre",
+    "city": "Luzern",
+    "title": "Göl kıyısından Bern’e",
+    "photo": "https://commons.wikimedia.org/wiki/File:Luzern-1170926.jpg",
+    "author": "ermell",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "days": [
+      [
+        "Luzern",
+        "Kapellbrücke",
+        "Museggmauer",
+        "Ahşap köprüden eski şehre geçip surlara çıkan sokakları izle."
+      ],
+      [
+        "Luzern",
+        "Löwendenkmal",
+        "Verkehrshaus der Schweiz",
+        "Aslan anıtından sonra göl kıyısından ulaşım müzesine uzan."
+      ],
+      [
+        "Bern",
+        "Zytglogge",
+        "Rosengarten",
+        "Kemerli çarşıları geçip Aare’nin karşı kıyısındaki gül bahçesine çık."
+      ]
+    ]
+  },
+  "SWE": {
+    "name": "İsveç",
+    "city": "Stockholm",
+    "title": "Adalar arasında İskandinavya",
+    "photo": "https://commons.wikimedia.org/wiki/File:Stockholm-Altstadt-%28gamla-stan%29.jpg",
+    "author": "Jürgen Howaldt",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+    "days": [
+      [
+        "Stockholm",
+        "Stortorget",
+        "Stockholm Kraliyet Sarayı",
+        "Gamla Stan’ın renkli evleri arasından sarayın avlularına doğru ilerle."
+      ],
+      [
+        "Stockholm",
+        "Vasa Müzesi",
+        "Skansen",
+        "Djurgården’de tarihî gemiyi gördükten sonra açık hava müzesinde gez."
+      ],
+      [
+        "Stockholm",
+        "Mariatorget",
+        "Monteliusvägen",
+        "Södermalm kafelerinde mola verip suya bakan yürüyüş yoluna çık."
+      ]
+    ]
+  },
+  "DNK": {
+    "name": "Danimarka",
+    "city": "Kopenhag",
+    "title": "Renkli rıhtımlar ve tasarım",
+    "photo": "https://commons.wikimedia.org/wiki/File:CPH_Rundetaarn_-_view_towards_the_Copenhagen_Cathedral.jpg",
+    "author": "Flickr user: Casper Moller London, United Kingdom https://www.flickr.com/people/caspermoller/",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "days": [
+      [
+        "Kopenhag",
+        "Nyhavn",
+        "Amalienborg",
+        "Kanal boyunca eski gemilere bakıp saray meydanına yürü."
+      ],
+      [
+        "Kopenhag",
+        "Rundetaarn",
+        "Rosenborg Kalesi",
+        "Kulenin spiral yolundan yukarı çık, ardından Kralın Bahçesi’nde dinlen."
+      ],
+      [
+        "Kopenhag",
+        "Torvehallerne",
+        "Botanisk Have",
+        "Pazarda yerel tatları denedikten sonra botanik bahçesine geç."
+      ]
+    ]
+  },
+  "LUX": {
+    "name": "Lüksemburg",
+    "city": "Lüksemburg",
+    "title": "Kayalıklar üzerine kurulu başkent",
+    "photo": "https://commons.wikimedia.org/wiki/File:Luxembourg_BW_2016-09-15_12-44-12.jpg",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "days": [
+      [
+        "Lüksemburg",
+        "Bock Casemates",
+        "Chemin de la Corniche",
+        "Tarihî savunma hattından yürüyüş yoluna geçip Grund mahallesini yukarıdan seyret."
+      ],
+      [
+        "Lüksemburg",
+        "Place Guillaume II",
+        "Neumünster Abbey",
+        "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
+      ]
+    ]
+  },
+  "ROU": {
+    "name": "Romanya",
+    "city": "Braşov",
+    "title": "Transilvanya’da meydanlar ve kaleler",
+    "photo": "https://commons.wikimedia.org/wiki/File:Brasov_-_Casa_Sfatului.jpg",
+    "author": "Doru10stefan",
+    "license": "CC BY-SA 3.0 ro",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ro/",
+    "days": [
+      [
+        "Braşov",
+        "Piața Sfatului",
+        "Kara Kilise",
+        "Meydanın renkli cephelerini görüp dar Strada Sforii sokağına uğra."
+      ],
+      [
+        "Braşov",
+        "Poarta Ecaterinei",
+        "Piața Unirii",
+        "Şehir kapısından Şchei mahallesine geçip eski evleri izle."
+      ],
+      [
+        "Sinaia",
+        "Peleș Kalesi",
+        "Sinaia Manastırı",
+        "Orman içindeki saray bahçelerinden manastıra doğru in."
+      ]
+    ]
+  },
+  "DEU": {
+    "name": "Almanya",
+    "city": "Berlin",
+    "title": "Berlin’in katmanları",
+    "photo": "https://commons.wikimedia.org/wiki/File:Siegessaeule_Aussicht_10-13_img4_Tiergarten.jpg",
+    "author": "A.Savin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "days": [
+      [
+        "Berlin",
+        "Brandenburg Kapısı",
+        "Reichstag",
+        "Pariser Platz’dan parlamento binasına yürüyüp Spree kıyısına çık."
+      ],
+      [
+        "Berlin",
+        "Berlin Katedrali",
+        "Neues Museum",
+        "Müzeler Adası’nda bir koleksiyon seçip kanal kenarındaki köprüleri dolaş."
+      ],
+      [
+        "Berlin",
+        "East Side Gallery",
+        "Oberbaumbrücke",
+        "Duvar resimlerini izleyerek tuğla köprüye yürü, karşıda Kreuzberg sokaklarına geç."
+      ]
+    ]
+  },
+  "VAT": {
+    "name": "Vatikan",
+    "city": "Vatikan",
+    "title": "Bir günde sanat ve mimari",
+    "photo": "https://commons.wikimedia.org/wiki/File:St._Peter%27s.JPG",
+    "author": "J. Miers - User: (WT-shared) Jtesla16 at wts wikivoyage",
+    "license": "CC BY-SA 1.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0/",
+    "days": [
+      [
+        "Vatikan",
+        "Vatikan Müzeleri",
+        "Aziz Petrus Bazilikası",
+        "Sabah müzeleri ve Sistina Şapeli’ni gez. Çıkıştan sonra surların çevresinden Aziz Petrus Meydanı’na yürü. Bazilikanın ayrı güvenlik sırası için zaman bırak."
+      ]
+    ]
+  }
+}

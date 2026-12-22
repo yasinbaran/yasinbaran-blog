@@ -11,12 +11,18 @@ async function initMap() {
   const rows = data.map(([code,name,d]) => {
     const path = document.createElementNS("http://www.w3.org/2000/svg","path");
     path.setAttribute("d", d);
+    path.dataset.code = code;
+    const hasGuide = initial.includes(code);
+    path.classList.toggle("guide-country",hasGuide);
     const button = document.createElement("button");
     button.textContent = name;
     path.onpointerenter = () => get("place").textContent = name;
     path.onclick = button.onclick = () => {
       get("place").textContent = name;
-      if (!editing) return;
+      if (!editing) {
+        if (hasGuide) location.href = 'rehber.html?ulke=' + code;
+        return;
+      }
       if (selected.has(code)) selected.delete(code);
       else selected.add(code);
       render();
@@ -41,6 +47,8 @@ async function initMap() {
   get("edit").onclick = () => {
     editing = !editing;
     get("picker").hidden = !editing;
+    get("world").classList.toggle("editing",editing);
+    get("place").textContent = editing ? "Ülke ekle veya kaldır" : "Rehber için yeşil bir ülkeye dokun";
     get("edit").textContent = editing ? "Bitti" : "Haritayı düzenle";
     get("edit").setAttribute("aria-pressed", String(editing));
     if (editing) get("search").focus();

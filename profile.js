@@ -20,9 +20,58 @@
   const input = form.querySelector('input');
   const reply = document.querySelector('#reply');
   let request = 0;
+  let guides;
+  function matchesPlace(query, name) {
+    const tokens = words(name);
+    if (!tokens.length) return false;
+    return query.some((_, start) => tokens.every((token, offset) => {
+      const value = query[start + offset];
+      if (value === token) return true;
+      return offset === tokens.length - 1 && value?.startsWith(token) &&
+        /^(?:[dt][ae](?:n|ki)?|y?[aei]|n?in|nin|ya|ye|yi|yu)$/.test(value.slice(token.length));
+    }));
+  }
+  function showGuide(query, data) {
+    const items = Object.entries(data);
+    const match = items.find(([,g]) => matchesPlace(query,g.name)) ||
+      items.find(([,g]) => [g.city,...g.days.map(day=>day[0].split(',')[0])].some(city=>matchesPlace(query,city)));
+    if (!match) return false;
+    const [code,g] = match;
+    const personal = query.some(w => /^(gezmis|gezdi|gitti|gitmis|gormus|gordu|dolasti|yasin|ziyaret)/.test(w));
+    const intro = document.createElement('strong');
+    intro.textContent = g.name+' · '+g.days.length+' günlük örnek rota';
+    reply.replaceChildren();
+    if (personal) {
+      reply.append('Yasin’in ziyaret ettiği ülkeler arasında '+g.name+' var. ');
+      reply.append(g.visitedPlaces?.length ? 'Gezdiği yerler: '+g.visitedPlaces.join(', ')+'.' :
+        'Hangi duraklara uğradığını henüz paylaşmadı.');
+      reply.append(document.createElement('br'));
+    }
+    if (code === 'UKR') reply.append('Savaş nedeniyle bu rota yalnızca geleceğe yönelik bir taslaktır. ');
+    reply.append(intro);
+    const list = document.createElement('ol');
+    for (const [city,first,last] of g.days) {
+      const line = document.createElement('li');
+      line.textContent = city+' · '+first+' → '+last;
+      list.append(line);
+    }
+    const link = document.createElement('a');
+    link.href = 'rehber.html?ulke='+code;
+    link.textContent = g.name+' rehberini ve harita bağlantılarını aç →';
+    reply.append(list,link);
+    reply.hidden = false;
+    return true;
+  }
   async function answer() {
     const current = ++request;
     const query = words(input.value);
+    if (query.length) {
+      try {
+        guides ??= await fetch('guides.json', {cache:'no-cache'}).then(response=>response.json());
+      } catch { /* Genel profil yanıtları çevrimdışıyken de çalışır. */ }
+      if (current !== request) return;
+      if (guides && showGuide(query,guides)) return;
+    }
     const scores = examples.map(terms => query.reduce((score,w) => score + Math.max(0,...terms.map(t =>
       w === t ? 3 : t.length >= 3 && w.startsWith(t) ? 2 : w.length >= 4 && t.startsWith(w) ? 1 : 0)),0));
     let best = Math.max(...scores);
@@ -39,6 +88,28 @@
         }
       } catch {}
       if(current!==request)return;
+    }
+    if (best && index === 1 && guides) {
+      const list = document.createElement('div');
+      list.className = 'country-questions';
+      const options = Object.values(guides).sort((a,b)=>a.name.localeCompare(b.name,'tr'));
+      for (const {name} of options) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = name;
+        button.onclick = () => {
+          input.value = name+' gezisinde Yasin nereleri görmüş?';
+          answer();
+          reply.scrollIntoView({block:'nearest'});
+        };
+        list.append(button);
+      }
+      const map = document.createElement('a');
+      map.href = 'kesifler.html';
+      map.textContent = 'Keşifler →';
+      reply.replaceChildren('Yasin '+options.length+' ülke gezdi. Örnek rotayı görmek için bir ülke seç.',list,map);
+      reply.hidden = false;
+      return;
     }
     const [,text,page] = topics[index];
     const link = document.createElement('a');
