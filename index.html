@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Yasin Baran'ın günlük farkındalık defteri ve Yama-Niyama rutin takip sistemi.">
-  <title>Günlük Farkındalık Defteri — Yasin Baran</title>
+  <meta name="description" content="Yasin Baran’ın seyahatleri, yazılım projeleri ve günlük farkındalık pratiği.">
+  <title>Ana sayfa — Yasin Baran</title>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -14,7 +14,10 @@
     <div class="header-inner">
       <a class="brand" href="index.html">Yasin Baran<span class="brand-mark" aria-hidden="true">.</span></a>
       <nav class="site-nav" aria-label="Ana menü">
-        <a class="nav-link active" href="index.html" aria-current="page">Günlük</a>
+        <a class="nav-link active" aria-current="page" href="index.html">Ana sayfa</a>
+        <a class="nav-link" href="kesifler.html">Keşifler</a>
+        <a class="nav-link" href="projeler.html">Projeler</a>
+        <a class="nav-link" href="gunluk.html">Günlük</a>
         <a class="nav-link" href="about.html">Hakkımda</a>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Koyu temaya geç">
           <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Koyu tema</span>
@@ -23,78 +26,35 @@
     </div>
   </header>
 
-  <main class="page-shell">
-    <section class="intro">
-      <p class="eyebrow"><span class="eyebrow-dot"></span> YAMA–NIYAMA · GÜNLÜK PRATİK</p>
-      <h1>Günlük Farkındalık<br class="desktop-break"> Defteri</h1>
-      <p class="intro-copy">Kendine dönmek için küçük bir alan. Bugünün farkındalık ve rutin takibi.</p>
-    </section>
-
-    <section class="tracker-panel" aria-label="Günlük farkındalık takibi">
-      <div class="tracker-top">
-        <div class="date-navigation">
-          <button class="icon-button" id="previous-day" type="button" aria-label="Önceki gün">←</button>
-          <label class="date-control" for="selected-date">
-            <span class="date-caption">BUGÜNÜN KAYDI</span>
-            <input id="selected-date" type="date" aria-label="Kayıt tarihi">
-          </label>
-          <button class="icon-button" id="next-day" type="button" aria-label="Sonraki gün">→</button>
-        </div>
-        <div class="completion" aria-live="polite">
-          <div class="completion-copy"><span id="completion-count">0 / 32 tamamlandı</span><span id="completion-percent">0%</span></div>
-          <div class="progress-track" role="progressbar" aria-label="Günlük tamamlanma" aria-valuemin="0" aria-valuemax="32" aria-valuenow="0" id="progress-bar">
-            <span class="progress-fill" id="progress-fill"></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="view-tabs" role="tablist" aria-label="Görünüm seçimi">
-        <button class="view-tab active" id="daily-tab" type="button" role="tab" aria-selected="true" aria-controls="daily-view">Günlük liste</button>
-        <button class="view-tab" id="weekly-tab" type="button" role="tab" aria-selected="false" aria-controls="weekly-view">Haftalık tablo</button>
-      </div>
-
-      <section id="daily-view" class="view-content" role="tabpanel" aria-labelledby="daily-tab">
-        <div class="list-heading">
-          <div>
-            <h2 id="selected-day-heading">Bugünün niyeti</h2>
-            <p>Her yanıt bir gözlem; kendine karşı nazik ol.</p>
-          </div>
-          <span class="list-total">32 MADDE</span>
-        </div>
-        <div id="question-list" class="question-list"></div>
-      </section>
-
-      <section id="weekly-view" class="view-content" role="tabpanel" aria-labelledby="weekly-tab" hidden>
-        <div class="list-heading weekly-heading">
-          <div>
-            <h2>Haftalık bakış</h2>
-            <p>Seçili tarihin haftası · bir güne dokunarak kaydını aç.</p>
-          </div>
-          <span class="list-total" id="week-range"></span>
-        </div>
-        <div class="weekly-table-wrap">
-          <table class="weekly-table">
-            <thead>
-              <tr><th scope="col">Gün</th><th scope="col">Tamamlanan</th><th scope="col">İlerleme</th><th scope="col">Kayıt</th></tr>
-            </thead>
-            <tbody id="weekly-rows"></tbody>
-          </table>
-        </div>
-        <p class="week-note">Hafta görünümü kayıtlarını yalnızca bu tarayıcıda saklar.</p>
-      </section>
-
-      <footer class="tracker-footer">
-        <p class="privacy-note"><span aria-hidden="true">⌁</span> Kayıtların bu cihazda saklanır.</p>
-        <div class="footer-actions">
-          <button class="button button-quiet" id="reset-data" type="button">Verileri sıfırla</button>
-          <button class="button button-primary" id="export-data" type="button"><span aria-hidden="true">↧</span> JSON olarak indir</button>
-        </div>
-      </footer>
-      <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
-    </section>
-    <p class="page-signoff">Yolculuk, her gün yeniden başlar. <span>✳</span></p>
-  </main>
-
+  <main class="folio">
+<section class="welcome"><div><p class="eyebrow">YAZILIM · SEYAHAT · HAREKET</p>
+<h1>Merhaba,<br>ben Yasin<span class="brand-mark">.</span></h1>
+<p>Yazılım mühendisiyim. Patikalarda koşuyor, karavanımla yola çıkıyor ve yol boyunca öğrendiklerimi burada biriktiriyorum.</p>
+<a class="pill" href="about.html">Beni tanı →</a></div>
+<svg viewBox="0 0 500 380" role="img" aria-label="Dağların arasında gün batımında park etmiş bir karavan">
+<defs><clipPath id="frame"><rect width="500" height="380" rx="30"/></clipPath>
+<path id="pine" d="M0 0l-17 40h8l-16 32h11l-19 36h28v20H5v-20h28L14 72h11L9 40h8Z"/></defs>
+<g clip-path="url(#frame)">
+<rect width="500" height="380" fill="#efe5ce"/><circle cx="334" cy="104" r="64" fill="#e59a63"/>
+<path d="M0 176L121 60l46 46 24-13 98 91 130-91 81 62V380H0" fill="#abb6a1"/>
+<path d="M76 103l45-43 46 46-35-15-9 13-15-16Z" fill="#fff9e9"/>
+<path d="M0 124Q134 135 291 235L500 114V380H0" fill="#779382"/>
+<path d="M0 245Q270 206 500 262V380H0" fill="#bbd1bf"/>
+<path d="M0 212Q138 307 500 273V380H0" fill="#526f60"/>
+<path d="M0 371Q165 291 500 305V380H0" fill="#294d44"/>
+<g fill="#23483f"><use href="#pine" transform="translate(48 84) scale(1.8)"/><use href="#pine" x="104" y="166"/><use href="#pine" transform="translate(475 130) scale(1.5)"/></g>
+<g transform="translate(169 214)"><path d="M0 85V14Q0 0 15 0H150Q161 0 166 10L197 51V85Z" fill="#fff6dd"/>
+<path d="M0 52H197V85H0Z" fill="#d27a49"/><g fill="#284841"><rect x="13" y="14" width="63" height="29" rx="5"/><rect x="93" y="14" width="28" height="29" rx="4"/><path d="M139 14H157L180 44H139Z"/></g>
+<path d="M85 82V9H130V82M45 14V43" fill="none" stroke="#b2ab94" stroke-width="2"/>
+<g fill="#f7dec0" stroke="#223e37" stroke-width="10"><circle cx="36" cy="84" r="13"/><circle cx="160" cy="84" r="13"/></g></g>
+<path d="M208 61q10 -2 16 6q6 -10 16 -10m-4 -20q7 0 11 5q5 -7 12 -7" fill="none" stroke="#395347" stroke-width="2"/>
+</g></svg></section>
+<div class="tiles">
+<a href="kesifler.html"><small>01 / SEYAHAT</small><h2>Keşifler ↗</h2>Karavanla ve karavansız, dünyada izini sürdüğüm rotalar.</a>
+<a href="projeler.html"><small>02 / ÜRETİM</small><h2>Projeler ↗</h2>Yazılım, video ve kendim için geliştirdiğim araçlar.</a>
+<a href="gunluk.html"><small>03 / FARKINDALIK</small><h2>Günlük ↗</h2>Günün temposuna ara verip kendime sorduğum 32 soru.</a>
+</div>
+<p class="outlinks"><a href="https://www.instagram.com/baranlarinyasin/">Instagram ↗</a> · <a href="https://github.com/yasinbaran">GitHub ↗</a> · <a href="https://www.linkedin.com/in/yasinbaran/">LinkedIn ↗</a> · <a href="https://www.youtube.com/channel/UCwLr0K66ILVKxOx46y0lSNw">YouTube ↗</a></p></main>
   <footer class="site-footer">
     <div class="footer-inner"><span>© <span data-current-year></span> Yasin Baran</span><span>Yavaşla · fark et · devam et</span></div>
   </footer>

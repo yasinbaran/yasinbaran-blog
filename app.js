@@ -38,6 +38,13 @@
     { id: 32, text: "Bugün yürüyüşe katıldınız mı?", options: ["EVET", "HAYIR"] }
   ];
 
+  const groups = [
+    ["Sabah rutinleri", [1,2,3,4,5]],
+    ["Hareket ve meditasyon", [6,7,8,9,32]],
+    ["Duygular ve farkındalık", [10,11,12,13,14,15,16,17,24]],
+    ["İletişim ve ilişkiler", [18,19,20,21,22,23,31]],
+    ["Beslenme, öğrenme ve paylaşım", [25,26,27,28,29,30]]
+  ];
   const dateInput = document.querySelector("#selected-date");
   if (dateInput) initializeTracker();
   initializeTheme();
@@ -75,7 +82,18 @@
     renderQuestions();
     updateDay();
 
-    dateInput.addEventListener("change", updateDay);
+    dateInput.addEventListener("change", () => {
+      if (!dateInput.value) dateInput.value = toDateKey(new Date());
+      updateDay();
+    });
+    document.querySelector("#today").onclick = () => {
+      dateInput.value = toDateKey(new Date());
+      updateDay();
+    };
+    document.querySelector("#stats-tab").onclick = () => setView("stats");
+    const backup = document.querySelector("#backup");
+    document.querySelector("#restore").onclick = () => backup.click();
+    backup.onchange = () => restoreBackup(backup);
     document.querySelector("#previous-day").addEventListener("click", () => shiftSelectedDay(-1));
     document.querySelector("#next-day").addEventListener("click", () => shiftSelectedDay(1));
     document.querySelector("#daily-tab").addEventListener("click", () => setView("daily"));
@@ -91,6 +109,7 @@
     const list = document.querySelector("#question-list");
     const fragment = document.createDocumentFragment();
 
+    const cards = new Map();
     questions.forEach((question) => {
       const card = document.createElement("article");
       card.className = "question-card";
@@ -142,7 +161,16 @@
       }
 
       card.append(main, answerArea);
-      fragment.append(card);
+      cards.set(question.id, card);
+    });
+    groups.forEach(([name, ids], index) => {
+      const section = document.createElement("details");
+      section.open = index === 0;
+      const summary = document.createElement("summary");
+      summary.textContent = name;
+      summary.append(document.createElement("span"));
+      section.append(summary, ...ids.map(id => cards.get(id)));
+      fragment.append(section);
     });
     list.replaceChildren(fragment);
   }
@@ -198,6 +226,13 @@
 
     const completed = questions.filter((question) => Boolean(entry[String(question.id)])).length;
     const percent = Math.round((completed / questions.length) * 100);
+    document.querySelectorAll("#question-list summary span").forEach((badge, i) => {
+      const ids = groups[i][1];
+      const count = ids.filter(id => entry[id]).length;
+      badge.textContent = (count === ids.length ? "✓ " : "") + count + " / " + ids.length;
+    });
+    document.querySelector(".completion").style.setProperty("--arc", percent + "%");
+    if (!document.querySelector("#stats-view").hidden) renderStats();
     document.querySelector("#completion-count").textContent = `${completed} / ${questions.length} tamamlandı`;
     document.querySelector("#completion-percent").textContent = `${percent}%`;
     document.querySelector("#progress-bar").setAttribute("aria-valuenow", String(completed));
@@ -214,14 +249,102 @@
   }
 
   function setView(view) {
-    const isDaily = view === "daily";
-    document.querySelector("#daily-view").hidden = !isDaily;
-    document.querySelector("#weekly-view").hidden = isDaily;
-    document.querySelector("#daily-tab").classList.toggle("active", isDaily);
-    document.querySelector("#weekly-tab").classList.toggle("active", !isDaily);
-    document.querySelector("#daily-tab").setAttribute("aria-selected", String(isDaily));
-    document.querySelector("#weekly-tab").setAttribute("aria-selected", String(!isDaily));
-    if (!isDaily) renderWeek();
+    for (const name of ["daily", "weekly", "stats"]) {
+      const active = name === view;
+      document.querySelector("#" + name + "-view").hidden = !active;
+      const tab = document.querySelector("#" + name + "-tab");
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+    }
+    if (view === "weekly") renderWeek();
+    if (view === "stats") renderStats();
+  }
+
+  function renderStats() {
+    const entries = readEntries();
+    const calendar = document.querySelector("#calendar");
+    calendar.replaceChildren();
+    const days = [];
+    const date = parseDateKey(dateInput.value);
+    date.setDate(date.getDate() - 27);
+    document.querySelector("#period").textContent = formatDate(toDateKey(date)) + " – " + formatDate(dateInput.value);
+    for (let i = 0; i < 28; i++, date.setDate(date.getDate() + 1)) {
+      const key = toDateKey(date);
+      const entry = entries[key] || {};
+      const count = questions.filter(q => entry[q.id]).length;
+      if (count) days.push(entry);
+      const cell = document.createElement("button");
+      cell.textContent = date.getDate();
+      cell.title = formatDate(key) + " · " + count + " yanıt";
+      cell.setAttribute("aria-label", cell.title);
+      cell.dataset.level = Math.ceil(count / 8);
+      cell.onclick = () => {
+        dateInput.value = key;
+        setView("daily");
+        updateDay();
+        document.querySelector("#daily-tab").focus();
+      };
+      calendar.append(cell);
+    }
+    const metrics = document.querySelector("#metrics");
+    metrics.replaceChildren();
+    const minutes = days.reduce((sum, d) => sum + (d[7] === "EVET" ? Number(d["7.duration"]) || 0 : 0), 0);
+    const full = days.filter(d => questions.every(q => d[q.id])).length;
+    for (const [label, value] of [["Kayıtlı gün", days.length], ["Tam gün", full], ["Meditasyon", minutes + " dk"]]) {
+      const box = document.createElement("div");
+      const number = document.createElement("strong");
+      number.textContent = value;
+      box.append(number, label);
+      metrics.append(box);
+    }
+    const habits = document.querySelector("#habits");
+    habits.replaceChildren();
+    for (const [id, label] of [[6,"Yoga"], [7,"Meditasyon"], [8,"Diğer egzersiz"], [32,"Yürüyüş"]]) {
+      const total = days.filter(d => d[id] === "EVET").length;
+      const row = document.createElement("div");
+      const bar = document.createElement("progress");
+      bar.max = 28;
+      bar.value = total;
+      bar.setAttribute("aria-label", label);
+      row.append(label, bar, total + " gün");
+      habits.append(row);
+    }
+  }
+
+  async function restoreBackup(input) {
+    const file = input.files[0];
+    if (!file) return;
+    input.value = "";
+    const record = v => v && typeof v === "object" && !Array.isArray(v);
+    const allowed = new Map();
+    for (const q of questions) {
+      allowed.set(String(q.id), v => q.options.includes(v));
+      for (const field of q.fields || []) {
+        allowed.set(q.id + "." + field.key, v => typeof v === "string" &&
+          (field.type !== "number" || (Number.isFinite(+v) && +v >= 0)));
+      }
+    }
+    try {
+      const data = JSON.parse(await file.text());
+      if (data.version !== 1 || data.app !== "Yasin Baran — Günlük Farkındalık Defteri" ||
+          !record(data.entries)) throw Error();
+      const keys = Object.keys(data.entries);
+      for (const key of keys) {
+        const entry = data.entries[key];
+        if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(key) || toDateKey(parseDateKey(key)) !== key ||
+            !record(entry) || !Object.entries(entry).every(([k,v]) => allowed.get(k)?.(v))) throw Error();
+      }
+      if (!keys.length) return showStatus("Yedekte kayıt yok.");
+      const current = readEntries();
+      const conflicts = keys.filter(key => current[key]).length;
+      if (!confirm(keys.length + " gün yüklenecek. Aynı tarihteki " + conflicts +
+        " günün kaydı tamamen değişecek. Diğer günler korunacak. Devam edilsin mi?")) return;
+      writeEntries({...current, ...data.entries});
+    } catch {
+      return alert("Yedek yüklenemedi. JSON dosyasını ve tarayıcıdaki boş alanı kontrol et.");
+    }
+    updateDay();
+    showStatus("Yedek yüklendi.");
   }
 
   function renderWeek() {
