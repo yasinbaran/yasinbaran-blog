@@ -13,3 +13,9 @@ Komutları bu klasörde çalıştır. Node.js, npm ve Python 3 gerekir.
 5. Yeni kurulumda `npx wrangler secret put OWNER_HASH` ile parola yöneticisinde üretilmiş en az 24 rastgele baytlık parolanın UTF-8 metninin satır sonu içermeyen SHA-256 özetini küçük harfli hex biçiminde gir. Mevcut kurulumun sırrını değiştirme. Parolayı veya özeti Git'e ekleme.
 
 Herkes kullanıcı adı ve parola ile kaydolabilir. İlk sürümdeki baranlarinyasin hesabı kendi tablosunu kullanmaya devam eder. Güncellemede de schema.sql çalıştırılmalıdır. İlk çok kullanıcılı dağıtımdan önce kriptografik olarak rastgele üretilmiş 32 baytlık ayrı bir sırrı hex olarak bir defa `npx wrangler secret put PASSWORD_PEPPER` ile tanımla. Mevcut sırrı değiştirmek üye parolalarını geçersiz kılar. Yedekler kişisel veri içerir. Workers AI, haftalık analiz için yalnızca etkinlik sayılarını ve profil asistanı için tarayıcıda eşleşmeyen soruları işler.
+
+## GitHub Pages
+
+`main` dalına yapılan gönderimler `.github/workflows/publish.yml` ile `python3 cloud/build.py --pages` çalıştırır. Statik çıktı yasinbaran.github.io deposunun gh-pages dalına gönderilir. Bu dalı elle düzenleme. BLOG_PAGES_DEPLOY_KEY yalnızca hedef depoya yazabilen dağıtım anahtarıdır. Eski formasyon sitesi backup/formasyon-6c4374d dalındadır.
+
+Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üzerinden yalnızca herkese açık profil sorguları Worker'a ulaşabilir. Günlük ve sunucu kodunda değişiklik yapıldığında Cloudflare yayınını ayrıca güncelle.

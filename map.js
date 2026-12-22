@@ -1,11 +1,15 @@
 async function initMap() {
   const get = id => document.getElementById(id);
   const data = await (await fetch("countries.json")).json();
+  data.find(([code])=>code==="CZE")[1]="Çekya";
   data.sort((a,b) => a[1].localeCompare(b[1], "tr"));
   const initial = "UKR NLD MLT GRC ITA PRT ESP FRA BEL MKD ALB MNE BIH SRB CHE SWE DNK LUX ROU DEU VAT".split(" ");
-  const key = "yasin-travel-v2";
+  const additions = ["CZE","SVK","AUT","HUN"];
+  initial.push(...additions);
+  const key = "yasin-travel-v3";
+  const previous = localStorage.getItem("yasin-travel-v2");
   const saved = localStorage.getItem(key);
-  const selected = new Set(saved ? JSON.parse(saved) :
+  const selected = new Set(saved ? JSON.parse(saved) : previous ? [...JSON.parse(previous), ...additions] :
     [...initial, ...JSON.parse(localStorage.getItem("yasin-travel-v1") || "[]")]);
   let editing = false;
   const rows = data.map(([code,name,d]) => {

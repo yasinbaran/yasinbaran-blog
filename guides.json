@@ -78,6 +78,32 @@
         "Bastion Square",
         "Surların içindeki sessiz geçitlerden yürüyerek manzara terasına ulaş."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Valletta",
+        "post": "https://www.instagram.com/stories/highlights/17919261812961668/"
+      },
+      {
+        "name": "Triton Çeşmesi",
+        "post": "https://www.instagram.com/stories/highlights/17919261812961668/"
+      },
+      {
+        "name": "Grand Harbour",
+        "post": "https://www.instagram.com/stories/highlights/17919261812961668/"
+      },
+      {
+        "name": "Mercury Tower",
+        "post": "https://www.instagram.com/stories/highlights/17919261812961668/"
+      },
+      {
+        "name": "Marsaxlokk",
+        "post": "https://www.instagram.com/stories/highlights/17919261812961668/"
+      },
+      {
+        "name": "St. Angelo Kalesi",
+        "post": "https://www.instagram.com/stories/highlights/17919261812961668/"
+      }
     ]
   },
   "GRC": {
@@ -107,6 +133,12 @@
         "Panathenaic Stadium",
         "Ulusal Bahçe’nin gölgeli yollarından geçip mermer stadyuma ulaş."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Selanik",
+        "post": "https://www.instagram.com/stories/highlights/17858920335422077/"
+      }
     ]
   },
   "ITA": {
@@ -142,6 +174,36 @@
         "Piazzale Michelangelo",
         "Galeride seçtiğin eserleri gördükten sonra nehri geçip şehir manzarasına çık."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Como Gölü",
+        "post": "https://www.instagram.com/stories/highlights/18317414998258833/"
+      },
+      {
+        "name": "Milano",
+        "post": "https://www.instagram.com/stories/highlights/18097489342548418/"
+      },
+      {
+        "name": "Venedik",
+        "post": "https://www.instagram.com/stories/highlights/18080021959682393/"
+      },
+      {
+        "name": "Pisa",
+        "post": "https://www.instagram.com/stories/highlights/18065156932988323/"
+      },
+      {
+        "name": "Floransa",
+        "post": "https://www.instagram.com/stories/highlights/18057397222958021/"
+      },
+      {
+        "name": "Prato",
+        "post": "https://www.instagram.com/stories/highlights/17892704247216538/"
+      },
+      {
+        "name": "Roma",
+        "post": "https://www.instagram.com/stories/highlights/18040596800405758/"
+      }
     ]
   },
   "PRT": {
@@ -171,6 +233,24 @@
         "Quinta da Regaleira",
         "Merkezdeki saraydan sonra bahçelerdeki tünelleri ve kuyuyu keşfet."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Aveiro",
+        "post": "https://www.instagram.com/stories/highlights/18032474858803647/"
+      },
+      {
+        "name": "Lizbon",
+        "post": "https://www.instagram.com/stories/highlights/18324397084203054/"
+      },
+      {
+        "name": "Coimbra",
+        "post": "https://www.instagram.com/stories/highlights/18065185514291223/"
+      },
+      {
+        "name": "Porto",
+        "post": "https://www.instagram.com/stories/highlights/18065867557819131/"
+      }
     ]
   },
   "ESP": {
@@ -200,6 +280,24 @@
         "Barceloneta Plajı",
         "Gotik mahalleden eski limana in, günü sahilde tamamla."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Málaga",
+        "post": "https://www.instagram.com/stories/highlights/17974280661018859/"
+      },
+      {
+        "name": "Sevilla",
+        "post": "https://www.instagram.com/stories/highlights/18129169624581730/"
+      },
+      {
+        "name": "Barselona",
+        "post": "https://www.instagram.com/stories/highlights/18070292380938617/"
+      },
+      {
+        "name": "Madrid",
+        "post": "https://www.instagram.com/stories/highlights/17964958817872469/"
+      }
     ]
   },
   "FRA": {
@@ -229,6 +327,16 @@
         "Eyfel Kulesi",
         "Empresyonist tabloların ardından Seine’in sol kıyısını izleyerek kuleye ilerle."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Alsace",
+        "post": "https://www.instagram.com/stories/highlights/17996147915950683/"
+      },
+      {
+        "name": "Paris",
+        "post": "https://www.instagram.com/stories/highlights/18503494576021388/"
+      }
     ]
   },
   "BEL": {
@@ -258,6 +366,16 @@
         "Graslei",
         "Kaleden çıktıktan sonra Leie kıyısındaki tarihî ticaret evlerini takip et."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Brugge",
+        "post": "https://www.instagram.com/stories/highlights/18092415358594833/"
+      },
+      {
+        "name": "Gent",
+        "post": "https://www.instagram.com/stories/highlights/18077748079827317/"
+      }
     ]
   },
   "MKD": {
@@ -281,6 +399,20 @@
         "Ancient Theatre of Ohrid",
         "Taş evlerin arasından tiyatroya çıkıp akşamüstü göl kıyısına dön."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Ohri",
+        "post": "https://www.instagram.com/stories/highlights/18091392595532376/"
+      },
+      {
+        "name": "Manastır (Bitola)",
+        "post": "https://www.instagram.com/stories/highlights/18086499355646196/"
+      },
+      {
+        "name": "Üsküp",
+        "post": "https://www.instagram.com/stories/highlights/17883329133298801/"
+      }
     ]
   },
   "ALB": {
@@ -304,6 +436,12 @@
         "Gorica Köprüsü",
         "Yamaçtaki beyaz evleri önce yakından, sonra köprüyü geçerek karşıdan gör."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Tiran",
+        "post": "https://www.instagram.com/stories/highlights/18070143748961835/"
+      }
     ]
   },
   "MNE": {
@@ -327,6 +465,16 @@
         "Perast Museum",
         "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Kotor",
+        "post": "https://www.instagram.com/stories/highlights/18041746121292095/"
+      },
+      {
+        "name": "Budva",
+        "post": "https://www.instagram.com/stories/highlights/17847630123460634/"
+      }
     ]
   },
   "BIH": {
@@ -356,6 +504,24 @@
         "Yellow Fortress",
         "Belediye binasının renkli cephesinden başlayıp gün batımı için yamaca çık."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Počitelj",
+        "post": "https://www.instagram.com/stories/highlights/18077286460894915/"
+      },
+      {
+        "name": "Mostar",
+        "post": "https://www.instagram.com/stories/highlights/18077286460894915/"
+      },
+      {
+        "name": "Saraybosna",
+        "post": "https://www.instagram.com/stories/highlights/18077286460894915/"
+      },
+      {
+        "name": "Saraybosna Kutsal Kalp Katedrali",
+        "post": "https://www.instagram.com/stories/highlights/18077286460894915/"
+      }
     ]
   },
   "SRB": {
@@ -385,6 +551,28 @@
         "Zemunski Kej",
         "Kırmızı çatıların üzerinden Tuna’ya bak ve kıyı boyunca yürüyüşle bitir."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Belgrad",
+        "post": "https://www.instagram.com/stories/highlights/18045521834533953/"
+      },
+      {
+        "name": "Kalemegdan",
+        "post": "https://www.instagram.com/stories/highlights/18045521834533953/"
+      },
+      {
+        "name": "Belgrad Tuna kıyısı",
+        "post": "https://www.instagram.com/stories/highlights/18045521834533953/"
+      },
+      {
+        "name": "Pobednik Anıtı",
+        "post": "https://www.instagram.com/stories/highlights/18045521834533953/"
+      },
+      {
+        "name": "Hotel Moskva",
+        "post": "https://www.instagram.com/stories/highlights/18045521834533953/"
+      }
     ]
   },
   "CHE": {
@@ -414,6 +602,20 @@
         "Rosengarten",
         "Kemerli çarşıları geçip Aare’nin karşı kıyısındaki gül bahçesine çık."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Interlaken",
+        "post": "https://www.instagram.com/stories/highlights/18091839500256396/"
+      },
+      {
+        "name": "Luzern",
+        "post": "https://www.instagram.com/stories/highlights/18116125495704839/"
+      },
+      {
+        "name": "Bernina",
+        "post": "https://www.instagram.com/stories/highlights/18080560850176194/"
+      }
     ]
   },
   "SWE": {
@@ -443,6 +645,12 @@
         "Monteliusvägen",
         "Södermalm kafelerinde mola verip suya bakan yürüyüş yoluna çık."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Stockholm",
+        "post": "https://www.instagram.com/stories/highlights/17970114816063748/"
+      }
     ]
   },
   "DNK": {
@@ -472,6 +680,12 @@
         "Botanisk Have",
         "Pazarda yerel tatları denedikten sonra botanik bahçesine geç."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Kopenhag",
+        "post": "https://www.instagram.com/stories/highlights/18000274883930513/"
+      }
     ]
   },
   "LUX": {
@@ -495,6 +709,16 @@
         "Neumünster Abbey",
         "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Lüksemburg şehri",
+        "post": "https://www.instagram.com/stories/highlights/18177560944393982/"
+      },
+      {
+        "name": "Passerelle Viyadüğü",
+        "post": "https://www.instagram.com/stories/highlights/18177560944393982/"
+      }
     ]
   },
   "ROU": {
@@ -553,6 +777,12 @@
         "Oberbaumbrücke",
         "Duvar resimlerini izleyerek tuğla köprüye yürü, karşıda Kreuzberg sokaklarına geç."
       ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Berlin",
+        "post": "https://www.instagram.com/stories/highlights/18173576029391373/"
+      }
     ]
   },
   "VAT": {
@@ -571,5 +801,137 @@
         "Sabah müzeleri ve Sistina Şapeli’ni gez. Çıkıştan sonra surların çevresinden Aziz Petrus Meydanı’na yürü. Bazilikanın ayrı güvenlik sırası için zaman bırak."
       ]
     ]
+  },
+  "CZE": {
+    "name": "Çekya",
+    "city": "Prag",
+    "title": "Vltava’nın iki yakasında kuleler ve sokaklar",
+    "photo": "https://commons.wikimedia.org/wiki/File:Prague_charles-bridge.jpg",
+    "author": "Flatak from WikiTravel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "days": [
+      [
+        "Prag",
+        "Eski Şehir Meydanı, Prag",
+        "Karl Köprüsü",
+        "Astronomik saatin önünden başlayıp Karlova Sokağı üzerinden nehir kıyısına yürü. Köprüden kale siluetini izle."
+      ],
+      [
+        "Prag",
+        "Prag Kalesi",
+        "Wallenstein Sarayı",
+        "Aziz Vitus Katedrali’ni gördükten sonra eski kale merdivenlerinden Malá Strana’ya in."
+      ],
+      [
+        "Prag",
+        "Dans Eden Ev",
+        "Vyšehrad",
+        "Nehir boyunca güneye ilerle. Náplavka kıyısında mola verip Vyšehrad surlarına çık."
+      ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Prag",
+        "post": "https://www.instagram.com/stories/highlights/18121825501711415/"
+      }
+    ],
+    "aliases": [
+      "Çek Cumhuriyeti"
+    ]
+  },
+  "SVK": {
+    "name": "Slovakya",
+    "city": "Bratislava",
+    "title": "Eski şehrin kapılarından Tuna kıyısına",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bratislava_Panorama_R01.jpg",
+    "author": "Marc Ryckaert (MJJR)",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "days": [
+      [
+        "Bratislava",
+        "Michael’s Gate",
+        "Bratislava Kalesi",
+        "Michalská Sokağı’ndan tarihi merkeze gir. Aziz Martin Katedrali’nin yanından kaleye çıkıp Tuna’ya yukarıdan bak."
+      ],
+      [
+        "Bratislava",
+        "Mavi Kilise",
+        "Hviezdoslavovo námestie",
+        "Pastel mavi cepheyi gördükten sonra Šafárikovo Meydanı üzerinden nehir kıyısına in. Ulusal Tiyatro önünde yürüyüşü tamamla."
+      ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Bratislava",
+        "post": "https://www.instagram.com/stories/highlights/18044342369765812/"
+      }
+    ]
+  },
+  "AUT": {
+    "name": "Avusturya",
+    "city": "Viyana",
+    "title": "Saray avluları ve Viyana kahveleri",
+    "photo": "https://commons.wikimedia.org/wiki/File:0101-0102_-_Wien_-_Naitonalbibliothek.jpg",
+    "author": "Andrew Bossi",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "days": [
+      [
+        "Viyana",
+        "Aziz Stefan Katedrali",
+        "Hofburg",
+        "Graben boyunca yürüyüp Kohlmarkt üzerinden Michaelerplatz’a geç. Sarayın avlularını dolaş."
+      ],
+      [
+        "Viyana",
+        "Kunsthistorisches Museum",
+        "MuseumsQuartier",
+        "Sanat Tarihi Müzesi’nde bir koleksiyon seç. Maria Theresia Meydanı’nı geçip müzeler bölgesinde kahve molası ver."
+      ],
+      [
+        "Viyana",
+        "Schönbrunn Sarayı",
+        "Gloriette Schönbrunn",
+        "Saray bahçesinin ana eksenini takip et. Neptün Çeşmesi’nden sonra tepeye çıkarak bahçelere yukarıdan bak."
+      ]
+    ],
+    "visitedPlaces": [
+      {
+        "name": "Viyana",
+        "post": "https://www.instagram.com/stories/highlights/18053901497713983/"
+      }
+    ]
+  },
+  "HUN": {
+    "name": "Macaristan",
+    "city": "Budapeşte",
+    "title": "Buda tepelerinden Peşte sokaklarına",
+    "photo": "https://commons.wikimedia.org/wiki/File:Parliament%2C_Budapest%2C_Hungary.jpg",
+    "author": "User: (WT-shared) Plug at wts wikivoyage",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Parliament%2C_Budapest%2C_Hungary.jpg#Licensing",
+    "days": [
+      [
+        "Budapeşte",
+        "Balıkçı Tabyası",
+        "Buda Kalesi",
+        "Matthias Kilisesi’nin renkli çatısına bakıp Tárnok Sokağı boyunca saray avlularına yürü."
+      ],
+      [
+        "Budapeşte",
+        "Macaristan Parlamento Binası",
+        "Zincir Köprü",
+        "Kossuth Meydanı’ndan Tuna kıyısına in. Tuna Kıyısındaki Ayakkabılar anıtında durup köprüye doğru devam et."
+      ],
+      [
+        "Budapeşte",
+        "Kahramanlar Meydanı",
+        "Széchenyi Termal Hamamı",
+        "Şehir Parkı’na girip gölün çevresinde dolaş. Vajdahunyad Kalesi’nden sonra hamama geç."
+      ]
+    ],
+    "highlight": "https://www.instagram.com/stories/highlights/17898222276446147/"
   }
 }

@@ -1,8 +1,8 @@
 (() => {
-  const countries = 'Almanya, Arnavutluk, Belçika, Bosna-Hersek, Danimarka, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Karadağ, Kuzey Makedonya, Lüksemburg, Malta, Portekiz, Romanya, Sırbistan, Ukrayna, Vatikan ve Yunanistan';
+  const countries = 'Almanya, Arnavutluk, Avusturya, Çekya, Macaristan, Slovakya, Belçika, Bosna-Hersek, Danimarka, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Karadağ, Kuzey Makedonya, Lüksemburg, Malta, Portekiz, Romanya, Sırbistan, Ukrayna, Vatikan ve Yunanistan';
   const topics = [
     ['kimdir kim tanıt kendini anlat hakkında merhaba selam biyografi','Yasin Baran yazılım mühendisi, gezgin ve lisanslı sporcu. Green Digital Studio’nun kurucu ortağı. Boş zamanlarında patikalarda koşuyor, karavanla geziyor ve ukulele çalıyor.','about'],
-    ['ülke gezdin gezdi seyahat gezi dünya dolaştın rota harita ziyaret '+countries,'Yasin’in haritasında 21 ülke var. '+countries+'. Hayali dünyanın her köşesini görmek.','kesifler'],
+    ['ülke gezdin gezdi seyahat gezi dünya dolaştın rota harita ziyaret '+countries,'Yasin’in haritasında 25 ülke var. '+countries+'. Hayali dünyanın her köşesini görmek.','kesifler'],
     ['karavan kamp doğa tatil','Yasin karavanıyla seyahat etmeyi, doğa yürüyüşlerini ve kamp yapmayı seviyor. Yolda merak ettiği yerlerde durabilmek onun için bu yolculukların en güzel tarafı.','kesifler'],
     ['iş meslek teknoloji yazılım mühendis çalışıyor çalışıyorsun kariyer deneyim tecrübe java spring oracle programlama kod','Yasin 10 yılı aşkın süredir yazılım geliştiriyor. Kıdemli yazılım mühendisi olarak Java, Spring Boot, Oracle ve web teknolojileriyle çalışıyor.','about'],
     ['proje geliştirdin üretiyor çalışmalar uğraş portföy github','Yasin’in projeleri arasında Green Digital Studio, Studio B Ambiance ve bu sitedeki Günlük Farkındalık Defteri var.','projeler'],
@@ -33,18 +33,18 @@
   }
   function showGuide(query, data) {
     const items = Object.entries(data);
-    const match = items.find(([,g]) => matchesPlace(query,g.name)) ||
-      items.find(([,g]) => [g.city,...g.days.map(day=>day[0].split(',')[0])].some(city=>matchesPlace(query,city)));
+    const match = items.find(([,g]) => [g.name,...(g.aliases||[])].some(name=>matchesPlace(query,name))) ||
+      items.find(([,g]) => [g.city,...(g.visitedPlaces||[]).map(place=>place.name),...g.days.map(day=>day[0].split(',')[0])].some(city=>matchesPlace(query,city)));
     if (!match) return false;
     const [code,g] = match;
     const personal = query.some(w => /^(gezmis|gezdi|gitti|gitmis|gormus|gordu|dolasti|yasin|ziyaret)/.test(w));
     const intro = document.createElement('strong');
     intro.textContent = g.name+' · '+g.days.length+' günlük örnek rota';
     reply.replaceChildren();
-    if (personal) {
+    if (personal || g.visitedPlaces?.length) {
       reply.append('Yasin’in ziyaret ettiği ülkeler arasında '+g.name+' var. ');
-      reply.append(g.visitedPlaces?.length ? 'Gezdiği yerler: '+g.visitedPlaces.join(', ')+'.' :
-        'Hangi duraklara uğradığını henüz paylaşmadı.');
+      reply.append(g.visitedPlaces?.length ? 'Gezdiği yerler: '+g.visitedPlaces.map(place=>place.name).join(', ')+'.' :
+        'Hangi duraklara uğradığı henüz bu rehberde doğrulanmadı.');
       reply.append(document.createElement('br'));
     }
     if (code === 'UKR') reply.append('Savaş nedeniyle bu rota yalnızca geleceğe yönelik bir taslaktır. ');

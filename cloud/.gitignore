@@ -7,3 +7,5 @@ wrangler.jsonc
 *.pem
 *.sqlite*
 bulut-giris.txt
+
+pages-dist/

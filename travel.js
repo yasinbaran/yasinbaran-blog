@@ -20,7 +20,7 @@
         cards.replaceChildren();
         for (const code of codes) {
           const g=data[code];
-          if (!fold([g.name,g.city,...g.days.flat()].join(' ')).includes(fold(filter.value.trim()))) continue;
+          if (!fold([g.name,...(g.aliases||[]),g.city,...g.days.flat()].join(' ')).includes(fold(filter.value.trim()))) continue;
           const card=document.createElement('a');
           card.href=href(code);
           card.innerHTML='<img loading="lazy" alt=""><div><small></small><h3></h3><span></span></div>';
@@ -48,6 +48,25 @@
     photo.src='covers/'+code+'.webp';
     photo.alt=g.city+' · '+g.name;
     guide.querySelector('figcaption').append(external(g.photo,'Fotoğraf · '+g.author),' · ',external(g.licenseUrl,g.license),' · Wikimedia Commons, web için boyutlandırıldı');
+    if (g.highlight) {
+      const note=document.createElement('p');
+      note.append(external(g.highlight,'Instagram’da '+g.name+' hikâyelerim'));
+      guide.querySelector('figure').after(note);
+    }
+    if (g.visitedPlaces?.length) {
+      const section = document.createElement('section');
+      const title = document.createElement('h2');
+      title.textContent = 'Gezdiğim yerler';
+      section.append(title);
+      for (const place of g.visitedPlaces) {
+        const row = document.createElement('p');
+        row.textContent = place.name;
+        if (place.post && /^https:\/\/www\.instagram\.com\/(?:p|reel|stories\/highlights)\/[a-zA-Z0-9_-]+\/?$/.test(place.post))
+          row.append(' · ', external(place.post,'Instagram’da gör'));
+        section.append(row);
+      }
+      guide.querySelector('figure').after(section);
+    }
     if(code==='UKR'){
       const warning=document.createElement('aside');
       warning.append('Savaş nedeniyle bu plan yalnızca geleceğe yönelik bir taslaktır. Seyahat kararı öncesinde ',external('https://www.gov.uk/foreign-travel-advice/ukraine','güncel güvenlik uyarılarını incele'));

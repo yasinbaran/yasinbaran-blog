@@ -29,7 +29,16 @@ export default {async fetch(request,env) {
   const db=(sql,...args)=>env.DB.prepare(sql).bind(...args);
   const route=url.pathname.slice(5);
   if(!url.pathname.startsWith('/api/'))return new Response('Not found',{status:404});
-  if(request.method!=='POST'||request.headers.get('origin')!==url.origin||request.headers.get('content-type')!=='application/json')return send(403,'İzin yok.');
+  const origin=request.headers.get('origin');
+  const publicProfile=route==='profile' && origin==='https://yasinbaran.github.io';
+  if(publicProfile){
+    headers['Access-Control-Allow-Origin']=origin;
+    headers['Access-Control-Allow-Methods']='POST';
+    headers['Access-Control-Allow-Headers']='Content-Type';
+    headers['Vary']='Origin';
+    if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
+  }
+  if(request.method!=='POST'||(!publicProfile&&origin!==url.origin)||request.headers.get('content-type')!=='application/json')return send(403,'İzin yok.');
   const max=route==='save'?1600000:4096;
   if(!request.headers.has('content-length')||Number(request.headers.get('content-length'))>max)return send(413,'İstek çok büyük.');
   try {
