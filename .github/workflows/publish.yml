@@ -29,6 +29,7 @@ jobs:
       - name: Update GitHub Pages
         env:
           PUBLISH_KEY: ${{ secrets.BLOG_PAGES_DEPLOY_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           umask 077
@@ -36,7 +37,7 @@ jobs:
           trap 'rm -f "$key"' EXIT
           printf '%s\n' "$PUBLISH_KEY" > "$key"
           unset PUBLISH_KEY
-          curl --fail --silent --show-error https://api.github.com/meta | jq -r '.ssh_keys[] | "github.com " + .' > "$RUNNER_TEMP/known_hosts"
+          curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/meta | jq -r '.ssh_keys[] | "github.com " + .' > "$RUNNER_TEMP/known_hosts"
           export GIT_SSH_COMMAND="ssh -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           git clone --single-branch --branch gh-pages git@github.com:yasinbaran/yasinbaran.github.io.git "$RUNNER_TEMP/site"
           rsync -a --delete --exclude='.git' cloud/pages-dist/ "$RUNNER_TEMP/site/"
