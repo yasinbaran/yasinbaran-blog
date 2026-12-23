@@ -558,3 +558,23 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 #days h3, #guide h1, #cards h3 {overflow-wrap:anywhere}
 #cards a {content-visibility:auto;contain-intrinsic-size:auto 330px}
 #cards img {background:var(--sage-wash)}
+
+.post { max-width:760px }
+.post h1 { font-size:clamp(36px,5vw,58px); letter-spacing:-.04em; margin:14px 0 20px }
+.folio.post p:not(.eyebrow) { max-width:none }
+.folio p.post-lead:not(.eyebrow) { font-size:20px }
+.folio p.post-meta:not(.eyebrow) { color:var(--ink-soft); font-size:13px }
+.worklist .post-meta { margin-top:10px }
+.post-back { display:inline-block; margin-bottom:34px; color:var(--sage-dark); text-underline-offset:4px }
+.post-body { border-top:1px solid var(--line); margin-top:30px; padding-top:22px; color:var(--ink); font-size:17px; line-height:1.75 }
+.folio .post-body p { color:inherit; font-size:inherit }
+.post-body h2 { margin:42px 0 12px }
+.post-body h3 { margin:30px 0 8px; font-size:19px }
+.post-body a { color:var(--sage-dark); text-underline-offset:4px }
+.post-body li { margin:6px 0 }
+.post-body blockquote { margin:26px 0; padding:4px 20px; border-left:3px solid var(--sage) }
+.post-body figure { margin:30px 0 }
+.post-body img { display:block; width:100%; height:auto; border-radius:18px }
+.post-body code { background:var(--surface-muted); padding:2px 5px; border-radius:5px; font-size:.88em; overflow-wrap:anywhere }
+.post-body pre { background:var(--surface-muted); border:1px solid var(--line); border-radius:12px; padding:16px; overflow:auto }
+.post-body pre code { padding:0; overflow-wrap:normal }

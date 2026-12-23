@@ -25,9 +25,12 @@ for name in 'rehber.html travel.js guides.json about.html account.js app.js coun
    s=s.replace("fetch('/api/profile'",f"fetch('{host}/api/profile'").replace("link.href = (best ?", "link.href = best && page === 'gunluk' ? '"+host+"/gunluk.html' : (best ?")
   if name=='account.js':continue
  elif name=='gunluk.html':
-  for page in ('index','projeler','kesifler','about'):
+  for page in ('index','projeler','kesifler','about','yazilar'):
    s=s.replace('href="'+page+'.html','href="https://yasinbaran.github.io/'+page+'.html')
  (dst/f.name).write_text(s)
+sys.path.insert(0,str(root))
+from yazilar import generate
+generate(dst/'projeler.html',dst)
 (dst/'_headers').write_text('/*\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n')
 (dst/'404.html').write_text('<html lang="tr"><meta charset="utf-8"><a href="/">Ana sayfa</a></html>')
 
