@@ -1,6 +1,6 @@
 import http from 'node:http';
 import https from 'node:https';
-import {randomBytes,scryptSync,timingSafeEqual} from 'node:crypto';
+import {createHash,randomBytes,scryptSync,timingSafeEqual} from 'node:crypto';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync,mkdirSync,existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -10,6 +10,12 @@ const dir = process.env.DATA_DIR || '../journal-private';
 mkdirSync(dir,{recursive:true});
 const db = new DatabaseSync(dir+'/journal.sqlite');
 db.exec("CREATE TABLE IF NOT EXISTS accounts(name TEXT PRIMARY KEY, salt TEXT, hash BLOB, entries TEXT DEFAULT '{}', rev INTEGER DEFAULT 0)");
+db.exec('CREATE TABLE IF NOT EXISTS details(name TEXT PRIMARY KEY, recovery TEXT, consent INTEGER)');
+const letters='0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+const newCode=()=>Array.from(randomBytes(20),b=>letters[b&31]).join('').replace(/.{4}(?=.)/g,'$&-');
+const codeHash=(name,code)=>createHash('sha256').update('recovery:'+name+':'+code.toUpperCase().replace(/[^0-9A-Z]/g,'').replaceAll('O','0').replace(/[IL]/g,'1')).digest('hex');
+const derive=(password,salt)=>scryptSync(password,salt,64,{N:32768,maxmem:67108864});
+const goodPassword=p=>typeof p==='string'&&p.length>=10&&p.length<=128;
 const sessions=new Map(), limits=new Map();
 const token=()=>randomBytes(32).toString('hex');
 const port=Number(process.env.PORT||8787);
@@ -64,7 +70,7 @@ async function handle(req,res){
   const route=req.url;
   if(req.method==='GET'){
     const file=route==='/'?'index.html':route.slice(1).split('?')[0];
-    if(!/^(?:(?:index|about|kesifler|projeler|gunluk|rehber|yazilar)\.html|yazi\/[a-z0-9-]+\.html|yazi\/gorsel\/[a-z0-9-]+\.(?:webp|jpg|png)|rehber\/[a-z0-9-]+\.html|simge\.(?:svg|png)|paylasim\.jpg|feed\.xml|style\.css|(?:app|account|profile|map|travel)\.js|(?:countries|guides)\.json|leaflet\/leaflet\.(?:js|css)|maps\/[A-Z]{3}\.json|covers\/[A-Z]{3}\.webp)$/.test(file)||!existsSync(file))return send(404,{});
+    if(!/^(?:(?:index|about|kesifler|projeler|gunluk|rehber|yazilar|gizlilik)\.html|yazi\/[a-z0-9-]+\.html|yazi\/gorsel\/[a-z0-9-]+\.(?:webp|jpg|png)|rehber\/[a-z0-9-]+\.html|simge\.(?:svg|png)|paylasim\.jpg|feed\.xml|style\.css|(?:app|account|profile|map|travel)\.js|(?:countries|guides)\.json|leaflet\/leaflet\.(?:js|css)|maps\/[A-Z]{3}\.json|covers\/[A-Z]{3}\.webp)$/.test(file)||!existsSync(file))return send(404,{});
     const mime={webp:'image/webp',svg:'image/svg+xml',jpg:'image/jpeg',png:'image/png',xml:'application/rss+xml',html:'text/html',js:'text/javascript',css:'text/css',json:'application/json'};
     res.setHeader('Content-Type',mime[file.split('.')[1]]+'; charset=utf-8');
     return res.end(readFileSync(file));
@@ -87,28 +93,65 @@ async function handle(req,res){
     let session=sessions.get(sid);
     const cookie=value=>res.setHeader('Set-Cookie','journal='+value+'; HttpOnly; SameSite=Strict; Path=/api/; Max-Age='+(value?86400:0)+(secure?'; Secure':''));
     if(route==='/api/logout'){sessions.delete(sid);cookie('');return send(200,{})}
-    if(route==='/api/register'||route==='/api/login'){
-      if(secure && route==='/api/register')return send(403,{error:'Önce Mac üzerinde hesap oluştur.'});
-      const {name,password}=data;
-      if(typeof name!=='string'||!/^[-.\p{L}0-9_]{3,40}$/u.test(name)||typeof password!=='string'||password.length<10||password.length>128)return send(400,{error:'Kullanıcı adı 3–40 karakter, parola 10–128 karakter olmalı.'});
+    const limited=()=>{
       const ip=req.socket.remoteAddress;
       const attempts=(limits.get(ip)||[]).filter(t=>Date.now()-t<60000);
-      if(attempts.length>=12)return send(429,{error:'Bir dakika sonra tekrar dene.'});
+      if(attempts.length>=12)return true;
       limits.set(ip,[...attempts,Date.now()]);
-      const row=db.prepare('SELECT salt,hash FROM accounts WHERE name=?').get(name);
-      const salt=row?.salt||token();
-      const hash=scryptSync(password,salt,64,{N:32768,maxmem:67108864});
-      if(route==='/api/register'){
-        if(row)return send(409,{error:'Bu ad kullanımda.'});
-        db.prepare('INSERT INTO accounts(name,salt,hash) VALUES(?,?,?)').run(name,salt,hash);
-      }else if(!row||!timingSafeEqual(hash,row.hash))return send(401,{error:'Kullanıcı adı veya parola hatalı.'});
+    };
+    const endSessions=name=>{for(const [id,s] of sessions)if(s.name===name)sessions.delete(id)};
+    const signIn=name=>{
       const id=token();
       sessions.delete(sid);
       session={name,until:Date.now()+86400000};
       sessions.set(id,session);cookie(id);
+    };
+    const saveCode=(name,code)=>db.prepare('INSERT INTO details(name,recovery) VALUES(?,?) ON CONFLICT(name) DO UPDATE SET recovery=excluded.recovery').run(name,codeHash(name,code));
+    const setPassword=(name,password)=>{const salt=token();db.prepare('UPDATE accounts SET salt=?,hash=? WHERE name=?').run(salt,derive(password,salt),name)};
+    let code;
+    if(['/api/register','/api/login','/api/recover'].includes(route)){
+      if(secure && route==='/api/register')return send(403,{error:'Önce Mac üzerinde hesap oluştur.'});
+      const {name,password}=data;
+      if(typeof name!=='string'||!/^[-.\p{L}0-9_]{3,40}$/u.test(name)||!goodPassword(password))return send(400,{error:'Kullanıcı adı 3–40 karakter, parola 10–128 karakter olmalı.'});
+      if(route==='/api/register'&&data.consent!==true)return send(400,{error:'Kayıt için saklama onayını işaretle.'});
+      if(limited())return send(429,{error:'Bir dakika sonra tekrar dene.'});
+      if(route==='/api/recover'){
+        code=newCode();
+        if(typeof data.code!=='string'||!db.prepare('UPDATE details SET recovery=? WHERE name=? AND recovery=?').run(codeHash(name,code),name,codeHash(name,data.code)).changes)
+          return send(401,{error:'Kullanıcı adı veya kurtarma kodu hatalı.'});
+        setPassword(name,password);
+        endSessions(name);
+      }else{
+        const row=db.prepare('SELECT salt,hash FROM accounts WHERE name=?').get(name);
+        const salt=row?.salt||token();
+        const hash=derive(password,salt);
+        if(route==='/api/register'){
+          if(row)return send(409,{error:'Bu ad kullanımda.'});
+          db.prepare('INSERT INTO accounts(name,salt,hash) VALUES(?,?,?)').run(name,salt,hash);
+          saveCode(name,code=newCode());
+          db.prepare('UPDATE details SET consent=? WHERE name=?').run(Date.now(),name);
+        }else if(!row||!timingSafeEqual(hash,row.hash))return send(401,{error:'Kullanıcı adı veya parola hatalı.'});
+      }
+      signIn(name);
     }
     if(!session||session.until<Date.now()||(data.account&&data.account!==session.name))return send(401,{error:'Tekrar giriş yap.'});
     const name=session.name;
+    if(['/api/password','/api/recovery','/api/delete'].includes(route)){
+      if(data.account!==name||typeof data.password!=='string'||data.password.length>128)return send(400,{error:'Geçersiz bilgi.'});
+      if(limited())return send(429,{error:'Bir dakika sonra tekrar dene.'});
+      const row=db.prepare('SELECT salt,hash FROM accounts WHERE name=?').get(name);
+      if(!row||!timingSafeEqual(derive(data.password,row.salt),row.hash))return send(403,{error:'Mevcut parola hatalı.'});
+      if(route==='/api/recovery'){saveCode(name,code=newCode());return send(200,{code})}
+      if(route==='/api/delete'){
+        db.prepare('DELETE FROM details WHERE name=?').run(name);
+        db.prepare('DELETE FROM accounts WHERE name=?').run(name);
+        endSessions(name);cookie('');return send(200,{});
+      }
+      if(!goodPassword(data.next))return send(400,{error:'Parola 10–128 karakter olmalı.'});
+      setPassword(name,data.next);
+      endSessions(name);signIn(name);
+      return send(200,{});
+    }
     if(route==='/api/save'){
       if(data.account!==name||!valid(data.entries))return send(400,{error:'Geçersiz günlük kaydı.'});
       const result=db.prepare('UPDATE accounts SET entries=?, rev=rev+1 WHERE name=? AND rev=?').run(JSON.stringify(data.entries),name,data.rev);
@@ -116,12 +159,13 @@ async function handle(req,res){
       return send(200,{rev:data.rev+1});
     }
     const row=db.prepare('SELECT rev,entries FROM accounts WHERE name=?').get(name);
+    if(!row)return send(401,{error:'Tekrar giriş yap.'});
     if(route==='/api/analysis'){
       if(!/^\d{4}-\d\d-\d\d$/.test(data.end))return send(400,{});
       const result=await analyze(JSON.parse(row.entries),data.end);
       return send(result.error?422:200,result);
     }
-    return send(200,{name,rev:row.rev,entries:JSON.parse(row.entries)});
+    return send(200,{name,rev:row.rev,entries:JSON.parse(row.entries),member:true,recovery:!!db.prepare('SELECT recovery FROM details WHERE name=?').get(name)?.recovery,code});
   }catch{return send(500,{error:route==='/api/analysis'?'Yerel model yanıt vermedi. Ollama’yı kontrol et.':'İşlem tamamlanamadı.'})}
 }
 http.createServer(handle).listen(port,'127.0.0.1',()=>console.log('http://127.0.0.1:'+port+'/gunluk.html'));

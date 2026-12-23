@@ -9,6 +9,11 @@ async function verifier(password,salt,pepper){
   const mac=await crypto.subtle.importKey('raw',encode(pepper),{name:'HMAC',hash:'SHA-256'},false,['sign']);
   return Array.from(new Uint8Array(await crypto.subtle.sign('HMAC',mac,bits)),b=>b.toString(16).padStart(2,'0')).join('');
 }
+const letters='0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+const newCode=()=>Array.from(crypto.getRandomValues(new Uint8Array(20)),b=>letters[b&31]).join('').replace(/.{4}(?=.)/g,'$&-');
+const codeHash=(name,code)=>hash('recovery:'+name+':'+code.toUpperCase().replace(/[^0-9A-Z]/g,'').replaceAll('O','0').replace(/[IL]/g,'1'));
+const same=(a,b)=>crypto.subtle.timingSafeEqual(encode(a),encode(b));
+const goodPassword=p=>typeof p==='string'&&p.length>=10&&p.length<=128;
 const object = o=>o && typeof o==='object' && !Array.isArray(o);
 function valid(entries){
   return object(entries)&&Object.entries(entries).every(([day,row])=>
@@ -45,8 +50,11 @@ export default {async fetch(request,env) {
     const data=await request.json();
     const now=Date.now();
     async function limit(key,period,cap) {
-      const bucket=key+':'+Math.floor(now/period);
-      const row=await db('INSERT INTO usage(key,n) VALUES(?,1) ON CONFLICT(key) DO UPDATE SET n=n+1 RETURNING n',bucket).first();
+      const suffix=p=>':'+p+':'+Math.floor(now/p);
+      const row=await db('INSERT INTO usage(key,n) VALUES(?,1) ON CONFLICT(key) DO UPDATE SET n=n+1 RETURNING n',key+suffix(period)).first();
+      if(row.n===1)await env.DB.batch([
+        db('DELETE FROM usage WHERE key NOT LIKE ? AND key NOT LIKE ? AND key NOT LIKE ?',...[60000,3600000,86400000].map(p=>'%'+suffix(p))),
+        db('DELETE FROM member_sessions WHERE expires<?',now)]);
       return row.n<=cap;
     }
     if(route==='profile'){
@@ -66,34 +74,81 @@ export default {async fetch(request,env) {
       if(sessionId)await db('DELETE FROM member_sessions WHERE id=?',sessionId).run();
       cookie('');return send(200,{});
     }
-    if(route==='login'||route==='register'){
-      const registering=route==='register';
+    const ip=()=>hash(env.PASSWORD_PEPPER+(request.headers.get('CF-Connecting-IP')||'unknown'));
+    const tooMany=()=>send(429,'Çok fazla deneme yaptın. Lütfen daha sonra tekrar dene.');
+    const signIn=async()=>{
+      const sid=crypto.randomUUID();
+      cookie(sid);
+      return db('INSERT INTO member_sessions(id,name,expires) VALUES(?,?,?)',await hash(sid),name,now+604800000);
+    };
+    const endSessions=()=>db('DELETE FROM member_sessions WHERE name=?',name);
+    const passwordRule='Parola 10–128 karakter olmalı.';
+    let recoveryCode;
+    if(['login','register','recover'].includes(route)){
       if(typeof data.name!=='string'||typeof data.password!=='string')return send(400,'Geçersiz bilgi.');
       name=data.name.trim().normalize('NFKC').toLowerCase().replaceAll('i̇','i');
-      if(!/^[-.a-z0-9_çğıöşü]{3,40}$/u.test(name)||data.password.length<10||data.password.length>128)
-        return send(400,'Kullanıcı adı 3–40 karakter olmalı. Harf, rakam, nokta, tire veya alt çizgi kullan. Parola 10–128 karakter olmalı.');
-      const ip=await hash(request.headers.get('CF-Connecting-IP')||'unknown');
-      if(!await limit('auth:'+ip,60000,15) || (registering && !await limit('signup:'+ip,3600000,8)))
-        return send(429,'Çok fazla deneme yaptın. Lütfen daha sonra tekrar dene.');
-      const denied=()=>send(401,'Kullanıcı adı veya parola hatalı.');
+      if(!/^[-.a-z0-9_çğıöşü]{3,40}$/u.test(name)||!goodPassword(data.password))
+        return send(400,'Kullanıcı adı 3–40 karakter olmalı. Harf, rakam, nokta, tire veya alt çizgi kullan. '+passwordRule);
+      if(route==='register'&&data.consent!==true)return send(400,'Kayıt için saklama onayını işaretle.');
+      const address=await ip();
+      if(!await limit('auth:'+address,60000,15) || (route==='register' && !await limit('signup:'+address,3600000,8)))return tooMany();
+      const denied=()=>send(401,route==='recover'?'Kullanıcı adı veya kurtarma kodu hatalı.':'Kullanıcı adı veya parola hatalı.');
       if(name===owner){
-        if(registering)return send(409,'Bu kullanıcı adı alınmış.');
-        if(await hash(data.password)!==env.OWNER_HASH)return denied();
+        if(route==='register')return send(409,'Bu kullanıcı adı alınmış.');
+        if(route==='recover'||await hash(data.password)!==env.OWNER_HASH)return denied();
+        await env.DB.batch([db('DELETE FROM member_sessions WHERE id=?',sessionId),await signIn()]);
+      }else if(route==='recover'){
+        if(typeof data.code!=='string'||data.code.length>60)return denied();
+        const given=await codeHash(name,data.code);
+        const salt=crypto.randomUUID();
+        const value=await verifier(data.password,salt,env.PASSWORD_PEPPER);
+        recoveryCode=newCode();
+        // Kod tek kullanımlık: parola ve kod aynı işlemde değişir.
+        const [used]=await env.DB.batch([
+          db('UPDATE members SET salt=?,verifier=? WHERE name=? AND EXISTS(SELECT 1 FROM member_details d WHERE d.name=members.name AND d.recovery=?)',salt,value,name,given),
+          db('UPDATE member_details SET recovery=? WHERE name=? AND recovery=?',await codeHash(name,recoveryCode),name,given)]);
+        if(!used.meta.changes)return denied();
+        await env.DB.batch([endSessions(),await signIn()]);
       }else{
         const member=await db('SELECT salt,verifier FROM members WHERE name=?',name).first();
         const salt=member?.salt||crypto.randomUUID();
         const value=await verifier(data.password,salt,env.PASSWORD_PEPPER);
-        if(registering){
+        if(route==='register'){
           const inserted=await db('INSERT OR IGNORE INTO members(name,salt,verifier) VALUES(?,?,?)',name,salt,value).run();
           if(!inserted.meta.changes)return send(409,'Bu kullanıcı adı alınmış.');
-        }else if(!member||!crypto.subtle.timingSafeEqual(encode(member.verifier),encode(value)))return denied();
+          recoveryCode=newCode();
+          await env.DB.batch([endSessions(),
+            db('INSERT OR REPLACE INTO member_details(name,recovery,consent) VALUES(?,?,?)',name,await codeHash(name,recoveryCode),now),await signIn()]);
+        }else{
+          if(!member||!same(member.verifier,value))return denied();
+          await env.DB.batch([db('DELETE FROM member_sessions WHERE id=?',sessionId),await signIn()]);
+        }
       }
-      const sid=crypto.randomUUID();
-      await env.DB.batch([db('DELETE FROM member_sessions WHERE expires<? OR id=?',now,sessionId),
-        db('INSERT INTO member_sessions(id,name,expires) VALUES(?,?,?)',await hash(sid),name,now+604800000)]);
-      cookie(sid);
     }else if(!name || (data.account!==undefined && data.account!==name)){
       return send(401,'Oturum değişti. Tekrar giriş yap.');
+    }
+    if(['password','recovery','delete'].includes(route)){
+      if(name===owner)return send(403,'Site sahibinin hesabı buradan değiştirilemez.');
+      if(data.account!==name||typeof data.password!=='string'||data.password.length>128)return send(400,'Geçersiz bilgi.');
+      if(!await limit('auth:'+await ip(),60000,15))return tooMany();
+      const member=await db('SELECT salt,verifier FROM members WHERE name=?',name).first();
+      if(!member||!same(member.verifier,await verifier(data.password,member.salt,env.PASSWORD_PEPPER)))return send(403,'Mevcut parola hatalı.');
+      if(route==='delete'){
+        const usage='analysis:'+name+':';
+        await env.DB.batch([endSessions(),db('DELETE FROM member_details WHERE name=?',name),
+          db('DELETE FROM usage WHERE substr(key,1,?)=?',usage.length,usage),db('DELETE FROM members WHERE name=?',name)]);
+        cookie('');return send(200,{});
+      }
+      if(route==='recovery'){
+        const code=newCode();
+        await db('INSERT INTO member_details(name,recovery) VALUES(?,?) ON CONFLICT(name) DO UPDATE SET recovery=excluded.recovery',name,await codeHash(name,code)).run();
+        return send(200,{code});
+      }
+      if(!goodPassword(data.next))return send(400,passwordRule);
+      const salt=crypto.randomUUID();
+      await env.DB.batch([db('UPDATE members SET salt=?,verifier=? WHERE name=?',salt,await verifier(data.next,salt,env.PASSWORD_PEPPER),name),
+        endSessions(),await signIn()]);
+      return send(200,{});
     }
     if(route==='save'){
       if(data.account!==name||!valid(data.entries)||!Number.isInteger(data.rev))return send(400,'Geçersiz kayıt.');
@@ -105,7 +160,8 @@ export default {async fetch(request,env) {
     }
     const row=name===owner
       ? await env.DB.prepare('SELECT rev,entries FROM journal WHERE id=1').first()
-      : await db('SELECT rev,entries FROM members WHERE name=?',name).first();
+      : await db('SELECT m.rev,m.entries,d.recovery IS NOT NULL AS recovery FROM members m LEFT JOIN member_details d ON d.name=m.name WHERE m.name=?',name).first();
+    if(!row)return send(401,'Oturum değişti. Tekrar giriş yap.');
     const entries=JSON.parse(row.entries);
     if(route==='analysis'){
       const counts={};
@@ -121,8 +177,8 @@ export default {async fetch(request,env) {
       const fallback=Object.keys(counts).length>1 ? 'Bu hafta hangi pratiğe yeniden zaman ayırmak istersin, neden?' : Object.keys(counts)[0]+' için günün hangi anında kendine küçük bir alan açabilirsin?';
       return send(200,{text:text.includes('?') && !/[.!0-9]/.test(prompt) && prompt.length>10 ? prompt+'?' : fallback});
     }
-    if(!['login','register','session'].includes(route))return send(404,'Geçersiz işlem.');
-    return send(200,{name,entries,rev:row.rev});
+    if(!['login','register','recover','session'].includes(route))return send(404,'Geçersiz işlem.');
+    return send(200,{name,entries,rev:row.rev,member:name!==owner,recovery:!!row.recovery,code:recoveryCode});
   }catch(e){
     const reason=String(e.message).match(/^(?:[0-9]{3,6}|format:[a-zA-Z_,]*)/);
     return send(503,'Servis şu an yanıt veremiyor. '+(reason?.[0]||e.name))

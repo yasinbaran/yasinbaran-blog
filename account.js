@@ -1,6 +1,23 @@
 window.journalAccount = refresh => {
   const el = id => document.getElementById(id);
-  if (location.protocol === 'https:' && location.port === '8788') el('signin').querySelector('[value=register]').hidden = true;
+  const lan = location.protocol === 'https:' && location.port === '8788';
+  let mode = 'login';
+  function setMode(next) {
+    mode = next;
+    const form = el('signin');
+    for (const part of form.querySelectorAll('[data-for]')) part.hidden = part.dataset.for !== mode;
+    for (const button of form.querySelectorAll('[data-mode]')) button.hidden = button.dataset.mode === mode || (lan && button.dataset.mode === 'register');
+    form.elements.code.required = mode === 'recover';
+    form.elements.consent.required = mode === 'register';
+    form.elements.pass.autocomplete = mode === 'login' ? 'current-password' : 'new-password';
+    el('pass-label').textContent = (mode === 'recover' ? 'Yeni parola' : 'Parola') + ' · en az 10 karakter';
+    el('submit').textContent = {login:'Giriş yap',register:'Kayıt ol',recover:'Parolayı sıfırla'}[mode];
+  }
+  function showCode(code) {
+    el('code').textContent = code || '';
+    el('code-box').hidden = !code;
+    if (code) el('code').focus();
+  }
   const status = text => el('state').textContent = text;
   const privacy = document.querySelector('.privacy-note');
   const panel = document.querySelector('.tracker-panel');
@@ -22,6 +39,7 @@ window.journalAccount = refresh => {
     el('analyze').disabled = false;
   }
   function load(data) {
+    if (user !== data?.name || data?.code) showCode(data?.code);
     if (user !== data?.name) {
       for (const id of ['metrics','habits','calendar']) el(id).replaceChildren();
       el('status-message').textContent = '';
@@ -34,6 +52,13 @@ window.journalAccount = refresh => {
     el('resolve').hidden = true;
     el('signin').hidden = !!user;
     el('signout').hidden = el('ai').hidden = !user;
+    el('manage').hidden = !data?.member;
+    el('no-code').hidden = !!data?.recovery;
+    if (!user) {
+      el('manage').open = false;
+      for (const form of el('manage').querySelectorAll('form')) form.reset();
+    }
+    setMode('login');
     el('identity').textContent = user ? 'Günlüğüm · '+user : 'Misafir günlüğü';
     privacy.textContent = user ? 'Kayıtlar Mac’teki hesabında saklanır.' : 'Kayıtlar yalnızca bu tarayıcıda saklanır.';
     status(user ? 'Senkronize · Bu Mac’te' : 'Cihazlar arasında eşitlemek için giriş yap. Misafir kayıtların ayrı kalır.');
@@ -75,12 +100,45 @@ window.journalAccount = refresh => {
     event.preventDefault();
     const form = event.target;
     form.inert = panel.inert = true;
+    const fields = form.elements;
     try {
-      load(await api(event.submitter?.value || 'login',{name:form.elements.user.value.trim(),password:form.elements.pass.value}));
+      load(await api(mode,{name:fields.user.value.trim(),password:fields.pass.value,code:fields.code.value,consent:fields.consent.checked}));
       form.reset();
       localStorage.setItem('journal-account-event',crypto.randomUUID());
     } catch(error) {status(error.code ? error.message : 'Sunucuya ulaşılamadı.')}
     finally {form.inert=panel.inert=false}
+  };
+  for (const button of el('signin').querySelectorAll('[data-mode]')) button.onclick = () => {
+    setMode(button.dataset.mode);
+    status('');
+    el('signin').elements.user.focus();
+  };
+  el('copy-code').onclick = async () => {
+    try {await navigator.clipboard.writeText(el('code').textContent);status('Kod kopyalandı.')}
+    catch {getSelection().selectAllChildren(el('code'));status('Kodu seçtim, elle kopyala.')}
+  };
+  el('code-saved').onclick = () => {showCode();status('Kurtarma kodu gizlendi.')};
+  for (const form of el('manage').querySelectorAll('form')) form.onsubmit = async event => {
+    event.preventDefault();
+    const action = form.dataset.action;
+    if (busy) return status('Eşitleme sürüyor. Birazdan tekrar dene.');
+    if (action !== 'delete' && dirty) return status('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.');
+    if (action === 'delete' && !confirm('“'+user+'” hesabı ve bütün günlük kayıtları silinsin mi? Bu işlem geri alınamaz.')) return;
+    busy = panel.inert = form.inert = true;
+    try {
+      const result = await api(action,Object.fromEntries(new FormData(form)));
+      form.reset();
+      if (action === 'delete') {
+        load(null);
+        localStorage.setItem('journal-account-event',crypto.randomUUID());
+        status('Hesabın ve günlüğün silindi.');
+      } else if (action === 'recovery') {
+        el('no-code').hidden = true;
+        showCode(result.code);
+        status('Yeni kurtarma kodu hazır.');
+      } else status('Parolan değişti. Diğer cihazlardaki oturumlar kapandı.');
+    } catch(error) {status(error.code ? error.message : 'Sunucuya ulaşılamadı.')}
+    finally {busy=panel.inert=form.inert=false}
   };
   el('signout').onclick = async () => {
     if (dirty) return status('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.');

@@ -133,7 +133,7 @@ def share_images(guides, out):
 
 
 def sitemap(out, guides, paths, posts):
-    rows = [(path, None) for path in ('', 'kesifler.html', 'yazilar.html', 'projeler.html', 'about.html')]
+    rows = [(path, None) for path in ('', 'kesifler.html', 'yazilar.html', 'projeler.html', 'about.html', 'gizlilik.html')]
     rows += [('yazi/' + post['slug'] + '.html', post['day']) for post in posts]
     rows += [(paths[code], guides[code].get('reviewed')) for code in guides if not draft(guides[code])]
     body = '\n'.join('<url><loc>%s</loc>%s</url>' % (SITE + path, '<lastmod>%s</lastmod>' % day if day else '') for path, day in rows)

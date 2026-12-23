@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="simge.png">
   <title>Günlük Farkındalık Defteri — Yasin Baran</title>
   <link rel="stylesheet" href="style.css">
-  <script src="account.js" defer></script>
+  <script src="account.js?v=hesap1" defer></script>
   <script src="app.js?v=sayfa1" defer></script>
 </head>
 <body>
@@ -51,10 +51,25 @@
       <div class="tools"><strong id="identity">Misafir günlüğü</strong><button id="signout" hidden>Çıkış yap</button></div>
       <form id="signin">
         <label>Kullanıcı adı<input name="user" autocomplete="username" minlength="3" maxlength="40" required></label>
-        <label>Parola · en az 10 karakter<input type="password" name="pass" minlength="10" maxlength="128" autocomplete="current-password" required></label>
-        <button value="login" class="pill">Giriş yap</button><button value="register">Kayıt ol</button>
-        <small class="signup-note">Yeni hesaplar boş bir günlükle başlar. E-posta ile parola sıfırlama yok. Parolanı güvenli bir yerde sakla.</small>
+        <label data-for="recover" hidden>Kurtarma kodu<input name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="60" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX"></label>
+        <label><span id="pass-label">Parola · en az 10 karakter</span><input type="password" name="pass" minlength="10" maxlength="128" autocomplete="current-password" required></label>
+        <button id="submit" class="pill">Giriş yap</button>
+        <label class="consent" data-for="register" hidden><input type="checkbox" name="consent"><span>Sağlık ve inançla ilgili olabilecek yanıtlarım dahil günlüğümün hesabımda, yurt dışında da bulunabilen Cloudflare sunucularında saklanmasına onay veriyorum.</span></label>
+        <p class="signup-note" data-for="register" hidden>Yeni hesap boş bir günlükle başlar. Kayıttan sonra bir kurtarma kodu verilir. Hesabını istediğin zaman silebilirsin.</p>
+        <p class="signup-note" data-for="recover" hidden>Kayıt olurken aldığın kodu gir ve yeni bir parola belirle. Kodun yoksa parola sıfırlanamaz.</p>
+        <p class="modes">
+          <button type="button" class="text-button" data-mode="login" hidden>Giriş yap</button>
+          <button type="button" class="text-button" data-mode="register">Kayıt ol</button>
+          <button type="button" class="text-button" data-mode="recover">Parolamı unuttum</button>
+          <a href="gizlilik.html">Gizlilik metni</a>
+        </p>
       </form>
+      <div id="code-box" role="alert" hidden>
+        <strong>Kurtarma kodun</strong>
+        <code id="code" tabindex="-1"></code>
+        <p>Parolanı unutursan hesabına yalnızca bu kodla dönebilirsin. Kod bir daha gösterilmez, güvenli bir yere kaydet.</p>
+        <button id="copy-code" type="button">Kodu kopyala</button> <button id="code-saved" type="button">Kaydettim, kapat</button>
+      </div>
       <p id="state" role="status"></p>
       <div id="resolve" hidden><button id="retry">Tekrar dene</button> <button id="remote">Sunucudaki sürümü al</button></div>
       <div id="ai" hidden>
@@ -63,6 +78,30 @@
         <button id="analyze">Haftamı yorumla</button>
         <p id="insight" aria-live="polite"></p>
       </div>
+      <details id="manage" hidden>
+        <summary>Hesap ayarları</summary>
+        <p id="no-code" hidden>Bu hesabın kurtarma kodu yok. Parolanı unutma ihtimaline karşı aşağıdan bir kod oluştur.</p>
+        <form data-action="password">
+          <h3>Parolayı değiştir</h3>
+          <label>Mevcut parola<input type="password" name="password" maxlength="128" autocomplete="current-password" required></label>
+          <label>Yeni parola · en az 10 karakter<input type="password" name="next" minlength="10" maxlength="128" autocomplete="new-password" required></label>
+          <button>Parolayı değiştir</button>
+          <small>Diğer cihazlardaki oturumların kapanır.</small>
+        </form>
+        <form data-action="recovery">
+          <h3>Yeni kurtarma kodu</h3>
+          <label>Mevcut parola<input type="password" name="password" maxlength="128" autocomplete="current-password" required></label>
+          <button>Kod oluştur</button>
+          <small>Önceki kod geçersiz olur.</small>
+        </form>
+        <form data-action="delete">
+          <h3>Hesabı sil</h3>
+          <label>Mevcut parola<input type="password" name="password" maxlength="128" autocomplete="current-password" required></label>
+          <button class="danger">Hesabımı ve günlüğümü sil</button>
+          <small>Bu işlem geri alınamaz. Kayıtlarını saklamak istersen önce sayfanın altından yedek indir.</small>
+        </form>
+        <p><a href="gizlilik.html">Gizlilik metni</a></p>
+      </details>
     </section>
     <section class="tracker-panel" aria-label="Günlük farkındalık takibi">
       <div class="tracker-top">
@@ -143,7 +182,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner"><span>© <span data-current-year></span> Yasin Baran</span><span>Yavaşla · fark et · devam et</span></div>
+    <div class="footer-inner"><span>© <span data-current-year></span> Yasin Baran</span><a href="gizlilik.html">Gizlilik</a><span>Yavaşla · fark et · devam et</span></div>
   </footer>
 </body>
 </html>

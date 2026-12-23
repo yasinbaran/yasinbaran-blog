@@ -27,3 +27,7 @@ Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üz
 ## Ülke sayfaları
 
 `sayfalar.py` her ülke için `rehber/<ad>.html` sayfası üretir. GitHub Pages çıktısına ayrıca paylaşım görselleri, `sitemap.xml` ve `robots.txt` eklenir (Pillow gerekir). `guides.json` içinde `planned` olup `reviewed` tarihi bulunmayan ülkeler `noindex` ile üretilir ve site haritasına girmez. Bir planın durakları doğrulanınca `reviewed` alanına tarih yaz. Yerel sunucudan önce kök klasörde `python3 sayfalar.py` çalıştır.
+
+## Hesap işlemleri
+
+Üyeler günlük sayfasındaki hesap ayarlarından parolalarını değiştirebilir, kurtarma kodu oluşturabilir ve hesaplarını silebilir. Parola sıfırlama yalnızca kurtarma koduyla yapılır, e-posta gönderilmez. Site sahibinin hesabı `OWNER_HASH` ile çalıştığı için bu işlemlerin dışındadır. `member_details` tablosu yeni sürüm yayınlanmadan önce `schema.sql` ile oluşturulmalıdır. Saklanan veriler değişirse `gizlilik.html` dosyasını da güncelle.

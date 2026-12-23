@@ -578,3 +578,21 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .post-body code { background:var(--surface-muted); padding:2px 5px; border-radius:5px; font-size:.88em; overflow-wrap:anywhere }
 .post-body pre { background:var(--surface-muted); border:1px solid var(--line); border-radius:12px; padding:16px; overflow:auto }
 .post-body pre code { padding:0; overflow-wrap:normal }
+
+#account [hidden] { display:none !important }
+#signin .consent { display:flex; gap:10px; align-items:flex-start; flex-basis:100%; line-height:1.5 }
+#account .consent input { width:18px; height:18px; flex:none; margin:0; accent-color:var(--sage-dark) }
+#signin .modes { display:flex; flex-wrap:wrap; gap:4px 18px; flex-basis:100%; margin:0 }
+#account button.text-button:not(.pill) { border:0; background:none; border-radius:4px; padding:6px 0; color:var(--sage-dark); text-decoration:underline; text-underline-offset:4px }
+#account a { color:var(--sage-dark); text-underline-offset:4px; padding:6px 0; font-size:13px }
+#code-box { border:1px solid var(--sage); background:var(--surface); border-radius:14px; padding:16px; margin:14px 0 }
+#code { display:block; margin:10px 0; font-size:clamp(15px,4.4vw,18px); user-select:all; overflow-wrap:anywhere }
+#manage { border-top:1px solid var(--sage); margin-top:15px; padding-top:12px }
+#manage summary { cursor:pointer; font-weight:650; font-size:14px; padding:4px 0 }
+#manage form { display:flex; flex-wrap:wrap; gap:10px; align-items:end; margin:18px 0 }
+#manage h3,#manage small { flex-basis:100%; margin:0 }
+#manage label { font-size:12px; flex:1 1 180px; min-width:0 }
+#manage small { color:var(--ink-soft); font-size:12px }
+#account button.danger { border-color:#a33a2a; color:#a33a2a }
+.dark-theme #account button.danger { border-color:#f0a091; color:#f0a091 }
+.footer-inner a { color:inherit; text-underline-offset:4px }

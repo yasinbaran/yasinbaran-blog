@@ -11,7 +11,7 @@ copytree(root/'covers',dst/'covers',dirs_exist_ok=True)
 copytree(root/'leaflet',dst/'leaflet',dirs_exist_ok=True)
 for name in ('simge.svg','simge.png','paylasim.jpg'):
  (dst/name).write_bytes((root/name).read_bytes())
-for name in 'rehber.html travel.js guides.json about.html account.js app.js countries.json gunluk.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
+for name in 'rehber.html travel.js guides.json about.html account.js app.js countries.json gizlilik.html gunluk.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
  f=root/name
  s=f.read_text().replace('Mac’teki hesabında','Cloudflare üzerindeki özel hesabında').replace('Bu Mac’te','Bulutta').replace('bu Mac’te çalışan Qwen','Cloudflare Workers AI').replace('Qwen’e','Cloudflare Workers AI hizmetine').replace('Qwen','Yapay zekâ').replace('Yerel model','Yapay zekâ').replace('site sunucusundaki Cloudflare','Cloudflare').replace('},4000);','},12000);')
  if pages:
@@ -24,7 +24,7 @@ for name in 'rehber.html travel.js guides.json about.html account.js app.js coun
   if name=='profile.js':
    s=s.replace("fetch('/api/profile'",f"fetch('{host}/api/profile'").replace("link.href = (best ?", "link.href = best && page === 'gunluk' ? '"+host+"/gunluk.html' : (best ?")
   if name=='account.js':continue
- elif name=='gunluk.html':
+ elif name in ('gunluk.html','gizlilik.html'):
   for page in ('index','projeler','kesifler','about','yazilar'):
    s=s.replace('href="'+page+'.html','href="https://yasinbaran.github.io/'+page+'.html')
  (dst/f.name).write_text(s)
@@ -35,7 +35,7 @@ posts=generate(dst/'projeler.html',dst)
 guides,paths=generate_guides(dst/'rehber.html',dst)
 cards=dst/'kesifler.html'
 cards.write_text(cards.read_text().replace('<div id="cards"></div>','<div id="cards">'+visited_cards(guides,paths)+'</div>'))
-for name in ('index','kesifler','projeler','about'):
+for name in ('index','kesifler','projeler','about','gizlilik'):
  f=dst/(name+'.html')
  f.write_text(add_tags(f.read_text(),'' if name=='index' else f.name))
 if pages:

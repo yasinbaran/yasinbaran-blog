@@ -11,3 +11,7 @@ CREATE TABLE IF NOT EXISTS member_sessions(
  id TEXT PRIMARY KEY, name TEXT NOT NULL, expires INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS session_expiry ON member_sessions(expires);
+
+CREATE TABLE IF NOT EXISTS member_details(
+ name TEXT PRIMARY KEY, recovery TEXT, consent INTEGER
+);
