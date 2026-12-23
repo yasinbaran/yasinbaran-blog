@@ -1,3 +1,7 @@
+// sayfalar.py içindeki slug ile aynı sonucu vermelidir.
+window.guideUrl = name => "rehber/" + name.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
+  .replaceAll("ı", "i").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
+
 (() => {
   "use strict";
 

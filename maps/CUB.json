@@ -13,7 +13,7 @@
         "Plaza de Armas",
         23.14023,
         -82.34952,
-        "Gezi noktası · Jardín-Souvenirs!!! ile kuş uçuşu yaklaşık 80 m mesafede."
+        "Gezi noktası · Havana Cathedral ile kuş uçuşu yaklaşık 280 m mesafede."
       ],
       [
         "Museo Nacional de Bellas Artes",
@@ -62,6 +62,12 @@
         23.137178,
         -82.357791,
         "Müze · Parque Cristo ile kuş uçuşu yaklaşık 220 m mesafede."
+      ],
+      [
+        "Teatro Retazos",
+        23.137371,
+        -82.349954,
+        "Gezi noktası · Dark Chamber ile kuş uçuşu yaklaşık 110 m mesafede."
       ]
     ]
   ],
@@ -79,7 +85,7 @@
         "Los Marinos",
         23.14003,
         -82.34753,
-        "Restoran · Jardín-Souvenirs!!! ile kuş uçuşu yaklaşık 130 m mesafede."
+        "Restoran · Plaza de Armas ile kuş uçuşu yaklaşık 200 m mesafede."
       ],
       [
         "Castropol",
@@ -151,19 +157,7 @@
         "Dark Chamber",
         23.136389,
         -82.349728,
-        "Seyir noktası · Jardín-Souvenirs!!! ile kuş uçuşu yaklaşık 400 m mesafede."
-      ],
-      [
-        "Muelle de la Marina de Guerra Revolucionariaa",
-        23.139181,
-        -82.347604,
-        "Liman · Jardín-Souvenirs!!! ile kuş uçuşu yaklaşık 150 m mesafede."
-      ],
-      [
-        "Viewpoint to Castillo de los Tres Reyes del Morro",
-        23.146871,
-        -82.358226,
-        "Seyir noktası · Parque Cervantes ile kuş uçuşu yaklaşık 880 m mesafede."
+        "Seyir noktası · Plaza de Armas ile kuş uçuşu yaklaşık 430 m mesafede."
       ],
       [
         "Castillo de la punta Malecón",
@@ -178,22 +172,10 @@
     "#2E7D32",
     [
       [
-        "Jardín-Souvenirs!!!",
-        23.139891,
-        -82.348827,
-        "Bahçe · Plaza de Armas ile kuş uçuşu yaklaşık 80 m mesafede."
-      ],
-      [
         "Parque Finlay",
         23.136932,
         -82.351263,
         "Park · Dark Chamber ile kuş uçuşu yaklaşık 170 m mesafede."
-      ],
-      [
-        "Teatro Retazos",
-        23.137371,
-        -82.349954,
-        "Park · Dark Chamber ile kuş uçuşu yaklaşık 110 m mesafede."
       ],
       [
         "Parque Cristo",
@@ -236,12 +218,6 @@
         23.140395,
         -82.362946,
         "Pazar · Parque Cristo ile kuş uçuşu yaklaşık 860 m mesafede."
-      ],
-      [
-        "MiPyME",
-        23.142284,
-        -82.361986,
-        "Pazar · Parque Cervantes ile kuş uçuşu yaklaşık 860 m mesafede."
       ],
       [
         "Mercado agropecuario de Ánimas",

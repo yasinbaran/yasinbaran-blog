@@ -1,0 +1,147 @@
+"""Ülke rehberi sayfalarını, paylaşım etiketlerini ve site haritasını üretir.
+
+Yerelde: python3 sayfalar.py  (rehber/ klasörü ve taslaklar dahil yazılar)
+Yayında: cloud/build.py bu modülü çağırır.
+"""
+from html import escape, unescape
+from pathlib import Path
+import json
+import re
+import unicodedata
+
+ROOT = Path(__file__).resolve().parent
+SITE = 'https://yasinbaran.github.io/'
+SHARE = 'paylasim.jpg'
+
+
+def slug(name):
+    """app.js içindeki guideUrl ile aynı sonucu vermelidir."""
+    name = unicodedata.normalize('NFD', name.lower())
+    name = ''.join(c for c in name if not unicodedata.combining(c)).replace('ı', 'i')
+    return re.sub(r'[^a-z0-9]+', '-', name).strip('-')
+
+
+def tags(title, summary, path, kind='website', image=SHARE, alt='Dağların arasında gün batımında park etmiş bir karavan', site=SITE):
+    return '\n  '.join([
+        '<link rel="canonical" href="%s">' % escape(site + path),
+        '<meta property="og:site_name" content="Yasin Baran">',
+        '<meta property="og:type" content="%s">' % kind,
+        '<meta property="og:title" content="%s">' % escape(title),
+        '<meta property="og:description" content="%s">' % escape(summary),
+        '<meta property="og:url" content="%s">' % escape(site + path),
+        '<meta property="og:locale" content="tr_TR">',
+        '<meta property="og:image" content="%s">' % escape(SITE + image),
+        '<meta property="og:image:alt" content="%s">' % escape(alt),
+        '<meta name="twitter:card" content="summary_large_image">',
+    ])
+
+
+def add_tags(html, path, site=SITE):
+    """Elle yazılmış bir sayfaya kendi başlığından ve açıklamasından etiket ekler."""
+    title = unescape(re.search(r'<title>(.*?)</title>', html)[1])
+    summary = unescape(re.search(r'<meta name="description" content="([^"]*)">', html)[1])
+    return html.replace('</title>', '</title>\n  ' + tags(title, summary, path, site=site), 1)
+
+
+def nested(html):
+    """Alt klasördeki sayfalar için göreli adresleri bir üst klasöre taşır."""
+    return re.sub(r'(href|src)="(?!https?:|#|\.\./)', r'\1="../', html)
+
+
+def link(url, label):
+    return '<a href="%s" target="_blank" rel="noopener noreferrer">%s ↗</a>' % (escape(url), escape(label))
+
+
+def draft(guide):
+    """Durakları henüz doğrulanmamış plan; arama sonuçlarına ve site haritasına girmez."""
+    return bool(guide.get('planned') and not guide.get('reviewed'))
+
+
+def summary_of(guide):
+    cities = list(dict.fromkeys(day[0].split(',')[0] for day in guide['days']))
+    place = ', '.join(cities[:3])
+    kind = 'gezi planı taslağı' if draft(guide) else 'gezi planı' if guide.get('planned') else 'gezi rehberi'
+    return '%s %s: %s için %d günlük örnek rota, şehir haritası ve yerel tatlar. %s.' % (
+        guide['name'], kind, place, len(guide['days']), guide['title'].rstrip('.'))
+
+
+def article(code, guide):
+    """travel.js yüklenene kadar görünen, arama motorlarının da okuduğu içerik."""
+    planned = guide.get('planned')
+    out = ['<header><small>%s · %d GÜN · %d DURAK</small><h1>%s</h1><p>%s</p></header>' % (
+        'GEZECEĞİM' if planned else 'GEZDİM', len(guide['days']), len(guide['days']) * 2, escape(guide['name']), escape(guide['title']))]
+    if guide.get('caution') or code == 'UKR':
+        out.append('<aside>Bu rehber geleceğe yönelik bir taslak. Plan yapmadan önce %s</aside>' % link(
+            'https://www.mfa.gov.tr/seyahat-duyurulari.tr.mfa', 'Dışişleri Bakanlığı seyahat duyurularını kontrol et'))
+    out.append('<figure><img src="../covers/%s.webp" alt="%s"><figcaption>%s · %s · Wikimedia Commons, web için boyutlandırıldı</figcaption></figure>' % (
+        code, escape(guide['city'] + ' · ' + guide['name']), link(guide['photo'], 'Fotoğraf · ' + guide['author']), link(guide['licenseUrl'], guide['license'])))
+    if guide.get('visitedPlaces'):
+        out.append('<section><h2>Gezdiğim yerler</h2>%s</section>' % ''.join('<p>%s</p>' % escape(p['name']) for p in guide['visitedPlaces']))
+    out.append('<h2>Nereler gezilir?</h2><div id="days">')
+    for number, (city, first, last, text) in enumerate(guide['days'], 1):
+        out.append('<section><small>%d. GÜN · %s</small><h3>%s → %s</h3><p>%s</p></section>' % (
+            number, escape(city), escape(first), escape(last), escape(text)))
+    if planned:
+        out.append('<p>Bu rota henüz gezilmedi. Haritalar ve açık kaynaklar taranarak hazırlandı.</p>')
+    out.append('</div><section class="flavours"><div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p>%s</p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p>%s</p></div></section>' % (
+        escape(guide['food']), escape(guide['drink'])))
+    return '\n'.join(out)
+
+
+def generate_guides(template, out):
+    template = Path(template).read_text(encoding='utf-8')
+    folder = Path(out) / 'rehber'
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob('*.html'):
+        old.unlink()
+    guides = json.loads((ROOT / 'guides.json').read_text(encoding='utf-8'))
+    paths = {}
+    for code, guide in guides.items():
+        path = 'rehber/' + slug(guide['name']) + '.html'
+        if path in paths.values():
+            raise ValueError('Aynı adrese düşen iki ülke var: ' + path)
+        paths[code] = path
+        title, summary = guide['name'] + ' gezi rehberi', summary_of(guide)
+        # guides.json içinde "reviewed" tarihi olmayan planlar arama sonuçlarına girmez.
+        robots = '<meta name="robots" content="noindex, follow">' if draft(guide) else ''
+        head = tags(title, summary, path, 'article', 'paylasim/' + code + '.jpg', guide['city'] + ' · ' + guide['name'])
+        page = nested(template)
+        page = re.sub(r'\s*<meta name="robots"[^>]*>', '', page)
+        page = re.sub(r'<title>.*?</title>', lambda m: '<title>' + escape(title) + ' — Yasin Baran</title>\n  ' + head + ('\n  ' + robots if robots else ''), page)
+        page = re.sub(r'<meta name="description"[^>]*>', lambda m: '<meta name="description" content="' + escape(summary) + '">', page)
+        page, count = re.subn(r'<article id="guide">.*?</article>', lambda m: '<article id="guide" data-code="%s" data-root="../">\n%s\n</article>' % (code, article(code, guide)), page, flags=re.S)
+        if count != 1:
+            raise ValueError('rehber.html içinde #guide bulunamadı')
+        (Path(out) / path).write_text(page, encoding='utf-8')
+    return guides, paths
+
+
+def visited_cards(guides, paths):
+    """Keşifler sayfasında JavaScript'ten önce görünen ülke bağlantıları."""
+    codes = sorted((c for c in guides if not guides[c].get('planned')), key=lambda c: slug(guides[c]['name']))
+    return ''.join('<a href="%s"><img loading="lazy" alt="" src="covers/%s.webp"><div><h3>%s ↗</h3><span>%s</span></div></a>' % (
+        paths[c], c, escape(guides[c]['name']), escape(guides[c]['title'])) for c in codes)
+
+
+def share_images(guides, out):
+    from PIL import Image, ImageOps
+    folder = Path(out) / 'paylasim'
+    folder.mkdir(exist_ok=True)
+    for code in guides:
+        with Image.open(ROOT / 'covers' / (code + '.webp')) as image:
+            ImageOps.fit(image.convert('RGB'), (1200, 630), Image.Resampling.LANCZOS).save(folder / (code + '.jpg'), quality=76, optimize=True, progressive=True)
+
+
+def sitemap(out, guides, paths, posts):
+    rows = [(path, None) for path in ('', 'kesifler.html', 'yazilar.html', 'projeler.html', 'about.html')]
+    rows += [('yazi/' + post['slug'] + '.html', post['day']) for post in posts]
+    rows += [(paths[code], guides[code].get('reviewed')) for code in guides if not draft(guides[code])]
+    body = '\n'.join('<url><loc>%s</loc>%s</url>' % (SITE + path, '<lastmod>%s</lastmod>' % day if day else '') for path, day in rows)
+    (Path(out) / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n', encoding='utf-8')
+    (Path(out) / 'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: ' + SITE + 'sitemap.xml\n', encoding='utf-8')
+
+
+if __name__ == '__main__':
+    from yazilar import generate
+    generate(ROOT / 'projeler.html', ROOT, drafts=True)
+    print(len(generate_guides(ROOT / 'rehber.html', ROOT)[1]), 'ülke sayfası ve yazılar hazır')

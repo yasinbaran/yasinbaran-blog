@@ -1,7 +1,7 @@
 (async () => {
   const cards = document.querySelector('#cards');
   const guide = document.querySelector('#guide');
-  const href = code => 'rehber.html?ulke=' + code;
+  const root = guide?.dataset.root || '';
   const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i');
   const external = (url, label) => {
     const link = document.createElement('a');
@@ -135,7 +135,8 @@
     return map;
   }
   try {
-    const data = await (await fetch('guides.json')).json();
+    const data = await (await fetch(root+'guides.json')).json();
+    const href = code => root + guideUrl(data[code].name);
     const codes = Object.keys(data).sort((a,b)=>data[a].name.localeCompare(data[b].name,'tr'));
     if (cards) {
       const filter = document.querySelector('#filter');
@@ -170,7 +171,7 @@
           if (!fold([g.name,...(g.aliases||[]),g.city,...g.days.flat(),...g.maps.map(m=>m.city),g.food,g.drink].join(' ')).includes(fold(filter.value.trim()))) continue;
           const card=document.createElement('a');
           const city=filter.value.trim() && g.maps.find(m=>fold(m.city).includes(fold(filter.value.trim())));
-          card.href=href(code)+(city?'&sehir='+encodeURIComponent(city.city)+'#haritalar':'');
+          card.href=href(code)+(city?'?sehir='+encodeURIComponent(city.city)+'#haritalar':'');
           card.innerHTML='<img loading="lazy" alt=""><div><small></small><h3></h3><span></span></div>';
           card.querySelector('img').src='covers/'+code+'.webp';
           card.querySelector('small').textContent=(g.maps.length===1 ? g.maps[0].city : g.maps.length+' şehir')+' · '+g.days.length+' gün · '+g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)+' nokta';
@@ -196,23 +197,30 @@
       render();
       return;
     }
-    const code=new URLSearchParams(location.search).get('ulke');
+    const query=new URLSearchParams(location.search);
+    const code=guide.dataset.code||query.get('ulke');
     if (!codes.includes(code)) {guide.textContent='Bu ülkenin rehberi bulunamadı.';return}
     const g=data[code];
+    if(!guide.dataset.code){
+      // Eski rehber.html?ulke=… bağlantıları yeni adrese taşınır.
+      query.delete('ulke');
+      location.replace(href(code)+(query.size?'?'+query:'')+location.hash);
+      return;
+    }
     if(g.atlasFile){
-      const response=await fetch('maps/'+code+'.json');
+      const response=await fetch(root+'maps/'+code+'.json');
       if(!response.ok)throw new Error('Harita verisi bulunamadı');
       g.maps[0].groups=await response.json();
     }
     if(standalone)document.body.classList.add('map-only');
-    if(g.planned)document.querySelector('.itinerary > a').href='kesifler.html#planlar';
+    if(g.planned)document.querySelector('.itinerary > a').href=root+'kesifler.html#planlar';
     document.title=g.name+' gezi rehberi — Yasin Baran';
     guide.innerHTML='<header><small></small><h1></h1><p></p></header><figure><img><figcaption></figcaption></figure><h2>Örnek rota</h2><div id="days"></div><nav class="tools"></nav>';
     guide.querySelector('small').textContent=(g.planned?'GEZECEĞİM':'GEZDİM')+' · '+g.days.length+' GÜN · '+(g.days.length*2)+' DURAK';
     guide.querySelector('h1').textContent=g.name;
     guide.querySelector('p').textContent=g.title;
     const photo=guide.querySelector('img');
-    photo.src='covers/'+code+'.webp';
+    photo.src=root+'covers/'+code+'.webp';
     photo.alt=g.city+' · '+g.name;
     guide.querySelector('figcaption').append(external(g.photo,'Fotoğraf · '+g.author),' · ',external(g.licenseUrl,g.license),' · Wikimedia Commons, web için boyutlandırıldı');
     if (g.highlight) {
@@ -344,7 +352,7 @@
       guide.querySelector('#days').append(section);
     });
     const nav=guide.querySelector('nav');
-    nav.append(g.atlasFile?'Bu örnek rotalar açık harita kayıtlarından derlendi. Mesafeler kuş uçuşudur. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Rotalar günlük yürüyüşler içindir. Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');
+    nav.append(g.atlasFile?'Bu rota henüz gezilmedi, haritalar ve açık kaynaklar taranarak hazırlandı. Mesafeler kuş uçuşudur. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Rotalar günlük yürüyüşler içindir. Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');
     const next=document.createElement('a');
     const group=codes.filter(k=>!!data[k].planned===!!g.planned);
     const nextCode=group[(group.indexOf(code)+1)%group.length];
@@ -357,7 +365,7 @@
       if(cover && !cover.complete)cover.decode().then(reveal,reveal);
       else reveal();
     }
-  } catch { (cards||guide).textContent='Rehber yüklenemedi. Sayfayı yenileyip tekrar dene.' }
+  } catch { if(!guide?.dataset.code) (cards||guide).textContent='Rehber yüklenemedi. Sayfayı yenileyip tekrar dene.' }
 })();
 
 function exportMap(city,groups,all,usesOsm){

@@ -91,7 +91,7 @@
         "Chez Yassine",
         31.628835,
         -7.994112,
-        "Restoran · Tower ile kuş uçuşu yaklaşık 430 m mesafede."
+        "Restoran · Koutoubia Mosque ile kuş uçuşu yaklaşık 570 m mesafede."
       ],
       [
         "Chez Bismilah",
@@ -115,13 +115,13 @@
         "Café Arabe",
         31.630757,
         -7.989271,
-        "Kafe · Tower ile kuş uçuşu yaklaşık 120 m mesafede."
+        "Kafe · Marrakech Museum ile kuş uçuşu yaklaşık 290 m mesafede."
       ],
       [
         "Henna Cafe",
         31.631547,
         -7.994308,
-        "Kafe · Tower ile kuş uçuşu yaklaşık 370 m mesafede."
+        "Kafe · Marrakech Museum ile kuş uçuşu yaklaşık 760 m mesafede."
       ],
       [
         "Café Kabash",
@@ -133,13 +133,13 @@
         "16 Café",
         31.632767,
         -8.007503,
-        "Kafe · Tower ile kuş uçuşu yaklaşık 1,6 km mesafede."
+        "Kafe · Majorelle Bahçesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
       ],
       [
         "Le Grand Café de la Poste",
         31.63315,
         -8.010044,
-        "Kafe · Tower ile kuş uçuşu yaklaşık 1,9 km mesafede."
+        "Kafe · Majorelle Bahçesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
       ]
     ]
   ],
@@ -147,18 +147,6 @@
     "Manzara",
     "#F57C00",
     [
-      [
-        "Tower",
-        31.631067,
-        -7.990435,
-        "Seyir noktası · Almoravid Koubba ile kuş uçuşu yaklaşık 310 m mesafede."
-      ],
-      [
-        "Concerie",
-        31.633406,
-        -7.980462,
-        "Seyir noktası · Maison de la Photographie ile kuş uçuşu yaklaşık 400 m mesafede."
-      ],
       [
         "Rahba Kedima Square",
         31.62887,
@@ -181,13 +169,7 @@
         "Majorelle Bahçesi",
         31.6428,
         -8.003,
-        "Parklar · Tower ile kuş uçuşu yaklaşık 1,8 km mesafede."
-      ],
-      [
-        "Majorelle Gardens",
-        31.6415,
-        -8.0029,
-        "Park · Tower ile kuş uçuşu yaklaşık 1,7 km mesafede."
+        "Parklar · Marrakech Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
       ],
       [
         "Agdal Gardens",
@@ -220,28 +202,10 @@
         "Alışveriş · Rahba Kedima Square ile kuş uçuşu yaklaşık 360 m mesafede."
       ],
       [
-        "Chez Monseur Michelin",
-        31.625272,
-        -7.985867,
-        "Alışveriş · Rahba Kedima Square ile kuş uçuşu yaklaşık 420 m mesafede."
-      ],
-      [
-        "Les établissements Bouchaïb",
-        31.61594,
-        -7.98891,
-        "Alışveriş · Koutoubia Mosque ile kuş uçuşu yaklaşık 960 m mesafede."
-      ],
-      [
         "Olive Souk",
         31.62703,
         -7.987806,
         "Pazar · Rahba Kedima Square ile kuş uçuşu yaklaşık 210 m mesafede."
-      ],
-      [
-        "Plaça de Jemaa El Fna",
-        31.624942,
-        -7.988466,
-        "Pazar · Rahba Kedima Square ile kuş uçuşu yaklaşık 450 m mesafede."
       ],
       [
         "Fruit and Vegetable Market",

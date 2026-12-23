@@ -25,7 +25,7 @@ async function initMap() {
     path.onclick = button.onclick = () => {
       get("place").textContent = name;
       if (!editing) {
-        if (hasGuide || planned.has(code)) location.href = 'rehber.html?ulke=' + code;
+        if (hasGuide || planned.has(code)) location.href = guideUrl(guides[code].name);
         return;
       }
       if (selected.has(code)) selected.delete(code);

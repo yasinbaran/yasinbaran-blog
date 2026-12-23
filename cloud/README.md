@@ -23,3 +23,7 @@ Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üz
 ## Günlüğün otomatik yayını
 
 `main` dalına yapılan gönderimler `.github/workflows/journal.yml` ile Worker'ı da yayınlar. Üç GitHub sırrı gerekir: `CLOUDFLARE_API_TOKEN` (Edit Cloudflare Workers izinleri, yalnızca bu hesap), `CLOUDFLARE_ACCOUNT_ID` ve `CLOUDFLARE_D1_ID`. Token yoksa iş uyarı verip yayını atlar. `schema.sql` otomatik çalışmaz. Şema değişirse önce onu elle uygula.
+
+## Ülke sayfaları
+
+`sayfalar.py` her ülke için `rehber/<ad>.html` sayfası üretir. GitHub Pages çıktısına ayrıca paylaşım görselleri, `sitemap.xml` ve `robots.txt` eklenir (Pillow gerekir). `guides.json` içinde `planned` olup `reviewed` tarihi bulunmayan ülkeler `noindex` ile üretilir ve site haritasına girmez. Bir planın durakları doğrulanınca `reviewed` alanına tarih yaz. Yerel sunucudan önce kök klasörde `python3 sayfalar.py` çalıştır.

@@ -13,13 +13,7 @@
         "Paton Memorial Church (PMC)",
         -17.740175,
         168.315879,
-        "İbadethane · area ile kuş uçuşu yaklaşık 170 m mesafede."
-      ],
-      [
-        "Tranquillity Dive",
-        -17.737508,
-        168.31332,
-        "Tarih ve kültür · Lookout on Port Vila Bay ile kuş uçuşu yaklaşık 200 m mesafede."
+        "İbadethane · Seawall Park ile kuş uçuşu yaklaşık 330 m mesafede."
       ],
       [
         "Quartier Chinois",
@@ -34,34 +28,10 @@
         "Tarih ve kültür · National Museum of Vanuatu ile kuş uçuşu yaklaşık 140 m mesafede."
       ],
       [
-        "Victory Church",
-        -17.74253,
-        168.316855,
-        "İbadethane · Paton Memorial Church (PMC) ile kuş uçuşu yaklaşık 280 m mesafede."
-      ],
-      [
-        "Pauls Religious Shop",
-        -17.735403,
-        168.313948,
-        "İbadethane · Lookout on Port Vila Bay ile kuş uçuşu yaklaşık 280 m mesafede."
-      ],
-      [
         "Cathédrale du Sacré-Coeur, Port Vila",
         -17.734626,
         168.315112,
         "İbadethane · Lookout on Port Vila Bay ile kuş uçuşu yaklaşık 330 m mesafede."
-      ],
-      [
-        "Port du Ciel",
-        -17.733553,
-        168.315278,
-        "İbadethane · Lookout on Port Vila Bay ile kuş uçuşu yaklaşık 450 m mesafede."
-      ],
-      [
-        "Vanuatu Handicrafts Market",
-        -17.756519,
-        168.312719,
-        "Tarih ve kültür · Monument Boar's Tusk ile kuş uçuşu yaklaşık 1,3 km mesafede."
       ]
     ]
   ],
@@ -151,7 +121,7 @@
         "Lookout on Port Vila Bay",
         -17.73762,
         168.315198,
-        "Seyir noktası · area ile kuş uçuşu yaklaşık 270 m mesafede."
+        "Seyir noktası · Seawall Park ile kuş uçuşu yaklaşık 220 m mesafede."
       ],
       [
         "Yachting World Marina Dock",
@@ -187,19 +157,7 @@
         "Independence Park",
         -17.740057,
         168.316893,
-        "Park · area ile kuş uçuşu yaklaşık 100 m mesafede."
-      ],
-      [
-        "area",
-        -17.739168,
-        168.317108,
-        "Park · Paton Memorial Church (PMC) ile kuş uçuşu yaklaşık 170 m mesafede."
-      ],
-      [
-        "propose park",
-        -17.736424,
-        168.322263,
-        "Park · area ile kuş uçuşu yaklaşık 620 m mesafede."
+        "Park · Seawall Park ile kuş uçuşu yaklaşık 420 m mesafede."
       ],
       [
         "VILA MALL PARK",
@@ -220,22 +178,10 @@
         "Alışveriş · Monument Boar's Tusk ile kuş uçuşu yaklaşık 530 m mesafede."
       ],
       [
-        "Tana Russet Plaza",
-        -17.7287,
-        168.3114,
-        "Alışveriş · Lookout on Port Vila Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
-      ],
-      [
         "Seaside Market House",
         -17.746699,
         168.320761,
         "Pazar · National Museum of Vanuatu ile kuş uçuşu yaklaşık 340 m mesafede."
-      ],
-      [
-        "Bible Society of Vanuatu",
-        -17.735811,
-        168.313025,
-        "Kitapçı · Lookout on Port Vila Bay ile kuş uçuşu yaklaşık 310 m mesafede."
       ],
       [
         "J-Life",
@@ -248,6 +194,12 @@
         -17.743353,
         168.317397,
         "Market · National Museum of Vanuatu ile kuş uçuşu yaklaşık 210 m mesafede."
+      ],
+      [
+        "Vanuatu Handicrafts Market",
+        -17.756519,
+        168.312719,
+        "Alışveriş · Monument Boar's Tusk ile kuş uçuşu yaklaşık 1,3 km mesafede."
       ]
     ]
   ]

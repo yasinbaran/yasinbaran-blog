@@ -10,12 +10,6 @@
         "Tarih ve kültür · El Andalos Park ile kuş uçuşu yaklaşık 680 m mesafede."
       ],
       [
-        "Abdeen Palace",
-        30.0417,
-        31.2483,
-        "Gezi noktası · Saad Zaghloul Mausoleum Garden ile kuş uçuşu yaklaşık 1,1 km mesafede."
-      ],
-      [
         "National Museum of Egyptian Civilization",
         30.0079,
         31.24908,
@@ -25,19 +19,13 @@
         "Abidin Sarayı",
         30.042744,
         31.247392,
-        "Tarihî yapı · Abdeen Palace ile kuş uçuşu yaklaşık 150 m mesafede."
+        "Tarihî yapı · Kahire İslam Eserleri Müzesi ile kuş uçuşu yaklaşık 560 m mesafede."
       ],
       [
         "Kahire İslam Eserleri Müzesi",
         30.044788,
         31.252729,
-        "Müze · Abdeen Palace ile kuş uçuşu yaklaşık 550 m mesafede."
-      ],
-      [
-        "Abdeen Palace Museum",
-        30.043404,
-        31.247832,
-        "Müze · Abdeen Palace ile kuş uçuşu yaklaşık 190 m mesafede."
+        "Müze · Abidin Sarayı ile kuş uçuşu yaklaşık 560 m mesafede."
       ],
       [
         "Royal Carriages Museum",
@@ -56,12 +44,6 @@
         30.042805,
         31.223069,
         "Müze · El Andalos Park ile kuş uçuşu yaklaşık 480 m mesafede."
-      ],
-      [
-        "Museum of Egyptian Modern Arts",
-        30.043678,
-        31.224722,
-        "Müze · El Andalos Park ile kuş uçuşu yaklaşık 290 m mesafede."
       ]
     ]
   ],
@@ -148,12 +130,6 @@
     "#F57C00",
     [
       [
-        "Bab Al-Mazhareya",
-        30.056517,
-        31.261366,
-        "Seyir noktası · Bab Al-Nasr ile kuş uçuşu yaklaşık 420 m mesafede."
-      ],
-      [
         "Tahrir Square Obelisk",
         30.044421,
         31.235762,
@@ -163,7 +139,7 @@
         "Bab Al-Nasr",
         30.054232,
         31.264901,
-        "Seyir noktası · Bab Al-Mazhareya ile kuş uçuşu yaklaşık 420 m mesafede."
+        "Seyir noktası · Khan el-Khalili ile kuş uçuşu yaklaşık 780 m mesafede."
       ],
       [
         "Qasr El-Nile Monument",
@@ -187,13 +163,13 @@
         "Saad Zaghloul Mausoleum Garden",
         30.037594,
         31.237929,
-        "Park · Abdeen Palace ile kuş uçuşu yaklaşık 1,1 km mesafede."
+        "Park · Café Riche ile kuş uçuşu yaklaşık 1,0 km mesafede."
       ],
       [
         "Al Azbakeya Garden",
         30.052421,
         31.247869,
-        "Park · Abdeen Palace ile kuş uçuşu yaklaşık 1,2 km mesafede."
+        "Park · Kahire İslam Eserleri Müzesi ile kuş uçuşu yaklaşık 970 m mesafede."
       ],
       [
         "Al Zohreiya Garden",
@@ -220,12 +196,6 @@
         "Alışveriş · Bab Al-Nasr ile kuş uçuşu yaklaşık 780 m mesafede."
       ],
       [
-        "Ramses Mall",
-        30.051265,
-        31.232876,
-        "Alışveriş merkezi · Mısır Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
-      ],
-      [
         "Talaat Harb Mall",
         30.050183,
         31.239914,
@@ -241,13 +211,7 @@
         "Sanabel",
         30.046041,
         31.242387,
-        "Kitapçı · Abdeen Palace ile kuş uçuşu yaklaşık 740 m mesafede."
-      ],
-      [
-        "Zanussi",
-        30.03159,
-        31.243626,
-        "Mağaza · Saad Zaghloul Mausoleum Garden ile kuş uçuşu yaklaşık 860 m mesafede."
+        "Kitapçı · Café Riche ile kuş uçuşu yaklaşık 410 m mesafede."
       ]
     ]
   ]

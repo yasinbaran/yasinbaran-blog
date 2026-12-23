@@ -7,25 +7,19 @@
         "Grand Mosque of Ouagadougou",
         12.366234,
         -1.521428,
-        "Gezi noktası · Murenduit ile kuş uçuşu yaklaşık 520 m mesafede."
+        "Gezi noktası · Grand Marché ile kuş uçuşu yaklaşık 320 m mesafede."
       ],
       [
         "Ouagadougou Cathedral",
         12.361979,
         -1.526989,
-        "Gezi noktası · Murenduit ile kuş uçuşu yaklaşık 340 m mesafede."
+        "Gezi noktası · Palais du Mogho Naaba ile kuş uçuşu yaklaşık 490 m mesafede."
       ],
       [
         "Museum of Music",
         12.373528,
         -1.516783,
-        "Gezi noktası · voomle100 ile kuş uçuşu yaklaşık 720 m mesafede."
-      ],
-      [
-        "West African Museum Program",
-        12.36887,
-        -1.511698,
-        "Müze · Grand Mosque of Ouagadougou ile kuş uçuşu yaklaşık 1,1 km mesafede."
+        "Gezi noktası · Grand Marché ile kuş uçuşu yaklaşık 930 m mesafede."
       ],
       [
         "Place du 2 Octobre",
@@ -46,12 +40,6 @@
         "Anıt · Ouagadougou Cathedral ile kuş uçuşu yaklaşık 830 m mesafede."
       ],
       [
-        "Maison d'Accueil - Missionnaire d'Afrique",
-        12.371233,
-        -1.524509,
-        "İbadethane · voomle100 ile kuş uçuşu yaklaşık 160 m mesafede."
-      ],
-      [
         "Palais Du Baloum Naba",
         12.365752,
         -1.530077,
@@ -61,7 +49,7 @@
         "Église Centale des Assemblées de Dieu",
         12.372957,
         -1.522653,
-        "İbadethane · voomle100 ile kuş uçuşu yaklaşık 140 m mesafede."
+        "İbadethane · Place Naba Koom ile kuş uçuşu yaklaşık 390 m mesafede."
       ]
     ]
   ],
@@ -73,13 +61,13 @@
         "l'Eau Vive",
         12.369557,
         -1.524245,
-        "Restoran · voomle100 ile kuş uçuşu yaklaşık 280 m mesafede."
+        "Restoran · Grand Marché ile kuş uçuşu yaklaşık 160 m mesafede."
       ],
       [
         "Le Verdoyant",
         12.372276,
         -1.519725,
-        "Restoran · voomle100 ile kuş uçuşu yaklaşık 370 m mesafede."
+        "Restoran · Museum of Music ile kuş uçuşu yaklaşık 350 m mesafede."
       ],
       [
         "Le Coq Bleu",
@@ -97,7 +85,7 @@
         "Le P'tit Bazar",
         12.369577,
         -1.521751,
-        "Restoran · voomle100 ile kuş uçuşu yaklaşık 290 m mesafede."
+        "Restoran · Grand Marché ile kuş uçuşu yaklaşık 240 m mesafede."
       ],
       [
         "La Forêt",
@@ -133,7 +121,7 @@
         "La Calèche",
         12.360554,
         -1.517326,
-        "Fırın · Murenduit ile kuş uçuşu yaklaşık 730 m mesafede."
+        "Fırın · Grand Mosque of Ouagadougou ile kuş uçuşu yaklaşık 770 m mesafede."
       ],
       [
         "Café Veslan \"Le Plaisir\"",
@@ -144,44 +132,26 @@
     ]
   ],
   [
-    "Manzara",
-    "#F57C00",
-    [
-      [
-        "Murenduit",
-        12.362179,
-        -1.523854,
-        "Seyir noktası · Ouagadougou Cathedral ile kuş uçuşu yaklaşık 340 m mesafede."
-      ]
-    ]
-  ],
-  [
     "Parklar",
     "#2E7D32",
     [
       [
-        "voomle100",
-        12.371825,
-        -1.523151,
-        "Park · Jardin du Maire ile kuş uçuşu yaklaşık 530 m mesafede."
-      ],
-      [
         "Place Naba Koom",
         12.372978,
         -1.526273,
-        "Park · voomle100 ile kuş uçuşu yaklaşık 360 m mesafede."
+        "Park · Grand Marché ile kuş uçuşu yaklaşık 600 m mesafede."
       ],
       [
         "Jardin du Maire",
         12.369038,
         -1.527094,
-        "Bahçe · voomle100 ile kuş uçuşu yaklaşık 530 m mesafede."
+        "Bahçe · Grand Marché ile kuş uçuşu yaklaşık 400 m mesafede."
       ],
       [
         "Rond-Point des Nations Unis",
         12.371401,
         -1.519627,
-        "Park · voomle100 ile kuş uçuşu yaklaşık 380 m mesafede."
+        "Park · Museum of Music ile kuş uçuşu yaklaşık 390 m mesafede."
       ],
       [
         "Jardin du 8 Mars",
@@ -205,31 +175,19 @@
         "Magasin Mégamonde",
         12.370515,
         -1.519761,
-        "Mağaza · voomle100 ile kuş uçuşu yaklaşık 400 m mesafede."
+        "Mağaza · Museum of Music ile kuş uçuşu yaklaşık 470 m mesafede."
       ],
       [
         "Marché de Sankariaré",
         12.378171,
         -1.528269,
-        "Pazar · voomle100 ile kuş uçuşu yaklaşık 900 m mesafede."
+        "Pazar · Place Naba Koom ile kuş uçuşu yaklaşık 620 m mesafede."
       ],
       [
         "Zabr-Daaga",
         12.366344,
         -1.516655,
         "Pazar · Grand Mosque of Ouagadougou ile kuş uçuşu yaklaşık 520 m mesafede."
-      ],
-      [
-        "OSCAR-YAAR",
-        12.360329,
-        -1.522824,
-        "Pazar · Murenduit ile kuş uçuşu yaklaşık 230 m mesafede."
-      ],
-      [
-        "distributeur des produits nestlé",
-        12.36133,
-        -1.52018,
-        "Mağaza · Murenduit ile kuş uçuşu yaklaşık 410 m mesafede."
       ]
     ]
   ]

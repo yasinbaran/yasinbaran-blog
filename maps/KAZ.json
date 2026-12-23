@@ -10,18 +10,6 @@
         "Gezi noktası · Bayterek Tower ile kuş uçuşu yaklaşık 240 m mesafede."
       ],
       [
-        "National education academy",
-        51.127509,
-        71.439609,
-        "Gezi noktası · Bayterek Tower ile kuş uçuşu yaklaşık 640 m mesafede."
-      ],
-      [
-        "Building of ministers",
-        51.1252,
-        71.4391,
-        "Gezi noktası · National education academy ile kuş uçuşu yaklaşık 260 m mesafede."
-      ],
-      [
         "KazMunayGas Palace",
         51.131237,
         71.412166,
@@ -31,7 +19,7 @@
         "National Museum of the Republic of Kazakhstan",
         51.1178,
         71.4701,
-        "Gezi noktası · National education academy ile kuş uçuşu yaklaşık 2,4 km mesafede."
+        "Gezi noktası · Kazakh Eli monument ile kuş uçuşu yaklaşık 470 m mesafede."
       ],
       [
         "The Triumph of Astana",
@@ -55,7 +43,7 @@
         "Palace of Peace and Reconciliation",
         51.123056,
         71.463611,
-        "Gezi noktası · National education academy ile kuş uçuşu yaklaşık 1,7 km mesafede."
+        "Gezi noktası · Kazakh Eli monument ile kuş uçuşu yaklaşık 450 m mesafede."
       ],
       [
         "Atameken Map of Kazakhstan",
@@ -73,7 +61,7 @@
         "Saksaul",
         51.128242,
         71.422894,
-        "Restoran · Сквер ile kuş uçuşu yaklaşık 60 m mesafede."
+        "Restoran · Bayterek Tower ile kuş uçuşu yaklaşık 530 m mesafede."
       ],
       [
         "Sattj",
@@ -85,7 +73,7 @@
         "Sunduk",
         51.114806,
         71.418195,
-        "Restoran · Сквер ile kuş uçuşu yaklaşık 1,5 km mesafede."
+        "Restoran · Botanical Garden ile kuş uçuşu yaklaşık 810 m mesafede."
       ],
       [
         "Melnitsa",
@@ -104,6 +92,12 @@
         51.130327,
         71.429023,
         "Hızlı yemek · Bayterek Tower ile kuş uçuşu yaklaşık 250 m mesafede."
+      ],
+      [
+        "Fattoush",
+        51.127761,
+        71.425177,
+        "Restoran · Bayterek Tower ile kuş uçuşu yaklaşık 370 m mesafede."
       ]
     ]
   ],
@@ -127,13 +121,7 @@
         "marrone rosso",
         51.128404,
         71.425064,
-        "Kafe · Сквер ile kuş uçuşu yaklaşık 110 m mesafede."
-      ],
-      [
-        "Fattoush",
-        51.127761,
-        71.425177,
-        "Kafe · Сквер ile kuş uçuşu yaklaşık 110 m mesafede."
+        "Kafe · Bayterek Tower ile kuş uçuşu yaklaşık 380 m mesafede."
       ],
       [
         "MÖKKi",
@@ -157,7 +145,7 @@
         "Emerald towers",
         51.130719,
         71.422394,
-        "Gezi noktası · Сквер ile kuş uçuşu yaklaşık 310 m mesafede."
+        "Gezi noktası · Bayterek Tower ile kuş uçuşu yaklaşık 630 m mesafede."
       ],
       [
         "Ramstore Bridge",
@@ -169,7 +157,7 @@
         "Kazakh Eli monument",
         51.122056,
         71.469922,
-        "Gezi noktası · National education academy ile kuş uçuşu yaklaşık 2,2 km mesafede."
+        "Gezi noktası · Palace of Peace and Reconciliation ile kuş uçuşu yaklaşık 450 m mesafede."
       ]
     ]
   ],
@@ -193,19 +181,13 @@
         "Zhetysu Park",
         51.135992,
         71.438642,
-        "Park · National education academy ile kuş uçuşu yaklaşık 940 m mesafede."
+        "Park · Bayterek Tower ile kuş uçuşu yaklaşık 1,0 km mesafede."
       ],
       [
         "Botanical Garden",
         51.107547,
         71.417093,
-        "Park · Сквер ile kuş uçuşu yaklaşık 2,3 km mesafede."
-      ],
-      [
-        "Сквер",
-        51.127987,
-        71.423578,
-        "Park · National archives ile kuş uçuşu yaklaşık 250 m mesafede."
+        "Park · Bayterek Tower ile kuş uçuşu yaklaşık 2,5 km mesafede."
       ]
     ]
   ],
@@ -247,7 +229,7 @@
         "Eurasia shopping mall",
         51.148754,
         71.472985,
-        "Alışveriş · National education academy ile kuş uçuşu yaklaşık 3,3 km mesafede."
+        "Alışveriş · Palace of Peace and Reconciliation ile kuş uçuşu yaklaşık 2,9 km mesafede."
       ]
     ]
   ]

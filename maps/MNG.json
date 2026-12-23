@@ -55,13 +55,19 @@
         "Mongolian Art Center for Children's Creativity",
         47.926788,
         106.916114,
-        "Gezi noktası · Union of Mongolian Writers ile kuş uçuşu yaklaşık 140 m mesafede."
+        "Gezi noktası · Chinggis Khaan National Museum ile kuş uçuşu yaklaşık 480 m mesafede."
       ],
       [
         "Russian Science and Culture Center",
         47.92625,
         106.935278,
         "Gezi noktası · Sükhbaatar Square ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      ],
+      [
+        "The Fine Arts Zanabazar Museum",
+        47.92013,
+        106.90911,
+        "Gezi noktası · Park of B.Yavuukhulan ile kuş uçuşu yaklaşık 200 m mesafede."
       ]
     ]
   ],
@@ -97,13 +103,13 @@
         "Los Bandidos",
         47.92601,
         106.91809,
-        "Restoran · Union of Mongolian Writers ile kuş uçuşu yaklaşık 310 m mesafede."
+        "Restoran · Chinggis Khaan National Museum ile kuş uçuşu yaklaşık 450 m mesafede."
       ],
       [
         "Chinggis Club",
         47.92653,
         106.91445,
-        "Restoran · Union of Mongolian Writers ile kuş uçuşu yaklaşık 70 m mesafede."
+        "Restoran · Chinggis Khaan National Museum ile kuş uçuşu yaklaşık 450 m mesafede."
       ]
     ]
   ],
@@ -130,12 +136,6 @@
         "Kafe · Sükhbaatar Square ile kuş uçuşu yaklaşık 1,6 km mesafede."
       ],
       [
-        "Bud",
-        47.919477,
-        106.915845,
-        "Kafe · National Museum of Mongolia ile kuş uçuşu yaklaşık 100 m mesafede."
-      ],
-      [
         "Nitro-b coffee",
         47.915867,
         106.917835,
@@ -154,22 +154,10 @@
         "Gezi noktası · National Museum of Mongolia ile kuş uçuşu yaklaşık 230 m mesafede."
       ],
       [
-        "MONTSAME News Agency",
-        47.919592,
-        106.914868,
-        "Seyir noktası · National Museum of Mongolia ile kuş uçuşu yaklaşık 90 m mesafede."
-      ],
-      [
         "Monument to Marshal Georgy Zhukov",
         47.918167,
         106.952444,
         "Gezi noktası · SocialPay Park ile kuş uçuşu yaklaşık 2,6 km mesafede."
-      ],
-      [
-        "Union of Mongolian Writers",
-        47.927152,
-        106.91431,
-        "Seyir noktası · Chinggis Khaan National Museum ile kuş uçuşu yaklaşık 520 m mesafede."
       ]
     ]
   ],
@@ -190,12 +178,6 @@
         "Park · Sükhbaatar Square ile kuş uçuşu yaklaşık 750 m mesafede."
       ],
       [
-        "Burberry",
-        47.921343,
-        106.920925,
-        "Park · Sükhbaatar Square ile kuş uçuşu yaklaşık 350 m mesafede."
-      ],
-      [
         "Park of B.Yavuukhulan",
         47.918334,
         106.909155,
@@ -213,12 +195,6 @@
     "Alışveriş",
     "#D81B60",
     [
-      [
-        "The Fine Arts Zanabazar Museum",
-        47.92013,
-        106.90911,
-        "Gezi noktası · Park of B.Yavuukhulan ile kuş uçuşu yaklaşık 200 m mesafede."
-      ],
       [
         "Galleria Ulaanbaatar",
         47.920583,

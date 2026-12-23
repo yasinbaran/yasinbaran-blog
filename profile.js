@@ -66,7 +66,7 @@
       const category=['Tarih ve kültür','Yeme içme','Kahve ve tatlı','Manzara','Parklar','Alışveriş'][index];
       const places=index<0 ? cityMap.groups.map(group=>group[2][0]) : cityMap.groups.find(group=>group[0]===category)?.[2];
       const mapLink=document.createElement('a');
-      mapLink.href='rehber.html?ulke='+code+'&sehir='+encodeURIComponent(cityMap.city)+(category && places?'&kategori='+['tarih-ve-kultur','yeme-icme','kahve-ve-tatli','manzara','parklar','alisveris'][index]:'')+'#haritalar';
+      mapLink.href=guideUrl(g.name)+'?sehir='+encodeURIComponent(cityMap.city)+(category && places?'&kategori='+['tarih-ve-kultur','yeme-icme','kahve-ve-tatli','manzara','parklar','alisveris'][index]:'')+'#haritalar';
       mapLink.textContent=cityMap.city+' haritasını aç →';
       reply.append(places ? 'Haritadaki duraklar arasında '+places.map(place=>place[0]).join(', ')+' var. ' : 'Bu kategoride henüz kayıtlı bir durak yok. ',mapLink);
       reply.hidden=false;
@@ -83,7 +83,7 @@
       list.append(line);
     }
     const link = document.createElement('a');
-    link.href = 'rehber.html?ulke='+code;
+    link.href = guideUrl(g.name);
     link.textContent = g.name+' rehberini ve harita bağlantılarını aç →';
     reply.append(list,link);
     reply.hidden = false;

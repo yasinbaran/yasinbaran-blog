@@ -148,12 +148,6 @@
     "#F57C00",
     [
       [
-        "National Botanical Garden",
-        -22.570724,
-        17.09448,
-        "Seyir noktası · Lovers' Hill ile kuş uçuşu yaklaşık 360 m mesafede."
-      ],
-      [
         "Lovers' Hill",
         -22.572968,
         17.091905,
@@ -178,12 +172,6 @@
     "#2E7D32",
     [
       [
-        "National Botanical Garden (South West Nature Reserve)",
-        -22.57164,
-        17.094716,
-        "Bahçe · National Botanical Garden ile kuş uçuşu yaklaşık 100 m mesafede."
-      ],
-      [
         "Zoo Park",
         -22.567479,
         17.085296,
@@ -206,6 +194,12 @@
         -22.578213,
         17.083359,
         "Park · Garden Terrace Heinitzburg ile kuş uçuşu yaklaşık 990 m mesafede."
+      ],
+      [
+        "National Botanical Garden",
+        -22.570724,
+        17.09448,
+        "Park · Lovers' Hill ile kuş uçuşu yaklaşık 360 m mesafede."
       ]
     ]
   ],
@@ -213,12 +207,6 @@
     "Alışveriş",
     "#D81B60",
     [
-      [
-        "Biomarkt@Stephanus Church",
-        -22.568,
-        17.099,
-        "Alışveriş · National Botanical Garden ile kuş uçuşu yaklaşık 550 m mesafede."
-      ],
       [
         "NamCraft Centre",
         -22.571511,
@@ -230,12 +218,6 @@
         -22.547,
         17.077,
         "Alışveriş · Christuskirche ile kuş uçuşu yaklaşık 2,5 km mesafede."
-      ],
-      [
-        "Edgars",
-        -22.566434,
-        17.080495,
-        "Mağaza · Christuskirche ile kuş uçuşu yaklaşık 710 m mesafede."
       ],
       [
         "Green Market (Saturdays)",

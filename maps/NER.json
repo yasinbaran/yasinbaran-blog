@@ -22,18 +22,6 @@
         "Gezi noktası · Centre Culturel Franco-Nigerien (CCFN) ile kuş uçuşu yaklaşık 270 m mesafede."
       ],
       [
-        "Grande Marché",
-        13.51644,
-        2.11733,
-        "Gezi noktası · Cathedral de Maorey ile kuş uçuşu yaklaşık 700 m mesafede."
-      ],
-      [
-        "Boubou Hama National Museum",
-        13.512038,
-        2.108222,
-        "Müze · Centre Culturel Franco-Nigerien (CCFN) ile kuş uçuşu yaklaşık 170 m mesafede."
-      ],
-      [
         "Grande Mosquée",
         13.52233,
         2.1332,
@@ -46,22 +34,10 @@
         "Gezi noktası · Cathedral de Maorey ile kuş uçuşu yaklaşık 2,8 km mesafede."
       ],
       [
-        "Djibo Bakary",
-        13.514067,
-        2.109246,
-        "Anıt · Centre Culturel Franco-Nigerien (CCFN) ile kuş uçuşu yaklaşık 190 m mesafede."
-      ],
-      [
         "Église catholique Saga",
         13.517212,
         2.112041,
         "İbadethane · Cathedral de Maorey ile kuş uçuşu yaklaşık 140 m mesafede."
-      ],
-      [
-        "Eglise Néo-Catholique du Niger",
-        13.517879,
-        2.102589,
-        "İbadethane · Place de la République ile kuş uçuşu yaklaşık 310 m mesafede."
       ]
     ]
   ],
@@ -133,7 +109,7 @@
         "Restaurant Nescafé",
         13.50038,
         2.098727,
-        "Kafe · Statue Pr Abdou Moumouni ile kuş uçuşu yaklaşık 110 m mesafede."
+        "Kafe · Musée National Boubou-Hama and Zoo ile kuş uçuşu yaklaşık 1,5 km mesafede."
       ],
       [
         "Cafétariat FLSH",
@@ -148,16 +124,10 @@
     "#F57C00",
     [
       [
-        "Statue Pr Abdou Moumouni",
-        13.501329,
-        2.098737,
-        "Anıt · Statue Éléphant FAST ile kuş uçuşu yaklaşık 400 m mesafede."
-      ],
-      [
         "Statue Éléphant FAST",
         13.50122,
         2.095079,
-        "Anıt · Statue Pr Abdou Moumouni ile kuş uçuşu yaklaşık 400 m mesafede."
+        "Anıt · Musée National Boubou-Hama and Zoo ile kuş uçuşu yaklaşık 1,7 km mesafede."
       ]
     ]
   ],
@@ -178,18 +148,6 @@
         "Park · Place Nelson Mandela ile kuş uçuşu yaklaşık 410 m mesafede."
       ],
       [
-        "Colonel ANOUTAB",
-        13.509101,
-        2.114831,
-        "Park · Centre Culturel Franco-Nigerien (CCFN) ile kuş uçuşu yaklaşık 920 m mesafede."
-      ],
-      [
-        "Ct. Montel Square",
-        13.507781,
-        2.115533,
-        "Park · Centre Culturel Franco-Nigerien (CCFN) ile kuş uçuşu yaklaşık 1,1 km mesafede."
-      ],
-      [
         "Place Nelson Mandela",
         13.515303,
         2.101194,
@@ -202,22 +160,10 @@
     "#D81B60",
     [
       [
-        "Hamadou Hamani Annexe Zongo",
-        13.515214,
-        2.109504,
-        "Mağaza · Centre Culturel Franco-Nigerien (CCFN) ile kuş uçuşu yaklaşık 280 m mesafede."
-      ],
-      [
         "Dubaï Market",
         13.517008,
         2.114863,
         "Pazar · Cathedral de Maorey ile kuş uçuşu yaklaşık 430 m mesafede."
-      ],
-      [
-        "Tagabati",
-        13.515365,
-        2.115582,
-        "Pazar · Cathedral de Maorey ile kuş uçuşu yaklaşık 570 m mesafede."
       ],
       [
         "Marché Dogonaï",
@@ -236,6 +182,12 @@
         13.524253,
         2.11762,
         "Pazar · Cathedral de Maorey ile kuş uçuşu yaklaşık 1000 m mesafede."
+      ],
+      [
+        "Grande Marché",
+        13.51644,
+        2.11733,
+        "Alışveriş · Cathedral de Maorey ile kuş uçuşu yaklaşık 700 m mesafede."
       ]
     ]
   ]

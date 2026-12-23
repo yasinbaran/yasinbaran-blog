@@ -10,8 +10,9 @@ from pathlib import Path
 from shutil import copy2
 import re
 
+from sayfalar import SITE, nested, tags
+
 ROOT = Path(__file__).resolve().parent
-SITE = 'https://yasinbaran.github.io/'
 MONTHS = 'Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
 IMAGE = re.compile(r'!\[([^\]]*)\]\(([^)\s]+)\)')
 
@@ -112,23 +113,17 @@ def page(template, title, summary, main, path, kind='website'):
     head, rest = template.split('<main', 1)
     foot = rest.split('</main>', 1)[1]
     head = re.sub(r'<title>.*?</title>', lambda m: '<title>' + escape(title) + ' — Yasin Baran</title>', head)
-    tags = [
-        '<link rel="canonical" href="%s">' % (SITE + path),
+    extra = [
         '<link rel="alternate" type="application/rss+xml" title="Yasin Baran — Yazılar" href="feed.xml">',
-        '<meta property="og:type" content="%s">' % kind,
-        '<meta property="og:title" content="%s">' % escape(title),
-        '<meta property="og:description" content="%s">' % escape(summary),
-        '<meta property="og:url" content="%s">' % (SITE + path),
-        '<meta property="og:locale" content="tr_TR">',
+        tags(title, summary, path, kind),
     ]
-    head = re.sub(r'<meta name="description"[^>]*>', lambda m: '<meta name="description" content="' + escape(summary) + '">\n  ' + '\n  '.join(tags), head)
+    head = re.sub(r'<meta name="description"[^>]*>', lambda m: '<meta name="description" content="' + escape(summary) + '">\n  ' + '\n  '.join(extra), head)
     head = head.replace(' active" aria-current="page"', '"')
     head = head.replace('class="nav-link" href="yazilar.html"', 'class="nav-link active" aria-current="page" href="yazilar.html"')
     if 'aria-current="page" href="yazilar.html"' not in head:
         raise ValueError('Menüde Yazılar bağlantısı bulunamadı')
     if '/' in path:
-        head = re.sub(r'(href|src)="(?!https?:|#|\.\./)', r'\1="../', head)
-        foot = re.sub(r'(href|src)="(?!https?:|#|\.\./)', r'\1="../', foot)
+        head, foot = nested(head), nested(foot)
     return head + main + foot
 
 

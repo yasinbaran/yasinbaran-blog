@@ -34,18 +34,6 @@
         "Müze · Ala-Too Square ile kuş uçuşu yaklaşık 470 m mesafede."
       ],
       [
-        "Smithy Fortress",
-        42.887081,
-        74.619012,
-        "Tarihî yapı · Theater Square ile kuş uçuşu yaklaşık 980 m mesafede."
-      ],
-      [
-        "Mikhail Frunze Museum",
-        42.880457,
-        74.605418,
-        "Müze · National Historical Museum ile kuş uçuşu yaklaşık 330 m mesafede."
-      ],
-      [
         "House-museum S.A. Chuikov",
         42.865699,
         74.610295,
@@ -104,6 +92,12 @@
         42.875458,
         74.587236,
         "Restoran · Panfilov Park ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      ],
+      [
+        "NY Pizza",
+        42.875028,
+        74.6,
+        "Restoran · Ala-Too Square ile kuş uçuşu yaklaşık 350 m mesafede."
       ]
     ]
   ],
@@ -128,12 +122,6 @@
         42.873845,
         74.602189,
         "Kafe · Ala-Too Square ile kuş uçuşu yaklaşık 310 m mesafede."
-      ],
-      [
-        "NY Pizza",
-        42.875028,
-        74.6,
-        "Kafe · Ala-Too Square ile kuş uçuşu yaklaşık 350 m mesafede."
       ],
       [
         "Caravan-saray",
@@ -208,18 +196,6 @@
         "Alışveriş · Theater Square ile kuş uçuşu yaklaşık 310 m mesafede."
       ],
       [
-        "Abdrakhmanov Sr. between Moskovskaya St. and Bokonbaev St.",
-        42.86789,
-        74.61123,
-        "Alışveriş · Ala-Too Square ile kuş uçuşu yaklaşık 1,1 km mesafede."
-      ],
-      [
-        "corner of Kievskaya St. and Manas Av.",
-        42.87532,
-        74.58818,
-        "Alışveriş · Panfilov Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
-      ],
-      [
         "Osh Bazaar",
         42.875,
         74.5697,
@@ -230,12 +206,6 @@
         42.876719,
         74.605005,
         "Kitapçı · Ala-Too Square ile kuş uçuşu yaklaşık 100 m mesafede."
-      ],
-      [
-        "BauFlex",
-        42.866977,
-        74.612499,
-        "Mağaza · Ala-Too Square ile kuş uçuşu yaklaşık 1,3 km mesafede."
       ]
     ]
   ]

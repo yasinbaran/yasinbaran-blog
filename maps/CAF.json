@@ -22,34 +22,16 @@
         "Gezi noktası · Boganda National Museum ile kuş uçuşu yaklaşık 930 m mesafede."
       ],
       [
-        "Barthélémy Boganda",
-        4.364282,
-        18.57287,
-        "Anıt · Jardin de Mairie ile kuş uçuşu yaklaşık 120 m mesafede."
-      ],
-      [
         "Place des Nations Unies",
         4.365699,
         18.561557,
-        "Anıt · Maison GOSNET ile kuş uçuşu yaklaşık 1,1 km mesafede."
+        "Anıt · Marché d'Artisanat ile kuş uçuşu yaklaşık 1,7 km mesafede."
       ],
       [
         "Salle omnisports",
         4.376023,
         18.563558,
-        "Tarih ve kültür · Maison GOSNET ile kuş uçuşu yaklaşık 1,0 km mesafede."
-      ],
-      [
-        "Église Fateb",
-        4.371337,
-        18.563515,
-        "İbadethane · Maison GOSNET ile kuş uçuşu yaklaşık 790 m mesafede."
-      ],
-      [
-        "Maison GOSNET",
-        4.369898,
-        18.570467,
-        "Sanat galerisi · Jardin de Mairie ile kuş uçuşu yaklaşık 640 m mesafede."
+        "Tarih ve kültür · Marché d'Artisanat ile kuş uçuşu yaklaşık 1,7 km mesafede."
       ],
       [
         "St Paul",
@@ -122,12 +104,6 @@
         4.365074,
         18.573579,
         "Park · Barthélémy Boganda ile kuş uçuşu yaklaşık 120 m mesafede."
-      ],
-      [
-        "parco",
-        4.383249,
-        18.56219,
-        "Park · Maison GOSNET ile kuş uçuşu yaklaşık 1,7 km mesafede."
       ]
     ]
   ],
@@ -142,12 +118,6 @@
         "Pazar · Cathédrale Notre-Dame-de-l'Immaculée-Conception of Bangui ile kuş uçuşu yaklaşık 260 m mesafede."
       ],
       [
-        "Sino Afrique",
-        4.372829,
-        18.564996,
-        "Mağaza · Maison GOSNET ile kuş uçuşu yaklaşık 690 m mesafede."
-      ],
-      [
         "Marché de Zongo",
         4.341126,
         18.596018,
@@ -160,16 +130,22 @@
         "Alışveriş · Boganda National Museum ile kuş uçuşu yaklaşık 890 m mesafede."
       ],
       [
-        "Bamag",
-        4.363763,
-        18.574748,
-        "Market · Jardin de Mairie ile kuş uçuşu yaklaşık 190 m mesafede."
-      ],
-      [
         "Supermarché Prima",
         4.363111,
         18.581073,
         "Market · Boganda National Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Barthélémy Boganda",
+        4.364282,
+        18.57287,
+        "Seyir noktası · Jardin de Mairie ile kuş uçuşu yaklaşık 120 m mesafede."
       ]
     ]
   ]

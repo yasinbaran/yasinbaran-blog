@@ -13,55 +13,31 @@
         "John Garang Mausoleum",
         4.849282,
         31.581489,
-        "Gezi noktası · Seventh Day Roundabout ile kuş uçuşu yaklaşık 670 m mesafede."
+        "Gezi noktası · All Saints' Cathedral ile kuş uçuşu yaklaşık 3,0 km mesafede."
       ],
       [
         "All Saints' Cathedral",
         4.845472,
         31.60832,
-        "İbadethane · Liz Jubek's house ile kuş uçuşu yaklaşık 1,2 km mesafede."
-      ],
-      [
-        "Mobil Roundabout",
-        4.846263,
-        31.607215,
-        "Anıt · Liz Jubek's house ile kuş uçuşu yaklaşık 1,1 km mesafede."
+        "İbadethane · Juba Market ile kuş uçuşu yaklaşık 1,1 km mesafede."
       ],
       [
         "Liberty Clock, Maderiya Roundabout",
         4.852987,
         31.60964,
-        "Anıt · Liz Jubek's house ile kuş uçuşu yaklaşık 400 m mesafede."
-      ],
-      [
-        "GIZ.IO 1",
-        4.852549,
-        31.613519,
-        "Tarih ve kültür · Liz Jubek's house ile kuş uçuşu yaklaşık 270 m mesafede."
-      ],
-      [
-        "Back gate of SSCC",
-        4.851549,
-        31.597479,
-        "Tarih ve kültür · Liz Jubek's house ile kuş uçuşu yaklaşık 1,7 km mesafede."
-      ],
-      [
-        "Liz Jubek's house",
-        4.854879,
-        31.612682,
-        "Tarih ve kültür · Juba River Port ile kuş uçuşu yaklaşık 920 m mesafede."
+        "Anıt · Juba Market ile kuş uçuşu yaklaşık 730 m mesafede."
       ],
       [
         "Saint Joseph",
         4.849347,
         31.609764,
-        "İbadethane · Liz Jubek's house ile kuş uçuşu yaklaşık 690 m mesafede."
+        "İbadethane · All Saints' Cathedral ile kuş uçuşu yaklaşık 460 m mesafede."
       ],
       [
         "St. Joseph's Catholic Church",
         4.851704,
         31.609812,
-        "İbadethane · Liz Jubek's house ile kuş uçuşu yaklaşık 470 m mesafede."
+        "İbadethane · Juba Market ile kuş uçuşu yaklaşık 690 m mesafede."
       ]
     ]
   ],
@@ -85,25 +61,25 @@
         "Sisters Restaurant",
         4.853051,
         31.611813,
-        "Restoran · Liz Jubek's house ile kuş uçuşu yaklaşık 220 m mesafede."
+        "Restoran · Juba Market ile kuş uçuşu yaklaşık 510 m mesafede."
       ],
       [
         "The Nest",
         4.853821,
         31.611271,
-        "Restoran · Liz Jubek's house ile kuş uçuşu yaklaşık 200 m mesafede."
+        "Restoran · Juba Market ile kuş uçuşu yaklaşık 600 m mesafede."
       ],
       [
         "Home & Away",
         4.854035,
         31.602865,
-        "Restoran · Liz Jubek's house ile kuş uçuşu yaklaşık 1,1 km mesafede."
+        "Restoran · All Saints' Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
       ],
       [
         "Le Bistro",
         4.85582,
         31.609694,
-        "Restoran · Liz Jubek's house ile kuş uçuşu yaklaşık 350 m mesafede."
+        "Restoran · Juba Market ile kuş uçuşu yaklaşık 870 m mesafede."
       ]
     ]
   ],
@@ -115,13 +91,13 @@
         "Samasim Cafe",
         4.857942,
         31.608283,
-        "Kafe · Liz Jubek's house ile kuş uçuşu yaklaşık 590 m mesafede."
+        "Kafe · Juba Market ile kuş uçuşu yaklaşık 1,1 km mesafede."
       ],
       [
         "The Coffee Shop",
         4.858728,
         31.597908,
-        "Kafe · Liz Jubek's house ile kuş uçuşu yaklaşık 1,7 km mesafede."
+        "Kafe · All Saints' Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
       ],
       [
         "Juice and Burgers",
@@ -133,13 +109,13 @@
         "Vamp Coffee Shop",
         4.857097,
         31.591793,
-        "Kafe · Seventh Day Roundabout ile kuş uçuşu yaklaşık 1,3 km mesafede."
+        "Kafe · John Garang Mausoleum ile kuş uçuşu yaklaşık 1,4 km mesafede."
       ],
       [
         "Local bakery",
         4.856948,
         31.596143,
-        "Fırın · Seventh Day Roundabout ile kuş uçuşu yaklaşık 1,8 km mesafede."
+        "Fırın · John Garang Mausoleum ile kuş uçuşu yaklaşık 1,8 km mesafede."
       ]
     ]
   ],
@@ -151,7 +127,7 @@
         "Juba River Port",
         4.8583,
         31.620235,
-        "Manzara · Liz Jubek's house ile kuş uçuşu yaklaşık 920 m mesafede."
+        "Manzara · Juba Market ile kuş uçuşu yaklaşık 920 m mesafede."
       ]
     ]
   ],
@@ -164,18 +140,6 @@
         4.848529,
         31.583671,
         "Park · John Garang Mausoleum ile kuş uçuşu yaklaşık 260 m mesafede."
-      ],
-      [
-        "Seventh Day Roundabout",
-        4.85513,
-        31.580045,
-        "Park · John Garang Mausoleum ile kuş uçuşu yaklaşık 670 m mesafede."
-      ],
-      [
-        "Scoop Connect House",
-        4.861363,
-        31.582727,
-        "Bahçe · Seventh Day Roundabout ile kuş uçuşu yaklaşık 750 m mesafede."
       ]
     ]
   ],
@@ -187,19 +151,19 @@
         "Juba Market",
         4.851148,
         31.615981,
-        "Pazar · Liz Jubek's house ile kuş uçuşu yaklaşık 550 m mesafede."
+        "Pazar · All Saints' Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
       ],
       [
         "Gabat Market",
         4.860085,
         31.614205,
-        "Pazar · Liz Jubek's house ile kuş uçuşu yaklaşık 600 m mesafede."
+        "Pazar · Juba Market ile kuş uçuşu yaklaşık 1,0 km mesafede."
       ],
       [
         "Souvenir Stalls",
         4.855526,
         31.61059,
-        "Hediyelik eşya · Liz Jubek's house ile kuş uçuşu yaklaşık 240 m mesafede."
+        "Hediyelik eşya · Juba Market ile kuş uçuşu yaklaşık 770 m mesafede."
       ],
       [
         "Malakia Market",
@@ -211,7 +175,7 @@
         "St Pauls Bookshop",
         4.850288,
         31.609774,
-        "Kitapçı · Liz Jubek's house ile kuş uçuşu yaklaşık 600 m mesafede."
+        "Kitapçı · All Saints' Cathedral ile kuş uçuşu yaklaşık 560 m mesafede."
       ],
       [
         "Rujal Mafi Market",

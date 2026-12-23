@@ -34,34 +34,10 @@
         "Gezi noktası · Harare Gardens ile kuş uçuşu yaklaşık 1,2 km mesafede."
       ],
       [
-        "The Kopje",
-        -17.840593,
-        31.038308,
-        "Gezi noktası · Cathedral of St Mary and All Saints ile kuş uçuşu yaklaşık 2,0 km mesafede."
-      ],
-      [
         "National Archives",
         -17.793978,
         31.063976,
         "Gezi noktası · Greenwood Park ile kuş uçuşu yaklaşık 2,7 km mesafede."
-      ],
-      [
-        "Mukuvisi Woodlands",
-        -17.837257,
-        31.088819,
-        "Gezi noktası · Greenwood Park ile kuş uçuşu yaklaşık 4,0 km mesafede."
-      ],
-      [
-        "Gas",
-        -17.827988,
-        31.046253,
-        "Tarih ve kültür · National Gallery of Zimbabwe ile kuş uçuşu yaklaşık 410 m mesafede."
-      ],
-      [
-        "Grace Faith Ministries",
-        -17.828641,
-        31.049632,
-        "İbadethane · Cathedral of St Mary and All Saints ile kuş uçuşu yaklaşık 180 m mesafede."
       ]
     ]
   ],
@@ -104,6 +80,12 @@
         -17.828611,
         31.046784,
         "Hızlı yemek · National Gallery of Zimbabwe ile kuş uçuşu yaklaşık 430 m mesafede."
+      ],
+      [
+        "Tipperary Steak House",
+        -17.821333,
+        31.043925,
+        "Restoran · Harare Gardens ile kuş uçuşu yaklaşık 400 m mesafede."
       ]
     ]
   ],
@@ -134,12 +116,6 @@
         -17.831072,
         31.050131,
         "Fırın · Cathedral of St Mary and All Saints ile kuş uçuşu yaklaşık 360 m mesafede."
-      ],
-      [
-        "Tipperary Steak House",
-        -17.821333,
-        31.043925,
-        "Kafe · Harare Gardens ile kuş uçuşu yaklaşık 400 m mesafede."
       ]
     ]
   ],
@@ -148,10 +124,10 @@
     "#F57C00",
     [
       [
-        "Castle Corner",
-        -17.814694,
-        31.050303,
-        "Seyir noktası · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 760 m mesafede."
+        "The Kopje",
+        -17.840593,
+        31.038308,
+        "Seyir noktası · Cathedral of St Mary and All Saints ile kuş uçuşu yaklaşık 2,0 km mesafede."
       ]
     ]
   ],
@@ -175,7 +151,7 @@
         "National Botanic Garden",
         -17.799722,
         31.054282,
-        "Park · Castle Corner ile kuş uçuşu yaklaşık 1,7 km mesafede."
+        "Park · Harare Gardens ile kuş uçuşu yaklaşık 2,8 km mesafede."
       ],
       [
         "Greenwood Park",
@@ -188,6 +164,12 @@
         -17.816619,
         31.035154,
         "Park · Harare Gardens ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      ],
+      [
+        "Mukuvisi Woodlands",
+        -17.837257,
+        31.088819,
+        "Park · Greenwood Park ile kuş uçuşu yaklaşık 4,0 km mesafede."
       ]
     ]
   ],

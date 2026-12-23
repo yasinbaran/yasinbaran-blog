@@ -18,4 +18,4 @@ Yazının metni.
 
 Desteklenenler: `##` ve `###` başlıklar, **kalın**, *italik*, bağlantı, listeler, `>` alıntı ve kod. Görselleri `gorsel/` klasörüne koy ve ayrı bir satıra `![Açıklama](gorsel/dosya.webp)` yaz.
 
-Yerelde görmek için kök klasörde `python3 yazilar.py` komutunu çalıştır.
+Yerelde görmek için kök klasörde `python3 sayfalar.py` komutunu çalıştır.

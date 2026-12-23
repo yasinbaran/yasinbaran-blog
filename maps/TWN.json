@@ -13,13 +13,13 @@
         "National History Museum Exhibition Hall",
         25.039868,
         121.510892,
-        "Müze · 攝影平台 ile kuş uçuşu yaklaşık 230 m mesafede."
+        "Müze · Ximending ile kuş uçuşu yaklaşık 460 m mesafede."
       ],
       [
         "Sun Yun-Suan Memorial Museum",
         25.033578,
         121.511525,
-        "Müze · 攝影平台 ile kuş uçuşu yaklaşık 680 m mesafede."
+        "Müze · Taipei Botanical Garden ile kuş uçuşu yaklaşık 250 m mesafede."
       ],
       [
         "National 228 Memorial Museum",
@@ -37,19 +37,19 @@
         "Taipei 228 Memorial Museum",
         25.040373,
         121.515548,
-        "Anıt · 攝影平台 ile kuş uçuşu yaklaşık 260 m mesafede."
+        "Anıt · 228 Peace Park ile kuş uçuşu yaklaşık 150 m mesafede."
       ],
       [
         "Taiwan Land Bank Exhibition Hall, National Taiwan Museum",
         25.043644,
         121.51439,
-        "Müze · 攝影平台 ile kuş uçuşu yaklaşık 470 m mesafede."
+        "Müze · National Taiwan Museum ile kuş uçuşu yaklaşık 120 m mesafede."
       ],
       [
         "National Taiwan Museum",
         25.042764,
         121.515001,
-        "Müze · 攝影平台 ile kuş uçuşu yaklaşık 400 m mesafede."
+        "Müze · 228 Peace Park ile kuş uçuşu yaklaşık 130 m mesafede."
       ],
       [
         "Taiwan Bank Museum",
@@ -61,7 +61,7 @@
         "Former Osaka Shosen Kaisha Taihoku Branch",
         25.046667,
         121.514459,
-        "Müze · 攝影平台 ile kuş uçuşu yaklaşık 800 m mesafede."
+        "Müze · National Taiwan Museum ile kuş uçuşu yaklaşık 440 m mesafede."
       ]
     ]
   ],
@@ -73,7 +73,7 @@
         "A Zhong Yue style traditional beef river meal",
         25.055784,
         121.515001,
-        "Restoran · 攝影平台 ile kuş uçuşu yaklaşık 1,8 km mesafede."
+        "Restoran · Former Osaka Shosen Kaisha Taihoku Branch ile kuş uçuşu yaklaşık 1,0 km mesafede."
       ],
       [
         "Central Market Seafood",
@@ -85,25 +85,19 @@
         "Baroness",
         25.043615,
         121.513301,
-        "Restoran · 攝影平台 ile kuş uçuşu yaklaşık 450 m mesafede."
+        "Restoran · National Taiwan Museum ile kuş uçuşu yaklaşık 200 m mesafede."
       ],
       [
         "Cheng Chuan Lu Ro Fun",
         25.043309,
         121.51374,
-        "Restoran · 攝影平台 ile kuş uçuşu yaklaşık 420 m mesafede."
-      ],
-      [
-        "Emperor Food",
-        25.042395,
-        121.512528,
-        "Restoran · 攝影平台 ile kuş uçuşu yaklaşık 320 m mesafede."
+        "Restoran · National Taiwan Museum ile kuş uçuşu yaklaşık 140 m mesafede."
       ],
       [
         "Mo-Mo Paridise",
         25.042176,
         121.512979,
-        "Restoran · 攝影平台 ile kuş uçuşu yaklaşık 290 m mesafede."
+        "Restoran · National Taiwan Museum ile kuş uçuşu yaklaşık 210 m mesafede."
       ]
     ]
   ],
@@ -115,7 +109,7 @@
         "Maid Cafe & Bar",
         25.042696,
         121.51307,
-        "Kafe · 攝影平台 ile kuş uçuşu yaklaşık 350 m mesafede."
+        "Kafe · National Taiwan Museum ile kuş uçuşu yaklaşık 190 m mesafede."
       ],
       [
         "植蘊Planté武昌",
@@ -148,28 +142,10 @@
     "#F57C00",
     [
       [
-        "攝影平台",
-        25.039542,
-        121.513145,
-        "Seyir noktası · National History Museum Exhibition Hall ile kuş uçuşu yaklaşık 230 m mesafede."
-      ],
-      [
-        "弄春池",
-        25.040835,
-        121.525033,
-        "Seyir noktası · Çan Kay Şek Anıt Salonu ile kuş uçuşu yaklaşık 760 m mesafede."
-      ],
-      [
         "Liberty Square Paifang",
         25.036655,
         121.517715,
         "Anıt · Çan Kay Şek Anıt Salonu ile kuş uçuşu yaklaşık 470 m mesafede."
-      ],
-      [
-        "荷風閣",
-        25.031634,
-        121.511144,
-        "Seyir noktası · Sun Yun-Suan Memorial Museum ile kuş uçuşu yaklaşık 220 m mesafede."
       ]
     ]
   ],
@@ -199,13 +175,19 @@
         "228 Peace Park",
         25.041622,
         121.515039,
-        "Park · 攝影平台 ile kuş uçuşu yaklaşık 300 m mesafede."
+        "Park · National Taiwan Museum ile kuş uçuşu yaklaşık 130 m mesafede."
       ],
       [
         "Chiang Wei-shui Memorial Park",
         25.059759,
         121.516814,
         "Park · 弄春池 ile kuş uçuşu yaklaşık 2,3 km mesafede."
+      ],
+      [
+        "弄春池",
+        25.040835,
+        121.525033,
+        "Park · Çan Kay Şek Anıt Salonu ile kuş uçuşu yaklaşık 760 m mesafede."
       ]
     ]
   ],
@@ -223,13 +205,7 @@
         "Shin Kong Mitsukoshi Taipei Station Store",
         25.046166,
         121.515216,
-        "Mağaza · 攝影平台 ile kuş uçuşu yaklaşık 760 m mesafede."
-      ],
-      [
-        "Life",
-        25.049034,
-        121.515033,
-        "Mağaza · 攝影平台 ile kuş uçuşu yaklaşık 1,1 km mesafede."
+        "Mağaza · Former Osaka Shosen Kaisha Taihoku Branch ile kuş uçuşu yaklaşık 90 m mesafede."
       ],
       [
         "Eslite Wuchang",

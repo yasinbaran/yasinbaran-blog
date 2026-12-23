@@ -7,13 +7,13 @@
         "Jamal Abdel Nasser Mosque",
         31.903939,
         35.207522,
-        "Gezi noktası · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 240 m mesafede."
+        "Gezi noktası · Yasser Arafat Museum ile kuş uçuşu yaklaşık 800 m mesafede."
       ],
       [
         "Holy Family Church",
         31.905,
         35.199722,
-        "Gezi noktası · حديقة للحفلات و الاعراس ile kuş uçuşu yaklaşık 190 m mesafede."
+        "Gezi noktası · Old City ile kuş uçuşu yaklaşık 240 m mesafede."
       ],
       [
         "The Friends Schools",
@@ -31,7 +31,7 @@
         "Church of Hope",
         31.898333,
         35.201944,
-        "Gezi noktası · Design Edge Architects ile kuş uçuşu yaklaşık 330 m mesafede."
+        "Gezi noktası · Old City ile kuş uçuşu yaklaşık 820 m mesafede."
       ],
       [
         "Church of Transfiguration",
@@ -49,7 +49,7 @@
         "Yasser Arafat Museum",
         31.911052,
         35.208954,
-        "Gezi noktası · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 710 m mesafede."
+        "Gezi noktası · Old City ile kuş uçuşu yaklaşık 1,3 km mesafede."
       ],
       [
         "Tell en-Nasbeh",
@@ -61,7 +61,7 @@
         "Al-Kasaba",
         31.903356,
         35.204514,
-        "Tiyatro · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 240 m mesafede."
+        "Tiyatro · Old City ile kuş uçuşu yaklaşık 700 m mesafede."
       ]
     ]
   ],
@@ -91,7 +91,7 @@
         "Al Ektesad Restaurant",
         31.905027,
         35.204262,
-        "Restoran · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 130 m mesafede."
+        "Restoran · Old City ile kuş uçuşu yaklaşık 660 m mesafede."
       ],
       [
         "Mr.Baker Restaurant",
@@ -121,7 +121,7 @@
         "Coffee Lab",
         31.905218,
         35.205045,
-        "Kafe · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 50 m mesafede."
+        "Kafe · Old City ile kuş uçuşu yaklaşık 740 m mesafede."
       ],
       [
         "Al Fu'ad Cafe",
@@ -144,36 +144,6 @@
     ]
   ],
   [
-    "Manzara",
-    "#F57C00",
-    [
-      [
-        "Design Edge Architects",
-        31.900227,
-        35.199294,
-        "Seyir noktası · Holy Family Church ile kuş uçuşu yaklaşık 530 m mesafede."
-      ],
-      [
-        "Salous Building",
-        31.906821,
-        35.196344,
-        "Seyir noktası · Holy Family Church ile kuş uçuşu yaklaşık 380 m mesafede."
-      ],
-      [
-        "AJYAL RADIO NETWORK",
-        31.905364,
-        35.205565,
-        "Seyir noktası · Jamal Abdel Nasser Mosque ile kuş uçuşu yaklaşık 240 m mesafede."
-      ],
-      [
-        "Trans media",
-        31.907399,
-        35.211267,
-        "Seyir noktası · Jamal Abdel Nasser Mosque ile kuş uçuşu yaklaşık 520 m mesafede."
-      ]
-    ]
-  ],
-  [
     "Parklar",
     "#2E7D32",
     [
@@ -181,31 +151,25 @@
         "Ramallah Minicipality Park",
         31.901657,
         35.19982,
-        "Park · Design Edge Architects ile kuş uçuşu yaklaşık 170 m mesafede."
+        "Park · Old City ile kuş uçuşu yaklaşık 400 m mesafede."
       ],
       [
         "Ein Mizrab Park",
         31.89938,
         35.194826,
-        "Park · Design Edge Architects ile kuş uçuşu yaklaşık 430 m mesafede."
+        "Park · Old City ile kuş uçuşu yaklaşık 620 m mesafede."
       ],
       [
         "Ramallah Municipality Garden",
         31.901944,
         35.195196,
-        "Bahçe · Design Edge Architects ile kuş uçuşu yaklaşık 430 m mesafede."
+        "Bahçe · Old City ile kuş uçuşu yaklaşık 350 m mesafede."
       ],
       [
         "Mahmoud Darwish Museum (Al-Birweh Park)",
         31.890717,
         35.191339,
-        "Park · Design Edge Architects ile kuş uçuşu yaklaşık 1,3 km mesafede."
-      ],
-      [
-        "حديقة للحفلات و الاعراس",
-        31.906566,
-        35.200523,
-        "Park · Holy Family Church ile kuş uçuşu yaklaşık 190 m mesafede."
+        "Park · Old City ile kuş uçuşu yaklaşık 1,6 km mesafede."
       ]
     ]
   ],
@@ -217,19 +181,19 @@
         "Hisbeh produce market",
         31.90459,
         35.20603,
-        "Alışveriş · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 100 m mesafede."
+        "Alışveriş · Yasser Arafat Museum ile kuş uçuşu yaklaşık 770 m mesafede."
       ],
       [
         "Noora Heritage House",
         31.896325,
         35.199992,
-        "Alışveriş · Design Edge Architects ile kuş uçuşu yaklaşık 440 m mesafede."
+        "Alışveriş · Old City ile kuş uçuşu yaklaşık 950 m mesafede."
       ],
       [
         "City Mall",
         31.906297,
         35.205249,
-        "Mağaza · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 110 m mesafede."
+        "Mağaza · Yasser Arafat Museum ile kuş uçuşu yaklaşık 630 m mesafede."
       ],
       [
         "Kitchen Club Store",
@@ -238,16 +202,10 @@
         "Mağaza · Jamal Abdel Nasser Mosque ile kuş uçuşu yaklaşık 410 m mesafede."
       ],
       [
-        "call it spring كول ات سبرينج",
-        31.908406,
-        35.213998,
-        "Pazar · Jamal Abdel Nasser Mosque ile kuş uçuşu yaklaşık 790 m mesafede."
-      ],
-      [
         "Ramallah Mall",
         31.908401,
         35.206643,
-        "Alışveriş merkezi · AJYAL RADIO NETWORK ile kuş uçuşu yaklaşık 350 m mesafede."
+        "Alışveriş merkezi · Yasser Arafat Museum ile kuş uçuşu yaklaşık 370 m mesafede."
       ]
     ]
   ]

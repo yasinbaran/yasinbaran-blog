@@ -13,7 +13,7 @@
         "Great Mosque of Sana'a",
         15.353089,
         44.214928,
-        "Gezi noktası · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 280 m mesafede."
+        "Gezi noktası · Suq al Milh ile kuş uçuşu yaklaşık 230 m mesafede."
       ],
       [
         "Bab al-Yaman",
@@ -55,13 +55,25 @@
         "Masjid Dawud",
         15.354606,
         44.213421,
-        "İbadethane · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 100 m mesafede."
+        "İbadethane · Great Mosque of Sana'a ile kuş uçuşu yaklaşık 230 m mesafede."
       ],
       [
         "Qubbat Talhah",
         15.353995,
         44.21238,
-        "İbadethane · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 220 m mesafede."
+        "İbadethane · Great Mosque of Sana'a ile kuş uçuşu yaklaşık 290 m mesafede."
+      ],
+      [
+        "سمسرة سمينة",
+        15.353825,
+        44.215298,
+        "Gezi noktası · Great Mosque of Sana'a ile kuş uçuşu yaklaşık 90 m mesafede."
+      ],
+      [
+        "سمسرة وردة",
+        15.353442,
+        44.209569,
+        "Gezi noktası · Sultan's Garden ile kuş uçuşu yaklaşık 220 m mesafede."
       ]
     ]
   ],
@@ -79,7 +91,7 @@
         "Nojoom Alttal Alakhdar restaurant",
         15.357715,
         44.221682,
-        "Restoran · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 870 m mesafede."
+        "Restoran · Suq al Milh ile kuş uçuşu yaklaşık 700 m mesafede."
       ],
       [
         "Albeak",
@@ -124,18 +136,6 @@
         "Kafe · Sultan's Garden ile kuş uçuşu yaklaşık 260 m mesafede."
       ],
       [
-        "سمسرة سمينة",
-        15.353825,
-        44.215298,
-        "Kafe · Great Mosque of Sana'a ile kuş uçuşu yaklaşık 90 m mesafede."
-      ],
-      [
-        "سمسرة وردة",
-        15.353442,
-        44.209569,
-        "Kafe · Sultan's Garden ile kuş uçuşu yaklaşık 220 m mesafede."
-      ],
-      [
         "Movanpic icecream",
         15.355578,
         44.217632,
@@ -166,12 +166,6 @@
         "Bahçe · Tahrir Square ile kuş uçuşu yaklaşık 200 m mesafede."
       ],
       [
-        "مدينة صنعاء القديمة",
-        15.355361,
-        44.213887,
-        "Parklar · Qubbat Talhah ile kuş uçuşu yaklaşık 220 m mesafede."
-      ],
-      [
         "بستان صنعاء القديمة",
         15.352154,
         44.214123,
@@ -187,19 +181,13 @@
         "Suq al Milh",
         15.354958,
         44.21584,
-        "Pazar · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 210 m mesafede."
+        "Pazar · Great Mosque of Sana'a ile kuş uçuşu yaklaşık 230 m mesafede."
       ],
       [
         "Suq az Zumar",
         15.356272,
         44.215239,
-        "Pazar · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 180 m mesafede."
-      ],
-      [
-        "ZAID QASEM&BROHERS STORES",
-        15.358429,
-        44.221242,
-        "Mağaza · مدينة صنعاء القديمة ile kuş uçuşu yaklaşık 860 m mesafede."
+        "Pazar · Suq al Milh ile kuş uçuşu yaklaşık 160 m mesafede."
       ],
       [
         "Fish Market",
@@ -212,12 +200,6 @@
         15.351476,
         44.204135,
         "Kitapçı · Tahrir Square ile kuş uçuşu yaklaşık 350 m mesafede."
-      ],
-      [
-        "بقالة الامتياز",
-        15.345082,
-        44.208775,
-        "Pazar · Sultan's Garden ile kuş uçuşu yaklaşık 900 m mesafede."
       ]
     ]
   ]

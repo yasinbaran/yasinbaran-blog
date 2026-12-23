@@ -62,6 +62,12 @@
         0.314391,
         32.5806,
         "Müze · Independence Monument ile kuş uçuşu yaklaşık 160 m mesafede."
+      ],
+      [
+        "Workers House",
+        0.313661,
+        32.582408,
+        "Gezi noktası · Independence Monument ile kuş uçuşu yaklaşık 210 m mesafede."
       ]
     ]
   ],
@@ -118,12 +124,6 @@
         "Kafe · Independence Monument ile kuş uçuşu yaklaşık 80 m mesafede."
       ],
       [
-        "Cinel Internet Cafe",
-        0.312851,
-        32.579768,
-        "Kafe · City Square ile kuş uçuşu yaklaşık 240 m mesafede."
-      ],
-      [
         "Cafe Mocca",
         0.313999,
         32.582563,
@@ -134,12 +134,6 @@
         0.31747,
         32.57633,
         "Kafe · City Square ile kuş uçuşu yaklaşık 400 m mesafede."
-      ],
-      [
-        "Web City Cafe",
-        0.314799,
-        32.583883,
-        "Kafe · Independence Monument ile kuş uçuşu yaklaşık 260 m mesafede."
       ]
     ]
   ],
@@ -152,12 +146,6 @@
         0.31539,
         32.58165,
         "Gezi noktası · City Square ile kuş uçuşu yaklaşık 320 m mesafede."
-      ],
-      [
-        "Workers House",
-        0.313661,
-        32.582408,
-        "Seyir noktası · Independence Monument ile kuş uçuşu yaklaşık 210 m mesafede."
       ],
       [
         "Golden Jubilee Monument",
@@ -236,12 +224,6 @@
         0.32416,
         32.57388,
         "Alışveriş · Nommo Gallery ile kuş uçuşu yaklaşık 820 m mesafede."
-      ],
-      [
-        "Naiga City Chambers",
-        0.313495,
-        32.575675,
-        "Pazar · City Square ile kuş uçuşu yaklaşık 380 m mesafede."
       ]
     ]
   ]

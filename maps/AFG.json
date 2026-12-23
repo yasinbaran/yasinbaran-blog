@@ -22,12 +22,6 @@
         "Gezi noktası · National Gallery of Afghanistan ile kuş uçuşu yaklaşık 210 m mesafede."
       ],
       [
-        "TV Mount",
-        34.5177,
-        69.1614,
-        "Gezi noktası · بوستان شهر ile kuş uçuşu yaklaşık 760 m mesafede."
-      ],
-      [
         "National Archives of Afghanistan",
         34.5247,
         69.1655,
@@ -50,12 +44,6 @@
         34.509611,
         69.155088,
         "Gezi noktası · بوستان شهر ile kuş uçuşu yaklaşık 710 m mesafede."
-      ],
-      [
-        "Bagh-e Babur",
-        34.502945,
-        69.159471,
-        "Gezi noktası · بوستان شهر ile kuş uçuşu yaklaşık 930 m mesafede."
       ],
       [
         "Bala Hissar",
@@ -212,12 +200,18 @@
         34.5325,
         69.165556,
         "Alışveriş · Zarnergar Park ile kuş uçuşu yaklaşık 1,5 km mesafede."
-      ],
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
       [
-        "ABC Super Market",
-        34.5423,
-        69.1638,
-        "Alışveriş · Zarnergar Park ile kuş uçuşu yaklaşık 2,6 km mesafede."
+        "TV Mount",
+        34.5177,
+        69.1614,
+        "Seyir noktası · بوستان شهر ile kuş uçuşu yaklaşık 760 m mesafede."
       ]
     ]
   ]
