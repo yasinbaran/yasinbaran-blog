@@ -1,6 +1,6 @@
 # Cloudflare sürümü
 
-[Canlı günlük](https://yasinbaran-journal.yasinbaran.workers.dev/gunluk.html) Cloudflare Workers, D1 ve Workers AI kullanır. Bu klasör kökteki yerel Node.js sunucusundan bağımsızdır. GitHub'a gönderim Cloudflare dağıtımını tetiklemez.
+[Canlı günlük](https://yasinbaran-journal.yasinbaran.workers.dev/gunluk.html) Cloudflare Workers, D1 ve Workers AI kullanır. Bu klasör kökteki yerel Node.js sunucusundan bağımsızdır. `main` dalına gönderim, `CLOUDFLARE_API_TOKEN` tanımlıysa günlüğü de yayınlar.
 
 ## Kurulum
 
@@ -18,4 +18,8 @@ Herkes kullanıcı adı ve parola ile kaydolabilir. İlk sürümdeki baranlariny
 
 `main` dalına yapılan gönderimler `.github/workflows/publish.yml` ile `python3 cloud/build.py --pages` çalıştırır. Statik çıktı yasinbaran.github.io deposunun gh-pages dalına gönderilir. Bu dalı elle düzenleme. BLOG_PAGES_DEPLOY_KEY yalnızca hedef depoya yazabilen dağıtım anahtarıdır. Eski formasyon sitesi backup/formasyon-6c4374d dalındadır.
 
-Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üzerinden yalnızca herkese açık profil sorguları Worker'a ulaşabilir. Günlük ve sunucu kodunda değişiklik yapıldığında Cloudflare yayınını ayrıca güncelle.
+Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üzerinden yalnızca herkese açık profil sorguları Worker'a ulaşabilir. 
+
+## Günlüğün otomatik yayını
+
+`main` dalına yapılan gönderimler `.github/workflows/journal.yml` ile Worker'ı da yayınlar. Üç GitHub sırrı gerekir: `CLOUDFLARE_API_TOKEN` (Edit Cloudflare Workers izinleri, yalnızca bu hesap), `CLOUDFLARE_ACCOUNT_ID` ve `CLOUDFLARE_D1_ID`. Token yoksa iş uyarı verip yayını atlar. `schema.sql` otomatik çalışmaz. Şema değişirse önce onu elle uygula.

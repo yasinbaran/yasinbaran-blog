@@ -1,0 +1,56 @@
+name: Publish journal
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: journal
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check access
+        id: access
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::CLOUDFLARE_API_TOKEN tanımlı değil. Günlük yayınlanmadı."
+          fi
+      - uses: actions/checkout@v4
+        if: steps.access.outputs.ready
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        if: steps.access.outputs.ready
+        with:
+          node-version: 22
+      - name: Build journal
+        if: steps.access.outputs.ready
+        working-directory: cloud
+        env:
+          D1_ID: ${{ secrets.CLOUDFLARE_D1_ID }}
+        run: |
+          set -euo pipefail
+          test -n "$D1_ID"
+          sed "s/YOUR_D1_DATABASE_ID/$D1_ID/" wrangler.example.jsonc > wrangler.jsonc
+          npm ci --no-audit --no-fund
+          python3 build.py
+          node --check worker.mjs
+          node --check public/account.js
+          test -s public/gunluk.html
+      - name: Deploy journal
+        if: steps.access.outputs.ready
+        working-directory: cloud
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: npx --no-install wrangler deploy
