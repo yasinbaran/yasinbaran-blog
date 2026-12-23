@@ -1,0 +1,248 @@
+[
+  [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+      [
+        "The Church of St. Lazarus",
+        34.912359,
+        33.633943,
+        "Gezi noktası · Faneromeni Park ile kuş uçuşu yaklaşık 540 m mesafede."
+      ],
+      [
+        "Archaeological Museum of the Larnaka District",
+        34.919178,
+        33.633442,
+        "Gezi noktası · Museum of Natural History ile kuş uçuşu yaklaşık 660 m mesafede."
+      ],
+      [
+        "Larnaca Salt Lake",
+        34.9,
+        33.616667,
+        "Gezi noktası · Faneromeni Park ile kuş uçuşu yaklaşık 1,6 km mesafede."
+      ],
+      [
+        "Kyriazis Medical Museum",
+        34.913138,
+        33.634413,
+        "Müze · The Church of St. Lazarus ile kuş uçuşu yaklaşık 100 m mesafede."
+      ],
+      [
+        "Pierides Museum",
+        34.916165,
+        33.636398,
+        "Müze · Larnaca Marina ile kuş uçuşu yaklaşık 420 m mesafede."
+      ],
+      [
+        "Byzantine Museum Saint Lazarus",
+        34.911427,
+        33.634574,
+        "Müze · The Church of St. Lazarus ile kuş uçuşu yaklaşık 120 m mesafede."
+      ],
+      [
+        "Salt and Pepper Museum",
+        34.910996,
+        33.633694,
+        "Müze · The Church of St. Lazarus ile kuş uçuşu yaklaşık 150 m mesafede."
+      ],
+      [
+        "Municipal Art Gallery Larnaka",
+        34.917018,
+        33.637519,
+        "Müze · Larnaca Marina ile kuş uçuşu yaklaşık 290 m mesafede."
+      ],
+      [
+        "Larnaka Medieval Museum",
+        34.91049,
+        33.637567,
+        "Müze · The Church of St. Lazarus ile kuş uçuşu yaklaşık 390 m mesafede."
+      ],
+      [
+        "Museum of Natural History",
+        34.916451,
+        33.626956,
+        "Müze · Artemis Fountain in Larnaca ile kuş uçuşu yaklaşık 130 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Yeme içme",
+    "#C62828",
+    [
+      [
+        "Yummy India",
+        34.914471,
+        33.635764,
+        "Restoran · The Church of St. Lazarus ile kuş uçuşu yaklaşık 290 m mesafede."
+      ],
+      [
+        "Hobo's Steak House",
+        34.914696,
+        33.637333,
+        "Restoran · The Church of St. Lazarus ile kuş uçuşu yaklaşık 400 m mesafede."
+      ],
+      [
+        "Edesma Cyprus Taverna - Souvlaki Place",
+        34.916682,
+        33.63481,
+        "Restoran · Archaeological Museum of the Larnaka District ile kuş uçuşu yaklaşık 300 m mesafede."
+      ],
+      [
+        "Bigbun",
+        34.911647,
+        33.636892,
+        "Restoran · The Church of St. Lazarus ile kuş uçuşu yaklaşık 280 m mesafede."
+      ],
+      [
+        "Souvlaki.gr",
+        34.911339,
+        33.636298,
+        "Restoran · The Church of St. Lazarus ile kuş uçuşu yaklaşık 240 m mesafede."
+      ],
+      [
+        "Falafel Abu Dany",
+        34.917688,
+        33.636222,
+        "Restoran · Archaeological Museum of the Larnaka District ile kuş uçuşu yaklaşık 300 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+      [
+        "Za'atar Lebanese Bakery",
+        34.911173,
+        33.63493,
+        "Kafe · The Church of St. Lazarus ile kuş uçuşu yaklaşık 160 m mesafede."
+      ],
+      [
+        "Paul's Coffee Roasters",
+        34.914405,
+        33.634949,
+        "Kafe · The Church of St. Lazarus ile kuş uçuşu yaklaşık 240 m mesafede."
+      ],
+      [
+        "Koffea",
+        34.91349,
+        33.635346,
+        "Kafe · The Church of St. Lazarus ile kuş uçuşu yaklaşık 180 m mesafede."
+      ],
+      [
+        "Mingle Café",
+        34.913275,
+        33.635818,
+        "Kafe · The Church of St. Lazarus ile kuş uçuşu yaklaşık 200 m mesafede."
+      ],
+      [
+        "DSTRKT",
+        34.914867,
+        33.634171,
+        "Kafe · The Church of St. Lazarus ile kuş uçuşu yaklaşık 280 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Larnaca Marina",
+        34.917696,
+        33.640566,
+        "Liman · Archaeological Museum of the Larnaka District ile kuş uçuşu yaklaşık 670 m mesafede."
+      ],
+      [
+        "Salt Lake Viewpoint",
+        34.906091,
+        33.620267,
+        "Seyir noktası · Faneromeni Park ile kuş uçuşu yaklaşık 890 m mesafede."
+      ],
+      [
+        "Ak Kiti",
+        34.899602,
+        33.639718,
+        "Liman · The Church of St. Lazarus ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Parklar",
+    "#2E7D32",
+    [
+      [
+        "Faneromeni Park",
+        34.9106,
+        33.628405,
+        "Park · Artemis Fountain in Larnaca ile kuş uçuşu yaklaşık 540 m mesafede."
+      ],
+      [
+        "Artemis Fountain in Larnaca",
+        34.915338,
+        33.627278,
+        "Park · Museum of Natural History ile kuş uçuşu yaklaşık 130 m mesafede."
+      ],
+      [
+        "Pattihio Forest Park",
+        34.906549,
+        33.623566,
+        "Park · Faneromeni Park ile kuş uçuşu yaklaşık 630 m mesafede."
+      ],
+      [
+        "Muncipal Park \"Salina\"",
+        34.915338,
+        33.624827,
+        "Park · Artemis Fountain in Larnaca ile kuş uçuşu yaklaşık 220 m mesafede."
+      ],
+      [
+        "Cat Cafe",
+        34.900931,
+        33.636119,
+        "Park · Faneromeni Park ile kuş uçuşu yaklaşık 1,3 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Alışveriş",
+    "#D81B60",
+    [
+      [
+        "Academic & General Bookshop",
+        34.91568,
+        33.6334,
+        "Alışveriş · The Church of St. Lazarus ile kuş uçuşu yaklaşık 370 m mesafede."
+      ],
+      [
+        "Muncipal Market",
+        34.912496,
+        33.635529,
+        "Pazar · The Church of St. Lazarus ile kuş uçuşu yaklaşık 150 m mesafede."
+      ],
+      [
+        "Christina’s souvenirs shop",
+        34.91119,
+        33.637669,
+        "Hediyelik eşya · The Church of St. Lazarus ile kuş uçuşu yaklaşık 360 m mesafede."
+      ],
+      [
+        "American Academy",
+        34.917542,
+        33.62708,
+        "Kitapçı · Museum of Natural History ile kuş uçuşu yaklaşık 120 m mesafede."
+      ],
+      [
+        "Ambizas Gifts",
+        34.913974,
+        33.636484,
+        "Hediyelik eşya · The Church of St. Lazarus ile kuş uçuşu yaklaşık 290 m mesafede."
+      ],
+      [
+        "Lefkarart",
+        34.912602,
+        33.636661,
+        "Hediyelik eşya · The Church of St. Lazarus ile kuş uçuşu yaklaşık 250 m mesafede."
+      ]
+    ]
+  ]
+]

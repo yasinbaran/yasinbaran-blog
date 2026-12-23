@@ -11,27 +11,187 @@
     link.rel = 'noopener noreferrer';
     return link;
   };
+  const standalone=new URLSearchParams(location.search).get('mod')==='harita';
+  const slug=label=>fold(label).replaceAll(' ','-');
+  function cityMap(body,{city,groups,mid,categoryMids},initial,country){
+    const fileTitle=label=>[country,city,label].join(" - ");
+    body.innerHTML='<div class="atlas"><strong>Yasin Baran Maps</strong><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div></div>';
+    const filters=body.querySelector('.map-picks');
+    const actions=document.createElement('div');
+    actions.className='atlas-actions';
+    const search=query=>'https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query});
+    const open=standalone?document.createElement('a'):external('#','');
+    const google=external('#','Google Maps’te aç');
+    const subset=document.createElement('a');
+    const copy=document.createElement('button');
+    copy.type='button';
+    copy.textContent='Bağlantıyı kopyala';
+    copy.onclick=async()=>{
+      const link=standalone?location.href:open.href;
+      try{
+        await navigator.clipboard.writeText(link);
+        copy.textContent='Kopyalandı';
+        setTimeout(()=>copy.textContent='Bağlantıyı kopyala',1800);
+      }catch{window.prompt('Harita bağlantısı',link)}
+    };
+    const download=document.createElement('a');
+    actions.append(open,copy,google,subset,download);
+    filters.after(actions);
+    const list=body.querySelector('.atlas-list');
+    const map=L.map(body.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+      maxZoom:19, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(map);
+    const layer=L.featureGroup().addTo(map);
+    const all=groups.flatMap(([category,color,places])=>places.map(([name,lat,lng,detail])=>({category,color,name,lat,lng,detail})));
+    body.querySelector('.atlas>strong').textContent='Yasin Baran Maps · '+city;
+    if(city!=='Londra'){
+      const note=document.createElement('div');
+      note.className='atlas-source';
+      note.append('Mekân verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://openfreemap.org/','OpenFreeMap'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+      body.firstElementChild.append(note);
+    }
+    const kml=exportMap(fileTitle('Tümü'),groups,all,city!=='Londra');
+    download.href='data:application/vnd.google-earth.kml+xml;charset=utf-8,'+encodeURIComponent(kml);
+    download.download=fileTitle('Tümü')+'.kml';
+    download.textContent='Tüm şehir · '+all.length+' nokta (KML)';
+    for(const [label,tint] of [['Tümü','#303630'],...groups]){
+      const button=document.createElement('button');
+      const places=label==='Tümü'?all:all.filter(p=>p.category===label);
+      button.dataset.category=slug(label);
+      button.style.setProperty('--pin',tint);
+      button.textContent=label+' · '+places.length;
+      button.onclick=()=>{
+        for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
+        const full=label==='Tümü';
+        const url=new URL(location.href);
+        url.searchParams.set('sehir',city);
+        if(full)url.searchParams.delete('kategori');
+        else url.searchParams.set('kategori',slug(label));
+        history.replaceState(null,'',url);
+        const title=city+' · '+(full?'Tüm noktalar':label);
+        if(standalone){
+          document.title=title+' – Yasin Baran Maps';
+          url.searchParams.delete('mod');
+          url.hash='haritalar';
+          open.textContent='← Rehbere dön';
+        }else{
+          url.searchParams.set('mod','harita');
+          url.hash='';
+          open.textContent=(full?city:label)+' haritasını aç ↗';
+        }
+        open.href=url.href;
+        const googleId=full?mid:categoryMids?.[slug(label)];
+        google.hidden=!googleId;
+        if(googleId)google.href='https://www.google.com/maps/d/viewer?mid='+encodeURIComponent(googleId);
+        else google.removeAttribute('href');
+        subset.hidden=full;
+        if(!full){
+          subset.download=fileTitle(label)+'.kml';
+          subset.textContent=label+' · '+places.length+' nokta (KML)';
+          subset.href='data:application/vnd.google-earth.kml+xml;charset=utf-8,'+encodeURIComponent(exportMap(fileTitle(label),groups.filter(g=>g[0]===label),places,city!=='Londra'));
+        }
+        layer.clearLayers();
+        list.replaceChildren();
+        list.scrollTop=0;
+        places.forEach(({name,category,color,lat,lng,detail},index)=>{
+          const number=index+1;
+          const icon=L.divIcon({className:'atlas-pin',html:'<span style="background:'+color+'">'+number+'</span>',iconSize:[26,26]});
+          const popup=document.createElement('div');
+          const title=document.createElement('strong');
+          title.textContent=name;
+          const coords=lat+','+lng;
+          const params=new URLSearchParams({api:'1',destination:coords});
+          const tag=document.createElement('span');
+          tag.className='atlas-tag';
+          tag.textContent=category;
+          tag.style.color=color;
+          popup.append(tag);
+          popup.append(title,document.createElement('br'),detail,document.createElement('br'),external(search(coords),'Google Maps’te aç'),document.createElement('br'),external('https://www.google.com/maps/dir/?'+params,'Yol tarifi al'));
+          const marker=L.marker([lat,lng],{icon,title:name+' · '+category,alt:name,riseOnHover:true}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
+          const row=document.createElement('button');
+          const badge=document.createElement('span');
+          badge.style.background=color;
+          badge.textContent=number;
+          const text=document.createElement('span');
+          text.className='atlas-label';
+          text.append(name);
+          const kind=document.createElement('span');
+          kind.textContent=category;
+          text.append(kind);
+          row.append(badge,text);
+          row.title=category;
+          row.onclick=()=>{map.setView([lat,lng],Math.max(17,map.getZoom()),{animate:false});marker.openPopup()};
+          marker.on('popupopen',()=>{row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
+          marker.on('popupclose',()=>row.removeAttribute('aria-current'));
+          list.append(row);
+        });
+        map.fitBounds(layer.getBounds(),{padding:[16,16],maxZoom:15,animate:false});
+      };
+      filters.append(button);
+    }
+    const selected=[...filters.children].find(b=>b.dataset.category===initial);
+    (selected||filters.firstElementChild).click();
+    return map;
+  }
   try {
     const data = await (await fetch('guides.json')).json();
     const codes = Object.keys(data).sort((a,b)=>data[a].name.localeCompare(data[b].name,'tr'));
     if (cards) {
       const filter = document.querySelector('#filter');
+      const regions=document.getElementById('regions');
+      const searchHelp=document.getElementById('list-help');
+      const originalHelp=searchHelp.textContent;
+      let region='Tümü';
+      for(const name of ['Tümü','Avrupa','Asya','Afrika','Kuzey Amerika','Güney Amerika','Okyanusya']){
+        const button=document.createElement('button');
+        button.textContent=name;
+        button.onclick=()=>{region=name;render()};
+        regions.append(button);
+      }
       const render = () => {
+        const planned=location.hash==='#planlar';
+        document.querySelectorAll('[data-list]').forEach(link=>{
+          const future=link.dataset.list==='planned';
+          link.querySelector('b').textContent=codes.filter(k=>!!data[k].planned===future).length;
+          if(future===planned) link.setAttribute('aria-current','true');
+          else link.removeAttribute('aria-current');
+        });
+        document.querySelector('#rehberler h2').textContent=planned?'Gezeceğim ülkeler':'Gezdiğim ülkeler';
+        regions.hidden=!planned;
+        searchHelp.textContent=planned?'Kıta seç veya bir şehir ara. Her rehberde günlük rota, mekân haritası ve yerel tatlar var.':originalHelp;
+        for(const button of regions.children)button.setAttribute('aria-pressed',String(button.textContent===region));
+
         cards.replaceChildren();
         for (const code of codes) {
           const g=data[code];
-          if (!fold([g.name,...(g.aliases||[]),g.city,...g.days.flat()].join(' ')).includes(fold(filter.value.trim()))) continue;
+          if (!!g.planned!==planned) continue;
+          if(planned && region!=='Tümü' && region!==g.region)continue;
+          if (!fold([g.name,...(g.aliases||[]),g.city,...g.days.flat(),...g.maps.map(m=>m.city),g.food,g.drink].join(' ')).includes(fold(filter.value.trim()))) continue;
           const card=document.createElement('a');
-          card.href=href(code);
+          const city=filter.value.trim() && g.maps.find(m=>fold(m.city).includes(fold(filter.value.trim())));
+          card.href=href(code)+(city?'&sehir='+encodeURIComponent(city.city)+'#haritalar':'');
           card.innerHTML='<img loading="lazy" alt=""><div><small></small><h3></h3><span></span></div>';
           card.querySelector('img').src='covers/'+code+'.webp';
-          card.querySelector('small').textContent=g.city+' · '+g.days.length+' gün';
+          card.querySelector('small').textContent=(g.maps.length===1 ? g.maps[0].city : g.maps.length+' şehir')+' · '+g.days.length+' gün · '+g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)+' nokta';
           card.querySelector('h3').textContent=g.name+' ↗';
           card.querySelector('span').textContent=g.title;
           cards.append(card);
         }
-        if(!cards.childElementCount) cards.textContent='Sonuç bulunamadı. Başka bir şehir veya ülke dene.';
+        const total=cards.childElementCount;
+        document.getElementById('plan-count').textContent=planned?total+' ülke rehberi':'';
+        if(!total) cards.textContent='Sonuç bulunamadı. Başka bir şehir veya ülke dene.';
       };
+      function switchList(){
+        region='Tümü';
+        const target=data[new URLSearchParams(location.search).get('hedef')];
+        filter.value=target?.planned && location.hash==='#planlar'?target.name:'';
+        render();
+        document.querySelector('#rehberler').scrollIntoView();
+      }
+      window.addEventListener('hashchange',switchList);
+      document.querySelectorAll('[data-list]').forEach(a=>a.onclick=()=>{if(a.hash===location.hash)switchList()});
+      if(location.hash==='#planlar') switchList();
       filter.oninput=render;
       render();
       return;
@@ -39,9 +199,16 @@
     const code=new URLSearchParams(location.search).get('ulke');
     if (!codes.includes(code)) {guide.textContent='Bu ülkenin rehberi bulunamadı.';return}
     const g=data[code];
+    if(g.atlasFile){
+      const response=await fetch('maps/'+code+'.json');
+      if(!response.ok)throw new Error('Harita verisi bulunamadı');
+      g.maps[0].groups=await response.json();
+    }
+    if(standalone)document.body.classList.add('map-only');
+    if(g.planned)document.querySelector('.itinerary > a').href='kesifler.html#planlar';
     document.title=g.name+' gezi rehberi — Yasin Baran';
     guide.innerHTML='<header><small></small><h1></h1><p></p></header><figure><img><figcaption></figcaption></figure><h2>Örnek rota</h2><div id="days"></div><nav class="tools"></nav>';
-    guide.querySelector('small').textContent=g.days.length+' GÜN · '+(g.days.length*2)+' DURAK';
+    guide.querySelector('small').textContent=(g.planned?'GEZECEĞİM':'GEZDİM')+' · '+g.days.length+' GÜN · '+(g.days.length*2)+' DURAK';
     guide.querySelector('h1').textContent=g.name;
     guide.querySelector('p').textContent=g.title;
     const photo=guide.querySelector('img');
@@ -67,29 +234,144 @@
       }
       guide.querySelector('figure').after(section);
     }
+    if(g.caution){
+      const warning=document.createElement('aside');
+      warning.append('Bu rehber geleceğe yönelik bir taslak. Ulaşım, giriş koşulları ve güvenlik durumu değişebilir. Plan yapmadan önce ',external('https://www.mfa.gov.tr/seyahat-duyurulari.tr.mfa','Dışişleri Bakanlığı seyahat duyurularını kontrol et'));
+      guide.querySelector('figure').before(warning);
+    }
     if(code==='UKR'){
       const warning=document.createElement('aside');
       warning.append('Savaş nedeniyle bu plan yalnızca geleceğe yönelik bir taslaktır. Seyahat kararı öncesinde ',external('https://www.gov.uk/foreign-travel-advice/ukraine','güncel güvenlik uyarılarını incele'));
       guide.querySelector('figure').before(warning);
+    }
+    const itinerary=guide.querySelector('#days').previousElementSibling;
+    itinerary.id='rota';
+    itinerary.textContent='Nereler gezilir?';
+    const tastes=document.createElement('section');
+    tastes.className='flavours';
+    tastes.id='tatlar';
+    tastes.innerHTML='<div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p></p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p></p></div>';
+    tastes.querySelector('p').textContent=g.food;
+    tastes.lastChild.querySelector('p').textContent=g.drink;
+    const where=g.search+(code==='VAT'?'':' '+g.city);
+    tastes.firstChild.append(external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(where),'Google Maps’te mekân ara'));
+    guide.querySelector('#days').after(tastes);
+    const jumps=document.createElement('div');
+    jumps.className='quicklinks';
+    jumps.innerHTML='<a href="#rota">Gezilecek yerler ↓</a><a href="#tatlar">Yeme içme ↓</a>';
+    guide.querySelector('header').append(jumps);
+    if(g.days.length){
+      const box=document.createElement('section');
+      box.id='haritalar';
+      box.innerHTML='<h2>Gezilecek yerler</h2><div class="map-picks"></div><div class="map-body"></div>';
+      const jump=document.createElement('a');
+      jump.href='#haritalar';jump.textContent='Harita ↓';jumps.prepend(jump);
+      const body=box.querySelector('.map-body');
+      const picks=box.querySelector('.map-picks');
+      itinerary.before(box);
+      picks.hidden=g.maps.length<2;
+      let localMap;
+      function select(map,initial){
+        for(const btn of picks.children)btn.setAttribute('aria-pressed',String(btn.textContent===map.city));
+        localMap?.remove();
+        localMap=cityMap(body,map,initial,g.name);
+      }
+      for(const map of g.maps){
+        const btn=document.createElement('button');
+        btn.textContent=map.city;
+        btn.onclick=()=>select(map);
+        picks.append(btn);
+      }
+      const requested=new URLSearchParams(location.search).get('sehir');
+      select(g.maps.find(m=>m.city===requested)||g.maps[0],new URLSearchParams(location.search).get('kategori'));
+    }
+    if(g.voyage){
+      const sources=document.createElement('div');
+      sources.className='reading';
+      sources.append('Şehir ve konum kaynakları',external(g.voyage,'Wikivoyage · '+g.city),external('https://www.openstreetmap.org/copyright','OpenStreetMap'));
+      tastes.after(sources);
+    }
+    if(g.sources.length){
+      const more=document.createElement('div');
+      more.className='reading';
+      more.innerHTML='<small>EK OKUMA · BİZ EVDE YOKUZ</small>';
+      for(const url of g.sources){
+
+        const slug=url.split('/').filter(Boolean).at(-1);
+        const label=({
+          'malta-ne-yenir':'Malta mutfağı',
+          'roma-ne-nerede-yenir':'Roma’da ne yenir?',
+          'paris-ne-yenir-restoranlar-cafeler':'Paris restoranları ve kafeleri',
+          'stockholm-restoranlar':'Stockholm restoranları',
+          'vatikan':'Vatikan rehberi',
+          'viyana-ne-yenir-nerede-yenir':'Viyana’da ne yenir?',
+          'londra-ne-yenir':'Londra’da ne yenir?',
+          'istanbul-sofya-ekspresi-tren':'İstanbul–Sofya Ekspresi',
+          'kuzey-isiklari-turu-laponya-finlandiya':'Laponya’da kuzey ışıkları',
+          'laponya-gezilecek-yerler-aktiviteler':'Laponya’da gezilecek yerler',
+          'tiflis-ne-nerede-yenir':'Tiflis’te ne yenir?'
+        })[slug] || slug.replaceAll('-',' ');
+        more.append(external(url,label));
+      }
+      tastes.after(more);
+    }
+    const stops=new Map();
+    if(g.atlasFile){
+      for(const [label,,places] of g.maps[0].groups){
+        for(const [name,lat,lng] of places)stops.set(name,{label,lat,lng});
+      }
     }
     g.days.forEach(([city,first,last,description],i)=>{
       const section=document.createElement('section');
       section.innerHTML='<small></small><h3></h3><p></p>';
       section.querySelector('small').textContent=(i+1)+'. GÜN · '+city;
       const place=p=>[p,city,g.name].filter((v,i,a)=>a.indexOf(v)===i).join(', ');
-      const point=p=>external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(place(p)),p);
+      const position=name=>stops.has(name)?[stops.get(name).lat,stops.get(name).lng].join(','):place(name);
+      const point=p=>external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(position(p)),p);
+      if(stops.has(first)&&stops.has(last)){
+        const a=stops.get(first),b=stops.get(last);
+        const km=111*Math.hypot(a.lat-b.lat,(a.lng-b.lng)*Math.cos(a.lat*Math.PI/180));
+        const info=document.createElement('div');
+        info.className='day-summary';
+        info.append([...new Set([a.label,b.label])].join(' · '),' · Kuş uçuşu '+km.toLocaleString('tr',{minimumFractionDigits:1,maximumFractionDigits:1})+' km');
+        section.querySelector('h3').after(info);
+      }
       section.querySelector('h3').append(point(first),' → ',point(last));
       section.querySelector('p').textContent=description;
-      const params=new URLSearchParams({api:'1',origin:place(first),destination:place(last),travelmode:'walking'});
-      section.append(external('https://www.google.com/maps/dir/?'+params,'Google Maps’te yürüyüş rotası'));
+      const params=new URLSearchParams({api:'1',origin:position(first),destination:position(last)});
+      if(!g.atlasFile)params.set('travelmode','walking');
+      if(!g.caution)section.append(external('https://www.google.com/maps/dir/?'+params,g.atlasFile?'Google Maps’te güzergâhı incele':'Google Maps’te yürüyüş rotası'));
       guide.querySelector('#days').append(section);
     });
     const nav=guide.querySelector('nav');
-    nav.append('Rotalar günlük yürüyüşler içindir. Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');
+    nav.append(g.atlasFile?'Bu örnek rotalar açık harita kayıtlarından derlendi. Mesafeler kuş uçuşudur. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Rotalar günlük yürüyüşler içindir. Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');
     const next=document.createElement('a');
-    const nextCode=codes[(codes.indexOf(code)+1)%codes.length];
+    const group=codes.filter(k=>!!data[k].planned===!!g.planned);
+    const nextCode=group[(group.indexOf(code)+1)%group.length];
     next.href=href(nextCode);
     next.textContent='Sonraki rehber · '+data[nextCode].name+' →';
     nav.append(next);
+    if(location.hash==='#haritalar'){
+      const cover=guide.querySelector('figure img');
+      const reveal=()=>{if(location.hash==='#haritalar') document.getElementById('haritalar')?.scrollIntoView({behavior:'instant'})};
+      if(cover && !cover.complete)cover.decode().then(reveal,reveal);
+      else reveal();
+    }
   } catch { (cards||guide).textContent='Rehber yüklenemedi. Sayfayı yenileyip tekrar dene.' }
 })();
+
+function exportMap(city,groups,all,usesOsm){
+  const escape=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  const id=color=>'icon-1899-'+color.slice(1);
+  const styles=groups.map(([,color])=>{
+    // KML uses alpha, blue, green, red.
+    const abgr='ff'+color.slice(5)+color.slice(3,5)+color.slice(1,3);
+    const states=['normal','highlight'];
+    const icons=states.map((state,i)=>`<Style id="${id(color)}-${state}"><IconStyle><color>${abgr}</color><scale>1</scale><Icon><href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href></Icon><hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/></IconStyle><LabelStyle><scale>${i}</scale></LabelStyle></Style>`).join('');
+    const pairs=states.map(state=>`<Pair><key>${state}</key><styleUrl>#${id(color)}-${state}</styleUrl></Pair>`).join('');
+    return icons+'<StyleMap id="'+id(color)+'">'+pairs+'</StyleMap>';
+  }).join('');
+  const pins=all.map(p=>`<Placemark><name>${escape(p.name)}</name><description>${escape(p.detail)}</description><styleUrl>#${id(p.color)}</styleUrl><ExtendedData><Data name="Kategori"><value>${escape(p.category)}</value></Data></ExtendedData><Point><coordinates>${p.lng},${p.lat},0</coordinates></Point></Placemark>`).join('');
+  const credit=usesOsm ? '<description>Yasin Baran Maps · © OpenStreetMap contributors · https://www.openstreetmap.org/copyright · ODbL 1.0</description>' : '';
+  return '<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>'+escape(city)+'</name>'+credit+styles+pins+'</Document></kml>';
+}

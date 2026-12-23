@@ -1,0 +1,248 @@
+[
+  [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+      [
+        "National Museum",
+        5.556765,
+        -0.207751,
+        "Gezi noktası · Wesley Towers ile kuş uçuşu yaklaşık 630 m mesafede."
+      ],
+      [
+        "Holy Trinity Cathedral",
+        5.54149,
+        -0.20604,
+        "Gezi noktası · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 510 m mesafede."
+      ],
+      [
+        "Holy Spirit Cathedral",
+        5.56249,
+        -0.206806,
+        "Gezi noktası · National Museum ile kuş uçuşu yaklaşık 640 m mesafede."
+      ],
+      [
+        "Wesley Methodist Cathedral",
+        5.5412,
+        -0.215,
+        "Gezi noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 990 m mesafede."
+      ],
+      [
+        "Accra Central Library",
+        5.544743,
+        -0.205457,
+        "Gezi noktası · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 290 m mesafede."
+      ],
+      [
+        "The National Archives of Ghana",
+        5.561237,
+        -0.207929,
+        "Gezi noktası · National Museum ile kuş uçuşu yaklaşık 500 m mesafede."
+      ],
+      [
+        "Ussher Fort",
+        5.53868,
+        -0.2084,
+        "Gezi noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 410 m mesafede."
+      ],
+      [
+        "Brazil House",
+        5.53628,
+        -0.2098,
+        "Gezi noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 710 m mesafede."
+      ],
+      [
+        "Fort James",
+        5.53368,
+        -0.21114,
+        "Gezi noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+      ],
+      [
+        "Osu Castle",
+        5.54693,
+        -0.183332,
+        "Gezi noktası · Liberation Day Monument ile kuş uçuşu yaklaşık 890 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Yeme içme",
+    "#C62828",
+    [
+      [
+        "50 50 Special Dish",
+        5.558791,
+        -0.187398,
+        "Restoran · Liberation Day Monument ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      ],
+      [
+        "Fantastic",
+        5.563526,
+        -0.185713,
+        "Restoran · Liberation Day Monument ile kuş uçuşu yaklaşık 1,7 km mesafede."
+      ],
+      [
+        "Canteen",
+        5.550525,
+        -0.200989,
+        "Restoran · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 660 m mesafede."
+      ],
+      [
+        "Hollywood Canteen",
+        5.549446,
+        -0.200812,
+        "Restoran · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 560 m mesafede."
+      ],
+      [
+        "PWD Canteen",
+        5.549361,
+        -0.204046,
+        "Restoran · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 520 m mesafede."
+      ],
+      [
+        "Fufu and Banku",
+        5.552442,
+        -0.205489,
+        "Restoran · National Museum ile kuş uçuşu yaklaşık 540 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+      [
+        "Park View Cafe",
+        5.554043,
+        -0.199546,
+        "Kafe · Wesley Towers ile kuş uçuşu yaklaşık 460 m mesafede."
+      ],
+      [
+        "Vidae Café",
+        5.554839,
+        -0.20108,
+        "Kafe · Wesley Towers ile kuş uçuşu yaklaşık 300 m mesafede."
+      ],
+      [
+        "ev cafeteria",
+        5.549761,
+        -0.194573,
+        "Kafe · Independence Square ile kuş uçuşu yaklaşık 320 m mesafede."
+      ],
+      [
+        "Palm Moments",
+        5.567856,
+        -0.203306,
+        "Kafe · Wesley Towers ile kuş uçuşu yaklaşık 1,2 km mesafede."
+      ],
+      [
+        "Congo Spot",
+        5.567349,
+        -0.209218,
+        "Kafe · National Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Independence Square",
+        5.5476,
+        -0.1926,
+        "Gezi noktası · Liberation Day Monument ile kuş uçuşu yaklaşık 280 m mesafede."
+      ],
+      [
+        "Liberation Day Monument",
+        5.54954,
+        -0.190995,
+        "Gezi noktası · Independence Square ile kuş uçuşu yaklaşık 280 m mesafede."
+      ],
+      [
+        "Wesley Towers",
+        5.557354,
+        -0.202078,
+        "İbadethane · National Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Parklar",
+    "#2E7D32",
+    [
+      [
+        "Kwame Nkrumah Memorial Park",
+        5.544858,
+        -0.202872,
+        "Park · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 510 m mesafede."
+      ],
+      [
+        "Kinbu Gardens",
+        5.549975,
+        -0.203639,
+        "Bahçe · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 570 m mesafede."
+      ],
+      [
+        "Efua Sutherland Children's Park",
+        5.555512,
+        -0.199202,
+        "Park · Wesley Towers ile kuş uçuşu yaklaşık 380 m mesafede."
+      ],
+      [
+        "Nationalism Park",
+        5.549825,
+        -0.191966,
+        "Park · Liberation Day Monument ile kuş uçuşu yaklaşık 110 m mesafede."
+      ],
+      [
+        "African Union Park",
+        5.558768,
+        -0.197105,
+        "Park · Wesley Towers ile kuş uçuşu yaklaşık 570 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Alışveriş",
+    "#D81B60",
+    [
+      [
+        "National Cultural Centre",
+        5.54572,
+        -0.20195,
+        "Alışveriş · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 140 m mesafede."
+      ],
+      [
+        "Makola Market",
+        5.54798,
+        -0.20694,
+        "Alışveriş · Kwame Nkrumah Memorial Park ile kuş uçuşu yaklaşık 570 m mesafede."
+      ],
+      [
+        "Agbogbloshie market",
+        5.55,
+        -0.2155,
+        "Alışveriş · National Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      ],
+      [
+        "Kantamanto market, Accra, Ghana",
+        5.549558,
+        -0.21345,
+        "Pazar · National Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+      ],
+      [
+        "Salaga Market",
+        5.540177,
+        -0.209609,
+        "Pazar · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 420 m mesafede."
+      ],
+      [
+        "Nima Market",
+        5.5811,
+        -0.1984,
+        "Alışveriş · Wesley Towers ile kuş uçuşu yaklaşık 2,7 km mesafede."
+      ]
+    ]
+  ]
+]

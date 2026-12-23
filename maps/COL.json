@@ -1,0 +1,254 @@
+[
+  [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+      [
+        "Museo Casa de Moneda",
+        4.596921,
+        -74.07337,
+        "Müze · Museo de Bogotá ile kuş uçuşu yaklaşık 100 m mesafede."
+      ],
+      [
+        "Museo de Bogotá",
+        4.596215,
+        -74.072855,
+        "Müze · Museo Casa de Moneda ile kuş uçuşu yaklaşık 100 m mesafede."
+      ],
+      [
+        "Museo Militar",
+        4.596333,
+        -74.073982,
+        "Müze · Museo Casa de Moneda ile kuş uçuşu yaklaşık 90 m mesafede."
+      ],
+      [
+        "Museo de la Independencia Casa del Florero",
+        4.598327,
+        -74.075022,
+        "Müze · Museo Casa de Moneda ile kuş uçuşu yaklaşık 240 m mesafede."
+      ],
+      [
+        "Casa Manuelita Saenz",
+        4.597044,
+        -74.075076,
+        "Müze · Museo Casa de Moneda ile kuş uçuşu yaklaşık 190 m mesafede."
+      ],
+      [
+        "Silva Poetry House",
+        4.598637,
+        -74.070634,
+        "Müze · Parque de los Periodistas ile kuş uçuşu yaklaşık 320 m mesafede."
+      ],
+      [
+        "La Bendita Chicheria",
+        4.597381,
+        -74.069331,
+        "Müze · Silva Poetry House ile kuş uçuşu yaklaşık 200 m mesafede."
+      ],
+      [
+        "Gold Museum",
+        4.60184,
+        -74.071852,
+        "Müze · Santander Park ile kuş uçuşu yaklaşık 80 m mesafede."
+      ],
+      [
+        "Museo Arqueológico",
+        4.594958,
+        -74.076117,
+        "Müze · Museo Casa de Moneda ile kuş uçuşu yaklaşık 370 m mesafede."
+      ],
+      [
+        "Museo de Desarrollo Urbano",
+        4.597809,
+        -74.077597,
+        "Müze · Museo Casa de Moneda ile kuş uçuşu yaklaşık 480 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Yeme içme",
+    "#C62828",
+    [
+      [
+        "Madre",
+        4.59845,
+        -74.07381,
+        "Restoran · Museo Casa de Moneda ile kuş uçuşu yaklaşık 180 m mesafede."
+      ],
+      [
+        "La Monapizza",
+        4.597712,
+        -74.072088,
+        "Restoran · Museo Casa de Moneda ile kuş uçuşu yaklaşık 170 m mesafede."
+      ],
+      [
+        "El candelario",
+        4.598792,
+        -74.072378,
+        "Restoran · Silva Poetry House ile kuş uçuşu yaklaşık 190 m mesafede."
+      ],
+      [
+        "La Paella de la Candelaria",
+        4.597268,
+        -74.07388,
+        "Restoran · Museo Casa de Moneda ile kuş uçuşu yaklaşık 70 m mesafede."
+      ],
+      [
+        "Restaurante Secretos del Mar",
+        4.597932,
+        -74.071825,
+        "Restoran · Silva Poetry House ile kuş uçuşu yaklaşık 150 m mesafede."
+      ],
+      [
+        "Empanadas auténticas",
+        4.597333,
+        -74.072018,
+        "Restoran · Museo de Bogotá ile kuş uçuşu yaklaşık 150 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+      [
+        "Tintoreria",
+        4.598188,
+        -74.072877,
+        "Kafe · Museo Casa de Moneda ile kuş uçuşu yaklaşık 150 m mesafede."
+      ],
+      [
+        "Fish-Empanadas",
+        4.597846,
+        -74.072592,
+        "Kafe · Museo Casa de Moneda ile kuş uçuşu yaklaşık 130 m mesafede."
+      ],
+      [
+        "An Taño",
+        4.598333,
+        -74.071557,
+        "Kafe · Silva Poetry House ile kuş uçuşu yaklaşık 110 m mesafede."
+      ],
+      [
+        "Espinal la tía",
+        4.598006,
+        -74.071434,
+        "Kafe · Silva Poetry House ile kuş uçuşu yaklaşık 110 m mesafede."
+      ],
+      [
+        "Café Expréss La Catedral",
+        4.599359,
+        -74.073794,
+        "Kafe · Museo Casa de Moneda ile kuş uçuşu yaklaşık 270 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Mirador",
+        4.598921,
+        -74.065458,
+        "Seyir noktası · Parque de los Periodistas ile kuş uçuşu yaklaşık 520 m mesafede."
+      ],
+      [
+        "Mirador La Piedra",
+        4.596461,
+        -74.054675,
+        "Seyir noktası · Mirador ile kuş uçuşu yaklaşık 1,2 km mesafede."
+      ],
+      [
+        "Mirador Torre Colpatria",
+        4.611,
+        -74.070248,
+        "Seyir noktası · Santander Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
+      ],
+      [
+        "Mirador 1710 Metros",
+        4.609968,
+        -74.055195,
+        "Seyir noktası · Mirador ile kuş uçuşu yaklaşık 1,7 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Parklar",
+    "#2E7D32",
+    [
+      [
+        "Santander Park",
+        4.602006,
+        -74.072565,
+        "Park · Parque de los Periodistas ile kuş uçuşu yaklaşık 340 m mesafede."
+      ],
+      [
+        "Parque La Candelaria",
+        4.597456,
+        -74.068499,
+        "Park · Silva Poetry House ile kuş uçuşu yaklaşık 270 m mesafede."
+      ],
+      [
+        "Parque de los Periodistas",
+        4.601273,
+        -74.069561,
+        "Park · Silva Poetry House ile kuş uçuşu yaklaşık 320 m mesafede."
+      ],
+      [
+        "Pq. Orquideas",
+        4.595573,
+        -74.067979,
+        "Park · Silva Poetry House ile kuş uçuşu yaklaşık 450 m mesafede."
+      ],
+      [
+        "hoyito del diablo",
+        4.602915,
+        -74.067024,
+        "Park · Parque de los Periodistas ile kuş uçuşu yaklaşık 330 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Alışveriş",
+    "#D81B60",
+    [
+      [
+        "Plaza de mercado de la Concordia",
+        4.598258,
+        -74.068606,
+        "Pazar · Silva Poetry House ile kuş uçuşu yaklaşık 230 m mesafede."
+      ],
+      [
+        "Mercado de pulgas",
+        4.601904,
+        -74.068311,
+        "Pazar · Parque de los Periodistas ile kuş uçuşu yaklaşık 160 m mesafede."
+      ],
+      [
+        "Oxxo plaza de bolivar",
+        4.598702,
+        -74.076229,
+        "Mağaza · Museo Casa de Moneda ile kuş uçuşu yaklaşık 370 m mesafede."
+      ],
+      [
+        "Fotocopiadora Eduardo y Cia Ltda",
+        4.601455,
+        -74.066691,
+        "Pazar · Mirador ile kuş uçuşu yaklaşık 310 m mesafede."
+      ],
+      [
+        "Galería Calle 19",
+        4.606861,
+        -74.073536,
+        "Pazar · Santander Park ile kuş uçuşu yaklaşık 550 m mesafede."
+      ],
+      [
+        "Las Nieves Market",
+        4.606995,
+        -74.072217,
+        "Pazar · Santander Park ile kuş uçuşu yaklaşık 560 m mesafede."
+      ]
+    ]
+  ]
+]

@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#f6f5ef">
   <meta name="description" content="Yasin Baran’ın seyahat haritası ve karavan yolculukları.">
   <title>Keşifler — Yasin Baran</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=trips17">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -33,21 +33,28 @@
 <p class="eyebrow">YOLCULUK DEFTERİ</p><h1>Keşiflerim</h1>
 <p>Hayalim dünyanın her köşesini görmek. Karavanımla yola çıkarken en sevdiğim şey, merak ettiğim bir yerde durabilmek.</p>
 <a class="text-link" href="https://www.instagram.com/baranlarinyasin/">Instagram’da yolculuklarıma göz at ↗</a>
-<div class="jump"><a class="pill" href="#rehberler">25 ülkeyi keşfet ↓</a></div>
+<div class="journey-switch">
+<a href="#rehberler" data-list="visited">Gezdiğim ülkeler <b>25</b></a>
+<a href="#planlar" data-list="planned">Gezeceğim ülkeler <b>173</b></a>
+</div>
 <section class="atlas">
 <div class="tools"><strong id="total" aria-live="polite">Harita yükleniyor…</strong><button id="edit" class="pill" aria-pressed="false">Haritayı düzenle</button></div>
 <div id="picker" hidden><label>Ülke veya bölge ara <input type="search" id="search" placeholder="Örn. Türkiye"></label><div id="choices"></div></div>
 <svg id="world" viewBox="0 0 1080 450" aria-label="Seyahat haritası"></svg>
-<div class="tools"><span id="place">Rehber için yeşil bir ülkeye dokun</span><small><a href="https://www.naturalearthdata.com/">Natural Earth</a></small></div>
+<div class="tools"><span id="place">Yeşil · Gezdim　 Turuncu · Gezeceğim</span><small><a href="https://www.naturalearthdata.com/">Natural Earth</a></small></div>
 <div id="visited"></div>
 <p class="week-note">Düzenleme modunda haritaya veya listedeki ülkeye dokunarak ekle ya da kaldır. Seçimler yalnızca bu tarayıcıda saklanır.</p>
 </section>
 <section id="rehberler">
-<div class="tools"><div><small>AVRUPA · 25 ÜLKE</small><h2>Ülke rehberleri</h2></div>
+<div class="tools"><div><small>SEYAHAT REHBERLERİ</small><h2>Gezdiğim ülkeler</h2></div>
 <input type="search" id="filter" aria-label="Ülke veya şehir ara" placeholder="Ülke veya şehir ara"></div>
-<p>Bir şehir seç, günlük duraklara göz at ve rotayı haritada aç. Bunlar seyahat planlaman için örnek öneriler.</p>
-<div id="cards"></div></section>
-<script src="travel.js?v=4" defer></script><script src="map.js" defer></script></main>
+<p id="list-help">Şehir haritalarını, günlük yürüyüşleri ve yöresel tatları keşfet.</p>
+<div class="journey-switch"><a href="#rehberler" data-list="visited">Gezdiğim ülkeler <b>25</b></a><a href="#planlar" data-list="planned">Gezeceğim ülkeler <b>173</b></a></div>
+<div id="regions" class="map-picks" aria-label="Kıta filtresi" hidden></div>
+<div id="plan-count" role="status"></div>
+<div id="cards"></div>
+</section>
+<script src="travel.js?v=trips17" defer></script><script src="map.js?v=trips17" defer></script></main>
   <footer class="site-footer">
     <div class="footer-inner"><span>© <span data-current-year></span> Yasin Baran</span><span>Yavaşla · fark et · devam et</span></div>
   </footer>

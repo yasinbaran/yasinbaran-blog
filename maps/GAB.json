@@ -1,0 +1,230 @@
+[
+  [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+      [
+        "National Museum of Arts and Traditions",
+        0.38412,
+        9.44664,
+        "Gezi noktası · Temple Hebron ile kuş uçuşu yaklaşık 750 m mesafede."
+      ],
+      [
+        "Memorial Leon Mba",
+        0.40014,
+        9.45025,
+        "Gezi noktası · Les Jardins de la Peyrie ile kuş uçuşu yaklaşık 630 m mesafede."
+      ],
+      [
+        "Cour Constitutionnelle du Gabon",
+        0.39694,
+        9.43987,
+        "Gezi noktası · Port Mole ile kuş uçuşu yaklaşık 820 m mesafede."
+      ],
+      [
+        "Cathédrale Sainte Marie",
+        0.40279,
+        9.43622,
+        "Gezi noktası · Port Mole ile kuş uçuşu yaklaşık 360 m mesafede."
+      ],
+      [
+        "Notre Dame de Lourdes",
+        0.40705,
+        9.45965,
+        "Gezi noktası · Les Jardins de la Peyrie ile kuş uçuşu yaklaşık 760 m mesafede."
+      ],
+      [
+        "Church of St. Michael Nkembo",
+        0.40908,
+        9.45751,
+        "Gezi noktası · Les Jardins de la Peyrie ile kuş uçuşu yaklaşık 870 m mesafede."
+      ],
+      [
+        "Mémorial du Président Léon Mba",
+        0.391058,
+        9.445689,
+        "Müze · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 780 m mesafede."
+      ],
+      [
+        "Musée National des Arts et Traditions du Gabon",
+        0.38587,
+        9.444487,
+        "Müze · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 310 m mesafede."
+      ],
+      [
+        "Temple Hebron",
+        0.387453,
+        9.452555,
+        "İbadethane · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 750 m mesafede."
+      ],
+      [
+        "Saint Peter's Cathedral",
+        0.394888,
+        9.443334,
+        "İbadethane · Cour Constitutionnelle du Gabon ile kuş uçuşu yaklaşık 450 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Yeme içme",
+    "#C62828",
+    [
+      [
+        "Le Shalimar",
+        0.39782,
+        9.44517,
+        "Restoran · Cour Constitutionnelle du Gabon ile kuş uçuşu yaklaşık 600 m mesafede."
+      ],
+      [
+        "Le Buffet",
+        0.388397,
+        9.451729,
+        "Restoran · Temple Hebron ile kuş uçuşu yaklaşık 140 m mesafede."
+      ],
+      [
+        "Le Mississippi",
+        0.389448,
+        9.44718,
+        "Restoran · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 590 m mesafede."
+      ],
+      [
+        "Restaurant les délices de Jos",
+        0.387372,
+        9.448682,
+        "Restoran · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 430 m mesafede."
+      ],
+      [
+        "Les délices de Jos",
+        0.386525,
+        9.451364,
+        "Restoran · Temple Hebron ile kuş uçuşu yaklaşık 170 m mesafede."
+      ],
+      [
+        "L'Exotys",
+        0.387667,
+        9.446139,
+        "Restoran · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 400 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+      [
+        "La Parisienne",
+        0.39057,
+        9.448333,
+        "Fırın · Temple Hebron ile kuş uçuşu yaklaşık 580 m mesafede."
+      ],
+      [
+        "Le Pelisson",
+        0.387104,
+        9.445989,
+        "Fırın · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 340 m mesafede."
+      ],
+      [
+        "Internet Bios Services",
+        0.402559,
+        9.450511,
+        "Kafe · Memorial Leon Mba ile kuş uçuşu yaklaşık 270 m mesafede."
+      ],
+      [
+        "Paul",
+        0.399592,
+        9.439064,
+        "Kafe · Cour Constitutionnelle du Gabon ile kuş uçuşu yaklaşık 310 m mesafede."
+      ],
+      [
+        "L'Escale Gourmet",
+        0.401116,
+        9.43864,
+        "Kafe · Cour Constitutionnelle du Gabon ile kuş uçuşu yaklaşık 480 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Port Mole",
+        0.40088,
+        9.433646,
+        "Liman · Cour Constitutionnelle du Gabon ile kuş uçuşu yaklaşık 820 m mesafede."
+      ],
+      [
+        "Monument de la Tolérance",
+        0.405815,
+        9.463997,
+        "Anıt · Les Jardins de la Peyrie ile kuş uçuşu yaklaşık 1,0 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Parklar",
+    "#2E7D32",
+    [
+      [
+        "Les Jardins de la Peyrie",
+        0.401454,
+        9.455758,
+        "Park · Memorial Leon Mba ile kuş uçuşu yaklaşık 630 m mesafede."
+      ],
+      [
+        "Grillade",
+        0.414521,
+        9.433506,
+        "Park · Port Mole ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      ],
+      [
+        "Street food",
+        0.422863,
+        9.467114,
+        "Park · Les Jardins de la Peyrie ile kuş uçuşu yaklaşık 2,7 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Alışveriş",
+    "#D81B60",
+    [
+      [
+        "Marché Mont Bouët",
+        0.40116,
+        9.45181,
+        "Alışveriş · Memorial Leon Mba ile kuş uçuşu yaklaşık 210 m mesafede."
+      ],
+      [
+        "Village Artisanal mini",
+        0.385591,
+        9.446756,
+        "Pazar · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 160 m mesafede."
+      ],
+      [
+        "Rénovation",
+        0.383451,
+        9.447572,
+        "Alışveriş merkezi · National Museum of Arts and Traditions ile kuş uçuşu yaklaşık 130 m mesafede."
+      ],
+      [
+        "Even'Jet by coco",
+        0.397232,
+        9.440716,
+        "Mağaza · Cour Constitutionnelle du Gabon ile kuş uçuşu yaklaşık 100 m mesafede."
+      ],
+      [
+        "Ciment",
+        0.377502,
+        9.455382,
+        "Mağaza · Temple Hebron ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      ],
+      [
+        "Marché de Kinguélé",
+        0.401539,
+        9.469367,
+        "Pazar · Les Jardins de la Peyrie ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      ]
+    ]
+  ]
+]

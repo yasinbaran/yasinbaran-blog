@@ -1,11 +1,11 @@
 async function initMap() {
   const get = id => document.getElementById(id);
-  const data = await (await fetch("countries.json")).json();
-  data.find(([code])=>code==="CZE")[1]="Çekya";
+  const [data,guides]=await Promise.all(['countries.json','guides.json'].map(file=>fetch(file).then(r=>r.json())));
+  for(const row of data) if(guides[row[0]])row[1]=guides[row[0]].name;
   data.sort((a,b) => a[1].localeCompare(b[1], "tr"));
-  const initial = "UKR NLD MLT GRC ITA PRT ESP FRA BEL MKD ALB MNE BIH SRB CHE SWE DNK LUX ROU DEU VAT".split(" ");
+  const initial=Object.keys(guides).filter(code=>!guides[code].planned);
   const additions = ["CZE","SVK","AUT","HUN"];
-  initial.push(...additions);
+  const planned=new Set(Object.keys(guides).filter(code=>guides[code].planned));
   const key = "yasin-travel-v3";
   const previous = localStorage.getItem("yasin-travel-v2");
   const saved = localStorage.getItem(key);
@@ -18,13 +18,14 @@ async function initMap() {
     path.dataset.code = code;
     const hasGuide = initial.includes(code);
     path.classList.toggle("guide-country",hasGuide);
+    path.classList.toggle("future-country",planned.has(code));
     const button = document.createElement("button");
     button.textContent = name;
     path.onpointerenter = () => get("place").textContent = name;
     path.onclick = button.onclick = () => {
       get("place").textContent = name;
       if (!editing) {
-        if (hasGuide) location.href = 'rehber.html?ulke=' + code;
+        if (hasGuide || planned.has(code)) location.href = 'rehber.html?ulke=' + code;
         return;
       }
       if (selected.has(code)) selected.delete(code);
@@ -52,7 +53,7 @@ async function initMap() {
     editing = !editing;
     get("picker").hidden = !editing;
     get("world").classList.toggle("editing",editing);
-    get("place").textContent = editing ? "Ülke ekle veya kaldır" : "Rehber için yeşil bir ülkeye dokun";
+    get("place").textContent = editing ? "Ülke ekle veya kaldır" : "Yeşil · Gezdim　 Turuncu · Gezeceğim";
     get("edit").textContent = editing ? "Bitti" : "Haritayı düzenle";
     get("edit").setAttribute("aria-pressed", String(editing));
     if (editing) get("search").focus();

@@ -1,0 +1,254 @@
+[
+  [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+      [
+        "Place d'Arms",
+        -20.16196,
+        57.50208,
+        "Gezi noktası · Mauritius Postal Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+      ],
+      [
+        "Mauritius Postal Museum",
+        -20.159962,
+        57.501596,
+        "Gezi noktası · Place d'Arms ile kuş uçuşu yaklaşık 230 m mesafede."
+      ],
+      [
+        "Travellers' Lane",
+        -20.1642,
+        57.5025,
+        "Gezi noktası · Old council street ile kuş uçuşu yaklaşık 130 m mesafede."
+      ],
+      [
+        "Old council street",
+        -20.16428,
+        57.5037,
+        "Gezi noktası · Cathedral One Square Garden ile kuş uçuşu yaklaşık 260 m mesafede."
+      ],
+      [
+        "Municipal Council",
+        -20.164256,
+        57.504457,
+        "Gezi noktası · Old council street ile kuş uçuşu yaklaşık 80 m mesafede."
+      ],
+      [
+        "Aapravasi Ghat",
+        -20.158611,
+        57.503056,
+        "Gezi noktası · Mauritius Postal Museum ile kuş uçuşu yaklaşık 210 m mesafede."
+      ],
+      [
+        "Jummah Mosque",
+        -20.159602,
+        57.505158,
+        "Gezi noktası · Mauritius Postal Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+      ],
+      [
+        "Blue Penny Museum",
+        -20.1609,
+        57.4975,
+        "Gezi noktası · Caudan Waterfront ile kuş uçuşu yaklaşık 100 m mesafede."
+      ],
+      [
+        "Chinatown",
+        -20.1594,
+        57.5074,
+        "Gezi noktası · Mauritius Postal Museum ile kuş uçuşu yaklaşık 610 m mesafede."
+      ],
+      [
+        "Citadelle",
+        -20.16382,
+        57.51019,
+        "Gezi noktası · Cathedral One Square Garden ile kuş uçuşu yaklaşık 450 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Yeme içme",
+    "#C62828",
+    [
+      [
+        "La Bonne Marmite",
+        -20.16205,
+        57.50324,
+        "Restoran · Place d'Arms ile kuş uçuşu yaklaşık 120 m mesafede."
+      ],
+      [
+        "Mystic Masala",
+        -20.16115,
+        57.5006,
+        "Restoran · Mauritius Postal Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+      ],
+      [
+        "First Restaurant",
+        -20.1609,
+        57.5041,
+        "Restoran · Place d'Arms ile kuş uçuşu yaklaşık 240 m mesafede."
+      ],
+      [
+        "Namaste",
+        -20.161,
+        57.499,
+        "Restoran · Caudan Waterfront ile kuş uçuşu yaklaşık 80 m mesafede."
+      ],
+      [
+        "The Courtyard",
+        -20.16504,
+        57.50039,
+        "Restoran · Old council street ile kuş uçuşu yaklaşık 360 m mesafede."
+      ],
+      [
+        "Le Calife",
+        -20.16554,
+        57.50209,
+        "Restoran · Old council street ile kuş uçuşu yaklaşık 220 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+      [
+        "Artisan Cafe",
+        -20.161672,
+        57.500859,
+        "Kafe · Place d'Arms ile kuş uçuşu yaklaşık 130 m mesafede."
+      ],
+      [
+        "Parliament Cafe",
+        -20.163525,
+        57.503294,
+        "Kafe · Old council street ile kuş uçuşu yaklaşık 90 m mesafede."
+      ],
+      [
+        "Grase Cafe",
+        -20.159934,
+        57.504335,
+        "Kafe · Mauritius Postal Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+      ],
+      [
+        "Sandwich Cafe",
+        -20.164567,
+        57.504727,
+        "Kafe · Old council street ile kuş uçuşu yaklaşık 110 m mesafede."
+      ],
+      [
+        "mammamia che Gelato",
+        -20.161002,
+        57.498193,
+        "Kafe · Caudan Waterfront ile kuş uçuşu yaklaşık 40 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Caudan Waterfront",
+        -20.16139,
+        57.49831,
+        "Gezi noktası · La Marina ile kuş uçuşu yaklaşık 210 m mesafede."
+      ],
+      [
+        "La Marina",
+        -20.16011,
+        57.496782,
+        "Liman · Caudan Waterfront ile kuş uçuşu yaklaşık 210 m mesafede."
+      ],
+      [
+        "Signal Mountain",
+        -20.174255,
+        57.492249,
+        "Seyir noktası · Caudan Waterfront ile kuş uçuşu yaklaşık 1,6 km mesafede."
+      ],
+      [
+        "Dry dock",
+        -20.148331,
+        57.489647,
+        "Liman · La Marina ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      ]
+    ]
+  ],
+  [
+    "Parklar",
+    "#2E7D32",
+    [
+      [
+        "Cathedral One Square Garden",
+        -20.164935,
+        57.506062,
+        "Bahçe · Old council street ile kuş uçuşu yaklaşık 260 m mesafede."
+      ],
+      [
+        "Les Jardins De La Compagnie",
+        -20.16361,
+        57.501948,
+        "Park · Place d'Arms ile kuş uçuşu yaklaşık 180 m mesafede."
+      ],
+      [
+        "Robert Edward Haret Garden",
+        -20.158484,
+        57.487727,
+        "Park · La Marina ile kuş uçuşu yaklaşık 960 m mesafede."
+      ],
+      [
+        "Les Salines Garden",
+        -20.160317,
+        57.489304,
+        "Park · La Marina ile kuş uçuşu yaklaşık 780 m mesafede."
+      ],
+      [
+        "Sunni Razvi Garden",
+        -20.157235,
+        57.509646,
+        "Bahçe · Mauritius Postal Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+      ]
+    ]
+  ],
+  [
+    "Alışveriş",
+    "#D81B60",
+    [
+      [
+        "\"Bazar\" of Port-Louis",
+        -20.160705,
+        57.502924,
+        "Alışveriş · Mauritius Postal Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+      ],
+      [
+        "Winner's Supermarket",
+        -20.16343,
+        57.5007,
+        "Alışveriş · Place d'Arms ile kuş uçuşu yaklaşık 220 m mesafede."
+      ],
+      [
+        "Qaid-E-Azam Muhammad Ali Jinnah Market",
+        -20.158499,
+        57.510992,
+        "Pazar · Cathedral One Square Garden ile kuş uçuşu yaklaşık 880 m mesafede."
+      ],
+      [
+        "Ibrahim Abdoola Market Fair",
+        -20.155659,
+        57.51972,
+        "Pazar · Cathedral One Square Garden ile kuş uçuşu yaklaşık 1,8 km mesafede."
+      ],
+      [
+        "Shopping Centre Astrolabe",
+        -20.159778,
+        57.500886,
+        "Alışveriş merkezi · Mauritius Postal Museum ile kuş uçuşu yaklaşık 80 m mesafede."
+      ],
+      [
+        "Port-Louis Shopping Centre",
+        -20.163142,
+        57.499298,
+        "Alışveriş merkezi · Caudan Waterfront ile kuş uçuşu yaklaşık 220 m mesafede."
+      ]
+    ]
+  ]
+]

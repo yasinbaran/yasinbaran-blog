@@ -64,7 +64,7 @@ async function handle(req,res){
   const route=req.url;
   if(req.method==='GET'){
     const file=route==='/'?'index.html':route.slice(1).split('?')[0];
-    if(!/^(?:(?:index|about|kesifler|projeler|gunluk|rehber)\.html|style\.css|(?:app|account|profile|map|travel)\.js|(?:countries|guides)\.json|covers\/[A-Z]{3}\.webp)$/.test(file)||!existsSync(file))return send(404,{});
+    if(!/^(?:(?:index|about|kesifler|projeler|gunluk|rehber)\.html|style\.css|(?:app|account|profile|map|travel)\.js|(?:countries|guides)\.json|leaflet\/leaflet\.(?:js|css)|maps\/[A-Z]{3}\.json|covers\/[A-Z]{3}\.webp)$/.test(file)||!existsSync(file))return send(404,{});
     const mime={webp:'image/webp',html:'text/html',js:'text/javascript',css:'text/css',json:'application/json'};
     res.setHeader('Content-Type',mime[file.split('.')[1]]+'; charset=utf-8');
     return res.end(readFileSync(file));
