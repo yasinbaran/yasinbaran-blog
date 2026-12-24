@@ -95,6 +95,8 @@ try{
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
   }
 
+  await open('rehber/yunanistan.html?sehir=Selanik&kategori=kamp-ve-karavan',true);
+  await until('kamp ve karavan kategorisi açılmadı',`document.querySelector('#haritalar .atlas .map-picks [aria-pressed="true"]')?.textContent.startsWith('Kamp ve karavan')&&document.querySelectorAll('#haritalar .atlas-list button').length>0`);
   await open('rehber/yunanistan.html?sehir=Selanik',true);
   await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
 

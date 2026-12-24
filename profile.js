@@ -117,11 +117,12 @@
     }
     if (g.caution)reply.append('Bu rota yalnızca bir taslak. Seyahat öncesinde resmi uyarıları kontrol et. ');
     if (code === 'UKR') reply.append('Savaş nedeniyle bu rota yalnızca geleceğe yönelik bir taslaktır. ');
-    const wantsCategory=query.some(w=>/^(park|kahve|kafe|tatli|alisveris|muze|manzara|restoran|magaza|fotograf)/.test(w));
+    const wantsCategory=query.some(w=>/^(park|kahve|kafe|tatli|alisveris|muze|manzara|restoran|magaza|fotograf|kamp|karavan|cadir)/.test(w));
     const cityMap=g.maps.filter(m=>m.groups && matchesPlace(query,m.city)).sort((a,b)=>words(b.city).length-words(a.city).length)[0] || (wantsCategory && single ? g.maps.find(m=>m.groups) : undefined);
     if(cityMap && !personal){
       // Kahve ve tatlı, genel yeme içmeden önce denenir: “kahve nerede içilir” kafeleri sorar.
       const kinds=[
+        [/^(kamp|karavan|cadir)/,'Kamp ve karavan','kamp-ve-karavan'],
         [/^(kahve|kafe|tatli|pastane)/,'Kahve ve tatlı','kahve-ve-tatli'],
         [/^(yenir|yenen|yemek|yiye|icilir|restoran|lezzet|lokanta|mutfak)/,'Yeme içme','yeme-icme'],
         [/^(tarih|muze|kultur)/,'Tarih ve kültür','tarih-ve-kultur'],
@@ -131,7 +132,7 @@
       const [,category,id]=kinds.find(([pattern])=>query.some(word=>pattern.test(word)))||[];
       if(cityMap.about && !category)reply.append(cityMap.city+' ('+g.name+'): '+cityMap.about,document.createElement('br'));
       if(category==='Yeme içme')reply.append(g.name+' mutfağından: '+g.food+' '+g.drink,document.createElement('br'));
-      const places=category ? cityMap.groups.find(group=>group[0]===category)?.[2] : cityMap.groups.map(group=>group[2][0]);
+      const places=category ? cityMap.groups.find(group=>group[0]===category)?.[2] : cityMap.groups.filter(group=>group[0]!=='Kamp ve karavan').map(group=>group[2][0]);
       const mapLink=document.createElement('a');
       mapLink.href=guideUrl(g.name)+'?sehir='+encodeURIComponent(cityMap.city)+(category && places?'&kategori='+id:'')+'#haritalar';
       mapLink.textContent=cityMap.city+' haritasını aç →';

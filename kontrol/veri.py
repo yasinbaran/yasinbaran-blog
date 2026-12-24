@@ -56,6 +56,7 @@ def guides():
             file = ROOT / 'maps' / (code + '.json')
             check(file.is_file(), where + 'harita dosyası yok')
             groups = json.loads(file.read_text(encoding='utf-8')) if file.is_file() else []
+            check(guide['maps'][0].get('count') == sum(len(group[2]) for group in groups), where + 'ilk şehrin durak sayısı hatalı')
         else:
             groups = [group for city in guide.get('maps', []) for group in city.get('groups', [])]
         check(groups, where + 'haritada durak yok')

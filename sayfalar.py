@@ -78,19 +78,34 @@ def draft(guide):
     return bool(guide.get('planned') and not guide.get('reviewed'))
 
 
-def summary_of(guide):
-    cities = list(dict.fromkeys(day[0].split(',')[0] for day in guide['days']))
-    place = ', '.join(cities[:3])
+def city_groups(code, guide):
+    """Her şehrin adı, tanıtımı ve harita grupları; ilk şehirler guides.json veya maps içinde, sonrakiler sehirler içinde."""
+    file = ROOT / 'sehirler' / (code + '.json')
+    extra = {city['city']: city for city in json.loads(file.read_text(encoding='utf-8'))} if file.is_file() else {}
+    for city in guide['maps']:
+        if 'groups' in city:
+            yield city['city'], None, city['groups']
+        elif city['city'] in extra:
+            yield city['city'], extra[city['city']]['about'], extra[city['city']]['groups']
+        else:
+            yield city['city'], None, json.loads((ROOT / 'maps' / (code + '.json')).read_text(encoding='utf-8'))
+
+
+def summary_of(code, guide):
+    names = [city['city'] for city in guide['maps']]
     kind = 'gezi planı taslağı' if draft(guide) else 'gezi planı' if guide.get('planned') else 'gezi rehberi'
-    return '%s %s: %s için %d günlük örnek rota, şehir haritası ve yerel tatlar. %s.' % (
-        guide['name'], kind, place, len(guide['days']), guide['title'].rstrip('.'))
+    camps = any(group[0] == 'Kamp ve karavan' for _, _, groups in city_groups(code, guide) for group in groups)
+    parts = ['şehir haritaları' if len(names) > 1 else 'şehir haritası'] + ['kamp ve karavan alanları'] * camps + ['yürüyüş ve bisiklet rotaları'] * bool(guide.get('routes'))
+    return '%s %s: %s için %s ve yerel tatlar. %s.' % (
+        guide['name'], kind, ', '.join(names[:3]), ', '.join(parts), guide['title'].rstrip('.'))
 
 
 def article(code, guide):
     """travel.js yüklenene kadar görünen, arama motorlarının da okuduğu içerik."""
     planned = guide.get('planned')
-    out = ['<header><small>%s · %d GÜN · %d DURAK</small><h1>%s</h1><p>%s</p></header>' % (
-        'GEZECEĞİM' if planned else 'GEZDİM', len(guide['days']), len(guide['days']) * 2, escape(guide['name']), escape(guide['title']))]
+    cities = list(city_groups(code, guide))
+    out = ['<header><small>%s · %d ŞEHİR · %d NOKTA</small><h1>%s</h1><p>%s</p></header>' % (
+        'GEZECEĞİM' if planned else 'GEZDİM', len(cities), sum(len(group[2]) for _, _, groups in cities for group in groups), escape(guide['name']), escape(guide['title']))]
     if guide.get('caution') or code == 'UKR':
         out.append('<aside>Bu rehber geleceğe yönelik bir taslak. Plan yapmadan önce %s</aside>' % link(
             'https://www.mfa.gov.tr/seyahat-duyurulari.tr.mfa', 'Dışişleri Bakanlığı seyahat duyurularını kontrol et'))
@@ -98,20 +113,14 @@ def article(code, guide):
         code, escape(guide['city'] + ' · ' + guide['name']), link(guide['photo'], 'Fotoğraf · ' + guide['author']), link(guide['licenseUrl'], guide['license'])))
     if guide.get('visitedPlaces'):
         out.append('<section><h2>Gezdiğim yerler</h2>%s</section>' % ''.join('<p>%s</p>' % escape(p['name']) for p in guide['visitedPlaces']))
-    out.append('<h2>Nereler gezilir?</h2><div id="days">')
-    for number, (city, first, last, text) in enumerate(guide['days'], 1):
-        out.append('<section><small>%d. GÜN · %s</small><h3>%s → %s</h3><p>%s</p></section>' % (
-            number, escape(city), escape(first), escape(last), escape(text)))
-    if planned:
-        out.append('<p>Bu rota henüz gezilmedi. Haritalar ve açık kaynaklar taranarak hazırlandı.</p>')
-    out.append('</div>')
-    file = ROOT / 'sehirler' / (code + '.json')
-    if file.is_file():
-        out.append('<section id="sehirler"><h2>Diğer şehirler</h2>')
-        for city in json.loads(file.read_text(encoding='utf-8')):
-            places = [place[0] for group in city['groups'] if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]
-            out.append('<h3>%s</h3><p>%s Öne çıkan duraklar: %s.</p>' % (escape(city['city']), escape(city['about']), escape(', '.join(places))))
-        out.append('<p>Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.</p></section>')
+    out.append('<section id="haritalar"><h2>Gezilecek yerler</h2>')
+    for city, about, groups in cities:
+        places = [place[0] for group in groups if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]
+        about = about or next((day[3] for day in guide['days'] if day[0].split(',')[0] == city), '')
+        camps = [place[0] for group in groups if group[0] == 'Kamp ve karavan' for place in group[2]]
+        out.append('<h3>%s</h3><p>%s</p>' % (escape(city), escape(' '.join(filter(None, [
+            about, 'Öne çıkan duraklar: %s.' % ', '.join(places) if places else '', 'Kamp ve karavan alanları: %s.' % ', '.join(camps) if camps else ''])))))
+    out.append('<p>%sDuraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.</p></section>' % ('Bu ülkeyi henüz gezmedim. ' if planned else ''))
     if guide.get('routes'):
         routes = json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8'))
         kinds = [kind for kind in ('Yürüyüş', 'Bisiklet', 'Koşu') if any(route['kind'] == kind for route in routes)]
@@ -139,7 +148,7 @@ def generate_guides(template, out):
         if path in paths.values():
             raise ValueError('Aynı adrese düşen iki ülke var: ' + path)
         paths[code] = path
-        title, summary = guide['name'] + ' gezi rehberi', summary_of(guide)
+        title, summary = guide['name'] + ' gezi rehberi', summary_of(code, guide)
         # guides.json içinde "reviewed" tarihi olmayan planlar arama sonuçlarına girmez.
         robots = '<meta name="robots" content="noindex, follow">' if draft(guide) else ''
         head = tags(title, summary, path, 'article', 'paylasim/' + code + '.jpg', guide['city'] + ' · ' + guide['name'])
