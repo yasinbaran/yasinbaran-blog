@@ -314,30 +314,6 @@
       sources.append('Şehir ve konum kaynakları',external(g.voyage,'Wikivoyage · '+g.city),external('https://www.openstreetmap.org/copyright','OpenStreetMap'));
       tastes.after(sources);
     }
-    if(g.sources.length){
-      const more=document.createElement('div');
-      more.className='reading';
-      more.innerHTML='<small>EK OKUMA · BİZ EVDE YOKUZ</small>';
-      for(const url of g.sources){
-
-        const slug=url.split('/').filter(Boolean).at(-1);
-        const label=({
-          'malta-ne-yenir':'Malta mutfağı',
-          'roma-ne-nerede-yenir':'Roma’da ne yenir?',
-          'paris-ne-yenir-restoranlar-cafeler':'Paris restoranları ve kafeleri',
-          'stockholm-restoranlar':'Stockholm restoranları',
-          'vatikan':'Vatikan rehberi',
-          'viyana-ne-yenir-nerede-yenir':'Viyana’da ne yenir?',
-          'londra-ne-yenir':'Londra’da ne yenir?',
-          'istanbul-sofya-ekspresi-tren':'İstanbul–Sofya Ekspresi',
-          'kuzey-isiklari-turu-laponya-finlandiya':'Laponya’da kuzey ışıkları',
-          'laponya-gezilecek-yerler-aktiviteler':'Laponya’da gezilecek yerler',
-          'tiflis-ne-nerede-yenir':'Tiflis’te ne yenir?'
-        })[slug] || slug.replaceAll('-',' ');
-        more.append(external(url,label));
-      }
-      tastes.after(more);
-    }
     const stops=new Map();
     if(g.atlasFile){
       for(const [label,,places] of g.maps[0].groups){
