@@ -1,0 +1,862 @@
+[
+ {
+  "city": "Mombasa",
+  "about": "İsa Kalesi ve oymalı kapılı eski kentiyle okyanus limanı.",
+  "tour": [
+   "Nyali Bridge",
+   "Kengeleni Bell"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nyali Bridge",
+      -4.042778,
+      39.6725,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "New Dwarikadham Temple",
+      -4.046377,
+      39.702488,
+      "İbadethane · Nyali Bridge ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Krapf Memorial",
+      -4.05581,
+      39.68301,
+      "Anıt · Nyali Bridge ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mbaraki Pillar",
+      -4.07314,
+      39.66446,
+      "Gezi noktası · Nyali Bridge ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Mangrove of Tudor Creek",
+      -3.9974,
+      39.6552,
+      "Gezi noktası · Nyali Bridge ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Kengeleni Bell",
+      -4.039324,
+      39.680536,
+      "Anıt · Nyali Bridge ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "V.O.K",
+      -4.0299,
+      39.692482,
+      "Gezi noktası · Nyali Bridge ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tamarind Mombasa",
+      -4.049423,
+      39.681396,
+      "Restoran · Nyali Bridge ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Hunters Steak House",
+      -4.049612,
+      39.683942,
+      "Restoran · Nyali Bridge ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Bollywood Bites",
+      -4.049,
+      39.6855,
+      "Restoran · Nyali Bridge ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Ratna shopping mall",
+      -4.046926,
+      39.684671,
+      "Restoran · Nyali Bridge ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Mocha",
+      -4.0489,
+      39.6852,
+      "Kafe · Nyali Bridge ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Caffe MOCHA",
+      -4.048522,
+      39.685739,
+      "Kafe · Nyali Bridge ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Cafe Espresso",
+      -4.05101,
+      39.690149,
+      "Kafe · Nyali Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nyali Beach",
+      -4.04868,
+      39.70948,
+      "Plaj · Nyali Bridge ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "English Point Marina",
+      -4.058582,
+      39.683862,
+      "Liman · Nyali Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "KPA dock-yard (Marine Engineering Work-shops)",
+      -4.062633,
+      39.653955,
+      "Liman · Nyali Bridge ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Haller Park",
+      -4.016667,
+      39.719444,
+      "Park · Nyali Bridge ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Mamba Village & Lunar Park",
+      -4.042225,
+      39.703303,
+      "Park · Nyali Bridge ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Wild Waters Amusement Park",
+      -4.039573,
+      39.704444,
+      "Park · Nyali Bridge ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "China square",
+      -4.043064,
+      39.682639,
+      "Mağaza · Nyali Bridge ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mariakani Market",
+      -4.039013,
+      39.681587,
+      "Pazar · Nyali Bridge ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bombolulu Workshops & Cultural Centre",
+      -4.021616,
+      39.702588,
+      "Alışveriş · Nyali Bridge ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lamu",
+  "about": "Arabasız sokakları ve eşekleriyle bilinen Svahili adası.",
+  "tour": [
+   "Lamu Fort",
+   "Lamu Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lamu Fort",
+      -2.269341,
+      40.902088,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lamu Museum",
+      -2.267409,
+      40.902197,
+      "Müze · Lamu Fort ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Masjid Riyadha",
+      -2.27102,
+      40.90116,
+      "İbadethane · Lamu Fort ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Takwa Ruins",
+      -2.2976,
+      40.9581,
+      "Tarihî kalıntılar · Lamu Fort ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Baraka Gallery",
+      -2.2707,
+      40.9028,
+      "Sanat galerisi · Lamu Fort ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Natural Lamu",
+      -2.294295,
+      40.915006,
+      "Sanat galerisi · Lamu Fort ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "My Eye gallery",
+      -2.293593,
+      40.914904,
+      "Sanat galerisi · Lamu Fort ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Forodhani Amu",
+      -2.2697,
+      40.903,
+      "Restoran · Lamu Fort ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Sailors Joint",
+      -2.2684,
+      40.9026,
+      "Restoran · Lamu Fort ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Labanda",
+      -2.270786,
+      40.903124,
+      "Restoran · Lamu Fort ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Mangrove restaurant",
+      -2.267838,
+      40.902475,
+      "Restoran · Lamu Fort ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Seafront Cafe",
+      -2.265972,
+      40.901657,
+      "Kafe · Lamu Fort ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Bustani Cafe & Book Shop",
+      -2.266315,
+      40.900158,
+      "Kafe · Lamu Fort ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Rangaleni Cafe",
+      -2.2943,
+      40.9153,
+      "Kafe · Lamu Fort ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Manda Beach",
+      -2.3062,
+      40.9163,
+      "Plaj · Lamu Fort ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sanctuary",
+      -2.304635,
+      40.920891,
+      "Park · Lamu Fort ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Phoenix Studio",
+      -2.2671,
+      40.9013,
+      "Alışveriş · Lamu Fort ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Africable fair trade shop",
+      -2.268052,
+      40.902035,
+      "Hediyelik eşya · Lamu Fort ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kisumu",
+  "about": "Victoria Gölü kıyısında, balık lokantaları ve müzesiyle göl kenti.",
+  "tour": [
+   "Kisumu Museum",
+   "Hon. Prof NyongoTach Tire Botanical Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kisumu Museum",
+      -0.107615,
+      34.762693,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Impala sanctuary",
+      -0.12,
+      34.744444,
+      "Gezi noktası · Kisumu Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "St. Theresa’s Cathedral, Kisumu",
+      -0.09161,
+      34.7671,
+      "İbadethane · Kisumu Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Mosque of Jesus Christ Son of Mary",
+      -0.096998,
+      34.765034,
+      "İbadethane · Kisumu Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Shree Laxminarayan Temple",
+      -0.100207,
+      34.752143,
+      "İbadethane · Kisumu Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Kiboko point",
+      -0.12495,
+      34.74205,
+      "Gezi noktası · Kisumu Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Kisumu Impala Wildlife Sanctuary",
+      -0.114815,
+      34.744391,
+      "Hayvanat bahçesi · Kisumu Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Big Lalu's",
+      -0.105421,
+      34.758977,
+      "Restoran · Kisumu Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Grill House",
+      -0.099735,
+      34.750308,
+      "Restoran · Kisumu Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Gopala",
+      -0.099301,
+      34.750008,
+      "Restoran · Kisumu Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Laughing Budhaa Cafe",
+      -0.098995,
+      34.75018,
+      "Restoran · Kisumu Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sunblest Bakery",
+      -0.091828,
+      34.757245,
+      "Fırın · Kisumu Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Al-Noor Cafeteria",
+      -0.098678,
+      34.750282,
+      "Kafe · Kisumu Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Boston",
+      -0.098534,
+      34.751784,
+      "Kafe · Kisumu Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kisumu Bay",
+      -0.1,
+      34.733333,
+      "Seyir noktası · Kisumu Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Kisumu Harbour",
+      -0.102578,
+      34.745319,
+      "Liman · Kisumu Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sundowner Tower",
+      -0.111274,
+      34.74488,
+      "Seyir noktası · Kisumu Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hon. Prof NyongoTach Tire Botanical Garden",
+      -0.106291,
+      34.769492,
+      "Bahçe · Kisumu Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Kisumu Impala Sanctuary",
+      -0.125,
+      34.744444,
+      "Doğa alanı · Kisumu Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Taifa Park",
+      -0.099199,
+      34.753404,
+      "Park · Kisumu Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Quick Mart",
+      -0.10249,
+      34.75234,
+      "Alışveriş · Kisumu Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Lake Market",
+      -0.103866,
+      34.751789,
+      "Pazar · Kisumu Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Chichwa Market",
+      -0.103877,
+      34.753624,
+      "Pazar · Kisumu Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nakuru",
+  "about": "Flamingoları ve gergedanlarıyla bilinen göle komşu şehir.",
+  "tour": [
+   "Hyrax Hill Prehistoric Site and Museum",
+   "Lions Club Gardens (Mololine)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hyrax Hill Prehistoric Site and Museum",
+      -0.2796,
+      36.1055,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Christ the King Cathedral",
+      -0.29194,
+      36.07156,
+      "İbadethane · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Cathedral Church of the Good Shepherd",
+      -0.289237,
+      36.071023,
+      "İbadethane · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "KFA Rounda About",
+      -0.286233,
+      36.063228,
+      "Anıt · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Aipku Cathedral Church",
+      -0.302412,
+      36.079955,
+      "İbadethane · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Players Theatre",
+      -0.288562,
+      36.067085,
+      "Tiyatro · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "PAPPRIGANO RESTAURANT",
+      -0.27433,
+      36.07422,
+      "Restoran · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Armed Forces Canteen Organization (AFCO )",
+      -0.277935,
+      36.063534,
+      "Restoran · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Jimmy's Choma Bite",
+      -0.286925,
+      36.079638,
+      "Restoran · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Lennz Pizza Joint",
+      -0.284329,
+      36.073136,
+      "Restoran · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wambus Cafe",
+      -0.301484,
+      36.074247,
+      "Kafe · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Premier",
+      -0.301726,
+      36.074005,
+      "Kafe · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Tintin Foods",
+      -0.301313,
+      36.073442,
+      "Kafe · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lions Club Gardens (Mololine)",
+      -0.283991,
+      36.075175,
+      "Park · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Afraha Field",
+      -0.295562,
+      36.072541,
+      "Park · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Nyayo Gardens",
+      -0.285922,
+      36.068904,
+      "Park · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Top Market",
+      -0.284603,
+      36.075202,
+      "Pazar · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Town Market",
+      -0.285139,
+      36.076999,
+      "Pazar · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Maasai Market",
+      -0.284715,
+      36.06981,
+      "Pazar · Hyrax Hill Prehistoric Site and Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Malindi",
+  "about": "Vasco da Gama sütunu ve mercan bahçeleriyle sahil kenti.",
+  "tour": [
+   "Vasco da Gama Pillar",
+   "Portuguese chapel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Vasco da Gama Pillar",
+      -3.2238,
+      40.1299,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Portuguese chapel",
+      -3.2215,
+      40.1263,
+      "İbadethane · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Malindi Museum",
+      -3.215922,
+      40.121813,
+      "Müze · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Cathedral of St. Anthony",
+      -3.20881,
+      40.11581,
+      "İbadethane · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Falconry of Kenya",
+      -3.2059,
+      40.1172,
+      "Gezi noktası · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "ACK ST. MARY'S PRO-CATHEDRAL",
+      -3.221694,
+      40.120869,
+      "İbadethane · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "House of Columns",
+      -3.217859,
+      40.124828,
+      "Müze · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Rosada",
+      -3.2436,
+      40.1272,
+      "Restoran · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Driftwood Beach Club",
+      -3.2362,
+      40.1274,
+      "Restoran · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Osteria Beach Bar",
+      -3.24541,
+      40.126383,
+      "Restoran · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Osteria",
+      -3.22,
+      40.1263,
+      "Restoran · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shukrani",
+      -3.219396,
+      40.115638,
+      "Kafe · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Zanzibar",
+      -3.219921,
+      40.115075,
+      "Kafe · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Nash IceCreamland",
+      -3.216504,
+      40.119758,
+      "Dondurmacı · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Silversand Beach",
+      -3.2314,
+      40.1281,
+      "Plaj · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Malindi Beach",
+      -3.198,
+      40.122,
+      "Plaj · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Nice empty beach",
+      -3.265221,
+      40.130085,
+      "Plaj · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Malindi Marine Park Beach",
+      -3.252,
+      40.13,
+      "Park · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "The Hanging Gardens of Malindi",
+      -3.2045,
+      40.1069,
+      "Bahçe · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Uhuru Garden",
+      -3.215797,
+      40.121126,
+      "Bahçe · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Malindi Curio Market",
+      -3.216349,
+      40.123165,
+      "Pazar · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Malindi Tourist",
+      -3.211716,
+      40.117376,
+      "Pazar · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Malindi Mall",
+      -3.22171,
+      40.11227,
+      "Alışveriş merkezi · Vasco da Gama Pillar ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

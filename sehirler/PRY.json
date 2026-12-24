@@ -1,0 +1,826 @@
+[
+ {
+  "city": "Encarnación",
+  "about": "Paraná kıyısındaki kumsalı ve Cizvit kalıntılarına yakınlığıyla bilinir.",
+  "tour": [
+   "Casa de la Cultura",
+   "Museo Casa de la Victoria"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Casa de la Cultura",
+      -27.33898,
+      -55.86899,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Casa de la Victoria",
+      -27.334289,
+      -55.869116,
+      "Müze · Casa de la Cultura ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Plaza de Armas",
+      -27.332301,
+      -55.865662,
+      "Gezi noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Orthodox Church",
+      -27.332099,
+      -55.869681,
+      "İbadethane · Casa de la Cultura ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Catedral de Encarnación",
+      -27.339039,
+      -55.866934,
+      "Gezi noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "National Tree Monument",
+      -27.332449,
+      -55.866385,
+      "Anıt · Casa de la Cultura ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Monumento al Coronel Luis Irrazábal",
+      -27.325887,
+      -55.859503,
+      "Anıt · Casa de la Cultura ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Brahma",
+      -27.338068,
+      -55.872737,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Fusion Chef",
+      -27.335575,
+      -55.872002,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Real Costanera",
+      -27.338897,
+      -55.872683,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Palove Restaurant",
+      -27.335032,
+      -55.872146,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mako's",
+      -27.326402,
+      -55.864105,
+      "Dondurmacı · Casa de la Cultura ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Disfruta açaí downtown",
+      -27.327736,
+      -55.865709,
+      "Dondurmacı · Casa de la Cultura ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Panadería Ander Lima",
+      -27.331506,
+      -55.8641,
+      "Fırın · Casa de la Cultura ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Jose Beach",
+      -27.336633,
+      -55.872976,
+      "Plaj · Casa de la Cultura ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Playa Mbói Ka'é",
+      -27.318943,
+      -55.887988,
+      "Plaj · Casa de la Cultura ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Mboi Kae Beach",
+      -27.32,
+      -55.8875,
+      "Plaj · Casa de la Cultura ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque del Ferrocarril",
+      -27.334274,
+      -55.873337,
+      "Bahçe · Casa de la Cultura ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Yo Amo Encarnación",
+      -27.323509,
+      -55.876331,
+      "Bahçe · Casa de la Cultura ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Anillo perdido",
+      -27.329342,
+      -55.875816,
+      "Bahçe · Casa de la Cultura ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Vonar (para celíacos)",
+      -27.337996,
+      -55.865999,
+      "Pazar · Casa de la Cultura ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Tita Regalos",
+      -27.331477,
+      -55.866745,
+      "Hediyelik eşya · Casa de la Cultura ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Territorio Grafico",
+      -27.332197,
+      -55.870419,
+      "Kitapçı · Casa de la Cultura ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ciudad del Este",
+  "about": "Itaipú Barajı’na yakın, sınır ticaretinin kenti.",
+  "tour": [
+   "Salto del Monday",
+   "Plaza Mujer paraguaya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Salto del Monday",
+      -25.561944,
+      -54.631389,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mezquita del Este",
+      -25.522333,
+      -54.610222,
+      "İbadethane · Salto del Monday ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Cathedral of St. Blaise, Ciudad del Este",
+      -25.51789,
+      -54.60771,
+      "İbadethane · Salto del Monday ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Museo mensú",
+      -25.51315,
+      -54.614587,
+      "Müze · Salto del Monday ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Auditorio Municipal Mauro Cespedes",
+      -25.525693,
+      -54.614266,
+      "Tiyatro · Salto del Monday ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Centro Cultural Mangoré",
+      -25.524304,
+      -54.61647,
+      "Sanat galerisi · Salto del Monday ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Religioso",
+      -25.52793,
+      -54.610028,
+      "İbadethane · Salto del Monday ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Miu miu",
+      -25.511628,
+      -54.612092,
+      "Restoran · Salto del Monday ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Govinda Restaurante Veg",
+      -25.512203,
+      -54.610985,
+      "Restoran · Salto del Monday ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Mister Burguer",
+      -25.510737,
+      -54.610668,
+      "Restoran · Salto del Monday ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Comoencasa cantina-bar",
+      -25.520519,
+      -54.616598,
+      "Restoran · Salto del Monday ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Quiero Fruta",
+      -25.519361,
+      -54.619271,
+      "Kafe · Salto del Monday ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "El Sultan",
+      -25.517503,
+      -54.624619,
+      "Kafe · Salto del Monday ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Milano",
+      -25.507544,
+      -54.613793,
+      "Kafe · Salto del Monday ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago de la República",
+      -25.515417,
+      -54.620167,
+      "Seyir noktası · Salto del Monday ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Armada Paraguaya - Destacamiento Naval",
+      -25.509689,
+      -54.605146,
+      "Liman · Salto del Monday ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Divisa Internacional Brasil/Paraguay",
+      -25.509476,
+      -54.600833,
+      "Seyir noktası · Salto del Monday ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Mujer paraguaya",
+      -25.533831,
+      -54.607329,
+      "Park · Salto del Monday ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Plaza del Circo",
+      -25.514351,
+      -54.616835,
+      "Park · Salto del Monday ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Plaza las residentas",
+      -25.529552,
+      -54.609979,
+      "Park · Salto del Monday ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "China Shopping",
+      -25.513365,
+      -54.60638,
+      "Alışveriş merkezi · Salto del Monday ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Atlantico Shop",
+      -25.510773,
+      -54.60954,
+      "Alışveriş merkezi · Salto del Monday ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Rio Parana Importadora",
+      -25.509916,
+      -54.609459,
+      "Alışveriş merkezi · Salto del Monday ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Areguá",
+  "about": "Ypacaraí Gölü kıyısında, seramikçiler kasabası.",
+  "tour": [
+   "Iglesia de La Candelaria",
+   "La Quijote"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Iglesia de La Candelaria",
+      -25.31328,
+      -57.385463,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Colonial style houses throughout the town",
+      -25.312781,
+      -57.385821,
+      "Gezi noktası · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Casa Amarilla",
+      -25.304583,
+      -57.382675,
+      "Gezi noktası · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "La casa del turista",
+      -25.31056,
+      -57.382708,
+      "Müze · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Centro Cultural Maqueda",
+      -25.309032,
+      -57.384494,
+      "Müze · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "La Quijote",
+      -25.307403,
+      -57.385991,
+      "Anıt · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "The Old Railway Station in Patiño",
+      -25.35011,
+      -57.336363,
+      "Gezi noktası · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ariguá Restó Bar",
+      -25.3283,
+      -57.3989,
+      "Restoran · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Don Pablo",
+      -25.310293,
+      -57.380771,
+      "Restoran · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "La Terracita",
+      -25.314206,
+      -57.385712,
+      "Restoran · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Lomiteria Walter",
+      -25.308479,
+      -57.383115,
+      "Restoran · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "GRIDO Helado",
+      -25.310123,
+      -57.383013,
+      "Dondurmacı · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Alto Areguá",
+      -25.30812,
+      -57.386398,
+      "Kafe · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "AMANDAU",
+      -25.30879,
+      -57.38517,
+      "Dondurmacı · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Koi",
+      -25.324054,
+      -57.398643,
+      "Seyir noktası · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Ypacaraí Lake",
+      -25.3,
+      -57.35,
+      "Seyir noktası · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Areguá Beach",
+      -25.302202,
+      -57.373779,
+      "Plaj · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Héroes del Chaco",
+      -25.311942,
+      -57.382042,
+      "Park · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Plaza Piro'y",
+      -25.340977,
+      -57.405544,
+      "Park · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "SuperSeis",
+      -25.311365,
+      -57.379843,
+      "Market · Iglesia de La Candelaria ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Bernardino",
+  "about": "Aynı gölün karşı kıyısında yazlık kasaba.",
+  "tour": [
+   "Paseo de ilustres",
+   "Plaza General Bernardino Caballero"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Paseo de ilustres",
+      -25.312868,
+      -57.295332,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Appearing Virgin",
+      -25.30733,
+      -57.30311,
+      "Sanat eseri · Paseo de ilustres ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Our Lady of the Assumption (Catholic)",
+      -25.30717,
+      -57.302327,
+      "İbadethane · Paseo de ilustres ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "CEAA Branch Church (Lutheranism) – San Bernardino",
+      -25.306835,
+      -57.301517,
+      "İbadethane · Paseo de ilustres ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Nuestro Local",
+      -25.304275,
+      -57.293884,
+      "Restoran · Paseo de ilustres ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Mia Famiglia Pizzeria",
+      -25.308959,
+      -57.299141,
+      "Restoran · Paseo de ilustres ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Restaurant Oktoberfest",
+      -25.310012,
+      -57.29891,
+      "Restoran · Paseo de ilustres ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Copetín La Esperanza",
+      -25.304614,
+      -57.294817,
+      "Restoran · Paseo de ilustres ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "El Cafe Frances",
+      -25.310967,
+      -57.295107,
+      "Kafe · Paseo de ilustres ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Alemana I Panaderia y Confiteria",
+      -25.309915,
+      -57.299795,
+      "Fırın · Paseo de ilustres ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "La Casita",
+      -25.309372,
+      -57.300294,
+      "Dondurmacı · Paseo de ilustres ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Colonia",
+      -25.305337,
+      -57.301067,
+      "Tepe · Paseo de ilustres ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza General Bernardino Caballero",
+      -25.308824,
+      -57.300664,
+      "Park · Paseo de ilustres ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Superseis",
+      -25.304949,
+      -57.295793,
+      "Market · Paseo de ilustres ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Concepción",
+  "about": "Paraguay Nehri kıyısında, eski konaklarıyla kuzey limanı.",
+  "tour": [
+   "Cathedral of Nuestra Señora de la Concepción",
+   "Museo Cívico Municipal"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Nuestra Señora de la Concepción",
+      -23.409278,
+      -57.448712,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Municipalidad",
+      -23.408832,
+      -57.446524,
+      "Gezi noktası · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Museo Cívico Municipal",
+      -23.409584,
+      -57.44552,
+      "Müze · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Plaza Libertad",
+      -23.409141,
+      -57.449452,
+      "Gezi noktası · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Museo Municipal del Cuartel de la Villa Real",
+      -23.408743,
+      -57.450964,
+      "Müze · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Statue of María Auxiliadora",
+      -23.405704,
+      -57.441292,
+      "Anıt · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Museo de Arte Contemporáneo de Concepción",
+      -23.408514,
+      -57.444749,
+      "Müze · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sabor Brasil",
+      -23.408509,
+      -57.446557,
+      "Restoran · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Restaurant Tagatiyá",
+      -23.409616,
+      -57.444614,
+      "Restoran · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Colonial Resto Bar",
+      -23.407786,
+      -57.444322,
+      "Restoran · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Heladería Pizzería Ysapy",
+      -23.408683,
+      -57.442626,
+      "Restoran · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Heladeria Concepcion",
+      -23.402627,
+      -57.443889,
+      "Dondurmacı · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Cafe & Bar 1807 Concepcion",
+      -23.4085,
+      -57.445294,
+      "Kafe · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Panaderia Araujo",
+      -23.409352,
+      -57.444983,
+      "Fırın · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Nanawa",
+      -23.411725,
+      -57.443079,
+      "Park · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Plaza Agustín Fernando de Pinedo",
+      -23.408968,
+      -57.441931,
+      "Park · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Plaza María Auxiliadora",
+      -23.400545,
+      -57.438567,
+      "Park · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal",
+      -23.407777,
+      -57.439424,
+      "Pazar · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Macca y Lenny Regalos",
+      -23.406231,
+      -57.438889,
+      "Hediyelik eşya · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "FRoX - Carteleria y Regalos empresariales",
+      -23.407624,
+      -57.443009,
+      "Hediyelik eşya · Cathedral of Nuestra Señora de la Concepción ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

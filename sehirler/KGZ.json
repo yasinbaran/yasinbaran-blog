@@ -1,0 +1,688 @@
+[
+ {
+  "city": "Oş",
+  "about": "Süleyman Dağı ve uzun nehir pazarıyla ülkenin güneyindeki eski kent.",
+  "tour": [
+   "Süleyman Dağı",
+   "Oş devlet akademik Özbek müzikal drama Tiyatrosu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Süleyman Dağı",
+      40.5293,
+      72.7848,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Oş devlet akademik Özbek müzikal drama Tiyatrosu",
+      40.533056,
+      72.788333,
+      "Tiyatro · Süleyman Dağı ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Sulaiman-Too Mosque",
+      40.52742,
+      72.78558,
+      "İbadethane · Süleyman Dağı ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Mechet' Ravvat Abdullakhana",
+      40.53199,
+      72.79192,
+      "Gezi noktası · Süleyman Dağı ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Mausoleum of Asaf ibn Burkhiy",
+      40.52943,
+      72.79217,
+      "Gezi noktası · Süleyman Dağı ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Alymbek Datkanyn Aykeli",
+      40.52994,
+      72.79411,
+      "Gezi noktası · Süleyman Dağı ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Russian Orthodox Church",
+      40.51596,
+      72.80631,
+      "İbadethane · Süleyman Dağı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "NAVAT",
+      40.5229,
+      72.8006,
+      "Restoran · Süleyman Dağı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Enesay",
+      40.525295,
+      72.770058,
+      "Restoran · Süleyman Dağı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Grand",
+      40.524969,
+      72.781962,
+      "Restoran · Süleyman Dağı ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Pilaf center (pilaf catering made for events)",
+      40.525743,
+      72.792733,
+      "Restoran · Süleyman Dağı ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Samsa",
+      40.535488,
+      72.789268,
+      "Kafe · Süleyman Dağı ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Pastry market",
+      40.541122,
+      72.7971,
+      "Şekerleme dükkânı · Süleyman Dağı ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Brownie coffee",
+      40.534995,
+      72.794858,
+      "Kafe · Süleyman Dağı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Buura-Too (Sulaiman-Too)",
+      40.530767,
+      72.789767,
+      "Tepe · Süleyman Dağı ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alisher Navoiy Park",
+      40.531688,
+      72.797492,
+      "Park · Süleyman Dağı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kanykey Square",
+      40.54806,
+      72.800362,
+      "Park · Süleyman Dağı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Globus",
+      40.531971,
+      72.808007,
+      "Alışveriş · Süleyman Dağı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Osh market (old)",
+      40.539589,
+      72.796209,
+      "Pazar · Süleyman Dağı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Osh market",
+      40.538468,
+      72.75507,
+      "Pazar · Süleyman Dağı ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Karakol",
+  "about": "Isık Göl’ün doğusunda, dağ yürüyüşlerinin başladığı ahşap camili kasaba.",
+  "tour": [
+   "Dungan Mosque",
+   "Karakol Regional Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dungan Mosque",
+      42.4973,
+      78.3908,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Karakol Regional Museum",
+      42.48941,
+      78.3916,
+      "Müze · Dungan Mosque ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Holy Trinity Church, Karakol",
+      42.489086,
+      78.394847,
+      "İbadethane · Dungan Mosque ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Karakol Zoo",
+      42.4824,
+      78.3888,
+      "Gezi noktası · Dungan Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Ypkyh",
+      42.483535,
+      78.407852,
+      "Anıt · Dungan Mosque ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "I ❤️ Karakol",
+      42.492934,
+      78.396056,
+      "Sanat eseri · Dungan Mosque ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ashlyan Fu Restaurant",
+      42.482524,
+      78.401126,
+      "Restoran · Dungan Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Kench",
+      42.4868,
+      78.40783,
+      "Restoran · Dungan Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Alato",
+      42.474115,
+      78.388631,
+      "Restoran · Dungan Mosque ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Lovely Pizza",
+      42.492167,
+      78.400455,
+      "Restoran · Dungan Mosque ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Karakol Coffee",
+      42.48993,
+      78.39138,
+      "Kafe · Dungan Mosque ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Cafe Kochevnik",
+      42.48945,
+      78.39828,
+      "Kafe · Dungan Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ethno Cafe Dastokon",
+      42.49855,
+      78.38374,
+      "Kafe · Dungan Mosque ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Omuken Seilakunov Central Park",
+      42.492226,
+      78.397944,
+      "Park · Dungan Mosque ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Victory park",
+      42.48431,
+      78.407021,
+      "Park · Dungan Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Pushkin Park",
+      42.4863,
+      78.391174,
+      "Park · Dungan Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Karakol Animal Market",
+      42.5093,
+      78.3778,
+      "Pazar · Dungan Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Main Bazaar",
+      42.493452,
+      78.385037,
+      "Pazar · Dungan Mosque ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Big Bazaar",
+      42.492744,
+      78.383787,
+      "Pazar · Dungan Mosque ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Çolpon Ata",
+  "about": "Isık Göl kıyısında, açık havadaki kaya resimleriyle bilinen yazlık yerleşim.",
+  "tour": [
+   "Rukh Ordo",
+   "Open air Museum Issyk Kull at Cholpon Ata"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rukh Ordo",
+      42.648085,
+      77.095029,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Open air Museum Issyk Kull at Cholpon Ata",
+      42.6505,
+      77.0877,
+      "Müze · Rukh Ordo ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Open Air Museum of Petroglyphs",
+      42.65788,
+      77.05609,
+      "Müze · Rukh Ordo ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Kyrgyz girl sculpture",
+      42.648113,
+      77.084005,
+      "Sanat eseri · Rukh Ordo ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cafe Nazik",
+      42.644961,
+      77.073764,
+      "Restoran · Rukh Ordo ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Sayora",
+      42.64532,
+      77.085507,
+      "Restoran · Rukh Ordo ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Big Mag Burger",
+      42.65013,
+      77.086596,
+      "Restoran · Rukh Ordo ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Green Pub",
+      42.651621,
+      77.098612,
+      "Restoran · Rukh Ordo ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Platinum",
+      42.641402,
+      77.065026,
+      "Kafe · Rukh Ordo ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Sambucca Cafe",
+      42.651567,
+      77.098053,
+      "Kafe · Rukh Ordo ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Café National",
+      42.643414,
+      77.071157,
+      "Kafe · Rukh Ordo ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gora Karalaartja",
+      42.690833,
+      77.067778,
+      "Tepe · Rukh Ordo ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Cruise Jacht Club",
+      42.637945,
+      77.076983,
+      "Liman · Rukh Ordo ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ordo",
+      42.650852,
+      77.093763,
+      "Alışveriş merkezi · Rukh Ordo ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Celal-Abad",
+  "about": "Kaplıcaları ve ceviz ormanı Arslanbob’a yakınlığıyla bilinen güney kenti.",
+  "tour": [
+   "Jalal-Abad Historical Museum",
+   "Barpy Teatr"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jalal-Abad Historical Museum",
+      40.926984,
+      73.010747,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Barpy Teatr",
+      40.92966,
+      73.00731,
+      "Gezi noktası · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Baitur Rokhman Mosque",
+      40.942662,
+      73.011312,
+      "İbadethane · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restoran \"Bishkek\"",
+      40.92906,
+      73.00789,
+      "Restoran · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Kafe Bayrukha",
+      40.92554,
+      73.00029,
+      "Restoran · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "SANZHYRA ETHNO COMPLEX",
+      40.925195,
+      73.01511,
+      "Restoran · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Sushi Time",
+      40.927185,
+      72.995272,
+      "Restoran · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "3722 burgers & coffee",
+      40.939525,
+      72.993647,
+      "Kafe · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Black Coffee",
+      40.94301,
+      73.013726,
+      "Kafe · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Sofra",
+      40.949793,
+      73.001967,
+      "Kafe · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Bazaar",
+      40.92905,
+      72.99927,
+      "Pazar · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Bereke Bazary",
+      40.92683,
+      72.99754,
+      "Pazar · Jalal-Abad Historical Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Narın",
+  "about": "Dağ vadisinde, Son Göl’e ve Taş Rabat’a giden yolların kavşağı.",
+  "tour": [
+   "Aygır-Cal 2",
+   "Akypov Seytaly"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aygır-Cal 2",
+      41.433333,
+      76.0,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Naryn Central Mosque",
+      41.42531,
+      75.96975,
+      "İbadethane · Aygır-Cal 2 ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Historical-ethnographik museum",
+      41.425501,
+      76.021416,
+      "Müze · Aygır-Cal 2 ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Art gallery",
+      41.428035,
+      75.996739,
+      "Sanat galerisi · Aygır-Cal 2 ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Mosque Abbu Bakas",
+      41.42637,
+      75.99867,
+      "İbadethane · Aygır-Cal 2 ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Ikhlas Mosque",
+      41.430255,
+      75.985544,
+      "İbadethane · Aygır-Cal 2 ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Shashlik Place",
+      41.42493,
+      76.01362,
+      "Restoran · Aygır-Cal 2 ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "AK Kayin Shashlik Restaurant",
+      41.42898,
+      76.022027,
+      "Restoran · Aygır-Cal 2 ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bamboo",
+      41.428755,
+      76.000859,
+      "Restoran · Aygır-Cal 2 ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Khan Tengri",
+      41.422319,
+      76.02575,
+      "Restoran · Aygır-Cal 2 ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "ASKA coffee & cafe",
+      41.424178,
+      76.021373,
+      "Kafe · Aygır-Cal 2 ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Kultur-Cafe",
+      41.429495,
+      75.996358,
+      "Kafe · Aygır-Cal 2 ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Nomad",
+      41.428425,
+      75.999572,
+      "Kafe · Aygır-Cal 2 ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Akypov Seytaly",
+      41.427963,
+      75.994475,
+      "Park · Aygır-Cal 2 ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "SMART Park",
+      41.428107,
+      75.988714,
+      "Park · Aygır-Cal 2 ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Market city",
+      41.430802,
+      75.990935,
+      "Pazar · Aygır-Cal 2 ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,306 @@
+[
+ {
+  "city": "Melekeok",
+  "about": "Büyük meclis yapısıyla Babeldaob’daki yönetim merkezi.",
+  "tour": [
+   "Palau's capitol complex",
+   "Tochobei"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Palau's capitol complex",
+      7.5004,
+      134.6242,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ngermecheluch Site",
+      7.4922,
+      134.6366,
+      "Gezi noktası · Palau's capitol complex ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bai el Melekeong/Euang el Chades",
+      7.4942,
+      134.6334,
+      "Gezi noktası · Palau's capitol complex ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Ongeluluul",
+      7.492681,
+      134.636137,
+      "Tarihî kalıntılar · Palau's capitol complex ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Odalmelech",
+      7.5095,
+      134.6251,
+      "Gezi noktası · Palau's capitol complex ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Bisbusech War Canoe",
+      7.470682,
+      134.611117,
+      "Gezi noktası · Palau's capitol complex ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Okemii Cafe",
+      7.499472,
+      134.635563,
+      "Restoran · Palau's capitol complex ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Ngardok",
+      7.5125,
+      134.603611,
+      "Seyir noktası · Palau's capitol complex ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Tochobei",
+      7.49541,
+      134.62698,
+      "Tepe · Palau's capitol complex ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Airai",
+  "about": "Geleneksel erkekler evi bai ve havalimanıyla bilinen eyalet.",
+  "tour": [
+   "Atotu",
+   "Replica of war canoe"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Airai Bai",
+      7.361147,
+      134.560279,
+      "Gezi noktası · Atotu ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Replica of war canoe",
+      7.359174,
+      134.561121,
+      "Gezi noktası · Atotu ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Japanese WWII Communications Center",
+      7.359301,
+      134.54469,
+      "Tarihî kalıntılar · Atotu ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Atotu",
+      7.35813,
+      134.58531,
+      "Tepe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ngatpang Waterfalls",
+      7.45295,
+      134.52883,
+      "Seyir noktası · Atotu ile kuş uçuşu yaklaşık 12,2 km mesafede."
+     ],
+     [
+      "Ngebedech Terraces",
+      7.437,
+      134.493,
+      "Seyir noktası · Atotu ile kuş uçuşu yaklaşık 13,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Airai State Conservation Area",
+      7.34391,
+      134.55162,
+      "Doğa alanı · Atotu ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Peleliu",
+  "about": "İkinci Dünya Savaşı mağaraları ve dalış duvarlarıyla ada.",
+  "tour": [
+   "Peleliu Shrine",
+   "Rois Kar"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Peleliu Shrine",
+      7.011231,
+      134.237472,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Start of Orange Walking Trail",
+      7.01156,
+      134.234905,
+      "Gezi noktası · Peleliu Shrine ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Japanese WWII 200 mm Cannon",
+      7.007694,
+      134.233999,
+      "Gezi noktası · Peleliu Shrine ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Bomb Shelter",
+      7.001108,
+      134.229696,
+      "Tarihî kalıntılar · Peleliu Shrine ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "US Marine Corps Memorial",
+      7.010761,
+      134.236085,
+      "Anıt · Peleliu Shrine ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Peace Message Memorial",
+      7.006044,
+      134.226038,
+      "Anıt · Peleliu Shrine ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Bulldozer Wreck",
+      7.010479,
+      134.237641,
+      "Gezi noktası · Peleliu Shrine ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ok Cafe",
+      7.040677,
+      134.255081,
+      "Kafe · Peleliu Shrine ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rois Kar",
+      7.01392,
+      134.23714,
+      "Tepe · Peleliu Shrine ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Koska Supermarket",
+      7.035795,
+      134.251862,
+      "Market · Peleliu Shrine ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ngardmau",
+  "about": "Palau’nun en yüksek şelalesine giden bölge.",
+  "tour": [
+   "Ngardmau Waterfall",
+   "Old locomotives"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Stone Platform",
+      7.610328,
+      134.575401,
+      "Tarihî kalıntılar · Ngardmau Waterfall ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Bauxite Mining Cable Winch",
+      7.601667,
+      134.580722,
+      "Gezi noktası · Ngardmau Waterfall ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Old locomotives",
+      7.59033,
+      134.588061,
+      "Gezi noktası · Ngardmau Waterfall ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ngardmau Waterfall",
+      7.5912,
+      134.5934,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mount Ngerchelchuus",
+      7.565278,
+      134.569444,
+      "Tepe · Ngardmau Waterfall ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Ngardmau Dock",
+      7.609238,
+      134.561738,
+      "Liman · Ngardmau Waterfall ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

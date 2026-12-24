@@ -1,0 +1,578 @@
+[
+ {
+  "city": "Baucau",
+  "about": "Pembe renkli eski pazarı ve denize inen yoluyla ikinci büyük kent.",
+  "tour": [
+   "Saint Anthony Cathedral",
+   "Convent"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint Anthony Cathedral",
+      -8.461909,
+      126.453836,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Old Town",
+      -8.462804,
+      126.452911,
+      "Gezi noktası · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Convent",
+      -8.461864,
+      126.45053,
+      "İbadethane · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Piscina de Baucau",
+      -8.46123,
+      126.451875,
+      "Gezi noktası · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Portuguese building in ruins",
+      -8.457171,
+      126.456837,
+      "Tarihî kalıntılar · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Igreja Sagrado Coracao de Jesus Vila-Nova Baucau",
+      -8.480103,
+      126.453302,
+      "İbadethane · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Amalia",
+      -8.462928,
+      126.452196,
+      "Restoran · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "CK Mini Resto",
+      -8.47641,
+      126.458521,
+      "Restoran · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Três Estrelas",
+      -8.474908,
+      126.458446,
+      "Restoran · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Restaurant Benfica",
+      -8.473784,
+      126.455941,
+      "Restoran · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Victoria Cafe",
+      -8.463316,
+      126.453826,
+      "Kafe · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Coconut Beach",
+      -8.442711,
+      126.469415,
+      "Plaj · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Bukit Ulomaro",
+      -8.48417,
+      126.47222,
+      "Tepe · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Holy Cross Viewpoint",
+      -8.46175,
+      126.456161,
+      "Seyir noktası · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Misterius",
+      -8.479318,
+      126.453179,
+      "Market · Saint Anthony Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Maubisse",
+  "about": "Dağların arasında, serin havası ve pazarıyla bilinen kasaba.",
+  "tour": [
+   "Foho Hunda",
+   "Rabilau Maubisse"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rabilau Maubisse",
+      -8.853175,
+      125.571563,
+      "İbadethane · Foho Hunda ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Local restaurant",
+      -8.827551,
+      125.601223,
+      "Restoran · Foho Hunda ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Café Maubisse",
+      -8.833239,
+      125.596218,
+      "Restoran · Foho Hunda ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Restaurant Sara",
+      -8.83776,
+      125.597618,
+      "Restoran · Foho Hunda ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Foho Hunda",
+      -8.821944,
+      125.6175,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Maubisse",
+      -8.838752,
+      125.596942,
+      "Pazar · Foho Hunda ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lospalos",
+  "about": "Doğunun geleneksel yüksek evlerine yakın yerleşim.",
+  "tour": [
+   "Fataluku House",
+   "Mosque At-Taqwa"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fataluku House",
+      -8.521878,
+      126.998895,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mosque At-Taqwa",
+      -8.523544,
+      126.995049,
+      "İbadethane · Fataluku House ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Igreja protestante",
+      -8.524658,
+      126.997667,
+      "İbadethane · Fataluku House ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Herois",
+      -8.512435,
+      126.986536,
+      "Anıt · Fataluku House ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Igreja Sao Paulo Lospalos",
+      -8.522122,
+      126.996363,
+      "İbadethane · Fataluku House ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mini Restaurante Esperanca",
+      -8.525937,
+      126.99779,
+      "Restoran · Fataluku House ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Restaurante Lospalos",
+      -8.514796,
+      127.001626,
+      "Restoran · Fataluku House ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Angel",
+      -8.52296,
+      126.995521,
+      "Restoran · Fataluku House ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Mini Restaurante Centro Antigo",
+      -8.522738,
+      126.998252,
+      "Restoran · Fataluku House ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gunung Leco",
+      -8.560556,
+      126.972778,
+      "Tepe · Fataluku House ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Lospalos",
+      -8.511146,
+      127.003943,
+      "Pazar · Fataluku House ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Suai",
+  "about": "Güney kıyısında, büyük kilisesiyle bilinen kent.",
+  "tour": [
+   "Ave Maria church",
+   "Suai Berseni"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ave Maria church",
+      -9.315551,
+      125.254385,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gruta Nossa Senhora de Fatima",
+      -9.31728,
+      125.25414,
+      "İbadethane · Ave Maria church ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Uma Lulik Dabasa",
+      -9.345489,
+      125.271349,
+      "İbadethane · Ave Maria church ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Several basic warungs are in the market",
+      -9.314486,
+      125.255553,
+      "Restoran · Ave Maria church ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Asia Restaurant",
+      -9.318837,
+      125.26666,
+      "Restoran · Ave Maria church ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Lumi Padaria",
+      -9.318493,
+      125.266365,
+      "Fırın · Ave Maria church ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Foho Matai",
+      -9.27917,
+      125.26472,
+      "Tepe · Ave Maria church ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Suai Berseni",
+      -9.309578,
+      125.253941,
+      "Park · Ave Maria church ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Jardin Sesurai",
+      -9.307408,
+      125.250278,
+      "Park · Ave Maria church ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Merkadu Tuan Suai",
+      -9.314792,
+      125.255433,
+      "Pazar · Ave Maria church ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Merkadu Foun Ailok Laran",
+      -9.312114,
+      125.26584,
+      "Pazar · Ave Maria church ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Same",
+  "about": "Kahve bahçeleriyle çevrili, Kabalaki Dağı eteğindeki kasaba.",
+  "tour": [
+   "Mount Rilau",
+   "Igreza protestante"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Igreza protestante",
+      -9.006041,
+      125.648843,
+      "İbadethane · Mount Rilau ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Nossa Senhora Asunsaun",
+      -8.999047,
+      125.647851,
+      "İbadethane · Mount Rilau ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Talik",
+      -8.998554,
+      125.649031,
+      "Restoran · Mount Rilau ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Rilau",
+      -9.006111,
+      125.6575,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parke Nasionál Kay Rala Xanana Gusmão",
+      -8.995095,
+      125.626422,
+      "Milli park · Mount Rilau ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Kay Rala Xanana Gusmão National Park",
+      -8.985799,
+      125.592066,
+      "Doğa alanı · Mount Rilau ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Maliana",
+  "about": "Batı ovalarına bakan sınır yönündeki kasaba.",
+  "tour": [
+   "Sacred Heart Cathedral, Maliana",
+   "Uma Liu Rai"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sacred Heart Cathedral, Maliana",
+      -8.989311,
+      125.215599,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Uma Liu Rai",
+      -9.020452,
+      125.185432,
+      "İbadethane · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Residencia de Sao Jose",
+      -9.019906,
+      125.184907,
+      "İbadethane · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Maliana",
+      -8.989059,
+      125.221296,
+      "Restoran · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Laduena",
+      -8.988741,
+      125.22141,
+      "Restoran · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Bakso hanung yuli",
+      -8.988879,
+      125.21498,
+      "Restoran · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Naina",
+      -8.989812,
+      125.216085,
+      "Restoran · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Natar Rohan Cafe and Bar",
+      -8.970112,
+      125.212448,
+      "Kafe · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Maliana",
+      -8.989383,
+      125.220505,
+      "Pazar · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Mercado Soso",
+      -8.990909,
+      125.191274,
+      "Pazar · Sacred Heart Cathedral, Maliana ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

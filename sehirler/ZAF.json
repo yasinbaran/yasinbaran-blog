@@ -1,0 +1,720 @@
+[
+ {
+  "city": "Johannesburg",
+  "about": "Apartheid Müzesi, Maboneng ve Soweto’suyla ülkenin en büyük şehri.",
+  "tour": [
+   "Johannesburg Art Gallery",
+   "Cathedral of Christ the King"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Johannesburg Art Gallery",
+      -26.197,
+      28.0471,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gandhi Square",
+      -26.206667,
+      28.043056,
+      "Gezi noktası · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Market Theatre",
+      -26.201654,
+      28.032389,
+      "Tiyatro · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "11 Diagonal Street",
+      -26.204167,
+      28.035833,
+      "Gezi noktası · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "MuseuMAfricA",
+      -26.2017,
+      28.0312,
+      "Müze · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Apartheid Museum",
+      -26.238056,
+      28.008889,
+      "Müze · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Cathedral of Christ the King",
+      -26.19333,
+      28.05194,
+      "İbadethane · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ethiopian Restaurant",
+      -26.203627,
+      28.060353,
+      "Restoran · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Pata Pata",
+      -26.204166,
+      28.059795,
+      "Restoran · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "International Restaurant and Action Bar",
+      -26.201423,
+      28.035221,
+      "Restoran · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Che",
+      -26.203786,
+      28.061201,
+      "Restoran · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Babette's Bakery",
+      -26.204744,
+      28.058712,
+      "Fırın · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Maboneng Coffe",
+      -26.204311,
+      28.058653,
+      "Kafe · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "The Brunch Cafe",
+      -26.201524,
+      28.057382,
+      "Kafe · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Top of Africa",
+      -26.205447,
+      28.047023,
+      "Seyir noktası · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Constitution Hill, Johannesburg",
+      -26.188585,
+      28.042544,
+      "Seyir noktası · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "The Munro Drive Viewpoint",
+      -26.172068,
+      28.05905,
+      "Seyir noktası · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gold Reef City",
+      -26.236111,
+      28.012222,
+      "Park · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Atteell Gardens Park",
+      -26.1997,
+      28.041959,
+      "Park · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Beyers Naudé Square",
+      -26.204604,
+      28.039529,
+      "Park · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Joubert St, Street MArket",
+      -26.204214,
+      28.043021,
+      "Pazar · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Carlton Centre",
+      -26.205601,
+      28.046352,
+      "Alışveriş merkezi · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Market on Main",
+      -26.204465,
+      28.057644,
+      "Pazar · Johannesburg Art Gallery ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Durban",
+  "about": "Altın Mil kumsalı ve Hint mutfağıyla sıcak okyanus kenti.",
+  "tour": [
+   "City Hall",
+   "KwaMuhle Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "City Hall",
+      -29.85851,
+      31.02651,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Old Fort",
+      -29.85083,
+      31.02611,
+      "Tarihî yapı · City Hall ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Juma Mosque",
+      -29.857147,
+      31.016576,
+      "İbadethane · City Hall ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "The Cenotaph",
+      -29.858703,
+      31.025217,
+      "Anıt · City Hall ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Emmanuel Cathedral",
+      -29.8575,
+      31.0157,
+      "İbadethane · City Hall ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "KwaMuhle Museum",
+      -29.85269,
+      31.024164,
+      "Müze · City Hall ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Red Square",
+      -29.8579,
+      31.0185,
+      "Gezi noktası · City Hall ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "California Dreaming",
+      -29.852,
+      31.03897,
+      "Restoran · City Hall ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Roma Revolving Restaurant",
+      -29.860739,
+      31.030514,
+      "Restoran · City Hall ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Daruma",
+      -29.846684,
+      31.034843,
+      "Restoran · City Hall ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "MacRib",
+      -29.853663,
+      31.038228,
+      "Restoran · City Hall ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Circus Circus Beach Cafe",
+      -29.84512,
+      31.03641,
+      "Kafe · City Hall ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Designer Café",
+      -29.856887,
+      31.032102,
+      "Kafe · City Hall ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Wrap-it-up",
+      -29.848903,
+      31.037788,
+      "Kafe · City Hall ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "North Beach",
+      -29.848779,
+      31.0386,
+      "Plaj · City Hall ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Battery Beach",
+      -29.838889,
+      31.036111,
+      "Plaj · City Hall ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Addington Beach",
+      -29.86193,
+      31.04354,
+      "Plaj · City Hall ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Durban Botanic Gardens",
+      -29.8467,
+      31.0067,
+      "Bahçe · City Hall ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "uShaka Marine World",
+      -29.866667,
+      31.043333,
+      "Park · City Hall ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mitchell Park Zoo",
+      -29.82528,
+      31.01225,
+      "Park · City Hall ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Victoria Street Market",
+      -29.856389,
+      31.014444,
+      "Pazar · City Hall ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Edgars",
+      -29.859427,
+      31.020101,
+      "Mağaza · City Hall ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Fish and meat market",
+      -29.856501,
+      31.015338,
+      "Pazar · City Hall ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pretoria",
+  "about": "Union Buildings ve jakaranda ağaçlarıyla yönetim merkezi.",
+  "tour": [
+   "Ditsong National Museum of Natural History",
+   "Melrose House Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ditsong National Museum of Natural History",
+      -25.75304,
+      28.18939,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Melrose House Museum",
+      -25.7555,
+      28.1925,
+      "Müze · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Voortrekker Monument and Fort Scanskop",
+      -25.776389,
+      28.175833,
+      "Tarihî yapı · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "The Union Buildings",
+      -25.7407,
+      28.21181,
+      "Gezi noktası · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Kruger House Museum",
+      -25.746389,
+      28.181389,
+      "Müze · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Church Square",
+      -25.74643,
+      28.18805,
+      "İbadethane · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "//hapo Museum & Freedom Park",
+      -25.767,
+      28.1888,
+      "Müze · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "MaBees",
+      -25.743216,
+      28.197382,
+      "Restoran · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "African food restaurant",
+      -25.74885,
+      28.207982,
+      "Restoran · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Maxi's",
+      -25.745888,
+      28.203272,
+      "Restoran · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Pizza Italia",
+      -25.749309,
+      28.216308,
+      "Restoran · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "NetCafé",
+      -25.740336,
+      28.200011,
+      "Kafe · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Hands on Coffee",
+      -25.760407,
+      28.216447,
+      "Kafe · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Torador",
+      -25.761325,
+      28.182989,
+      "Kafe · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cape Vultures",
+      -25.737992,
+      28.189985,
+      "Seyir noktası · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Meintjieskop",
+      -25.738333,
+      28.21,
+      "Tepe · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "National Zoological Gardens (The Zoo)",
+      -25.7395,
+      28.1825,
+      "Bahçe · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Burgers Park",
+      -25.7539,
+      28.1925,
+      "Park · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Venning Park",
+      -25.746372,
+      28.221164,
+      "Park · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Woolworth",
+      -25.750889,
+      28.202543,
+      "Mağaza · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Edgars",
+      -25.746371,
+      28.192785,
+      "Mağaza · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "SunnyPark Shopping Centre",
+      -25.750637,
+      28.203347,
+      "Alışveriş merkezi · Ditsong National Museum of Natural History ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Stellenbosch",
+  "about": "Beyaz Cape Dutch evleri ve bağlarıyla üniversite kasabası.",
+  "tour": [
+   "Moederkerk",
+   "The Powder House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Moederkerk",
+      -33.9376,
+      18.8642,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Stellenbosch Museum",
+      -33.937304,
+      18.863191,
+      "Müze · Moederkerk ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Mill waterwheel",
+      -33.938077,
+      18.859819,
+      "Tarihî kalıntılar · Moederkerk ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Oom Samie se Winkel",
+      -33.939542,
+      18.855808,
+      "Müze · Moederkerk ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "The Powder House",
+      -33.936833,
+      18.857893,
+      "Gezi noktası · Moederkerk ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Rupert Museum",
+      -33.9418,
+      18.8498,
+      "Müze · Moederkerk ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "St Mary's Anglican Church",
+      -33.9362,
+      18.8586,
+      "İbadethane · Moederkerk ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Basic Bistro",
+      -33.938118,
+      18.861791,
+      "Restoran · Moederkerk ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Binnenhof",
+      -33.938215,
+      18.863248,
+      "Restoran · Moederkerk ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Fandango",
+      -33.935623,
+      18.858617,
+      "Restoran · Moederkerk ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Ya-Ya Cafe",
+      -33.940409,
+      18.850039,
+      "Restoran · Moederkerk ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cold Gold Artisan Ice Cream & Sorbet",
+      -33.940392,
+      18.846171,
+      "Kafe · Moederkerk ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "vida e caffè",
+      -33.940939,
+      18.848698,
+      "Kafe · Moederkerk ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Aunty Sophie se Kombuis",
+      -33.939194,
+      18.865188,
+      "Kafe · Moederkerk ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Papegaaiberg",
+      -33.933333,
+      18.844722,
+      "Tepe · Moederkerk ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Technopark Stellenbosch",
+      -33.964918,
+      18.836815,
+      "Park · Moederkerk ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Jan Marias Nature Reserve",
+      -33.932778,
+      18.876667,
+      "Doğa alanı · Moederkerk ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Kids Entry Park",
+      -33.921813,
+      18.857641,
+      "Park · Moederkerk ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Game",
+      -33.934633,
+      18.859845,
+      "Mağaza · Moederkerk ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Stellenbosch Antiques",
+      -33.937579,
+      18.860988,
+      "Antikacı · Moederkerk ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "R&J African Arts & Crafts",
+      -33.937841,
+      18.861734,
+      "Hediyelik eşya · Moederkerk ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,758 @@
+[
+ {
+  "city": "Serekunda",
+  "about": "Pazarı ve batik atölyeleriyle ülkenin en kalabalık kenti.",
+  "tour": [
+   "Pipeline Mosque",
+   "St. Theresa's Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pipeline Mosque",
+      13.457733,
+      -16.684938,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Theresa's Church",
+      13.446062,
+      -16.674922,
+      "İbadethane · Pipeline Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Trinity Methodist Church",
+      13.442373,
+      -16.677951,
+      "İbadethane · Pipeline Mosque ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Tallinding Sitokoto",
+      13.431433,
+      -16.65846,
+      "Anıt · Pipeline Mosque ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Taekwondo",
+      13.441805,
+      -16.675712,
+      "Sanat eseri · Pipeline Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Alliance Française de Banjul",
+      13.448306,
+      -16.678255,
+      "Sanat galerisi · Pipeline Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fast Ali's",
+      13.445249,
+      -16.674639,
+      "Restoran · Pipeline Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Omoze Palace",
+      13.451776,
+      -16.686151,
+      "Restoran · Pipeline Mosque ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Timeless",
+      13.452068,
+      -16.680159,
+      "Restoran · Pipeline Mosque ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "MDI cafeteria",
+      13.458563,
+      -16.676098,
+      "Restoran · Pipeline Mosque ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pericles Bakery",
+      13.407801,
+      -16.668459,
+      "Fırın · Pipeline Mosque ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Abuko Nature Reserve",
+      13.395833,
+      -16.645556,
+      "Doğa alanı · Pipeline Mosque ile kuş uçuşu yaklaşık 8,1 km mesafede."
+     ],
+     [
+      "Tanbi Wetland Complex",
+      13.416667,
+      -16.616667,
+      "Doğa alanı · Pipeline Mosque ile kuş uçuşu yaklaşık 8,7 km mesafede."
+     ],
+     [
+      "Tanbi Wetland National Park",
+      13.457039,
+      -16.655623,
+      "Doğa alanı · Pipeline Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Serrekunda Market",
+      13.44085,
+      -16.682165,
+      "Pazar · Pipeline Mosque ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bakoteh Fish Market",
+      13.434506,
+      -16.69129,
+      "Pazar · Pipeline Mosque ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Tallinding Market",
+      13.427039,
+      -16.674628,
+      "Pazar · Pipeline Mosque ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bakau",
+  "about": "Katchikally timsah havuzu ve balıkçı iskelesiyle sahil yerleşimi.",
+  "tour": [
+   "Kachikally Museum and Crocodile Pool",
+   "The Botanic Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kachikally Museum and Crocodile Pool",
+      13.476528,
+      -16.672417,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Pipeline Mosque",
+      13.457733,
+      -16.684938,
+      "İbadethane · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Our Lady Star of the Sea Church",
+      13.481939,
+      -16.675481,
+      "İbadethane · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Ebun Jan Theatre",
+      13.462585,
+      -16.674483,
+      "Tiyatro · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Gena Bes Batiks",
+      13.479686,
+      -16.674462,
+      "Sanat eseri · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "MDI Mosque",
+      13.457707,
+      -16.675615,
+      "İbadethane · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "House of Flavour",
+      13.478617,
+      -16.683029,
+      "Restoran · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Italian Connection Restaurant",
+      13.480067,
+      -16.667542,
+      "Restoran · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Zaika",
+      13.484741,
+      -16.668963,
+      "Restoran · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Kai Lekka",
+      13.469962,
+      -16.687626,
+      "Restoran · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ice land",
+      13.466503,
+      -16.685625,
+      "Dondurmacı · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Kairo Cafe",
+      13.474083,
+      -16.692132,
+      "Kafe · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "So You",
+      13.4693,
+      -16.69261,
+      "Dondurmacı · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "The Botanic Garden",
+      13.483397,
+      -16.672453,
+      "Bahçe · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Tanbi Wetland National Park",
+      13.457039,
+      -16.655623,
+      "Doğa alanı · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bakau Old Town Market",
+      13.481016,
+      -16.676071,
+      "Pazar · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "ToysRus",
+      13.464182,
+      -16.68783,
+      "Hediyelik eşya · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Timbooktoo",
+      13.468501,
+      -16.690587,
+      "Kitapçı · Kachikally Museum and Crocodile Pool ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Janjanbureh",
+  "about": "Nehir adasında, eski ticaret yapılarıyla bilinen kasaba.",
+  "tour": [
+   "Fort George",
+   "Slave House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fort George",
+      13.542881,
+      -14.762652,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fort Campbell",
+      13.545678,
+      -14.798127,
+      "Tarihî yapı · Fort George ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Slave House",
+      13.543769,
+      -14.763978,
+      "Müze · Fort George ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bendula's",
+      13.542017,
+      -14.762589,
+      "Restoran · Fort George ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Happy Corner",
+      13.541391,
+      -14.760953,
+      "Restoran · Fort George ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Assikoye Restaurant",
+      13.543816,
+      -14.764391,
+      "Restoran · Fort George ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Aliou's Egg Sandwich Stand",
+      13.546549,
+      -14.762122,
+      "Hızlı yemek · Fort George ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kunkilling Forest Park",
+      13.523611,
+      -14.71,
+      "Doğa alanı · Fort George ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Brikama",
+  "about": "Ağaç oymacıları pazarı ve kora müzisyenleriyle tanınır.",
+  "tour": [
+   "Makasutu Culture Forest",
+   "Kabafita Forest Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Makasutu Culture Forest",
+      13.3034,
+      -16.6161,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Brikama Central Mosque",
+      13.267609,
+      -16.647087,
+      "İbadethane · Makasutu Culture Forest ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "New Town Central Mosque",
+      13.275441,
+      -16.639861,
+      "İbadethane · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Sibi Art Printing & Supplies",
+      13.279284,
+      -16.652425,
+      "Sanat galerisi · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Imam Cherno Alim",
+      13.269102,
+      -16.638274,
+      "İbadethane · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sally‘s",
+      13.277806,
+      -16.652012,
+      "Restoran · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "La Parisienne",
+      13.281325,
+      -16.654174,
+      "Restoran · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Beans Baguette Streetfood",
+      13.288989,
+      -16.656765,
+      "Restoran · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Furnya Forest Park",
+      13.268333,
+      -16.608611,
+      "Doğa alanı · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Kabafita Forest Park",
+      13.3,
+      -16.65,
+      "Doğa alanı · Makasutu Culture Forest ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Nymbai Forest Park",
+      13.3,
+      -16.669444,
+      "Doğa alanı · Makasutu Culture Forest ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Brikama Market",
+      13.27294,
+      -16.648294,
+      "Pazar · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Brikama Craft Market",
+      13.289334,
+      -16.65714,
+      "Pazar · Makasutu Culture Forest ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kololi",
+  "about": "Senegambia sahil şeridi ve Bijilo ormanıyla bilinir.",
+  "tour": [
+   "Kololi Point",
+   "Dream Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Brusubi Mosque",
+      13.406339,
+      -16.729286,
+      "İbadethane · Kololi Point ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "st kizito",
+      13.434991,
+      -16.692524,
+      "İbadethane · Kololi Point ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Basiru Jawara Mosque",
+      13.414391,
+      -16.707383,
+      "İbadethane · Kololi Point ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "sea shells",
+      13.436702,
+      -16.721132,
+      "Restoran · Kololi Point ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Kadie Kadie",
+      13.442744,
+      -16.708526,
+      "Restoran · Kololi Point ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Savannah",
+      13.445405,
+      -16.709164,
+      "Restoran · Kololi Point ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Sea Breeze English Restaurant",
+      13.448583,
+      -16.716599,
+      "Restoran · Kololi Point ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rendezvous",
+      13.451483,
+      -16.714411,
+      "Kafe · Kololi Point ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "The Nomad",
+      13.453899,
+      -16.714979,
+      "Kafe · Kololi Point ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Illy's",
+      13.444294,
+      -16.717898,
+      "Kafe · Kololi Point ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kololi Point",
+      13.449779,
+      -16.723908,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kotu Point",
+      13.459421,
+      -16.71499,
+      "Seyir noktası · Kololi Point ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dream Park",
+      13.4465,
+      -16.719168,
+      "Park · Kololi Point ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Bijilo Forest Park",
+      13.432778,
+      -16.726389,
+      "Doğa alanı · Kololi Point ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sennegambia Craft Market",
+      13.440913,
+      -16.720634,
+      "Pazar · Kololi Point ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "AZIZ Mall",
+      13.447925,
+      -16.717941,
+      "Alışveriş merkezi · Kololi Point ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "The Village",
+      13.444518,
+      -16.717581,
+      "Alışveriş merkezi · Kololi Point ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tanji",
+  "about": "Balıkçı kumsalı ve köy müzesiyle bilinen yerleşim.",
+  "tour": [
+   "Tanje Village Museum",
+   "Solifor Point"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tanje Village Museum",
+      13.33959,
+      -16.79588,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tanji Mosque",
+      13.350378,
+      -16.789169,
+      "İbadethane · Tanje Village Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Sannehmentereng",
+      13.387579,
+      -16.76651,
+      "Gezi noktası · Tanje Village Museum ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Franco Inn Arts Center",
+      13.344918,
+      -16.774519,
+      "Sanat galerisi · Tanje Village Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Bartukunku Mosque",
+      13.325407,
+      -16.798187,
+      "İbadethane · Tanje Village Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ocean lounge Bar and Restaurant",
+      13.357549,
+      -16.797742,
+      "Restoran · Tanje Village Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Eat 4 All",
+      13.357643,
+      -16.795993,
+      "Restoran · Tanje Village Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Franco Inn Restaurant",
+      13.34472,
+      -16.774782,
+      "Restoran · Tanje Village Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Campbeach Bar & Restaurant",
+      13.325506,
+      -16.804844,
+      "Kafe · Tanje Village Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bald Cape",
+      13.379115,
+      -16.794937,
+      "Seyir noktası · Tanje Village Museum ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Solifor Point",
+      13.338884,
+      -16.81285,
+      "Seyir noktası · Tanje Village Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Micro Garden",
+      13.376828,
+      -16.775324,
+      "Bahçe · Tanje Village Museum ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Tanji Bird Reserve",
+      13.370973,
+      -16.785876,
+      "Doğa alanı · Tanje Village Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tanji Market",
+      13.356098,
+      -16.7983,
+      "Pazar · Tanje Village Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

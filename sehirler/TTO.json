@@ -1,0 +1,820 @@
+[
+ {
+  "city": "San Fernando",
+  "about": "Tepesi ve eski caddeleriyle güneyin sanayi kenti.",
+  "tour": [
+   "Pro-Cathedral of Our Lady of Perpetual Help",
+   "San Fernando Hill"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pro-Cathedral of Our Lady of Perpetual Help",
+      10.280489,
+      -61.464709,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rodney Adolphus Wilkes",
+      10.280063,
+      -61.465309,
+      "Anıt · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Marcus Mosiah Garvey",
+      10.280032,
+      -61.464107,
+      "Anıt · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Deliverance Temple",
+      10.280106,
+      -61.455256,
+      "İbadethane · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Old TGR San Fernando Train Station",
+      10.285368,
+      -61.467846,
+      "Anıt · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Hermitage Mosque",
+      10.2265,
+      -61.45925,
+      "İbadethane · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Skiffel Bunch Steel Orchestra",
+      10.277208,
+      -61.458367,
+      "Tiyatro · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fonz Restaurant & Bar",
+      10.288867,
+      -61.456023,
+      "Restoran · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "More Vino More Sushi",
+      10.267802,
+      -61.456956,
+      "Restoran · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Soong's Great Wall",
+      10.284333,
+      -61.452177,
+      "Restoran · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rising Star",
+      10.272072,
+      -61.454848,
+      "Restoran · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Citi Bakes",
+      10.274737,
+      -61.467283,
+      "Fırın · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Puff 'N' Stuff",
+      10.275978,
+      -61.467288,
+      "Fırın · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Pumpernickel Bakery & Café",
+      10.278606,
+      -61.461505,
+      "Kafe · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Fernando Hill",
+      10.279722,
+      -61.459444,
+      "Tepe · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dubisson Park",
+      10.2671,
+      -61.4319,
+      "Park · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Irving Park",
+      10.276268,
+      -61.464901,
+      "Park · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Skinner Park",
+      10.26701,
+      -61.462546,
+      "Park · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "San Fernando Public Market",
+      10.277034,
+      -61.462417,
+      "Pazar · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Courts",
+      10.281768,
+      -61.466478,
+      "Alışveriş merkezi · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Ishmael M. Khan",
+      10.277904,
+      -61.459896,
+      "Kitapçı · Pro-Cathedral of Our Lady of Perpetual Help ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Scarborough",
+  "about": "Fort King George’uyla Tobago’nun merkezi.",
+  "tour": [
+   "Rockly Bay",
+   "Cannons from the Rockly Bay Battle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cannons from the Rockly Bay Battle",
+      11.182359,
+      -60.738156,
+      "Tarihî kalıntılar · Rockly Bay ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Fort King George Museum",
+      11.177407,
+      -60.726918,
+      "Müze · Rockly Bay ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "St Andrew's Anglican Church",
+      11.179675,
+      -60.733071,
+      "İbadethane · Rockly Bay ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Scarborough RC Church",
+      11.178986,
+      -60.732095,
+      "İbadethane · Rockly Bay ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Scarborough Methodist Church",
+      11.18117,
+      -60.73202,
+      "İbadethane · Rockly Bay ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pizza Squares",
+      11.185659,
+      -60.738392,
+      "Restoran · Rockly Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "7+7 Chinese Restaurant",
+      11.185159,
+      -60.738371,
+      "Restoran · Rockly Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ocean View Restaurant & Bar",
+      11.179181,
+      -60.74403,
+      "Restoran · Rockly Bay ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Ocean Restaurant",
+      11.178491,
+      -60.744669,
+      "Restoran · Rockly Bay ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tobago Bakery Services",
+      11.174681,
+      -60.7502,
+      "Fırın · Rockly Bay ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rockly Bay",
+      11.175556,
+      -60.738611,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Great Courland Bay",
+      11.216111,
+      -60.780556,
+      "Seyir noktası · Rockly Bay ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "French Hill",
+      11.19761,
+      -60.718287,
+      "Tepe · Rockly Bay ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanic Gardens",
+      11.184633,
+      -60.73526,
+      "Bahçe · Rockly Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "James Park",
+      11.181433,
+      -60.734026,
+      "Park · Rockly Bay ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Juzani Gardens Park",
+      11.171018,
+      -60.7594,
+      "Park · Rockly Bay ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Golden Key Real Estate",
+      11.18268,
+      -60.740238,
+      "Mağaza · Rockly Bay ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Scarborough Public Market",
+      11.183817,
+      -60.737196,
+      "Pazar · Rockly Bay ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Crooks River Mall",
+      11.182396,
+      -60.734798,
+      "Alışveriş merkezi · Rockly Bay ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Chaguanas",
+  "about": "Çömlekçileri ve alışveriş caddeleriyle orta kesimin kenti.",
+  "tour": [
+   "Bridge control services",
+   "Lange Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bridge control services",
+      10.515741,
+      -61.40512,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Central glass",
+      10.516975,
+      -61.411514,
+      "Gezi noktası · Bridge control services ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "The Parish of St. Philip and St. James",
+      10.518589,
+      -61.414186,
+      "İbadethane · Bridge control services ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "The Potter's House Christian Church",
+      10.511954,
+      -61.407067,
+      "İbadethane · Bridge control services ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Kenny Cyrus Alkebu Lan Ile Ijuba",
+      10.52813,
+      -61.383839,
+      "İbadethane · Bridge control services ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "TEA",
+      10.517428,
+      -61.373164,
+      "Gezi noktası · Bridge control services ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Diane's Food Palace",
+      10.525857,
+      -61.401483,
+      "Restoran · Bridge control services ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Kool Spot Restaurant & Pub",
+      10.525883,
+      -61.400174,
+      "Restoran · Bridge control services ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Gifted Hands Sushi",
+      10.523494,
+      -61.414615,
+      "Restoran · Bridge control services ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Long Feng Chinese Restaurant",
+      10.53593,
+      -61.399171,
+      "Restoran · Bridge control services ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Linda's Bakery",
+      10.53044,
+      -61.408494,
+      "Fırın · Bridge control services ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Cold Stone Creamery",
+      10.529902,
+      -61.407931,
+      "Dondurmacı · Bridge control services ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Häagen-Dazs",
+      10.530524,
+      -61.409004,
+      "Dondurmacı · Bridge control services ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lange Park",
+      10.52006,
+      -61.399916,
+      "Park · Bridge control services ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Saith Park",
+      10.514296,
+      -61.41212,
+      "Park · Bridge control services ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "St. Charles Recreation Ground",
+      10.541299,
+      -61.41277,
+      "Park · Bridge control services ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Excellent Stores",
+      10.526157,
+      -61.408081,
+      "Mağaza · Bridge control services ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Chaguanas Market",
+      10.516242,
+      -61.412421,
+      "Pazar · Bridge control services ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Linzhe Department",
+      10.512634,
+      -61.409444,
+      "Mağaza · Bridge control services ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Arima",
+  "about": "Kakao geçmişi ve yerli halk mirasıyla kuzeydoğu kenti.",
+  "tour": [
+   "Santa Rosa Park",
+   "Santa Rosa Anglican Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "BEADS JAW",
+      10.641481,
+      -61.28177,
+      "Sanat eseri · Santa Rosa Park ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Cherish Frames - Caribbean Nostalgia",
+      10.644165,
+      -61.281829,
+      "Sanat galerisi · Santa Rosa Park ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Word Of Life",
+      10.640564,
+      -61.280424,
+      "İbadethane · Santa Rosa Park ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Maranatha Gospel Hall",
+      10.643184,
+      -61.281953,
+      "İbadethane · Santa Rosa Park ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Santa Rosa Anglican Church",
+      10.621921,
+      -61.266503,
+      "İbadethane · Santa Rosa Park ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "MammaMia",
+      10.609825,
+      -61.271353,
+      "Restoran · Santa Rosa Park ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Pak Mei Chinese Restaurant",
+      10.603472,
+      -61.269341,
+      "Restoran · Santa Rosa Park ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Sparta Burger and Sandwich Empire",
+      10.628986,
+      -61.274856,
+      "Restoran · Santa Rosa Park ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Fu Kang Chinese Restaurant",
+      10.641755,
+      -61.270929,
+      "Restoran · Santa Rosa Park ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rose shop",
+      10.616501,
+      -61.263027,
+      "Kafe · Santa Rosa Park ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Dianne's bakery",
+      10.636784,
+      -61.28058,
+      "Fırın · Santa Rosa Park ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "B's Ice Cream",
+      10.635249,
+      -61.28213,
+      "Dondurmacı · Santa Rosa Park ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Loveday House",
+      10.611365,
+      -61.27485,
+      "Seyir noktası · Santa Rosa Park ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Santa Rosa Park",
+      10.616667,
+      -61.266667,
+      "Park · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rose Park",
+      10.637,
+      -61.282377,
+      "Park · Santa Rosa Park ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "De Gannes St Park",
+      10.644049,
+      -61.28552,
+      "Park · Santa Rosa Park ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Arima Public Market",
+      10.63884,
+      -61.281347,
+      "Pazar · Santa Rosa Park ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Shops of Arima",
+      10.609541,
+      -61.271342,
+      "Alışveriş merkezi · Santa Rosa Park ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Glam Chic",
+      10.640142,
+      -61.281636,
+      "Hediyelik eşya · Santa Rosa Park ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Crown Point",
+  "about": "Tobago’da Store Bay ve Pigeon Point kumsallarının yanı.",
+  "tour": [
+   "Crown Point Lighthouse",
+   "Store Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sting Tourist Boat",
+      11.166945,
+      -60.824786,
+      "Gezi noktası · Crown Point Lighthouse ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "C&B Crowncordaans",
+      11.157172,
+      -60.817603,
+      "Sanat eseri · Crown Point Lighthouse ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Bethesda Gospel Hall",
+      11.157224,
+      -60.820039,
+      "İbadethane · Crown Point Lighthouse ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "St Francis Anglican Church",
+      11.157182,
+      -60.818317,
+      "İbadethane · Crown Point Lighthouse ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Moravian Church",
+      11.157261,
+      -60.821015,
+      "İbadethane · Crown Point Lighthouse ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café Coco",
+      11.158245,
+      -60.837307,
+      "Restoran · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Jade Monkey",
+      11.157419,
+      -60.837071,
+      "Restoran · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Kariwak Restaurant",
+      11.152887,
+      -60.836781,
+      "Restoran · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Paradise Travel&Grill Dinning",
+      11.163866,
+      -60.840129,
+      "Restoran · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sunset Cafe",
+      11.158698,
+      -60.838299,
+      "Kafe · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rosie's Home Style Bakery",
+      11.157598,
+      -60.824631,
+      "Fırın · Crown Point Lighthouse ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Rituals Coffee House",
+      11.152993,
+      -60.839812,
+      "Kafe · Crown Point Lighthouse ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Crown Point Lighthouse",
+      11.148333,
+      -60.845,
+      "Deniz feneri · Şehir turunun başlangıcı."
+     ],
+     [
+      "Buccoo Bay",
+      11.177778,
+      -60.811389,
+      "Seyir noktası · Crown Point Lighthouse ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Store Bay",
+      11.155793,
+      -60.841121,
+      "Su kıyısı · Crown Point Lighthouse ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pigeon Point Heritage Park",
+      11.166013,
+      -60.840703,
+      "Park · Crown Point Lighthouse ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Bon Accord Wetlands",
+      11.16484,
+      -60.826814,
+      "Doğa alanı · Crown Point Lighthouse ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Buccoo Reef",
+      11.180323,
+      -60.833632,
+      "Doğa alanı · Crown Point Lighthouse ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Crowne Point Shopping Plaza",
+      11.153993,
+      -60.837441,
+      "Alışveriş merkezi · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Things Natural",
+      11.158366,
+      -60.835907,
+      "Hediyelik eşya · Crown Point Lighthouse ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Shoppes @ West City",
+      11.157472,
+      -60.816568,
+      "Alışveriş merkezi · Crown Point Lighthouse ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,538 @@
+[
+ {
+  "city": "Portsmouth",
+  "about": "Indian River ve Cabrits Kalesi’yle kuzey kasabası.",
+  "tour": [
+   "Fort Shirley",
+   "Cabrits National Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fort Shirley",
+      15.5834,
+      -61.4734,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Al Ansaar Mosque",
+      15.555194,
+      -61.458889,
+      "İbadethane · Fort Shirley ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Calypso's Home",
+      15.572799,
+      -61.453727,
+      "Gezi noktası · Fort Shirley ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Indian River Boat Ride",
+      15.570701,
+      -61.456264,
+      "Gezi noktası · Fort Shirley ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Portsmouth Roman Catholic Church",
+      15.577693,
+      -61.456109,
+      "İbadethane · Fort Shirley ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "God's Family House of Worship",
+      15.57575,
+      -61.453523,
+      "İbadethane · Fort Shirley ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Guardhouse",
+      15.587252,
+      -61.470839,
+      "Tarihî kalıntılar · Fort Shirley ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Perroquette",
+      15.578871,
+      -61.458099,
+      "Restoran · Fort Shirley ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Big Papas Restaurant",
+      15.581796,
+      -61.460679,
+      "Restoran · Fort Shirley ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Iguana Cafe",
+      15.566609,
+      -61.457589,
+      "Restoran · Fort Shirley ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Delightful Snacket & Bar",
+      15.565456,
+      -61.457863,
+      "Restoran · Fort Shirley ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Poker Deck",
+      15.559803,
+      -61.450964,
+      "Kafe · Fort Shirley ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Possie Bakery",
+      15.576587,
+      -61.456608,
+      "Fırın · Fort Shirley ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Che's Ice Cream Parlor",
+      15.555131,
+      -61.457654,
+      "Kafe · Fort Shirley ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morne aux Diables",
+      15.6125,
+      -61.436,
+      "Yanardağ · Fort Shirley ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Douglas Bay",
+      15.6,
+      -61.483333,
+      "Seyir noktası · Fort Shirley ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Prince Rupert Bay",
+      15.566667,
+      -61.483333,
+      "Seyir noktası · Fort Shirley ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cabrits National Park",
+      15.586,
+      -61.473,
+      "Milli park · Fort Shirley ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Benjamin's Park",
+      15.57483,
+      -61.454462,
+      "Park · Fort Shirley ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ma Pau Entertainment Centre",
+      15.572226,
+      -61.455975,
+      "Mağaza · Fort Shirley ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Portsmouth Market",
+      15.577088,
+      -61.457798,
+      "Pazar · Fort Shirley ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Scotts Head",
+  "about": "Atlantik ile Karayip’in buluştuğu burundaki köy.",
+  "tour": [
+   "Morne Trois Pitons Milli Parkı",
+   "Dubuc Falls"
+  ],
+  "groups": [
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "3D Restaurant",
+      15.212535,
+      -61.368181,
+      "Restoran · Morne Trois Pitons Milli Parkı ile kuş uçuşu yaklaşık 10,9 km mesafede."
+     ],
+     [
+      "Chez Wen Cuisine",
+      15.213477,
+      -61.366791,
+      "Restoran · Morne Trois Pitons Milli Parkı ile kuş uçuşu yaklaşık 10,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Scotts Head Lighthouse",
+      15.215167,
+      -61.372694,
+      "Deniz feneri · Morne Trois Pitons Milli Parkı ile kuş uçuşu yaklaşık 11,2 km mesafede."
+     ],
+     [
+      "Morne Patates",
+      15.216667,
+      -61.366667,
+      "Tepe · Morne Trois Pitons Milli Parkı ile kuş uçuşu yaklaşık 10,5 km mesafede."
+     ],
+     [
+      "Dubuc Falls",
+      15.260775,
+      -61.304314,
+      "Seyir noktası · Morne Trois Pitons Milli Parkı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Morne Trois Pitons Milli Parkı",
+      15.266667,
+      -61.283333,
+      "Milli park · Şehir turunun başlangıcı."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Soufrière",
+  "about": "Sıcak suyun denize karıştığı koydaki köy.",
+  "tour": [
+   "Morne Plat Pays",
+   "2nd Sulphur Deposit"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rose's Lime Factory",
+      15.232499,
+      -61.360348,
+      "Tarihî kalıntılar · Morne Plat Pays ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "2nd Sulphur Deposit",
+      15.237949,
+      -61.347023,
+      "Gezi noktası · Morne Plat Pays ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Church of. St. Mark",
+      15.233208,
+      -61.361657,
+      "İbadethane · Morne Plat Pays ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bubble Beach",
+      15.232903,
+      -61.362119,
+      "Restoran · Morne Plat Pays ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "M by Smiles of Gourmets",
+      15.261648,
+      -61.369886,
+      "Restoran · Morne Plat Pays ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "The Fish Spot",
+      15.265193,
+      -61.376528,
+      "Restoran · Morne Plat Pays ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morne Plat Pays",
+      15.2495,
+      -61.3465,
+      "Yanardağ · Şehir turunun başlangıcı."
+     ],
+     [
+      "Loubiere",
+      15.266667,
+      -61.383333,
+      "Seyir noktası · Morne Plat Pays ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Morne Trois Pitons Milli Parkı",
+      15.266667,
+      -61.283333,
+      "Milli park · Morne Plat Pays ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bellevue Chopin Mall",
+      15.26672,
+      -61.345865,
+      "Alışveriş merkezi · Morne Plat Pays ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Laudat",
+  "about": "Boiling Lake yürüyüşünün ve göllerin başladığı dağ köyü.",
+  "tour": [
+   "Morne Watt",
+   "Valley of Desolation"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Interpretation room",
+      15.341156,
+      -61.309494,
+      "Müze · Morne Watt ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "screws sulphuric pools",
+      15.318397,
+      -61.33991,
+      "Gezi noktası · Morne Watt ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Valley of Desolation",
+      15.313912,
+      -61.300846,
+      "Gezi noktası · Morne Watt ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Morne Prosper Catholic Church",
+      15.310398,
+      -61.348209,
+      "İbadethane · Morne Watt ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cafe Mon Plezi",
+      15.331559,
+      -61.328795,
+      "Restoran · Morne Watt ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Papillote Gardens",
+      15.327229,
+      -61.338317,
+      "Restoran · Morne Watt ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "river rock cafe",
+      15.326608,
+      -61.340275,
+      "Restoran · Morne Watt ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Brunch & Munch",
+      15.324885,
+      -61.343874,
+      "Restoran · Morne Watt ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morne Watt",
+      15.307,
+      -61.305,
+      "Yanardağ · Şehir turunun başlangıcı."
+     ],
+     [
+      "Trafalgar Falls",
+      15.31667,
+      -61.35,
+      "Seyir noktası · Morne Watt ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Boeri Lake",
+      15.352042,
+      -61.320667,
+      "Seyir noktası · Morne Watt ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Morne Trois Pitons Milli Parkı",
+      15.266667,
+      -61.283333,
+      "Milli park · Morne Watt ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Morne Trois Pitons National Park",
+      15.344544,
+      -61.332765,
+      "Milli park · Morne Watt ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Calibishie",
+  "about": "Kırmızı kayalı kıyısı ve küçük adacıklarıyla kuzey köyü.",
+  "tour": [
+   "Morne Diablotins",
+   "Blackbeards Dairy"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Red Rocks",
+      15.595918,
+      -61.342506,
+      "Gezi noktası · Morne Diablotins ile kuş uçuşu yaklaşık 11,8 km mesafede."
+     ],
+     [
+      "Ruins Hampstead Estate",
+      15.593541,
+      -61.363465,
+      "Tarihî kalıntılar · Morne Diablotins ile kuş uçuşu yaklaşık 10,7 km mesafede."
+     ],
+     [
+      "Blackbeards Dairy",
+      15.583201,
+      -61.348659,
+      "Gezi noktası · Morne Diablotins ile kuş uçuşu yaklaşık 10,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Seaside Lounge",
+      15.593055,
+      -61.350274,
+      "Restoran · Morne Diablotins ile kuş uçuşu yaklaşık 11,2 km mesafede."
+     ],
+     [
+      "Red Rock Cuisine",
+      15.595215,
+      -61.343611,
+      "Restoran · Morne Diablotins ile kuş uçuşu yaklaşık 11,7 km mesafede."
+     ],
+     [
+      "Poz",
+      15.59197,
+      -61.338054,
+      "Restoran · Morne Diablotins ile kuş uçuşu yaklaşık 11,7 km mesafede."
+     ],
+     [
+      "Escape Beach Bar and Grill",
+      15.595985,
+      -61.338542,
+      "Restoran · Morne Diablotins ile kuş uçuşu yaklaşık 12,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morne Diablotins",
+      15.503333,
+      -61.397222,
+      "Yanardağ · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sandwich Bay",
+      15.6,
+      -61.4,
+      "Seyir noktası · Morne Diablotins ile kuş uçuşu yaklaşık 10,8 km mesafede."
+     ],
+     [
+      "Autrou Bay",
+      15.616667,
+      -61.4,
+      "Seyir noktası · Morne Diablotins ile kuş uçuşu yaklaşık 12,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

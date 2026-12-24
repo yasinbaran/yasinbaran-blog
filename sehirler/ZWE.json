@@ -1,0 +1,676 @@
+[
+ {
+  "city": "Victoria Şelalesi",
+  "about": "Zambezi’nin dev perdesine yürüyerek gidilen kasaba.",
+  "tour": [
+   "Victoria Falls National Park",
+   "Devil's Pool"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Statue of David Livingstone",
+      -17.922778,
+      25.847222,
+      "Anıt · Victoria Falls National Park ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Devil's Pool",
+      -17.924143,
+      25.85332,
+      "Gezi noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Jafuta Heritage Center",
+      -17.9246,
+      25.8404,
+      "Gezi noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Victoria Falls distances  plaque",
+      -17.928068,
+      25.838315,
+      "Anıt · Victoria Falls National Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Steam Loco",
+      -17.927369,
+      25.839876,
+      "Müze · Victoria Falls National Park ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Chipala Cultural Experience",
+      -17.928757,
+      25.839812,
+      "Gezi noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Zambezi Horse Trails",
+      -17.919779,
+      25.837569,
+      "Gezi noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Baines Restaurant",
+      -17.921285,
+      25.847198,
+      "Restoran · Victoria Falls National Park ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Three Monkeys",
+      -17.926976,
+      25.840107,
+      "Restoran · Victoria Falls National Park ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Indabelly restaurant",
+      -17.924562,
+      25.838454,
+      "Restoran · Victoria Falls National Park ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Comfort Catering",
+      -17.929293,
+      25.84008,
+      "Restoran · Victoria Falls National Park ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Lookout Café",
+      -17.92921,
+      25.8467,
+      "Kafe · Victoria Falls National Park ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "The Rainforest Cafe",
+      -17.925016,
+      25.847413,
+      "Kafe · Victoria Falls National Park ile kuş uçuşu yaklaşık 40 m mesafede."
+     ],
+     [
+      "Cyber Café",
+      -17.927895,
+      25.837993,
+      "Kafe · Victoria Falls National Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "8. Main Falls",
+      -17.924052,
+      25.849773,
+      "Seyir noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "13 Horse Shoe Falls",
+      -17.925384,
+      25.854961,
+      "Seyir noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "The log",
+      -17.92179,
+      25.847257,
+      "Seyir noktası · Victoria Falls National Park ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Victoria Falls National Park",
+      -17.9248,
+      25.8471,
+      "Park · Şehir turunun başlangıcı."
+     ],
+     [
+      "Art Africa Sculpture Park",
+      -17.926568,
+      25.839962,
+      "Park · Victoria Falls National Park ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "VICTORIA FALLS MUNICIPALITY",
+      -17.927665,
+      25.83876,
+      "Park · Victoria Falls National Park ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Elephants Walk Shopping and Art Centre",
+      -17.925088,
+      25.840659,
+      "Alışveriş merkezi · Victoria Falls National Park ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Vegetable Market",
+      -17.940103,
+      25.81903,
+      "Pazar · Victoria Falls National Park ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Chinotimba Market",
+      -17.935847,
+      25.833224,
+      "Alışveriş merkezi · Victoria Falls National Park ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bulawayo",
+  "about": "Geniş caddeleri ve doğa tarihi müzesiyle ikinci büyük şehir.",
+  "tour": [
+   "Bulawayo Railway Museum",
+   "Cathedral Basilica of the Immaculate Conception, Bulawayo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bulawayo Railway Museum",
+      -20.16371,
+      28.57417,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Natural History Museum of Zimbabwe",
+      -20.15578,
+      28.59654,
+      "Müze · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Cathedral Basilica of the Immaculate Conception, Bulawayo",
+      -20.155082,
+      28.578147,
+      "İbadethane · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "National Art Gallery",
+      -20.15306,
+      28.58292,
+      "Sanat galerisi · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Harvest House International Church",
+      -20.160448,
+      28.584135,
+      "İbadethane · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bulawayo Theatre",
+      -20.154949,
+      28.592311,
+      "Tiyatro · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Picassos Art",
+      -20.175559,
+      28.58951,
+      "Sanat galerisi · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dickies Restaurant",
+      -20.159108,
+      28.587627,
+      "Restoran · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Homies local food",
+      -20.148467,
+      28.585085,
+      "Restoran · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Homely House Restaurant",
+      -20.160599,
+      28.587182,
+      "Restoran · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "KaMaNdazi",
+      -20.156364,
+      28.587118,
+      "Restoran · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Indaba Book Cafe",
+      -20.15726,
+      28.58772,
+      "Kafe · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "So Sweet",
+      -20.156857,
+      28.585707,
+      "Şekerleme dükkânı · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Earth Cafe",
+      -20.16427,
+      28.591704,
+      "Kafe · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Intarayabatakati",
+      -20.1678,
+      28.5503,
+      "Tepe · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Selborne Park",
+      -20.173056,
+      28.630278,
+      "Park · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Centenary Park",
+      -20.156762,
+      28.592868,
+      "Park · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Hume Park",
+      -20.149646,
+      28.593174,
+      "Park · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "MZ Mall",
+      -20.156928,
+      28.587048,
+      "Alışveriş merkezi · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ramjis Complex",
+      -20.159582,
+      28.585444,
+      "Mağaza · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Meikles",
+      -20.153312,
+      28.584178,
+      "Alışveriş merkezi · Bulawayo Railway Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Masvingo",
+  "about": "Büyük Zimbabve’nin taş surlarına yakın kent.",
+  "tour": [
+   "Cathedral of Sts. Peter and Paul",
+   "EAG Art Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Sts. Peter and Paul",
+      -20.07031,
+      30.83344,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "EAG Art Museum",
+      -20.078061,
+      30.833023,
+      "Müze · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "St Theresa of Avila Catholic Church",
+      -20.085589,
+      30.847185,
+      "İbadethane · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chisa",
+      -20.07064,
+      30.835565,
+      "Restoran · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Continental",
+      -20.071728,
+      30.834213,
+      "Restoran · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Chicken Inn",
+      -20.073557,
+      30.834036,
+      "Restoran · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Bluebay",
+      -20.070463,
+      30.831263,
+      "Restoran · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Moira Jane's Blue Bird Cafe",
+      -20.06978,
+      30.83196,
+      "Kafe · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Richmond",
+      -20.016667,
+      30.812778,
+      "Tepe · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Simrac",
+      -20.073618,
+      30.832127,
+      "Market · Cathedral of Sts. Peter and Paul ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mutare",
+  "about": "Bvumba Dağları’nın eteğinde, doğu sınırındaki kent.",
+  "tour": [
+   "Mutare museum",
+   "The Civic Centre Complex"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mutare museum",
+      -18.971179,
+      32.667114,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Civic Centre Complex",
+      -18.974288,
+      32.665192,
+      "Gezi noktası · Mutare museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Holy Trinity Cathedral, Mutare",
+      -18.97706,
+      32.67265,
+      "İbadethane · Mutare museum ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Courtauld Theatre",
+      -18.974334,
+      32.665948,
+      "Tiyatro · Mutare museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Chikanga United Methodist Church",
+      -18.976571,
+      32.632211,
+      "İbadethane · Mutare museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mimach Restaurant",
+      -18.971777,
+      32.670298,
+      "Restoran · Mutare museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Green Coucal",
+      -18.966557,
+      32.673125,
+      "Restoran · Mutare museum ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Karen's Kitchen",
+      -18.974283,
+      32.673141,
+      "Restoran · Mutare museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Zimbo's Cafe",
+      -18.9759,
+      32.66665,
+      "Kafe · Mutare museum ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dangamvura",
+      -19.017222,
+      32.616944,
+      "Tepe · Mutare museum ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Christmas Pass",
+      -18.946136,
+      32.634432,
+      "Seyir noktası · Mutare museum ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Mutare Heights",
+      -18.942584,
+      32.625865,
+      "Seyir noktası · Mutare museum ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mutare Main Park Aloe Gardens",
+      -18.981618,
+      32.669125,
+      "Park · Mutare museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mutare Mart",
+      -18.97511,
+      32.668244,
+      "Mağaza · Mutare museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Meikles",
+      -18.975779,
+      32.668753,
+      "Mağaza · Mutare museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kariba",
+  "about": "Baraj gölünün kıyısında, su aygırlarıyla bilinen kasaba.",
+  "tour": [
+   "Kariba Gölü",
+   "Saint Barbara's R.C. Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kariba Community Church",
+      -16.521436,
+      28.791695,
+      "İbadethane · Kariba Gölü ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Saint Barbara's R.C. Church",
+      -16.525288,
+      28.801652,
+      "İbadethane · Kariba Gölü ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "ZPC Social Club",
+      -16.534537,
+      28.768391,
+      "Restoran · Kariba Gölü ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "ZPC Yatch Club",
+      -16.533912,
+      28.773386,
+      "Restoran · Kariba Gölü ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kariba Gölü",
+      -16.551,
+      28.81,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Anchorage Marina",
+      -16.53239,
+      28.775543,
+      "Liman · Kariba Gölü ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Andora Harbour",
+      -16.530173,
+      28.780795,
+      "Liman · Kariba Gölü ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Local Market",
+      -16.526224,
+      28.777646,
+      "Market · Kariba Gölü ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

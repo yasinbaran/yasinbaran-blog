@@ -1,0 +1,738 @@
+[
+ {
+  "city": "Dubrovnik",
+  "about": "Surların üstünden Adriyatik’e bakılan, mermer Stradun’uyla ünlü kent.",
+  "tour": [
+   "Rektör'ün Sarayı",
+   "Fort Lovrijenac"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rektör'ün Sarayı",
+      42.640278,
+      18.110833,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sponza Palace",
+      42.6411,
+      18.1106,
+      "Tarihî yapı · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Fort Lovrijenac",
+      42.640731,
+      18.104412,
+      "Tarihî yapı · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Big Onofrio's Fountain",
+      42.641528,
+      18.107222,
+      "Gezi noktası · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Maritime Museum",
+      42.6398,
+      18.1122,
+      "Müze · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Synagogue and Jewish Museum",
+      42.650556,
+      18.091389,
+      "Müze · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Dominican Monastery",
+      42.641583,
+      18.111439,
+      "İbadethane · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Barba",
+      42.641445,
+      18.109984,
+      "Restoran · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Pizzeria Tabasco",
+      42.642516,
+      18.111421,
+      "Restoran · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Konoba Tabak",
+      42.652248,
+      18.092369,
+      "Restoran · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Pizzeria La Luna",
+      42.6541,
+      18.0918,
+      "Restoran · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffe Bar Salvatore",
+      42.639298,
+      18.111713,
+      "Kafe · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Hedera",
+      42.646819,
+      18.100072,
+      "Kafe · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cogito Coffee",
+      42.642297,
+      18.113236,
+      "Kafe · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Danče Beach",
+      42.640611,
+      18.100789,
+      "Plaj · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Banje Beach",
+      42.641389,
+      18.115833,
+      "Plaj · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Srđ",
+      42.65,
+      18.11,
+      "Tepe · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gradac, Dubrovnik",
+      42.641422,
+      18.10263,
+      "Park · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Petka",
+      42.651036,
+      18.068103,
+      "Park · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Klaustar",
+      42.641871,
+      18.107802,
+      "Bahçe · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Adriatic Memories",
+      42.641311,
+      18.109396,
+      "Hediyelik eşya · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Mercante",
+      42.650946,
+      18.092878,
+      "Mağaza · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Game of Thrones",
+      42.641492,
+      18.108387,
+      "Hediyelik eşya · Rektör'ün Sarayı ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Split",
+  "about": "Diocletianus Sarayı’nın içinde hayatın sürdüğü Dalmaçya şehri.",
+  "tour": [
+   "Saint Domnius Katedrali",
+   "Croatian National Theatre in Split"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint Domnius Katedrali",
+      43.508056,
+      16.440278,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Diocletianus Sarayı",
+      43.508056,
+      16.438333,
+      "Tarihî yapı · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Stadion Poljud",
+      43.519444,
+      16.431667,
+      "Gezi noktası · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Archaeological Museum",
+      43.515556,
+      16.434444,
+      "Müze · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Jüpiter Tapınağı, Split",
+      43.508324,
+      16.439562,
+      "İbadethane · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Galerija Meštrović",
+      43.504306,
+      16.417917,
+      "Gezi noktası · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Croatian National Theatre in Split",
+      43.511111,
+      16.436944,
+      "Tiyatro · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Theatrum Bar & Food",
+      43.510912,
+      16.438034,
+      "Restoran · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Kod Joze",
+      43.510341,
+      16.441922,
+      "Restoran · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Pizzeria Kaleta",
+      43.511439,
+      16.436409,
+      "Restoran · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Sandwich Bar Rizzo",
+      43.510068,
+      16.436792,
+      "Restoran · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mikrofon",
+      43.52138,
+      16.441813,
+      "Kafe · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Boheme",
+      43.512487,
+      16.433315,
+      "Kafe · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Out",
+      43.512573,
+      16.432446,
+      "Kafe · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Beach at Bačvice",
+      43.50226,
+      16.44684,
+      "Plaj · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Sailing Club Mornar",
+      43.502118,
+      16.427827,
+      "Liman · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Nautika centar Nava",
+      43.502651,
+      16.428224,
+      "Liman · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Marjan",
+      43.508551,
+      16.409338,
+      "Park · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Getski vrtal",
+      43.508881,
+      16.440343,
+      "Bahçe · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Botanical Garden",
+      43.508161,
+      16.42146,
+      "Bahçe · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ribarnica",
+      43.509114,
+      16.437392,
+      "Alışveriş · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Pazar",
+      43.507363,
+      16.441673,
+      "Alışveriş · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Prima Grad",
+      43.510814,
+      16.438894,
+      "Mağaza · Saint Domnius Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zadar",
+  "about": "Dalgaların çaldığı Deniz Orgu ve Roma forumuyla bilinen yarımada kenti.",
+  "tour": [
+   "Aziz Donat Kilisesi",
+   "Morske orgulje"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Donat Kilisesi",
+      44.11581,
+      15.2244,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Morske orgulje",
+      44.117222,
+      15.22,
+      "Gezi noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Crkva Svetog Krševana",
+      44.1161,
+      15.2264,
+      "Gezi noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Kopnena Vrata",
+      44.11209,
+      15.22846,
+      "Gezi noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "St. Mary & St. Simeon",
+      44.1134,
+      15.2287,
+      "Gezi noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Sveta Marija",
+      44.1152,
+      15.2248,
+      "Gezi noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Narodni trg",
+      44.114252,
+      15.227631,
+      "Gezi noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Crazy Pizza",
+      44.113117,
+      15.226003,
+      "Restoran · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Barbakan",
+      44.11178,
+      15.226634,
+      "Restoran · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Foša",
+      44.111376,
+      15.228044,
+      "Restoran · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Kornat",
+      44.1185,
+      15.22291,
+      "Restoran · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Brazil",
+      44.116654,
+      15.220925,
+      "Kafe · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Barka",
+      44.120385,
+      15.225656,
+      "Kafe · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Pekarnica Pletenica",
+      44.111096,
+      15.228944,
+      "Fırın · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Uvala Gizi",
+      44.116667,
+      15.233333,
+      "Seyir noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Oštri rat Lighthouse",
+      44.13,
+      15.204167,
+      "Deniz feneri · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Uvala Sveta Jelena",
+      44.083333,
+      15.266667,
+      "Seyir noktası · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Perivoj Jarula",
+      44.113164,
+      15.23065,
+      "Park · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Zeleni trg",
+      44.115048,
+      15.223789,
+      "Park · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Perivoj Gospe od zdravlja",
+      44.117593,
+      15.222824,
+      "Park · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ribarnica",
+      44.115641,
+      15.228317,
+      "Pazar · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Tržnica City Galleria",
+      44.110988,
+      15.237699,
+      "Pazar · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Duck Boutique",
+      44.114501,
+      15.226938,
+      "Hediyelik eşya · Aziz Donat Kilisesi ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rovinj",
+  "about": "Denize uzanan burnun üstünde, renkli evleri ve çan kulesiyle İstirya kasabası.",
+  "tour": [
+   "St. Euphemia's Basilica",
+   "Balbi's Arch"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Euphemia's Basilica",
+      45.083194,
+      13.631111,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Balbi's Arch",
+      45.08216,
+      13.6342,
+      "Anıt · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Ecomuseum Batana",
+      45.08161,
+      13.63302,
+      "Müze · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Monkodonja",
+      45.070556,
+      13.698056,
+      "Tarihî kalıntılar · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Palim borcima i žrtvama fašističkog terora 1956",
+      45.083843,
+      13.63391,
+      "Anıt · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Galerija 2B",
+      45.082563,
+      13.632558,
+      "Sanat galerisi · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Atelier Dr",
+      45.081021,
+      13.637354,
+      "Sanat galerisi · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Paštrik",
+      45.077362,
+      13.639221,
+      "Restoran · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Konoba Volley",
+      45.089835,
+      13.641323,
+      "Restoran · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bošket",
+      45.087854,
+      13.642396,
+      "Restoran · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Cap Aureo",
+      45.075903,
+      13.637204,
+      "Restoran · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "sweet corner",
+      45.080991,
+      13.636367,
+      "Şekerleme dükkânı · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Bistro Plaža",
+      45.076475,
+      13.628245,
+      "Kafe · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Dan i Noč",
+      45.081169,
+      13.63958,
+      "Fırın · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lighthouse Rovinj",
+      45.084167,
+      13.629444,
+      "Deniz feneri · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Uvala Valdebora",
+      45.089444,
+      13.633333,
+      "Seyir noktası · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Rt Muntrav",
+      45.06694,
+      13.62722,
+      "Seyir noktası · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Golden Cape Forest Park",
+      45.067116,
+      13.636632,
+      "Park · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Park hrvatskih branitelja Domovinskog rata",
+      45.085695,
+      13.643786,
+      "Park · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Geological Park Fantasia Monfiorenzo",
+      45.081218,
+      13.669959,
+      "Park · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tržnica",
+      45.083343,
+      13.633502,
+      "Pazar · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "rovinj ház",
+      45.08529,
+      13.646505,
+      "Hediyelik eşya · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Retail Park Rovinj",
+      45.089573,
+      13.657368,
+      "Alışveriş merkezi · St. Euphemia's Basilica ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

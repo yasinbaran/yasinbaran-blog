@@ -1,0 +1,968 @@
+[
+ {
+  "city": "Tiraspol",
+  "about": "Transdinyester’in merkezi, Sovyet dönemi anıtlarının hâlâ caddelerde durduğu kent.",
+  "tour": [
+   "Supreme Soviet",
+   "The Christmas Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Supreme Soviet",
+      46.83664,
+      29.60659,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Christmas Cathedral",
+      46.83903,
+      29.6143,
+      "İbadethane · Supreme Soviet ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "T-34 Tank Monument",
+      46.83549,
+      29.60884,
+      "Anıt · Supreme Soviet ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Suvorov Square",
+      46.8363,
+      29.6111,
+      "Gezi noktası · Supreme Soviet ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Church of the Nativity, Tiraspol",
+      46.8375,
+      29.6144,
+      "İbadethane · Supreme Soviet ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Kotovsky Museum in Tiraspol",
+      46.83627,
+      29.62253,
+      "Müze · Supreme Soviet ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "House of Soviets",
+      46.83725,
+      29.62814,
+      "Gezi noktası · Supreme Soviet ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fast-Food Like . Tiraspol",
+      46.835087,
+      29.620331,
+      "Restoran · Supreme Soviet ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Royal Club Veranda Restaurant",
+      46.8402,
+      29.6272,
+      "Restoran · Supreme Soviet ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "La Placinte",
+      46.836003,
+      29.633894,
+      "Restoran · Supreme Soviet ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "T-Bone",
+      46.840934,
+      29.63062,
+      "Restoran · Supreme Soviet ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sport",
+      46.841547,
+      29.632578,
+      "Kafe · Supreme Soviet ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Coffee&Vinyl",
+      46.837139,
+      29.624516,
+      "Kafe · Supreme Soviet ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Cafe au lait",
+      46.834772,
+      29.624618,
+      "Kafe · Supreme Soviet ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lacul Liman",
+      46.79111,
+      29.58917,
+      "Seyir noktası · Supreme Soviet ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Pond with swans",
+      46.837833,
+      29.613599,
+      "Seyir noktası · Supreme Soviet ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Victory Park, Tiraspol",
+      46.838517,
+      29.6387,
+      "Park · Supreme Soviet ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Yekaterininskiy Park",
+      46.837448,
+      29.610488,
+      "Park · Supreme Soviet ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Vavilov Square",
+      46.828056,
+      29.643624,
+      "Park · Supreme Soviet ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Green Market Center",
+      46.83918,
+      29.61151,
+      "Pazar · Supreme Soviet ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Minsk",
+      46.835705,
+      29.614913,
+      "Mağaza · Supreme Soviet ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "House of Books",
+      46.836677,
+      29.620358,
+      "Kitapçı · Supreme Soviet ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bender",
+  "about": "Dinyester kıyısındaki Osmanlı kalesiyle bilinen şehir.",
+  "tour": [
+   "Bender Kalesi",
+   "Transfiguration Cathedral, Bender"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bender Kalesi",
+      46.82855,
+      29.481114,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Transfiguration Cathedral, Bender",
+      46.823906,
+      29.482281,
+      "İbadethane · Bender Kalesi ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Podolsky Regiment monument, Bender",
+      46.8333,
+      29.485667,
+      "Anıt · Bender Kalesi ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Memorial to the Defenders of Pridnestrovie",
+      46.830372,
+      29.48826,
+      "Anıt · Bender Kalesi ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Black Fence",
+      46.826128,
+      29.471746,
+      "Gezi noktası · Bender Kalesi ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Statue of Pavel Tcacenco, Bender",
+      46.821336,
+      29.487617,
+      "Anıt · Bender Kalesi ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Saint Alexander Nevsky Orthodox church in Bender",
+      46.83578,
+      29.48697,
+      "İbadethane · Bender Kalesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Santorini",
+      46.827036,
+      29.490089,
+      "Restoran · Bender Kalesi ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Smak",
+      46.826529,
+      29.479886,
+      "Restoran · Bender Kalesi ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Stariye Bendery",
+      46.816828,
+      29.4731,
+      "Restoran · Bender Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Făt-Frumos",
+      46.824279,
+      29.476056,
+      "Restoran · Bender Kalesi ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chill Out",
+      46.824885,
+      29.489445,
+      "Kafe · Bender Kalesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Bon-Appetit",
+      46.824056,
+      29.477987,
+      "Şekerleme dükkânı · Bender Kalesi ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Magic Coffee",
+      46.822455,
+      29.481876,
+      "Kafe · Bender Kalesi ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vozdvizhensky Square",
+      46.820091,
+      29.473212,
+      "Park · Bender Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Gorky Park",
+      46.817969,
+      29.47376,
+      "Park · Bender Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Market",
+      46.824995,
+      29.483566,
+      "Pazar · Bender Kalesi ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Poisk",
+      46.823644,
+      29.479709,
+      "Kitapçı · Bender Kalesi ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Souvenirs",
+      46.822349,
+      29.483619,
+      "Hediyelik eşya · Bender Kalesi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Orhei",
+  "about": "Kayaya oyulmuş manastırıyla Orheiul Vechi vadisine giderken uğranan kasaba.",
+  "tour": [
+   "Vasile Lupu Monument",
+   "Roman Catholic Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Vasile Lupu Monument",
+      47.37822,
+      28.82486,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roman Catholic Church",
+      47.374064,
+      28.823894,
+      "İbadethane · Vasile Lupu Monument ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "St. Dumitru Church",
+      47.3708,
+      28.8181,
+      "İbadethane · Vasile Lupu Monument ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Monument to Soviet soldiers in Orhei",
+      47.380999,
+      28.825326,
+      "Anıt · Vasile Lupu Monument ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Our Lady of Kazan church in Orhei",
+      47.380514,
+      28.823232,
+      "İbadethane · Vasile Lupu Monument ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Grave of Comarovski-Tulcinski",
+      47.384459,
+      28.822731,
+      "Anıt · Vasile Lupu Monument ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Orheiland",
+      47.3881,
+      28.8288,
+      "Gezi noktası · Vasile Lupu Monument ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dolce Vita",
+      47.37767,
+      28.8245,
+      "Restoran · Vasile Lupu Monument ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Restaurant Versailles",
+      47.37905,
+      28.82501,
+      "Restoran · Vasile Lupu Monument ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Chateau Vartely",
+      47.380285,
+      28.834321,
+      "Restoran · Vasile Lupu Monument ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Pizza Family",
+      47.375657,
+      28.822626,
+      "Restoran · Vasile Lupu Monument ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Strada",
+      47.378755,
+      28.822492,
+      "Kafe · Vasile Lupu Monument ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Vart Coffee",
+      47.387164,
+      28.811426,
+      "Kafe · Vasile Lupu Monument ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "orcar SRL",
+      47.375014,
+      28.822256,
+      "Kafe · Vasile Lupu Monument ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Scuarul „Mihai Eminescu”",
+      47.378298,
+      28.821666,
+      "Park · Vasile Lupu Monument ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Parcul Ivanos",
+      47.375188,
+      28.827122,
+      "Park · Vasile Lupu Monument ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Parcul Nordic",
+      47.392056,
+      28.82422,
+      "Park · Vasile Lupu Monument ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Librarius",
+      47.377477,
+      28.823571,
+      "Kitapçı · Vasile Lupu Monument ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Cărți",
+      47.378214,
+      28.823994,
+      "Kitapçı · Vasile Lupu Monument ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Soroca",
+  "about": "Dinyester kıyısındaki yuvarlak kalesi ve tepedeki Roman konaklarıyla tanınır.",
+  "tour": [
+   "Soroca Fortress",
+   "Grigore Vieru Central Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Soroca Fortress",
+      48.16135,
+      28.30534,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Candle of Gratitude",
+      48.13721,
+      28.30466,
+      "Gezi noktası · Soroca Fortress ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Saint Theodore Stratelates Church",
+      48.16169,
+      28.28311,
+      "İbadethane · Soroca Fortress ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Dormition of the Mother of God Cathedral",
+      48.162414,
+      28.302162,
+      "İbadethane · Soroca Fortress ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Nicolae Bulat Museum of History and Ethnography",
+      48.15547,
+      28.30228,
+      "Müze · Soroca Fortress ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Saint Demetrius Church",
+      48.167421,
+      28.306903,
+      "İbadethane · Soroca Fortress ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Bechir's Cave",
+      48.136313,
+      28.305563,
+      "Gezi noktası · Soroca Fortress ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Briz",
+      48.15925,
+      28.29996,
+      "Restoran · Soroca Fortress ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Salat",
+      48.15736,
+      28.30172,
+      "Restoran · Soroca Fortress ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "La Cetatea Veche",
+      48.16036,
+      28.30413,
+      "Restoran · Soroca Fortress ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Pizzeria Victoria",
+      48.157816,
+      28.300899,
+      "Restoran · Soroca Fortress ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "COFFEEIN",
+      48.161823,
+      28.304905,
+      "Kafe · Soroca Fortress ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Dulcinella",
+      48.15301,
+      28.300357,
+      "Şekerleme dükkânı · Soroca Fortress ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Paradis",
+      48.157677,
+      28.301629,
+      "Kafe · Soroca Fortress ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cosăuți landscape reserve",
+      48.201361,
+      28.235691,
+      "Seyir noktası · Soroca Fortress ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mihai Eminescu Park",
+      48.15319,
+      28.29913,
+      "Park · Soroca Fortress ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Grigore Vieru Central Park",
+      48.15685,
+      28.30101,
+      "Park · Soroca Fortress ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Grădina Publică „Petru Rareș“",
+      48.160636,
+      28.304499,
+      "Park · Soroca Fortress ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Soroca Central Market",
+      48.15949,
+      28.3017,
+      "Pazar · Soroca Fortress ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Linella",
+      48.15601,
+      28.30365,
+      "Alışveriş · Soroca Fortress ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Piața Soroca",
+      48.148035,
+      28.304107,
+      "Pazar · Soroca Fortress ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bălți",
+  "about": "Kuzeyin en büyük kenti. Katedral ve geniş meydan çevresinde kısa bir yürüyüş için uygun.",
+  "tour": [
+   "Sts. Constantine and Helen Cathedral",
+   "Maria Square"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sts. Constantine and Helen Cathedral",
+      47.7544,
+      27.9197,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bălți National Theatre Vasile Alecsandri",
+      47.76028,
+      27.92537,
+      "Tiyatro · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Archangels Church in Bălți",
+      47.7622,
+      27.9308,
+      "İbadethane · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Saint Nicholas Cathedral, Bălți",
+      47.763503,
+      27.928392,
+      "İbadethane · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Alley of Classics, Bălţi",
+      47.766667,
+      27.916667,
+      "Anıt · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Stephen the Great Monument",
+      47.762311,
+      27.928296,
+      "Anıt · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "musée d'histoire et d'ethnographie de Bălți",
+      47.76158,
+      27.91776,
+      "Müze · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Burger House",
+      47.762915,
+      27.933029,
+      "Restoran · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "La Placinte",
+      47.762356,
+      27.926731,
+      "Restoran · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Nunta",
+      47.771262,
+      27.935851,
+      "Restoran · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Pizza de Italia",
+      47.759104,
+      27.912076,
+      "Restoran · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Oliva",
+      47.761275,
+      27.928448,
+      "Kafe · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Gelart",
+      47.761469,
+      27.927654,
+      "Dondurmacı · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Coffee Room 3/23",
+      47.760687,
+      27.927831,
+      "Kafe · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central Park, Bălți",
+      47.760832,
+      27.930237,
+      "Park · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Maria Square",
+      47.755278,
+      27.925278,
+      "Park · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Scuarul „Taras Șevcenco”",
+      47.756601,
+      27.920911,
+      "Park · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "DHL",
+      47.763453,
+      27.931033,
+      "Mağaza · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "BASM",
+      47.759479,
+      27.920712,
+      "Mağaza · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Piața Centrală",
+      47.759742,
+      27.928099,
+      "Pazar · Sts. Constantine and Helen Cathedral ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Komrat",
+  "about": "Gagavuz bölgesinin merkezi, bölge müzesi ve sarı katedraliyle bilinir.",
+  "tour": [
+   "Comrat Regional History Museum",
+   "World War II memorial in Comrat"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Comrat Regional History Museum",
+      46.30219,
+      28.65609,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "World War II memorial in Comrat",
+      46.295084,
+      28.651488,
+      "Anıt · Comrat Regional History Museum ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Alley of Gagauzian Glory",
+      46.30009,
+      28.65368,
+      "Gezi noktası · Comrat Regional History Museum ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Casa de cultură Comrat",
+      46.29853,
+      28.655085,
+      "Sanat galerisi · Comrat Regional History Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Galeria de artă",
+      46.300728,
+      28.657917,
+      "Sanat galerisi · Comrat Regional History Museum ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Comrat Wines",
+      46.301651,
+      28.675073,
+      "Gezi noktası · Comrat Regional History Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mănăstirea „Icoana Maicii Domnului de la Iviron\" din Comrat",
+      46.305412,
+      28.637913,
+      "İbadethane · Comrat Regional History Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Andy's Pizza",
+      46.30169,
+      28.65631,
+      "Restoran · Comrat Regional History Museum ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Vodolei",
+      46.2969,
+      28.65616,
+      "Restoran · Comrat Regional History Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Atlantida",
+      46.29211,
+      28.654956,
+      "Restoran · Comrat Regional History Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Manavi",
+      46.296247,
+      28.654624,
+      "Restoran · Comrat Regional History Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dulcinella",
+      46.298501,
+      28.658121,
+      "Şekerleme dükkânı · Comrat Regional History Museum ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Boulevard",
+      46.298956,
+      28.656904,
+      "Kafe · Comrat Regional History Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Eltamina",
+      46.310508,
+      28.657504,
+      "Kafe · Comrat Regional History Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parcul Central",
+      46.299768,
+      28.657043,
+      "Park · Comrat Regional History Museum ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Piața de sud",
+      46.300372,
+      28.655337,
+      "Pazar · Comrat Regional History Museum ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Electron",
+      46.298608,
+      28.657488,
+      "Mağaza · Comrat Regional History Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Budjac",
+      46.29942,
+      28.659098,
+      "Pazar · Comrat Regional History Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

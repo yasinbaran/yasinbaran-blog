@@ -1,0 +1,616 @@
+[
+ {
+  "city": "Hargeisa",
+  "about": "Savaş anıtı uçağı ve deve pazarıyla Somaliland’in merkezi.",
+  "tour": [
+   "National Museum of Somaliland",
+   "Jama Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Museum of Somaliland",
+      9.561507,
+      44.066059,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Naasa Hablood",
+      9.593611,
+      44.120833,
+      "Gezi noktası · National Museum of Somaliland ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Ali Matan Mosque",
+      9.561778,
+      44.068278,
+      "İbadethane · National Museum of Somaliland ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "MiG Jet memorial",
+      9.561533,
+      44.065324,
+      "Anıt · National Museum of Somaliland ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Jama Mosque",
+      9.56088,
+      44.071706,
+      "İbadethane · National Museum of Somaliland ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Saryan Museum",
+      9.563581,
+      44.049146,
+      "Müze · National Museum of Somaliland ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Somaliland Independence Monument",
+      9.546837,
+      44.074933,
+      "Anıt · National Museum of Somaliland ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Damal Restaurant",
+      9.561719,
+      44.064731,
+      "Restoran · National Museum of Somaliland ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Caare",
+      9.56038,
+      44.072675,
+      "Restoran · National Museum of Somaliland ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Maamuus",
+      9.560221,
+      44.087598,
+      "Restoran · National Museum of Somaliland ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Dalxiis Restaurant",
+      9.557089,
+      44.068072,
+      "Restoran · National Museum of Somaliland ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "GolJAno",
+      9.547805,
+      44.075148,
+      "Kafe · National Museum of Somaliland ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Purple coffee corner",
+      9.563813,
+      44.060229,
+      "Kafe · National Museum of Somaliland ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Shukriya Ice Cream and Coffee",
+      9.541552,
+      44.075925,
+      "Dondurmacı · National Museum of Somaliland ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Caawiye GPS",
+      9.561665,
+      44.069343,
+      "Seyir noktası · National Museum of Somaliland ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "POLABIJĂ",
+      9.558756,
+      44.058824,
+      "Seyir noktası · National Museum of Somaliland ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "TAYO PLASTIC FACTORY (ENG:SHIBIIN)0634423496",
+      9.563792,
+      44.069204,
+      "Seyir noktası · National Museum of Somaliland ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Guri Samo Park",
+      9.556095,
+      44.072068,
+      "Park · National Museum of Somaliland ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Total Round  , Shimbirta",
+      9.552069,
+      44.070035,
+      "Park · National Museum of Somaliland ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Colonel Adam Ruush Farmland",
+      9.553339,
+      44.090114,
+      "Bahçe · National Museum of Somaliland ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Waheen Market",
+      9.563173,
+      44.069963,
+      "Pazar · National Museum of Somaliland ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Central Market",
+      9.560327,
+      44.068424,
+      "Pazar · National Museum of Somaliland ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Livestock Market",
+      9.553111,
+      44.080382,
+      "Pazar · National Museum of Somaliland ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Berbera",
+  "about": "Osmanlı mahallesi ve Aden Körfezi kumsallarıyla liman kenti.",
+  "tour": [
+   "Hal shiping agence",
+   "Masaajidka Berbera Central Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hal shiping agence",
+      10.441781,
+      45.010681,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masaajidka Berbera Central Mosque",
+      10.445521,
+      45.007591,
+      "İbadethane · Hal shiping agence ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Cawl fuestion",
+      10.440309,
+      45.009286,
+      "Gezi noktası · Hal shiping agence ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Elmi Boodhari",
+      10.444888,
+      45.016383,
+      "Anıt · Hal shiping agence ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Boat zero berbera",
+      10.448138,
+      45.009688,
+      "Gezi noktası · Hal shiping agence ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Main zero berbera",
+      10.426592,
+      45.008159,
+      "Gezi noktası · Hal shiping agence ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Nag fish berbera",
+      10.444497,
+      45.006727,
+      "Sanat eseri · Hal shiping agence ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al Yemen Alsa",
+      10.435671,
+      45.008792,
+      "Restoran · Hal shiping agence ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Fadxul khayr fish restaurant",
+      10.443801,
+      45.010622,
+      "Restoran · Hal shiping agence ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Hebsoor Restaurant",
+      10.446856,
+      45.006706,
+      "Restoran · Hal shiping agence ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Cali shop and water drinking",
+      10.442292,
+      45.012633,
+      "Hızlı yemek · Hal shiping agence ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "fadhi ku ceesha",
+      10.442034,
+      45.009651,
+      "Seyir noktası · Hal shiping agence ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Telesom Berbera tower port",
+      10.43919,
+      44.999683,
+      "Seyir noktası · Hal shiping agence ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Guriga ashwaaq c.kariim shibiin",
+      10.437713,
+      45.029306,
+      "Seyir noktası · Hal shiping agence ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Berbera Fish Market",
+      10.447853,
+      45.008208,
+      "Pazar · Hal shiping agence ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Qoto",
+      10.439385,
+      45.010386,
+      "Hediyelik eşya · Hal shiping agence ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bosaso",
+  "about": "Aden Körfezi’ndeki ticaret limanı.",
+  "tour": [
+   "Mosylon",
+   "Beerta Rays ( Colaad)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mosylon",
+      11.283333,
+      49.183333,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masjid AlAQSA",
+      11.28151,
+      49.178742,
+      "İbadethane · Mosylon ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "masjid Rawda",
+      11.279122,
+      49.18328,
+      "İbadethane · Mosylon ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "masjid alnuur",
+      11.284861,
+      49.182626,
+      "İbadethane · Mosylon ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "shaaha dhalinyarada",
+      11.278212,
+      49.181955,
+      "Restoran · Mosylon ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Maqaaxida saba",
+      11.283036,
+      49.17879,
+      "Restoran · Mosylon ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Aden nineteen ice cream",
+      11.281584,
+      49.185126,
+      "Dondurmacı · Mosylon ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "One seven",
+      11.286203,
+      49.198569,
+      "Kafe · Mosylon ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Areef",
+      11.267222,
+      49.15,
+      "Tepe · Mosylon ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Beerta Rays ( Colaad)",
+      11.277491,
+      49.185973,
+      "Park · Mosylon ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bosaso Mall",
+      11.287202,
+      49.183264,
+      "Alışveriş merkezi · Mosylon ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kismayo",
+  "about": "Hint Okyanusu kıyısındaki güney limanı.",
+  "tour": [
+   "Kismayo National Park",
+   "Kismayo Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "BRDM-2 Wreck",
+      -0.365663,
+      42.543869,
+      "Gezi noktası · Kismayo National Park ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Olympic",
+      -0.352199,
+      42.552297,
+      "Gezi noktası · Kismayo National Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Catholic mission",
+      -0.363099,
+      42.544062,
+      "İbadethane · Kismayo National Park ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Aargada Mosque",
+      -0.356613,
+      42.550172,
+      "İbadethane · Kismayo National Park ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Sheikh Yasin Mosque",
+      -0.350096,
+      42.547678,
+      "İbadethane · Kismayo National Park ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "shibiin",
+      -0.363533,
+      42.542834,
+      "Seyir noktası · Kismayo National Park ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kismayo National Park",
+      -0.358173,
+      42.545365,
+      "Milli park · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kismayo Park",
+      -0.36393,
+      42.545076,
+      "Park · Kismayo National Park ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fish Market",
+      -0.366114,
+      42.541836,
+      "Pazar · Kismayo National Park ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Argo Market",
+      -0.355836,
+      42.547817,
+      "Pazar · Kismayo National Park ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Garowe",
+  "about": "Puntland’in yönetim merkezi olan iç kesim kenti.",
+  "tour": [
+   "Haji Ali Mosque",
+   "Beerta Dawladda Hoose Growe"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Haji Ali Mosque",
+      8.400526,
+      48.484728,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sahaba Mosque",
+      8.403384,
+      48.480381,
+      "İbadethane · Haji Ali Mosque ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Masjid Jaamac",
+      8.406781,
+      48.483444,
+      "İbadethane · Haji Ali Mosque ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al rahma",
+      8.399707,
+      48.483278,
+      "Restoran · Haji Ali Mosque ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "one seven",
+      8.400513,
+      48.466213,
+      "Kafe · Haji Ali Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Barxada",
+      8.406271,
+      48.481953,
+      "Seyir noktası · Haji Ali Mosque ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Beerta Dawladda Hoose Growe",
+      8.404674,
+      48.480821,
+      "Park · Haji Ali Mosque ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Animal Market",
+      8.405656,
+      48.488304,
+      "Pazar · Haji Ali Mosque ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

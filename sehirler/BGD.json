@@ -1,0 +1,856 @@
+[
+ {
+  "city": "Chittagong",
+  "about": "Tepeleri, limanı ve etnoloji müzesiyle ülkenin ikinci büyük şehri.",
+  "tour": [
+   "Chatteshwari Temple",
+   "Cheragi Pahar"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Chatteshwari Temple",
+      22.35275,
+      91.82605,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cheragi Pahar",
+      22.343725,
+      91.83149,
+      "Gezi noktası · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ethnological Museum",
+      22.328048,
+      91.814998,
+      "Müze · Chatteshwari Temple ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Masjid-e-Siraj ud-Daulah",
+      22.349819,
+      91.838137,
+      "İbadethane · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bangladesh Railway Museum",
+      22.354288,
+      91.801393,
+      "Müze · Chatteshwari Temple ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Chittagong Zoo",
+      22.366524,
+      91.796037,
+      "Gezi noktası · Chatteshwari Temple ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Anderkilla Shahi Jame Mosque",
+      22.34101,
+      91.83671,
+      "İbadethane · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Royal Hut",
+      22.346435,
+      91.823808,
+      "Restoran · Chatteshwari Temple ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Burgwich town",
+      22.35742,
+      91.822929,
+      "Restoran · Chatteshwari Temple ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Mezzan Haile Ayun",
+      22.359672,
+      91.834043,
+      "Restoran · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Handi Indian Bistro",
+      22.356715,
+      91.819209,
+      "Restoran · Chatteshwari Temple ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Barcode Cafe",
+      22.360378,
+      91.818807,
+      "Kafe · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cafe Milano",
+      22.327055,
+      91.810345,
+      "Kafe · Chatteshwari Temple ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Farukia Bakery & Sweets",
+      22.332918,
+      91.812041,
+      "Şekerleme dükkânı · Chatteshwari Temple ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Batali Hill",
+      22.343842,
+      91.814968,
+      "Seyir noktası · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Foy's Lake",
+      22.373485,
+      91.78332,
+      "Seyir noktası · Chatteshwari Temple ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Foy's Lake Concord",
+      22.365901,
+      91.796943,
+      "Seyir noktası · Chatteshwari Temple ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jamboree Park",
+      22.324226,
+      91.808335,
+      "Park · Chatteshwari Temple ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Laldighi Park",
+      22.337478,
+      91.837548,
+      "Park · Chatteshwari Temple ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "DC Hill Park",
+      22.342067,
+      91.829846,
+      "Park · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ameen Center",
+      22.348074,
+      91.819325,
+      "Alışveriş · Chatteshwari Temple ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Mimi Super Market",
+      22.361108,
+      91.826767,
+      "Pazar · Chatteshwari Temple ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Baatighar",
+      22.346943,
+      91.834041,
+      "Alışveriş · Chatteshwari Temple ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cox's Bazar",
+  "about": "Çok uzun kumsalıyla tanınan güneydoğu sahil kenti.",
+  "tour": [
+   "Ajgobi Mosque",
+   "Crown Plaza"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ajgobi Mosque",
+      21.43184,
+      92.002931,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Laldighi Jame Masjid",
+      21.443962,
+      91.97476,
+      "İbadethane · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Badar Mokam Jame Masjid",
+      21.445784,
+      91.97329,
+      "İbadethane · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Cox's Bazar Cultural Center",
+      21.428572,
+      91.976107,
+      "Sanat galerisi · Ajgobi Mosque ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Jaws",
+      21.416048,
+      91.984341,
+      "Sanat eseri · Ajgobi Mosque ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "EFC-A Live Fish Restaurant",
+      21.434519,
+      91.971488,
+      "Restoran · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Jhaubon",
+      21.441924,
+      91.97064,
+      "Restoran · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Red Chilli",
+      21.442554,
+      91.970136,
+      "Restoran · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Niribili",
+      21.442643,
+      91.973189,
+      "Restoran · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Eagle's Square",
+      21.446598,
+      91.961274,
+      "Kafe · Ajgobi Mosque ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Salt Bistro & Cafe",
+      21.427369,
+      91.977727,
+      "Kafe · Ajgobi Mosque ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cox's Bazar Beach",
+      21.43,
+      91.96,
+      "Plaj · Ajgobi Mosque ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Laboni Beach",
+      21.42654,
+      91.97111,
+      "Plaj · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Sugandha Beach",
+      21.421224,
+      91.973812,
+      "Plaj · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Crown Plaza",
+      21.421146,
+      91.981192,
+      "Bahçe · Ajgobi Mosque ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Firoza Shopping Complex",
+      21.443737,
+      91.977528,
+      "Pazar · Ajgobi Mosque ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Burmese Market",
+      21.428148,
+      91.972668,
+      "Pazar · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Mussel (Jhinuk) Market",
+      21.42667,
+      91.972663,
+      "Pazar · Ajgobi Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sylhet",
+  "about": "Çay bahçeleri ve türbeleriyle bilinen kuzeydoğu şehri.",
+  "tour": [
+   "Ali Amjad's Clock",
+   "Museum of Rajas'"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ali Amjad's Clock",
+      24.888352,
+      91.867794,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Rajas'",
+      24.894916,
+      91.865088,
+      "Müze · Ali Amjad's Clock ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Sylhet Central Shaheed Minar",
+      24.898242,
+      91.868653,
+      "Anıt · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Shah Jalal Dargah",
+      24.910403,
+      91.867462,
+      "Gezi noktası · Ali Amjad's Clock ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Osmany Museum",
+      24.894,
+      91.8773,
+      "Müze · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Madani Chattar",
+      24.8994,
+      91.8748,
+      "Anıt · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Shri Shail",
+      24.865,
+      91.8756,
+      "İbadethane · Ali Amjad's Clock ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Alpain Restaurant",
+      24.899375,
+      91.86987,
+      "Restoran · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Langthurai Chaineese Restaurant",
+      24.899288,
+      91.870176,
+      "Restoran · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "La Minte",
+      24.8972,
+      91.873839,
+      "Restoran · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Aahar Restaurent",
+      24.890364,
+      91.867628,
+      "Restoran · Ali Amjad's Clock ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sip Coffee",
+      24.898874,
+      91.874837,
+      "Kafe · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rajdhany Bakery Goli",
+      24.911456,
+      91.8737,
+      "Fırın · Ali Amjad's Clock ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Café La Vista",
+      24.895512,
+      91.871114,
+      "Kafe · Ali Amjad's Clock ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gotatikor Lake",
+      24.875716,
+      91.888366,
+      "Su kıyısı · Ali Amjad's Clock ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Khadimnagar National Park",
+      24.897778,
+      91.871389,
+      "Milli park · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bongobir Osmani Shishu Uddan",
+      24.89281,
+      91.87587,
+      "Park · Ali Amjad's Clock ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Lakkatura Tea Garden",
+      24.91233,
+      91.889035,
+      "Bahçe · Ali Amjad's Clock ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aarong",
+      24.894637,
+      91.873236,
+      "Alışveriş · Ali Amjad's Clock ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Shukriya Market",
+      24.894344,
+      91.869628,
+      "Pazar · Ali Amjad's Clock ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Deshidosh",
+      24.896494,
+      91.878466,
+      "Alışveriş · Ali Amjad's Clock ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Khulna",
+  "about": "Sundarbans mangrov ormanına giden teknelerin hazırlık noktası.",
+  "tour": [
+   "Divisional Museum, Khulna",
+   "Shahid Hadis Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Divisional Museum, Khulna",
+      22.821129,
+      89.551835,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Joseph's Cathedral, Khulna",
+      22.8091,
+      89.5672,
+      "İbadethane · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Adamya Bangla",
+      22.802824,
+      89.533805,
+      "Anıt · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Khan Jahan Ali Bridge",
+      22.77765,
+      89.584,
+      "Gezi noktası · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Birsrestho Ruhul Amin Complex",
+      22.80064,
+      89.58469,
+      "Gezi noktası · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Gollamari Memorial",
+      22.798517,
+      89.537027,
+      "Anıt · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Shohid Minar",
+      22.809425,
+      89.562548,
+      "Anıt · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kaifang chainis restaurant",
+      22.819152,
+      89.557457,
+      "Restoran · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Fan Fair",
+      22.810731,
+      89.568191,
+      "Restoran · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Country Lunge",
+      22.81032,
+      89.56126,
+      "Restoran · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Cloud 9",
+      22.810004,
+      89.561234,
+      "Restoran · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sourav Bakery and Confectionary",
+      22.807971,
+      89.577236,
+      "Fırın · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Cafe of Sagor Vai",
+      22.801454,
+      89.538746,
+      "Kafe · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Kader Mama",
+      22.802522,
+      89.537185,
+      "Kafe · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "KU Lake",
+      22.80138,
+      89.534905,
+      "Su kıyısı · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shahid Hadis Park",
+      22.816141,
+      89.565384,
+      "Park · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "United Nation Park",
+      22.811527,
+      89.561191,
+      "Park · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "flower garden",
+      22.80451,
+      89.536482,
+      "Bahçe · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mim Depertmental Store",
+      22.810444,
+      89.560971,
+      "Mağaza · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Jolil Tower",
+      22.815591,
+      89.564318,
+      "Alışveriş merkezi · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mistripara Bazar",
+      22.802369,
+      89.56147,
+      "Pazar · Divisional Museum, Khulna ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rajshahi",
+  "about": "Padma kıyısındaki yürüyüş yolu ve Varendra Müzesi’yle bilinen kent.",
+  "tour": [
+   "Varendra Research Museum",
+   "Lalon Shah Mukto Moncho"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Varendra Research Museum",
+      24.3671,
+      88.5924,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Boro Kuthi",
+      24.36203,
+      88.59805,
+      "Gezi noktası · Varendra Research Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Lalon Shah Mukto Moncho",
+      24.363341,
+      88.589103,
+      "Gezi noktası · Varendra Research Museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "T Bandh",
+      24.361711,
+      88.569908,
+      "Gezi noktası · Varendra Research Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Cathedral of Christ the Redeemer",
+      24.38006,
+      88.57156,
+      "İbadethane · Varendra Research Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Shaeed Smriti Songrohosala",
+      24.368812,
+      88.640424,
+      "Müze · Varendra Research Museum ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Suborno Jayonti Tower",
+      24.367435,
+      88.637984,
+      "Anıt · Varendra Research Museum ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Nongor Restaurant",
+      24.363305,
+      88.589742,
+      "Restoran · Varendra Research Museum ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Kudos",
+      24.367636,
+      88.601571,
+      "Restoran · Varendra Research Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "The Hideout Cafe",
+      24.371599,
+      88.602907,
+      "Restoran · Varendra Research Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "C- Block Canteen",
+      24.365286,
+      88.593042,
+      "Restoran · Varendra Research Museum ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Arosh Confectionery And Variety Store",
+      24.362286,
+      88.606421,
+      "Fırın · Varendra Research Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Masud Tea Stall",
+      24.366434,
+      88.596582,
+      "Kafe · Varendra Research Museum ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Bengal Confectionary",
+      24.364797,
+      88.602923,
+      "Fırın · Varendra Research Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Vodra Lake, Rajshahi",
+      24.377111,
+      88.618281,
+      "Su kıyısı · Varendra Research Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Padma Garden",
+      24.361889,
+      88.599253,
+      "Bahçe · Varendra Research Museum ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Shaheed A.H.M Qamaruzzaman Central Park and Zoo",
+      24.366806,
+      88.5704,
+      "Park · Varendra Research Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Shaheed Zia Shishu Park, Rajshahi",
+      24.398755,
+      88.611978,
+      "Park · Varendra Research Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "New Market",
+      24.3724,
+      88.60237,
+      "Pazar · Varendra Research Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Shaheb Bazaar",
+      24.36537,
+      88.60002,
+      "Pazar · Varendra Research Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "RDA Market",
+      24.36489,
+      88.59816,
+      "Pazar · Varendra Research Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

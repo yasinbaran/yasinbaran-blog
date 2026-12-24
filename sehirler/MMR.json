@@ -1,0 +1,838 @@
+[
+ {
+  "city": "Yangon",
+  "about": "Altın kaplı Shwedagon Pagodası ve sömürge dönemi cepheleriyle ülkenin en büyük şehri.",
+  "tour": [
+   "Shwedagon Pagoda",
+   "People's Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Shwedagon Pagoda",
+      16.798333,
+      96.149444,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sule Paya",
+      16.7745,
+      96.1588,
+      "Gezi noktası · Shwedagon Pagoda ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Chauk Htat Gyi Pagoda",
+      16.811758,
+      96.163814,
+      "İbadethane · Shwedagon Pagoda ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "National Museum",
+      16.78877,
+      96.14248,
+      "Müze · Shwedagon Pagoda ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Saint Mary's Cathedral",
+      16.778558,
+      96.165444,
+      "İbadethane · Shwedagon Pagoda ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Bogyoke Aung San Museum",
+      16.803839,
+      96.163389,
+      "Müze · Shwedagon Pagoda ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Drug Elimination Museum",
+      16.81573,
+      96.13144,
+      "Müze · Shwedagon Pagoda ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Signature Garden Restaurant",
+      16.796329,
+      96.156957,
+      "Restoran · Shwedagon Pagoda ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Le Planteur Restaurant and Bar",
+      16.809669,
+      96.15689,
+      "Restoran · Shwedagon Pagoda ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Pan Swel Taw",
+      16.799046,
+      96.144968,
+      "Restoran · Shwedagon Pagoda ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Mai Thai",
+      16.803627,
+      96.145134,
+      "Restoran · Shwedagon Pagoda ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fuji Coffee House",
+      16.82501,
+      96.14326,
+      "Kafe · Shwedagon Pagoda ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Gusto Coffee",
+      16.806415,
+      96.146926,
+      "Kafe · Shwedagon Pagoda ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Aung Kaung San",
+      16.802107,
+      96.154087,
+      "Kafe · Shwedagon Pagoda ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kandawgyi Lake",
+      16.795486,
+      96.166561,
+      "Seyir noktası · Shwedagon Pagoda ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Inya Lake",
+      16.836772,
+      96.145217,
+      "Seyir noktası · Shwedagon Pagoda ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Fish and Turtle Lake",
+      16.79486,
+      96.15099,
+      "Seyir noktası · Shwedagon Pagoda ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zoological Gardens",
+      16.791667,
+      96.159444,
+      "Bahçe · Shwedagon Pagoda ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "People's Park",
+      16.796944,
+      96.142778,
+      "Park · Shwedagon Pagoda ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Maha Bandula Park",
+      16.773022,
+      96.159519,
+      "Park · Shwedagon Pagoda ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bogyoke Aung San Market",
+      16.780378,
+      96.1556,
+      "Pazar · Shwedagon Pagoda ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Market Place by Citymart",
+      16.8081,
+      96.15,
+      "Pazar · Shwedagon Pagoda ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kyauk Myaung Market",
+      16.80355,
+      96.17502,
+      "Pazar · Shwedagon Pagoda ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mandalay",
+  "about": "Kraliyet sarayı, manastırları ve U Bein Köprüsü’ne yakınlığıyla bilinir.",
+  "tour": [
+   "Mandalay Palace",
+   "Man Thida Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mandalay Palace",
+      21.992942,
+      96.095911,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kuthodaw Paya",
+      22.0046,
+      96.1128,
+      "Gezi noktası · Mandalay Palace ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Shwenandaw Monastery",
+      22.000673,
+      96.11373,
+      "İbadethane · Mandalay Palace ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sandamuni Paya",
+      22.003377,
+      96.109777,
+      "Gezi noktası · Mandalay Palace ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Sacred Heart Cathedral, Mandalay",
+      21.983826,
+      96.079882,
+      "İbadethane · Mandalay Palace ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Maha Myat Muni Paya",
+      21.951868,
+      96.07848,
+      "Gezi noktası · Mandalay Palace ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Atumashi Monastery",
+      22.0008,
+      96.1125,
+      "İbadethane · Mandalay Palace ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mingalar-bar",
+      21.977801,
+      96.09855,
+      "Restoran · Mandalay Palace ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Myint Myint Khin",
+      21.975485,
+      96.08653,
+      "Restoran · Mandalay Palace ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Super 81",
+      21.9634,
+      96.081,
+      "Restoran · Mandalay Palace ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "BBB",
+      21.981777,
+      96.090803,
+      "Restoran · Mandalay Palace ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nylon Ice Cream Bar",
+      21.984647,
+      96.079499,
+      "Kafe · Mandalay Palace ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Shwe Pyi Moe Cafe",
+      21.983652,
+      96.096602,
+      "Kafe · Mandalay Palace ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Koffee Korner GN'Y27 Bar",
+      21.980538,
+      96.100926,
+      "Kafe · Mandalay Palace ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mandalay Hill",
+      22.013636,
+      96.108217,
+      "Seyir noktası · Mandalay Palace ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Sunset Point",
+      21.990362,
+      96.061234,
+      "Seyir noktası · Mandalay Palace ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Man Thida Park",
+      21.983333,
+      96.095,
+      "Park · Mandalay Palace ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Zegyo Market",
+      21.982904,
+      96.07713,
+      "Pazar · Mandalay Palace ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Jade Market",
+      21.96306,
+      96.07126,
+      "Pazar · Mandalay Palace ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Flower Market",
+      21.98435,
+      96.06162,
+      "Pazar · Mandalay Palace ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bagan",
+  "about": "Ova boyunca dağılmış binlerce tapınağıyla eski krallık başkenti.",
+  "tour": [
+   "Ananda Temple",
+   "That Byin Nyu Temple"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ananda Temple",
+      21.170903,
+      94.867713,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "That Byin Nyu Temple",
+      21.1688,
+      94.8629,
+      "İbadethane · Ananda Temple ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Dhamma Yangyi Temple",
+      21.162281,
+      94.872892,
+      "İbadethane · Ananda Temple ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bu Paya Stupa",
+      21.176339,
+      94.857865,
+      "Gezi noktası · Ananda Temple ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Bagan Archeological Museum",
+      21.167796,
+      94.855805,
+      "Müze · Ananda Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Tharabha Gate",
+      21.17219,
+      94.86449,
+      "Tarihî yapı · Ananda Temple ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Upali Thein Ordination Hall",
+      21.179635,
+      94.876336,
+      "Gezi noktası · Ananda Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Moon Vegetarian Restaurant",
+      21.1733,
+      94.8676,
+      "Restoran · Ananda Temple ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Restaurant in a Hut",
+      21.158795,
+      94.865731,
+      "Restoran · Ananda Temple ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Shwe Thara Pfu",
+      21.174473,
+      94.867415,
+      "Restoran · Ananda Temple ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Sarabha II",
+      21.173197,
+      94.865259,
+      "Restoran · Ananda Temple ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Star",
+      21.171886,
+      94.865785,
+      "Kafe · Ananda Temple ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Fantasia Garden",
+      21.183646,
+      94.867206,
+      "Kafe · Ananda Temple ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pagoda Ruins (Viewpoint)",
+      21.14466,
+      94.853923,
+      "Seyir noktası · Ananda Temple ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Ko Mauk Lake",
+      21.152389,
+      94.89075,
+      "Seyir noktası · Ananda Temple ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Ayeryawady river viewpoint",
+      21.181656,
+      94.86365,
+      "Seyir noktası · Ananda Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lawkananda Wildlife Sanctuary",
+      21.116667,
+      94.85,
+      "Doğa alanı · Ananda Temple ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ananda Books",
+      21.171689,
+      94.867458,
+      "Alışveriş · Ananda Temple ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Myinkaba Village Market",
+      21.154137,
+      94.86113,
+      "Pazar · Ananda Temple ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Jasmine Family Lacquerware",
+      21.154219,
+      94.857707,
+      "Alışveriş · Ananda Temple ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nyaungshwe",
+  "about": "İnle Gölü teknelerinin kalktığı kanal kıyısı kasabası.",
+  "tour": [
+   "Yadanar Mannaung Pagoda",
+   "Shwe Baw Di Pagoda"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yadanar Mannaung Pagoda",
+      20.658734,
+      96.930687,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Shwe Baw Di Pagoda",
+      20.665161,
+      96.930869,
+      "İbadethane · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Kyaung Daw Pagoda",
+      20.658877,
+      96.929212,
+      "İbadethane · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Cultural Museum (old Shan palace)",
+      20.66338,
+      96.935125,
+      "Müze · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "La Mne Voua",
+      20.661066,
+      96.929825,
+      "Sanat galerisi · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Aung Traditional Puppet Show",
+      20.661448,
+      96.93498,
+      "Tiyatro · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Fong Daw Jetty",
+      20.659229,
+      96.924772,
+      "Gezi noktası · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aurora Restaurant",
+      20.66113,
+      96.93426,
+      "Restoran · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Golden Kite",
+      20.6611,
+      96.9339,
+      "Restoran · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Night Market",
+      20.6605,
+      96.9314,
+      "Restoran · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Diamond Restaurant",
+      20.657412,
+      96.92817,
+      "Restoran · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Thu Kha Cafe",
+      20.661032,
+      96.931046,
+      "Kafe · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Inle Pancake Kingdom",
+      20.659977,
+      96.926767,
+      "Kafe · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Comet",
+      20.660951,
+      96.930335,
+      "Kafe · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Naung Shwe InnLay",
+      20.662718,
+      96.931123,
+      "Seyir noktası · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Sunset beer terrace",
+      20.660293,
+      96.924047,
+      "Seyir noktası · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Inle Lake",
+      20.635586,
+      96.92132,
+      "Su kıyısı · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mingalar Market",
+      20.662025,
+      96.931466,
+      "Pazar · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Niqht Bazaar",
+      20.658577,
+      96.9274,
+      "Pazar · Yadanar Mannaung Pagoda ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mawlamyine",
+  "about": "Thanlwin Nehri’nin ağzında, tepe pagodalarıyla bilinen eski liman.",
+  "tour": [
+   "Kyaik Tan Lan Pagoda",
+   "Mahamuni Paya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kyaik Tan Lan Pagoda",
+      16.489293,
+      97.628441,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mon State Cultural Museum",
+      16.480817,
+      97.621969,
+      "Müze · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Uzina Pagoda",
+      16.473167,
+      97.6295,
+      "İbadethane · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Holy Family Cathedral in Mawlamyine",
+      16.47826,
+      97.62494,
+      "İbadethane · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Mahamuni Paya",
+      16.492459,
+      97.627778,
+      "Gezi noktası · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Ogre Island",
+      16.472735,
+      97.603003,
+      "Gezi noktası · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Thanlwin Bridge (Mawlamyine)",
+      16.5112,
+      97.6179,
+      "Gezi noktası · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Yunnan / Yuu Nan Pan Tay Restaurant",
+      16.486238,
+      97.618461,
+      "Restoran · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "YKKO Restaurant",
+      16.48072,
+      97.618546,
+      "Restoran · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Night market & food stalls",
+      16.481837,
+      97.618558,
+      "Restoran · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Shwe Nandaw",
+      16.490551,
+      97.618582,
+      "Restoran · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Moe Set Tin",
+      16.485154,
+      97.626083,
+      "Kafe · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "U Than Aung",
+      16.484912,
+      97.626556,
+      "Kafe · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Ann Kuu",
+      16.490313,
+      97.619201,
+      "Kafe · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Law Ka Tha Phu Viewpoint",
+      16.480483,
+      97.628438,
+      "Seyir noktası · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mawyawady Park",
+      16.483832,
+      97.620923,
+      "Park · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Than Lwin Garden",
+      16.466671,
+      97.627832,
+      "Park · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "New Market",
+      16.495654,
+      97.618379,
+      "Pazar · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Zeigyi (Central) Market",
+      16.494224,
+      97.618046,
+      "Pazar · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tax-Free Bazaar",
+      16.494377,
+      97.622473,
+      "Pazar · Kyaik Tan Lan Pagoda ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

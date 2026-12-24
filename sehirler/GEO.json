@@ -1,0 +1,678 @@
+[
+ {
+  "city": "Mtsheta",
+  "about": "İki nehrin birleştiği yerde, Svetitskhoveli Katedrali’yle ülkenin eski dinî merkezi.",
+  "tour": [
+   "Samtavro Manastırı",
+   "Svetitshoveli Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Samtavro Manastırı",
+      41.846389,
+      44.7175,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Svetitshoveli Katedrali",
+      41.841944,
+      44.721111,
+      "İbadethane · Samtavro Manastırı ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "jvari",
+      41.838611,
+      44.733889,
+      "İbadethane · Samtavro Manastırı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bebris Kalesi",
+      41.855278,
+      44.722778,
+      "Tarihî yapı · Samtavro Manastırı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Armazi",
+      41.83763,
+      44.72166,
+      "Tarihî kalıntılar · Samtavro Manastırı ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Mtskheta Köprüsü",
+      41.838889,
+      44.706389,
+      "Gezi noktası · Samtavro Manastırı ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Aragvi Gate",
+      41.8452,
+      44.7195,
+      "Tarihî yapı · Samtavro Manastırı ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Marani Hall",
+      41.848409,
+      44.719259,
+      "Restoran · Samtavro Manastırı ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Chamber of Georgian Wine",
+      41.845496,
+      44.720685,
+      "Restoran · Samtavro Manastırı ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Sevsamora",
+      41.846543,
+      44.730599,
+      "Restoran · Samtavro Manastırı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Check-in Garden",
+      41.841428,
+      44.718727,
+      "Restoran · Samtavro Manastırı ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Meama Collect",
+      41.845744,
+      44.719709,
+      "Kafe · Samtavro Manastırı ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Natural Addiction",
+      41.845828,
+      44.731109,
+      "Kafe · Samtavro Manastırı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Tatin",
+      41.84305,
+      44.721914,
+      "Kafe · Samtavro Manastırı ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jvari Gölü",
+      41.83872,
+      44.740648,
+      "Seyir noktası · Samtavro Manastırı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Tshili Gölü",
+      41.81822,
+      44.69783,
+      "Seyir noktası · Samtavro Manastırı ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Mukhatgverdi Gölü",
+      41.808611,
+      44.736111,
+      "Seyir noktası · Samtavro Manastırı ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mihail Mamulaşvili Bahçesi",
+      41.84352,
+      44.72132,
+      "Bahçe · Samtavro Manastırı ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Sağuramo Koruma Alanı",
+      41.85528,
+      44.79528,
+      "Doğa alanı · Samtavro Manastırı ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Teatroni Park",
+      41.849069,
+      44.725728,
+      "Park · Samtavro Manastırı ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Open Air Market",
+      41.849153,
+      44.721265,
+      "Pazar · Samtavro Manastırı ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Biblus",
+      41.86527,
+      44.722713,
+      "Kitapçı · Samtavro Manastırı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kutaisi",
+  "about": "Bagrati Katedrali ve Gelati Manastırı’na yakınlığıyla batı Gürcistan’ın tarihî kenti.",
+  "tour": [
+   "Bagrati Katedrali",
+   "Kutaisi Sinagogu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bagrati Katedrali",
+      42.2773,
+      42.7043,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kutaisi Sinagogu",
+      42.274095,
+      42.709134,
+      "İbadethane · Bagrati Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Ukimerioni Kalesi",
+      42.27734,
+      42.70546,
+      "Tarihî yapı · Bagrati Katedrali ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Beyaz Köprü, Kutaisi",
+      42.268727,
+      42.700392,
+      "Gezi noktası · Bagrati Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Gelati Manastırı",
+      42.294444,
+      42.768056,
+      "İbadethane · Bagrati Katedrali ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Lado Meskhisvili Theater",
+      42.27251,
+      42.70555,
+      "Tiyatro · Bagrati Katedrali ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Kutaisi State Historical Museum",
+      42.26875,
+      42.70408,
+      "Müze · Bagrati Katedrali ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bikentia's Kebabery",
+      42.269696,
+      42.701916,
+      "Restoran · Bagrati Katedrali ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "best shwarma",
+      42.269104,
+      42.70173,
+      "Restoran · Bagrati Katedrali ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Wendy's",
+      42.270603,
+      42.702035,
+      "Restoran · Bagrati Katedrali ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "El Paso",
+      42.270793,
+      42.705527,
+      "Restoran · Bagrati Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tea House Foe-Foe",
+      42.2707,
+      42.7025,
+      "Kafe · Bagrati Katedrali ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Diana",
+      42.267524,
+      42.709592,
+      "Kafe · Bagrati Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cherry",
+      42.269227,
+      42.698064,
+      "Kafe · Bagrati Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Iazoni Cave Natural Monument",
+      42.267361,
+      42.729972,
+      "Seyir noktası · Bagrati Katedrali ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Sakajia Mağarası Tabiat Anıtı",
+      42.279944,
+      42.757333,
+      "Seyir noktası · Bagrati Katedrali ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Sataplia karst caves",
+      42.311728,
+      42.675067,
+      "Seyir noktası · Bagrati Katedrali ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanical Garden \"Kolchuri\"",
+      42.2792,
+      42.71156,
+      "Bahçe · Bagrati Katedrali ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Central Garden",
+      42.2713,
+      42.7041,
+      "Bahçe · Bagrati Katedrali ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Park of Culture and Rest",
+      42.271,
+      42.6964,
+      "Park · Bagrati Katedrali ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Village Market",
+      42.272176,
+      42.701561,
+      "Pazar · Bagrati Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Regular stores",
+      42.2622,
+      42.7076,
+      "Alışveriş · Bagrati Katedrali ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Karvasla",
+      42.269977,
+      42.704136,
+      "Alışveriş merkezi · Bagrati Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sighnaghi",
+  "about": "Alazani Vadisi’ne bakan surları ve şarap mahzenleriyle Kaheti kasabası.",
+  "tour": [
+   "Bobde Manastırı",
+   "St. Nino's Spring"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bobde Manastırı",
+      41.6068,
+      45.9331,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sighnaghi Museum",
+      41.61967,
+      45.92292,
+      "Müze · Bobde Manastırı ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "St. Stephen Church",
+      41.621294,
+      45.921308,
+      "İbadethane · Bobde Manastırı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "St. Giorgi Church",
+      41.622024,
+      45.923698,
+      "İbadethane · Bobde Manastırı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Sighnaghi town wall",
+      41.6235,
+      45.9241,
+      "Gezi noktası · Bobde Manastırı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "St. Nino's Spring",
+      41.6091,
+      45.9371,
+      "Gezi noktası · Bobde Manastırı ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Archangel Church, Zemo Machkhaani",
+      41.568037,
+      45.944289,
+      "Gezi noktası · Bobde Manastırı ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Host of Sighnaghi",
+      41.615746,
+      45.91939,
+      "Restoran · Bobde Manastırı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Nikala",
+      41.619237,
+      45.922184,
+      "Restoran · Bobde Manastırı ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "The Terrace Signagi",
+      41.614672,
+      45.917256,
+      "Restoran · Bobde Manastırı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "AMO",
+      41.613148,
+      45.920116,
+      "Restoran · Bobde Manastırı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nino's Tea + History",
+      41.623591,
+      45.917348,
+      "Kafe · Bobde Manastırı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Café Beauty View",
+      41.62151,
+      45.922084,
+      "Kafe · Bobde Manastırı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Art-cafe Qedeli",
+      41.617917,
+      45.921704,
+      "Kafe · Bobde Manastırı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gora Chotori",
+      41.624167,
+      45.875833,
+      "Tepe · Bobde Manastırı ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "panorama view of Sighnaghi",
+      41.614291,
+      45.921478,
+      "Seyir noktası · Bobde Manastırı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Tower of the city wall",
+      41.624221,
+      45.925094,
+      "Seyir noktası · Bobde Manastırı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Summer Park",
+      41.624028,
+      45.917364,
+      "Park · Bobde Manastırı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bodbiskhevi Bazaar Sunday Market",
+      41.607217,
+      45.974041,
+      "Pazar · Bobde Manastırı ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mestia",
+  "about": "Svaneti’nin savunma kuleleri arasında, dağ yürüyüşlerinin başladığı kasaba.",
+  "tour": [
+   "Svaneti Historical-Ethnographic Museum",
+   "Niguriani Tower Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Svaneti Historical-Ethnographic Museum",
+      43.040895,
+      42.726676,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Laşthveri Kilisesi",
+      43.032222,
+      42.695,
+      "Anıt · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Ski lift",
+      43.0295,
+      42.734,
+      "Gezi noktası · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Niguriani Tower Museum",
+      43.046036,
+      42.729988,
+      "Müze · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Ratiani Ethnographic Museum",
+      43.046428,
+      42.73246,
+      "Müze · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Queen Tamar",
+      43.0439,
+      42.72524,
+      "Anıt · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Margiani’s House Museum",
+      43.049243,
+      42.732283,
+      "Müze · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lanchvali",
+      43.049251,
+      42.73157,
+      "Restoran · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Blue Mountains",
+      43.044935,
+      42.729006,
+      "Restoran · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Sunset",
+      43.044182,
+      42.72613,
+      "Restoran · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Zhuzhus Terrace",
+      43.043178,
+      42.720332,
+      "Restoran · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kate's Cakes",
+      43.043445,
+      42.72251,
+      "Şekerleme dükkânı · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Laila",
+      43.043453,
+      42.724859,
+      "Kafe · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Cafe Koro",
+      43.049341,
+      42.73694,
+      "Kafe · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gulismta",
+      43.074444,
+      42.673889,
+      "Tepe · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "The Cross Over Mestia",
+      43.059493,
+      42.723416,
+      "Seyir noktası · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Lake \"Georgia\" (2400 m)",
+      43.069527,
+      42.712982,
+      "Seyir noktası · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Georgian Natural Gifts",
+      43.042955,
+      42.72656,
+      "Hediyelik eşya · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Lavladashi",
+      43.045064,
+      42.728582,
+      "Hediyelik eşya · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

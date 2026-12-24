@@ -1,0 +1,240 @@
+[
+ {
+  "city": "Tadjoura",
+  "about": "Körfez kıyısında, beyaz camileriyle eski bir liman.",
+  "tour": [
+   "Ada",
+   "Les Sables Blancs"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mosquée de Tadjourah",
+      11.784996,
+      42.884392,
+      "İbadethane · Ada ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Les Sables Blancs",
+      11.779015,
+      42.925327,
+      "Gezi noktası · Ada ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "House of Jean-François DENIAU",
+      11.775192,
+      42.934871,
+      "Gezi noktası · Ada ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Brise de Mer",
+      11.784492,
+      42.88164,
+      "Restoran · Ada ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ada",
+      11.790833,
+      42.911944,
+      "Tepe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ras Ali",
+      11.776896,
+      42.933809,
+      "Plaj · Ada ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ali Sabieh",
+  "about": "Kızıl dağların arasında, demiryolu geçmişi olan güney kasabası.",
+  "tour": [
+   "Mountain of Ali Sabieh",
+   "Ancienne Gare d'Ali Sabieh"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ancienne Gare d'Ali Sabieh",
+      11.154251,
+      42.705649,
+      "Tarihî yapı · Mountain of Ali Sabieh ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mountain of Ali Sabieh",
+      11.152778,
+      42.715,
+      "Tepe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Colline Unité et Paix",
+      11.152135,
+      42.715686,
+      "Seyir noktası · Mountain of Ali Sabieh ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Obock",
+  "about": "Kızıldeniz’in girişinde, ilk Fransız yerleşiminin izlerini taşıyan kasaba.",
+  "tour": [
+   "Anse Buret",
+   "Cap Obock"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cap Obock",
+      11.958718,
+      43.286235,
+      "Gezi noktası · Anse Buret ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Salle de restaurant",
+      11.961374,
+      43.276123,
+      "Restoran · Anse Buret ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anse Buret",
+      11.977778,
+      43.309722,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ra's Bir Lighthouse",
+      11.980278,
+      43.361667,
+      "Deniz feneri · Anse Buret ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Arta",
+  "about": "Serin tepesinden Tadjoura Körfezi’ne bakan yerleşim.",
+  "tour": [
+   "Koulamaléï",
+   "Nostra"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nostra",
+      11.495606,
+      42.822127,
+      "Gezi noktası · Koulamaléï ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "FAD",
+      11.488283,
+      42.824922,
+      "Gezi noktası · Koulamaléï ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "letters",
+      11.48269,
+      42.828923,
+      "Gezi noktası · Koulamaléï ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Lettres",
+      11.516118,
+      42.870546,
+      "Gezi noktası · Koulamaléï ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "LEGIO",
+      11.492394,
+      42.825689,
+      "Gezi noktası · Koulamaléï ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "UNITE MIDNIMO",
+      11.480719,
+      42.826976,
+      "Gezi noktası · Koulamaléï ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Mosquée de Ouéa",
+      11.502345,
+      42.860466,
+      "İbadethane · Koulamaléï ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Koulamaléï",
+      11.539167,
+      42.827222,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc ouest d'Al-Zamili",
+      11.519177,
+      42.875261,
+      "Park · Koulamaléï ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

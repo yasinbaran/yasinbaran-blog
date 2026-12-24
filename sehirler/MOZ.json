@@ -1,0 +1,748 @@
+[
+ {
+  "city": "Beira",
+  "about": "Macuti deniz feneri ve modernist garıyla liman kenti.",
+  "tour": [
+   "Our Lady of the Rosary Cathedral, Beira",
+   "Casa dos Bicos"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of the Rosary Cathedral, Beira",
+      -19.839571,
+      34.842192,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Casa dos Bicos",
+      -19.8349,
+      34.84038,
+      "Gezi noktası · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Cine-Teatro Olympia",
+      -19.83002,
+      34.83403,
+      "Tiyatro · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Masjid Central da Beira",
+      -19.836093,
+      34.837464,
+      "İbadethane · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Casa do Artista",
+      -19.828196,
+      34.833773,
+      "Müze · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Massjid Ponta Gea",
+      -19.84238,
+      34.844078,
+      "İbadethane · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "UCM CED",
+      -19.843435,
+      34.848536,
+      "Sanat eseri · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Moulin Rouge",
+      -19.827398,
+      34.836595,
+      "Restoran · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Riadel",
+      -19.827454,
+      34.83601,
+      "Restoran · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Imperial",
+      -19.828044,
+      34.837507,
+      "Restoran · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rail's",
+      -19.825531,
+      34.837754,
+      "Restoran · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pasteleria Riviera",
+      -19.834095,
+      34.835308,
+      "Kafe · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Farol do Macuti",
+      -19.843333,
+      34.9,
+      "Deniz feneri · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Beiranave",
+      -19.826939,
+      34.833875,
+      "Liman · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Port of Beira",
+      -19.822009,
+      34.835463,
+      "Liman · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Urbano do Rio Chiveve - Bacia 2",
+      -19.833686,
+      34.839224,
+      "Park · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Praça dos Continuadores",
+      -19.834125,
+      34.841326,
+      "Park · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Parque Urbano do Rio Chiveve - Bacia 1",
+      -19.829134,
+      34.835919,
+      "Park · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Gorjão",
+      -19.832167,
+      34.834491,
+      "Pazar · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Ssa Amelia",
+      -19.833196,
+      34.840237,
+      "Mağaza · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Ssa Alibeto",
+      -19.831612,
+      34.839132,
+      "Mağaza · Our Lady of the Rosary Cathedral, Beira ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mozambik Adası",
+  "about": "Taş kenti ve São Sebastião Kalesi’yle eski başkent.",
+  "tour": [
+   "Fort São Sebastião",
+   "Chapel of Nossa Senhora de Baluarte"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fort São Sebastião",
+      -15.029,
+      40.74347,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chapel of Nossa Senhora de Baluarte",
+      -15.02882,
+      40.74469,
+      "İbadethane · Fort São Sebastião ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Fort São Lourenço",
+      -15.050382,
+      40.726391,
+      "Tarihî yapı · Fort São Sebastião ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Church of Our Lady of Health",
+      -15.037957,
+      40.731602,
+      "İbadethane · Fort São Sebastião ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Church Saint Anthony",
+      -15.04347,
+      40.731974,
+      "İbadethane · Fort São Sebastião ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Mozambique Island Bridge",
+      -15.044444,
+      40.709167,
+      "Gezi noktası · Fort São Sebastião ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Slave Memorial Garden",
+      -15.035027,
+      40.731393,
+      "Anıt · Fort São Sebastião ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Reliquias",
+      -15.032715,
+      40.736564,
+      "Restoran · Fort São Sebastião ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Flor da Rosa",
+      -15.037229,
+      40.732412,
+      "Restoran · Fort São Sebastião ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Flor de Sal",
+      -15.035385,
+      40.73393,
+      "Restoran · Fort São Sebastião ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sara's Place",
+      -15.038229,
+      40.732214,
+      "Restoran · Fort São Sebastião ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nice Sabores",
+      -15.033152,
+      40.735379,
+      "Kafe · Fort São Sebastião ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cabo da Cabaceira",
+      -14.998056,
+      40.778889,
+      "Seyir noktası · Fort São Sebastião ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Baía de Mossuril",
+      -15.020733,
+      40.718706,
+      "Su kıyısı · Fort São Sebastião ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim Público",
+      -15.030774,
+      40.739933,
+      "Park · Fort São Sebastião ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Missanga",
+      -15.032753,
+      40.735787,
+      "Hediyelik eşya · Fort São Sebastião ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Inhambane",
+  "about": "Körfez kıyısında, Tofo kumsalına yakın sakin eski liman.",
+  "tour": [
+   "Old cathedral",
+   "Hero Square"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Old cathedral",
+      -23.866,
+      35.3806,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Forte de Nossa Senhora da Conceição de Inhambane",
+      -23.866667,
+      35.383333,
+      "Tarihî yapı · Old cathedral ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Hero Square",
+      -23.8695,
+      35.3862,
+      "Gezi noktası · Old cathedral ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Inhambane museum",
+      -23.8634,
+      35.3827,
+      "Müze · Old cathedral ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Casa de Cultura",
+      -23.868934,
+      35.381759,
+      "Müze · Old cathedral ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Estacao des Caminhos de Ferro",
+      -23.865186,
+      35.386362,
+      "Gezi noktası · Old cathedral ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ibiza",
+      -23.867271,
+      35.381325,
+      "Restoran · Old cathedral ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Pescador",
+      -23.867467,
+      35.37985,
+      "Restoran · Old cathedral ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Pachisa",
+      -23.8634,
+      35.3789,
+      "Restoran · Old cathedral ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Clubbe Commodoro",
+      -23.862032,
+      35.378594,
+      "Restoran · Old cathedral ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Padaria Bitonga",
+      -23.873766,
+      35.387349,
+      "Fırın · Old cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Padaria Popular e Pastelaria",
+      -23.867855,
+      35.385112,
+      "Fırın · Old cathedral ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Inhambane Bay",
+      -23.852029,
+      35.380231,
+      "Su kıyısı · Old cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado estação",
+      -23.88185,
+      35.386732,
+      "Pazar · Old cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mercado Mafureira",
+      -23.887157,
+      35.389629,
+      "Pazar · Old cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nampula",
+  "about": "Kuzeyin merkezi, etnografya müzesi ve kaya tepeleriyle bilinir.",
+  "tour": [
+   "Museu Nacional de Etnologia",
+   "Our Lady of Fatima Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museu Nacional de Etnologia",
+      -15.118049,
+      39.266477,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Our Lady of Fatima Cathedral",
+      -15.11721,
+      39.261485,
+      "İbadethane · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Teatro Militar",
+      -15.123497,
+      39.256468,
+      "Tiyatro · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Museu das FPLM",
+      -15.126164,
+      39.257074,
+      "Müze · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "English Speaking Church",
+      -15.115967,
+      39.263458,
+      "İbadethane · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Masjid Ali",
+      -15.120881,
+      39.257723,
+      "İbadethane · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cafe Restaurant Tayma",
+      -15.120576,
+      39.262347,
+      "Restoran · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Milenio",
+      -15.119985,
+      39.258007,
+      "Restoran · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "7 Sabores",
+      -15.123776,
+      39.25944,
+      "Restoran · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Surf café",
+      -15.126961,
+      39.258238,
+      "Restoran · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Anko's Nice Gelados",
+      -15.122715,
+      39.257509,
+      "Şekerleme dükkânı · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Pastelaria Riviera",
+      -15.117924,
+      39.265668,
+      "Kafe · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Delicato Cafe",
+      -15.119095,
+      39.263023,
+      "Kafe · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim Parque",
+      -15.120887,
+      39.260615,
+      "Park · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Novo",
+      -15.11808,
+      39.263243,
+      "Pazar · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Central Market Veggies",
+      -15.119613,
+      39.263581,
+      "Pazar · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "PEP",
+      -15.118639,
+      39.264037,
+      "Mağaza · Museu Nacional de Etnologia ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pemba",
+  "about": "Geniş koyu ve Wimbe kumsalıyla kuzey sahili kenti.",
+  "tour": [
+   "St. Paul's Cathedral, Pemba",
+   "Praça dos Herois"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Paul's Cathedral, Pemba",
+      -12.966385,
+      40.497218,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Praça Kankhomba",
+      -12.960131,
+      40.517347,
+      "Anıt · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Village Discipleship",
+      -12.96792,
+      40.532572,
+      "İbadethane · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Chamussia",
+      -12.972667,
+      40.528205,
+      "İbadethane · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Cinema Pemba",
+      -12.964491,
+      40.491287,
+      "Tiyatro · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Na Francesa",
+      -12.962614,
+      40.524257,
+      "Restoran · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Embondeiro Azul",
+      -12.970639,
+      40.537367,
+      "Restoran · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Restaurante O Portugues",
+      -12.988532,
+      40.52769,
+      "Restoran · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Rema",
+      -12.972531,
+      40.543655,
+      "Restoran · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Na Frescura",
+      -12.957491,
+      40.513818,
+      "Kafe · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "cruz Vermelha ( Centro de Nogocio )",
+      -12.966613,
+      40.499243,
+      "Kafe · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Totally Baked",
+      -12.98505,
+      40.543875,
+      "Fırın · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Praia Quitaluco",
+      -12.916667,
+      40.516667,
+      "Plaj · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de Pomar",
+      -12.969896,
+      40.531531,
+      "Park · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Praça dos Herois",
+      -12.964935,
+      40.503132,
+      "Park · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Praça Vista ao Mar",
+      -12.968067,
+      40.497901,
+      "Park · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado de Noviane",
+      -12.973137,
+      40.527931,
+      "Pazar · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "ilipuhtaw",
+      -12.969943,
+      40.517583,
+      "Pazar · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Mercado Central",
+      -12.961861,
+      40.501796,
+      "Pazar · St. Paul's Cathedral, Pemba ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

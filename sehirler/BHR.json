@@ -1,0 +1,784 @@
+[
+ {
+  "city": "Muharrak",
+  "about": "İnci tüccarlarının evlerini birbirine bağlayan yürüyüş yoluyla eski başkent.",
+  "tour": [
+   "Arad Fort",
+   "Dhow shipyard"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Arad Fort",
+      26.25248,
+      50.62715,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Abu Mahir Fort",
+      26.24131,
+      50.61352,
+      "Tarihî yapı · Arad Fort ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Bahrain National Museum",
+      26.241389,
+      50.5975,
+      "Müze · Arad Fort ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Sheikh Isa Bin Ali House",
+      26.25385,
+      50.61287,
+      "Gezi noktası · Arad Fort ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Siyadi House",
+      26.2539,
+      50.61071,
+      "Gezi noktası · Arad Fort ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Dhow shipyard",
+      26.24801,
+      50.62013,
+      "Gezi noktası · Arad Fort ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Al Oraifi Museum",
+      26.26324,
+      50.61646,
+      "Müze · Arad Fort ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Freej Bin Rashdan",
+      26.261606,
+      50.622731,
+      "Restoran · Arad Fort ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mama Mocha",
+      26.264108,
+      50.624308,
+      "Restoran · Arad Fort ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Turkish Zarif Restaurant",
+      26.249189,
+      50.616755,
+      "Restoran · Arad Fort ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "La Veodick Restaurant",
+      26.248886,
+      50.616626,
+      "Restoran · Arad Fort ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caesars Confectionery",
+      26.248222,
+      50.615843,
+      "Şekerleme dükkânı · Arad Fort ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Iceland Icecream",
+      26.253168,
+      50.61889,
+      "Şekerleme dükkânı · Arad Fort ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Derby Cafe",
+      26.249531,
+      50.620526,
+      "Kafe · Arad Fort ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "View on Dou ships",
+      26.248693,
+      50.620574,
+      "Seyir noktası · Arad Fort ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Al Saya Island Lake",
+      26.271174,
+      50.591526,
+      "Su kıyısı · Arad Fort ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vertical Garden",
+      26.253365,
+      50.609529,
+      "Bahçe · Arad Fort ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Arad Fort Beach Park",
+      26.254871,
+      50.625215,
+      "Park · Arad Fort ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Ghous Corniche",
+      26.251599,
+      50.603939,
+      "Park · Arad Fort ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Suq Al Qaysariyyah",
+      26.250435,
+      50.609969,
+      "Pazar · Arad Fort ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Taylos Discount",
+      26.247563,
+      50.608601,
+      "Pazar · Arad Fort ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Sana",
+      26.260591,
+      50.619072,
+      "Mağaza · Arad Fort ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rifa",
+  "about": "Vadiye bakan Rifa Kalesi’yle ülkenin iç kesimindeki kent.",
+  "tour": [
+   "Riffa Fort",
+   "Bin Tooq Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Riffa Fort",
+      26.117778,
+      50.562778,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Arabistan Meryem Ana Katedrali",
+      26.078977,
+      50.545436,
+      "İbadethane · Riffa Fort ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Riffa Clock Tower",
+      26.1335,
+      50.5379,
+      "Gezi noktası · Riffa Fort ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Bin Tooq Mosque",
+      26.121674,
+      50.572343,
+      "İbadethane · Riffa Fort ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Hamad bin Abdulla Al-Ghatam Mosque",
+      26.118746,
+      50.573062,
+      "İbadethane · Riffa Fort ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "YQ Art Center",
+      26.1366,
+      50.563738,
+      "Sanat galerisi · Riffa Fort ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lowcal",
+      26.131413,
+      50.544727,
+      "Restoran · Riffa Fort ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Sumo",
+      26.136417,
+      50.559168,
+      "Restoran · Riffa Fort ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Burger Boutique",
+      26.129703,
+      50.540902,
+      "Restoran · Riffa Fort ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Joey's Pizza",
+      26.130055,
+      50.540881,
+      "Restoran · Riffa Fort ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Larissa",
+      26.130045,
+      50.55412,
+      "Çikolata dükkânı · Riffa Fort ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Sash Cafe",
+      26.134784,
+      50.546299,
+      "Kafe · Riffa Fort ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Empress Sweets & Bakery",
+      26.128316,
+      50.54095,
+      "Fırın · Riffa Fort ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "almehza lake",
+      26.134678,
+      50.568373,
+      "Su kıyısı · Riffa Fort ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bokuwara Garden",
+      26.129872,
+      50.556904,
+      "Park · Riffa Fort ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Wadi Al Sail Garden",
+      26.132468,
+      50.52379,
+      "Park · Riffa Fort ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Khalifa Al Kubra Garden",
+      26.135343,
+      50.567413,
+      "Park · Riffa Fort ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Roshan",
+      26.132314,
+      50.553305,
+      "Hediyelik eşya · Riffa Fort ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Al-Moallem Mall",
+      26.134808,
+      50.553052,
+      "Alışveriş merkezi · Riffa Fort ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "City Mall",
+      26.135926,
+      50.56332,
+      "Alışveriş merkezi · Riffa Fort ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hamad Town",
+  "about": "Dilmun mezar tepelerinin çevresinde kurulmuş yerleşim.",
+  "tour": [
+   "Kanoo Mosque",
+   "Al-Lawzi Lake"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kanoo Mosque",
+      26.133015,
+      50.493426,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dilmun Mezar Höyükleri",
+      26.140154,
+      50.503576,
+      "Tarihî yapı · Kanoo Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Roundabout 14",
+      26.096968,
+      50.505481,
+      "Gezi noktası · Kanoo Mosque ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Imam Al Sajad mosque",
+      26.145899,
+      50.497681,
+      "İbadethane · Kanoo Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Abdulrahman Kanoo Mosque - Al Khair Mosque",
+      26.125253,
+      50.50517,
+      "İbadethane · Kanoo Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Candlea Restaurant",
+      26.115605,
+      50.481223,
+      "Restoran · Kanoo Mosque ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Asmak Taza",
+      26.146876,
+      50.489114,
+      "Restoran · Kanoo Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Emmawash Traditional Restaurant",
+      26.14588,
+      50.490332,
+      "Restoran · Kanoo Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "M Five",
+      26.115856,
+      50.481475,
+      "Restoran · Kanoo Mosque ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Al Khulwood Sweets",
+      26.142778,
+      50.498132,
+      "Şekerleme dükkânı · Kanoo Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Arabs Café (Maqha AlArab)",
+      26.145465,
+      50.489495,
+      "Kafe · Kanoo Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Breadbox Bakery",
+      26.128465,
+      50.478305,
+      "Fırın · Kanoo Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Al-Lawzi Lake",
+      26.132265,
+      50.484919,
+      "Su kıyısı · Kanoo Mosque ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al-Rawda Garden",
+      26.106916,
+      50.508233,
+      "Park · Kanoo Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Wadi Al Sail Garden",
+      26.132468,
+      50.52379,
+      "Park · Kanoo Mosque ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "GSF Hypermarket",
+      26.147729,
+      50.487746,
+      "Mağaza · Kanoo Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Westarn Area Commercial Mall",
+      26.120571,
+      50.477993,
+      "Alışveriş merkezi · Kanoo Mosque ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Honest Hyper",
+      26.142668,
+      50.497021,
+      "Alışveriş merkezi · Kanoo Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sitra",
+  "about": "Manama’ya köprüyle bağlanan, balıkçılık geçmişi olan ada yerleşimi.",
+  "tour": [
+   "Sitra Grand Mosque",
+   "Tubli Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sitra Grand Mosque",
+      26.160975,
+      50.608102,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Imam Ali Mosque (AS)",
+      26.132988,
+      50.613611,
+      "İbadethane · Sitra Grand Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Sheik Ahmed",
+      26.136349,
+      50.598489,
+      "İbadethane · Sitra Grand Mosque ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Albesaar Restaurant & Grill",
+      26.151995,
+      50.620226,
+      "Restoran · Sitra Grand Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Al Raqaa Cafeteria",
+      26.153464,
+      50.620489,
+      "Restoran · Sitra Grand Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Al Bahara Restaurant",
+      26.166117,
+      50.614196,
+      "Restoran · Sitra Grand Mosque ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Al Sajad Grill",
+      26.134182,
+      50.613118,
+      "Restoran · Sitra Grand Mosque ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Akeed Cafe",
+      26.151822,
+      50.612742,
+      "Kafe · Sitra Grand Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ben Ten",
+      26.135092,
+      50.612544,
+      "Dondurmacı · Sitra Grand Mosque ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Wady Alasad Bakery",
+      26.141184,
+      50.603977,
+      "Fırın · Sitra Grand Mosque ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tubli Bay",
+      26.167225,
+      50.591655,
+      "Su kıyısı · Sitra Grand Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Ak Garden",
+      26.141199,
+      50.601026,
+      "Park · Sitra Grand Mosque ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bahrain Pride Trading Centre",
+      26.155746,
+      50.610972,
+      "Mağaza · Sitra Grand Mosque ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Purple Gift",
+      26.143265,
+      50.602351,
+      "Hediyelik eşya · Sitra Grand Mosque ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Sitra Mall",
+      26.169252,
+      50.600876,
+      "Alışveriş merkezi · Sitra Grand Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "A'ali",
+  "about": "Mezar höyükleri ve çömlekçi atölyeleriyle bilinen köy.",
+  "tour": [
+   "Al-Shefa Garden",
+   "A'Ali Grand Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Royal Mound 2",
+      26.159916,
+      50.514906,
+      "Tarihî yapı · Al-Shefa Garden ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Dilmun Mezar Höyükleri",
+      26.147868,
+      50.513216,
+      "Tarihî yapı · Al-Shefa Garden ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Matam AlRahma - Laides",
+      26.177576,
+      50.543418,
+      "İbadethane · Al-Shefa Garden ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Muhammad Abdulrahim Mosque",
+      26.148494,
+      50.529122,
+      "İbadethane · Al-Shefa Garden ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Imam Al-Rida Mosque",
+      26.153517,
+      50.52844,
+      "İbadethane · Al-Shefa Garden ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al Naeem Grill",
+      26.158991,
+      50.520871,
+      "Restoran · Al-Shefa Garden ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Danial Grill",
+      26.159459,
+      50.520689,
+      "Restoran · Al-Shefa Garden ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Hungry Tummy",
+      26.158683,
+      50.520651,
+      "Restoran · Al-Shefa Garden ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Kingdom of stars Restaurant",
+      26.158096,
+      50.514423,
+      "Restoran · Al-Shefa Garden ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rayya Cafeteria",
+      26.158178,
+      50.520571,
+      "Kafe · Al-Shefa Garden ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "The Coffee Bean & Tea Leaf",
+      26.165063,
+      50.541776,
+      "Kafe · Al-Shefa Garden ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Zaroob",
+      26.167364,
+      50.542383,
+      "Kafe · Al-Shefa Garden ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al-Shefa Garden",
+      26.15291,
+      50.525512,
+      "Park · Şehir turunun başlangıcı."
+     ],
+     [
+      "Al-Hoor Garden",
+      26.151119,
+      50.523087,
+      "Park · Al-Shefa Garden ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "A'Ali Grand Garden",
+      26.155135,
+      50.520088,
+      "Park · Al-Shefa Garden ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Riyadat Mall",
+      26.155852,
+      50.531074,
+      "Alışveriş merkezi · Al-Shefa Garden ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Ramli Mall",
+      26.162641,
+      50.523114,
+      "Alışveriş merkezi · Al-Shefa Garden ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "The Courtyard, Riffa, Bahrain",
+      26.153406,
+      50.548916,
+      "Alışveriş merkezi · Al-Shefa Garden ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

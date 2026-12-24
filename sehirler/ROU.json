@@ -1,0 +1,530 @@
+[
+ {
+  "city": "Bükreş",
+  "about": "Devasa parlamento sarayından Lipscani sokaklarına uzanan, zıtlıklarla dolu başkent.",
+  "tour": [
+   "Curtea Veche Museum",
+   "National History Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Curtea Veche Museum",
+      44.430139,
+      26.100944,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "National History Museum",
+      44.431531,
+      26.097225,
+      "Müze · Curtea Veche Museum ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "National Art Museum",
+      44.43978,
+      26.09598,
+      "Müze · Curtea Veche Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Parlamento Sarayı, Bükreş",
+      44.4275,
+      26.0875,
+      "Tarihî yapı · Curtea Veche Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Devrim Meydanı",
+      44.43856,
+      26.0975,
+      "Gezi noktası · Curtea Veche Museum ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Ateneum, Bükreş",
+      44.4414,
+      26.0971,
+      "Gezi noktası · Curtea Veche Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Stavropoleos Church",
+      44.431742,
+      26.098789,
+      "İbadethane · Curtea Veche Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "SC Argentin Impex LLC",
+      44.432482,
+      26.102056,
+      "Restoran · Curtea Veche Museum ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Lacrimi și Sfinți",
+      44.43057,
+      26.102895,
+      "Restoran · Curtea Veche Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Trattoria Il Calcio Universitate",
+      44.434299,
+      26.101919,
+      "Restoran · Curtea Veche Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Bodega \"La Mahala\"",
+      44.430556,
+      26.10173,
+      "Restoran · Curtea Veche Museum ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gelato Experience",
+      44.430941,
+      26.109256,
+      "Şekerleme dükkânı · Curtea Veche Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Lingurițe dulci",
+      44.432738,
+      26.097733,
+      "Şekerleme dükkânı · Curtea Veche Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Ganesha Cafe",
+      44.456945,
+      26.105714,
+      "Kafe · Curtea Veche Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Movila",
+      44.436702,
+      26.090421,
+      "Seyir noktası · Curtea Veche Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Debarcader Timpuri Noi",
+      44.417348,
+      26.113032,
+      "Liman · Curtea Veche Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Debarcader Națiunile Unite",
+      44.431194,
+      26.095147,
+      "Liman · Curtea Veche Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tineretului Park",
+      44.4075,
+      26.1056,
+      "Park · Curtea Veche Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Herăstrău Parkı",
+      44.47921,
+      26.08169,
+      "Park · Curtea Veche Museum ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Botanical Gardens",
+      44.4379,
+      26.063647,
+      "Bahçe · Curtea Veche Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cărturești Carusel",
+      44.431914,
+      26.101608,
+      "Alışveriş · Curtea Veche Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Unirea Shopping Center",
+      44.428484,
+      26.104438,
+      "Alışveriş merkezi · Curtea Veche Museum ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Liberty Center",
+      44.41526,
+      26.07994,
+      "Alışveriş · Curtea Veche Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sibiu",
+  "about": "Çatılarındaki göze benzeyen pencereleri ve birbirine açılan meydanlarıyla tanınan Sakson kenti.",
+  "tour": [
+   "Brukenthal National Museum",
+   "Turnul Sfatului"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Brukenthal National Museum",
+      45.7965,
+      24.150611,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Great Square",
+      45.796621,
+      24.151758,
+      "Gezi noktası · Brukenthal National Museum ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Turnul Sfatului",
+      45.797578,
+      24.152273,
+      "Gezi noktası · Brukenthal National Museum ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Huet Square",
+      45.797418,
+      24.149981,
+      "Gezi noktası · Brukenthal National Museum ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "\"Franz Binder\" World Ethnography Museum",
+      45.797597,
+      24.151052,
+      "Müze · Brukenthal National Museum ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Holy Trinity Cathedral",
+      45.7945,
+      24.1482,
+      "İbadethane · Brukenthal National Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Bridge of Lies",
+      45.798338,
+      24.150794,
+      "Gezi noktası · Brukenthal National Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Cuptor",
+      45.799824,
+      24.151222,
+      "Restoran · Brukenthal National Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "kafana",
+      45.797186,
+      24.147118,
+      "Restoran · Brukenthal National Museum ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Il Calcetto",
+      45.794545,
+      24.145439,
+      "Restoran · Brukenthal National Museum ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Izi d'Oro",
+      45.792496,
+      24.161253,
+      "Restoran · Brukenthal National Museum ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cofetărie",
+      45.793939,
+      24.14987,
+      "Şekerleme dükkânı · Brukenthal National Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Te Kaffe",
+      45.792451,
+      24.148035,
+      "Şekerleme dükkânı · Brukenthal National Museum ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Stravagante Caffe",
+      45.795686,
+      24.140117,
+      "Kafe · Brukenthal National Museum ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Binder Lake",
+      45.810002,
+      24.133921,
+      "Su kıyısı · Brukenthal National Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Curtea a 2-a",
+      45.796902,
+      24.148834,
+      "Park · Brukenthal National Museum ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Parcul Tineretului",
+      45.796453,
+      24.15753,
+      "Park · Brukenthal National Museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Astra Park",
+      45.793285,
+      24.147542,
+      "Park · Brukenthal National Museum ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "e-Potion",
+      45.787301,
+      24.149968,
+      "Alışveriş · Brukenthal National Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Habermann Market",
+      45.790854,
+      24.151146,
+      "Pazar · Brukenthal National Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Galeriile Pacea",
+      45.793614,
+      24.150658,
+      "Mağaza · Brukenthal National Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sighişoara",
+  "about": "Saat Kulesi’nin altında hâlâ yaşanan, renkli evli Orta Çağ kalesi.",
+  "tour": [
+   "Sighişoara'nın Tarihi Merkezi",
+   "Holy Trinity Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sighişoara'nın Tarihi Merkezi",
+      46.217778,
+      24.792222,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Clock Tower",
+      46.219389,
+      24.793194,
+      "Gezi noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Holy Trinity Church",
+      46.222019,
+      24.795711,
+      "İbadethane · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Butchers' Tower",
+      46.218947,
+      24.790076,
+      "Gezi noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Vlad Dracul House",
+      46.2194,
+      24.7916,
+      "Gezi noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Tailors' Tower",
+      46.220251,
+      24.79127,
+      "Gezi noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Rope Makers' Tower",
+      46.217711,
+      24.790029,
+      "Gezi noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Wanderer",
+      46.220216,
+      24.790344,
+      "Restoran · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Stejarul",
+      46.229201,
+      24.794785,
+      "Restoran · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Restaurant Imperial",
+      46.224959,
+      24.797929,
+      "Restoran · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Gasthaus Alte Post",
+      46.217195,
+      24.793053,
+      "Restoran · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fornetti",
+      46.221994,
+      24.791915,
+      "Fırın · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Burg",
+      46.220034,
+      24.796727,
+      "Kafe · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Cafe Martini",
+      46.217588,
+      24.793187,
+      "Kafe · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Hill Church",
+      46.2174,
+      24.7907,
+      "Seyir noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Vila Franka",
+      46.229056,
+      24.79346,
+      "Seyir noktası · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Breite Oak Tree Reserve",
+      46.21556,
+      24.75,
+      "Doğa alanı · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Hermann Oberth",
+      46.217681,
+      24.793691,
+      "Park · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Piața Sighișoara-Est",
+      46.226459,
+      24.811485,
+      "Pazar · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Carmentina S.R.L",
+      46.223196,
+      24.788461,
+      "Mağaza · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Piața Sighișoara",
+      46.222933,
+      24.789276,
+      "Pazar · Sighişoara'nın Tarihi Merkezi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,758 @@
+[
+ {
+  "city": "Al Wakrah",
+  "about": "Restore edilen kıyı çarşısı ve ahşap tekneleriyle güney kenti.",
+  "tour": [
+   "Al Wakrah Museum",
+   "House of Sheikh Ghanim Bin Abdulrahman Al Thani"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Al Wakrah Museum",
+      25.172082,
+      51.605014,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "House of Sheikh Ghanim Bin Abdulrahman Al Thani",
+      25.172196,
+      51.611098,
+      "Gezi noktası · Al Wakrah Museum ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Dhow harbor",
+      25.165678,
+      51.611445,
+      "Gezi noktası · Al Wakrah Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Manaratain Mosque",
+      25.169679,
+      51.608925,
+      "İbadethane · Al Wakrah Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Infotech Staff Room",
+      25.170155,
+      51.597011,
+      "Gezi noktası · Al Wakrah Museum ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Embrace Doha",
+      25.170592,
+      51.610036,
+      "Gezi noktası · Al Wakrah Museum ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Mangrove Forest",
+      25.179267,
+      51.616473,
+      "Gezi noktası · Al Wakrah Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fish market",
+      25.17032,
+      51.608624,
+      "Restoran · Al Wakrah Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Kitchen",
+      25.178122,
+      51.609617,
+      "Restoran · Al Wakrah Museum ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Petra Restaurant",
+      25.180413,
+      51.602601,
+      "Restoran · Al Wakrah Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Al Fanar Yemeni Restaurant",
+      25.169189,
+      51.610186,
+      "Restoran · Al Wakrah Museum ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Abumatar Bakery",
+      25.181311,
+      51.602837,
+      "Fırın · Al Wakrah Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Costa",
+      25.168795,
+      51.607112,
+      "Kafe · Al Wakrah Museum ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Baskin-Robbins",
+      25.171728,
+      51.598046,
+      "Dondurmacı · Al Wakrah Museum ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Al Wakrah Family Beach",
+      25.131405,
+      51.616836,
+      "Plaj · Al Wakrah Museum ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Jabal al Wakrah",
+      25.147778,
+      51.614444,
+      "Tepe · Al Wakrah Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Wakra Port",
+      25.162377,
+      51.617374,
+      "Seyir noktası · Al Wakrah Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Wakra Park",
+      25.180025,
+      51.612085,
+      "Park · Al Wakrah Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Owaina Public Park Al Wakra",
+      25.183374,
+      51.591341,
+      "Park · Al Wakrah Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ezdan Mall Wakra",
+      25.170708,
+      51.588094,
+      "Alışveriş merkezi · Al Wakrah Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Grand Hypermarket",
+      25.17558,
+      51.56881,
+      "Alışveriş · Al Wakrah Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Al Wakrah Souq",
+      25.171,
+      51.609575,
+      "Pazar · Al Wakrah Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Al Khor",
+  "about": "Mangrovları ve balıkçı limanıyla kuzeydoğu yerleşimi.",
+  "tour": [
+   "Purple Island",
+   "Al Farkiah Beach"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Purple Island",
+      25.693088,
+      51.549132,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Al Khor Museum",
+      25.686789,
+      51.51281,
+      "Müze · Purple Island ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Watchtower",
+      25.687209,
+      51.506962,
+      "Gezi noktası · Purple Island ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "House of Nasser bin Abdullah Al-Missned",
+      25.682153,
+      51.510835,
+      "Gezi noktası · Purple Island ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Al Khor Archeological Ruins",
+      25.689607,
+      51.500371,
+      "Tarihî yapı · Purple Island ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Fish Market Mosque",
+      25.68529,
+      51.516577,
+      "İbadethane · Purple Island ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Al Khor Mosque",
+      25.684739,
+      51.506841,
+      "İbadethane · Purple Island ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pearl of Beirut",
+      25.685817,
+      51.514483,
+      "Restoran · Purple Island ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Maha al Khaleej Cafeteria",
+      25.686146,
+      51.514944,
+      "Restoran · Purple Island ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Seashore Food Center",
+      25.683671,
+      51.495321,
+      "Restoran · Purple Island ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Dar Al Mandi Restaurant Al Khor",
+      25.683864,
+      51.510429,
+      "Restoran · Purple Island ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Noora Café",
+      25.684502,
+      51.517317,
+      "Kafe · Purple Island ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Bateel",
+      25.682617,
+      51.495693,
+      "Fırın · Purple Island ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Al Qasseemi Dates",
+      25.675708,
+      51.499475,
+      "Şekerleme dükkânı · Purple Island ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dhow harbour",
+      25.687084,
+      51.516854,
+      "Seyir noktası · Purple Island ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Al Farkiah Beach",
+      25.680818,
+      51.539535,
+      "Plaj · Purple Island ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Ra's al Qaţū",
+      25.70447,
+      51.53363,
+      "Tepe · Purple Island ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Khor Corniche Park",
+      25.688229,
+      51.507415,
+      "Park · Purple Island ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Al Khor Public Park",
+      25.68516,
+      51.517387,
+      "Park · Purple Island ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Al Shuaa Reserve",
+      25.675892,
+      51.523631,
+      "Park · Purple Island ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fish market",
+      25.685875,
+      51.515749,
+      "Pazar · Purple Island ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Al Khor Mall",
+      25.67491,
+      51.50171,
+      "Alışveriş merkezi · Purple Island ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zubara",
+  "about": "Çöl kıyısındaki kalesi ve inci ticareti kalıntılarıyla bilinen alan.",
+  "tour": [
+   "Zübare",
+   "Al Zubarah Archaeological Site"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Zübare",
+      25.978611,
+      51.026389,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Zubarah Fort",
+      25.976889,
+      51.045389,
+      "Tarihî yapı · Zübare ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Wadi Debayan",
+      25.94,
+      51.02,
+      "Tarihî kalıntılar · Zübare ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Al Zubarah Archaeological Site",
+      25.979599,
+      51.025193,
+      "Tarihî kalıntılar · Zübare ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Shadows Travelling on the Sea of the Day",
+      26.020485,
+      51.055393,
+      "Sanat eseri · Zübare ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jubaylāt ‘Ayn Muḩammad",
+      25.98911,
+      51.04267,
+      "Tepe · Zübare ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lusail",
+  "about": "Yeni marinası ve geniş bulvarıyla planlı kent.",
+  "tour": [
+   "Lagoona Plaza",
+   "Al Maha Island"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Al Maha Island",
+      25.39997,
+      51.527622,
+      "Gezi noktası · Lagoona Plaza ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Mosque Twenty Seven",
+      25.430384,
+      51.52568,
+      "İbadethane · Lagoona Plaza ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Shayi Baladna",
+      25.427545,
+      51.504298,
+      "Restoran · Lagoona Plaza ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Yasmine Palace Vendome Mall",
+      25.404622,
+      51.520123,
+      "Restoran · Lagoona Plaza ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Love Cafe",
+      25.43253,
+      51.518519,
+      "Kafe · Lagoona Plaza ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Malibu Inn Cafe",
+      25.405717,
+      51.523545,
+      "Kafe · Lagoona Plaza ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Chry Chry",
+      25.416983,
+      51.500446,
+      "Kafe · Lagoona Plaza ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lagoona Plaza",
+      25.375981,
+      51.524781,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Al Marāzīz",
+      25.43621,
+      51.50961,
+      "Tepe · Lagoona Plaza ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Crescent Park",
+      25.410771,
+      51.499507,
+      "Park · Lagoona Plaza ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Trove",
+      25.432884,
+      51.527821,
+      "Alışveriş merkezi · Lagoona Plaza ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Place Vendome",
+      25.404414,
+      51.520493,
+      "Alışveriş merkezi · Lagoona Plaza ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dukhan",
+  "about": "Batı kıyısında, sakin kumsalları olan petrol kasabası.",
+  "tour": [
+   "Dukhan Masjid",
+   "Jabal Dukhān"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dukhan Masjid",
+      25.426164,
+      50.783453,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Al Da'asa",
+      25.369444,
+      50.808889,
+      "Tarihî kalıntılar · Dukhan Masjid ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Fountain with seating place",
+      25.42378,
+      50.786002,
+      "Gezi noktası · Dukhan Masjid ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al-lewan Restaurant",
+      25.425452,
+      50.780386,
+      "Restoran · Dukhan Masjid ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Dukhan Beach Restaurant",
+      25.421687,
+      50.792997,
+      "Restoran · Dukhan Masjid ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Al-Sidra Restaurant",
+      25.418625,
+      50.773793,
+      "Restoran · Dukhan Masjid ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dukhan Beaches",
+      25.404903,
+      50.755928,
+      "Plaj · Dukhan Masjid ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Aş Şabbānah Dukhān",
+      25.391944,
+      50.763333,
+      "Plaj · Dukhan Masjid ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Jabal Dukhān",
+      25.424722,
+      50.786111,
+      "Tepe · Dukhan Masjid ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dukhan Mini Park 235",
+      25.417094,
+      50.774506,
+      "Park · Dukhan Masjid ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Dukhan I-Park",
+      25.424827,
+      50.783572,
+      "Park · Dukhan Masjid ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Dukhan Mini Park 236",
+      25.416106,
+      50.774351,
+      "Park · Dukhan Masjid ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Souq Dukhan",
+      25.421149,
+      50.793384,
+      "Pazar · Dukhan Masjid ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mesaieed",
+  "about": "Çöl kumullarının denizle buluştuğu güney yolu üzerindeki yerleşim.",
+  "tour": [
+   "Jubaylāt al ‘Afjah al Gharbīyah",
+   "Secondary Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Indonesian Mosque",
+      25.003211,
+      51.538684,
+      "İbadethane · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Salah Al Deen Al Ayobi Mosque",
+      24.993609,
+      51.54812,
+      "İbadethane · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Al Hidaya Mosque",
+      24.999643,
+      51.540636,
+      "İbadethane · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fresh Way",
+      24.995073,
+      51.546961,
+      "Restoran · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Taj Restaurant",
+      24.994319,
+      51.54717,
+      "Restoran · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jubaylāt al ‘Afjah al Gharbīyah",
+      24.98843,
+      51.51196,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Secondary Park",
+      25.005433,
+      51.540046,
+      "Park · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Mesaieed Family Park",
+      24.995559,
+      51.548265,
+      "Bahçe · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "QP-SR2",
+      24.971631,
+      51.577806,
+      "Doğa alanı · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dunes Mall",
+      24.994431,
+      51.54608,
+      "Alışveriş merkezi · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Waddan Mall",
+      25.006882,
+      51.5504,
+      "Alışveriş merkezi · Jubaylāt al ‘Afjah al Gharbīyah ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

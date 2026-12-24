@@ -1,0 +1,554 @@
+[
+ {
+  "city": "Interlaken",
+  "about": "Thun ve Brienz göllerinin arasında, Jungfrau bölgesine çıkan trenlerin başlangıç noktası.",
+  "tour": [
+   "Unspunnen Castle",
+   "Heimwehfluhturm"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Unspunnen Castle",
+      46.66868,
+      7.857294,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kunsthaus Interlaken",
+      46.68449,
+      7.85706,
+      "Müze · Unspunnen Castle ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Unterseen Castle",
+      46.6862,
+      7.84976,
+      "Tarihî yapı · Unspunnen Castle ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Weissenau Castle",
+      46.6701,
+      7.83236,
+      "Tarihî yapı · Unspunnen Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Roman Catholic Church of the Holy Spirit",
+      46.687972,
+      7.864204,
+      "İbadethane · Unspunnen Castle ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Goldeysteg",
+      46.68888,
+      7.854684,
+      "Gezi noktası · Unspunnen Castle ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Reformed church with clergy house",
+      46.665195,
+      7.872386,
+      "İbadethane · Unspunnen Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Stadtkeller",
+      46.687367,
+      7.849356,
+      "Restoran · Unspunnen Castle ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Hoppla! Bistro",
+      46.68294,
+      7.859543,
+      "Restoran · Unspunnen Castle ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Laterne",
+      46.683602,
+      7.870417,
+      "Restoran · Unspunnen Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Spycher",
+      46.688681,
+      7.858588,
+      "Restoran · Unspunnen Castle ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Swiss Chocolate Chalet",
+      46.687533,
+      7.859983,
+      "Çikolata dükkânı · Unspunnen Castle ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Confiserie Rieder",
+      46.685372,
+      7.854071,
+      "Şekerleme dükkânı · Unspunnen Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Kultur Garage",
+      46.687352,
+      7.855069,
+      "Kafe · Unspunnen Castle ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Burgseewli",
+      46.697778,
+      7.885556,
+      "Seyir noktası · Unspunnen Castle ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Heimwehfluhturm",
+      46.67534,
+      7.84991,
+      "Seyir noktası · Unspunnen Castle ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Harderkulm",
+      46.697269,
+      7.851661,
+      "Tepe · Unspunnen Castle ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jungfraupark",
+      46.682222,
+      7.888056,
+      "Park · Unspunnen Castle ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Japanese garden",
+      46.688607,
+      7.863819,
+      "Bahçe · Unspunnen Castle ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Schlosspark",
+      46.687455,
+      7.86311,
+      "Park · Unspunnen Castle ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Woodpecker",
+      46.685983,
+      7.853261,
+      "Hediyelik eşya · Unspunnen Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Jungfraubahn Flagship Store",
+      46.685825,
+      7.856222,
+      "Hediyelik eşya · Unspunnen Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Albert Schild",
+      46.684397,
+      7.853535,
+      "Hediyelik eşya · Unspunnen Castle ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zürih",
+  "about": "Limmat Nehri’nin iki yakasındaki eski kent ile göl kıyısının birleştiği şehir.",
+  "tour": [
+   "Grossmünster",
+   "Zürih Sanatevi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grossmünster",
+      47.37,
+      8.5441,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Zürih Sanatevi",
+      47.37028,
+      8.54806,
+      "Gezi noktası · Grossmünster ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Fraumünster",
+      47.369722,
+      8.541111,
+      "Gezi noktası · Grossmünster ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Landesmuseum",
+      47.379167,
+      8.539722,
+      "Müze · Grossmünster ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bahnhofstrasse",
+      47.37179,
+      8.53852,
+      "Gezi noktası · Grossmünster ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Raetia",
+      47.36,
+      8.56,
+      "Gezi noktası · Grossmünster ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "FIFA Müzesi",
+      47.363509,
+      8.531749,
+      "Müze · Grossmünster ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Coco Grill & Bar",
+      47.36889,
+      8.53851,
+      "Restoran · Grossmünster ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Sprüngli Paradeplatz",
+      47.369522,
+      8.539181,
+      "Restoran · Grossmünster ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Zunfthaus Zur Waag",
+      47.3702,
+      8.54028,
+      "Restoran · Grossmünster ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Zeughauskeller",
+      47.370374,
+      8.539893,
+      "Restoran · Grossmünster ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rathauscafé",
+      47.37208,
+      8.54259,
+      "Kafe · Grossmünster ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Café Wühre",
+      47.370742,
+      8.541806,
+      "Çikolata dükkânı · Grossmünster ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Pop Up Garage",
+      47.371777,
+      8.543656,
+      "Şekerleme dükkânı · Grossmünster ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Promenade",
+      47.3603,
+      8.5474,
+      "Seyir noktası · Grossmünster ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Zürichberg",
+      47.3856,
+      8.56694,
+      "Tepe · Grossmünster ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Polyterrasse",
+      47.376096,
+      8.546516,
+      "Seyir noktası · Grossmünster ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Çin bahçesi",
+      47.354836,
+      8.551802,
+      "Bahçe · Grossmünster ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Garten der Villa Tobler",
+      47.370091,
+      8.546446,
+      "Bahçe · Grossmünster ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "märli garten",
+      47.375962,
+      8.52892,
+      "Bahçe · Grossmünster ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "İsviçre Borsası",
+      47.37114,
+      8.53183,
+      "Pazar · Grossmünster ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Orell Füssli",
+      47.373835,
+      8.537528,
+      "Alışveriş · Grossmünster ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Theater am Neumarkt",
+      47.3725,
+      8.54583,
+      "Pazar · Grossmünster ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cenevre",
+  "about": "Göldeki dev su fıskiyesi, eski kenti ve uluslararası kurumlarıyla bilinir.",
+  "tour": [
+   "Jet d'eau",
+   "Monument Brunswick"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jet d'eau",
+      46.20741,
+      6.15592,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Pierre Katedrali",
+      46.201111,
+      6.148611,
+      "İbadethane · Jet d'eau ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Musée d'Art et d'Histoire",
+      46.19915,
+      6.15141,
+      "Müze · Jet d'eau ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Milletler Sarayı",
+      46.22655,
+      6.14069,
+      "Tarihî yapı · Jet d'eau ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Monument Brunswick",
+      46.20847,
+      6.149,
+      "Anıt · Jet d'eau ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Musée d'Art Moderne et Contemporain",
+      46.19884,
+      6.13741,
+      "Müze · Jet d'eau ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Musée d'Histoire Naturelle",
+      46.19889,
+      6.15829,
+      "Müze · Jet d'eau ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Table du 9",
+      46.20136,
+      6.15032,
+      "Restoran · Jet d'eau ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Brasserie Lipp",
+      46.20354,
+      6.14468,
+      "Restoran · Jet d'eau ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Hashimoto",
+      46.20007,
+      6.15793,
+      "Restoran · Jet d'eau ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Edward's The fine art of sandwiches",
+      46.20365,
+      6.1439,
+      "Restoran · Jet d'eau ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Demi-Lune",
+      46.19962,
+      6.14937,
+      "Kafe · Jet d'eau ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Boréal Coffee Shop",
+      46.2035,
+      6.1409,
+      "Kafe · Jet d'eau ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Café de Paris",
+      46.2092,
+      6.14375,
+      "Kafe · Jet d'eau ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Genève Plage",
+      46.21192,
+      6.17241,
+      "Plaj · Jet d'eau ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Belvédère de l'Observatoire",
+      46.199973,
+      6.152585,
+      "Seyir noktası · Jet d'eau ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Chill place",
+      46.203441,
+      6.131492,
+      "Seyir noktası · Jet d'eau ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc des Bastions",
+      46.19965,
+      6.14518,
+      "Park · Jet d'eau ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Jardin Anglais",
+      46.20419,
+      6.15252,
+      "Bahçe · Jet d'eau ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Musée des Sapeurs-pompiers",
+      46.203667,
+      6.134861,
+      "Bahçe · Jet d'eau ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Molard Souvenirs",
+      46.20299,
+      6.14822,
+      "Alışveriş · Jet d'eau ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Manor",
+      46.20722,
+      6.1427,
+      "Alışveriş · Jet d'eau ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Centre Commercial Cygnes",
+      46.21095,
+      6.14477,
+      "Alışveriş · Jet d'eau ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

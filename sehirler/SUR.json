@@ -1,0 +1,354 @@
+[
+ {
+  "city": "Nieuw Nickerie",
+  "about": "Pirinç tarlaları ve kuş alanlarıyla batı kenti.",
+  "tour": [
+   "Brasaplein",
+   "monument 100 years slavery emancipation"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Brasaplein",
+      5.946111,
+      -56.991611,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Volksplein",
+      5.946361,
+      -56.992806,
+      "Gezi noktası · Brasaplein ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Saint Joseph Church",
+      5.945639,
+      -56.989694,
+      "İbadethane · Brasaplein ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "bust of Mahatma Gandhi",
+      5.946083,
+      -56.993417,
+      "Anıt · Brasaplein ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "monument 100 years slavery emancipation",
+      5.944528,
+      -56.986056,
+      "Anıt · Brasaplein ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Holy Gost Church",
+      5.944194,
+      -57.010861,
+      "İbadethane · Brasaplein ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Saint Francis Xavier Church",
+      5.910667,
+      -56.927972,
+      "İbadethane · Brasaplein ile kuş uçuşu yaklaşık 8,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kow Loon Restaurant",
+      5.942742,
+      -56.992296,
+      "Restoran · Brasaplein ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Restaurant Ganifa",
+      5.936969,
+      -56.995161,
+      "Restoran · Brasaplein ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Hong Kong 2 Restaurant",
+      5.94438,
+      -56.989335,
+      "Restoran · Brasaplein ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Pelita Hati",
+      5.943179,
+      -56.995263,
+      "Restoran · Brasaplein ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chill Out",
+      5.946189,
+      -56.990676,
+      "Kafe · Brasaplein ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Lounge café Zeedijk",
+      5.96077,
+      -57.027956,
+      "Kafe · Brasaplein ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "'t Strandje",
+      5.961472,
+      -57.023972,
+      "Plaj · Brasaplein ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Kaap Korikori",
+      6.0,
+      -56.95,
+      "Seyir noktası · Brasaplein ile kuş uçuşu yaklaşık 7,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Liefdespark",
+      5.940722,
+      -56.988222,
+      "Park · Brasaplein ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Doerga Mall",
+      5.942918,
+      -56.990998,
+      "Alışveriş merkezi · Brasaplein ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Mila's Shopping Center",
+      5.942982,
+      -56.991695,
+      "Hediyelik eşya · Brasaplein ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Brownsweg",
+  "about": "Brokopondo Gölü’ne bakan doğa parkına çıkılan yer.",
+  "tour": [
+   "Leo fall",
+   "Brownsberg Natuurpark"
+  ],
+  "groups": [
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mitran",
+      4.949001,
+      -55.181167,
+      "Restoran · Leo fall ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Leo fall",
+      4.954058,
+      -55.190474,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mazaronitop",
+      4.9297,
+      -55.2208,
+      "Tepe · Leo fall ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Brownsberg Natuurpark",
+      4.98144,
+      -55.200632,
+      "Milli park · Leo fall ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Groningen",
+  "about": "Saramacca Nehri kıyısında küçük kasaba.",
+  "tour": [
+   "Boeroes Memorial",
+   "Sint Thadeuskerk"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Boeroes Memorial",
+      5.792917,
+      -55.474444,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roundabout",
+      5.820394,
+      -55.498316,
+      "Gezi noktası · Boeroes Memorial ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Sint Thadeuskerk",
+      5.787156,
+      -55.478634,
+      "İbadethane · Boeroes Memorial ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fazi BBQ",
+      5.804736,
+      -55.495495,
+      "Restoran · Boeroes Memorial ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Warung Pireng",
+      5.792423,
+      -55.47437,
+      "Hızlı yemek · Boeroes Memorial ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Eeethuis Doerga",
+      5.759258,
+      -55.4587,
+      "Restoran · Boeroes Memorial ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Rosy-ann",
+      5.830838,
+      -55.464424,
+      "Hızlı yemek · Boeroes Memorial ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wong",
+      5.793779,
+      -55.477154,
+      "Market · Boeroes Memorial ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Domburg",
+  "about": "Suriname Nehri kıyısında, teknecilerin uğradığı köy.",
+  "tour": [
+   "Most Holy Redeemer Church",
+   "Masdjid Nashrulloh"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Most Holy Redeemer Church",
+      5.702139,
+      -55.081833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masdjid Darussalaam",
+      5.676843,
+      -55.078626,
+      "İbadethane · Most Holy Redeemer Church ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Masdjid Nashrulloh",
+      5.682267,
+      -55.087917,
+      "İbadethane · Most Holy Redeemer Church ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "River Breeze",
+      5.702162,
+      -55.081125,
+      "Restoran · Most Holy Redeemer Church ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Rita's eethuis",
+      5.677014,
+      -55.082751,
+      "Restoran · Most Holy Redeemer Church ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Simmily's BBQ",
+      5.676272,
+      -55.074645,
+      "Hızlı yemek · Most Holy Redeemer Church ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Highway Warenhuis",
+      5.681605,
+      -55.105024,
+      "Mağaza · Most Holy Redeemer Church ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

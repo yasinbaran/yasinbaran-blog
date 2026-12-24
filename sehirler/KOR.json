@@ -1,0 +1,726 @@
+[
+ {
+  "city": "Busan",
+  "about": "Gamcheon’un renkli yamacı, Haeundae kumsalı ve balık pazarıyla liman şehri.",
+  "tour": [
+   "Busan Modern History Museum",
+   "Pusan Perimeter"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Busan Modern History Museum",
+      35.102689,
+      129.031176,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ryūtōsan Shrine",
+      35.1008,
+      129.0325,
+      "İbadethane · Busan Modern History Museum ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Busanjinseong",
+      35.135917,
+      129.061167,
+      "Tarihî yapı · Busan Modern History Museum ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Provisional Capital Memorial Hall",
+      35.1034,
+      129.0174,
+      "Müze · Busan Modern History Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Pusan Perimeter",
+      35.1,
+      129.040278,
+      "Tiyatro · Busan Modern History Museum ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Busan Museum",
+      35.12959,
+      129.09405,
+      "Müze · Busan Modern History Museum ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Choryang Modern History Gallery",
+      35.114231,
+      129.038356,
+      "Müze · Busan Modern History Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chungmu Fish Restaurant",
+      35.118662,
+      129.040094,
+      "Restoran · Busan Modern History Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Onigiriwa Igyudong Busan Station",
+      35.115323,
+      129.042535,
+      "Restoran · Busan Modern History Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Donghae Fish Restaurant",
+      35.118439,
+      129.04084,
+      "Restoran · Busan Modern History Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Eobin Fish Restaurant",
+      35.129996,
+      129.043103,
+      "Restoran · Busan Modern History Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "DROPTOP",
+      35.116613,
+      129.048548,
+      "Kafe · Busan Modern History Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Victoria Bakery Garden",
+      35.120194,
+      129.042808,
+      "Fırın · Busan Modern History Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Young Coffee",
+      35.12115,
+      129.043844,
+      "Kafe · Busan Modern History Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hwangnyeongsan",
+      35.1575,
+      129.0825,
+      "Tepe · Busan Modern History Museum ile kuş uçuşu yaklaşık 7,7 km mesafede."
+     ],
+     [
+      "Cruise Ship",
+      35.101219,
+      129.026452,
+      "Liman · Busan Modern History Museum ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Rooftop Park",
+      35.098664,
+      129.036704,
+      "Seyir noktası · Busan Modern History Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Busan Citizens Park",
+      35.166247,
+      129.056664,
+      "Park · Busan Modern History Museum ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Arboretum",
+      35.109579,
+      129.038313,
+      "Bahçe · Busan Modern History Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Democracy Park",
+      35.10939,
+      129.02796,
+      "Park · Busan Modern History Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gukje Market",
+      35.101,
+      129.028,
+      "Pazar · Busan Modern History Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Jagalchi Market",
+      35.09665,
+      129.029661,
+      "Pazar · Busan Modern History Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Busan Cooperative Fish Market",
+      35.0884,
+      129.0252,
+      "Pazar · Busan Modern History Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gyeongju",
+  "about": "Çim kaplı kral mezarları ve Bulguksa Tapınağı’yla Silla krallığının başkenti.",
+  "tour": [
+   "Gyeongju Ulusal Müzesi",
+   "Woljeonggyo Bridge"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gyeongju Ulusal Müzesi",
+      35.8291,
+      129.2279,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cheomseongdae",
+      35.835116,
+      129.218817,
+      "Gezi noktası · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bunhwangsa Temple",
+      35.840856,
+      129.233893,
+      "İbadethane · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Daerungwon Burial Mound",
+      35.8384,
+      129.212,
+      "Gezi noktası · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Woljeonggyo Bridge",
+      35.82928,
+      129.21813,
+      "Gezi noktası · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Hwangnyongsa History and Culture Center",
+      35.8365,
+      129.2312,
+      "Gezi noktası · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Wolseong",
+      35.831,
+      129.2274,
+      "Gezi noktası · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dosol Maeul",
+      35.837,
+      129.2113,
+      "Restoran · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Kisoya",
+      35.84196,
+      129.2124,
+      "Restoran · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sukyeong Sikdang",
+      35.8396,
+      129.2139,
+      "Restoran · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Yosokkoong",
+      35.83043,
+      129.21582,
+      "Restoran · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jay Coffee",
+      35.835833,
+      129.219244,
+      "Kafe · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Brown Sugar",
+      35.835863,
+      129.220355,
+      "Kafe · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Nahbi Brunch Cafe & Books",
+      35.8506,
+      129.2139,
+      "Kafe · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Bomun",
+      35.8443,
+      129.2776,
+      "Seyir noktası · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "California Beach",
+      35.835,
+      129.2838,
+      "Plaj · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Mangsan",
+      35.794167,
+      129.186944,
+      "Tepe · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tumuli Park",
+      35.8372,
+      129.2128,
+      "Park · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Oreung Tomb's Park",
+      35.8229,
+      129.2085,
+      "Park · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Gyeongju National Park",
+      35.8675,
+      129.2225,
+      "Milli park · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Seongdong Market",
+      35.84549,
+      129.2163,
+      "Pazar · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Seongdong Covered Market",
+      35.844933,
+      129.216159,
+      "Pazar · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Gyeongju Jungang Market",
+      35.8439,
+      129.212,
+      "Pazar · Gyeongju Ulusal Müzesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jeonju",
+  "about": "Geleneksel hanok mahallesi ve bibimbap’ıyla ünlü kent.",
+  "tour": [
+   "Jeondong Cathedral",
+   "Jeonju Hyanggyo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jeondong Cathedral",
+      35.813492,
+      127.149055,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jeonju Hanok Village",
+      35.815151,
+      127.153873,
+      "Gezi noktası · Jeondong Cathedral ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Jeonju Hyanggyo",
+      35.812778,
+      127.156944,
+      "Gezi noktası · Jeondong Cathedral ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Jeonju Gyeonggigeon Shrine",
+      35.81481,
+      127.14981,
+      "İbadethane · Jeondong Cathedral ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Jeonju National Museum",
+      35.8015,
+      127.0896,
+      "Müze · Jeondong Cathedral ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Jeonju Abu Bakr Al-Seddiq Mosque",
+      35.849139,
+      127.150389,
+      "İbadethane · Jeondong Cathedral ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Sori Arts Center of Jeollabuk-do",
+      35.8548,
+      127.1393,
+      "Gezi noktası · Jeondong Cathedral ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Veteran",
+      35.813411,
+      127.151561,
+      "Restoran · Jeondong Cathedral ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Ga Jok Hoe Gwan",
+      35.817082,
+      127.146052,
+      "Restoran · Jeondong Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Daurang",
+      35.814238,
+      127.151045,
+      "Restoran · Jeondong Cathedral ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Gyodong croquette",
+      35.81383,
+      127.151118,
+      "Restoran · Jeondong Cathedral ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jeonmang Cafe",
+      35.8143,
+      127.1517,
+      "Kafe · Jeondong Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "PNB Choco Pie Cafe",
+      35.8143,
+      127.1524,
+      "Kafe · Jeondong Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Cafe Ireuri",
+      35.8155,
+      127.1519,
+      "Kafe · Jeondong Cathedral ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Namgosan",
+      35.799167,
+      127.160556,
+      "Tepe · Jeondong Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Hanbyeokdang Pavilion",
+      35.811871,
+      127.160815,
+      "Seyir noktası · Jeondong Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Lookout city view",
+      35.802896,
+      127.159989,
+      "Seyir noktası · Jeondong Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Wansan-gongwon",
+      35.804444,
+      127.141389,
+      "Park · Jeondong Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "DeokJin Park",
+      35.847509,
+      127.121757,
+      "Park · Jeondong Cathedral ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Ajungcheryeon Park",
+      35.822637,
+      127.169028,
+      "Park · Jeondong Cathedral ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hongji Bookstore",
+      35.833871,
+      127.162001,
+      "Kitapçı · Jeondong Cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jeju",
+  "about": "Volkanik adanın merkezi, lav taşlı kıyıları ve pazarlarıyla bilinir.",
+  "tour": [
+   "Immaculate Conception Cathedral, Jeju",
+   "Arario museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Immaculate Conception Cathedral, Jeju",
+      33.51169,
+      126.52294,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Yongduam Rock and Yongyeon Pond",
+      33.5163,
+      126.5121,
+      "Gezi noktası · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Samseonghyeol",
+      33.504256,
+      126.528874,
+      "Gezi noktası · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Nexon Computer Museum",
+      33.4721,
+      126.486,
+      "Müze · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Love Land",
+      33.451665,
+      126.489726,
+      "Müze · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Jeju Ulusal Müzesi",
+      33.51325,
+      126.54859,
+      "Müze · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Arario museum",
+      33.514944,
+      126.529375,
+      "Müze · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Doldam Black Pork Jeju",
+      33.4999,
+      126.5244,
+      "Restoran · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Sister's Noodles",
+      33.5168,
+      126.5171,
+      "Restoran · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Dombaedon",
+      33.515563,
+      126.526744,
+      "Restoran · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Olae noodles",
+      33.4915,
+      126.4978,
+      "Restoran · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Abebe Bakery",
+      33.512645,
+      126.528852,
+      "Kafe · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Dasoni",
+      33.490686,
+      126.517616,
+      "Kafe · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Paris Baguette",
+      33.500187,
+      126.51826,
+      "Fırın · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Iho Tewoo Beach",
+      33.497477,
+      126.452379,
+      "Plaj · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "Dodubong",
+      33.508056,
+      126.468333,
+      "Yanardağ · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Ihohaesuyokjang",
+      33.498333,
+      126.453056,
+      "Plaj · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sinsan Park",
+      33.505842,
+      126.530271,
+      "Park · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Yeondong Park",
+      33.483044,
+      126.494093,
+      "Park · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Jeju Doryeon-dong Tangerine Trees",
+      33.508889,
+      126.582222,
+      "Doğa alanı · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Jeju Dongmun Traditional Market",
+      33.5122,
+      126.5267,
+      "Pazar · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Jeju Dongmun Traditional Market (제주 동문재래시장)",
+      33.511603,
+      126.526019,
+      "Pazar · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Dongmun Market",
+      33.512403,
+      126.525968,
+      "Pazar · Immaculate Conception Cathedral, Jeju ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

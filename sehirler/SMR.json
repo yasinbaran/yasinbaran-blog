@@ -1,0 +1,528 @@
+[
+ {
+  "city": "Borgo Maggiore",
+  "about": "Titano Dağı’nın eteğinde, teleferiğin kalktığı eski pazar kasabası.",
+  "tour": [
+   "Basilica di San Marino",
+   "Cesta Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Basilica di San Marino",
+      43.936944,
+      12.446667,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cesta Tower",
+      43.9328,
+      12.4515,
+      "Gezi noktası · Basilica di San Marino ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "St. Francis' Museum",
+      43.935293,
+      12.447027,
+      "Müze · Basilica di San Marino ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "State Museum",
+      43.935955,
+      12.44663,
+      "Müze · Basilica di San Marino ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Guaita Tower",
+      43.9354,
+      12.4496,
+      "Gezi noktası · Basilica di San Marino ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Teatro Titano",
+      43.934603,
+      12.447582,
+      "Tiyatro · Basilica di San Marino ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Wax Museum",
+      43.93519,
+      12.448776,
+      "Müze · Basilica di San Marino ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "L'Angela Veste Piada",
+      43.945848,
+      12.451688,
+      "Restoran · Basilica di San Marino ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "La Bettola",
+      43.938889,
+      12.44662,
+      "Restoran · Basilica di San Marino ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Pizzeria Smaller",
+      43.933937,
+      12.448196,
+      "Restoran · Basilica di San Marino ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "La Rupe",
+      43.937759,
+      12.448813,
+      "Restoran · Basilica di San Marino ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bar Punto G",
+      43.945554,
+      12.45407,
+      "Kafe · Basilica di San Marino ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bar H",
+      43.929473,
+      12.444372,
+      "Kafe · Basilica di San Marino ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Le Logge Caffe",
+      43.939718,
+      12.446796,
+      "Kafe · Basilica di San Marino ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Monte Titano",
+      43.928333,
+      12.452222,
+      "Tepe · Basilica di San Marino ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "The Witches Path",
+      43.934773,
+      12.449763,
+      "Seyir noktası · Basilica di San Marino ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cava dei Balestrieri",
+      43.937439,
+      12.445713,
+      "Park · Basilica di San Marino ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Parco don Bosco",
+      43.939625,
+      12.448239,
+      "Park · Basilica di San Marino ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Parco Pasquella",
+      43.933514,
+      12.44796,
+      "Park · Basilica di San Marino ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bollini",
+      43.935789,
+      12.447907,
+      "Hediyelik eşya · Basilica di San Marino ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Cosmo",
+      43.944901,
+      12.448765,
+      "Kitapçı · Basilica di San Marino ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Serravalle",
+  "about": "Kalesinin çevresinde büyüyen, ülkenin en kalabalık yerleşimi.",
+  "tour": [
+   "Chiesa di Sant'Andrea",
+   "Parco Laiala"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Chiesa di Sant'Andrea",
+      43.969137,
+      12.478779,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sanmarino Shinto Shrine",
+      43.958113,
+      12.482132,
+      "İbadethane · Chiesa di Sant'Andrea ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trattoria La Gara",
+      43.969229,
+      12.479353,
+      "Restoran · Chiesa di Sant'Andrea ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Tiro a Volo",
+      43.969114,
+      12.459462,
+      "Restoran · Chiesa di Sant'Andrea ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Poggio di Serravalle",
+      43.968735,
+      12.477674,
+      "Tepe · Chiesa di Sant'Andrea ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parco Laiala",
+      43.964639,
+      12.47283,
+      "Park · Chiesa di Sant'Andrea ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Azzurro",
+      43.970982,
+      12.483644,
+      "Alışveriş merkezi · Chiesa di Sant'Andrea ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Domagnano",
+  "about": "Adriyatik yönüne açılan manzarasıyla küçük bir tepe yerleşimi.",
+  "tour": [
+   "Parco Don Elviro Cardelli",
+   "Arboreto Didattico di Ca' Vagnetto"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Santuario Cuore Immacolato di Maria",
+      43.94287,
+      12.457665,
+      "İbadethane · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Parrocchia San Michele Arcangelo",
+      43.947782,
+      12.469504,
+      "İbadethane · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Sanmarino Shinto Shrine",
+      43.958113,
+      12.482132,
+      "İbadethane · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Brasserie",
+      43.952683,
+      12.469279,
+      "Restoran · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Restaurant Rossi",
+      43.949053,
+      12.462487,
+      "Restoran · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mokaclub",
+      43.934364,
+      12.465786,
+      "Kafe · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parco Don Elviro Cardelli",
+      43.948118,
+      12.468753,
+      "Park · Şehir turunun başlangıcı."
+     ],
+     [
+      "Arboreto Didattico di Ca' Vagnetto",
+      43.951641,
+      12.484589,
+      "Park · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Titancoop",
+      43.945894,
+      12.456683,
+      "Market · Parco Don Elviro Cardelli ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Montegiardino",
+  "about": "Taş kapısı ve dar sokaklarıyla ülkenin en küçük kasabalarından biri.",
+  "tour": [
+   "De La Fratta",
+   "Palazzo Pubblico"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "De La Fratta",
+      43.9328,
+      12.4515,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Palazzo Pubblico",
+      43.936786,
+      12.446436,
+      "Müze · De La Fratta ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Basilica di San Marino",
+      43.937222,
+      12.446944,
+      "İbadethane · De La Fratta ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Museo delle Cere",
+      43.935375,
+      12.448745,
+      "Müze · De La Fratta ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Teatro Titano",
+      43.934603,
+      12.447582,
+      "Tiyatro · De La Fratta ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Museo dell'illusione",
+      43.93555,
+      12.446791,
+      "Müze · De La Fratta ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "San Marino Shrine",
+      43.958111,
+      12.482083,
+      "İbadethane · De La Fratta ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al Passetto",
+      43.909124,
+      12.460642,
+      "Restoran · De La Fratta ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "CAMST • Faetano",
+      43.927502,
+      12.481102,
+      "Restoran · De La Fratta ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Ristorante del Ghetto da Ottavio",
+      43.898577,
+      12.454805,
+      "Restoran · De La Fratta ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Ristorante il Piccolo",
+      43.92673,
+      12.450766,
+      "Restoran · De La Fratta ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Punto e... a capo",
+      43.908784,
+      12.461157,
+      "Kafe · De La Fratta ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Bar Casa Rossa",
+      43.918063,
+      12.453486,
+      "Kafe · De La Fratta ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bar Tabarrini",
+      43.917201,
+      12.454687,
+      "Kafe · De La Fratta ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Monte Titano",
+      43.928333,
+      12.452222,
+      "Tepe · De La Fratta ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "The Witches Path",
+      43.934773,
+      12.449763,
+      "Seyir noktası · De La Fratta ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cava dei Balestrieri",
+      43.937439,
+      12.445713,
+      "Park · De La Fratta ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Parco Don Elviro Cardelli",
+      43.948118,
+      12.468753,
+      "Park · De La Fratta ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Parco Pasquella",
+      43.933514,
+      12.44796,
+      "Park · De La Fratta ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bollini",
+      43.935789,
+      12.447907,
+      "Hediyelik eşya · De La Fratta ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Alida",
+      43.934831,
+      12.448679,
+      "Hediyelik eşya · De La Fratta ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Cosmo",
+      43.944901,
+      12.448765,
+      "Kitapçı · De La Fratta ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

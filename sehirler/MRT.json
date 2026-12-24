@@ -1,0 +1,288 @@
+[
+ {
+  "city": "Atar",
+  "about": "Adrar bölgesinin merkezi, çöl gezilerinin başlangıcı.",
+  "tour": [
+   "Musée Universitaire Atar",
+   "Foum Chouer"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Musée Universitaire Atar",
+      20.51707,
+      -13.05299,
+      "Müze · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Agadir",
+      20.518539,
+      -13.053271,
+      "Restoran · Musée Universitaire Atar ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Restaurant Jours et Nuit",
+      20.5187,
+      -13.052042,
+      "Restoran · Musée Universitaire Atar ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Restaurant du Coin",
+      20.519212,
+      -13.052058,
+      "Restoran · Musée Universitaire Atar ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Restaurant Adrahim",
+      20.518348,
+      -13.054295,
+      "Restoran · Musée Universitaire Atar ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Foum Chouer",
+      20.564461,
+      -13.094822,
+      "Tepe · Musée Universitaire Atar ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Şingetti",
+  "about": "Kumların arasındaki kütüphaneleri ve taş camisiyle eski kervan kenti.",
+  "tour": [
+   "Chinguetti Mosque",
+   "Chinguetti library"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Chinguetti Mosque",
+      20.463333,
+      -12.366667,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chinguetti library",
+      20.454,
+      -12.364,
+      "Gezi noktası · Chinguetti Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Old mosque of Chinguetti",
+      20.4742,
+      -12.3318,
+      "İbadethane · Chinguetti Mosque ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Grande Dune de Chingetti",
+      20.466732,
+      -12.34609,
+      "Gezi noktası · Chinguetti Mosque ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Dunas",
+      20.461726,
+      -12.340264,
+      "Gezi noktası · Chinguetti Mosque ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Aisha and Amina Mosque",
+      20.456147,
+      -12.359855,
+      "İbadethane · Chinguetti Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Naitil",
+      20.460464,
+      -12.363444,
+      "Restoran · Chinguetti Mosque ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Restaurant de la Vieille Ville, Chez Aleyouta",
+      20.454519,
+      -12.363535,
+      "Restoran · Chinguetti Mosque ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nuadibu",
+  "about": "Balıkçılığı ve gemi enkazlarıyla bilinen kuzey limanı.",
+  "tour": [
+   "Nouadhibou Mosque",
+   "Église de la Mission Catholique"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nouadhibou Mosque",
+      20.9375,
+      -17.0375,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Église de la Mission Catholique",
+      20.917441,
+      -17.046388,
+      "İbadethane · Nouadhibou Mosque ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant la Famille",
+      20.911337,
+      -17.053308,
+      "Restoran · Nouadhibou Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Restaurant Monaco",
+      20.920683,
+      -17.044242,
+      "Restoran · Nouadhibou Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Restaurant Bathily",
+      20.917235,
+      -17.050459,
+      "Restoran · Nouadhibou Mosque ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pleine Lune",
+      20.908962,
+      -17.052611,
+      "Kafe · Nouadhibou Mosque ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Dunes Gourmandes",
+      20.921083,
+      -17.04841,
+      "Şekerleme dükkânı · Nouadhibou Mosque ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "marinenouadhibo",
+      20.962381,
+      -17.020177,
+      "Liman · Nouadhibou Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Repose Bay",
+      20.911908,
+      -17.025644,
+      "Su kıyısı · Nouadhibou Mosque ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Trésors Mauritaniens",
+      20.918884,
+      -17.048576,
+      "Hediyelik eşya · Nouadhibou Mosque ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Village Artisinal",
+      20.930599,
+      -17.040101,
+      "Hediyelik eşya · Nouadhibou Mosque ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tidjikja",
+  "about": "Tagant yaylasında, palmiyeli eski kent.",
+  "tour": [
+   "Al-Tawhid Mosque",
+   "Dar Al Hadith Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Al-Tawhid Mosque",
+      18.559245,
+      -11.420814,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dar Al Hadith Mosque",
+      18.542356,
+      -11.425588,
+      "İbadethane · Al-Tawhid Mosque ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mosquée Al-Imam",
+      18.556433,
+      -11.440973,
+      "İbadethane · Al-Tawhid Mosque ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Râs Aderg",
+      18.566665,
+      -11.383333,
+      "Tepe · Al-Tawhid Mosque ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

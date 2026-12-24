@@ -1,0 +1,702 @@
+[
+ {
+  "city": "Košice",
+  "about": "Ülkenin en büyük kilisesi St. Elisabeth Katedrali’nin çevresinde uzayan ana caddesiyle bilinir.",
+  "tour": [
+   "East Slovak Museum",
+   "Levoča House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "East Slovak Museum",
+      48.72727,
+      21.253321,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "New orthodox synagogue",
+      48.720315,
+      21.261901,
+      "İbadethane · East Slovak Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Bishop's Palace",
+      48.71986,
+      21.25765,
+      "Tarihî yapı · East Slovak Museum ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Levoča House",
+      48.72208,
+      21.25788,
+      "Gezi noktası · East Slovak Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Church of the Assumption of the Virgin Mary/Dominican church",
+      48.72079,
+      21.2549,
+      "İbadethane · East Slovak Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Andrassy Palace",
+      48.72339,
+      21.25716,
+      "Tarihî yapı · East Slovak Museum ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Archeological museum Lower gate",
+      48.718965,
+      21.258994,
+      "Müze · East Slovak Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Burekas",
+      48.71919,
+      21.2543,
+      "Restoran · East Slovak Museum ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "U troch ruží",
+      48.71606,
+      21.25762,
+      "Restoran · East Slovak Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Golem",
+      48.72045,
+      21.25527,
+      "Restoran · East Slovak Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Le Colonial",
+      48.71823,
+      21.25884,
+      "Restoran · East Slovak Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Arthur Gelato KE",
+      48.7193,
+      21.2592,
+      "Kafe · East Slovak Museum ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Piano Café",
+      48.72446,
+      21.25544,
+      "Kafe · East Slovak Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Urban café",
+      48.71848,
+      21.25796,
+      "Kafe · East Slovak Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "City Park",
+      48.723722,
+      21.26427,
+      "Park · East Slovak Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Botanical Garden",
+      48.735598,
+      21.238493,
+      "Bahçe · East Slovak Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Záhon Lekárskej fakulty UPJŠ",
+      48.720517,
+      21.250579,
+      "Bahçe · East Slovak Museum ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "OC Galéria",
+      48.715115,
+      21.238252,
+      "Alışveriş · East Slovak Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Aupark",
+      48.717737,
+      21.263238,
+      "Alışveriş · East Slovak Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Shopping mall Dargov Košice",
+      48.717087,
+      21.258781,
+      "Mağaza · East Slovak Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Banská Štiavnica",
+  "about": "Eski gümüş madenleri ve çevresindeki yapay göllerle dağların arasında kalmış bir maden kasabası.",
+  "tour": [
+   "The New Castle",
+   "The Old Castle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The New Castle",
+      48.45577,
+      18.89616,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Old Castle",
+      48.45969,
+      18.89092,
+      "Tarihî yapı · The New Castle ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "The Knocking Tower",
+      48.45779,
+      18.89228,
+      "Gezi noktası · The New Castle ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Church of St. Catherine",
+      48.45902,
+      18.89285,
+      "İbadethane · The New Castle ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Academy of Foresty and Mining",
+      48.45953,
+      18.89762,
+      "Gezi noktası · The New Castle ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Church of Ascension of the Virgin",
+      48.45848,
+      18.89682,
+      "İbadethane · The New Castle ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "The Calvary",
+      48.46189,
+      18.91168,
+      "Gezi noktası · The New Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Kachelman",
+      48.4575,
+      18.8989,
+      "Restoran · The New Castle ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Monarchia",
+      48.458183,
+      18.891829,
+      "Restoran · The New Castle ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Pizzeria na Trojici",
+      48.460399,
+      18.891862,
+      "Restoran · The New Castle ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Pasta per-te v opere",
+      48.458366,
+      18.889988,
+      "Restoran · The New Castle ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "BS-Rent",
+      48.454221,
+      18.902648,
+      "Kafe · The New Castle ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Cukráreň a Zmrzlina",
+      48.456018,
+      18.90267,
+      "Dondurmacı · The New Castle ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Donuteria",
+      48.45869,
+      18.892214,
+      "Şekerleme dükkânı · The New Castle ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Počúvadlo Reservoir",
+      48.4075,
+      18.854444,
+      "Seyir noktası · The New Castle ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Halčiansky tajch",
+      48.465737,
+      18.950876,
+      "Seyir noktası · The New Castle ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Paradajs",
+      48.4626,
+      18.8744,
+      "Tepe · The New Castle ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanical Garden",
+      48.46018,
+      18.89839,
+      "Bahçe · The New Castle ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Banskostiavnicka botanicka zahrada",
+      48.460669,
+      18.899722,
+      "Doğa alanı · The New Castle ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Štiavnické vrchy Protected Landscape Area",
+      48.466667,
+      18.866667,
+      "Doğa alanı · The New Castle ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Malls",
+      48.44968,
+      18.90866,
+      "Alışveriş · The New Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Knihy",
+      48.458277,
+      18.895133,
+      "Kitapçı · The New Castle ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Pekny Domov",
+      48.458569,
+      18.894172,
+      "Hediyelik eşya · The New Castle ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bardejov",
+  "about": "Dik çatılı evlerin çevrelediği Orta Çağ meydanıyla doğunun en iyi korunmuş kasabası.",
+  "tour": [
+   "meydan",
+   "kent surları"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "meydan",
+      49.2922,
+      21.2758,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of St. Aegidius",
+      49.29348,
+      21.27544,
+      "İbadethane · meydan ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "kent surları",
+      49.2943,
+      21.279,
+      "Tarihî yapı · meydan ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Temple of Saints Peter and Paul",
+      49.290778,
+      21.273306,
+      "İbadethane · meydan ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "City walls in Bardejov",
+      49.293468,
+      21.274352,
+      "Tarihî yapı · meydan ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Icons Exhibition",
+      49.2914,
+      21.2755,
+      "Gezi noktası · meydan ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Saint Seraphim of Sarov Orthodox church in Bardejov",
+      49.301944,
+      21.265556,
+      "İbadethane · meydan ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Familia Ristorante",
+      49.298256,
+      21.280485,
+      "Restoran · meydan ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Pizza Robertto",
+      49.297479,
+      21.270347,
+      "Restoran · meydan ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Corleone",
+      49.28545,
+      21.271044,
+      "Restoran · meydan ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Reštaurácia Kurty",
+      49.298784,
+      21.269794,
+      "Restoran · meydan ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bon Bon",
+      49.296881,
+      21.268029,
+      "Kafe · meydan ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Caffe W1",
+      49.303055,
+      21.286365,
+      "Kafe · meydan ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Kaviareň Roman",
+      49.301373,
+      21.279911,
+      "Kafe · meydan ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gringlova",
+      49.292778,
+      21.198333,
+      "Tepe · meydan ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Na hradbách",
+      49.29058,
+      21.276864,
+      "Park · meydan ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "children park Komenského",
+      49.289331,
+      21.268829,
+      "Park · meydan ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Slatina pod Lieskovcom",
+      49.295594,
+      21.335358,
+      "Doğa alanı · meydan ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Makos Centrum",
+      49.295552,
+      21.279434,
+      "Mağaza · meydan ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "OC Žaba",
+      49.289908,
+      21.26539,
+      "Mağaza · meydan ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "OC Hypka",
+      49.294131,
+      21.267005,
+      "Mağaza · meydan ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trenčín",
+  "about": "Váh Nehri’ne bakan kayanın üstündeki kalesiyle batı Slovakya’nın dikkat çeken durağı.",
+  "tour": [
+   "Trenčín Kalesi",
+   "Synagogue"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Trenčín Kalesi",
+      48.8945,
+      18.0449,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Synagogue",
+      48.89445,
+      18.03959,
+      "İbadethane · Trenčín Kalesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Miloš Alexander Bazovský Gallery",
+      48.896042,
+      18.042108,
+      "Müze · Trenčín Kalesi ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Roman inscription in Trenčín",
+      48.895833,
+      18.044722,
+      "Tarihî kalıntılar · Trenčín Kalesi ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Evanjelický kostol",
+      48.892113,
+      18.037747,
+      "İbadethane · Trenčín Kalesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Piarist Church",
+      48.894811,
+      18.040391,
+      "İbadethane · Trenčín Kalesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "The museum of wheels",
+      48.8956,
+      18.046,
+      "Müze · Trenčín Kalesi ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Speranza",
+      48.893312,
+      18.039604,
+      "Restoran · Trenčín Kalesi ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "VZK",
+      48.886184,
+      18.03475,
+      "Restoran · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Penzión Zuzana",
+      48.899914,
+      18.036997,
+      "Restoran · Trenčín Kalesi ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Penzión pizzéria da Giacomo",
+      48.885658,
+      18.03432,
+      "Restoran · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Savanna Café",
+      48.89547,
+      18.031096,
+      "Kafe · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Mišák",
+      48.887968,
+      18.032336,
+      "Şekerleme dükkânı · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Pražiarnička",
+      48.894077,
+      18.038891,
+      "Kafe · Trenčín Kalesi ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jaskyňa nad cestou",
+      48.905,
+      18.0736,
+      "Seyir noktası · Trenčín Kalesi ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Štefánikova vyhliadka",
+      48.888737,
+      18.055676,
+      "Seyir noktası · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Dok",
+      48.887722,
+      18.022106,
+      "Liman · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zamarovske jamy",
+      48.903333,
+      18.07,
+      "Doğa alanı · Trenčín Kalesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Átrium pod Mestskou vežou",
+      48.893771,
+      18.040763,
+      "Park · Trenčín Kalesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Záhrada pri ZUŠ",
+      48.896624,
+      18.045714,
+      "Bahçe · Trenčín Kalesi ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Trhovisko Družba",
+      48.882462,
+      18.032475,
+      "Pazar · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "DAPA Centrum",
+      48.887577,
+      18.034905,
+      "Alışveriş merkezi · Trenčín Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Knihkupectvo Panta Rhei",
+      48.891471,
+      18.037748,
+      "Kitapçı · Trenčín Kalesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

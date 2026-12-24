@@ -1,0 +1,868 @@
+[
+ {
+  "city": "Tartu",
+  "about": "Üniversitesi, tepedeki katedral kalıntısı ve Emajõgi kıyısıyla ülkenin düşünce merkezi.",
+  "tour": [
+   "Tartu Üniversitesi",
+   "Arched Bridge"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tartu Üniversitesi",
+      58.381096,
+      26.719898,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Arched Bridge",
+      58.380796,
+      26.726022,
+      "Gezi noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Tartu Sanat Müzesi",
+      58.38068,
+      26.72434,
+      "Müze · Tartu Üniversitesi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "St. John's Church",
+      58.382642,
+      26.720167,
+      "İbadethane · Tartu Üniversitesi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Angel's Bridge",
+      58.379596,
+      26.717675,
+      "Gezi noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Devil's Bridge",
+      58.378934,
+      26.715897,
+      "Gezi noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Town Hall Square",
+      58.38014,
+      26.722258,
+      "Gezi noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Dolce Vita",
+      58.38184,
+      26.722723,
+      "Restoran · Tartu Üniversitesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Ruunipizza",
+      58.380531,
+      26.722056,
+      "Restoran · Tartu Üniversitesi ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Opera Pizza",
+      58.3753,
+      26.7206,
+      "Restoran · Tartu Üniversitesi ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Pappa Pizza",
+      58.375026,
+      26.724047,
+      "Restoran · Tartu Üniversitesi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Crepp",
+      58.381901,
+      26.721288,
+      "Kafe · Tartu Üniversitesi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Café Krempel",
+      58.381526,
+      26.721469,
+      "Kafe · Tartu Üniversitesi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Café Werner",
+      58.38053,
+      26.721116,
+      "Kafe · Tartu Üniversitesi ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Toome Hill",
+      58.380178,
+      26.716875,
+      "Seyir noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Tartu Cathedral Towers",
+      58.380259,
+      26.71434,
+      "Seyir noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Musumägi",
+      58.381137,
+      26.713799,
+      "Seyir noktası · Tartu Üniversitesi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pirogov park",
+      58.379828,
+      26.720744,
+      "Park · Tartu Üniversitesi ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Kassitoome",
+      58.3807,
+      26.71165,
+      "Park · Tartu Üniversitesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Ülejõe Park",
+      58.381667,
+      26.727222,
+      "Park · Tartu Üniversitesi ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tartu Kaubamaja",
+      58.37801,
+      26.728183,
+      "Alışveriş · Tartu Üniversitesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Kvartal",
+      58.377127,
+      26.729304,
+      "Alışveriş · Tartu Üniversitesi ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Tasku",
+      58.377888,
+      26.730839,
+      "Alışveriş · Tartu Üniversitesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pärnu",
+  "about": "Geniş kumsalı ve ahşap villalarıyla Estonya’nın yazlık başkenti.",
+  "tour": [
+   "Seegi Maja",
+   "Tallinn Gate"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Seegi Maja",
+      58.3854,
+      24.5021,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Catherine's Church",
+      58.385194,
+      24.497861,
+      "İbadethane · Seegi Maja ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "St. Elizabeth's Church",
+      58.383889,
+      24.500278,
+      "İbadethane · Seegi Maja ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Tallinn Gate",
+      58.383599,
+      24.494825,
+      "Tarihî yapı · Seegi Maja ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Pärnu Transformation of Our Lord Church",
+      58.383984,
+      24.505975,
+      "İbadethane · Seegi Maja ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Building of the Endla Theatre",
+      58.38532,
+      24.49658,
+      "Tiyatro · Seegi Maja ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Sauga bridge",
+      58.39237,
+      24.470945,
+      "Gezi noktası · Seegi Maja ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Steffani",
+      58.383156,
+      24.499819,
+      "Restoran · Seegi Maja ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Kolhethi",
+      58.383949,
+      24.50334,
+      "Restoran · Seegi Maja ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Villa Ammende Restaurant",
+      58.38046,
+      24.49192,
+      "Restoran · Seegi Maja ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Raimond",
+      58.375553,
+      24.497301,
+      "Restoran · Seegi Maja ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Karusselli",
+      58.380065,
+      24.501523,
+      "Kafe · Seegi Maja ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Villa Wesset",
+      58.378119,
+      24.499249,
+      "Kafe · Seegi Maja ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Passion Cafe",
+      58.383645,
+      24.495703,
+      "Kafe · Seegi Maja ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pärnu Beach",
+      58.374167,
+      24.495278,
+      "Plaj · Seegi Maja ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Liivamäe cape",
+      58.384722,
+      24.445833,
+      "Seyir noktası · Seegi Maja ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Lodja Pond",
+      58.363056,
+      24.601667,
+      "Seyir noktası · Seegi Maja ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Beach Park",
+      58.379,
+      24.491,
+      "Park · Seegi Maja ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "parc Brackmann",
+      58.3829,
+      24.50238,
+      "Park · Seegi Maja ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Koidula park",
+      58.3834,
+      24.50369,
+      "Park · Seegi Maja ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pärnu Turg",
+      58.381913,
+      24.509758,
+      "Pazar · Seegi Maja ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Black giraffe brand",
+      58.384762,
+      24.501733,
+      "Hediyelik eşya · Seegi Maja ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Rüütli Ärikeskus",
+      58.384644,
+      24.499077,
+      "Alışveriş merkezi · Seegi Maja ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Narva",
+  "about": "Nehrin iki yakasında karşılıklı duran kaleleriyle Rusya sınırındaki kent.",
+  "tour": [
+   "Väike-Soldina manor",
+   "Mõisa park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Väike-Soldina manor",
+      59.375278,
+      28.166111,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hermamäe manor",
+      59.383333,
+      28.135,
+      "Tarihî yapı · Väike-Soldina manor ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Olgina manor",
+      59.391389,
+      28.105,
+      "Tarihî yapı · Väike-Soldina manor ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Suur-Soldina manor",
+      59.370833,
+      28.071111,
+      "Tarihî yapı · Väike-Soldina manor ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Narva Kaheteistkümne Püha Apostli kirik",
+      59.377376,
+      28.172234,
+      "İbadethane · Väike-Soldina manor ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Narva Kristlik Kogudus Jumala Sõna",
+      59.377174,
+      28.163495,
+      "İbadethane · Väike-Soldina manor ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Narva Mihkli kirik",
+      59.372982,
+      28.180672,
+      "İbadethane · Väike-Soldina manor ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Peetri Pizza",
+      59.37902,
+      28.17713,
+      "Restoran · Väike-Soldina manor ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Regata",
+      59.373195,
+      28.170131,
+      "Restoran · Väike-Soldina manor ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pizza",
+      59.379278,
+      28.177432,
+      "Kafe · Väike-Soldina manor ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Väike-Kadastiku",
+      59.366111,
+      28.143056,
+      "Seyir noktası · Väike-Soldina manor ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mõisa park",
+      59.378581,
+      28.175452,
+      "Park · Väike-Soldina manor ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Astri",
+      59.3811,
+      28.1757,
+      "Alışveriş · Väike-Soldina manor ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Narvacentrum",
+      59.3816,
+      28.1735,
+      "Alışveriş · Väike-Soldina manor ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Tempo Kaubakeskus",
+      59.38228,
+      28.165147,
+      "Alışveriş merkezi · Väike-Soldina manor ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kuressaare",
+  "about": "Saaremaa adasında, hendekle çevrili Orta Çağ kalesiyle bilinen küçük kent.",
+  "tour": [
+   "Saaremaa Museum / Castle",
+   "St. Nicholas Orthodox Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saaremaa Museum / Castle",
+      58.246997,
+      22.479458,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Lawrence's Church",
+      58.253892,
+      22.486772,
+      "İbadethane · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "St. Nicholas Orthodox Church",
+      58.251079,
+      22.483084,
+      "İbadethane · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Kuressaare Advent Church",
+      58.253637,
+      22.491588,
+      "İbadethane · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Kuressaare suursild",
+      58.264296,
+      22.477193,
+      "Gezi noktası · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Thule Koja alternatiivajaloomuuseum",
+      58.252012,
+      22.486895,
+      "Müze · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Kuressaare Cultural Centre",
+      58.25291,
+      22.48699,
+      "Sanat galerisi · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Vinoteek Prelude",
+      58.2521,
+      22.4844,
+      "Restoran · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Kuressaare Kuursaal",
+      58.2489,
+      22.4789,
+      "Restoran · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Söstar köök & baar",
+      58.2533,
+      22.4847,
+      "Restoran · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Restaurant Saaremaa Veski",
+      58.2522,
+      22.4895,
+      "Restoran · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Kessu",
+      58.254,
+      22.4888,
+      "Kafe · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Classic kohvik & Classic Pizza",
+      58.25134,
+      22.484127,
+      "Kafe · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Nautleja",
+      58.246883,
+      22.483048,
+      "Kafe · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mullutu-Suurlaht",
+      58.245833,
+      22.379167,
+      "Seyir noktası · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Linnulaht",
+      58.248056,
+      22.445,
+      "Seyir noktası · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Vallikraav",
+      58.246667,
+      22.476389,
+      "Seyir noktası · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lossipark",
+      58.247439,
+      22.475978,
+      "Park · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Slupi plats",
+      58.261698,
+      22.484105,
+      "Park · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kuressaare turg",
+      58.253596,
+      22.485586,
+      "Pazar · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Auriga Center",
+      58.2655,
+      22.5154,
+      "Alışveriş · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Tiiu Tanu",
+      58.252311,
+      22.48506,
+      "Hediyelik eşya · Saaremaa Museum / Castle ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Viljandi",
+  "about": "Göl manzaralı kale kalıntıları ve halk müziği festivaliyle anılan kasaba.",
+  "tour": [
+   "Ruins of the Viljandi Order Castle",
+   "Town hall of Viljandi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ruins of the Viljandi Order Castle",
+      58.359323,
+      25.594959,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Town hall of Viljandi",
+      58.363013,
+      25.601652,
+      "Gezi noktası · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Viljandi Rope Bridge",
+      58.359099,
+      25.593809,
+      "Gezi noktası · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "The Church of St. John",
+      58.36198,
+      25.59657,
+      "İbadethane · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "St. Paul’s Church",
+      58.36411,
+      25.591863,
+      "İbadethane · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "The Museum of Viljandi",
+      58.363236,
+      25.599689,
+      "Müze · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Viljandi manor",
+      58.36194,
+      25.59361,
+      "Tarihî yapı · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Viljandi Kohvik",
+      58.36529,
+      25.60071,
+      "Restoran · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Pappa Pizza",
+      58.36503,
+      25.596825,
+      "Restoran · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Roheline Maja Pood ja Kohvik",
+      58.3645,
+      25.602505,
+      "Restoran · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Hesburger",
+      58.369532,
+      25.597829,
+      "Restoran · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Endla Cafe",
+      58.371039,
+      25.601256,
+      "Kafe · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Aasa Cafe",
+      58.361914,
+      25.608707,
+      "Kafe · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Luuna Pagar",
+      58.366686,
+      25.591552,
+      "Fırın · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Viljandi Gölü",
+      58.351944,
+      25.598611,
+      "Seyir noktası · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Lake Karula",
+      58.397222,
+      25.600278,
+      "Seyir noktası · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Viljandi sadam",
+      58.358985,
+      25.603278,
+      "Liman · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Viljandi Nature Park",
+      58.35,
+      25.6,
+      "Doğa alanı · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Uue-Võidu Nature Park",
+      58.397145,
+      25.603044,
+      "Doğa alanı · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Sõbrapark",
+      58.366495,
+      25.600966,
+      "Park · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kaubamaja",
+      58.364666,
+      25.596074,
+      "Mağaza · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Centrum 1",
+      58.367989,
+      25.598429,
+      "Alışveriş merkezi · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Centrum 2",
+      58.369185,
+      25.598794,
+      "Alışveriş merkezi · Ruins of the Viljandi Order Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

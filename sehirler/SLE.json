@@ -1,0 +1,414 @@
+[
+ {
+  "city": "Bo",
+  "about": "Elmas bölgesine yakın, güneyin büyük kenti.",
+  "tour": [
+   "Immaculate Heart of Mary Cathedral, Bo",
+   "Clock Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Immaculate Heart of Mary Cathedral, Bo",
+      7.963,
+      -11.73743,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Clock Tower",
+      7.95991,
+      -11.73964,
+      "Gezi noktası · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Central Mosque",
+      7.964261,
+      -11.738516,
+      "İbadethane · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Madingo Mosque",
+      7.964994,
+      -11.740893,
+      "İbadethane · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "MARS",
+      7.961004,
+      -11.739283,
+      "Restoran · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Kissimo Lounge",
+      7.966216,
+      -11.718239,
+      "Restoran · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Obama Bar & Restaurant",
+      7.955473,
+      -11.754191,
+      "Restoran · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sab's",
+      7.963873,
+      -11.739637,
+      "Restoran · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Americana Bakery and Cafe",
+      7.96391,
+      -11.74113,
+      "Kafe · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Wongibo",
+      7.920556,
+      -11.789444,
+      "Tepe · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bo Central Market",
+      7.965791,
+      -11.73798,
+      "Pazar · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Bo Shopping Plaza",
+      7.960101,
+      -11.741756,
+      "Alışveriş merkezi · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Gbongo Market",
+      7.95983,
+      -11.726924,
+      "Pazar · Immaculate Heart of Mary Cathedral, Bo ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kenema",
+  "about": "Gola yağmur ormanına açılan doğu kenti.",
+  "tour": [
+   "Cathedral of Saint Paul",
+   "St. James Anglican Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Saint Paul",
+      7.88344,
+      -11.19031,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Centre Mosque",
+      7.877246,
+      -11.190267,
+      "İbadethane · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "St. James Anglican Church",
+      7.878,
+      -11.187837,
+      "İbadethane · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Maada Bios'Clock Tower",
+      7.873585,
+      -11.192901,
+      "Sanat eseri · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Holy Trinity Hall",
+      7.861575,
+      -11.19877,
+      "Tiyatro · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Waka Fast",
+      7.883357,
+      -11.189307,
+      "Restoran · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Adish Beach Bar",
+      7.887337,
+      -11.179844,
+      "Restoran · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Unique Cafe & Grill",
+      7.881996,
+      -11.190578,
+      "Restoran · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Food Master Restaurant& Bakery",
+      7.878696,
+      -11.190235,
+      "Restoran · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kambui North",
+      7.928889,
+      -11.209722,
+      "Tepe · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "UNICEF",
+      7.877671,
+      -11.194934,
+      "Mağaza · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Karima Mall",
+      7.877171,
+      -11.188787,
+      "Alışveriş merkezi · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "CBK Memorial Stores",
+      7.872968,
+      -11.192295,
+      "Mağaza · Cathedral of Saint Paul ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Makeni",
+  "about": "Wusum Tepesi’nin eteğindeki kuzey merkezi.",
+  "tour": [
+   "Cathedral of Our Lady of Fatima",
+   "Makeni Central Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Our Lady of Fatima",
+      8.88431,
+      -12.04019,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Makeni Central Mosque",
+      8.887245,
+      -12.044964,
+      "İbadethane · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "United Methodist Church",
+      8.885289,
+      -12.052689,
+      "İbadethane · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "UNIMAK Auditorium",
+      8.888336,
+      -12.057565,
+      "Tiyatro · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Montana Palace",
+      8.889767,
+      -12.056513,
+      "Restoran · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Yeanes Resturant",
+      8.889407,
+      -12.05609,
+      "Restoran · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Wusum",
+      8.903056,
+      -12.048889,
+      "Tepe · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sylvernus Market",
+      8.888087,
+      -12.042904,
+      "Pazar · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Turn Table Magburaka/Agric Road",
+      8.878871,
+      -12.049609,
+      "Pazar · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sesay Street Market",
+      8.899678,
+      -12.042282,
+      "Pazar · Cathedral of Our Lady of Fatima ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tokeh",
+  "about": "Freetown yarımadasında, dağların indiği beyaz kumsal.",
+  "tour": [
+   "Toke Hill",
+   "St Henry's Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St Henry's Church",
+      8.287089,
+      -13.179372,
+      "İbadethane · Toke Hill ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Masjid Amin",
+      8.284186,
+      -13.179399,
+      "İbadethane · Toke Hill ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Ebenezer West African Methodist Church",
+      8.28624,
+      -13.181078,
+      "İbadethane · Toke Hill ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cockle point",
+      8.330902,
+      -13.199644,
+      "Restoran · Toke Hill ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Bahamut Beach Club",
+      8.265537,
+      -13.169185,
+      "Restoran · Toke Hill ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Francos",
+      8.347574,
+      -13.23211,
+      "Restoran · Toke Hill ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Toke Hill",
+      8.297778,
+      -13.188056,
+      "Tepe · Şehir turunun başlangıcı."
+     ],
+     [
+      "OAR Secret Beach",
+      8.342001,
+      -13.217733,
+      "Seyir noktası · Toke Hill ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Western Area Peninsula National Park",
+      8.359638,
+      -13.227834,
+      "Doğa alanı · Toke Hill ile kuş uçuşu yaklaşık 8,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

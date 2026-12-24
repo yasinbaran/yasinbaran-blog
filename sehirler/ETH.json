@@ -1,0 +1,730 @@
+[
+ {
+  "city": "Lalibela",
+  "about": "Tek parça kayaya oyulmuş kiliseleriyle bilinen hac kenti.",
+  "tour": [
+   "Bet Giyorgis",
+   "Bet Amanuel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bet Giyorgis",
+      12.0318,
+      39.0411,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bet Medhane Alem",
+      12.0337,
+      39.0437,
+      "Gezi noktası · Bet Giyorgis ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Bet Amanuel",
+      12.0318,
+      39.0455,
+      "Gezi noktası · Bet Giyorgis ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Biete Gabriel-Rufael",
+      12.031356,
+      39.044803,
+      "İbadethane · Bet Giyorgis ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Lasta",
+      12.0356,
+      39.0472,
+      "Gezi noktası · Bet Giyorgis ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Ashetan Maryam",
+      12.0168,
+      39.0718,
+      "Gezi noktası · Bet Giyorgis ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Na’akueto La’ab",
+      12.0014,
+      39.0656,
+      "İbadethane · Bet Giyorgis ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ben Abeba",
+      12.0432,
+      39.0372,
+      "Restoran · Bet Giyorgis ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Selina Bar and Restaurant",
+      12.034468,
+      39.045491,
+      "Restoran · Bet Giyorgis ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Roha Cafe Restaurant",
+      12.027857,
+      39.04173,
+      "Restoran · Bet Giyorgis ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Begodanachin",
+      12.03558,
+      39.044573,
+      "Restoran · Bet Giyorgis ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "John Cafe",
+      12.0357,
+      39.0467,
+      "Kafe · Bet Giyorgis ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Friends Milk house",
+      12.029504,
+      39.048956,
+      "Kafe · Bet Giyorgis ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Firie Yab",
+      12.034153,
+      39.041886,
+      "Kafe · Bet Giyorgis ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Saturday Market",
+      12.032768,
+      39.039327,
+      "Pazar · Bet Giyorgis ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gondar",
+  "about": "Kraliyet şatoları ve melek tavanlı kilisesiyle eski başkent.",
+  "tour": [
+   "Fasil Ghebbi (Royal Enclosure)",
+   "Ras gimb"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fasil Ghebbi (Royal Enclosure)",
+      12.608,
+      37.47,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Atse Tewodros Square",
+      12.612,
+      37.4698,
+      "Gezi noktası · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Church of Debra Berhan Selassie",
+      12.6125,
+      37.480278,
+      "İbadethane · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mentewab's Palace",
+      12.609535,
+      37.470142,
+      "Tarihî yapı · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Ras gimb",
+      12.612917,
+      37.471528,
+      "Tarihî yapı · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Fasilides' Bath",
+      12.6174,
+      37.4572,
+      "Gezi noktası · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Kuskwam",
+      12.621944,
+      37.446944,
+      "Tarihî yapı · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Master Chef Restaurant",
+      12.6105,
+      37.4718,
+      "Restoran · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Four Sisters",
+      12.6133,
+      37.4727,
+      "Restoran · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Habesh Kitfo",
+      12.60905,
+      37.468856,
+      "Restoran · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Ethio-star",
+      12.612301,
+      37.468346,
+      "Restoran · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffee House",
+      12.612532,
+      37.468073,
+      "Kafe · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Zodiac Kafe Juice and Kake House",
+      12.601528,
+      37.465219,
+      "Kafe · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Cafe Olympia",
+      12.603962,
+      37.467461,
+      "Kafe · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Carua Mariam",
+      12.5833,
+      37.4308,
+      "Tepe · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kdame Gebeya",
+      12.600119,
+      37.464473,
+      "Pazar · Fasil Ghebbi (Royal Enclosure) ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Aksum",
+  "about": "Dev dikilitaşlarıyla antik krallığın merkezi.",
+  "tour": [
+   "Church of Our Lady Mary of Zion",
+   "Aksum Steli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Church of Our Lady Mary of Zion",
+      14.129521,
+      38.719354,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ezana's tri-lingual tablet",
+      14.1379,
+      38.723,
+      "Gezi noktası · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Aksum Steli",
+      14.132167,
+      38.719667,
+      "Anıt · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Dungur",
+      14.126667,
+      38.706667,
+      "Tarihî yapı · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Archaeological Museum of Axum",
+      14.132619,
+      38.718964,
+      "Müze · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Judith (Gudit) Stelae Field",
+      14.1259,
+      38.7063,
+      "Gezi noktası · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Tombs of Kings Kaleb and Gebre Mes'kel",
+      14.1423,
+      38.7294,
+      "Tarihî yapı · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "AB Restaurant",
+      14.124533,
+      38.725798,
+      "Restoran · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "International Bar and Cafe",
+      14.124231,
+      38.725889,
+      "Restoran · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Atse Yohannis Restaurant",
+      14.124725,
+      38.731688,
+      "Restoran · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Samusa",
+      14.124304,
+      38.73216,
+      "Hızlı yemek · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "3T ajuice ahoise",
+      14.124189,
+      38.727359,
+      "Kafe · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Abyssinia",
+      14.121744,
+      38.728679,
+      "Kafe · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Axum Natsinet Coffee House",
+      14.124835,
+      38.730036,
+      "Kafe · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Licanos",
+      14.1417,
+      38.7317,
+      "Tepe · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ezana Park",
+      14.124195,
+      38.72501,
+      "Park · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aksum Market",
+      14.122811,
+      38.717451,
+      "Pazar · Church of Our Lady Mary of Zion ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Harar",
+  "about": "Renkli sokakları ve akşam sırtlan besleme geleneğiyle surlu kent.",
+  "tour": [
+   "Jamia Mosque",
+   "Argobba Bari"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jamia Mosque",
+      9.311,
+      42.1388,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Mary Catholic Church",
+      9.3113,
+      42.1394,
+      "İbadethane · Jamia Mosque ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Abdela Sherif Museum",
+      9.3098,
+      42.1373,
+      "Müze · Jamia Mosque ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Argobba Bari",
+      9.3102,
+      42.1417,
+      "Tarihî yapı · Jamia Mosque ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Feres Magala square",
+      9.3106,
+      42.1364,
+      "Gezi noktası · Jamia Mosque ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Awaach of Amir Nur",
+      9.3112,
+      42.1377,
+      "Gezi noktası · Jamia Mosque ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Rimbaud's House and Museum",
+      9.3097,
+      42.1379,
+      "Müze · Jamia Mosque ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gidir Magala butchers",
+      9.30925,
+      42.1381,
+      "Restoran · Jamia Mosque ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Fresh Touch Restaurant",
+      9.3144,
+      42.1224,
+      "Restoran · Jamia Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Meat Restaurant",
+      9.317222,
+      42.127912,
+      "Restoran · Jamia Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Hirut Restaurant",
+      9.315131,
+      42.125841,
+      "Restoran · Jamia Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mermaid Cafe",
+      9.3111,
+      42.133,
+      "Kafe · Jamia Mosque ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Tafach bakery",
+      9.31196,
+      42.124329,
+      "Fırın · Jamia Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kim Cafe",
+      9.311643,
+      42.128856,
+      "Kafe · Jamia Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Abadir Plaza",
+      9.30935,
+      42.13222,
+      "Park · Jamia Mosque ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Nur Plaza",
+      9.310923,
+      42.131968,
+      "Park · Jamia Mosque ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Harar Eco Park",
+      9.30402,
+      42.146704,
+      "Park · Jamia Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Spice market",
+      9.3087,
+      42.1315,
+      "Pazar · Jamia Mosque ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Grocery store",
+      9.3115,
+      42.1318,
+      "Alışveriş · Jamia Mosque ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Late-night street vendors",
+      9.3104,
+      42.1315,
+      "Alışveriş · Jamia Mosque ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bahir Dar",
+  "about": "Tana Gölü manastırları ve Mavi Nil Şelalesi’ne yakın göl şehri.",
+  "tour": [
+   "Kidus Giorgis church",
+   "Mulualem Cultural Center"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kidus Giorgis church",
+      11.5953,
+      37.3889,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Martyr's Memorial Monument",
+      11.6023,
+      37.4125,
+      "Anıt · Kidus Giorgis church ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Cathedral of Egziabher Ab",
+      11.625,
+      37.375,
+      "İbadethane · Kidus Giorgis church ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Tana Haik Entos Eysus United Monastery",
+      11.645855,
+      37.368086,
+      "İbadethane · Kidus Giorgis church ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Emperor Tewodros II",
+      11.594606,
+      37.390353,
+      "Sanat eseri · Kidus Giorgis church ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Mulualem Cultural Center",
+      11.594401,
+      37.384082,
+      "Tiyatro · Kidus Giorgis church ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Hyper Cinema",
+      11.591395,
+      37.388191,
+      "Tiyatro · Kidus Giorgis church ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Desset Restaurant",
+      11.602,
+      37.3817,
+      "Restoran · Kidus Giorgis church ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Lemat kitifo",
+      11.598552,
+      37.382977,
+      "Restoran · Kidus Giorgis church ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Weyra Bar and Restaurant",
+      11.599341,
+      37.379501,
+      "Restoran · Kidus Giorgis church ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "John fish house",
+      11.599593,
+      37.375982,
+      "Restoran · Kidus Giorgis church ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wude Coffee",
+      11.5976,
+      37.3839,
+      "Kafe · Kidus Giorgis church ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "HANI Juice Cafe",
+      11.599998,
+      37.380214,
+      "Kafe · Kidus Giorgis church ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cannon coffee",
+      11.599399,
+      37.382017,
+      "Kafe · Kidus Giorgis church ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hidar 11 Park",
+      11.599672,
+      37.382859,
+      "Park · Kidus Giorgis church ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Millennium Park",
+      11.588962,
+      37.384045,
+      "Park · Kidus Giorgis church ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Meskel Square",
+      11.591027,
+      37.384045,
+      "Park · Kidus Giorgis church ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Goat skin handicraft products shops",
+      11.5861,
+      37.3882,
+      "Alışveriş · Kidus Giorgis church ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "K16 Open Market",
+      11.593839,
+      37.376432,
+      "Pazar · Kidus Giorgis church ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Adane Bookstore",
+      11.593261,
+      37.387853,
+      "Kitapçı · Kidus Giorgis church ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

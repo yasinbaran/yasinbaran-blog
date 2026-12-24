@@ -1,0 +1,790 @@
+[
+ {
+  "city": "Akureyri",
+  "about": "Uzun bir fiyordun dibinde, botanik bahçesi ve kilise merdivenleriyle kuzeyin merkezi.",
+  "tour": [
+   "Akureyrarkirkja",
+   "Akureyri Botanical Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Akureyrarkirkja",
+      65.679722,
+      -18.090556,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Akureyri Art Museum",
+      65.6804,
+      -18.0919,
+      "Müze · Akureyrarkirkja ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Aviation Museum of Iceland",
+      65.6514,
+      -18.0757,
+      "Müze · Akureyrarkirkja ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "St. Peter's Church, Akureyri",
+      65.67755,
+      -18.09304,
+      "İbadethane · Akureyrarkirkja ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Glerárkirkja",
+      65.69261,
+      -18.1332,
+      "İbadethane · Akureyrarkirkja ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Akureyri Museum",
+      65.666889,
+      -18.085222,
+      "Müze · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Lögmannshlíðarkirkja",
+      65.67713,
+      -18.16623,
+      "İbadethane · Akureyrarkirkja ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Indian Curry House",
+      65.682374,
+      -18.093355,
+      "Restoran · Akureyrarkirkja ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "DJ Grill",
+      65.683676,
+      -18.092575,
+      "Restoran · Akureyrarkirkja ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Greifinn",
+      65.687152,
+      -18.0974,
+      "Restoran · Akureyrarkirkja ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Strikið",
+      65.68169,
+      -18.08941,
+      "Restoran · Akureyrarkirkja ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Eyja",
+      65.680471,
+      -18.088925,
+      "Kafe · Akureyrarkirkja ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Ísbúðin Akureyri",
+      65.687884,
+      -18.102561,
+      "Dondurmacı · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kristjánsbakarí",
+      65.677661,
+      -18.120881,
+      "Fırın · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "phare de Svalbarðseyri",
+      65.7446,
+      -18.0911,
+      "Deniz feneri · Akureyrarkirkja ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ],
+     [
+      "Borgir",
+      65.683751,
+      -18.123322,
+      "Tepe · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Akureyri Botanical Garden",
+      65.675104,
+      -18.093399,
+      "Bahçe · Akureyrarkirkja ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Hamarkotstún",
+      65.680405,
+      -18.101563,
+      "Park · Akureyrarkirkja ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Skátagil",
+      65.681858,
+      -18.091366,
+      "Park · Akureyrarkirkja ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Glerártorg",
+      65.687761,
+      -18.105414,
+      "Alışveriş · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Krónan",
+      65.689072,
+      -18.101264,
+      "Alışveriş · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Hagkaup",
+      65.689848,
+      -18.089025,
+      "Alışveriş · Akureyrarkirkja ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Húsavík",
+  "about": "Balina gözlem teknelerinin kalktığı, ahşap kiliseli kuzey limanı.",
+  "tour": [
+   "Húsavík Whale Museum",
+   "The Eurovision Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Húsavík Whale Museum",
+      66.04674,
+      -17.34528,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Exploration Museum",
+      66.04771,
+      -17.34432,
+      "Müze · Húsavík Whale Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "The Eurovision Museum",
+      66.048474,
+      -17.353343,
+      "Müze · Húsavík Whale Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Húsavíkurkirkja",
+      66.045956,
+      -17.3424,
+      "Gezi noktası · Húsavík Whale Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Husavik Museum",
+      66.04701,
+      -17.33727,
+      "Müze · Húsavík Whale Museum ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Gentle Giants",
+      66.046291,
+      -17.343727,
+      "Gezi noktası · Húsavík Whale Museum ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gamli Baukur",
+      66.046,
+      -17.3444,
+      "Restoran · Húsavík Whale Museum ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Naustið",
+      66.044365,
+      -17.338545,
+      "Restoran · Húsavík Whale Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Moby Dick",
+      66.04601,
+      -17.338539,
+      "Restoran · Húsavík Whale Museum ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Grill 66",
+      66.039146,
+      -17.343346,
+      "Hızlı yemek · Húsavík Whale Museum ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Heimabakarí",
+      66.045062,
+      -17.341066,
+      "Kafe · Húsavík Whale Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Hérna",
+      66.046602,
+      -17.339478,
+      "Kafe · Húsavík Whale Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Lókal",
+      66.046314,
+      -17.342842,
+      "Kafe · Húsavík Whale Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Húsavík Lighthouse",
+      66.0522,
+      -17.36209,
+      "Deniz feneri · Húsavík Whale Museum ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Botnsvatn",
+      66.0325,
+      -17.278333,
+      "Seyir noktası · Húsavík Whale Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Kaldbakstjarnir",
+      66.021759,
+      -17.36689,
+      "Seyir noktası · Húsavík Whale Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Husavik Gardens",
+      66.04296,
+      -17.334833,
+      "Park · Húsavík Whale Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Heimilistæki",
+      66.044472,
+      -17.341442,
+      "Mağaza · Húsavík Whale Museum ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Vík",
+  "about": "Siyah kumsalı ve denizdeki bazalt kuleleriyle bilinen güney köyü.",
+  "tour": [
+   "Víkurkirkja",
+   "Lava Show"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Víkurkirkja",
+      63.420543,
+      -19.002911,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lava Show",
+      63.419761,
+      -19.014938,
+      "Gezi noktası · Víkurkirkja ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Mineral Shed Museum",
+      63.418054,
+      -19.004229,
+      "Müze · Víkurkirkja ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Icelandic Lava Show",
+      63.418407,
+      -19.010237,
+      "Gezi noktası · Víkurkirkja ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Skaftfellingur",
+      63.41725,
+      -19.013654,
+      "Gezi noktası · Víkurkirkja ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Voyage",
+      63.415915,
+      -19.006755,
+      "Sanat eseri · Víkurkirkja ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Black Crust Pizzeria",
+      63.417503,
+      -19.00626,
+      "Restoran · Víkurkirkja ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Crepes.is",
+      63.421321,
+      -19.010877,
+      "Restoran · Víkurkirkja ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Halldórskaffi",
+      63.417598,
+      -19.016702,
+      "Restoran · Víkurkirkja ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Ströndin Bar & Bistro",
+      63.417653,
+      -19.004029,
+      "Restoran · Víkurkirkja ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Lava Bakery and Coffee",
+      63.417316,
+      -19.001749,
+      "Kafe · Víkurkirkja ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Lava Cafe",
+      63.417308,
+      -18.999159,
+      "Kafe · Víkurkirkja ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Hótel Vík Café",
+      63.417733,
+      -19.013498,
+      "Kafe · Víkurkirkja ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Reynisfjara",
+      63.404938,
+      -19.064009,
+      "Plaj · Víkurkirkja ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Black Sand Beach",
+      63.415568,
+      -19.000838,
+      "Plaj · Víkurkirkja ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Reynisfjall",
+      63.425657,
+      -19.030657,
+      "Tepe · Víkurkirkja ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Krónan",
+      63.419454,
+      -19.005025,
+      "Alışveriş · Víkurkirkja ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Icewear / Vík Wool",
+      63.417636,
+      -19.000322,
+      "Alışveriş · Víkurkirkja ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Prjónastofa Katla",
+      63.421159,
+      -19.005089,
+      "Alışveriş · Víkurkirkja ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ísafjörður",
+  "about": "Batı Fiyortları’nda, eski ahşap evleri dar bir kum burnuna dizilmiş kasaba.",
+  "tour": [
+   "Vestfjords maritime museum",
+   "Westfjords Heritage Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Vestfjords maritime museum",
+      66.0681,
+      -23.127,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Westfjords Heritage Museum",
+      66.0689,
+      -23.1183,
+      "Müze · Vestfjords maritime museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Hannes Hafstein",
+      66.074729,
+      -23.122718,
+      "Anıt · Vestfjords maritime museum ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Martinus Simson",
+      66.073433,
+      -23.116946,
+      "Sanat eseri · Vestfjords maritime museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Þrívíddargangbraut",
+      66.074053,
+      -23.120942,
+      "Gezi noktası · Vestfjords maritime museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Harpa hafsins",
+      66.071355,
+      -23.139723,
+      "Anıt · Vestfjords maritime museum ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Ísafjarðarkirkja",
+      66.075417,
+      -23.124161,
+      "İbadethane · Vestfjords maritime museum ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Við pollinn",
+      66.0726,
+      -23.1202,
+      "Restoran · Vestfjords maritime museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Hamraborg",
+      66.0734,
+      -23.1202,
+      "Restoran · Vestfjords maritime museum ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Edinborg",
+      66.071,
+      -23.1213,
+      "Restoran · Vestfjords maritime museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Husið",
+      66.075,
+      -23.1232,
+      "Restoran · Vestfjords maritime museum ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kaffihús Bakarans",
+      66.073814,
+      -23.120325,
+      "Fırın · Vestfjords maritime museum ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Heimabyggð",
+      66.072247,
+      -23.119081,
+      "Kafe · Vestfjords maritime museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Arnarnesviti",
+      66.0987,
+      -23.038,
+      "Deniz feneri · Vestfjords maritime museum ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Arafjall",
+      66.1,
+      -23.2,
+      "Tepe · Vestfjords maritime museum ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jónsgarður",
+      66.075682,
+      -23.129799,
+      "Park · Vestfjords maritime museum ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Austurvöllur",
+      66.07375,
+      -23.11833,
+      "Park · Vestfjords maritime museum ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eymundsson",
+      66.072819,
+      -23.119145,
+      "Kitapçı · Vestfjords maritime museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Karitas",
+      66.071781,
+      -23.119344,
+      "Hediyelik eşya · Vestfjords maritime museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Selfoss",
+  "about": "Ölfusá Nehri kıyısında, güney rotasının mola ve konaklama noktası.",
+  "tour": [
+   "Bobby Fischer Center",
+   "Sigtúnsgarður"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bobby Fischer Center",
+      63.93737,
+      -20.99627,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gallery Listasel",
+      63.93716,
+      -21.003177,
+      "Sanat galerisi · Bobby Fischer Center ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Litla leikhúsið við Sigtún",
+      63.938247,
+      -21.000275,
+      "Tiyatro · Bobby Fischer Center ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Selfosskirkja",
+      63.938263,
+      -21.009319,
+      "İbadethane · Bobby Fischer Center ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Krisp",
+      63.936644,
+      -21.00668,
+      "Restoran · Bobby Fischer Center ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Eldhúsið",
+      63.932456,
+      -21.000136,
+      "Restoran · Bobby Fischer Center ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Tryggvaskáli",
+      63.937827,
+      -21.003435,
+      "Restoran · Bobby Fischer Center ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Byrja",
+      63.937695,
+      -21.002088,
+      "Restoran · Bobby Fischer Center ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "GK Bakarí",
+      63.937382,
+      -20.992942,
+      "Fırın · Bobby Fischer Center ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Ísbúð Huppu",
+      63.937332,
+      -21.0052,
+      "Dondurmacı · Bobby Fischer Center ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Konungs Kaffi",
+      63.936826,
+      -21.004255,
+      "Kafe · Bobby Fischer Center ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ingólfsfjall",
+      63.994722,
+      -21.029167,
+      "Tepe · Bobby Fischer Center ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sigtúnsgarður",
+      63.935619,
+      -21.00212,
+      "Park · Bobby Fischer Center ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Tryggvagarður",
+      63.936927,
+      -20.998108,
+      "Park · Bobby Fischer Center ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Miðgarður",
+      63.937038,
+      -21.001214,
+      "Alışveriş merkezi · Bobby Fischer Center ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Made in Ísland",
+      63.936816,
+      -20.988945,
+      "Hediyelik eşya · Bobby Fischer Center ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

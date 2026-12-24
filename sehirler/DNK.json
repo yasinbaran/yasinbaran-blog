@@ -1,0 +1,738 @@
+[
+ {
+  "city": "Aarhus",
+  "about": "ARoS’un renkli çatı halkası ve Den Gamle By açık hava müzesiyle ülkenin ikinci şehri.",
+  "tour": [
+   "Aarhus Domkirke",
+   "ARoS"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aarhus Domkirke",
+      56.156944,
+      10.210556,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "ARoS",
+      56.153889,
+      10.199611,
+      "Gezi noktası · Aarhus Domkirke ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Vor Frue Kirke",
+      56.158,
+      10.205,
+      "Gezi noktası · Aarhus Domkirke ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Dokk1",
+      56.1535,
+      10.2141,
+      "Gezi noktası · Aarhus Domkirke ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Helsingør Theatre",
+      56.158889,
+      10.190575,
+      "Tiyatro · Aarhus Domkirke ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Aarhus Theater",
+      56.1559,
+      10.2111,
+      "Tiyatro · Aarhus Domkirke ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Aarhus Viking Museum",
+      56.1566,
+      10.2089,
+      "Müze · Aarhus Domkirke ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Kohalen",
+      56.147923,
+      10.211124,
+      "Restoran · Aarhus Domkirke ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Yi East",
+      56.149228,
+      10.20878,
+      "Restoran · Aarhus Domkirke ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Mör",
+      56.14879,
+      10.20858,
+      "Restoran · Aarhus Domkirke ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Restaurant ET",
+      56.15377,
+      10.21112,
+      "Restoran · Aarhus Domkirke ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jumbo Bakery",
+      56.15171,
+      10.21489,
+      "Kafe · Aarhus Domkirke ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Salling Bager & Café",
+      56.15459,
+      10.20695,
+      "Kafe · Aarhus Domkirke ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Stiller's Coffee",
+      56.159055,
+      10.206704,
+      "Kafe · Aarhus Domkirke ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ballehage Beach",
+      56.121064,
+      10.225822,
+      "Plaj · Aarhus Domkirke ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Den Permanente Badeanstalt",
+      56.176667,
+      10.231667,
+      "Plaj · Aarhus Domkirke ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Harbour cruise",
+      56.15667,
+      10.214367,
+      "Seyir noktası · Aarhus Domkirke ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Aarhus Botanical Gardens",
+      56.162074,
+      10.190511,
+      "Bahçe · Aarhus Domkirke ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Marselisborg Deer Park",
+      56.120833,
+      10.219444,
+      "Park · Aarhus Domkirke ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Tivoli Friheden",
+      56.136417,
+      10.198083,
+      "Park · Aarhus Domkirke ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bruun's Galleri",
+      56.14902,
+      10.20419,
+      "Alışveriş · Aarhus Domkirke ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Latin Quarter",
+      56.158837,
+      10.209566,
+      "Alışveriş · Aarhus Domkirke ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Food markets",
+      56.144621,
+      10.195962,
+      "Pazar · Aarhus Domkirke ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Odense",
+  "about": "Andersen’in doğduğu, masal izlerinin sokaklarda takip edildiği şehir.",
+  "tour": [
+   "St. Canute's Cathedral",
+   "Hans Christian Andersen Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Canute's Cathedral",
+      55.39539,
+      10.38898,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hans Christian Andersen Museum",
+      55.39953,
+      10.39188,
+      "Müze · St. Canute's Cathedral ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Danish Railway Museum",
+      55.40282,
+      10.38596,
+      "Müze · St. Canute's Cathedral ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Nonnebakken",
+      55.391389,
+      10.389167,
+      "Gezi noktası · St. Canute's Cathedral ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Brandts Klædefabrik",
+      55.39595,
+      10.38051,
+      "Gezi noktası · St. Canute's Cathedral ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Odense Zoo",
+      55.378,
+      10.3713,
+      "Gezi noktası · St. Canute's Cathedral ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Odense Teater",
+      55.3985,
+      10.3852,
+      "Tiyatro · St. Canute's Cathedral ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Den Gamle Kro",
+      55.3973,
+      10.39189,
+      "Restoran · St. Canute's Cathedral ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Emils Hot House",
+      55.39624,
+      10.38763,
+      "Restoran · St. Canute's Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Cuckoo's Nest",
+      55.39457,
+      10.382,
+      "Restoran · St. Canute's Cathedral ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Restaurant Hans Christian",
+      55.399,
+      10.3925,
+      "Restoran · St. Canute's Cathedral ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe du Nord",
+      55.3959,
+      10.38672,
+      "Kafe · St. Canute's Cathedral ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Café Chino",
+      55.39502,
+      10.38144,
+      "Kafe · St. Canute's Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Slikparadiset",
+      55.397445,
+      10.3809,
+      "Şekerleme dükkânı · St. Canute's Cathedral ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Naesbyhoved Lake",
+      55.4278,
+      10.3825,
+      "Seyir noktası · St. Canute's Cathedral ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Sejl- og Motorbådsklubben Frem",
+      55.410587,
+      10.375906,
+      "Liman · St. Canute's Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Odense Motorbådshavn",
+      55.415795,
+      10.375573,
+      "Liman · St. Canute's Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hans Christian Andersen's Garden",
+      55.3948,
+      10.3901,
+      "Bahçe · St. Canute's Cathedral ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "King's Garden",
+      55.39999,
+      10.38541,
+      "Park · St. Canute's Cathedral ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Munke Mose",
+      55.391667,
+      10.382778,
+      "Park · St. Canute's Cathedral ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sinnerup",
+      55.396022,
+      10.38723,
+      "Mağaza · St. Canute's Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Odense Banegård Center",
+      55.401715,
+      10.387015,
+      "Alışveriş merkezi · St. Canute's Cathedral ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Guld & Mønthandel",
+      55.397603,
+      10.387541,
+      "Hediyelik eşya · St. Canute's Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Aalborg",
+  "about": "Limfjord kıyısında, yenilenen rıhtımı ve eski tüccar evleriyle kuzeyin merkezi.",
+  "tour": [
+   "Budolfi Church",
+   "Utzon Centre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Budolfi Church",
+      57.047778,
+      9.919444,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Aalborghus Castle",
+      57.0494,
+      9.92417,
+      "Tarihî yapı · Budolfi Church ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "KUNSTEN Museum of Modern Art Aalborg",
+      57.042639,
+      9.905694,
+      "Müze · Budolfi Church ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Utzon Centre",
+      57.049472,
+      9.926418,
+      "Gezi noktası · Budolfi Church ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Historical Museum",
+      57.0481,
+      9.91803,
+      "Müze · Budolfi Church ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Kildeparken",
+      57.0423,
+      9.914025,
+      "Gezi noktası · Budolfi Church ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Aalborg Zoo",
+      57.037047,
+      9.897919,
+      "Gezi noktası · Budolfi Church ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pho Saigon",
+      57.046035,
+      9.933201,
+      "Restoran · Budolfi Church ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "San Giovanni",
+      57.047697,
+      9.915454,
+      "Restoran · Budolfi Church ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Fontænen",
+      57.046355,
+      9.914703,
+      "Restoran · Budolfi Church ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Restaurant Fauna",
+      57.048063,
+      9.932665,
+      "Restoran · Budolfi Church ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Friends",
+      57.049651,
+      9.916139,
+      "Kafe · Budolfi Church ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Husets Café",
+      57.046941,
+      9.910214,
+      "Kafe · Budolfi Church ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "IsVærftet",
+      57.048066,
+      9.937863,
+      "Dondurmacı · Budolfi Church ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Aalborgtårnet",
+      57.0418,
+      9.90443,
+      "Seyir noktası · Budolfi Church ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Stigsborghøjen",
+      57.056442,
+      9.943303,
+      "Seyir noktası · Budolfi Church ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Nørresundby Lystbådehavn",
+      57.056889,
+      9.919903,
+      "Liman · Budolfi Church ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Karolinelund",
+      57.0434,
+      9.93164,
+      "Park · Budolfi Church ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Østre Anlæg",
+      57.0438,
+      9.94018,
+      "Park · Budolfi Church ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "The Libary Garden",
+      57.047415,
+      9.928545,
+      "Park · Budolfi Church ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wet Market",
+      57.045051,
+      9.924011,
+      "Pazar · Budolfi Church ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Salling",
+      57.04837,
+      9.92423,
+      "Alışveriş · Budolfi Church ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Algade and Bispensgade",
+      57.04775,
+      9.92445,
+      "Alışveriş · Budolfi Church ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Roskilde",
+  "about": "Kral mezarlarının bulunduğu katedrali ve Viking gemileri müzesiyle bilinir.",
+  "tour": [
+   "Roskilde Katedrali",
+   "The Viking Ship Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Roskilde Katedrali",
+      55.64267,
+      12.08023,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Viking Ship Museum",
+      55.650139,
+      12.078944,
+      "Müze · Roskilde Katedrali ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Roskilde Museum",
+      55.6423,
+      12.0836,
+      "Müze · Roskilde Katedrali ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Museum of Tools",
+      55.64,
+      12.0755,
+      "Müze · Roskilde Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "St. Catherine's Priory",
+      55.642,
+      12.0865,
+      "Tarihî yapı · Roskilde Katedrali ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Roskilde Mini Town",
+      55.64825,
+      12.08026,
+      "Gezi noktası · Roskilde Katedrali ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Old Church of Our Lady",
+      55.6385,
+      12.0823,
+      "İbadethane · Roskilde Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pipers Hus",
+      55.646106,
+      12.081399,
+      "Restoran · Roskilde Katedrali ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Nira Sushi",
+      55.640093,
+      12.095234,
+      "Restoran · Roskilde Katedrali ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Scandic Restaurant",
+      55.6319,
+      12.080069,
+      "Restoran · Roskilde Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Store Børs",
+      55.649644,
+      12.076871,
+      "Restoran · Roskilde Katedrali ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Frellsen",
+      55.640883,
+      12.079087,
+      "Şekerleme dükkânı · Roskilde Katedrali ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Lækkerland",
+      55.638177,
+      12.086045,
+      "Şekerleme dükkânı · Roskilde Katedrali ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Vikingebageren",
+      55.647259,
+      12.078974,
+      "Fırın · Roskilde Katedrali ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Store Kattinge Sø",
+      55.6583,
+      12.0136,
+      "Seyir noktası · Roskilde Katedrali ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Kattinge Vig",
+      55.676111,
+      12.028889,
+      "Seyir noktası · Roskilde Katedrali ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Roskilde harbour",
+      55.651148,
+      12.077553,
+      "Liman · Roskilde Katedrali ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Byparken",
+      55.6467,
+      12.0808,
+      "Park · Roskilde Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Folkeparken, Roskilde",
+      55.645,
+      12.0882,
+      "Park · Roskilde Katedrali ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "National Park Skjoldungernes Land",
+      55.655,
+      11.98,
+      "Milli park · Roskilde Katedrali ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fair Trade Butik Karibu",
+      55.641456,
+      12.084972,
+      "Hediyelik eşya · Roskilde Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Ro's Torv",
+      55.642001,
+      12.099718,
+      "Alışveriş merkezi · Roskilde Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Panduro Hobby",
+      55.641828,
+      12.101027,
+      "Hediyelik eşya · Roskilde Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

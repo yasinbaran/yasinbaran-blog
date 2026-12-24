@@ -1,0 +1,732 @@
+[
+ {
+  "city": "Monaco-Ville",
+  "about": "Kayanın üstündeki eski kent. Saray, katedral ve Oşinografi Müzesi burada.",
+  "tour": [
+   "Prens'in Sarayı",
+   "Cathedral of Our Lady Immaculate"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Prens'in Sarayı",
+      43.731417,
+      7.420275,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of Our Lady Immaculate",
+      43.730214,
+      7.422664,
+      "İbadethane · Prens'in Sarayı ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Augustus Zafer Anıtı",
+      43.744778,
+      7.401803,
+      "Tarihî kalıntılar · Prens'in Sarayı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Museum of Stamps and Coins",
+      43.730871,
+      7.417585,
+      "Müze · Prens'in Sarayı ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Carlos I de Portugal",
+      43.730348,
+      7.424548,
+      "Anıt · Prens'in Sarayı ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Monaco Top Cars Collection",
+      43.730208,
+      7.416678,
+      "Müze · Prens'in Sarayı ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "The Car Collection of HSH the Prince of Monaco",
+      43.735174,
+      7.42157,
+      "Müze · Prens'in Sarayı ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant du Club Bouliste",
+      43.732356,
+      7.426854,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Freddy\"s International",
+      43.73067,
+      7.422284,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "L'Estragon",
+      43.730647,
+      7.422917,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Quai des Artistes",
+      43.732523,
+      7.423925,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Snack Bar La Pampa",
+      43.731158,
+      7.421603,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Costa",
+      43.731054,
+      7.42245,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Gerhard's Café",
+      43.727762,
+      7.421688,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jardin exotique - allée louis Barral",
+      43.731294,
+      7.414559,
+      "Seyir noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Port Hercules",
+      43.735154,
+      7.426736,
+      "Liman · Prens'in Sarayı ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Plage du Solarium",
+      43.733449,
+      7.428861,
+      "Plaj · Prens'in Sarayı ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin d‘acclimatation",
+      43.73862,
+      7.428995,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Le Parc Spélugues",
+      43.74048,
+      7.428689,
+      "Park · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Little Africa Gardens",
+      43.740356,
+      7.426833,
+      "Park · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Condamine Market",
+      43.732635,
+      7.419532,
+      "Pazar · Prens'in Sarayı ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Sakura",
+      43.731042,
+      7.423008,
+      "Hediyelik eşya · Prens'in Sarayı ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Tabac",
+      43.736643,
+      7.421678,
+      "Hediyelik eşya · Prens'in Sarayı ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "La Condamine",
+  "about": "Hercule Limanı’nın arkasında, Condamine pazarı ve günlük hayatın döndüğü semt.",
+  "tour": [
+   "Prens'in Sarayı",
+   "Musée océanographique"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Prens'in Sarayı",
+      43.73091,
+      7.420125,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Monaco-Ville",
+      43.731022,
+      7.423502,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Cathédrale Notre-Dame-Immaculée",
+      43.729988,
+      7.422645,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Monako Grand Prix",
+      43.734444,
+      7.421389,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Musée océanographique",
+      43.730808,
+      7.425384,
+      "Müze · Prens'in Sarayı ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Opéra de Monaco",
+      43.73886,
+      7.428481,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Église Sainte-Dévote",
+      43.737506,
+      7.420976,
+      "İbadethane · Prens'in Sarayı ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Roger",
+      43.732433,
+      7.420169,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Mickey’s Pizza",
+      43.73348,
+      7.418289,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "L'Express",
+      43.730786,
+      7.422509,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Cooks Monaco",
+      43.738808,
+      7.420672,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gerhard's Café",
+      43.727764,
+      7.421686,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Café de Paris",
+      43.73972,
+      7.42769,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Snack Bar La Pampa",
+      43.731158,
+      7.421603,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Altın Ayak",
+      43.738112,
+      7.429856,
+      "Seyir noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Port du Petit Portier",
+      43.7406,
+      7.430851,
+      "Liman · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Port Hercules",
+      43.735154,
+      7.426736,
+      "Liman · Prens'in Sarayı ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Exotique",
+      43.731511,
+      7.413778,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Jardins Saint-Martin",
+      43.729622,
+      7.424203,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Jardin de l'Unesco",
+      43.730647,
+      7.416716,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Condamine Market",
+      43.732633,
+      7.41953,
+      "Pazar · Prens'in Sarayı ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Le Métropole Shopping Center",
+      43.741027,
+      7.428343,
+      "Alışveriş merkezi · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Marché de Monte-Carlo",
+      43.74227,
+      7.426715,
+      "Pazar · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Fontvieille",
+  "about": "Denizden kazanılmış alanda, gül bahçesi ve heykel yolu bulunan semt.",
+  "tour": [
+   "Prens'in Sarayı",
+   "Musée océanographique"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Prens'in Sarayı",
+      43.73091,
+      7.420125,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Monaco-Ville",
+      43.731022,
+      7.423502,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Cathédrale Notre-Dame-Immaculée",
+      43.729988,
+      7.422645,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Musée océanographique",
+      43.730808,
+      7.425384,
+      "Müze · Prens'in Sarayı ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Monako Grand Prix",
+      43.734444,
+      7.421389,
+      "Gezi noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Musée de l'automobile de Monaco",
+      43.730894,
+      7.417149,
+      "Müze · Prens'in Sarayı ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Augustus Zafer Anıtı",
+      43.744778,
+      7.401803,
+      "Tarihî kalıntılar · Prens'in Sarayı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Beefbar",
+      43.72781,
+      7.42162,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Chez Roger",
+      43.732433,
+      7.420169,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Mickey’s Pizza",
+      43.73348,
+      7.418289,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Bolinas",
+      43.725991,
+      7.414597,
+      "Restoran · Prens'in Sarayı ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Délices Café Cap d'Ail",
+      43.727076,
+      7.411796,
+      "Fırın · Prens'in Sarayı ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Café du Cirque de Monte-Carlo",
+      43.725971,
+      7.418604,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "L’Épi d'Argent",
+      43.728611,
+      7.418191,
+      "Kafe · Prens'in Sarayı ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Port de Fontvieille",
+      43.729259,
+      7.420605,
+      "Liman · Prens'in Sarayı ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Port de Cap d'Ail",
+      43.724762,
+      7.416303,
+      "Liman · Prens'in Sarayı ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Tête de Chien",
+      43.730263,
+      7.402779,
+      "Seyir noktası · Prens'in Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Exotique",
+      43.731511,
+      7.413778,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Jardins Saint-Martin",
+      43.729622,
+      7.424203,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Princess Grace Rose Garden",
+      43.727247,
+      7.419296,
+      "Bahçe · Prens'in Sarayı ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Condamine Market",
+      43.732633,
+      7.41953,
+      "Pazar · Prens'in Sarayı ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Monaco Souvenirs",
+      43.731007,
+      7.421549,
+      "Hediyelik eşya · Prens'in Sarayı ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Fontaine des Parfums",
+      43.73103,
+      7.422659,
+      "Hediyelik eşya · Prens'in Sarayı ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Larvotto",
+  "about": "Halka açık kumsalı ve yanındaki Japon Bahçesi’yle Monako’nun deniz kenarı.",
+  "tour": [
+   "Augustus Zafer Anıtı",
+   "Le Justicier"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Augustus Zafer Anıtı",
+      43.744778,
+      7.401803,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lart Universe Montecarlo",
+      43.740798,
+      7.431511,
+      "Sanat galerisi · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Ayrton Senna",
+      43.740189,
+      7.42995,
+      "Gezi noktası · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "F1 Car",
+      43.741023,
+      7.429976,
+      "Sanat eseri · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Saint Paul's Anglican Church",
+      43.743305,
+      7.429129,
+      "İbadethane · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Grotte Bleue",
+      43.742472,
+      7.433678,
+      "Gezi noktası · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Saint-Joseph de Beausoleil Kilisesi",
+      43.744933,
+      7.427562,
+      "İbadethane · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Miami",
+      43.746599,
+      7.43378,
+      "Restoran · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Avenue 31",
+      43.746103,
+      7.432294,
+      "Restoran · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Le Neptune",
+      43.746208,
+      7.43319,
+      "Restoran · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "La Note Bleue",
+      43.74646,
+      7.433415,
+      "Restoran · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Riviera",
+      43.743662,
+      7.428485,
+      "Şekerleme dükkânı · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Le Calypso",
+      43.747828,
+      7.432755,
+      "Kafe · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Angel Cakes",
+      43.741127,
+      7.430931,
+      "Kafe · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Table d'Orientation du Mont des Mules",
+      43.74627,
+      7.42201,
+      "Seyir noktası · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Larvotto Plajı",
+      43.745944,
+      7.433066,
+      "Plaj · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Le Justicier",
+      43.747436,
+      7.41097,
+      "Tepe · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin de la Villa Sauber",
+      43.744274,
+      7.430803,
+      "Bahçe · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "La Pinède & La Vallée",
+      43.742274,
+      7.431822,
+      "Park · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Le Parc Spélugues",
+      43.74048,
+      7.428689,
+      "Park · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Monte-Carlo",
+      43.74227,
+      7.426715,
+      "Pazar · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Le Métropole",
+      43.741054,
+      7.428254,
+      "Alışveriş merkezi · Augustus Zafer Anıtı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

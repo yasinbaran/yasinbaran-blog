@@ -1,0 +1,886 @@
+[
+ {
+  "city": "Sigulda",
+  "about": "Gauja vadisinin üstünde, kaleleri ve teleferiğiyle doğaya açılan kasaba.",
+  "tour": [
+   "Gütmanis/Gutman's Cave",
+   "Turaida Castle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gütmanis/Gutman's Cave",
+      57.17629,
+      24.84231,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sigulda Medieval Castle Ruins",
+      57.166125,
+      24.849832,
+      "Tarihî yapı · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sigulda New Castle",
+      57.16522,
+      24.85136,
+      "Tarihî yapı · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Turaida Castle",
+      57.1823,
+      24.8505,
+      "Tarihî yapı · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Krimulda Palace and Ruins",
+      57.17016,
+      24.83207,
+      "Tarihî yapı · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Sigulda railway water tower",
+      57.153705,
+      24.855953,
+      "Gezi noktası · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Satezele",
+      57.171944,
+      24.870556,
+      "Tarihî yapı · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zalumnieku Piestatne",
+      57.157256,
+      24.850928,
+      "Restoran · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Kaku maja bistro",
+      57.156367,
+      24.851785,
+      "Restoran · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Villa Vanilla Resto",
+      57.16018,
+      24.848955,
+      "Restoran · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Kokos",
+      57.159796,
+      24.838441,
+      "Restoran · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Doma",
+      57.159979,
+      24.845876,
+      "Kafe · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Milly",
+      57.167182,
+      24.828533,
+      "Kafe · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Happy Mouse Coffee",
+      57.156517,
+      24.866218,
+      "Kafe · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Blusu ala",
+      57.185556,
+      24.868889,
+      "Seyir noktası · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Ziediņkalns",
+      57.161056,
+      24.842631,
+      "Seyir noktası · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Mīlas Beka",
+      57.163714,
+      24.841456,
+      "Seyir noktası · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sigulda Adventure Park Tarzan",
+      57.159996,
+      24.839036,
+      "Park · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Amusement Park Wild Cat",
+      57.143979,
+      24.829148,
+      "Park · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Tautas parks",
+      57.165314,
+      24.85653,
+      "Park · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Siguldas Tirgus",
+      57.152927,
+      24.859164,
+      "Pazar · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Jānis Roze",
+      57.157376,
+      24.84969,
+      "Kitapçı · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Valenti",
+      57.154009,
+      24.853274,
+      "Hediyelik eşya · Gütmanis/Gutman's Cave ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jūrmala",
+  "about": "Ahşap yazlık evleri ve kilometrelerce uzayan kumsalıyla Riga’nın sahil komşusu.",
+  "tour": [
+   "Dzintari Concert Hall",
+   "Horn Gardens"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dzintari Concert Hall",
+      56.977886,
+      23.812055,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lutheran church in Bulduri",
+      56.980885,
+      23.838744,
+      "İbadethane · Dzintari Concert Hall ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Babītes hillfort",
+      56.958056,
+      23.843056,
+      "Tarihî yapı · Dzintari Concert Hall ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Sanatorium Marienbāde",
+      56.973728,
+      23.790389,
+      "Gezi noktası · Dzintari Concert Hall ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Jūrmala Ethnographic Open-Air Museum",
+      56.996499,
+      23.916406,
+      "Müze · Dzintari Concert Hall ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "Jurmala city museum",
+      56.971217,
+      23.801424,
+      "Müze · Dzintari Concert Hall ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Inner Light Art Gallery",
+      56.973521,
+      23.798436,
+      "Sanat galerisi · Dzintari Concert Hall ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jūra",
+      56.976532,
+      23.812378,
+      "Restoran · Dzintari Concert Hall ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "MO:RESTBAR",
+      56.97367,
+      23.815999,
+      "Restoran · Dzintari Concert Hall ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Gan bei",
+      56.974024,
+      23.807545,
+      "Restoran · Dzintari Concert Hall ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Zangezur",
+      56.974249,
+      23.8091,
+      "Restoran · Dzintari Concert Hall ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Taverna pie kļavas",
+      56.976775,
+      23.811525,
+      "Kafe · Dzintari Concert Hall ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Muca",
+      56.978158,
+      23.811563,
+      "Kafe · Dzintari Concert Hall ile kuş uçuşu yaklaşık 40 m mesafede."
+     ],
+     [
+      "Buffette Dzintari",
+      56.976407,
+      23.816943,
+      "Kafe · Dzintari Concert Hall ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Buļļuciems lighthouse",
+      56.993936,
+      23.886717,
+      "Deniz feneri · Dzintari Concert Hall ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Horn Gardens",
+      56.97297,
+      23.798973,
+      "Bahçe · Dzintari Concert Hall ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Livu Akvaparks",
+      56.974168,
+      23.860229,
+      "Park · Dzintari Concert Hall ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Ragakāpa Nature Park",
+      56.997222,
+      23.913889,
+      "Park · Dzintari Concert Hall ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ziedu tirdziņš",
+      56.972962,
+      23.801563,
+      "Pazar · Dzintari Concert Hall ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Korso",
+      56.973079,
+      23.799965,
+      "Alışveriş merkezi · Dzintari Concert Hall ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Pie meistara",
+      56.975261,
+      23.812973,
+      "Hediyelik eşya · Dzintari Concert Hall ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cēsis",
+  "about": "Fenerle gezilen kale kalıntıları ve sakin eski kentiyle bilinir.",
+  "tour": [
+   "Cēsis Castle",
+   "Rucka park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cēsis Castle",
+      57.313333,
+      25.27,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of the transfiguration of Christ in Cēsis",
+      57.314063,
+      25.267222,
+      "İbadethane · Cēsis Castle ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Cēsis New Castle",
+      57.313255,
+      25.271424,
+      "Tarihî yapı · Cēsis Castle ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Cēsis Old and New Castle and Park",
+      57.313351,
+      25.272488,
+      "Gezi noktası · Cēsis Castle ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Square of Roses",
+      57.311641,
+      25.270675,
+      "Gezi noktası · Cēsis Castle ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Church of Saint Anne in Cēsis",
+      57.311389,
+      25.267222,
+      "İbadethane · Cēsis Castle ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "St. John's Church",
+      57.312153,
+      25.271696,
+      "İbadethane · Cēsis Castle ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kafetērija Cēsis",
+      57.31454,
+      25.27596,
+      "Restoran · Cēsis Castle ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Zaļa Zāle",
+      57.311274,
+      25.271189,
+      "Restoran · Cēsis Castle ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Kest",
+      57.315214,
+      25.275475,
+      "Restoran · Cēsis Castle ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Province",
+      57.316039,
+      25.275008,
+      "Restoran · Cēsis Castle ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Popular",
+      57.314194,
+      25.274175,
+      "Kafe · Cēsis Castle ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "MALA",
+      57.314767,
+      25.271081,
+      "Kafe · Cēsis Castle ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Nams",
+      57.309257,
+      25.263426,
+      "Kafe · Cēsis Castle ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Vinterala",
+      57.3067,
+      25.2561,
+      "Seyir noktası · Cēsis Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ninieris",
+      57.338056,
+      25.294444,
+      "Seyir noktası · Cēsis Castle ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Pieškaļu ezers",
+      57.352735,
+      25.261527,
+      "Seyir noktası · Cēsis Castle ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "May Park",
+      57.3146,
+      25.273811,
+      "Park · Cēsis Castle ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Rucka park",
+      57.3102,
+      25.2814,
+      "Park · Cēsis Castle ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Svētavots Nature Park and Holy Spring",
+      57.303695,
+      25.235703,
+      "Park · Cēsis Castle ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cēsu tirgus",
+      57.314634,
+      25.281687,
+      "Pazar · Cēsis Castle ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Eko Deko namiņš",
+      57.31236,
+      25.274853,
+      "Hediyelik eşya · Cēsis Castle ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Zvaigznes grāmatu nams",
+      57.312795,
+      25.274166,
+      "Kitapçı · Cēsis Castle ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Liepāja",
+  "about": "Rüzgârlı kumsalı ve eski askerî bölgesi Karosta’yla batı kıyısının kenti.",
+  "tour": [
+   "Holy Trinity Cathedral",
+   "St. Joseph's Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Trinity Cathedral",
+      56.50984,
+      21.013371,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Liepāja Theatre",
+      56.510583,
+      21.014972,
+      "Tiyatro · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "St. Joseph's Cathedral",
+      56.504946,
+      21.007542,
+      "İbadethane · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Liepāja Museum",
+      56.510835,
+      21.002299,
+      "Müze · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Saint Anne's Church",
+      56.5045,
+      21.0119,
+      "İbadethane · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "The Oskars Kalpaks Bridge",
+      56.545081,
+      21.004554,
+      "Gezi noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Monument to the sailors and fishermen perished in the sea",
+      56.509265,
+      20.991182,
+      "Anıt · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Piano",
+      56.51236,
+      21.0112,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Upe",
+      56.50918,
+      21.012452,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Doka Pica",
+      56.509603,
+      21.009619,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Serenāde",
+      56.509834,
+      21.0073,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Valhalla Wine & Coffee",
+      56.51157,
+      21.00894,
+      "Kafe · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Street burger",
+      56.514682,
+      21.015338,
+      "Kafe · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Kubs",
+      56.516449,
+      21.03192,
+      "Kafe · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Liepāja Lake",
+      56.466667,
+      21.066667,
+      "Seyir noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Liepāja lighthouse",
+      56.516779,
+      20.99228,
+      "Deniz feneri · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Karosta beach",
+      56.55335,
+      20.999174,
+      "Plaj · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Seaside Park",
+      56.503027,
+      20.997432,
+      "Park · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Kopienas dārzs",
+      56.512512,
+      21.006643,
+      "Bahçe · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Raiņa parks",
+      56.519621,
+      21.021218,
+      "Park · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Peter’s market",
+      56.504698,
+      21.009396,
+      "Pazar · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Anne’s market / Jaunliepājas market",
+      56.519818,
+      21.014268,
+      "Pazar · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Annas tirgus",
+      56.519145,
+      21.014206,
+      "Pazar · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kuldīga",
+  "about": "Avrupa’nın en geniş çağlayanlarından Venta Rapid’in yanındaki ahşap evli kasaba.",
+  "tour": [
+   "Brick bridge across the Venta",
+   "Kuldīga Synagogue"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Brick bridge across the Venta",
+      56.96974,
+      21.97657,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kurlandiya",
+      57.0,
+      22.0,
+      "Gezi noktası · Brick bridge across the Venta ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Kuldīga Synagogue",
+      56.96927,
+      21.96849,
+      "İbadethane · Brick bridge across the Venta ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Kuldiga District Museum",
+      56.96819,
+      21.97647,
+      "Müze · Brick bridge across the Venta ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Alekšupīte River",
+      56.96884,
+      21.97205,
+      "Gezi noktası · Brick bridge across the Venta ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Kuldiga Castle",
+      56.968877,
+      21.976491,
+      "Tarihî yapı · Brick bridge across the Venta ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Riežupe Sand Caves",
+      57.006713,
+      21.986817,
+      "Gezi noktası · Brick bridge across the Venta ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Staburadze",
+      56.968223,
+      21.968837,
+      "Restoran · Brick bridge across the Venta ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "KOPA taste",
+      56.972682,
+      21.969985,
+      "Restoran · Brick bridge across the Venta ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Parilla Venta",
+      56.970302,
+      21.97492,
+      "Restoran · Brick bridge across the Venta ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Jēkaba sēta",
+      56.968395,
+      21.962389,
+      "Restoran · Brick bridge across the Venta ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Riverside",
+      56.970734,
+      21.980794,
+      "Kafe · Brick bridge across the Venta ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Zilā bumba",
+      56.970983,
+      21.980343,
+      "Kafe · Brick bridge across the Venta ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Rumbas paviljons",
+      56.968714,
+      21.976894,
+      "Kafe · Brick bridge across the Venta ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kuldiga Castle Park",
+      56.968481,
+      21.975443,
+      "Park · Brick bridge across the Venta ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Riežupe Nature Park",
+      56.997997,
+      22.001721,
+      "Park · Brick bridge across the Venta ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Venta valley",
+      57.020278,
+      21.950278,
+      "Doğa alanı · Brick bridge across the Venta ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kuuld",
+      56.969835,
+      21.972056,
+      "Alışveriş · Brick bridge across the Venta ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Kuldīgas Tirgus",
+      56.967676,
+      21.957352,
+      "Pazar · Brick bridge across the Venta ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Jānis Roze",
+      56.968509,
+      21.97117,
+      "Kitapçı · Brick bridge across the Venta ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

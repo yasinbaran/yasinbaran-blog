@@ -1,0 +1,862 @@
+[
+ {
+  "city": "İsfahan",
+  "about": "Nakş-ı Cihan Meydanı ve kemerli köprüleriyle Safevi başkenti.",
+  "tour": [
+   "Nakş-ı Cihan Meydanı",
+   "Mescid-i Şah"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nakş-ı Cihan Meydanı",
+      32.658229,
+      51.677322,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "İsfahan Ulu Camii",
+      32.669236,
+      51.684746,
+      "İbadethane · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mescid-i Şah",
+      32.655256,
+      51.677954,
+      "İbadethane · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Âli Kapı",
+      32.657167,
+      51.67667,
+      "Gezi noktası · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Şeyh Lütfullah Camii",
+      32.657454,
+      51.678535,
+      "İbadethane · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Heşt Behişt Sarayı",
+      32.653428,
+      51.669969,
+      "Tarihî yapı · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Khaju Köprüsü",
+      32.636884,
+      51.683334,
+      "Gezi noktası · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Shahrzad restaurant",
+      32.64878,
+      51.66743,
+      "Restoran · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Tak maze restaurant",
+      32.655536,
+      51.683019,
+      "Restoran · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Restaurant Little House",
+      32.655175,
+      51.676426,
+      "Restoran · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Biryani",
+      32.647609,
+      51.669136,
+      "Restoran · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Ax",
+      32.660123,
+      51.678615,
+      "Kafe · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Pasio Cafe",
+      32.655834,
+      51.66783,
+      "Kafe · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Behesht Cafe",
+      32.663043,
+      51.681585,
+      "Kafe · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Qeysarieh cafè",
+      32.66008,
+      51.676716,
+      "Seyir noktası · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Building No. 29",
+      32.622488,
+      51.632025,
+      "Seyir noktası · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Flowers Garden",
+      32.639691,
+      51.696492,
+      "Bahçe · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Isfahan Flower Garden",
+      32.639444,
+      51.697222,
+      "Bahçe · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Birds Garden",
+      32.640477,
+      51.611219,
+      "Bahçe · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Isfahan Grand Bazaar",
+      32.660558,
+      51.676276,
+      "Pazar · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Coppersmiths Bazar",
+      32.658833,
+      51.675755,
+      "Pazar · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Epigraphers",
+      32.661669,
+      51.677161,
+      "Pazar · Nakş-ı Cihan Meydanı ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Şiraz",
+  "about": "Hafız’ın türbesi, vitraylı Pembe Cami ve Persepolis’e yakınlığıyla bilinir.",
+  "tour": [
+   "Kerim Han Kalesi",
+   "Vekil Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kerim Han Kalesi",
+      29.61759,
+      52.54468,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şah Çerağ",
+      29.60923,
+      52.54355,
+      "Gezi noktası · Kerim Han Kalesi ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Nasır el-Mülk Camii",
+      29.608538,
+      52.548508,
+      "İbadethane · Kerim Han Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Hâfıziye",
+      29.625789,
+      52.558497,
+      "Gezi noktası · Kerim Han Kalesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Vekil Camii",
+      29.61409,
+      52.54542,
+      "İbadethane · Kerim Han Kalesi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Pars Museum",
+      29.616,
+      52.545,
+      "Müze · Kerim Han Kalesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Narenjestan Ghavam museum",
+      29.60779,
+      52.55257,
+      "Müze · Kerim Han Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sharzeh Restaurant",
+      29.6153,
+      52.5458,
+      "Restoran · Kerim Han Kalesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Shater Abbas",
+      29.63165,
+      52.53623,
+      "Restoran · Kerim Han Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Dragon",
+      29.628,
+      52.5439,
+      "Restoran · Kerim Han Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Ojagh&atash",
+      29.621725,
+      52.545558,
+      "Restoran · Kerim Han Kalesi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Zandiyeh Souvenirs",
+      29.618129,
+      52.545322,
+      "Şekerleme dükkânı · Kerim Han Kalesi ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Bahar Narenj Souvenirs",
+      29.617705,
+      52.545907,
+      "Şekerleme dükkânı · Kerim Han Kalesi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Bread Land",
+      29.622051,
+      52.544206,
+      "Fırın · Kerim Han Kalesi ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Chehel Maqam",
+      29.631742,
+      52.564344,
+      "Tepe · Kerim Han Kalesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Eram Bahçesi",
+      29.63589,
+      52.52533,
+      "Bahçe · Kerim Han Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Afif abad Garden",
+      29.62297,
+      52.4979,
+      "Bahçe · Kerim Han Kalesi ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Jahan Nama Garden",
+      29.6289,
+      52.5585,
+      "Bahçe · Kerim Han Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bazaar-e Vakil",
+      29.61486,
+      52.54636,
+      "Pazar · Kerim Han Kalesi ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Mesgarha Bazaar",
+      29.61243,
+      52.54537,
+      "Pazar · Kerim Han Kalesi ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Rooz Bazaar",
+      29.61369,
+      52.544158,
+      "Pazar · Kerim Han Kalesi ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Yezd",
+  "about": "Rüzgâr kuleleri ve kerpiç sokaklarıyla çöl kenti.",
+  "tour": [
+   "Yezd Ateş Tapınağı",
+   "Takyeh Amir Chakhmagh"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yezd Ateş Tapınağı",
+      31.881001,
+      54.373208,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Takyeh Amir Chakhmagh",
+      31.893673,
+      54.369575,
+      "Gezi noktası · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Yezd Camii",
+      31.901233,
+      54.368646,
+      "İbadethane · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Yazd Water Museum",
+      31.894778,
+      54.368409,
+      "Müze · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Emir Çakmak Camii",
+      31.893736,
+      54.368603,
+      "İbadethane · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mehriz Gate Ab Anbar",
+      31.896472,
+      54.368194,
+      "Gezi noktası · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Mahmudi House",
+      31.90425,
+      54.369806,
+      "Tarihî yapı · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Friends House",
+      31.9044,
+      54.3681,
+      "Restoran · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Parsa restaurant",
+      31.89317,
+      54.36945,
+      "Restoran · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Khane Ebrahimi",
+      31.894616,
+      54.363297,
+      "Restoran · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Shazde",
+      31.893596,
+      54.373902,
+      "Restoran · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Haj Khalifeh Ali Rahbar & Partners",
+      31.89463,
+      54.368838,
+      "Şekerleme dükkânı · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Chaharsoogh Cafe",
+      31.902158,
+      54.36077,
+      "Kafe · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Keremat",
+      31.890562,
+      54.366054,
+      "Kafe · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tourist library View point",
+      31.903674,
+      54.369707,
+      "Seyir noktası · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Sar-e Do Rāh",
+      31.895,
+      54.34083,
+      "Tepe · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Devletabad Bahçesi",
+      31.903936,
+      54.351539,
+      "Bahçe · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Moshir Garden",
+      31.917778,
+      54.338056,
+      "Bahçe · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "karbaschi park",
+      31.896529,
+      54.375383,
+      "Park · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Yazd Coppersmith Bazaar",
+      31.896694,
+      54.364972,
+      "Pazar · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Khan Bazaar",
+      31.896583,
+      54.367139,
+      "Pazar · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Shahi Bazaar",
+      31.900361,
+      54.368667,
+      "Pazar · Yezd Ateş Tapınağı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tebriz",
+  "about": "Kapalı çarşısı ve Mavi Cami’siyle ülkenin kuzeybatısındaki ticaret şehri.",
+  "tour": [
+   "Azerbaycan Müzesi",
+   "Tebriz Belediye Sarayı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Azerbaycan Müzesi",
+      38.0735,
+      46.3001,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tebriz Kalesi",
+      38.07283,
+      46.28909,
+      "Tarihî yapı · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Tebriz Belediye Sarayı",
+      38.0737,
+      46.2958,
+      "Tarihî yapı · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Cuma Mescidi",
+      38.08103,
+      46.29068,
+      "İbadethane · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Gökmescid",
+      38.073586,
+      46.301078,
+      "İbadethane · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Saint Mary Kilisesi, Tebriz",
+      38.07905,
+      46.288244,
+      "Müze · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Behnam House",
+      38.0711,
+      46.2909,
+      "Gezi noktası · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tabriz Modern Restaurant",
+      38.074965,
+      46.284635,
+      "Restoran · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Delestan",
+      38.062731,
+      46.332526,
+      "Restoran · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Ana",
+      38.073459,
+      46.298355,
+      "Restoran · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Kabab Aslani",
+      38.076499,
+      46.314808,
+      "Restoran · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mokhtarzadeh bakery",
+      38.068311,
+      46.311986,
+      "Fırın · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Goppion Café",
+      38.072998,
+      46.294579,
+      "Kafe · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Coffee Shop Mordad",
+      38.071039,
+      46.305436,
+      "Kafe · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eynali Dağı",
+      38.105556,
+      46.322222,
+      "Tepe · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gholestan Garden",
+      38.076756,
+      46.280528,
+      "Bahçe · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Baghlar Baghi Amusement Park",
+      38.0611,
+      46.3451,
+      "Park · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Laleh Park Shopping Center",
+      38.07294,
+      46.36889,
+      "Park · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tebriz Çarşısı",
+      38.0806,
+      46.2925,
+      "Pazar · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Sepah Shopping Center",
+      38.0775,
+      46.3,
+      "Alışveriş merkezi · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "my house shop",
+      38.072741,
+      46.30181,
+      "Mağaza · Azerbaycan Müzesi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Meşhed",
+  "about": "İmam Rıza Külliyesi’nin çevresinde büyüyen ziyaret merkezi.",
+  "tour": [
+   "İmam Rıza Türbesi",
+   "Abbasian Hosseini House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "İmam Rıza Türbesi",
+      36.288056,
+      59.615833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gevherşad Camii",
+      36.2875,
+      59.614722,
+      "İbadethane · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Nadir Şah Afşar'ın Türbesi",
+      36.294861,
+      59.610439,
+      "Müze · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Astan Quds Razavi Museum",
+      36.286562,
+      59.615889,
+      "Müze · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Abbas Kuli Han Medresesi",
+      36.285444,
+      59.618361,
+      "Gezi noktası · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Abbasian Hosseini House",
+      36.286806,
+      59.609333,
+      "Gezi noktası · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Davudi House",
+      36.300667,
+      59.602694,
+      "Gezi noktası · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Qasre Atiq Restaurant",
+      36.294789,
+      59.6129,
+      "Restoran · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Tepresi restaurant 7",
+      36.292891,
+      59.621091,
+      "Restoran · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Hezardastan traditional teahouse",
+      36.291979,
+      59.598942,
+      "Restoran · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "resturant redaiy",
+      36.289821,
+      59.605749,
+      "Restoran · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hezardestan Traditional Teahouse",
+      36.2926,
+      59.5982,
+      "Kafe · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Torkan",
+      36.290915,
+      59.612337,
+      "Kafe · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Coffee Marmar",
+      36.286704,
+      59.599548,
+      "Kafe · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "National Garden",
+      36.289444,
+      59.599722,
+      "Park · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Kuh-e Sangi Park",
+      36.2825,
+      59.558611,
+      "Park · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Mellat Park",
+      36.321111,
+      59.537778,
+      "Park · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 7,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Carpet Bazaar",
+      36.287083,
+      59.610083,
+      "Pazar · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Imam Reza Bazaar",
+      36.28,
+      59.615278,
+      "Pazar · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Bazaar-e Reza",
+      36.2828,
+      59.613,
+      "Pazar · İmam Rıza Türbesi ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

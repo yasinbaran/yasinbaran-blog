@@ -1,0 +1,862 @@
+[
+ {
+  "city": "Darüsselam",
+  "about": "Kivukoni balık pazarı ve Msasani kıyısıyla ülkenin en büyük şehri.",
+  "tour": [
+   "National Museum",
+   "Azania Front Lutheran Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Museum",
+      -6.81367,
+      39.294,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Askari Monument",
+      -6.81321,
+      39.29455,
+      "Anıt · National Museum ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Azania Front Lutheran Church",
+      -6.8176,
+      39.2912,
+      "İbadethane · National Museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Saint Joseph's Cathedral, Dar es Salaam",
+      -6.81944,
+      39.2881,
+      "İbadethane · National Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "St. Albans Cathedral Church",
+      -6.813768,
+      39.287195,
+      "İbadethane · National Museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Clock Tower",
+      -6.821582,
+      39.283864,
+      "Anıt · National Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "African Liberation Heritage Center",
+      -6.813177,
+      39.29102,
+      "Müze · National Museum ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gymkhana Restaurant",
+      -6.808671,
+      39.290435,
+      "Restoran · National Museum ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Tan Rose Bar & Restaurant",
+      -6.814748,
+      39.291438,
+      "Restoran · National Museum ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "local Food",
+      -6.818035,
+      39.292163,
+      "Restoran · National Museum ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Blue Rock",
+      -6.814178,
+      39.290591,
+      "Restoran · National Museum ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "East Point",
+      -6.813789,
+      39.292195,
+      "Kafe · National Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Royal Queen Bakery Masters",
+      -6.815526,
+      39.289883,
+      "Fırın · National Museum ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Mkate Mzuri",
+      -6.8151,
+      39.289851,
+      "Fırın · National Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Elestik Marine Company",
+      -6.782149,
+      39.268135,
+      "Liman · National Museum ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Oyster Bay",
+      -6.767878,
+      39.289942,
+      "Su kıyısı · National Museum ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "ex Botanical Garden",
+      -6.812159,
+      39.294013,
+      "Park · National Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Mamboz corner barbecue",
+      -6.817417,
+      39.282426,
+      "Park · National Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Posta ya Zamani Park",
+      -6.81821,
+      39.290113,
+      "Park · National Museum ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kariakoo Market Cooperation",
+      -6.819286,
+      39.275302,
+      "Pazar · National Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Yule Yule Agencies",
+      -6.818141,
+      39.273913,
+      "Pazar · National Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Khadija Auto Parts",
+      -6.81763,
+      39.273655,
+      "Pazar · National Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zanzibar (Taş Şehir)",
+  "about": "Oymalı kapıları ve baharat kokulu sokaklarıyla Svahili kenti.",
+  "tour": [
+   "House of Wonders",
+   "Old Dispensary"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "House of Wonders",
+      -6.1609,
+      39.1896,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Palace Museum",
+      -6.1599,
+      39.1905,
+      "Müze · House of Wonders ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Old Fort",
+      -6.16139,
+      39.1892,
+      "Tarihî yapı · House of Wonders ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Old Dispensary",
+      -6.15839,
+      39.19262,
+      "Gezi noktası · House of Wonders ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Anglican Cathedral",
+      -6.16293,
+      39.19252,
+      "İbadethane · House of Wonders ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "St. Joseph's Cathedral",
+      -6.16279,
+      39.1888,
+      "İbadethane · House of Wonders ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Hamamni Persian Baths",
+      -6.16233,
+      39.19098,
+      "Gezi noktası · House of Wonders ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Box Restaurant",
+      -6.16269,
+      39.18779,
+      "Restoran · House of Wonders ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Bahari Restaurant & Bar",
+      -6.16116,
+      39.19077,
+      "Restoran · House of Wonders ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "The Silk Route",
+      -6.16161,
+      39.18796,
+      "Restoran · House of Wonders ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Livingstone's Beach Restaurant",
+      -6.16161,
+      39.18747,
+      "Restoran · House of Wonders ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Italian Gelateria",
+      -6.162364,
+      39.187031,
+      "Şekerleme dükkânı · House of Wonders ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "KARAFUU COFFEE HOUSE",
+      -6.161804,
+      39.189155,
+      "Kafe · House of Wonders ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Swahili Cafe",
+      -6.161473,
+      39.189686,
+      "Kafe · House of Wonders ile kuş uçuşu yaklaşık 60 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Marubi Palace Gardens Range Rear Lighthouse",
+      -6.155861,
+      39.206528,
+      "Deniz feneri · House of Wonders ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Kiungani Rear Range Lighthouse",
+      -6.181083,
+      39.204806,
+      "Deniz feneri · House of Wonders ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Masingini Ridge",
+      -6.1317,
+      39.2417,
+      "Tepe · House of Wonders ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Forodhani Gardens",
+      -6.160556,
+      39.188611,
+      "Bahçe · House of Wonders ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Victoria Gardens",
+      -6.166652,
+      39.189981,
+      "Park · House of Wonders ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Jamhuri Gardens",
+      -6.165009,
+      39.193704,
+      "Park · House of Wonders ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Darajani Market",
+      -6.16244,
+      39.19371,
+      "Pazar · House of Wonders ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Kwa Abass Husein",
+      -6.158193,
+      39.209223,
+      "Pazar · House of Wonders ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Michenzani Mall",
+      -6.165238,
+      39.200141,
+      "Alışveriş merkezi · House of Wonders ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Arusha",
+  "about": "Serengeti ve Ngorongoro safarilerinin başlangıç noktası.",
+  "tour": [
+   "Arusha Declaration Museum",
+   "St. Theresa’s Metropolitan Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Arusha Declaration Museum",
+      -3.369182,
+      36.68764,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Theresa’s Metropolitan Cathedral",
+      -3.37156,
+      36.69119,
+      "İbadethane · Arusha Declaration Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Arusha National Natural History Museum",
+      -3.3693,
+      36.696,
+      "Müze · Arusha Declaration Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Arusha clock tower",
+      -3.37238,
+      36.69438,
+      "Anıt · Arusha Declaration Museum ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Calvary Temple Arusha",
+      -3.374541,
+      36.680517,
+      "İbadethane · Arusha Declaration Museum ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Sikh temple",
+      -3.377106,
+      36.689975,
+      "İbadethane · Arusha Declaration Museum ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Arusha craft Market",
+      -3.375794,
+      36.692356,
+      "Sanat eseri · Arusha Declaration Museum ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kiti Moto",
+      -3.3684,
+      36.68074,
+      "Restoran · Arusha Declaration Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Arusha City Park",
+      -3.368602,
+      36.690506,
+      "Restoran · Arusha Declaration Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "New City Garden",
+      -3.361785,
+      36.697313,
+      "Restoran · Arusha Declaration Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Maasai Café",
+      -3.364752,
+      36.700339,
+      "Restoran · Arusha Declaration Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Africafe Coffee House",
+      -3.37156,
+      36.69483,
+      "Kafe · Arusha Declaration Museum ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Via Via Cultural Cafe",
+      -3.36951,
+      36.6965,
+      "Kafe · Arusha Declaration Museum ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Masai Cafe",
+      -3.367809,
+      36.69425,
+      "Kafe · Arusha Declaration Museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Oldoinyo Sabuk",
+      -3.347877,
+      36.712419,
+      "Tepe · Arusha Declaration Museum ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Themi Living Garden",
+      -3.374059,
+      36.695677,
+      "Park · Arusha Declaration Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "East Levolosi Park",
+      -3.366915,
+      36.680431,
+      "Park · Arusha Declaration Museum ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Naura City Park",
+      -3.371172,
+      36.692609,
+      "Park · Arusha Declaration Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Local produce market",
+      -3.3726,
+      36.687,
+      "Pazar · Arusha Declaration Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Samunge Market",
+      -3.375922,
+      36.686268,
+      "Pazar · Arusha Declaration Museum ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Kilombero East Market",
+      -3.374252,
+      36.67975,
+      "Pazar · Arusha Declaration Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Moshi",
+  "about": "Kilimanjaro’nun eteğinde, kahve tarlalarıyla çevrili kent.",
+  "tour": [
+   "Cathedral of Christ the King",
+   "Uhuru Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Christ the King",
+      -3.34431,
+      37.34294,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hindu Temple",
+      -3.35342,
+      37.342084,
+      "İbadethane · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Souvenirs",
+      -3.354925,
+      37.341269,
+      "Sanat galerisi · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Askari",
+      -3.34302,
+      37.344101,
+      "Anıt · Cathedral of Christ the King ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "St. Margaret's church",
+      -3.343374,
+      37.334193,
+      "Tarihî yapı · Cathedral of Christ the King ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "KKKT-Moshi Mjini",
+      -3.350298,
+      37.341607,
+      "İbadethane · Cathedral of Christ the King ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "IndoItaliano",
+      -3.35536,
+      37.3414,
+      "Restoran · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Deli Chez",
+      -3.35315,
+      37.34076,
+      "Restoran · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Pub Alberto",
+      -3.34762,
+      37.34356,
+      "Restoran · Cathedral of Christ the King ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Hot Plate",
+      -3.355375,
+      37.342717,
+      "Restoran · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Union Cafe",
+      -3.35383,
+      37.33883,
+      "Kafe · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "The Salzburger Cafe",
+      -3.3532,
+      37.3368,
+      "Kafe · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Amani Milk Center & Bar",
+      -3.362695,
+      37.335051,
+      "Kafe · Cathedral of Christ the King ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Uhuru Park",
+      -3.349918,
+      37.339488,
+      "Park · Cathedral of Christ the King ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Majengo Park",
+      -3.344627,
+      37.3524,
+      "Park · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mbuyuni Market",
+      -3.360457,
+      37.338452,
+      "Pazar · Cathedral of Christ the King ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Kilimanjaro Commercial Complex",
+      -3.348648,
+      37.337894,
+      "Alışveriş merkezi · Cathedral of Christ the King ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Tinga Tinga Handicraft Market",
+      -3.342078,
+      37.34791,
+      "Pazar · Cathedral of Christ the King ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mwanza",
+  "about": "Victoria Gölü kıyısındaki dengeli kayalarıyla bilinir.",
+  "tour": [
+   "Hindu Temple",
+   "Metropolitan Cathedral of the Epiphany"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hindu Temple",
+      -2.520217,
+      32.90202,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bismarck Rock",
+      -2.518813,
+      32.894636,
+      "Gezi noktası · Hindu Temple ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Metropolitan Cathedral of the Epiphany",
+      -2.52431,
+      32.90444,
+      "İbadethane · Hindu Temple ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Art gallery",
+      -2.516117,
+      32.901306,
+      "Sanat galerisi · Hindu Temple ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Sumuni Artist",
+      -2.518968,
+      32.899686,
+      "Sanat galerisi · Hindu Temple ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Msikiti wa Ijumaa",
+      -2.519841,
+      32.902851,
+      "İbadethane · Hindu Temple ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Nyanza feeling station",
+      -2.522982,
+      32.90004,
+      "Sanat eseri · Hindu Temple ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sizzler",
+      -2.519096,
+      32.898447,
+      "Restoran · Hindu Temple ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Rusty Rock Restaurant",
+      -2.521519,
+      32.892203,
+      "Restoran · Hindu Temple ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "BMC Canteen",
+      -2.527344,
+      32.908891,
+      "Restoran · Hindu Temple ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mo & Pragz Kitchen",
+      -2.529161,
+      32.894391,
+      "Restoran · Hindu Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "New Crema Café",
+      -2.521149,
+      32.890164,
+      "Kafe · Hindu Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Sabrina Cafe & Takeaway",
+      -2.518427,
+      32.901886,
+      "Kafe · Hindu Temple ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Esta Cafe",
+      -2.518357,
+      32.900936,
+      "Kafe · Hindu Temple ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Secret Corner",
+      -2.543095,
+      32.888314,
+      "Seyir noktası · Hindu Temple ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Victoria Gölü",
+      -2.515929,
+      32.859347,
+      "Su kıyısı · Hindu Temple ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Saanane Island National Park",
+      -2.544364,
+      32.889722,
+      "Milli park · Hindu Temple ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Capri Cabana",
+      -2.52541,
+      32.896446,
+      "Bahçe · Hindu Temple ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "J J",
+      -2.500446,
+      32.903409,
+      "Park · Hindu Temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Maasai Market",
+      -2.518534,
+      32.903307,
+      "Pazar · Hindu Temple ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Hussein Car Assessories",
+      -2.515661,
+      32.902014,
+      "Pazar · Hindu Temple ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "bot quarters",
+      -2.518368,
+      32.899933,
+      "Mağaza · Hindu Temple ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

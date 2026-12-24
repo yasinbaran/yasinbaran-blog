@@ -1,0 +1,694 @@
+[
+ {
+  "city": "Goma",
+  "about": "Kivu Gölü kıyısında, Nyiragongo Yanardağı’nın gölgesindeki kent.",
+  "tour": [
+   "Eglise Bima",
+   "Eglise CBCA Majengo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eglise Bima",
+      -1.66671,
+      29.224572,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eglise CBCA Majengo",
+      -1.666602,
+      29.225569,
+      "İbadethane · Eglise Bima ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Église Missionnaire Salem",
+      -1.663042,
+      29.213494,
+      "İbadethane · Eglise Bima ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le chalet",
+      -1.67455,
+      29.20381,
+      "Restoran · Eglise Bima ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Belladonna",
+      -1.677139,
+      29.215463,
+      "Restoran · Eglise Bima ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Restaurant benghazi",
+      -1.679332,
+      29.218553,
+      "Restoran · Eglise Bima ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Top Five Garden",
+      -1.673911,
+      29.20408,
+      "Restoran · Eglise Bima ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie Krishna",
+      -1.677155,
+      29.221804,
+      "Fırın · Eglise Bima ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Espace Maman Olive Lembe",
+      -1.675938,
+      29.20755,
+      "Park · Eglise Bima ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Bateau vert 2",
+      -1.662661,
+      29.200126,
+      "Park · Eglise Bima ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Petit Marché Bigombe",
+      -1.659347,
+      29.227833,
+      "Pazar · Eglise Bima ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Petit Marché Deux Antennes",
+      -1.657272,
+      29.227624,
+      "Pazar · Eglise Bima ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Marché Kisoko",
+      -1.659851,
+      29.220157,
+      "Pazar · Eglise Bima ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lubumbashi",
+  "about": "Bakır bölgesinin merkezi, müzesi ve art deco yapılarıyla bilinir.",
+  "tour": [
+   "National Museum of Lubumbashi",
+   "Cathedral of Saint Pierre and Paul"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Museum of Lubumbashi",
+      -11.64967,
+      27.477022,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of Saint Pierre and Paul",
+      -11.665693,
+      27.479718,
+      "İbadethane · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Waza Art Center & Spilulu’Studio",
+      -11.669641,
+      27.479305,
+      "Gezi noktası · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Lubumbashi Synagogue",
+      -11.6617,
+      27.4874,
+      "İbadethane · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Moïse TSHOMBE",
+      -11.66526,
+      27.484762,
+      "Anıt · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Anglican Cathedral",
+      -11.692699,
+      27.475852,
+      "İbadethane · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Zoo de Lubumbashi",
+      -11.668392,
+      27.474409,
+      "Hayvanat bahçesi · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "King Foods",
+      -11.663264,
+      27.481994,
+      "Restoran · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "FERMIL",
+      -11.668586,
+      27.484483,
+      "Restoran · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "La paillotte Africaine",
+      -11.672368,
+      27.479328,
+      "Restoran · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Tony & Tony",
+      -11.653045,
+      27.474108,
+      "Restoran · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie Ouagadougou",
+      -11.666621,
+      27.486645,
+      "Fırın · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Le comptoir de Mathilda",
+      -11.648538,
+      27.476635,
+      "Kafe · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Côte Ouest",
+      -11.654995,
+      27.461368,
+      "Kafe · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lubumbashi Zoological Garden",
+      -11.669045,
+      27.475466,
+      "Bahçe · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Complexe la plage",
+      -11.654989,
+      27.459179,
+      "Park · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché Eureka",
+      -11.652625,
+      27.483855,
+      "Pazar · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Librairie Paulines",
+      -11.667204,
+      27.484172,
+      "Kitapçı · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "La Vérité qui libère",
+      -11.664073,
+      27.486999,
+      "Kitapçı · National Museum of Lubumbashi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kisangani",
+  "about": "Kongo Nehri’ndeki Wagenia balıkçılarıyla tanınan şehir.",
+  "tour": [
+   "Boyoma Falls",
+   "Chutes Wagenia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kisangani Cathedral",
+      0.509736,
+      25.186329,
+      "İbadethane · Boyoma Falls ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Tshopo Bridge",
+      0.519167,
+      25.196111,
+      "Gezi noktası · Boyoma Falls ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Ngoma Cultural Space",
+      0.516667,
+      25.183333,
+      "Sanat galerisi · Boyoma Falls ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "FlyCongo",
+      0.508395,
+      25.193276,
+      "Anıt · Boyoma Falls ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Temple protestant",
+      0.50766,
+      25.196194,
+      "İbadethane · Boyoma Falls ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Église orthodoxe",
+      0.508218,
+      25.199364,
+      "İbadethane · Boyoma Falls ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Rond Point Combattant",
+      0.5184,
+      25.189397,
+      "Sanat eseri · Boyoma Falls ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Centre d'accueil Ruwenzorie (CAR)",
+      0.5184,
+      25.197492,
+      "Restoran · Boyoma Falls ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Helenique",
+      0.50788,
+      25.199316,
+      "Restoran · Boyoma Falls ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Palace du plaisir",
+      0.517563,
+      25.189708,
+      "Restoran · Boyoma Falls ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "La Fourchette",
+      0.507548,
+      25.195652,
+      "Restoran · Boyoma Falls ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Espace T.B.K. Chez Inspecteur Bavon",
+      0.509549,
+      25.227962,
+      "Kafe · Boyoma Falls ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Boulangerie Yetu",
+      0.513679,
+      25.195797,
+      "Fırın · Boyoma Falls ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Boulangerie Krishna",
+      0.513513,
+      25.189108,
+      "Fırın · Boyoma Falls ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boyoma Falls",
+      0.494561,
+      25.204652,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chutes Wagenia",
+      0.491111,
+      25.206389,
+      "Seyir noktası · Boyoma Falls ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Place Saio",
+      0.510632,
+      25.188469,
+      "Park · Boyoma Falls ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Place des Martyrs",
+      0.510536,
+      25.191296,
+      "Park · Boyoma Falls ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché central",
+      0.514038,
+      25.198495,
+      "Pazar · Boyoma Falls ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Librairie Paulines",
+      0.51377,
+      25.19547,
+      "Kitapçı · Boyoma Falls ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bukavu",
+  "about": "Kivu Gölü’ne uzanan yarımadaları ve goril parkına yakınlığıyla bilinir.",
+  "tour": [
+   "Our Lady of Peace Cathedral",
+   "Place de l'Indépendance"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of Peace Cathedral",
+      -2.501924,
+      28.859511,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Place de l'Indépendance",
+      -2.500414,
+      28.851879,
+      "Anıt · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Amphithéâtre Père George Defour",
+      -2.4999,
+      28.84918,
+      "Tiyatro · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Paroisse Saint Vincent Paloti De Karhale",
+      -2.498817,
+      28.845946,
+      "İbadethane · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Eglise Catholique Maison de Salut",
+      -2.515163,
+      28.854244,
+      "İbadethane · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Patrice Emery Lumumba",
+      -2.500425,
+      28.851299,
+      "Sanat eseri · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le gourmet",
+      -2.505146,
+      28.859845,
+      "Restoran · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Salt & Pepper",
+      -2.491786,
+      28.85609,
+      "Restoran · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Negrita",
+      -2.503378,
+      28.857624,
+      "Restoran · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Restaurant aux Élysées",
+      -2.501657,
+      28.856251,
+      "Restoran · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie Economat",
+      -2.501668,
+      28.849202,
+      "Fırın · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "cercle récréatif kadutu",
+      -2.518003,
+      28.850988,
+      "Park · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché Central de Kadutu",
+      -2.51989,
+      28.852871,
+      "Pazar · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Marché de Chamwaki",
+      -2.519343,
+      28.851787,
+      "Pazar · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Marché de Mwanzi",
+      -2.494031,
+      28.849813,
+      "Pazar · Our Lady of Peace Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Matadi",
+  "about": "Kongo Nehri üzerinde kayalıklara kurulmuş liman kenti.",
+  "tour": [
+   "Cathedral of Matadi",
+   "Bula Matadi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Matadi",
+      -5.820541,
+      13.459971,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bula Matadi",
+      -5.821354,
+      13.460403,
+      "Anıt · Cathedral of Matadi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "BALLON",
+      -5.827657,
+      13.470955,
+      "Anıt · Cathedral of Matadi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Eglise Mangembo",
+      -5.826611,
+      13.458531,
+      "İbadethane · Cathedral of Matadi ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Eglise la louange la tortue",
+      -5.836404,
+      13.45182,
+      "İbadethane · Cathedral of Matadi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Kilomètre 4 SCPT",
+      -5.808114,
+      13.478315,
+      "Sanat eseri · Cathedral of Matadi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Village Vivi",
+      -5.831644,
+      13.457404,
+      "Restoran · Cathedral of Matadi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "New Oriental",
+      -5.822801,
+      13.46073,
+      "Restoran · Cathedral of Matadi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "La Fleur",
+      -5.821968,
+      13.461283,
+      "Restoran · Cathedral of Matadi ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Zémuaki",
+      -5.819727,
+      13.461546,
+      "Restoran · Cathedral of Matadi ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Safari",
+      -5.840385,
+      13.455178,
+      "Bahçe · Cathedral of Matadi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Mpozo",
+      -5.8319,
+      13.494987,
+      "Bahçe · Cathedral of Matadi ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "AFRI FOOD",
+      -5.838298,
+      13.451852,
+      "Mağaza · Cathedral of Matadi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Mvuadu",
+      -5.844142,
+      13.46993,
+      "Alışveriş merkezi · Cathedral of Matadi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "La voix de Dieu",
+      -5.841436,
+      13.470773,
+      "Kitapçı · Cathedral of Matadi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

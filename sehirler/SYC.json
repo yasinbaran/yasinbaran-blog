@@ -1,0 +1,760 @@
+[
+ {
+  "city": "La Digue",
+  "about": "Granit kayalı Anse Source d'Argent kumsalıyla bisiklet adası.",
+  "tour": [
+   "L'Union Estate",
+   "Notre Dame de L'Assomption Church, La Digue"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "L'Union Estate",
+      -4.363333,
+      55.826111,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre Dame de L'Assomption Church, La Digue",
+      -4.357389,
+      55.826167,
+      "İbadethane · L'Union Estate ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "vanilla plantations",
+      -4.365742,
+      55.827386,
+      "Gezi noktası · L'Union Estate ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Marshes",
+      -4.35957,
+      55.833807,
+      "Gezi noktası · L'Union Estate ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Eustache Sarde's House",
+      -4.352755,
+      55.826157,
+      "Gezi noktası · L'Union Estate ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "George Camille Art Gallery",
+      -4.343475,
+      55.840711,
+      "Sanat galerisi · L'Union Estate ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lanbousir",
+      -4.368149,
+      55.826876,
+      "Restoran · L'Union Estate ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Belle Vue Café",
+      -4.358479,
+      55.841188,
+      "Restoran · L'Union Estate ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Loutier Coco",
+      -4.373327,
+      55.843527,
+      "Restoran · L'Union Estate ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Zerof",
+      -4.356885,
+      55.832337,
+      "Restoran · L'Union Estate ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mimis Café",
+      -4.365298,
+      55.835711,
+      "Kafe · L'Union Estate ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Chez Bibi",
+      -4.367775,
+      55.837004,
+      "Kafe · L'Union Estate ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Fruita Cabana Bar",
+      -4.372252,
+      55.828314,
+      "Kafe · L'Union Estate ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anse source d´argent",
+      -4.371575,
+      55.827223,
+      "Plaj · L'Union Estate ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Nid D'Aigle",
+      -4.359623,
+      55.843107,
+      "Tepe · L'Union Estate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Point de vue sur Anse Source d'argent",
+      -4.363688,
+      55.824612,
+      "Seyir noktası · L'Union Estate ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Veuve Nature Reserve",
+      -4.3575,
+      55.831111,
+      "Doğa alanı · L'Union Estate ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "National Park",
+      -4.32,
+      55.87,
+      "Milli park · L'Union Estate ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Souvenir Zilwa",
+      -4.348989,
+      55.829054,
+      "Hediyelik eşya · L'Union Estate ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Moonlight Craft Curio Shop's",
+      -4.346556,
+      55.83002,
+      "Hediyelik eşya · L'Union Estate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Praslin",
+  "about": "Vallée de Mai’nin çift hindistan cevizleriyle bilinen ada.",
+  "tour": [
+   "Vallée de Mai",
+   "Praslin National Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Anne's Church",
+      -4.343806,
+      55.759083,
+      "İbadethane · Vallée de Mai ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Pierre de Lunite Monument",
+      -4.331814,
+      55.739511,
+      "Anıt · Vallée de Mai ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Praslin Museum",
+      -4.320591,
+      55.749398,
+      "Müze · Vallée de Mai ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Snorkelling area",
+      -4.309,
+      55.732103,
+      "Gezi noktası · Vallée de Mai ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Giant Tortoise",
+      -4.313498,
+      55.742086,
+      "Gezi noktası · Vallée de Mai ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Green Villas self catering",
+      -4.322822,
+      55.707046,
+      "Gezi noktası · Vallée de Mai ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Galerie Passerose",
+      -4.313648,
+      55.743518,
+      "Sanat eseri · Vallée de Mai ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "St Pierre Beach Restaurant",
+      -4.312418,
+      55.740386,
+      "Restoran · Vallée de Mai ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Fregate",
+      -4.315183,
+      55.743583,
+      "Restoran · Vallée de Mai ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Breeze Garden",
+      -4.328529,
+      55.718118,
+      "Restoran · Vallée de Mai ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Le Kato Noir",
+      -4.332087,
+      55.720382,
+      "Restoran · Vallée de Mai ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kokosye Cafe",
+      -4.331942,
+      55.740128,
+      "Kafe · Vallée de Mai ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baie Sainte Anne",
+      -4.333333,
+      55.766667,
+      "Seyir noktası · Vallée de Mai ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Grand Fond",
+      -4.307486,
+      55.707164,
+      "Tepe · Vallée de Mai ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Waterfall",
+      -4.334595,
+      55.735922,
+      "Seyir noktası · Vallée de Mai ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vallée de Mai",
+      -4.329167,
+      55.7375,
+      "Doğa alanı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Praslin National Park",
+      -4.33333,
+      55.7333,
+      "Milli park · Vallée de Mai ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Vallée de Mai National Reserve",
+      -4.334221,
+      55.741126,
+      "Milli park · Vallée de Mai ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ocean Plaza",
+      -4.328085,
+      55.716407,
+      "Alışveriş merkezi · Vallée de Mai ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Pension Fund Complex",
+      -4.32685,
+      55.715522,
+      "Alışveriş merkezi · Vallée de Mai ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Maki Shop Praslin",
+      -4.315082,
+      55.745096,
+      "Hediyelik eşya · Vallée de Mai ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Beau Vallon",
+  "about": "Mahé’nin kuzeyinde, uzun kumsalı ve akşam pazarıyla bilinir.",
+  "tour": [
+   "Saint Roch church in Bel Ombre",
+   "St. Luke's Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint Roch church in Bel Ombre",
+      -4.616333,
+      55.419528,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Teddy's Glass Bottom Boat",
+      -4.608182,
+      55.431535,
+      "Gezi noktası · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Flying Fox Bella with Grandma with fruits",
+      -4.611353,
+      55.430011,
+      "Gezi noktası · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bel Ombre Tressure Cove",
+      -4.618833,
+      55.40004,
+      "Gezi noktası · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Flying Fox",
+      -4.620026,
+      55.401827,
+      "Gezi noktası · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "St. Luke's Church",
+      -4.618176,
+      55.411633,
+      "İbadethane · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mahé Restaurant Seychelles",
+      -4.592301,
+      55.431283,
+      "Restoran · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "The Boathouse",
+      -4.609465,
+      55.431615,
+      "Restoran · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ripples Pool Bar",
+      -4.615556,
+      55.425194,
+      "Restoran · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "La Scala Restaurant",
+      -4.619635,
+      55.404654,
+      "Restoran · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Da Lydia",
+      -4.617464,
+      55.428643,
+      "Kafe · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sauzier Waterfall",
+      -4.658549,
+      55.414644,
+      "Seyir noktası · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Montagne Jasmin",
+      -4.634067,
+      55.403902,
+      "Tepe · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Morne Seychellois National Park",
+      -4.64674,
+      55.42008,
+      "Milli park · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Baie Ternay Marine National Park",
+      -4.63869,
+      55.3744,
+      "Milli park · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Port Launay Marine National Park",
+      -4.64949,
+      55.3937,
+      "Milli park · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bazar Labrin",
+      -4.611091,
+      55.430601,
+      "Pazar · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Banana Moon",
+      -4.609171,
+      55.431658,
+      "Hediyelik eşya · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "lidéal",
+      -4.592253,
+      55.431572,
+      "Hediyelik eşya · Saint Roch church in Bel Ombre ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Anse Royale",
+  "about": "Sığ koyu ve baharat bahçesiyle Mahé’nin güneyindeki yerleşim.",
+  "tour": [
+   "Holy Saviour Church",
+   "Unisey auditorium"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Saviour Church",
+      -4.742694,
+      55.51675,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Francis of Assisi Church",
+      -4.75309,
+      55.48155,
+      "İbadethane · Holy Saviour Church ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Kot Man - Ya Exotic Flower",
+      -4.739644,
+      55.506535,
+      "Gezi noktası · Holy Saviour Church ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "La Grande Maison",
+      -4.719446,
+      55.523095,
+      "Müze · Holy Saviour Church ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Unisey auditorium",
+      -4.740563,
+      55.514951,
+      "Tiyatro · Holy Saviour Church ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Enclos de Tortue",
+      -4.74592,
+      55.503348,
+      "Hayvanat bahçesi · Holy Saviour Church ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Catholic Church St. Andre",
+      -4.725658,
+      55.524951,
+      "İbadethane · Holy Saviour Church ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kafe Kreol",
+      -4.739478,
+      55.518401,
+      "Restoran · Holy Saviour Church ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Perry's Grillz",
+      -4.737992,
+      55.506728,
+      "Restoran · Holy Saviour Church ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Asia Fusion",
+      -4.718307,
+      55.523384,
+      "Restoran · Holy Saviour Church ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Surfers Beach Restaurant",
+      -4.767694,
+      55.522215,
+      "Restoran · Holy Saviour Church ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Unicafe",
+      -4.740018,
+      55.515091,
+      "Kafe · Holy Saviour Church ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anse Intendance",
+      -4.784167,
+      55.500278,
+      "Plaj · Holy Saviour Church ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Cap Lascars",
+      -4.766667,
+      55.516667,
+      "Seyir noktası · Holy Saviour Church ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Anse à la Mouche",
+      -4.733333,
+      55.483333,
+      "Seyir noktası · Holy Saviour Church ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Morne Seychellois National Park",
+      -4.728104,
+      55.507678,
+      "Milli park · Holy Saviour Church ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Anse Royale Market",
+      -4.741279,
+      55.517017,
+      "Pazar · Holy Saviour Church ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Tresor des Iles",
+      -4.739996,
+      55.517843,
+      "Hediyelik eşya · Holy Saviour Church ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Curieuse",
+  "about": "Dev kaplumbağaları ve kırmızı toprağıyla küçük ada.",
+  "tour": [
+   "Anse Lazio",
+   "Anse Boudin Chapel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Anse Boudin Chapel",
+      -4.299044,
+      55.712571,
+      "İbadethane · Anse Lazio ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "PK's @ Pasquière Restaurant & Pub",
+      -4.303677,
+      55.715221,
+      "Restoran · Anse Lazio ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mabuya",
+      -4.293561,
+      55.702212,
+      "Restoran · Anse Lazio ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Cueris",
+      -4.305603,
+      55.716804,
+      "Restoran · Anse Lazio ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Le Chevalier",
+      -4.295091,
+      55.701531,
+      "Restoran · Anse Lazio ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anse Lazio",
+      -4.293611,
+      55.701667,
+      "Plaj · Şehir turunun başlangıcı."
+     ],
+     [
+      "Baie Curieuse",
+      -4.283333,
+      55.733333,
+      "Seyir noktası · Anse Lazio ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Baie Chevalier",
+      -4.283333,
+      55.683333,
+      "Seyir noktası · Anse Lazio ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pointe Rouge",
+      -4.278364,
+      55.744253,
+      "Park · Anse Lazio ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Parc national marin de Curieuse",
+      -4.293524,
+      55.729453,
+      "Doğa alanı · Anse Lazio ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Shop On Top",
+      -4.299039,
+      55.710002,
+      "Market · Anse Lazio ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

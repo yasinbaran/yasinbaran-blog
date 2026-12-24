@@ -1,0 +1,766 @@
+[
+ {
+  "city": "Hulhumalé",
+  "about": "Başkente köprüyle bağlı, planlı sokakları ve uzun kumsalı olan ada.",
+  "tour": [
+   "Hulhumalé Mosque",
+   "Tree Tower Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hulhumalé Mosque",
+      4.218056,
+      73.543889,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masjid Rasheed",
+      4.215045,
+      73.541681,
+      "İbadethane · Hulhumalé Mosque ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Hulhumale' Monument",
+      4.190189,
+      73.538334,
+      "Anıt · Hulhumalé Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Saharaa Miskiy",
+      4.20748,
+      73.539015,
+      "İbadethane · Hulhumalé Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sage Beach by Jelly",
+      4.209181,
+      73.543215,
+      "Restoran · Hulhumalé Mosque ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "KHANJI",
+      4.208716,
+      73.542894,
+      "Restoran · Hulhumalé Mosque ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "la vera pizzaria",
+      4.220443,
+      73.545833,
+      "Restoran · Hulhumalé Mosque ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Crepe Runner Hulhumale",
+      4.208962,
+      73.540453,
+      "Restoran · Hulhumalé Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Countline Hulhumale",
+      4.213814,
+      73.544422,
+      "Çikolata dükkânı · Hulhumalé Mosque ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "City Bakery",
+      4.21734,
+      73.542346,
+      "Fırın · Hulhumalé Mosque ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Brunch House",
+      4.220828,
+      73.543312,
+      "Kafe · Hulhumalé Mosque ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hulumale Beach",
+      4.210973,
+      73.544101,
+      "Plaj · Hulhumalé Mosque ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Artificial Beach",
+      4.19418,
+      73.525668,
+      "Plaj · Hulhumalé Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sunset Park",
+      4.220411,
+      73.54468,
+      "Park · Hulhumalé Mosque ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Ruhgandu 1",
+      4.215655,
+      73.544889,
+      "Park · Hulhumalé Mosque ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Tree Tower Park",
+      4.213857,
+      73.541864,
+      "Park · Hulhumalé Mosque ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Centro Mall",
+      4.216045,
+      73.542556,
+      "Alışveriş merkezi · Hulhumalé Mosque ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Mega Mall",
+      4.219389,
+      73.543028,
+      "Alışveriş merkezi · Hulhumalé Mosque ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Raadha Book Shop",
+      4.216184,
+      73.543505,
+      "Kitapçı · Hulhumalé Mosque ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Maafushi",
+  "about": "Uygun fiyatlı pansiyonları ve şnorkel turlarıyla bilinen yerel ada.",
+  "tour": [
+   "Island Stables",
+   "Maafushi Island"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Island Stables",
+      3.933442,
+      73.486377,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Maafushi Thila",
+      3.958439,
+      73.493256,
+      "Gezi noktası · Island Stables ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Finolhu Faru",
+      3.955979,
+      73.463725,
+      "Gezi noktası · Island Stables ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Cocoa Corner",
+      3.909867,
+      73.481063,
+      "Gezi noktası · Island Stables ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Digu Kuda Giri",
+      3.972345,
+      73.490725,
+      "Gezi noktası · Island Stables ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Kandooma Thila",
+      3.91131,
+      73.470318,
+      "Gezi noktası · Island Stables ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Cocoa Tila",
+      3.906159,
+      73.478393,
+      "Gezi noktası · Island Stables ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Blunch",
+      3.940419,
+      73.4886,
+      "Restoran · Island Stables ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Venturo",
+      3.940686,
+      73.489373,
+      "Restoran · Island Stables ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Ocean Vista",
+      3.940692,
+      73.48852,
+      "Restoran · Island Stables ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Moonlight",
+      3.939942,
+      73.488241,
+      "Restoran · Island Stables ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fine Bake",
+      3.942174,
+      73.490274,
+      "Fırın · Island Stables ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Palm café",
+      3.943314,
+      73.489925,
+      "Kafe · Island Stables ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sapphire",
+      3.942217,
+      73.491776,
+      "Kafe · Island Stables ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Maafushi Island",
+      3.940965,
+      73.489659,
+      "Ada · Island Stables ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Water Sports Beach",
+      3.944429,
+      73.490057,
+      "Plaj · Island Stables ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bikini Beach",
+      3.945463,
+      73.491333,
+      "Plaj · Island Stables ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Coconut Grove",
+      3.971691,
+      73.50658,
+      "Park · Island Stables ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Odex",
+      3.944507,
+      73.490998,
+      "Hediyelik eşya · Island Stables ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Island Souvenirs",
+      3.944636,
+      73.491889,
+      "Hediyelik eşya · Island Stables ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Coral Way",
+      3.943978,
+      73.492157,
+      "Hediyelik eşya · Island Stables ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Addu",
+  "about": "En güneydeki atolde, birbirine yolla bağlı adalar ve eski İngiliz üssünün izleri.",
+  "tour": [
+   "Hankede Bridge",
+   "Medheaari Kilhi Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hankede Bridge",
+      -0.6574,
+      73.1099,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masjidul Hidhaaya",
+      -0.611339,
+      73.094895,
+      "İbadethane · Hankede Bridge ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Masjid Umarul'farooq",
+      -0.606382,
+      73.090475,
+      "İbadethane · Hankede Bridge ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Masjid Al-Taqwa",
+      -0.612567,
+      73.089713,
+      "İbadethane · Hankede Bridge ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cress Garden",
+      -0.609767,
+      73.094155,
+      "Restoran · Hankede Bridge ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Zingle resturant",
+      -0.603738,
+      73.089793,
+      "Restoran · Hankede Bridge ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Suvadive",
+      -0.603883,
+      73.090271,
+      "Restoran · Hankede Bridge ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Papa's Bistro",
+      -0.6154,
+      73.095603,
+      "Restoran · Hankede Bridge ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hot Sip",
+      -0.616944,
+      73.090501,
+      "Kafe · Hankede Bridge ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Food Vine",
+      -0.612095,
+      73.093554,
+      "Kafe · Hankede Bridge ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Tablefoods",
+      -0.621895,
+      73.097749,
+      "Kafe · Hankede Bridge ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hithadhoo Port",
+      -0.596153,
+      73.085325,
+      "Liman · Hankede Bridge ile kuş uçuşu yaklaşık 7,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Children's Park",
+      -0.607976,
+      73.092454,
+      "Park · Hankede Bridge ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Suvadive Park",
+      -0.604221,
+      73.090158,
+      "Park · Hankede Bridge ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Medheaari Kilhi Park",
+      -0.615641,
+      73.092417,
+      "Park · Hankede Bridge ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sarusana 3",
+      -0.611934,
+      73.089906,
+      "Market · Hankede Bridge ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Fuvahmulah",
+  "about": "Tatlı su gölleri ve çakıllı Thoondu kumsalıyla tek adalı atol.",
+  "tour": [
+   "Gemmiskiy",
+   "Killa Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gemmiskiy",
+      -0.298361,
+      73.426972,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fua Mulaku Havitta",
+      -0.281025,
+      73.419024,
+      "Tarihî kalıntılar · Gemmiskiy ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Masjidhul Furugaan",
+      -0.299102,
+      73.426657,
+      "İbadethane · Gemmiskiy ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Masjid Al-Inara",
+      -0.29398,
+      73.424007,
+      "İbadethane · Gemmiskiy ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Vasho Veyo",
+      -0.308415,
+      73.432505,
+      "Gezi noktası · Gemmiskiy ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Thundi",
+      -0.277581,
+      73.418348,
+      "Gezi noktası · Gemmiskiy ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cozy Deck",
+      -0.294049,
+      73.42537,
+      "Restoran · Gemmiskiy ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Led Zeppelin",
+      -0.294436,
+      73.423567,
+      "Restoran · Gemmiskiy ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Monte Rosa",
+      -0.299548,
+      73.42324,
+      "Restoran · Gemmiskiy ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Raskuri Restaurant",
+      -0.298282,
+      73.423192,
+      "Restoran · Gemmiskiy ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Drippers (cafe and ice cream)",
+      -0.299113,
+      73.433492,
+      "Kafe · Gemmiskiy ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Kenaaru Cafee & Kitchen",
+      -0.294677,
+      73.418868,
+      "Kafe · Gemmiskiy ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Check Blend",
+      -0.29789,
+      73.425595,
+      "Kafe · Gemmiskiy ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "sunset viewpoint",
+      -0.294677,
+      73.417752,
+      "Seyir noktası · Gemmiskiy ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Valifannu Maizaan",
+      -0.296506,
+      73.420199,
+      "Park · Gemmiskiy ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Dhiguvaadi Park",
+      -0.292821,
+      73.41868,
+      "Park · Gemmiskiy ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Killa Park",
+      -0.298577,
+      73.422022,
+      "Park · Gemmiskiy ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Pantry Shop",
+      -0.298067,
+      73.422999,
+      "Market · Gemmiskiy ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Thulusdhoo",
+  "about": "Dalgalarıyla sörfçülerin uğradığı küçük yerel ada.",
+  "tour": [
+   "Giant Tree with a bench",
+   "Dhonbandaraa Misky"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Giant Tree with a bench",
+      4.349143,
+      73.617033,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ocean Table By Noah",
+      4.311844,
+      73.571126,
+      "Gezi noktası · Giant Tree with a bench ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Dhonbandaraa Misky",
+      4.331858,
+      73.600366,
+      "İbadethane · Giant Tree with a bench ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bandaha Cafe",
+      4.373482,
+      73.652188,
+      "Restoran · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "ClamShell",
+      4.376156,
+      73.651603,
+      "Restoran · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Aqua Beans",
+      4.376092,
+      73.651212,
+      "Restoran · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Cobia Beach Restaurant",
+      4.375215,
+      73.653814,
+      "Restoran · Giant Tree with a bench ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Five",
+      4.333925,
+      73.599794,
+      "Kafe · Giant Tree with a bench ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Theveli Cafe",
+      4.440688,
+      73.71361,
+      "Kafe · Giant Tree with a bench ile kuş uçuşu yaklaşık 14,8 km mesafede."
+     ],
+     [
+      "Dream Corner Cafe",
+      4.442842,
+      73.713482,
+      "Kafe · Giant Tree with a bench ile kuş uçuşu yaklaşık 14,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dream beach",
+      4.374152,
+      73.643638,
+      "Plaj · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Huraagandu",
+      4.371668,
+      73.654634,
+      "Ada · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "K. Thulusdhoo",
+      4.37544,
+      73.645542,
+      "Liman · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sandy Toes",
+      4.37299,
+      73.653985,
+      "Hediyelik eşya · Giant Tree with a bench ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Silk Souvenirs",
+      4.332928,
+      73.599616,
+      "Hediyelik eşya · Giant Tree with a bench ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Murin'gu Shop",
+      4.333058,
+      73.599004,
+      "Hediyelik eşya · Giant Tree with a bench ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

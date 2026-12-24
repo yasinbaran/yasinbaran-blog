@@ -1,0 +1,726 @@
+[
+ {
+  "city": "Kaunas",
+  "about": "İki nehrin birleştiği noktadaki kalesi ve iki savaş arası modernist mimarisiyle bilinir.",
+  "tour": [
+   "Devils' Museum",
+   "Tadas Ivanauskas Zoological Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Devils' Museum",
+      54.9009,
+      23.911,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of Vytautas the Great",
+      54.8949,
+      23.8868,
+      "İbadethane · Devils' Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "M K Čiurlionis Museum of Art",
+      54.9003,
+      23.9121,
+      "Müze · Devils' Museum ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Cathedral of Sts Peter & Paul",
+      54.8972,
+      23.8888,
+      "İbadethane · Devils' Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Vytautas' Monument",
+      54.8978,
+      23.9058,
+      "Anıt · Devils' Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Lithuanian Zoo",
+      54.9014,
+      23.9514,
+      "Gezi noktası · Devils' Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Tadas Ivanauskas Zoological Museum",
+      54.8981,
+      23.9039,
+      "Müze · Devils' Museum ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Uoksas",
+      54.89815,
+      23.90975,
+      "Restoran · Devils' Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Moksha",
+      54.8986,
+      23.9083,
+      "Restoran · Devils' Museum ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Bella Italia",
+      54.8966,
+      23.9137,
+      "Restoran · Devils' Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Miesto Sodas",
+      54.8976,
+      23.9032,
+      "Restoran · Devils' Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Vara",
+      54.897709,
+      23.909082,
+      "Şekerleme dükkânı · Devils' Museum ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Ali šokoladinė",
+      54.896999,
+      23.916673,
+      "Çikolata dükkânı · Devils' Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Kultūra",
+      54.89885,
+      23.923979,
+      "Kafe · Devils' Museum ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Napoleon's Hill",
+      54.8612,
+      23.9284,
+      "Seyir noktası · Devils' Museum ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Lampedžiai Lake Beach",
+      54.9123,
+      23.8265,
+      "Plaj · Devils' Museum ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Roof Terrace Of Church",
+      54.902647,
+      23.917038,
+      "Seyir noktası · Devils' Museum ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nemunas Park",
+      54.8924,
+      23.9092,
+      "Park · Devils' Museum ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Ažuolynas Park",
+      54.899,
+      23.9441,
+      "Park · Devils' Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Kaunas Botanical Garden",
+      54.8717,
+      23.9108,
+      "Bahçe · Devils' Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Akropolis",
+      54.8911,
+      23.9195,
+      "Alışveriş · Devils' Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Station Market",
+      54.887907,
+      23.931205,
+      "Pazar · Devils' Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Žaliakalnio turgus",
+      54.908825,
+      23.915686,
+      "Pazar · Devils' Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Klaipėda",
+  "about": "Eski Prusya dokusunu taşıyan, Kuron Kıstağı’na feribotların kalktığı liman kenti.",
+  "tour": [
+   "Klaipėda Castle",
+   "St. John's Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Klaipėda Castle",
+      55.705556,
+      21.128889,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lithuanian Sea Museum",
+      55.7168,
+      21.0999,
+      "Müze · Klaipėda Castle ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "The History Museum of Lithuania Minor",
+      55.70736,
+      21.1347,
+      "Müze · Klaipėda Castle ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "The Clock and Watch Museum",
+      55.711944,
+      21.133889,
+      "Müze · Klaipėda Castle ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Pranas Domšaitis Gallery",
+      55.7146,
+      21.1402,
+      "Müze · Klaipėda Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "The Blacksmith Museum",
+      55.7067,
+      21.136992,
+      "Müze · Klaipėda Castle ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "St. John's Church",
+      55.709576,
+      21.136703,
+      "İbadethane · Klaipėda Castle ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Grynas Maistas",
+      55.702168,
+      21.140077,
+      "Restoran · Klaipėda Castle ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "CaCa",
+      55.697397,
+      21.119472,
+      "Restoran · Klaipėda Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Čili pica",
+      55.697784,
+      21.147593,
+      "Restoran · Klaipėda Castle ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Juodasis varnas",
+      55.698679,
+      21.14594,
+      "Restoran · Klaipėda Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "UAB „Javinė“",
+      55.695426,
+      21.139927,
+      "Fırın · Klaipėda Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Palva",
+      55.701052,
+      21.116924,
+      "Kafe · Klaipėda Castle ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Agluona",
+      55.691931,
+      21.146729,
+      "Fırın · Klaipėda Castle ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Klaipėda Lighthouse",
+      55.727222,
+      21.095278,
+      "Deniz feneri · Klaipėda Castle ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "White lighthouse",
+      55.730413,
+      21.08036,
+      "Deniz feneri · Klaipėda Castle ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "South Pier",
+      55.7264,
+      21.0813,
+      "Seyir noktası · Klaipėda Castle ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Klaipeda Sculpture Park",
+      55.716667,
+      21.141667,
+      "Bahçe · Klaipėda Castle ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Danės skveras",
+      55.711486,
+      21.137443,
+      "Park · Klaipėda Castle ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Ferdinando aikštė-skveras",
+      55.713314,
+      21.124874,
+      "Park · Klaipėda Castle ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Akropolis",
+      55.69302,
+      21.15636,
+      "Alışveriş · Klaipėda Castle ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Old Market",
+      55.705901,
+      21.137025,
+      "Pazar · Klaipėda Castle ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Saturn",
+      55.70539,
+      21.142362,
+      "Mağaza · Klaipėda Castle ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trakai",
+  "about": "Göldeki adacığın üstünde duran kırmızı tuğlalı kalesiyle tanınan kasaba.",
+  "tour": [
+   "Trakai Island Castle",
+   "Peninsula Castle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Trakai Island Castle",
+      54.6525,
+      24.9331,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Peninsula Castle",
+      54.646,
+      24.937,
+      "Tarihî yapı · Trakai Island Castle ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Užutrakis Manor",
+      54.6597,
+      24.9437,
+      "Gezi noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Trakai Kenesa",
+      54.647778,
+      24.932778,
+      "İbadethane · Trakai Island Castle ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Church of the Visitation, Trakai",
+      54.6429,
+      24.9344,
+      "İbadethane · Trakai Island Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Orthodox Church of the Nativity of the Theotokos",
+      54.6408,
+      24.9332,
+      "İbadethane · Trakai Island Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Karaite Bridge",
+      54.649985,
+      24.926985,
+      "Gezi noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Blynų namai",
+      54.646916,
+      24.933048,
+      "Restoran · Trakai Island Castle ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Kybynlar",
+      54.64782,
+      24.93418,
+      "Restoran · Trakai Island Castle ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Markizas",
+      54.647435,
+      24.934754,
+      "Restoran · Trakai Island Castle ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Salos",
+      54.644393,
+      24.932925,
+      "Restoran · Trakai Island Castle ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "AJ šokoladas",
+      54.643757,
+      24.934625,
+      "Kafe · Trakai Island Castle ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Snapas",
+      54.642049,
+      24.932136,
+      "Kafe · Trakai Island Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Buritos",
+      54.637476,
+      24.933783,
+      "Kafe · Trakai Island Castle ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Galvė",
+      54.661111,
+      24.933333,
+      "Seyir noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Akmena",
+      54.662514,
+      24.887208,
+      "Seyir noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Skaistis",
+      54.664997,
+      24.975528,
+      "Seyir noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Trakai Tarihi Millî Parkı",
+      54.639,
+      24.9361,
+      "Milli park · Trakai Island Castle ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Užutrakio dvaro parkas",
+      54.658651,
+      24.948481,
+      "Park · Trakai Island Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Trakų istorinis nacionalinis parkas",
+      54.656079,
+      24.925713,
+      "Milli park · Trakai Island Castle ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Trakai town bazaar",
+      54.632512,
+      24.935676,
+      "Pazar · Trakai Island Castle ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Senojo Namo Knygynas",
+      54.643412,
+      24.933804,
+      "Kitapçı · Trakai Island Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Suvenyrų parduotuvė",
+      54.648717,
+      24.932495,
+      "Hediyelik eşya · Trakai Island Castle ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nida",
+  "about": "Kum tepeleriyle çam ormanının buluştuğu Kuron Kıstağı köyü.",
+  "tour": [
+   "Curonian Spit History Museum",
+   "Mizgirių Gintaro Muziejus"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Curonian Spit History Museum",
+      55.3113,
+      21.0101,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mizgirių Gintaro Muziejus",
+      55.304308,
+      21.006699,
+      "Müze · Curonian Spit History Museum ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Nida Fisherman's Ethnographic Homestead",
+      55.301516,
+      21.006212,
+      "Müze · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Amber Gallery-Museum, Nida",
+      55.308562,
+      21.007883,
+      "Müze · Curonian Spit History Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Church of the Blessed Virgin Mary, Help of Christians, Nida",
+      55.302575,
+      21.001567,
+      "İbadethane · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "UNESCO Memorial in Nida",
+      55.300917,
+      21.004611,
+      "Anıt · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Neringos krėslas",
+      55.296636,
+      20.997153,
+      "Anıt · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Toda Nida",
+      55.302721,
+      20.999862,
+      "Restoran · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Ešerinė",
+      55.301057,
+      21.005607,
+      "Restoran · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Fisheria",
+      55.303359,
+      21.00536,
+      "Restoran · Curonian Spit History Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Kioskelis",
+      55.307353,
+      21.007694,
+      "Restoran · Curonian Spit History Museum ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Vero Cafe",
+      55.305106,
+      21.006702,
+      "Kafe · Curonian Spit History Museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Jūratė",
+      55.306095,
+      21.005827,
+      "Kafe · Curonian Spit History Museum ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Kanpai Sushi Bar",
+      55.302696,
+      21.010162,
+      "Kafe · Curonian Spit History Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nida Lighthouse",
+      55.305097,
+      20.994942,
+      "Deniz feneri · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Parnidžio Cape",
+      55.289722,
+      21.000556,
+      "Seyir noktası · Curonian Spit History Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Parnidžio Bay",
+      55.296111,
+      21.002778,
+      "Seyir noktası · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Grobstas Nature Strict Reserve",
+      55.2864,
+      20.976755,
+      "Doğa alanı · Curonian Spit History Museum ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Kuršių Nerijos nacionalinis parkas",
+      55.31168,
+      20.992607,
+      "Milli park · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Amatų kiemelis",
+      55.302507,
+      21.006213,
+      "Hediyelik eşya · Curonian Spit History Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Gintaro galerija",
+      55.31312,
+      21.010934,
+      "Hediyelik eşya · Curonian Spit History Museum ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

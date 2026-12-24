@@ -1,0 +1,738 @@
+[
+ {
+  "city": "Münih",
+  "about": "Marienplatz’dan İngiliz Bahçesi’ne yürünen, bira bahçeleriyle ünlü Bavyera başkenti.",
+  "tour": [
+   "Deutsches Museum",
+   "Münih Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Deutsches Museum",
+      48.13,
+      11.583333,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Alte Pinakothek",
+      48.148291,
+      11.569985,
+      "Müze · Deutsches Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Glyptothek",
+      48.146566,
+      11.56582,
+      "Müze · Deutsches Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Münih Katedrali",
+      48.138579,
+      11.573616,
+      "İbadethane · Deutsches Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Münih Residansı",
+      48.141049,
+      11.578714,
+      "Tarihî yapı · Deutsches Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Haus der Kunst",
+      48.144115,
+      11.585939,
+      "Müze · Deutsches Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bavarian State Opera",
+      48.139858,
+      11.578753,
+      "Tiyatro · Deutsches Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Wirtshaus in der Au",
+      48.129033,
+      11.586569,
+      "Restoran · Deutsches Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Rustikeria",
+      48.132181,
+      11.588227,
+      "Restoran · Deutsches Museum ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Huong Que",
+      48.138657,
+      11.59887,
+      "Restoran · Deutsches Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ruffs Burger",
+      48.125754,
+      11.578898,
+      "Restoran · Deutsches Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Blá",
+      48.12932,
+      11.586317,
+      "Kafe · Deutsches Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Goldene Bar im Haus der Kunst",
+      48.144177,
+      11.586703,
+      "Kafe · Deutsches Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Auen-Backshop",
+      48.125696,
+      11.570588,
+      "Kafe · Deutsches Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Alter Peter - Aussichtsturm",
+      48.136548,
+      11.575593,
+      "Seyir noktası · Deutsches Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Turm des Rathauses",
+      48.137497,
+      11.575502,
+      "Seyir noktası · Deutsches Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Achtersee",
+      48.143314,
+      11.59682,
+      "Su kıyısı · Deutsches Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Englischer Garten",
+      48.152778,
+      11.591944,
+      "Park · Deutsches Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Kabinettsgarten",
+      48.140715,
+      11.57996,
+      "Bahçe · Deutsches Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Klostergarten",
+      48.12455,
+      11.585593,
+      "Bahçe · Deutsches Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Viktualienmarkt",
+      48.135517,
+      11.576183,
+      "Pazar · Deutsches Museum ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Ludwig Beck am Rathauseck",
+      48.137343,
+      11.577111,
+      "Mağaza · Deutsches Museum ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Manufactum",
+      48.1387,
+      11.577659,
+      "Mağaza · Deutsches Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hamburg",
+  "about": "Speicherstadt’ın tuğla depoları ve Elbphilharmonie’siyle Elbe kıyısındaki liman şehri.",
+  "tour": [
+   "Miniatur Wunderland",
+   "St. Michaelis Church, Hamburg"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Miniatur Wunderland",
+      53.543823,
+      9.988945,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kunsthalle Hamburg",
+      53.555,
+      10.003056,
+      "Müze · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Museum für Hamburgische Geschichte",
+      53.551111,
+      9.973056,
+      "Müze · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "St. Michaelis Church, Hamburg",
+      53.548333,
+      9.978889,
+      "İbadethane · Miniatur Wunderland ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Hamburg State Opera",
+      53.556667,
+      9.988889,
+      "Tiyatro · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "St. Catherine's Church, Hamburg",
+      53.546,
+      9.994375,
+      "İbadethane · Miniatur Wunderland ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Rote Flora",
+      53.56199,
+      9.9615,
+      "Tiyatro · Miniatur Wunderland ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Feuerschiff",
+      53.543521,
+      9.978933,
+      "Restoran · Miniatur Wunderland ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Nom",
+      53.549083,
+      9.97521,
+      "Restoran · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "nomi",
+      53.548722,
+      9.975275,
+      "Restoran · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "am Holstenwall",
+      53.551976,
+      9.975516,
+      "Restoran · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Johanna",
+      53.547065,
+      9.975044,
+      "Kafe · Miniatur Wunderland ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Katzentempel",
+      53.549911,
+      9.974282,
+      "Kafe · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Confiserie Paulsen",
+      53.553124,
+      9.989035,
+      "Şekerleme dükkânı · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Binnenalster",
+      53.55471,
+      9.99511,
+      "Seyir noktası · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "St. Petri",
+      53.550364,
+      9.996362,
+      "Seyir noktası · Miniatur Wunderland ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Historische Häuser",
+      53.545704,
+      9.987624,
+      "Seyir noktası · Miniatur Wunderland ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nachbarschaftsgarten Waldgarten/Vorwerkstift",
+      53.559137,
+      9.970366,
+      "Bahçe · Miniatur Wunderland ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Old Botanical Garden",
+      53.56,
+      9.987339,
+      "Park · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Venusgarten",
+      53.546797,
+      9.977308,
+      "Bahçe · Miniatur Wunderland ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Schanzenviertel",
+      53.5617,
+      9.9659,
+      "Alışveriş · Miniatur Wunderland ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "St. Pauli Nachtmarkt",
+      53.549542,
+      9.964519,
+      "Pazar · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Muji",
+      53.552439,
+      9.988584,
+      "Mağaza · Miniatur Wunderland ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Köln",
+  "about": "İkiz kuleli gotik katedrali ve Ren kıyısındaki müzeleriyle bilinir.",
+  "tour": [
+   "Köln Katedrali",
+   "Hohenzollern Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Köln Katedrali",
+      50.9413,
+      6.958,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wallraf-Richartz-Museum & Fondation Corboud",
+      50.9375,
+      6.958611,
+      "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Ludwig Müzesi",
+      50.940833,
+      6.960278,
+      "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Römisch-Germanisches Museum",
+      50.940542,
+      6.958931,
+      "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Groß-St. Martin",
+      50.938492,
+      6.961839,
+      "Gezi noktası · Köln Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Schokoladenmuseum Köln",
+      50.9322,
+      6.96427,
+      "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Hohenzollern Köprüsü",
+      50.941389,
+      6.965556,
+      "Gezi noktası · Köln Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Brauhaus FRÜH am Dom",
+      50.9399,
+      6.9569,
+      "Restoran · Köln Katedrali ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Curry B",
+      50.938527,
+      6.945584,
+      "Restoran · Köln Katedrali ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Weinhaus Vogel",
+      50.948032,
+      6.956821,
+      "Restoran · Köln Katedrali ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Gaststätte Max Stark",
+      50.9492,
+      6.9619,
+      "Restoran · Köln Katedrali ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chocolaterie Jan von Werth",
+      50.938713,
+      6.960359,
+      "Şekerleme dükkânı · Köln Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Legends Bar",
+      50.940694,
+      6.969329,
+      "Kafe · Köln Katedrali ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "km 689 Cologne Beach Club",
+      50.946873,
+      6.970857,
+      "Kafe · Köln Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "KölnTriangle Cologne View",
+      50.940383,
+      6.971839,
+      "Seyir noktası · Köln Katedrali ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Zoo-Fenster",
+      50.958964,
+      6.97266,
+      "Seyir noktası · Köln Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Rheinau Sporthafen Köln Marina RSK",
+      50.927803,
+      6.964629,
+      "Liman · Köln Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Flora and Botanical Garden",
+      50.95932,
+      6.97194,
+      "Bahçe · Köln Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Garten der Religionen",
+      50.924692,
+      6.939583,
+      "Bahçe · Köln Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Kolpingplatz",
+      50.939944,
+      6.954222,
+      "Park · Köln Katedrali ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "REWE",
+      50.945906,
+      6.959065,
+      "Pazar · Köln Katedrali ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Galeria Hohe Strasse",
+      50.93578,
+      6.95557,
+      "Alışveriş · Köln Katedrali ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Galeria Breite Strasse",
+      50.93838,
+      6.94886,
+      "Alışveriş · Köln Katedrali ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dresden",
+  "about": "Zwinger ve yeniden yapılan Frauenkirche’siyle Elbe kıyısındaki barok şehir.",
+  "tour": [
+   "Semperoper",
+   "Albertinum Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Semperoper",
+      51.054444,
+      13.735278,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Zwinger Palace",
+      51.053056,
+      13.733889,
+      "Tarihî yapı · Semperoper ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Grünes Gewölbe",
+      51.0528,
+      13.7364,
+      "Gezi noktası · Semperoper ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Gemäldegalerie Alte Meister",
+      51.053542,
+      13.734714,
+      "Sanat galerisi · Semperoper ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Albertinum Museum",
+      51.0519,
+      13.7444,
+      "Müze · Semperoper ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Porzellansammlung",
+      51.0522,
+      13.7346,
+      "Gezi noktası · Semperoper ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Fürstenzug",
+      51.0527,
+      13.7392,
+      "Gezi noktası · Semperoper ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Curry am Schloss",
+      51.051068,
+      13.737211,
+      "Restoran · Semperoper ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Tokyo Kaiten Sushi",
+      51.050809,
+      13.736245,
+      "Restoran · Semperoper ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Hans im Glück",
+      51.049767,
+      13.736771,
+      "Restoran · Semperoper ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Sushi Lounge",
+      51.0498,
+      13.73984,
+      "Restoran · Semperoper ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "LadenCafé aha",
+      51.04907,
+      13.73922,
+      "Kafe · Semperoper ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Grand Café & Restaurant Coselpalais",
+      51.05212,
+      13.74257,
+      "Kafe · Semperoper ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "KeXerei",
+      51.051842,
+      13.738108,
+      "Şekerleme dükkânı · Semperoper ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dresden Elbe Vadisi",
+      51.0498,
+      13.8132,
+      "Seyir noktası · Semperoper ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Turm Kreuzkirche",
+      51.048746,
+      13.738881,
+      "Seyir noktası · Semperoper ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Am Zwingergraben",
+      51.053791,
+      13.732014,
+      "Seyir noktası · Semperoper ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Brühl's Terrace",
+      51.053427,
+      13.740206,
+      "Park · Semperoper ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Theatergarten",
+      51.060609,
+      13.742346,
+      "Bahçe · Semperoper ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Schützenplatz",
+      51.055595,
+      13.726645,
+      "Park · Semperoper ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Striezelmarkt",
+      51.049631,
+      13.737964,
+      "Pazar · Semperoper ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Altmarkt-Galerie",
+      51.0486,
+      13.7358,
+      "Pazar · Semperoper ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Prager Zeile",
+      51.0434,
+      13.7361,
+      "Alışveriş · Semperoper ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

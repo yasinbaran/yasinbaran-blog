@@ -1,0 +1,708 @@
+[
+ {
+  "city": "Brno",
+  "about": "Špilberk Kalesi ve Villa Tugendhat ile Moravya’nın rahat tempolu merkezi.",
+  "tour": [
+   "Tugendhat Villası",
+   "Lužánky Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tugendhat Villası",
+      49.20716,
+      16.61604,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şpilberk Kalesi",
+      49.19448,
+      16.59927,
+      "Tarihî yapı · Tugendhat Villası ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Roman Kültürü Müzesi",
+      49.200528,
+      16.623388,
+      "Müze · Tugendhat Villası ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Aziz Peter ve Paul Katedrali, Brno",
+      49.19101,
+      16.60746,
+      "İbadethane · Tugendhat Villası ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Church of St. James",
+      49.19664,
+      16.60834,
+      "İbadethane · Tugendhat Villası ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Freedom Square",
+      49.19473,
+      16.60843,
+      "Gezi noktası · Tugendhat Villası ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Old Town Hall",
+      49.19304,
+      16.60868,
+      "Gezi noktası · Tugendhat Villası ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Carmel Divadelní",
+      49.194777,
+      16.614352,
+      "Restoran · Tugendhat Villası ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Piazza",
+      49.1948,
+      16.6089,
+      "Restoran · Tugendhat Villası ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Pegas brewery",
+      49.1962,
+      16.6071,
+      "Restoran · Tugendhat Villası ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Poe-Poe",
+      49.193737,
+      16.609469,
+      "Restoran · Tugendhat Villası ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Spolek",
+      49.1938,
+      16.61264,
+      "Kafe · Tugendhat Villası ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Café Placzek",
+      49.19412,
+      16.6108,
+      "Kafe · Tugendhat Villası ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Cafe Mitte",
+      49.19337,
+      16.607886,
+      "Kafe · Tugendhat Villası ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hády",
+      49.221923,
+      16.673759,
+      "Tepe · Tugendhat Villası ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lužánky Park",
+      49.2074,
+      16.60828,
+      "Park · Tugendhat Villası ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Denis gardens",
+      49.19112,
+      16.60569,
+      "Bahçe · Tugendhat Villası ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Botanical garden Brno",
+      49.204259,
+      16.596265,
+      "Bahçe · Tugendhat Villası ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Victoria",
+      49.192765,
+      16.609772,
+      "Mağaza · Tugendhat Villası ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Velký Špalíček",
+      49.193137,
+      16.60723,
+      "Mağaza · Tugendhat Villası ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Zelný trh",
+      49.192359,
+      16.608834,
+      "Pazar · Tugendhat Villası ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Český Krumlov",
+  "about": "Vltava’nın kıvrımına kurulmuş, şatosu ve kırmızı çatılarıyla masal gibi bir kasaba.",
+  "tour": [
+   "Český Krumlov State Castle and Chateau",
+   "Synagogue in Český Krumlov"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Český Krumlov State Castle and Chateau",
+      48.81274,
+      14.31584,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Český Krumlov Monasteries",
+      48.812875,
+      14.318691,
+      "Gezi noktası · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Egon Schiele Centrum Museum",
+      48.81066,
+      14.31322,
+      "Müze · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Regional Museum",
+      48.810683,
+      14.317721,
+      "Müze · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Church of Saint Vitus",
+      48.81,
+      14.316111,
+      "İbadethane · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Baroque theater in Český Krumlov",
+      48.812559,
+      14.312458,
+      "Tarihî yapı · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Synagogue in Český Krumlov",
+      48.8076,
+      14.3174,
+      "İbadethane · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Maštal",
+      48.81083,
+      14.31541,
+      "Restoran · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "U Dvau Maryi",
+      48.81147,
+      14.31572,
+      "Restoran · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Krčma v Šatlavské",
+      48.81073,
+      14.31601,
+      "Restoran · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Na Louži",
+      48.81023,
+      14.31411,
+      "Restoran · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fresh Corner",
+      48.816677,
+      14.301801,
+      "Kafe · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ledová říše",
+      48.816631,
+      14.301297,
+      "Dondurmacı · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Dobroty ze zámku",
+      48.812594,
+      14.317396,
+      "Çikolata dükkânı · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kleť",
+      48.865,
+      14.283889,
+      "Tepe · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Letní jízdárna",
+      48.812177,
+      14.311023,
+      "Bahçe · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Dolní parter",
+      48.811774,
+      14.309987,
+      "Bahçe · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "chateau gardens",
+      48.81116,
+      14.30896,
+      "Bahçe · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aniquites",
+      48.811364,
+      14.315293,
+      "Antikacı · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Skřítkov",
+      48.81223,
+      14.316677,
+      "Hediyelik eşya · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Vila Krumlov",
+      48.810513,
+      14.316795,
+      "Hediyelik eşya · Český Krumlov State Castle and Chateau ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Olomouc",
+  "about": "Kutsal Üçlü Sütunu, çeşmeleri ve astronomik saatiyle Prag’dan daha sakin bir tarihî kent.",
+  "tour": [
+   "Olomouc'taki Kutsal Teslis Sütunu",
+   "The Archbishops’ palace"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Olomouc'taki Kutsal Teslis Sütunu",
+      49.593942,
+      17.250425,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "St.Wenceslas Katedrali",
+      49.597778,
+      17.2625,
+      "İbadethane · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Astronomical clock",
+      49.594598,
+      17.251169,
+      "Gezi noktası · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "St. Michael's church",
+      49.593889,
+      17.254167,
+      "İbadethane · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "The Archbishops’ palace",
+      49.5959,
+      17.26106,
+      "Tarihî yapı · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Upper Square",
+      49.5939,
+      17.2513,
+      "Gezi noktası · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Museum of Modern Art",
+      49.59605,
+      17.25631,
+      "Müze · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Moravska Restaurace",
+      49.59349,
+      17.2503,
+      "Restoran · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Green Bar",
+      49.59433,
+      17.25275,
+      "Restoran · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Pod Limpou",
+      49.59203,
+      17.25191,
+      "Restoran · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Hanacka Hospoda",
+      49.59189,
+      17.25232,
+      "Restoran · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Restaurant Caesar",
+      49.59401,
+      17.25174,
+      "Kafe · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Občerstvení",
+      49.599008,
+      17.244319,
+      "Şekerleme dükkânı · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "CoffeeCat - kočičí kavárna",
+      49.588118,
+      17.253385,
+      "Kafe · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chomoutovské jezero",
+      49.653333,
+      17.241111,
+      "Seyir noktası · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Marina di Olomouc",
+      49.603674,
+      17.250273,
+      "Liman · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Čechovy sady",
+      49.59331,
+      17.244756,
+      "Park · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Bezručovy Sady (Bezruč gardens)",
+      49.5937,
+      17.257,
+      "Bahçe · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Smetanovy sady",
+      49.589012,
+      17.248783,
+      "Park · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "DreamDress",
+      49.59486,
+      17.249817,
+      "Mağaza · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "OD Koruna",
+      49.595747,
+      17.252183,
+      "Mağaza · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Obchodní Dům Pavelčákova",
+      49.592631,
+      17.250772,
+      "Mağaza · Olomouc'taki Kutsal Teslis Sütunu ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Karlovy Vary",
+  "about": "Sıcak suların içildiği sütunlu galerileriyle ünlü kaplıca kenti.",
+  "tour": [
+   "Church of St. Peter & St. Paul",
+   "Diana Lookout Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Church of St. Peter & St. Paul",
+      50.22467,
+      12.87488,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mill Colonade",
+      50.225278,
+      12.881944,
+      "Gezi noktası · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Church of St. Lucas",
+      50.22497,
+      12.87959,
+      "İbadethane · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Church of Saint Mary Magdalene",
+      50.2225,
+      12.8844,
+      "İbadethane · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Lázně I",
+      50.21888,
+      12.88156,
+      "Gezi noktası · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Lázně III",
+      50.22642,
+      12.88045,
+      "Gezi noktası · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Městské divadlo Karlovy Vary",
+      50.221079,
+      12.881784,
+      "Tiyatro · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Goethe's Beer House",
+      50.222,
+      12.88142,
+      "Restoran · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Smíchovsky pavilon",
+      50.230571,
+      12.880236,
+      "Restoran · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Oysterium",
+      50.218686,
+      12.882564,
+      "Restoran · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Restaurant Le Marché",
+      50.218175,
+      12.883621,
+      "Restoran · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Captain Candy",
+      50.222983,
+      12.882977,
+      "Şekerleme dükkânı · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Karlovarské oplatky, s.r.o",
+      50.237894,
+      12.878144,
+      "Şekerleme dükkânı · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Karlovaraske Oplatky",
+      50.229676,
+      12.870516,
+      "Şekerleme dükkânı · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Diana Lookout Tower",
+      50.21898,
+      12.87228,
+      "Seyir noktası · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Goethova vyhlídka",
+      50.224035,
+      12.903336,
+      "Seyir noktası · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Vyhlidka Karla IV",
+      50.2161,
+      12.8803,
+      "Seyir noktası · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dvořákovy sady",
+      50.227805,
+      12.877404,
+      "Park · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Mozartův park",
+      50.228156,
+      12.881135,
+      "Park · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Svatošské skály",
+      50.193444,
+      12.813472,
+      "Doğa alanı · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tržnice",
+      50.23159,
+      12.86999,
+      "Pazar · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Zimní stadion Karlovy Vary",
+      50.231342,
+      12.851999,
+      "Pazar · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Market Colonnade",
+      50.223478,
+      12.883202,
+      "Pazar · Church of St. Peter & St. Paul ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

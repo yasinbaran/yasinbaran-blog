@@ -1,0 +1,634 @@
+[
+ {
+  "city": "Lae",
+  "about": "Botanik bahçesi ve savaş mezarlığıyla ikinci büyük kent.",
+  "tour": [
+   "St. Mary's Catholic Cathedral, Lae",
+   "Lunaman Hill"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Mary's Catholic Cathedral, Lae",
+      -6.73119,
+      147.00085,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lae Town Lutheran Church",
+      -6.727907,
+      147.002118,
+      "İbadethane · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "St. Michael's Catholic Church",
+      -6.716203,
+      146.995938,
+      "İbadethane · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lae Garden Restaurant",
+      -6.725286,
+      146.997781,
+      "Restoran · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "The Chapel Bar & Grill",
+      -6.727684,
+      147.002869,
+      "Restoran · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Top Bull Restaurant",
+      -6.730907,
+      147.002891,
+      "Restoran · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Hungry Bulls Pizza",
+      -6.731216,
+      147.002939,
+      "Restoran · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Morobe Bakery",
+      -6.730651,
+      147.001528,
+      "Fırın · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Leanne's Bake Shop & Groceries",
+      -6.728531,
+      147.000761,
+      "Fırın · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Chigi's Coffee Shop",
+      -6.736474,
+      146.988176,
+      "Kafe · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lunaman Hill",
+      -6.7327,
+      147.0093,
+      "Tepe · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Lae Yacht Club",
+      -6.737768,
+      147.007129,
+      "Liman · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lae Botanic Gardens",
+      -6.720752,
+      146.996225,
+      "Bahçe · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Lae Botanical Gardens",
+      -6.721855,
+      146.995128,
+      "Park · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Hilma Wong Friendly Park",
+      -6.739457,
+      147.009891,
+      "Park · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Papindo Trading",
+      -6.729559,
+      147.001233,
+      "Mağaza · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Raumai 18 7th Street Style",
+      -6.727838,
+      147.000976,
+      "Mağaza · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Mr. Price Mart",
+      -6.727311,
+      147.000836,
+      "Mağaza · St. Mary's Catholic Cathedral, Lae ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Madang",
+  "about": "Koy adacıkları ve feneriyle bilinen kıyı kenti.",
+  "tour": [
+   "Holy Cross Cathedral",
+   "DWU Alumnae Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Cross Cathedral",
+      -5.21731,
+      145.771424,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Emmanuel Lutheran Church",
+      -5.231189,
+      145.794094,
+      "İbadethane · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Madang EBC Church",
+      -5.232765,
+      145.787678,
+      "İbadethane · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Diwai Restaurant",
+      -5.226104,
+      145.792002,
+      "Restoran · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hansemann Mountains",
+      -5.216667,
+      145.8,
+      "Tepe · Holy Cross Cathedral ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "DWU Alumnae Park",
+      -5.223732,
+      145.793048,
+      "Park · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mildas Market",
+      -5.233636,
+      145.788698,
+      "Pazar · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Mildas Plaza",
+      -5.233823,
+      145.788075,
+      "Alışveriş merkezi · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Jomba Brick Market",
+      -5.240297,
+      145.779369,
+      "Pazar · Holy Cross Cathedral ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mount Hagen",
+  "about": "Yayla kabilelerinin şarkılı buluşmalarıyla tanınır.",
+  "tour": [
+   "Holy Trinity Cathedral",
+   "Mount Hagen United Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Trinity Cathedral",
+      -5.85244,
+      144.23481,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mount Hagen United Church",
+      -5.85703,
+      144.232802,
+      "İbadethane · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "City Harvest Centre Foursquare Church",
+      -5.856282,
+      144.237592,
+      "İbadethane · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Sweet Spot",
+      -5.857947,
+      144.235269,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Mt Hagen Club Restaurant",
+      -5.856427,
+      144.236895,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Chetty's Restaurant",
+      -5.85371,
+      144.235221,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Kofi Kai",
+      -5.864543,
+      144.230409,
+      "Restoran · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Highlands Bakery",
+      -5.862617,
+      144.228323,
+      "Fırın · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "OSK Coffee Shop",
+      -5.858273,
+      144.230586,
+      "Kafe · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kum Road Viewpoint",
+      -5.875114,
+      144.250419,
+      "Seyir noktası · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pope Pauls Park",
+      -5.860925,
+      144.232104,
+      "Park · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Queen's Park",
+      -5.862355,
+      144.230168,
+      "Park · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mount Hagen Market",
+      -5.8558,
+      144.2351,
+      "Pazar · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Renbo Stoa",
+      -5.859057,
+      144.230409,
+      "Mağaza · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "ESCO Electrical wholesalers & Distributors",
+      -5.858614,
+      144.228156,
+      "Mağaza · Holy Trinity Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Goroka",
+  "about": "Kahve yaylasında, Goroka Şovu’nun kenti.",
+  "tour": [
+   "Raun Raun Theatre",
+   "Mary Help of Christians Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Raun Raun Theatre",
+      -6.0701,
+      145.3916,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "J.K. McCarthy Museum",
+      -6.085083,
+      145.393269,
+      "Müze · Raun Raun Theatre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Mary Help of Christians Cathedral",
+      -6.07544,
+      145.38744,
+      "İbadethane · Raun Raun Theatre ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Rugby League",
+      -6.071425,
+      145.390031,
+      "Gezi noktası · Raun Raun Theatre ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "St. Francis Anglican Church",
+      -6.074077,
+      145.397331,
+      "İbadethane · Raun Raun Theatre ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "St. Paul Lutheran Church",
+      -6.072349,
+      145.392154,
+      "İbadethane · Raun Raun Theatre ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Goroka Show @ National Sports Institute",
+      -6.084938,
+      145.386457,
+      "Gezi noktası · Raun Raun Theatre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mandarin",
+      -6.0731,
+      145.39494,
+      "Restoran · Raun Raun Theatre ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Papindo",
+      -6.0741,
+      145.39503,
+      "Restoran · Raun Raun Theatre ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "The Steak House",
+      -6.079853,
+      145.393989,
+      "Restoran · Raun Raun Theatre ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kim's Restaurant",
+      -6.075624,
+      145.395421,
+      "Restoran · Raun Raun Theatre ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coco's Bakery & Cafe",
+      -6.062758,
+      145.391328,
+      "Fırın · Raun Raun Theatre ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Papindo Bakery",
+      -6.073149,
+      145.390599,
+      "Fırın · Raun Raun Theatre ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Gold Bell Cafe",
+      -6.084341,
+      145.388072,
+      "Kafe · Raun Raun Theatre ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Kiss Lookout",
+      -6.068476,
+      145.395218,
+      "Seyir noktası · Raun Raun Theatre ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Independence Park",
+      -6.074819,
+      145.389687,
+      "Park · Raun Raun Theatre ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Rotary Park",
+      -6.078878,
+      145.38782,
+      "Park · Raun Raun Theatre ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bilum Market",
+      -6.0728,
+      145.3939,
+      "Pazar · Raun Raun Theatre ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Main Market",
+      -6.0715,
+      145.3884,
+      "Pazar · Raun Raun Theatre ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Goroka Kakaruk Market",
+      -6.072979,
+      145.38855,
+      "Pazar · Raun Raun Theatre ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rabaul",
+  "about": "Tavurvur Yanardağı’nın küllerinin gömdüğü eski liman.",
+  "tour": [
+   "Mount Tavurvur and hot springs",
+   "Matupi Harbour"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "New Guinea Club Museum",
+      -4.204129,
+      152.181462,
+      "Müze · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Arrival of the First Catholic Missionaries to Matupit",
+      -4.238498,
+      152.186785,
+      "Anıt · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "German Flag Raising Memorial",
+      -4.241232,
+      152.187971,
+      "Anıt · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "WWII Gun",
+      -4.244062,
+      152.189784,
+      "Gezi noktası · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Abandoned City of Rabaul",
+      -4.202125,
+      152.181394,
+      "Gezi noktası · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Japanese War Memorial",
+      -4.202874,
+      152.187311,
+      "Anıt · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Church of John Wesley",
+      -4.24066,
+      152.185852,
+      "İbadethane · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Tavurvur and hot springs",
+      -4.237235,
+      152.208841,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Blanche Bay",
+      -4.266667,
+      152.216667,
+      "Seyir noktası · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Matupi Harbour",
+      -4.233333,
+      152.2,
+      "Seyir noktası · Mount Tavurvur and hot springs ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

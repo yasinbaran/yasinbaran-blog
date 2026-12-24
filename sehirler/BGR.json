@@ -1,0 +1,690 @@
+[
+ {
+  "city": "Filibe",
+  "about": "Roma tiyatrosu hâlâ kullanılan, Kapana mahallesinde atölyelerin sıralandığı eski şehir.",
+  "tour": [
+   "Filibe Bölge Etnografya Müzesi",
+   "Filibe Cuma Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Filibe Bölge Etnografya Müzesi",
+      42.15,
+      24.753056,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Plovdiv Roma Tiyatrosu",
+      42.146839,
+      24.751006,
+      "Tiyatro · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Filibe Cuma Camii",
+      42.147858,
+      24.748343,
+      "İbadethane · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Plovdiv Regional Archaeological Museum",
+      42.1515,
+      24.744972,
+      "Müze · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Bishop's Basilica of Philippopolis",
+      42.144168,
+      24.75289,
+      "İbadethane · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Şahabettin İmaret Camii, Filibe",
+      42.152394,
+      24.746673,
+      "İbadethane · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Hindliyan House",
+      42.149939,
+      24.751295,
+      "Gezi noktası · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pavaj",
+      42.149104,
+      24.748821,
+      "Restoran · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Aylyakria Restaurant",
+      42.148791,
+      24.749054,
+      "Restoran · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Smokini",
+      42.146976,
+      24.748823,
+      "Restoran · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Restaurant Uncles",
+      42.153032,
+      24.744692,
+      "Restoran · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Chocolaterie Lulu",
+      42.15654,
+      24.745406,
+      "Şekerleme dükkânı · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Sezoni",
+      42.152054,
+      24.746752,
+      "Kafe · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Cacao",
+      42.160863,
+      24.740626,
+      "Şekerleme dükkânı · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dzhendem tepe",
+      42.136944,
+      24.731667,
+      "Tepe · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "City garden",
+      42.149544,
+      24.743397,
+      "Park · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Tzar Simeon Garden",
+      42.141947,
+      24.747197,
+      "Park · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Nadezhda",
+      42.16056,
+      24.750963,
+      "Park · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Thursday market",
+      42.15063,
+      24.74282,
+      "Pazar · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Ponedelnik pazar",
+      42.14579,
+      24.753259,
+      "Pazar · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Antique",
+      42.148765,
+      24.752063,
+      "Hediyelik eşya · Filibe Bölge Etnografya Müzesi ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Veliko Tırnovo",
+  "about": "Yantra kıvrımlarının üstünde, Tsarevets Kalesi’ne bakan eski başkent.",
+  "tour": [
+   "Çarevets Kalesi",
+   "Church of St Demetrius of Thessaloniki, Veliko Tarnovo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Çarevets Kalesi",
+      43.0833,
+      25.6528,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Aziz Kırk Şehitler Kilisesi",
+      43.084444,
+      25.65,
+      "Müze · Çarevets Kalesi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Trapezitsa",
+      43.08333,
+      25.6361,
+      "Tarihî yapı · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Baldwin's Tower",
+      43.080833,
+      25.653056,
+      "Gezi noktası · Çarevets Kalesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Devingrad",
+      43.085836,
+      25.656425,
+      "Tarihî yapı · Çarevets Kalesi ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Church of St Demetrius of Thessaloniki, Veliko Tarnovo",
+      43.087778,
+      25.648333,
+      "İbadethane · Çarevets Kalesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Asenevtsi memorial",
+      43.08245,
+      25.63787,
+      "Anıt · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hadzhi Mincho",
+      43.084973,
+      25.634955,
+      "Restoran · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Snack Bar \"Hedo\"",
+      43.080334,
+      25.631259,
+      "Restoran · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Stadiona Restaurant",
+      43.078716,
+      25.619007,
+      "Restoran · Çarevets Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Kambanata",
+      43.076039,
+      25.627745,
+      "Restoran · Çarevets Kalesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Blue Lion",
+      43.082081,
+      25.625074,
+      "Kafe · Çarevets Kalesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Sunrise",
+      43.082939,
+      25.6206,
+      "Kafe · Çarevets Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Jazza",
+      43.083065,
+      25.61523,
+      "Kafe · Çarevets Kalesi ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sveta gora",
+      43.075278,
+      25.645556,
+      "Tepe · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "SkyCentre",
+      43.07926,
+      25.627939,
+      "Alışveriş merkezi · Çarevets Kalesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Helikon",
+      43.080114,
+      25.630041,
+      "Kitapçı · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "boaz",
+      43.084119,
+      25.639531,
+      "Hediyelik eşya · Çarevets Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Varna",
+  "about": "Deniz Bahçesi ve dünyanın en eski işlenmiş altınlarını sergileyen müzesiyle Karadeniz kenti.",
+  "tour": [
+   "Archaeological Museum",
+   "Meryem Ana Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Archaeological Museum",
+      43.207512,
+      27.915039,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Varna Aquarium",
+      43.2014,
+      27.9225,
+      "Gezi noktası · Archaeological Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Naval Museum",
+      43.200278,
+      27.921389,
+      "Müze · Archaeological Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Roman Thermae in Varna",
+      43.2,
+      27.918056,
+      "Müze · Archaeological Museum ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Meryem Ana Katedrali",
+      43.205278,
+      27.91,
+      "İbadethane · Archaeological Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Draçki",
+      43.2,
+      27.916667,
+      "Müze · Archaeological Museum ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Independence Square",
+      43.20383,
+      27.91268,
+      "Gezi noktası · Archaeological Museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restorant Trifon Zarezan",
+      43.204059,
+      27.914453,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Korean cuisine \"Kimbap\"",
+      43.205419,
+      27.913409,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Arrest Bar Billiard",
+      43.197803,
+      27.916434,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Nord",
+      43.204218,
+      27.925727,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Social Teahouse",
+      43.201963,
+      27.91513,
+      "Kafe · Archaeological Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Endorfino",
+      43.20568,
+      27.919242,
+      "Şekerleme dükkânı · Archaeological Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Nemo",
+      43.193202,
+      27.921147,
+      "Kafe · Archaeological Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cape Galata",
+      43.169722,
+      27.943611,
+      "Seyir noktası · Archaeological Museum ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Euxinograd Lighthouse",
+      43.216671,
+      27.986856,
+      "Deniz feneri · Archaeological Museum ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "BEACH BAR SELFIE",
+      43.205477,
+      27.926774,
+      "Seyir noktası · Archaeological Museum ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sea Garden",
+      43.211389,
+      27.939444,
+      "Park · Archaeological Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Grand entrance to the Sea Garden",
+      43.203867,
+      27.922195,
+      "Bahçe · Archaeological Museum ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Bulgarian-Soviet friendship monument",
+      43.218944,
+      27.949064,
+      "Park · Archaeological Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "China Town",
+      43.208941,
+      27.903943,
+      "Mağaza · Archaeological Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Candle Starion",
+      43.203815,
+      27.917182,
+      "Hediyelik eşya · Archaeological Museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Helikon",
+      43.20579,
+      27.920079,
+      "Kitapçı · Archaeological Museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Burgaz",
+  "about": "Geniş deniz parkı ve çevresindeki kuş gölleriyle güney kıyısının merkezi.",
+  "tour": [
+   "Archaeological Museum",
+   "Sea Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Archaeological Museum",
+      42.496111,
+      27.475,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Natural History Museum",
+      42.494167,
+      27.474722,
+      "Müze · Archaeological Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Saints Cyril and Methodius Church",
+      42.496111,
+      27.473889,
+      "İbadethane · Archaeological Museum ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Holy Cross church",
+      42.493803,
+      27.473819,
+      "İbadethane · Archaeological Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Synagogue in Burgas",
+      42.493056,
+      27.475556,
+      "İbadethane · Archaeological Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Armenian Genocide memorial",
+      42.493235,
+      27.471788,
+      "Anıt · Archaeological Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "State Opera Burgas",
+      42.49413,
+      27.46944,
+      "Tiyatro · Archaeological Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Crazy Family",
+      42.492638,
+      27.473671,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Fish express",
+      42.49402,
+      27.478662,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Pizzaria Venice",
+      42.493093,
+      27.469168,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Wake Up",
+      42.494555,
+      27.47957,
+      "Restoran · Archaeological Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Wall",
+      42.496581,
+      27.48356,
+      "Kafe · Archaeological Museum ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Beach bar",
+      42.495905,
+      27.483453,
+      "Kafe · Archaeological Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Speciality Coffee Albatros (DABOV)",
+      42.50964,
+      27.484306,
+      "Kafe · Archaeological Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Atanasovsko",
+      42.531944,
+      27.480833,
+      "Seyir noktası · Archaeological Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Lake Burgas",
+      42.50254,
+      27.40237,
+      "Seyir noktası · Archaeological Museum ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Poda Koruma Alanı",
+      42.443889,
+      27.45,
+      "Seyir noktası · Archaeological Museum ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sea Garden",
+      42.498611,
+      27.481667,
+      "Park · Archaeological Museum ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Borisova gradina",
+      42.49612,
+      27.46447,
+      "Park · Archaeological Museum ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Park Sveta Troitsa",
+      42.513001,
+      27.462366,
+      "Park · Archaeological Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tria City Centre",
+      42.496549,
+      27.470729,
+      "Alışveriş merkezi · Archaeological Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Helikon",
+      42.497305,
+      27.470418,
+      "Kitapçı · Archaeological Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Orange",
+      42.50404,
+      27.470031,
+      "Kitapçı · Archaeological Museum ile kuş uçuşu yaklaşık 970 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

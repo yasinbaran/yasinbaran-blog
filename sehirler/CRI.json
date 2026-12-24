@@ -1,0 +1,832 @@
+[
+ {
+  "city": "Alajuela",
+  "about": "Poás Yanardağı’na ve havalimanına yakın mango ağaçlı kent.",
+  "tour": [
+   "The Central Cathedral",
+   "Club de Leones de Alajuela"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Central Cathedral",
+      10.016636,
+      -84.213374,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Iglesia La Agonía",
+      10.017799,
+      -84.209056,
+      "İbadethane · The Central Cathedral ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Club de Leones de Alajuela",
+      10.016842,
+      -84.218649,
+      "Anıt · The Central Cathedral ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Casa de la Cultura",
+      10.016482,
+      -84.214438,
+      "Müze · The Central Cathedral ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "San José Costa Rica Temple",
+      9.986418,
+      -84.184831,
+      "İbadethane · The Central Cathedral ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Antiguo Repuestos Fragua",
+      10.011691,
+      -84.212024,
+      "Tarihî kalıntılar · The Central Cathedral ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Anfiteatro UTN",
+      10.006271,
+      -84.215296,
+      "Tiyatro · The Central Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Miski Perú",
+      10.01832,
+      -84.21288,
+      "Restoran · The Central Cathedral ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Dragón Dorado",
+      10.023746,
+      -84.206713,
+      "Restoran · The Central Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mey Wah",
+      10.016979,
+      -84.216701,
+      "Restoran · The Central Cathedral ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Taqueria Emmanuel",
+      10.003445,
+      -84.221674,
+      "Restoran · The Central Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Tortoni",
+      10.014369,
+      -84.22853,
+      "Kafe · The Central Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Panadería Leandro",
+      10.013963,
+      -84.229699,
+      "Fırın · The Central Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Panadería Don Paco",
+      10.030439,
+      -84.225687,
+      "Fırın · The Central Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Juan Santamaría",
+      10.01493,
+      -84.21352,
+      "Park · The Central Cathedral ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Cancha multiuso (baloncesto y fútbol)",
+      10.015394,
+      -84.221089,
+      "Park · The Central Cathedral ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Parque 5 Esquinas",
+      10.012272,
+      -84.217565,
+      "Park · The Central Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Central Alajuela",
+      10.016049,
+      -84.215553,
+      "Pazar · The Central Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Mundo Mágico",
+      10.016789,
+      -84.216068,
+      "Mağaza · The Central Cathedral ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Distribuidora Adonal",
+      10.017206,
+      -84.21734,
+      "Mağaza · The Central Cathedral ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cartago",
+  "about": "Melekler Bazilikası ve kilise kalıntılarıyla eski başkent.",
+  "tour": [
+   "Lankester Botanical Gardens",
+   "Lago Doña Ana"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Iglesia de San José de Orosi",
+      9.797305,
+      -83.855542,
+      "İbadethane · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Ujarrás Overlook",
+      9.835918,
+      -83.841481,
+      "Gezi noktası · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Orosi Overlook",
+      9.819391,
+      -83.85846,
+      "Gezi noktası · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Ujarrás Ruins",
+      9.83333,
+      -83.8,
+      "Tarihî kalıntılar · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 9,9 km mesafede."
+     ],
+     [
+      "La Casa del Soñador",
+      9.830824,
+      -83.805174,
+      "Gezi noktası · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 9,4 km mesafede."
+     ],
+     [
+      "Cachí Dam",
+      9.83992,
+      -83.80432,
+      "Gezi noktası · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 9,4 km mesafede."
+     ],
+     [
+      "Iglesia Nueva Jerusalen",
+      9.839973,
+      -83.86449,
+      "İbadethane · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cafe Rey",
+      9.844867,
+      -83.862006,
+      "Restoran · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Restaurante Continental",
+      9.839545,
+      -83.871362,
+      "Restoran · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Soda La Minita",
+      9.833736,
+      -83.831767,
+      "Restoran · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "El Cas",
+      9.827155,
+      -83.83432,
+      "Restoran · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Batidos y Café Oasis",
+      9.829513,
+      -83.867966,
+      "Kafe · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Comedor",
+      9.827658,
+      -83.869114,
+      "Kafe · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Cafeteria y Panaderia Karamelos",
+      9.83973,
+      -83.870637,
+      "Fırın · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Cachí",
+      9.827222,
+      -83.816667,
+      "Seyir noktası · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 8,2 km mesafede."
+     ],
+     [
+      "Lago Doña Ana",
+      9.832838,
+      -83.878137,
+      "Su kıyısı · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lankester Botanical Gardens",
+      9.83889,
+      -83.8903,
+      "Bahçe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Parque Sol de Paraíso",
+      9.844164,
+      -83.868191,
+      "Park · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Parque Central de Paraíso",
+      9.838752,
+      -83.866072,
+      "Park · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal de Paraíso",
+      9.839635,
+      -83.867097,
+      "Pazar · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Sugartech",
+      9.83964,
+      -83.862913,
+      "Mağaza · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Monge",
+      9.867922,
+      -83.904004,
+      "Mağaza · Lankester Botanical Gardens ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "La Fortuna",
+  "about": "Arenal Yanardağı’nın eteğinde, sıcak su ve şelale kasabası.",
+  "tour": [
+   "Arenal Volcano",
+   "Chato Volcan"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Arenal Volcano",
+      10.463333,
+      -84.703333,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "EcoTermales Fortuna",
+      10.484014,
+      -84.674978,
+      "Tarihî yapı · Arenal Volcano ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "La Fortuna Hikes and Trails",
+      10.477932,
+      -84.643178,
+      "Tarihî yapı · Arenal Volcano ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Galería Onírica",
+      10.472135,
+      -84.64615,
+      "Sanat galerisi · Arenal Volcano ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Costa Rica Descents",
+      10.46811,
+      -84.645388,
+      "Gezi noktası · Arenal Volcano ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Bogarin Trail",
+      10.470331,
+      -84.650779,
+      "Gezi noktası · Arenal Volcano ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Parroquia San Juan Bosco",
+      10.471581,
+      -84.645962,
+      "İbadethane · Arenal Volcano ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Volcano",
+      10.477784,
+      -84.644401,
+      "Restoran · Arenal Volcano ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Herbarlo",
+      10.465878,
+      -84.643307,
+      "Restoran · Arenal Volcano ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Bar y Restaurante Kenko",
+      10.469534,
+      -84.650629,
+      "Restoran · Arenal Volcano ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Nene's",
+      10.472077,
+      -84.642985,
+      "Restoran · Arenal Volcano ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Choco-Museum",
+      10.471154,
+      -84.644626,
+      "Çikolata dükkânı · Arenal Volcano ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Musmanni",
+      10.472267,
+      -84.643865,
+      "Fırın · Arenal Volcano ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Shugga",
+      10.469429,
+      -84.650002,
+      "Dondurmacı · Arenal Volcano ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fortuna Waterfall",
+      10.440911,
+      -84.676386,
+      "Seyir noktası · Arenal Volcano ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Cerro Chato Hike",
+      10.44396,
+      -84.67044,
+      "Seyir noktası · Arenal Volcano ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Chato Volcan",
+      10.441944,
+      -84.688056,
+      "Tepe · Arenal Volcano ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de La Fortuna",
+      10.471718,
+      -84.645061,
+      "Park · Arenal Volcano ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Plaza Maleno",
+      10.471074,
+      -84.643714,
+      "Alışveriş merkezi · Arenal Volcano ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Centro Comercial La Fortuna",
+      10.470974,
+      -84.648591,
+      "Alışveriş merkezi · Arenal Volcano ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Artesanías Hecho a Mano",
+      10.470927,
+      -84.644396,
+      "Hediyelik eşya · Arenal Volcano ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Puerto Viejo",
+  "about": "Karayip kıyısında, bisikletle gezilen kumsallarıyla bilinir.",
+  "tour": [
+   "Playa Cocles",
+   "Jaguar Rescue Center"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lulu Berlu Art Gallery",
+      9.655833,
+      -82.75413,
+      "Sanat galerisi · Playa Cocles ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Iglesia Sagrado Corazón de Jesús",
+      9.657161,
+      -82.755155,
+      "İbadethane · Playa Cocles ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Jaguar Rescue Center",
+      9.642094,
+      -82.723226,
+      "Gezi noktası · Playa Cocles ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sel et Sucre",
+      9.65535,
+      -82.75473,
+      "Restoran · Playa Cocles ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Shekiná",
+      9.654802,
+      -82.753969,
+      "Restoran · Playa Cocles ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Kayas Place - Dulce's Restaurant",
+      9.653771,
+      -82.758535,
+      "Restoran · Playa Cocles ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Puerto Pirata Tiki Bar & Restaurante",
+      9.657785,
+      -82.755332,
+      "Restoran · Playa Cocles ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Choco",
+      9.657293,
+      -82.753583,
+      "Çikolata dükkânı · Playa Cocles ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Tiaré",
+      9.65879,
+      -82.748557,
+      "Kafe · Playa Cocles ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Chocolate Shop",
+      9.648054,
+      -82.762499,
+      "Şekerleme dükkânı · Playa Cocles ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Playa Cocles",
+      9.6478,
+      -82.7322,
+      "Plaj · Şehir turunun başlangıcı."
+     ],
+     [
+      "Playa Chiquita",
+      9.63679,
+      -82.696306,
+      "Plaj · Playa Cocles ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "nature park - Vivero",
+      9.650455,
+      -82.759624,
+      "Seyir noktası · Playa Cocles ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Territorio Indígena Bribri de Kéköldi",
+      9.644542,
+      -82.769434,
+      "Doğa alanı · Playa Cocles ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Kéköldi",
+      9.637397,
+      -82.783087,
+      "Doğa alanı · Playa Cocles ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Saturday feria",
+      9.657118,
+      -82.754576,
+      "Pazar · Playa Cocles ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Lungo Mare Souvenir",
+      9.65751,
+      -82.753213,
+      "Hediyelik eşya · Playa Cocles ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Liberia",
+  "about": "Beyaz sokaklarıyla Guanacaste’nin merkezi.",
+  "tour": [
+   "Museum Guanacaste",
+   "Museo de Sabanero"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museum Guanacaste",
+      10.62989,
+      -85.43929,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of the Immaculate Conception",
+      10.62994,
+      -85.43769,
+      "İbadethane · Museum Guanacaste ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Museo de Sabanero",
+      10.62719,
+      -85.43594,
+      "Müze · Museum Guanacaste ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Al Sabanero",
+      10.627684,
+      -85.441548,
+      "Anıt · Museum Guanacaste ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Iglesia Bíblica Emanuel",
+      10.632218,
+      -85.438684,
+      "İbadethane · Museum Guanacaste ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Iglesia de Los Ángeles",
+      10.631163,
+      -85.440937,
+      "İbadethane · Museum Guanacaste ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Alfonso Salazar Céspedes (El Ogro)",
+      10.626887,
+      -85.43937,
+      "Sanat eseri · Museum Guanacaste ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Guanaburger",
+      10.631133,
+      -85.435996,
+      "Restoran · Museum Guanacaste ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Pizza Andina Liberia",
+      10.632581,
+      -85.43707,
+      "Restoran · Museum Guanacaste ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Guacamole",
+      10.630083,
+      -85.436595,
+      "Restoran · Museum Guanacaste ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Super Pollo",
+      10.632333,
+      -85.43973,
+      "Restoran · Museum Guanacaste ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Panadería Sánchez",
+      10.633462,
+      -85.432665,
+      "Fırın · Museum Guanacaste ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Musmani",
+      10.64108,
+      -85.435529,
+      "Fırın · Museum Guanacaste ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "FresPan",
+      10.637079,
+      -85.436597,
+      "Fırın · Museum Guanacaste ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Erga",
+      10.656491,
+      -85.430111,
+      "Tepe · Museum Guanacaste ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mario Cañas Ruiz Park",
+      10.6297,
+      -85.43819,
+      "Park · Museum Guanacaste ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Parque Héctor Zúñiga Rovira",
+      10.629334,
+      -85.440931,
+      "Park · Museum Guanacaste ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Plaza José Figueres Ferrer",
+      10.632798,
+      -85.442943,
+      "Park · Museum Guanacaste ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "El Verdugo",
+      10.629165,
+      -85.438013,
+      "Mağaza · Museum Guanacaste ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Almacén Lemay",
+      10.633167,
+      -85.439579,
+      "Mağaza · Museum Guanacaste ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Monge",
+      10.628733,
+      -85.438769,
+      "Mağaza · Museum Guanacaste ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,468 @@
+[
+ {
+  "city": "Pointe-Noire",
+  "about": "Atlantik kıyısındaki plajları ve eski garıyla ülkenin liman şehri.",
+  "tour": [
+   "African Circle Museum of Pointe-Noire",
+   "Cathédrale de saint dimitrios"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "African Circle Museum of Pointe-Noire",
+      -4.78729,
+      11.86394,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "église Notre-Dame de l'Assomption de Pointe-Noire",
+      -4.797778,
+      11.845833,
+      "İbadethane · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Cathédrale de saint dimitrios",
+      -4.788719,
+      11.857869,
+      "İbadethane · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "St. Peter the Apostle Cathedral, Pointe-Noire",
+      -4.8025,
+      11.8733,
+      "İbadethane · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Institut francais",
+      -4.792546,
+      11.859521,
+      "Sanat galerisi · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Chez Rivez",
+      -4.815137,
+      11.875432,
+      "Tarihî yapı · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "chez jack",
+      -4.801955,
+      11.872498,
+      "Tarihî yapı · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Derrick",
+      -4.788446,
+      11.849227,
+      "Restoran · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "La Pyramide",
+      -4.806546,
+      11.841652,
+      "Restoran · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Twiga",
+      -4.80706,
+      11.842323,
+      "Restoran · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Yes Club",
+      -4.800939,
+      11.837334,
+      "Restoran · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rituel Bien Etre Du Maroc",
+      -4.802313,
+      11.850504,
+      "Kafe · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "GYF",
+      -4.799095,
+      11.842409,
+      "Fırın · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Pain de sucre",
+      -4.797609,
+      11.848218,
+      "Kafe · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tchikoba",
+      -4.783333,
+      11.85,
+      "Seyir noktası · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Tchimpounga",
+      -4.729167,
+      11.869444,
+      "Seyir noktası · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Plage Mondaine",
+      -4.75,
+      11.85,
+      "Plaj · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rond-Point Kassai",
+      -4.793332,
+      11.859146,
+      "Park · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Place Antonetti",
+      -4.799009,
+      11.845477,
+      "Park · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Place Germaine Pemba",
+      -4.786516,
+      11.857681,
+      "Park · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché du plateau",
+      -4.793925,
+      11.855455,
+      "Pazar · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Marché Frontière",
+      -4.787944,
+      11.863716,
+      "Pazar · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "marché de Mayaka",
+      -4.766495,
+      11.862738,
+      "Pazar · African Circle Museum of Pointe-Noire ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dolisie",
+  "about": "Mayombe ormanlarına yakın, demiryolu üzerindeki kent.",
+  "tour": [
+   "Cathedral of St. Paul",
+   "Lac Kao"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of St. Paul",
+      -4.19144,
+      12.67506,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Salle du Royaume",
+      -4.205928,
+      12.678909,
+      "İbadethane · Cathedral of St. Paul ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Eglise Fatima",
+      -4.209556,
+      12.677021,
+      "İbadethane · Cathedral of St. Paul ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mess Gaps",
+      -4.196705,
+      12.679682,
+      "Restoran · Cathedral of St. Paul ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Atlas béni",
+      -4.199305,
+      12.671576,
+      "Restoran · Cathedral of St. Paul ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Et si Eschile",
+      -4.188739,
+      12.672751,
+      "Restoran · Cathedral of St. Paul ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Restaurant la GLORETTE",
+      -4.181468,
+      12.665316,
+      "Restoran · Cathedral of St. Paul ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bistrot de la Gare",
+      -4.197005,
+      12.676039,
+      "Kafe · Cathedral of St. Paul ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "SAB",
+      -4.199059,
+      12.671973,
+      "Fırın · Cathedral of St. Paul ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "cybercafé Congo Télécom",
+      -4.196261,
+      12.674602,
+      "Kafe · Cathedral of St. Paul ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lac Kao",
+      -4.201007,
+      12.674902,
+      "Su kıyısı · Cathedral of St. Paul ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dolisie Central Market",
+      -4.205503,
+      12.676559,
+      "Pazar · Cathedral of St. Paul ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Marché Mboukou",
+      -4.211118,
+      12.6865,
+      "Pazar · Cathedral of St. Paul ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Marché de Mpassi-Ngolo",
+      -4.230185,
+      12.685668,
+      "Pazar · Cathedral of St. Paul ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ouesso",
+  "about": "Sangha Nehri kıyısında, kuzey ormanlarına açılan kasaba.",
+  "tour": [
+   "Cathedral of St. Peter Claver",
+   "Sangha House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of St. Peter Claver",
+      1.61131,
+      16.05306,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sangha House",
+      1.618739,
+      16.045699,
+      "Tarihî yapı · Cathedral of St. Peter Claver ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Nénuphar",
+      1.615104,
+      16.057913,
+      "Restoran · Cathedral of St. Peter Claver ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Ouésso",
+      1.616696,
+      16.057398,
+      "Pazar · Cathedral of St. Peter Claver ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Diosso",
+  "about": "Pembe kanyonu ve Loango krallık müzesiyle bilinen köy.",
+  "tour": [
+   "Museum of Republic of Congo",
+   "Musée de Diosso"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museum of Republic of Congo",
+      -4.625539,
+      11.852376,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Loango Slavery Harbour",
+      -4.633333,
+      11.816944,
+      "Gezi noktası · Museum of Republic of Congo ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Musée de Diosso",
+      -4.617801,
+      11.858443,
+      "Müze · Museum of Republic of Congo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Monument des esclaves",
+      -4.653048,
+      11.845268,
+      "Anıt · Museum of Republic of Congo ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Les pieds dans l'eau",
+      -4.627474,
+      11.82557,
+      "Restoran · Museum of Republic of Congo ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Louf lou Boual",
+      -4.634238,
+      11.82543,
+      "Restoran · Museum of Republic of Congo ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Chez le Boss",
+      -4.656684,
+      11.823875,
+      "Restoran · Museum of Republic of Congo ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Lelu-Lelu",
+      -4.663191,
+      11.818907,
+      "Restoran · Museum of Republic of Congo ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baie de Loango",
+      -4.625833,
+      11.796944,
+      "Seyir noktası · Museum of Republic of Congo ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Club des gorges",
+      -4.613962,
+      11.843825,
+      "Seyir noktası · Museum of Republic of Congo ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Gorges de Diosso",
+      -4.599696,
+      11.837119,
+      "Seyir noktası · Museum of Republic of Congo ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Diosso",
+      -4.627121,
+      11.849238,
+      "Pazar · Museum of Republic of Congo ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

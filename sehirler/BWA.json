@@ -1,0 +1,492 @@
+[
+ {
+  "city": "Maun",
+  "about": "Okavango Deltası turlarının başladığı kasaba.",
+  "tour": [
+   "Nhabe Museum",
+   "SISO Afro Gallery"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nhabe Museum",
+      -19.978839,
+      23.428758,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chez Osi",
+      -19.99607,
+      23.40414,
+      "Gezi noktası · Nhabe Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Kommeresi Phuthologo",
+      -20.010573,
+      23.417798,
+      "Gezi noktası · Nhabe Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Burning Log",
+      -19.977846,
+      23.427138,
+      "Sanat galerisi · Nhabe Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "SISO Afro Gallery",
+      -19.980407,
+      23.420539,
+      "Sanat galerisi · Nhabe Museum ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Reeds",
+      -19.988277,
+      23.422047,
+      "Restoran · Nhabe Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Tandurei",
+      -19.980286,
+      23.420051,
+      "Restoran · Nhabe Museum ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Dine Inn",
+      -19.992179,
+      23.422342,
+      "Restoran · Nhabe Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Ice Breakers",
+      -19.989552,
+      23.421934,
+      "Restoran · Nhabe Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "MK LINES SPAZA SHOP",
+      -19.992804,
+      23.420615,
+      "Şekerleme dükkânı · Nhabe Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Tshilli Farmstall Cafe",
+      -19.979348,
+      23.429461,
+      "Kafe · Nhabe Museum ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Acacia Cafe",
+      -19.979212,
+      23.428747,
+      "Kafe · Nhabe Museum ile kuş uçuşu yaklaşık 40 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Maun Educational Park",
+      -19.982761,
+      23.444915,
+      "Park · Nhabe Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Crab Finger",
+      -19.988161,
+      23.424118,
+      "Alışveriş merkezi · Nhabe Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Roots Tower",
+      -19.989981,
+      23.423023,
+      "Alışveriş merkezi · Nhabe Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "The Bushman Craft Shop",
+      -19.975965,
+      23.428302,
+      "Alışveriş merkezi · Nhabe Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kasane",
+  "about": "Chobe Nehri kıyısında, filleriyle bilinen milli parkın kapısı.",
+  "tour": [
+   "Plateau Recreational Park",
+   "Faheem Arbi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Thebe River Safari",
+      -17.789958,
+      25.156428,
+      "Gezi noktası · Plateau Recreational Park ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Jetty",
+      -17.808366,
+      25.144862,
+      "Gezi noktası · Plateau Recreational Park ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Faheem Arbi",
+      -17.797176,
+      25.154641,
+      "İbadethane · Plateau Recreational Park ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Kasane Arts Centre",
+      -17.804168,
+      25.148435,
+      "Sanat galerisi · Plateau Recreational Park ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Faith Mission Church",
+      -17.808116,
+      25.158112,
+      "İbadethane · Plateau Recreational Park ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "ZCC",
+      -17.794622,
+      25.161256,
+      "İbadethane · Plateau Recreational Park ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pepe Nero",
+      -17.795051,
+      25.154722,
+      "Restoran · Plateau Recreational Park ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Delight",
+      -17.805138,
+      25.147533,
+      "Restoran · Plateau Recreational Park ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Hunters Pub & Grill",
+      -17.795873,
+      25.152635,
+      "Restoran · Plateau Recreational Park ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Liquor restaurant",
+      -17.796644,
+      25.154293,
+      "Restoran · Plateau Recreational Park ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Buzz",
+      -17.792859,
+      25.155505,
+      "Kafe · Plateau Recreational Park ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plateau Recreational Park",
+      -17.800026,
+      25.158123,
+      "Park · Şehir turunun başlangıcı."
+     ],
+     [
+      "CARACAL Biodiversity Center",
+      -17.808244,
+      25.152715,
+      "Park · Plateau Recreational Park ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Seboba Nature and Recreational Park",
+      -17.782342,
+      25.173465,
+      "Park · Plateau Recreational Park ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hunters Africa Mall",
+      -17.796925,
+      25.153643,
+      "Alışveriş merkezi · Plateau Recreational Park ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Hanters Africa Mall",
+      -17.79573,
+      25.152935,
+      "Alışveriş merkezi · Plateau Recreational Park ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Water Front Mall",
+      -17.804847,
+      25.147678,
+      "Alışveriş merkezi · Plateau Recreational Park ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Francistown",
+  "about": "Altın arayıcılarının kurduğu, Supa Ngwao Müzesi olan kuzeydoğu kenti.",
+  "tour": [
+   "Supa Ngwao Museum",
+   "Our Lady of the Desert Cathedral, Francistown"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Supa Ngwao Museum",
+      -21.173611,
+      27.5125,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Our Lady of the Desert Cathedral, Francistown",
+      -21.1684,
+      27.5051,
+      "İbadethane · Supa Ngwao Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Tebo House",
+      -21.171651,
+      27.514175,
+      "Tarihî yapı · Supa Ngwao Museum ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Francistown Records Centre",
+      -21.171926,
+      27.515731,
+      "Müze · Supa Ngwao Museum ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Old Water Tank",
+      -21.186087,
+      27.52794,
+      "Anıt · Supa Ngwao Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Anglican Church",
+      -21.165608,
+      27.511911,
+      "İbadethane · Supa Ngwao Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Afrikaners Kerk",
+      -21.162352,
+      27.510661,
+      "İbadethane · Supa Ngwao Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Barbara's Bistro",
+      -21.174047,
+      27.522753,
+      "Restoran · Supa Ngwao Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Roots Of Africa",
+      -21.161336,
+      27.516074,
+      "Restoran · Supa Ngwao Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Platters",
+      -21.162222,
+      27.509766,
+      "Restoran · Supa Ngwao Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Thorn Tree Café / Diggers Inn Restaurant",
+      -21.161876,
+      27.509755,
+      "Restoran · Supa Ngwao Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Thorn Tree Cafe",
+      -21.162342,
+      27.509492,
+      "Kafe · Supa Ngwao Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nyangabgwe Hill",
+      -21.1516,
+      27.51125,
+      "Tepe · Supa Ngwao Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Jet Mart",
+      -21.16882,
+      27.510511,
+      "Mağaza · Supa Ngwao Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Galo Center",
+      -21.170206,
+      27.514095,
+      "Alışveriş merkezi · Supa Ngwao Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Drpartment of Town and Country Planning",
+      -21.168095,
+      27.50909,
+      "Mağaza · Supa Ngwao Museum ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Serowe",
+  "about": "Khama ailesinin mirasını anlatan müzesiyle geleneksel bir merkez.",
+  "tour": [
+   "Khama III Memorial Museum",
+   "Thataganyane"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Khama III Memorial Museum",
+      -22.382132,
+      26.708068,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Serowe Mosque",
+      -22.392991,
+      26.712168,
+      "İbadethane · Khama III Memorial Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Faith Mission",
+      -22.39568,
+      26.724956,
+      "İbadethane · Khama III Memorial Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Old Apostle Church",
+      -22.393751,
+      26.725716,
+      "İbadethane · Khama III Memorial Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kumanecho",
+      -22.35,
+      26.71667,
+      "Tepe · Khama III Memorial Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Thataganyane",
+      -22.381007,
+      26.709212,
+      "Park · Khama III Memorial Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Choppies",
+      -22.38812,
+      26.704223,
+      "Market · Khama III Memorial Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

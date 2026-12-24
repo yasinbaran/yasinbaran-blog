@@ -1,0 +1,850 @@
+[
+ {
+  "city": "Oran",
+  "about": "Santa Cruz Kalesi’nden körfeze bakan, raï müziğiyle anılan liman.",
+  "tour": [
+   "Hasan Paşa Camii",
+   "Abdellah Ben Salam Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hasan Paşa Camii",
+      35.7044,
+      -0.6547,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santa Cruz Fort",
+      35.7093,
+      -0.6647,
+      "Tarihî yapı · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Sacré-Cœur d’Oran Katedrali",
+      35.7002,
+      -0.6463,
+      "İbadethane · Hasan Paşa Camii ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Abdellah Ben Salam Camii",
+      35.7,
+      -0.650278,
+      "İbadethane · Hasan Paşa Camii ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Bey Sarayı",
+      35.70549,
+      -0.648924,
+      "Tarihî yapı · Hasan Paşa Camii ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Ahmed Zabana National Museum",
+      35.695833,
+      -0.645278,
+      "Müze · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Musée d'art moderne d'Oran",
+      35.701695,
+      -0.645881,
+      "Müze · Hasan Paşa Camii ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Royaume du Couscous",
+      35.70304,
+      -0.63886,
+      "Restoran · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Les Ambassadeurs",
+      35.70325,
+      -0.64779,
+      "Restoran · Hasan Paşa Camii ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Pêcherie La Marina",
+      35.707506,
+      -0.652694,
+      "Restoran · Hasan Paşa Camii ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Pêcherie Cascades",
+      35.708268,
+      -0.655172,
+      "Restoran · Hasan Paşa Camii ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nesrine",
+      35.700597,
+      -0.648923,
+      "Fırın · Hasan Paşa Camii ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "La duchesse",
+      35.699878,
+      -0.644454,
+      "Şekerleme dükkânı · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cafétéria Paris",
+      35.69844,
+      -0.635169,
+      "Kafe · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Walk along the Corniche",
+      35.70605,
+      -0.63523,
+      "Seyir noktası · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Aïdour",
+      35.710619,
+      -0.660028,
+      "Tepe · Hasan Paşa Camii ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Square Maitre Thuveny",
+      35.699595,
+      -0.645967,
+      "Bahçe · Hasan Paşa Camii ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Jardin de La Roseraie",
+      35.703633,
+      -0.638763,
+      "Bahçe · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Jardin Miramar",
+      35.705371,
+      -0.634477,
+      "Bahçe · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "IRIS",
+      35.699669,
+      -0.647775,
+      "Mağaza · Hasan Paşa Camii ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Marché Michelet",
+      35.704591,
+      -0.636799,
+      "Pazar · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bac de glace",
+      35.705768,
+      -0.636365,
+      "Mağaza · Hasan Paşa Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Konstantin",
+  "about": "Derin boğazın üstündeki köprüleriyle tanınan şehir.",
+  "tour": [
+   "Sidi M'Cid Bridge",
+   "Casbah"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sidi M'Cid Bridge",
+      36.372446,
+      6.614317,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Emir Abd Elkader Mosque",
+      36.34687,
+      6.60335,
+      "İbadethane · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Casbah",
+      36.36765,
+      6.61233,
+      "Gezi noktası · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Cirta",
+      36.368115,
+      6.613303,
+      "Tarihî kalıntılar · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Gustave Mercier Museum",
+      36.36288,
+      6.6073,
+      "Müze · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "passerelle Slimane Mellah",
+      36.36632,
+      6.61514,
+      "Gezi noktası · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Salah Bey Viaduct",
+      36.357405,
+      6.614478,
+      "Gezi noktası · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tiddis",
+      36.363025,
+      6.60855,
+      "Restoran · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Restaurant Igherssan",
+      36.366693,
+      6.614585,
+      "Restoran · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Gondol",
+      36.35394,
+      6.605964,
+      "Restoran · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Bagoya",
+      36.369855,
+      6.615095,
+      "Restoran · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Magic food",
+      36.363837,
+      6.607563,
+      "Kafe · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "El Pasha",
+      36.364088,
+      6.608807,
+      "Kafe · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "La Brèche",
+      36.366148,
+      6.609408,
+      "Dondurmacı · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Koudiat et Touifez",
+      36.3436,
+      6.5983,
+      "Tepe · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sousse Garden",
+      36.369703,
+      6.617621,
+      "Bahçe · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Esplande de la mosquée",
+      36.349594,
+      6.604612,
+      "Bahçe · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Square Sidi Mabrouk Inferieur",
+      36.354657,
+      6.632813,
+      "Park · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Media-plus",
+      36.360982,
+      6.607139,
+      "Kitapçı · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Marché fadila saadane",
+      36.347174,
+      6.605932,
+      "Pazar · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Marché SMK supérieur",
+      36.36525,
+      6.640849,
+      "Pazar · Sidi M'Cid Bridge ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tlemsen",
+  "about": "Zeyyani camileri ve Mansura kalıntılarıyla batının tarihî kenti.",
+  "tour": [
+   "El-Meşver Sarayı",
+   "Tilimsan Ulu Cami"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "El-Meşver Sarayı",
+      34.8807,
+      -1.3108,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sidi Belhasan Camii",
+      34.8828,
+      -1.3111,
+      "Müze · El-Meşver Sarayı ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Tilimsan Ulu Cami",
+      34.883711,
+      -1.310482,
+      "İbadethane · El-Meşver Sarayı ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Sidi Ebu Medyen Camii",
+      34.8778,
+      -1.2917,
+      "İbadethane · El-Meşver Sarayı ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Sidi El Haloui Mosque",
+      34.888056,
+      -1.307944,
+      "İbadethane · El-Meşver Sarayı ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "National Museum of Art and History of Tlemcen",
+      34.88287,
+      -1.30997,
+      "Müze · El-Meşver Sarayı ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Agadir Mosque",
+      34.88933,
+      -1.2999,
+      "Tarihî kalıntılar · El-Meşver Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Equinox",
+      34.875431,
+      -1.324679,
+      "Restoran · El-Meşver Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Le petit Paradis",
+      34.881658,
+      -1.314266,
+      "Restoran · El-Meşver Sarayı ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Restaurant Ambiance Hartoum",
+      34.87639,
+      -1.30534,
+      "Restoran · El-Meşver Sarayı ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Restaurant l'echappatoire",
+      34.872275,
+      -1.319094,
+      "Restoran · El-Meşver Sarayı ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Alhambra",
+      34.881438,
+      -1.31461,
+      "Kafe · El-Meşver Sarayı ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Cafétéria Anasr",
+      34.884501,
+      -1.324389,
+      "Kafe · El-Meşver Sarayı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "L'alhambra",
+      34.881922,
+      -1.314894,
+      "Kafe · El-Meşver Sarayı ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "El-Ourit Waterfalls",
+      34.862557,
+      -1.267248,
+      "Seyir noktası · El-Meşver Sarayı ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Djebel el Beniâne",
+      34.866944,
+      -1.290556,
+      "Tepe · El-Meşver Sarayı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Grand Bassin",
+      34.88071,
+      -1.31701,
+      "Bahçe · El-Meşver Sarayı ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Garden of El Hartoun",
+      34.877209,
+      -1.304262,
+      "Bahçe · El-Meşver Sarayı ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Place Bachir Ibrahimi",
+      34.883145,
+      -1.308505,
+      "Park · El-Meşver Sarayı ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand marché de Tlemcen",
+      34.884114,
+      -1.309669,
+      "Pazar · El-Meşver Sarayı ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Ex souk elfellah Boudghène",
+      34.872513,
+      -1.317796,
+      "Pazar · El-Meşver Sarayı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Librairie Châab",
+      34.881337,
+      -1.312394,
+      "Kitapçı · El-Meşver Sarayı ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gardaya",
+  "about": "M'Zab Vadisi’nde, piramit biçimli camilerin çevresindeki çöl kentleri.",
+  "tour": [
+   "M'Zab",
+   "Pro-Cathedral of Ghardaïa"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "M'Zab",
+      32.487222,
+      3.681389,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Pro-Cathedral of Ghardaïa",
+      32.488333,
+      3.670833,
+      "İbadethane · M'Zab ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Grand Mosque of Gardaya",
+      32.496251,
+      3.642968,
+      "İbadethane · M'Zab ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Mosque Sidi Brahim",
+      32.4737,
+      3.7448,
+      "İbadethane · M'Zab ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Planétarium de Ghardaia",
+      32.503519,
+      3.684121,
+      "Müze · M'Zab ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Chambre de lʼArtisanat et des Métiers Ghardaïa",
+      32.487497,
+      3.672802,
+      "Sanat galerisi · M'Zab ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "LGB Laboratory concrete",
+      32.506134,
+      3.677346,
+      "Sanat eseri · M'Zab ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Ali",
+      32.488416,
+      3.672041,
+      "Restoran · M'Zab ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Restaurant Tiliwine",
+      32.488882,
+      3.696899,
+      "Restoran · M'Zab ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Hama Tent",
+      32.478451,
+      3.687587,
+      "Restoran · M'Zab ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Restaurant El Djawhara",
+      32.478289,
+      3.689282,
+      "Restoran · M'Zab ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafétéria Elgosto",
+      32.491018,
+      3.681563,
+      "Kafe · M'Zab ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Ouyaba Cremerie",
+      32.509911,
+      3.681203,
+      "Dondurmacı · M'Zab ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Delice",
+      32.484814,
+      3.678414,
+      "Kafe · M'Zab ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Moussa Boukha",
+      32.5178,
+      3.6573,
+      "Tepe · M'Zab ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Les Arcades",
+      32.492895,
+      3.681064,
+      "Pazar · M'Zab ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Lalla Aachou Market",
+      32.475161,
+      3.696261,
+      "Pazar · M'Zab ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Annaba",
+  "about": "Hippo Regius kalıntıları ve St. Augustin Bazilikası’yla doğu limanı.",
+  "tour": [
+   "Church of Saint Augustine of Hippo",
+   "Hippo Regius"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Church of Saint Augustine of Hippo",
+      36.881944,
+      7.744722,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hippo Regius",
+      36.883651,
+      7.755129,
+      "Tarihî kalıntılar · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Salih Bey Camii",
+      36.898953,
+      7.762254,
+      "İbadethane · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "National Theatre of Annaba",
+      36.89961,
+      7.75967,
+      "Tiyatro · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Mosquée de Sidi Bou Merouane",
+      36.898874,
+      7.764599,
+      "İbadethane · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Hafsid Castle",
+      36.906619,
+      7.765657,
+      "Tarihî yapı · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Palais de la Culture Mohamed Boudiaf",
+      36.902698,
+      7.757136,
+      "Sanat galerisi · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "griade du port",
+      36.897503,
+      7.76389,
+      "Hızlı yemek · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "pizza Radouane Fenghour",
+      36.899146,
+      7.742958,
+      "Hızlı yemek · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Big Baba",
+      36.912105,
+      7.750361,
+      "Hızlı yemek · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bkakch",
+      36.901446,
+      7.762426,
+      "Kafe · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Café El Assad (le Lion) chez El Hadi",
+      36.907237,
+      7.751713,
+      "Kafe · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Les Moulins Seybouse Annaba",
+      36.889099,
+      7.750264,
+      "Fırın · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baie des Caroubiers",
+      36.916667,
+      7.766667,
+      "Seyir noktası · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Baie des Corailleurs",
+      36.9275,
+      7.78,
+      "Seyir noktası · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Plage Fabre",
+      36.933333,
+      7.766667,
+      "Plaj · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "La placette",
+      36.901094,
+      7.758279,
+      "Bahçe · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Square de l'Edough",
+      36.905388,
+      7.758311,
+      "Bahçe · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Jardin du Champs de Mars",
+      36.895968,
+      7.755741,
+      "Park · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché couvert d'Annaba",
+      36.8991,
+      7.75794,
+      "Pazar · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Marché des Oiseaux",
+      36.902557,
+      7.756353,
+      "Pazar · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Med salah Bouti",
+      36.898198,
+      7.757807,
+      "Mağaza · Church of Saint Augustine of Hippo ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,910 @@
+[
+ {
+  "city": "Mendoza",
+  "about": "And Dağları’nın eteğinde, bağları ve ağaçlı kanallarıyla bilinir.",
+  "tour": [
+   "Museo del Vino de la Ciudad",
+   "Teatro Independencia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Vino de la Ciudad",
+      -32.89002,
+      -68.838454,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo del Área Fundacional",
+      -32.879435,
+      -68.828214,
+      "Müze · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Plaza Chile",
+      -32.886225,
+      -68.846997,
+      "Gezi noktası · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Teatro Independencia",
+      -32.8885,
+      -68.8458,
+      "Tiyatro · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Colegio Nacional Agustín Alvarez",
+      -32.890083,
+      -68.84625,
+      "Gezi noktası · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Basilica of St. Francis",
+      -32.886722,
+      -68.841361,
+      "İbadethane · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Plaza España",
+      -32.893056,
+      -68.842222,
+      "Anıt · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Faro Bistro",
+      -32.891561,
+      -68.842851,
+      "Restoran · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Restaurante Estancia La Pasión",
+      -32.888414,
+      -68.84919,
+      "Restoran · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Don Claudio Sandwiches",
+      -32.882705,
+      -68.846512,
+      "Restoran · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Anna Bistro",
+      -32.88384,
+      -68.851098,
+      "Restoran · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Icecream Famigla Perin",
+      -32.888674,
+      -68.849339,
+      "Şekerleme dükkânı · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Brillat Savarin",
+      -32.883921,
+      -68.850664,
+      "Fırın · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bianco & Nero",
+      -32.885214,
+      -68.854843,
+      "Kafe · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro de la Gloria",
+      -32.8886,
+      -68.8858,
+      "Tepe · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "General San Martín Park",
+      -32.890359,
+      -68.871212,
+      "Park · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Plaza Italia",
+      -32.891809,
+      -68.848422,
+      "Park · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Plaza San Martín",
+      -32.887642,
+      -68.840649,
+      "Park · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Paseo de Compras Los Historicos",
+      -32.885205,
+      -68.840123,
+      "Pazar · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "The City Mall",
+      -32.884637,
+      -68.839565,
+      "Pazar · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Mercado Central",
+      -32.885133,
+      -68.841636,
+      "Pazar · Museo del Vino de la Ciudad ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Córdoba",
+  "about": "Cizvit Bloğu ve öğrencileriyle ülkenin ikinci şehri.",
+  "tour": [
+   "Córdoba Cathedral",
+   "Museo del Teatro y la Música Cristóbal de Aguilar"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Córdoba Cathedral",
+      -31.4167,
+      -64.1848,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Centro Cultural España-Córdoba",
+      -31.418597,
+      -64.184419,
+      "Sanat galerisi · Córdoba Cathedral ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Museo de Bellas Artes Evita",
+      -31.42713,
+      -64.1849,
+      "Müze · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Ex Rectorado de la Universidad Nacional de Córdoba",
+      -31.41845,
+      -64.18662,
+      "Gezi noktası · Córdoba Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Art Galleries in the Paseo de las Artes",
+      -31.42374,
+      -64.19217,
+      "Gezi noktası · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Museo del Teatro y la Música Cristóbal de Aguilar",
+      -31.41911,
+      -64.18805,
+      "Müze · Córdoba Cathedral ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Museo Histórico Marqués de Sobremonte",
+      -31.417,
+      -64.1812,
+      "Müze · Córdoba Cathedral ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casa de Salta",
+      -31.4179,
+      -64.1858,
+      "Restoran · Córdoba Cathedral ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Las Tinajas",
+      -31.42051,
+      -64.18677,
+      "Restoran · Córdoba Cathedral ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Emir",
+      -31.4113,
+      -64.188,
+      "Restoran · Córdoba Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Alcorta",
+      -31.41012,
+      -64.19043,
+      "Restoran · Córdoba Cathedral ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bar Monserrat (café)",
+      -31.419,
+      -64.1867,
+      "Kafe · Córdoba Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Café del Alba",
+      -31.4129,
+      -64.19,
+      "Kafe · Córdoba Cathedral ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Golosinas Argentinas",
+      -31.408736,
+      -64.18185,
+      "Şekerleme dükkânı · Córdoba Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Faro del Bicentenario",
+      -31.4289,
+      -64.1818,
+      "Deniz feneri · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Bicentennial Lighthouse",
+      -31.428167,
+      -64.182172,
+      "Deniz feneri · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Mirador del Coniferal",
+      -31.425926,
+      -64.177891,
+      "Seyir noktası · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Sarmiento",
+      -31.4299,
+      -64.1769,
+      "Park · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Parque Las Heras",
+      -31.4056,
+      -64.1847,
+      "Park · Córdoba Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Plantas",
+      -31.413845,
+      -64.185938,
+      "Bahçe · Córdoba Cathedral ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Sur",
+      -31.4211,
+      -64.1839,
+      "Pazar · Córdoba Cathedral ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Mercado Norte",
+      -31.4096,
+      -64.1805,
+      "Pazar · Córdoba Cathedral ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Patio Olmos",
+      -31.41977,
+      -64.18799,
+      "Alışveriş · Córdoba Cathedral ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bariloche",
+  "about": "Göl kıyısı, çikolatacıları ve Patagonya dağlarıyla tanınır.",
+  "tour": [
+   "Museo de la Patagonia",
+   "Cathedral of Our Lady of Nahuel Huapi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo de la Patagonia",
+      -41.133333,
+      -71.309722,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of Our Lady of Nahuel Huapi",
+      -41.1328,
+      -71.3028,
+      "İbadethane · Museo de la Patagonia ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Museo del Chocolate",
+      -41.132112,
+      -71.323382,
+      "Müze · Museo de la Patagonia ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cañón",
+      -41.132371,
+      -71.312267,
+      "Anıt · Museo de la Patagonia ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Anfiteatro Ciudad de la Vida",
+      -41.134428,
+      -71.307455,
+      "Tiyatro · Museo de la Patagonia ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Teatro La Baita",
+      -41.134844,
+      -71.309402,
+      "Tiyatro · Museo de la Patagonia ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Chabad Bariloche",
+      -41.137078,
+      -71.304365,
+      "İbadethane · Museo de la Patagonia ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Casita Restaurante Bariloche",
+      -41.1352,
+      -71.3084,
+      "Restoran · Museo de la Patagonia ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "El Boliche de Alberto",
+      -41.1357,
+      -71.3078,
+      "Restoran · Museo de la Patagonia ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Friends",
+      -41.1338,
+      -71.3052,
+      "Restoran · Museo de la Patagonia ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "La Parrilla de Julián",
+      -41.1333,
+      -71.3174,
+      "Restoran · Museo de la Patagonia ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mexicano Cafe",
+      -41.123863,
+      -71.303536,
+      "Kafe · Museo de la Patagonia ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "El Reino de los Chocolates",
+      -41.13292,
+      -71.315839,
+      "Çikolata dükkânı · Museo de la Patagonia ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Ñineco",
+      -41.133361,
+      -71.317953,
+      "Kafe · Museo de la Patagonia ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nahuel Huapi Gölü",
+      -41.090278,
+      -71.335556,
+      "Seyir noktası · Museo de la Patagonia ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Cerro Otto",
+      -41.1448,
+      -71.3758,
+      "Seyir noktası · Museo de la Patagonia ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Terraza",
+      -41.134387,
+      -71.310067,
+      "Seyir noktası · Museo de la Patagonia ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Club Andino",
+      -41.135474,
+      -71.31048,
+      "Bahçe · Museo de la Patagonia ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Cuesta Emilio Frey",
+      -41.135227,
+      -71.301393,
+      "Bahçe · Museo de la Patagonia ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Plaza de las Ciudades Hermanas",
+      -41.134262,
+      -71.31084,
+      "Park · Museo de la Patagonia ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fratelli Distribuidora",
+      -41.139785,
+      -71.300604,
+      "Pazar · Museo de la Patagonia ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Galería Mitre",
+      -41.133866,
+      -71.308753,
+      "Alışveriş merkezi · Museo de la Patagonia ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Galería Austral",
+      -41.133931,
+      -71.307927,
+      "Alışveriş merkezi · Museo de la Patagonia ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Salta",
+  "about": "Pembe katedrali ve teleferiğiyle kuzeybatının sömürge kenti.",
+  "tour": [
+   "MAAM Museum",
+   "Plaza Tribunales"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "MAAM Museum",
+      -24.789054,
+      -65.410998,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cabildo Histórico de Salta",
+      -24.78988,
+      -65.410658,
+      "Gezi noktası · MAAM Museum ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Museo Casa Arias Rengel",
+      -24.790032,
+      -65.412533,
+      "Müze · MAAM Museum ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Museo de Arte Contemporáneo de Salta",
+      -24.789676,
+      -65.409304,
+      "Müze · MAAM Museum ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Iglesia San Francisco",
+      -24.790127,
+      -65.408078,
+      "İbadethane · MAAM Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Salta Cathedral",
+      -24.7883,
+      -65.4103,
+      "İbadethane · MAAM Museum ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Casa de Hernández",
+      -24.790833,
+      -65.412444,
+      "Gezi noktası · MAAM Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fili Helados",
+      -24.785766,
+      -65.416342,
+      "Restoran · MAAM Museum ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "El Solar del Convento",
+      -24.789855,
+      -65.408635,
+      "Restoran · MAAM Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Doña Salta",
+      -24.790527,
+      -65.408513,
+      "Restoran · MAAM Museum ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "El Palacio Pizza y Empanadas",
+      -24.790271,
+      -65.404732,
+      "Restoran · MAAM Museum ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Van Gogh",
+      -24.788624,
+      -65.409795,
+      "Kafe · MAAM Museum ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Café Martínez",
+      -24.786739,
+      -65.42036,
+      "Kafe · MAAM Museum ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "el buen gusto",
+      -24.776185,
+      -65.409304,
+      "Kafe · MAAM Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro San Bernardo",
+      -24.7877,
+      -65.3825,
+      "Seyir noktası · MAAM Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Mirador Cerro San Bernardo",
+      -24.79008,
+      -65.393071,
+      "Seyir noktası · MAAM Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Cerro 20 de Febrero",
+      -24.782001,
+      -65.394493,
+      "Tepe · MAAM Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Tribunales",
+      -24.78313,
+      -65.40985,
+      "Park · MAAM Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Plazoleta Rubén Fortuny",
+      -24.780004,
+      -65.403392,
+      "Park · MAAM Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Paseo Florentino Ameghino",
+      -24.777642,
+      -65.412002,
+      "Park · MAAM Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "El Rincon del Carpincho",
+      -24.791178,
+      -65.40928,
+      "Alışveriş · MAAM Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Paseo Balcarce",
+      -24.778981,
+      -65.411444,
+      "Pazar · MAAM Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "colegio belgrano",
+      -24.780432,
+      -65.410109,
+      "Mağaza · MAAM Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ushuaia",
+  "about": "Beagle Kanalı kıyısında, dünyanın en güneyindeki şehirlerden.",
+  "tour": [
+   "Museo del Fin del Mundo",
+   "Iglesia Parroquial de Ushuaia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Fin del Mundo",
+      -54.80634,
+      -68.30133,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Plaza Malvinas",
+      -54.8103,
+      -68.3157,
+      "Gezi noktası · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Maritime Museum at the Presidio of Ushuaia",
+      -54.803084,
+      -68.299176,
+      "Müze · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Casa de Gobierno",
+      -54.80637,
+      -68.30385,
+      "Gezi noktası · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Iglesia Parroquial de Ushuaia",
+      -54.808639,
+      -68.310361,
+      "İbadethane · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Petrified Whale",
+      -54.802862,
+      -68.308702,
+      "Gezi noktası · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Museo Marítimo",
+      -54.80376,
+      -68.29665,
+      "Müze · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chiko",
+      -54.8044,
+      -68.3,
+      "Restoran · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Kaupé",
+      -54.8032,
+      -68.3061,
+      "Restoran · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Volver",
+      -54.8056,
+      -68.2983,
+      "Restoran · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Moustacchio Parrillada",
+      -54.8059,
+      -68.3021,
+      "Restoran · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Marcopolo Cafe Restaurant",
+      -54.8075,
+      -68.308,
+      "Kafe · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Grido",
+      -54.805521,
+      -68.315552,
+      "Dondurmacı · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Chocolates del Turista",
+      -54.80545,
+      -68.301471,
+      "Çikolata dükkânı · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Encerrada Bay",
+      -54.815767,
+      -68.316339,
+      "Seyir noktası · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Ushuaia Bay",
+      -54.8167,
+      -68.2667,
+      "Seyir noktası · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Waterfall Nahiara",
+      -54.823056,
+      -68.385833,
+      "Seyir noktası · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ushuaia Botanical Garden",
+      -54.786298,
+      -68.283007,
+      "Bahçe · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Plaza 25 de Mayo",
+      -54.807623,
+      -68.304813,
+      "Park · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Plaza Cívica 12 de Octubre",
+      -54.80741,
+      -68.303767,
+      "Park · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Duty Free Shop Atlántico Sur",
+      -54.806733,
+      -68.307077,
+      "Alışveriş merkezi · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Extrema Patagonia Duty Free Shop",
+      -54.80779,
+      -68.30977,
+      "Alışveriş merkezi · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Ushuaia Shopping Center",
+      -54.807719,
+      -68.308632,
+      "Alışveriş merkezi · Museo del Fin del Mundo ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

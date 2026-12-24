@@ -1,0 +1,168 @@
+[
+ {
+  "city": "Nukufetau",
+  "about": "Geniş lagünlü atol.",
+  "tour": [
+   "Savave",
+   "Temotuloto"
+  ],
+  "groups": [
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Savave",
+      -8.030472,
+      178.307934,
+      "Ada · Şehir turunun başlangıcı."
+     ],
+     [
+      "Temotuloto",
+      -8.034531,
+      178.319526,
+      "Ada · Savave ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Teafuone",
+      -7.988284,
+      178.339777,
+      "Ada · Savave ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nui",
+  "about": "Kiribati etkili diliyle ayrılan atol.",
+  "tour": [
+   "Tanrake",
+   "Fenua Tapu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tanrake",
+      -7.246727,
+      177.14716,
+      "Köy · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tokinivae",
+      -7.204413,
+      177.158505,
+      "Ada · Tanrake ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Fenua Tapu",
+      -7.246126,
+      177.147648,
+      "Ada · Tanrake ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nukulaelae",
+  "about": "Güneydeki küçük atol.",
+  "tour": [
+   "Tapuaelani",
+   "Kalilaia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pepesala",
+      -9.369969,
+      179.809059,
+      "Köy · Tapuaelani ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tapuaelani",
+      -9.380475,
+      179.852688,
+      "Ada · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kalilaia",
+      -9.382714,
+      179.854249,
+      "Ada · Tapuaelani ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Niuoko",
+      -9.407372,
+      179.870058,
+      "Ada · Tapuaelani ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nanumanga",
+  "about": "Su altı mağarası bulunan küçük kuzey adası.",
+  "tour": [
+   "Nanumanga Mağaraları",
+   "Vaiatoia Lagoon"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tokelau",
+      -6.285445,
+      176.315262,
+      "Köy · Nanumanga Mağaraları ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Tonga",
+      -6.287929,
+      176.314602,
+      "Köy · Nanumanga Mağaraları ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nanumanga Mağaraları",
+      -6.2687,
+      176.3209,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Vaiatoia Lagoon",
+      -6.283173,
+      176.320825,
+      "Su kıyısı · Nanumanga Mağaraları ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

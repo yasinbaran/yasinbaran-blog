@@ -1,0 +1,886 @@
+[
+ {
+  "city": "Hayfa",
+  "about": "Karmel Dağı’ndan inen Bahai Bahçeleri’yle tanınan liman kenti.",
+  "tour": [
+   "Tikotin Museum of Japanese Art",
+   "Bahai Dünya Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tikotin Museum of Japanese Art",
+      32.8093,
+      34.9854,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Haifa Museum of Art",
+      32.815,
+      34.9925,
+      "Müze · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "National Museum of Science - MadaTech",
+      32.810144,
+      34.996272,
+      "Müze · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "National Maritime Museum",
+      32.828944,
+      34.972303,
+      "Müze · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "İsrail Demiryolu Müzesi",
+      32.811192,
+      35.006711,
+      "Müze · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Cave of Elijah",
+      32.82995,
+      34.96928,
+      "Gezi noktası · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Bab'ın Makamı",
+      32.814444,
+      34.987222,
+      "İbadethane · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "NeoPolitan",
+      32.81927,
+      35.000245,
+      "Restoran · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Hanamal 24",
+      32.814121,
+      34.998847,
+      "Restoran · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Faces",
+      32.819748,
+      34.990581,
+      "Restoran · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Fattoush",
+      32.819406,
+      34.989889,
+      "Restoran · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Igloo Yogurt Bar",
+      32.819171,
+      34.990296,
+      "Kafe · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Santa Maria Café",
+      32.827015,
+      34.969386,
+      "Kafe · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Breada",
+      32.817503,
+      35.002602,
+      "Fırın · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Haifa Bay",
+      32.823058,
+      35.0239,
+      "Seyir noktası · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Grand Canyon",
+      32.789692,
+      35.007828,
+      "Seyir noktası · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "The (student's) beach",
+      32.78882,
+      34.95536,
+      "Plaj · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bahai Dünya Merkezi",
+      32.81378,
+      34.98655,
+      "Bahçe · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Hecht Park",
+      32.816421,
+      34.955363,
+      "Park · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Nesher park",
+      32.766944,
+      35.026111,
+      "Park · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Flea Market",
+      32.811861,
+      35.00396,
+      "Pazar · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "City Centre Mall",
+      32.82321,
+      34.99165,
+      "Alışveriş merkezi · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Wadi Nisnas market",
+      32.816284,
+      34.993935,
+      "Pazar · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Akka",
+  "about": "Haçlı salonları, Osmanlı hamamı ve surlarıyla deniz kıyısındaki eski kent.",
+  "tour": [
+   "Sütunlu Kervansaray",
+   "Or Torah"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sütunlu Kervansaray",
+      32.919925,
+      35.069047,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Or Torah",
+      32.924438,
+      35.076808,
+      "Gezi noktası · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Bahaullah'ın Makamı",
+      32.943333,
+      35.092222,
+      "İbadethane · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Cezzar Ahmed Paşa Hamamı",
+      32.922871,
+      35.069324,
+      "Gezi noktası · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Hall of the Crusader Knights",
+      32.923678,
+      35.069461,
+      "Gezi noktası · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Ramchal synagogue",
+      32.92131,
+      35.0689,
+      "İbadethane · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Oukashi Art Museum",
+      32.9231,
+      35.07,
+      "Müze · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Abu Christo",
+      32.919309,
+      35.068713,
+      "Restoran · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Elbabur",
+      32.92799,
+      35.069202,
+      "Restoran · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Turkiz",
+      32.920741,
+      35.069395,
+      "Restoran · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "The Marina Restaurant",
+      32.919948,
+      35.069448,
+      "Restoran · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 40 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cofix",
+      32.927234,
+      35.072801,
+      "Kafe · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Café Café",
+      32.923199,
+      35.081985,
+      "Kafe · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "ROOTS",
+      32.923825,
+      35.070339,
+      "Kafe · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Akko port",
+      32.9194,
+      35.0697,
+      "Seyir noktası · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Akko Light",
+      32.919286,
+      35.06645,
+      "Deniz feneri · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "The Pisan Port",
+      32.91914,
+      35.06803,
+      "Seyir noktası · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Akko botanical garden",
+      32.94241,
+      35.08424,
+      "Bahçe · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "The Enchanted Garden",
+      32.923713,
+      35.070757,
+      "Bahçe · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Giborei Sinai Garden",
+      32.930777,
+      35.075698,
+      "Bahçe · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Suk al-Abjad",
+      32.9228,
+      35.0714,
+      "Pazar · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Azrieli Akko Mall",
+      32.923105,
+      35.081368,
+      "Alışveriş merkezi · Sütunlu Kervansaray ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Eilat",
+  "about": "Mercan resifleri ve çöl dağlarıyla Kızıldeniz’in kuzey ucundaki sahil kenti.",
+  "tour": [
+   "Eilat City Museum",
+   "Eilat Promenade"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eilat City Museum",
+      29.55173,
+      34.95302,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Underwater Observatory",
+      29.50401,
+      34.91921,
+      "Gezi noktası · Eilat City Museum ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Um Rush Rush",
+      29.549167,
+      34.953361,
+      "Gezi noktası · Eilat City Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "The MAX Entertainment Palace",
+      29.551815,
+      34.951853,
+      "Tiyatro · Eilat City Museum ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ginger Asian Kitchen and Bar",
+      29.55143,
+      34.95188,
+      "Restoran · Eilat City Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Pizza Kimat Hinam",
+      29.557131,
+      34.951214,
+      "Restoran · Eilat City Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Falafel 'Blue' Boutique",
+      29.558765,
+      34.951257,
+      "Restoran · Eilat City Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Falafel Avshi",
+      29.552838,
+      34.949031,
+      "Restoran · Eilat City Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ice Bar",
+      29.549548,
+      34.959671,
+      "Kafe · Eilat City Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Neemans",
+      29.555017,
+      34.95369,
+      "Fırın · Eilat City Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Aroma Espresso Bar",
+      29.548941,
+      34.962316,
+      "Kafe · Eilat City Museum ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eilat Promenade",
+      29.549751,
+      34.957681,
+      "Seyir noktası · Eilat City Museum ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Eilat Light",
+      29.500317,
+      34.915217,
+      "Deniz feneri · Eilat City Museum ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Red Sea View Lookout",
+      29.5411,
+      34.931615,
+      "Seyir noktası · Eilat City Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Eilat Coral Beach Nature Reserve",
+      29.508,
+      34.922,
+      "Park · Eilat City Museum ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Fredkin Garden",
+      29.557145,
+      34.948706,
+      "Park · Eilat City Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Ofira Park",
+      29.552175,
+      34.957488,
+      "Park · Eilat City Museum ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mall HaYam",
+      29.549806,
+      34.953889,
+      "Alışveriş merkezi · Eilat City Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Pninat Eilat center",
+      29.550673,
+      34.95553,
+      "Alışveriş merkezi · Eilat City Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Khan",
+      29.551853,
+      34.95833,
+      "Alışveriş merkezi · Eilat City Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nasıra",
+  "about": "Müjde Bazilikası ve eski çarşısıyla Celile bölgesinin merkezi.",
+  "tour": [
+   "El Mas-jad El Abiad",
+   "Mary’s Well"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "El Mas-jad El Abiad",
+      32.70348,
+      35.29757,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Basilica of the Annunciation",
+      32.70214,
+      35.29769,
+      "İbadethane · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Mary’s Well",
+      32.706711,
+      35.301561,
+      "Gezi noktası · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "St. Joseph’s Church",
+      32.70313,
+      35.29839,
+      "İbadethane · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Nazareth Village",
+      32.700197,
+      35.292,
+      "Gezi noktası · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Christ Church",
+      32.702361,
+      35.295972,
+      "İbadethane · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Qafzeh Cave",
+      32.688518,
+      35.317998,
+      "Tarihî kalıntılar · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Abu Ashraf (Diwan Al Saraya)",
+      32.704003,
+      35.298064,
+      "Restoran · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Dante",
+      32.704377,
+      35.299126,
+      "Restoran · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "BBB",
+      32.693751,
+      35.303637,
+      "Restoran · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tishreen",
+      32.70565,
+      35.300601,
+      "Restoran · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shefar'am Ice Cream",
+      32.705172,
+      35.304893,
+      "Şekerleme dükkânı · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Landwer",
+      32.693995,
+      35.30323,
+      "Kafe · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Kakao",
+      32.694478,
+      35.3036,
+      "Kafe · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Precipice",
+      32.683056,
+      35.301111,
+      "Tepe · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Nazareth Old City viewpoint",
+      32.706594,
+      35.294915,
+      "Seyir noktası · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Churchill Forest",
+      32.692871,
+      35.328421,
+      "Seyir noktası · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Municipal Forest Park",
+      32.705908,
+      35.318277,
+      "Park · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "David Garden",
+      32.707406,
+      35.321453,
+      "Park · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "HaZeitim Park",
+      32.696536,
+      35.30868,
+      "Park · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "One mall",
+      32.699182,
+      35.310842,
+      "Alışveriş merkezi · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "BIG FASHION Nazareth",
+      32.695968,
+      35.300934,
+      "Alışveriş merkezi · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Dodge Center mall",
+      32.692871,
+      35.305016,
+      "Alışveriş merkezi · El Mas-jad El Abiad ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Taberiye",
+  "about": "Celile Gölü kıyısında, sıcak su kaynaklarıyla bilinen kent.",
+  "tour": [
+   "St Peter's Church",
+   "Tomb of the Rambam"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St Peter's Church",
+      32.788226,
+      35.54253,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tomb of the Rambam",
+      32.79,
+      35.5372,
+      "Gezi noktası · St Peter's Church ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "The Scottish Compound",
+      32.788988,
+      35.541501,
+      "Gezi noktası · St Peter's Church ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Tiberya Camii",
+      32.787845,
+      35.541159,
+      "İbadethane · St Peter's Church ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Hamat Tiberias",
+      32.766667,
+      35.551111,
+      "Tarihî kalıntılar · St Peter's Church ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Tomb of Rachel",
+      32.780478,
+      35.541919,
+      "Gezi noktası · St Peter's Church ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Roma Tiyatrosu, Tiberias",
+      32.773611,
+      35.544167,
+      "Tiyatro · St Peter's Church ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Old Tveria restaurant",
+      32.787044,
+      35.542397,
+      "Restoran · St Peter's Church ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Avi's Restaurant",
+      32.78594,
+      35.540753,
+      "Restoran · St Peter's Church ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Shawarma & Falafel",
+      32.789031,
+      35.538998,
+      "Restoran · St Peter's Church ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "big ben",
+      32.787279,
+      35.541732,
+      "Restoran · St Peter's Church ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "mamamia",
+      32.787139,
+      35.541158,
+      "Kafe · St Peter's Church ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Taberiye Gölü",
+      32.818906,
+      35.590033,
+      "Seyir noktası · St Peter's Church ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Mount Berenice",
+      32.775556,
+      35.539444,
+      "Tepe · St Peter's Church ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Carl Lutz Overlook",
+      32.773722,
+      35.530338,
+      "Seyir noktası · St Peter's Church ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mount Arbel",
+      32.824,
+      35.507,
+      "Milli park · St Peter's Church ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Hamath Tiberias National Park",
+      32.765733,
+      35.551665,
+      "Park · St Peter's Church ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Naẖal Ẕalmon",
+      32.842778,
+      35.523056,
+      "Milli park · St Peter's Church ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fish market",
+      32.786906,
+      35.540774,
+      "Pazar · St Peter's Church ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Big Fashion Danilof Mall",
+      32.790473,
+      35.533622,
+      "Alışveriş merkezi · St Peter's Church ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Food market",
+      32.78571,
+      35.53935,
+      "Pazar · St Peter's Church ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,732 @@
+[
+ {
+  "city": "Melbourne",
+  "about": "Resimli ara sokakları, tramvayları ve kahve kültürüyle güneyin yaratıcı kenti.",
+  "tour": [
+   "Eureka Kulesi",
+   "St Paul's Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eureka Kulesi",
+      -37.821667,
+      144.964444,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Gallery",
+      -37.8225,
+      144.968889,
+      "Müze · Eureka Kulesi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Melbourne Müzesi",
+      -37.803337,
+      144.971445,
+      "Müze · Eureka Kulesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "St Patrick's Cathedral",
+      -37.8101,
+      144.976,
+      "İbadethane · Eureka Kulesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "St Paul's Cathedral",
+      -37.816874,
+      144.967652,
+      "İbadethane · Eureka Kulesi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Shot Tower Museum",
+      -37.810454,
+      144.963146,
+      "Müze · Eureka Kulesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Museo Italiano",
+      -37.798904,
+      144.968044,
+      "Müze · Eureka Kulesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "New Quay Buffet & Bar",
+      -37.814022,
+      144.94392,
+      "Restoran · Eureka Kulesi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Belle's Hot Chickeb",
+      -37.814738,
+      144.963103,
+      "Restoran · Eureka Kulesi ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Ca De Vin",
+      -37.813742,
+      144.963511,
+      "Restoran · Eureka Kulesi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "YX Hot Pot",
+      -37.81434,
+      144.962212,
+      "Restoran · Eureka Kulesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mr. Tod",
+      -37.811776,
+      144.97564,
+      "Kafe · Eureka Kulesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Little Black Cafe",
+      -37.824451,
+      144.970157,
+      "Kafe · Eureka Kulesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "The Chocolate Box",
+      -37.814268,
+      144.972571,
+      "Çikolata dükkânı · Eureka Kulesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Street Art",
+      -37.812153,
+      144.964476,
+      "Seyir noktası · Eureka Kulesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Batman's Hill",
+      -37.819387,
+      144.953914,
+      "Seyir noktası · Eureka Kulesi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Loading Dock 16",
+      -37.820544,
+      144.965914,
+      "Liman · Eureka Kulesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kraliyet Sergi Binası",
+      -37.804722,
+      144.971389,
+      "Park · Eureka Kulesi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Carlton Bahçeleri",
+      -37.8061,
+      144.97,
+      "Bahçe · Eureka Kulesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Ngarara Place",
+      -37.808161,
+      144.964889,
+      "Bahçe · Eureka Kulesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Myer",
+      -37.81345,
+      144.963843,
+      "Mağaza · Eureka Kulesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Kmart",
+      -37.812789,
+      144.966429,
+      "Mağaza · Eureka Kulesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Harvey Norman",
+      -37.811178,
+      144.965007,
+      "Mağaza · Eureka Kulesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Brisbane",
+  "about": "Nehir kıyısındaki South Bank ve sanat galerileriyle güneşli şehir.",
+  "tour": [
+   "Museum of Brisbane",
+   "Cathedral of St. Stephen"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museum of Brisbane",
+      -27.46769,
+      153.02512,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Brisbane City Hall and King George Square",
+      -27.46893,
+      153.02352,
+      "Gezi noktası · Museum of Brisbane ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Queensland Üniversitesi",
+      -27.495407,
+      153.011998,
+      "Gezi noktası · Museum of Brisbane ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Cathedral of St. Stephen",
+      -27.4686,
+      153.0289,
+      "İbadethane · Museum of Brisbane ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Queensland Art Gallery",
+      -27.47251,
+      153.01861,
+      "Sanat galerisi · Museum of Brisbane ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Gallery of Modern Art",
+      -27.4705,
+      153.01714,
+      "Sanat galerisi · Museum of Brisbane ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Wheel of Brisbane",
+      -27.4753,
+      153.021,
+      "Gezi noktası · Museum of Brisbane ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kadoya",
+      -27.472322,
+      153.027259,
+      "Restoran · Museum of Brisbane ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "John Mills Himself",
+      -27.471606,
+      153.0256,
+      "Restoran · Museum of Brisbane ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Pancake Manor",
+      -27.4721,
+      153.0253,
+      "Restoran · Museum of Brisbane ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Beach House",
+      -27.470398,
+      153.0256,
+      "Restoran · Museum of Brisbane ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Gunshop Cafe",
+      -27.47735,
+      153.0125,
+      "Kafe · Museum of Brisbane ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Continental Cafe",
+      -27.46481,
+      153.04222,
+      "Kafe · Museum of Brisbane ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "West End Coffee House",
+      -27.48071,
+      153.011742,
+      "Kafe · Museum of Brisbane ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Coot-tha",
+      -27.48512,
+      152.95917,
+      "Seyir noktası · Museum of Brisbane ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Story Bridge view",
+      -27.464485,
+      153.031847,
+      "Seyir noktası · Museum of Brisbane ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "The Lookout",
+      -27.462186,
+      153.017793,
+      "Seyir noktası · Museum of Brisbane ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "City Botanic Gardens",
+      -27.476,
+      153.03,
+      "Bahçe · Museum of Brisbane ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Brisbane Botanic Gardens Mt Coot-tha",
+      -27.478,
+      152.974,
+      "Bahçe · Museum of Brisbane ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Cathedral Square",
+      -27.463362,
+      153.029181,
+      "Park · Museum of Brisbane ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Wintergarden",
+      -27.46932,
+      153.0265,
+      "Alışveriş · Museum of Brisbane ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Brisbane Arcade",
+      -27.4689,
+      153.02533,
+      "Alışveriş · Museum of Brisbane ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "QueensPlaza",
+      -27.46803,
+      153.02648,
+      "Alışveriş merkezi · Museum of Brisbane ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Perth",
+  "about": "Kings Park’tan Swan Nehri’ne bakan batı kıyısı kenti.",
+  "tour": [
+   "Central Park",
+   "Art Gallery of Western Australia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Central Park",
+      -31.953667,
+      115.855611,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Perth Mint",
+      -31.957276,
+      115.869175,
+      "Gezi noktası · Central Park ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "St George's Cathedral, Perth",
+      -31.955703,
+      115.861199,
+      "İbadethane · Central Park ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Art Gallery of Western Australia",
+      -31.950588,
+      115.860943,
+      "Müze · Central Park ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Perth Dikdörtgen Stadyumu",
+      -31.945751,
+      115.869924,
+      "Tiyatro · Central Park ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "St Mary's Cathedral, Perth",
+      -31.955368,
+      115.866437,
+      "İbadethane · Central Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "WACA Ground",
+      -31.95985,
+      115.8795,
+      "Gezi noktası · Central Park ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Oyster Bar Elizabeth Quay",
+      -31.957255,
+      115.85628,
+      "Restoran · Central Park ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Reveley",
+      -31.958393,
+      115.857503,
+      "Restoran · Central Park ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Post",
+      -31.955703,
+      115.860432,
+      "Restoran · Central Park ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Hearth",
+      -31.958157,
+      115.857852,
+      "Restoran · Central Park ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gusto Gelato",
+      -31.957761,
+      115.857729,
+      "Dondurmacı · Central Park ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Pretzel",
+      -31.958621,
+      115.855513,
+      "Kafe · Central Park ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "London Cafe",
+      -31.95974,
+      115.85768,
+      "Kafe · Central Park ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Matilda Bay",
+      -31.979119,
+      115.827212,
+      "Seyir noktası · Central Park ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Galup",
+      -31.9294,
+      115.8265,
+      "Seyir noktası · Central Park ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Herdsman Lake",
+      -31.92,
+      115.806944,
+      "Seyir noktası · Central Park ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kings Park",
+      -31.962135,
+      115.831712,
+      "Bahçe · Central Park ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Urban Orchard",
+      -31.950273,
+      115.860068,
+      "Park · Central Park ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Bishops Gardens",
+      -31.954538,
+      115.851141,
+      "Park · Central Park ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "David Jones",
+      -31.95391,
+      115.859832,
+      "Mağaza · Central Park ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Gone bazzar",
+      -31.953277,
+      115.858861,
+      "Mağaza · Central Park ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Myer",
+      -31.95259,
+      115.859976,
+      "Mağaza · Central Park ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Adelaide",
+  "about": "Merkez Pazarı ve park halkasıyla şarap bölgesine açılan şehir.",
+  "tour": [
+   "Güney Avustralya Sanat Galerisi",
+   "Adelaide Botanic Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Güney Avustralya Sanat Galerisi",
+      -34.920643,
+      138.603942,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "South Australian Museum",
+      -34.92049,
+      138.60319,
+      "Müze · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Victoria Square",
+      -34.930556,
+      138.604167,
+      "Gezi noktası · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "St Francis Xavier's Cathedral",
+      -34.929,
+      138.6014,
+      "İbadethane · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Migration Museum",
+      -34.9198,
+      138.602,
+      "Müze · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Central Adelaide Mosque",
+      -34.934,
+      138.592,
+      "İbadethane · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "St Peter's Cathedral",
+      -34.91278,
+      138.598119,
+      "İbadethane · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pavillion on the Park",
+      -34.936722,
+      138.599406,
+      "Restoran · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Osteria Polpo",
+      -34.930526,
+      138.616605,
+      "Restoran · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Jolleys Boathouse",
+      -34.916666,
+      138.599487,
+      "Restoran · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Raj on Taj",
+      -34.942465,
+      138.60726,
+      "Restoran · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "How sweet it is",
+      -34.92867,
+      138.605838,
+      "Şekerleme dükkânı · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Haigh's Chocolate Factory",
+      -34.941348,
+      138.608451,
+      "Şekerleme dükkânı · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Koffee Ink",
+      -34.916785,
+      138.597014,
+      "Kafe · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Church Of St. Patrick",
+      -34.928872,
+      138.589547,
+      "Seyir noktası · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Torrens Lake",
+      -34.91616,
+      138.600281,
+      "Su kıyısı · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Adelaide Botanic Garden",
+      -34.9175,
+      138.6125,
+      "Bahçe · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Green Gate Community Garden",
+      -34.925507,
+      138.590528,
+      "Bahçe · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Gawler Place Courtyard",
+      -34.927847,
+      138.602008,
+      "Park · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Myer",
+      -34.922081,
+      138.600431,
+      "Mağaza · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Kmart",
+      -34.922939,
+      138.604116,
+      "Mağaza · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Target",
+      -34.922569,
+      138.605742,
+      "Mağaza · Güney Avustralya Sanat Galerisi ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

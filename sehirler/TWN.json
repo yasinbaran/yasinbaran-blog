@@ -1,0 +1,720 @@
+[
+ {
+  "city": "Tainan",
+  "about": "Tapınakları, Hollanda kaleleri ve sokak yemekleriyle adanın eski başkenti.",
+  "tour": [
+   "Chihkan Tower",
+   "National Museum of Taiwan Literature"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Chihkan Tower",
+      22.99757,
+      120.20254,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Museum of Taiwan Literature",
+      22.99179,
+      120.20437,
+      "Müze · Chihkan Tower ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Confucius Temple",
+      22.9903,
+      120.204,
+      "İbadethane · Chihkan Tower ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Great South Gate",
+      22.9869,
+      120.204,
+      "Gezi noktası · Chihkan Tower ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sacrificial Rites Martial Temple",
+      22.99655,
+      120.20217,
+      "İbadethane · Chihkan Tower ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Koxinga's Shrine",
+      22.9878,
+      120.2077,
+      "İbadethane · Chihkan Tower ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "National Museum of Modern Art Tainan",
+      22.990457,
+      120.201593,
+      "Müze · Chihkan Tower ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Du Hsiao Yueh",
+      22.99226,
+      120.20351,
+      "Restoran · Chihkan Tower ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Da Dong Night Market",
+      22.9825,
+      120.21894,
+      "Restoran · Chihkan Tower ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "SongChun",
+      22.998694,
+      120.204676,
+      "Restoran · Chihkan Tower ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "A Xia Restaurant",
+      22.994089,
+      120.20368,
+      "Restoran · Chihkan Tower ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pista Alcohol",
+      22.995494,
+      120.20391,
+      "Dondurmacı · Chihkan Tower ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "setto salone",
+      22.995479,
+      120.204313,
+      "Kafe · Chihkan Tower ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Wabi-ice",
+      22.995005,
+      120.203417,
+      "Dondurmacı · Chihkan Tower ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anping Port National Historical Scenic Area",
+      22.998773,
+      120.168468,
+      "Seyir noktası · Chihkan Tower ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Guizishan",
+      22.977834,
+      120.202773,
+      "Tepe · Chihkan Tower ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tainan Park",
+      23.0024,
+      120.2116,
+      "Park · Chihkan Tower ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Thng Tik-Tsiong Memorial Park",
+      22.992692,
+      120.204934,
+      "Park · Chihkan Tower ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Wu Garden",
+      22.9942,
+      120.206,
+      "Bahçe · Chihkan Tower ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tainan Flower Night Market",
+      23.0107,
+      120.2,
+      "Pazar · Chihkan Tower ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Hayashi Department Store",
+      22.99171,
+      120.2025,
+      "Alışveriş · Chihkan Tower ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Far-East Department Store",
+      22.99536,
+      120.20601,
+      "Alışveriş · Chihkan Tower ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kaohsiung",
+  "about": "Limandaki sanat depoları ve Lotus Gölü’yle güneyin büyük şehri.",
+  "tour": [
+   "Kaohsiung Museum of History",
+   "Holy Rosary Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kaohsiung Museum of History",
+      22.626688,
+      120.287697,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Kaohsiung Museum of Fine Arts",
+      22.6565,
+      120.2863,
+      "Müze · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "The Takao Railway Museum",
+      22.621717,
+      120.275564,
+      "Müze · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Kaohsiung Camii",
+      22.628006,
+      120.34191,
+      "İbadethane · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Holy Rosary Cathedral",
+      22.62022,
+      120.29165,
+      "İbadethane · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Cihou Fort",
+      22.613056,
+      120.264167,
+      "Tarihî yapı · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Kaohsiung Hakka Cultural Museum",
+      22.65032,
+      120.29579,
+      "Müze · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Smokey Joes",
+      22.622366,
+      120.285578,
+      "Restoran · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Sushi Express",
+      22.6342,
+      120.2859,
+      "Restoran · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Michino Diner",
+      22.62879,
+      120.304591,
+      "Restoran · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Liouhe Night Market",
+      22.631902,
+      120.299073,
+      "Restoran · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Louisa Coffee",
+      22.618676,
+      120.277779,
+      "Kafe · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Acc Café de Coeur真心豆行",
+      22.630658,
+      120.288636,
+      "Kafe · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Tomoedo",
+      22.625865,
+      120.28487,
+      "Fırın · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chihou Lighthouse",
+      22.6154,
+      120.265,
+      "Deniz feneri · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Pier 2 Art Center",
+      22.619898,
+      120.281532,
+      "Seyir noktası · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Fishermen's Wharf / Banana Pier",
+      22.617727,
+      120.281173,
+      "Seyir noktası · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central Park",
+      22.624669,
+      120.299415,
+      "Park · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Taroko Park",
+      22.5835,
+      120.329667,
+      "Park · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Fubei Park",
+      22.628747,
+      120.28531,
+      "Park · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Liuhe Night Market",
+      22.633,
+      120.302194,
+      "Pazar · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Yancheng Public Market",
+      22.626271,
+      120.281802,
+      "Pazar · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Ruifeng Night Market",
+      22.666,
+      120.3,
+      "Pazar · Kaohsiung Museum of History ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Taichung",
+  "about": "Gökkuşağı Köyü, gece pazarları ve tiyatro binasıyla bilinir.",
+  "tour": [
+   "National Taiwan Museum of Fine Arts",
+   "Shr-Hwa International Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Taiwan Museum of Fine Arts",
+      24.141389,
+      120.663611,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Museum of Natural Science",
+      24.1575,
+      120.666389,
+      "Müze · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Taichung Mosque",
+      24.136139,
+      120.6495,
+      "İbadethane · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Shr-Hwa International Tower",
+      24.149883,
+      120.664914,
+      "Gezi noktası · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Taichung Literature Museum",
+      24.139556,
+      120.672778,
+      "Müze · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Catholic Church Cathedral of Christ the Saviour",
+      24.142704,
+      120.68009,
+      "İbadethane · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Taichung Metropolitan Opera House",
+      24.1628,
+      120.641,
+      "Tiyatro · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "OKTW Cafe 咖啡館",
+      24.14948,
+      120.667284,
+      "Restoran · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Le Gourmet",
+      24.150263,
+      120.667477,
+      "Restoran · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "園Sono",
+      24.148824,
+      120.66797,
+      "Restoran · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Cha Cha Diner",
+      24.148814,
+      120.668319,
+      "Restoran · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sleepy Tofu",
+      24.14997,
+      120.66752,
+      "Kafe · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "I’m Talato",
+      24.14948,
+      120.66546,
+      "Dondurmacı · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Daming",
+      24.148951,
+      120.665486,
+      "Kafe · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Riyue Lake (Taichung Park)",
+      24.143772,
+      120.684063,
+      "Su kıyısı · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Taichung Park",
+      24.144722,
+      120.684444,
+      "Park · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Taichung Botanical Garden",
+      24.158083,
+      120.668167,
+      "Bahçe · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Wenshin Forest Park",
+      24.145,
+      120.645,
+      "Park · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Taichung City Second Market",
+      24.1423,
+      120.6787,
+      "Pazar · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Fengjia Night Market",
+      24.17729,
+      120.646593,
+      "Pazar · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Park Lane by Splendor",
+      24.155706,
+      120.663056,
+      "Mağaza · National Taiwan Museum of Fine Arts ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hualien",
+  "about": "Taroko Boğazı yönüne açılan doğu kıyısı kenti.",
+  "tour": [
+   "Hualien Martyrs' Shrine",
+   "Pine Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hualien Martyrs' Shrine",
+      23.985167,
+      121.611167,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hualien Al-Falah Mosque",
+      23.99525,
+      121.597111,
+      "İbadethane · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Shuguang Bridge",
+      23.97945,
+      121.618275,
+      "Gezi noktası · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "St. Luke's Church",
+      23.984705,
+      121.605799,
+      "İbadethane · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Hualien 228 Monument",
+      23.979722,
+      121.618889,
+      "Anıt · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Chihsing Tan Katsuo Museum",
+      24.026944,
+      121.629444,
+      "Müze · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "The Abode of Still Thoughts",
+      23.994,
+      121.591,
+      "Gezi noktası · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tosca Pasta",
+      23.9903,
+      121.6249,
+      "Restoran · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Rui Ying Chinese Omelet",
+      23.9897,
+      121.6028,
+      "Restoran · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Irrawaddy Myanmar Restaurant",
+      23.9822,
+      121.6208,
+      "Restoran · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Greenland",
+      23.983807,
+      121.602066,
+      "Restoran · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Jade",
+      23.9814,
+      121.6092,
+      "Kafe · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Bon Appétit Cafe & Dining",
+      23.9851,
+      121.6223,
+      "Kafe · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Morning Mountain",
+      23.977381,
+      121.595457,
+      "Kafe · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Qixingtan Beach",
+      24.028488,
+      121.631431,
+      "Plaj · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Chihsingtan Beach",
+      24.0329,
+      121.628,
+      "Plaj · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Meilun Shan",
+      23.992778,
+      121.614167,
+      "Tepe · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pine Garden",
+      23.982611,
+      121.615417,
+      "Bahçe · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Hualien Railway Culture Park",
+      23.974722,
+      121.610611,
+      "Park · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Hualien Cultural and Creative Industries Park",
+      23.976111,
+      121.604528,
+      "Park · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dongdamen Night Market",
+      23.973722,
+      121.611389,
+      "Pazar · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Dongdamen Tourist Night Market",
+      23.972543,
+      121.611308,
+      "Pazar · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Feedback house",
+      23.975205,
+      121.61163,
+      "Hediyelik eşya · Hualien Martyrs' Shrine ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

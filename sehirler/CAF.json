@@ -1,0 +1,288 @@
+[
+ {
+  "city": "Bambari",
+  "about": "Ouaka Nehri kıyısında, orta kesimdeki yerleşim.",
+  "tour": [
+   "Cathedral of St. Joseph",
+   "Cathédrale Saint Joseph"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of St. Joseph",
+      5.769,
+      20.671,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathédrale Saint Joseph",
+      5.754588,
+      20.678517,
+      "İbadethane · Cathedral of St. Joseph ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Chez Chantou",
+      5.761,
+      20.662,
+      "Restoran · Cathedral of St. Joseph ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Market",
+      5.769,
+      20.648,
+      "Pazar · Cathedral of St. Joseph ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Marché central",
+      5.761153,
+      20.666109,
+      "Pazar · Cathedral of St. Joseph ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Marché Boroum",
+      5.763053,
+      20.681827,
+      "Pazar · Cathedral of St. Joseph ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bangassou",
+  "about": "Mbomou Nehri’nin sınır çizdiği güneydoğu kasabası.",
+  "tour": [
+   "St. Peter Claver Cathedral, Bangassou",
+   "Eglise ANEB Tokoyo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Peter Claver Cathedral, Bangassou",
+      4.7464,
+      22.8097,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eglise Philadelphia",
+      4.745904,
+      22.83276,
+      "İbadethane · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Eglise ANEB Tokoyo",
+      4.74074,
+      22.826387,
+      "İbadethane · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mon Bebe",
+      4.742568,
+      22.830915,
+      "Restoran · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Cafe Depot",
+      4.739954,
+      22.812595,
+      "Restoran · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marche central",
+      4.740232,
+      22.813641,
+      "Pazar · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Marché de Bangui Ville",
+      4.754457,
+      22.817348,
+      "Pazar · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Marche Maliko",
+      4.736709,
+      22.80001,
+      "Pazar · St. Peter Claver Cathedral, Bangassou ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Berbérati",
+  "about": "Batıdaki orman kuşağında, ülkenin büyük kentlerinden.",
+  "tour": [
+   "Cathédrale",
+   "Musée Régional"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathédrale",
+      4.25519,
+      15.78856,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Musée Régional",
+      4.257506,
+      15.791527,
+      "Müze · Cathédrale ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Catedral",
+      4.247395,
+      15.762119,
+      "İbadethane · Cathédrale ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Eglise Christianisme Prophetic de Afrique",
+      4.265215,
+      15.791645,
+      "İbadethane · Cathédrale ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Mont Fleury",
+      4.252552,
+      15.780932,
+      "Restoran · Cathédrale ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Source KIZITO",
+      4.247417,
+      15.849604,
+      "Doğal güzellik · Cathédrale ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Berbérati",
+      4.262406,
+      15.791811,
+      "Pazar · Cathédrale ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bimbo",
+  "about": "Ubangi Nehri kıyısında, başkente komşu kent.",
+  "tour": [
+   "Church of Fatima, Bangui",
+   "Grand Séminaire Saint Marc de Bimbo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Church of Fatima, Bangui",
+      4.365237,
+      18.535392,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre Dame D'Afrique",
+      4.39786,
+      18.55727,
+      "İbadethane · Church of Fatima, Bangui ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Grand Séminaire Saint Marc de Bimbo",
+      4.349177,
+      18.520492,
+      "İbadethane · Church of Fatima, Bangui ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Place des Nations Unies",
+      4.365699,
+      18.561557,
+      "Anıt · Church of Fatima, Bangui ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Maison GOSNET",
+      4.369898,
+      18.570467,
+      "Sanat eseri · Church of Fatima, Bangui ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Teranga",
+      4.370011,
+      18.571417,
+      "Restoran · Church of Fatima, Bangui ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sino Afrique",
+      4.372829,
+      18.564996,
+      "Mağaza · Church of Fatima, Bangui ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

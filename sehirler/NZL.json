@@ -1,0 +1,732 @@
+[
+ {
+  "city": "Auckland",
+  "about": "Sky Tower, volkan tepeleri ve iki limanıyla en büyük şehir.",
+  "tour": [
+   "Auckland Art Gallery",
+   "St Patrick's Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Auckland Art Gallery",
+      -36.851354,
+      174.766237,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Auckland War Memorial Museum Tāmaki Paenga Hira",
+      -36.8606,
+      174.7778,
+      "Müze · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Rainbow Warrior'ın batırılması",
+      -36.842222,
+      174.771667,
+      "Tiyatro · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Aotea Square",
+      -36.852222,
+      174.763056,
+      "Gezi noktası · Auckland Art Gallery ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Metropolis",
+      -36.8482,
+      174.767,
+      "Gezi noktası · Auckland Art Gallery ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "St Patrick's Cathedral",
+      -36.8465,
+      174.7635,
+      "İbadethane · Auckland Art Gallery ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "New Zealand Maritime Museum Hui Te Ananui a Tangaroa",
+      -36.84217,
+      174.76374,
+      "Müze · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fish",
+      -36.839897,
+      174.765905,
+      "Restoran · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Wintergarden Pavillion",
+      -36.859618,
+      174.773914,
+      "Restoran · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Jack's Fried Chicken",
+      -36.851801,
+      174.763443,
+      "Restoran · Auckland Art Gallery ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Sushi Tomi",
+      -36.85342,
+      174.774987,
+      "Restoran · Auckland Art Gallery ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bee Kitchen",
+      -36.85809,
+      174.768679,
+      "Kafe · Auckland Art Gallery ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "The Terrace Café",
+      -36.852089,
+      174.762638,
+      "Kafe · Auckland Art Gallery ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "COFE+ Robot Cafe",
+      -36.852759,
+      174.763888,
+      "Kafe · Auckland Art Gallery ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Takarunga / Mount Victoria",
+      -36.8266,
+      174.799,
+      "Yanardağ · Auckland Art Gallery ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Karanga Plaza Tidal Steps",
+      -36.841314,
+      174.759243,
+      "Seyir noktası · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Wynyard Quarter Metal Structure Viewpoint",
+      -36.840065,
+      174.755664,
+      "Seyir noktası · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Auckland Domain",
+      -36.859158,
+      174.775808,
+      "Park · Auckland Art Gallery ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Maungawhau / Mount Eden",
+      -36.878167,
+      174.764528,
+      "Park · Auckland Art Gallery ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Cornwall Park",
+      -36.900833,
+      174.7875,
+      "Park · Auckland Art Gallery ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Faradays",
+      -36.846796,
+      174.765594,
+      "Mağaza · Auckland Art Gallery ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "The Warehouse",
+      -36.849827,
+      174.763775,
+      "Mağaza · Auckland Art Gallery ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "T Galleria by DFS",
+      -36.844542,
+      174.765701,
+      "Mağaza · Auckland Art Gallery ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Queenstown",
+  "about": "Wakatipu Gölü kıyısında, macera sporlarının başkenti.",
+  "tour": [
+   "Queenstown Gardens",
+   "St Peter's Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Queenstown Arts Centre",
+      -45.03079,
+      168.66272,
+      "Gezi noktası · Queenstown Gardens ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Williams Cottage",
+      -45.033436,
+      168.661838,
+      "Tarihî yapı · Queenstown Gardens ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Coronation Bath House",
+      -45.034373,
+      168.662206,
+      "Tarihî yapı · Queenstown Gardens ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Hulbert House",
+      -45.029783,
+      168.664164,
+      "Tarihî yapı · Queenstown Gardens ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "St Peter's Church",
+      -45.032581,
+      168.662389,
+      "İbadethane · Queenstown Gardens ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "St Joseph's Church",
+      -45.031347,
+      168.665251,
+      "İbadethane · Queenstown Gardens ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Ivan Clarke Gallery",
+      -45.031151,
+      168.661074,
+      "Sanat galerisi · Queenstown Gardens ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Cow Restaurant",
+      -45.03208,
+      168.66027,
+      "Restoran · Queenstown Gardens ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Fergburger",
+      -45.0317,
+      168.66,
+      "Restoran · Queenstown Gardens ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "At Thai",
+      -45.03289,
+      168.66181,
+      "Restoran · Queenstown Gardens ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Hell Pizza",
+      -45.032516,
+      168.659272,
+      "Restoran · Queenstown Gardens ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Remarkable Sweet shop",
+      -45.031978,
+      168.659604,
+      "Şekerleme dükkânı · Queenstown Gardens ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Queenstown Cafe",
+      -45.022503,
+      168.662581,
+      "Kafe · Queenstown Gardens ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Gypsy Oven",
+      -45.030537,
+      168.660602,
+      "Kafe · Queenstown Gardens ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Queenstown Bay",
+      -45.036,
+      168.658,
+      "Seyir noktası · Queenstown Gardens ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "One Mile Creek Waterfall",
+      -45.03455,
+      168.640767,
+      "Seyir noktası · Queenstown Gardens ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Two Mile Creek Falls",
+      -45.041517,
+      168.637833,
+      "Seyir noktası · Queenstown Gardens ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Queenstown Gardens",
+      -45.0377,
+      168.66,
+      "Bahçe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kiwi Park Queenstown",
+      -45.0282,
+      168.6569,
+      "Park · Queenstown Gardens ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Brian Smith Park",
+      -45.031784,
+      168.658773,
+      "Park · Queenstown Gardens ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Four Square Queenstown",
+      -45.0304,
+      168.66137,
+      "Alışveriş · Queenstown Gardens ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Fresh Choice",
+      -45.02472,
+      168.66157,
+      "Alışveriş · Queenstown Gardens ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Queenstown Market",
+      -45.032975,
+      168.658306,
+      "Pazar · Queenstown Gardens ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Christchurch",
+  "about": "Botanik bahçesi ve deprem sonrası yenilenen merkeziyle bilinir.",
+  "tour": [
+   "Canterbury Museum",
+   "Christchurch Botanic Gardens"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Canterbury Museum",
+      -43.5309,
+      172.6271,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Christchurch Katedrali",
+      -43.531,
+      172.637,
+      "İbadethane · Canterbury Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Christchurch Art Gallery",
+      -43.5306,
+      172.631,
+      "Sanat galerisi · Canterbury Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Arts Centre",
+      -43.5315,
+      172.628,
+      "Gezi noktası · Canterbury Museum ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "El Nur Camii",
+      -43.532889,
+      172.611806,
+      "İbadethane · Canterbury Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Statue of James Cook",
+      -43.528028,
+      172.635583,
+      "Anıt · Canterbury Museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "St Michael and All Angels Church",
+      -43.5345,
+      172.633,
+      "İbadethane · Canterbury Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "King of Snake",
+      -43.52289,
+      172.62916,
+      "Restoran · Canterbury Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Dux Dine",
+      -43.52867,
+      172.6083,
+      "Restoran · Canterbury Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Strawberry Fare",
+      -43.5205,
+      172.6262,
+      "Restoran · Canterbury Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "New World",
+      -43.53883,
+      172.63297,
+      "Restoran · Canterbury Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Addington Coffee Co-Op",
+      -43.54354,
+      172.61136,
+      "Kafe · Canterbury Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Lucky Duck",
+      -43.528867,
+      172.62017,
+      "Kafe · Canterbury Museum ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Ilex Café",
+      -43.529801,
+      172.62238,
+      "Kafe · Canterbury Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cracroft Caverns",
+      -43.574444,
+      172.623056,
+      "Seyir noktası · Canterbury Museum ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Kiosk Lake",
+      -43.529194,
+      172.620969,
+      "Su kıyısı · Canterbury Museum ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Christchurch Botanic Gardens",
+      -43.530417,
+      172.621153,
+      "Bahçe · Canterbury Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Hagley Park",
+      -43.53,
+      172.62,
+      "Park · Canterbury Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "High Street Triangles",
+      -43.535168,
+      172.640743,
+      "Bahçe · Canterbury Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ballantynes",
+      -43.5337,
+      172.6363,
+      "Alışveriş · Canterbury Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Westfield Riccarton",
+      -43.5309,
+      172.598,
+      "Alışveriş · Canterbury Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Christchurch Farmers' Market",
+      -43.5267,
+      172.5993,
+      "Pazar · Canterbury Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rotorua",
+  "about": "Gayzerleri, çamur havuzları ve Māori kültürüyle tanınır.",
+  "tour": [
+   "Rotorua Museum",
+   "Jean Batten Memorial"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rotorua Museum",
+      -38.1356,
+      176.259,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Whakarewarewa Thermal Village",
+      -38.16124,
+      176.25659,
+      "Gezi noktası · Rotorua Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Te Ahi Tupua",
+      -38.165,
+      176.2466,
+      "Anıt · Rotorua Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Jean Batten Memorial",
+      -38.135624,
+      176.253563,
+      "Anıt · Rotorua Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Te Puia",
+      -38.1636,
+      176.25051,
+      "Gezi noktası · Rotorua Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Kusabs House",
+      -38.16088,
+      176.25413,
+      "Tarihî yapı · Rotorua Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Te Runanga Tea House",
+      -38.13546,
+      176.256065,
+      "Tarihî yapı · Rotorua Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rotorua Commercial Travellers Restaurant",
+      -38.164154,
+      176.239902,
+      "Restoran · Rotorua Museum ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Pinoy Tres Cuisine",
+      -38.159127,
+      176.256731,
+      "Restoran · Rotorua Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Trail Kitchen",
+      -38.175115,
+      176.251876,
+      "Restoran · Rotorua Museum ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Canton Restaurant & Takeaways",
+      -38.144902,
+      176.236882,
+      "Restoran · Rotorua Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wheelhouse Coffee",
+      -38.165588,
+      176.247514,
+      "Kafe · Rotorua Museum ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Eastwood",
+      -38.161151,
+      176.265448,
+      "Kafe · Rotorua Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Pantry d'Or Bakery",
+      -38.153339,
+      176.246828,
+      "Fırın · Rotorua Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Te Kiri",
+      -38.163531,
+      176.256041,
+      "Seyir noktası · Rotorua Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Lake Rotokanapanapa",
+      -38.164926,
+      176.257364,
+      "Seyir noktası · Rotorua Museum ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Lake Rotoatamaheke",
+      -38.162833,
+      176.258641,
+      "Seyir noktası · Rotorua Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kuirau Park Thermal Pools",
+      -38.1348,
+      176.2461,
+      "Park · Rotorua Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Centennial Park",
+      -38.16733,
+      176.23868,
+      "Park · Rotorua Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Whakarewarewa Conservation Park",
+      -38.186,
+      176.324,
+      "Park · Rotorua Museum ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "New CaMart",
+      -38.138721,
+      176.250288,
+      "Pazar · Rotorua Museum ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Bok Shop",
+      -38.137569,
+      176.253555,
+      "Pazar · Rotorua Museum ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Super Save Rotorua",
+      -38.136717,
+      176.249853,
+      "Pazar · Rotorua Museum ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

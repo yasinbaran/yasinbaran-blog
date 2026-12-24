@@ -1,0 +1,778 @@
+[
+ {
+  "city": "Copán",
+  "about": "Hiyeroglifli merdiveniyle ünlü Maya kentinin kasabası.",
+  "tour": [
+   "Sculpture Museum",
+   "Museo Digital de Copán"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sculpture Museum",
+      14.838,
+      -89.147,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hieroglyphic Stairway",
+      14.8225,
+      -89.145,
+      "Anıt · Sculpture Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Museo Digital de Copán",
+      14.839177,
+      -89.15541,
+      "Müze · Sculpture Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Sepulturas",
+      14.843,
+      -89.135,
+      "Gezi noktası · Sculpture Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Museo de Arqueología",
+      14.838544,
+      -89.155828,
+      "Müze · Sculpture Museum ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Jaguar Stairway",
+      14.837491,
+      -89.141205,
+      "Tarihî kalıntılar · Sculpture Museum ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Temple 14",
+      14.83674,
+      -89.141806,
+      "Tarihî kalıntılar · Sculpture Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Casa de Todo Restaurant",
+      14.837742,
+      -89.15571,
+      "Restoran · Sculpture Museum ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Llama del Bosque",
+      14.838173,
+      -89.157118,
+      "Restoran · Sculpture Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Carnitas Nia Lola",
+      14.837066,
+      -89.155453,
+      "Restoran · Sculpture Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Twisted",
+      14.839156,
+      -89.155099,
+      "Restoran · Sculpture Museum ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe San Rafael",
+      14.837,
+      -89.155,
+      "Kafe · Sculpture Museum ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "The Tea & Chocolate Place",
+      14.842306,
+      -89.160416,
+      "Kafe · Sculpture Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Las Ruinas",
+      14.839338,
+      -89.147229,
+      "Kafe · Sculpture Museum ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro de Gila",
+      14.85,
+      -89.116667,
+      "Tepe · Sculpture Museum ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Condado de San Pedro",
+      14.852949,
+      -89.15747,
+      "Park · Sculpture Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado central",
+      14.838508,
+      -89.156402,
+      "Pazar · Sculpture Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Pedro Sula",
+  "about": "Doğa tarihi ve arkeoloji müzesiyle kuzeyin sanayi kenti.",
+  "tour": [
+   "St. Peter Apostle Metropolitan Cathedral",
+   "Museum of Anthropology & History"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Peter Apostle Metropolitan Cathedral",
+      15.505344,
+      -88.023983,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Anthropology & History",
+      15.50823,
+      -88.02391,
+      "Müze · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Maguen David Synagogue",
+      15.505831,
+      -88.035822,
+      "İbadethane · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Museo de la Infancia El Pequeño Sula",
+      15.479331,
+      -88.034625,
+      "Müze · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "San Pedro Sula Honduras Temple",
+      15.5228,
+      -88.0369,
+      "İbadethane · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Centro Cultural Infantil",
+      15.495541,
+      -88.025079,
+      "Tiyatro · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Pinturas Americanas",
+      15.503192,
+      -88.012322,
+      "Sanat galerisi · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Urbano's",
+      15.50253,
+      -88.040013,
+      "Restoran · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Mongolian Wok",
+      15.501651,
+      -88.040153,
+      "Restoran · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Uno Chicago Grill",
+      15.507544,
+      -88.039037,
+      "Restoran · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Tacontento",
+      15.506934,
+      -88.040249,
+      "Restoran · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Los Andes",
+      15.498643,
+      -88.039498,
+      "Fırın · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Extra",
+      15.498229,
+      -88.046172,
+      "Fırın · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "L'art du Pain",
+      15.504619,
+      -88.039767,
+      "Fırın · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Central",
+      15.50543,
+      -88.02516,
+      "Park · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Altia Business Park",
+      15.561667,
+      -88.021389,
+      "Park · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "plaza civica",
+      15.506743,
+      -88.03231,
+      "Park · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Supermercado Comisariato Los Andes",
+      15.511049,
+      -88.035228,
+      "Pazar · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mercado Guamilito",
+      15.510878,
+      -88.028249,
+      "Pazar · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Intexsy",
+      15.500897,
+      -88.028367,
+      "Mağaza · St. Peter Apostle Metropolitan Cathedral ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "La Ceiba",
+  "about": "Karnavalı ve Bay Adaları feribotuyla Karayip kenti.",
+  "tour": [
+   "Cathedral of St. Isidore the Worker",
+   "Parque Floral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of St. Isidore the Worker",
+      15.78331,
+      -86.79094,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Madre",
+      15.783747,
+      -86.791869,
+      "Sanat eseri · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Casa de la Cultura Ceibeña",
+      15.788785,
+      -86.79388,
+      "Sanat galerisi · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Las letras de La Ceiba",
+      15.782373,
+      -86.802485,
+      "Gezi noktası · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Muelle Turístico Reinaldo Canales",
+      15.789265,
+      -86.795388,
+      "Gezi noktası · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Iglesia Nuestra Señora de Guadalupe",
+      15.777562,
+      -86.79402,
+      "İbadethane · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Iglesia La Medalla Milagrosa",
+      15.789125,
+      -86.792051,
+      "İbadethane · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Comedor El Toquecito",
+      15.778233,
+      -86.785989,
+      "Restoran · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Grill",
+      15.779369,
+      -86.801021,
+      "Restoran · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "La Sabrosa",
+      15.775631,
+      -86.800822,
+      "Restoran · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Asadería Nani",
+      15.780128,
+      -86.80175,
+      "Restoran · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La confitería",
+      15.78735,
+      -86.790496,
+      "Şekerleme dükkânı · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "TRÍO Café",
+      15.773035,
+      -86.792979,
+      "Kafe · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Bay Cafe",
+      15.781584,
+      -86.80278,
+      "Kafe · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Floral",
+      15.774893,
+      -86.789691,
+      "Bahçe · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "parque calle 8",
+      15.782977,
+      -86.793891,
+      "Park · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Parque Swinford",
+      15.78403,
+      -86.793371,
+      "Park · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal de La Ceiba",
+      15.786333,
+      -86.792126,
+      "Pazar · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Comercial Kafie",
+      15.78578,
+      -86.792437,
+      "Mağaza · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Curacao",
+      15.785311,
+      -86.791692,
+      "Mağaza · Cathedral of St. Isidore the Worker ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Roatán",
+  "about": "Mercan duvarı ve West Bay kumsalıyla dalış adası.",
+  "tour": [
+   "Bahía Flores",
+   "Roatán lighthouse"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Coxen Cafe",
+      16.283012,
+      -86.596427,
+      "Müze · Bahía Flores ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Beach Club San Simon",
+      16.275675,
+      -86.599125,
+      "Restoran · Bahía Flores ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "The Thirsty Turtle Beach Bar & Grill",
+      16.274619,
+      -86.599358,
+      "Restoran · Bahía Flores ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Rendezvous Sushi Grill",
+      16.273537,
+      -86.597298,
+      "Restoran · Bahía Flores ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "La Palapa Beach Bar and Grill",
+      16.272965,
+      -86.600085,
+      "Restoran · Bahía Flores ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tiki Cup",
+      16.302918,
+      -86.593927,
+      "Kafe · Bahía Flores ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "The Roatan Chocolate Factory",
+      16.302259,
+      -86.593782,
+      "Kafe · Bahía Flores ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Clevel",
+      16.301419,
+      -86.593766,
+      "Kafe · Bahía Flores ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bahía Flores",
+      16.266667,
+      -86.6,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roatán lighthouse",
+      16.267222,
+      -86.601667,
+      "Deniz feneri · Bahía Flores ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Isla de Roatán Lighthouse",
+      16.3,
+      -86.583333,
+      "Deniz feneri · Bahía Flores ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Nacional Marino Islas de la Bahía",
+      16.287048,
+      -86.598847,
+      "Milli park · Bahía Flores ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "So Tropic",
+      16.2744,
+      -86.597,
+      "Alışveriş · Bahía Flores ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Woody's Grocery Store",
+      16.307231,
+      -86.592539,
+      "Alışveriş · Bahía Flores ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Roatan Rum Factory",
+      16.288279,
+      -86.589475,
+      "Hediyelik eşya · Bahía Flores ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Comayagua",
+  "about": "Eski saatli katedrali ve Kutsal Hafta halılarıyla sömürge kenti.",
+  "tour": [
+   "Cathedral of the Immaculate Conception",
+   "Iglesia de la Caridad"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of the Immaculate Conception",
+      14.46021,
+      -87.64075,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Iglesia de la Caridad",
+      14.46333,
+      -87.64379,
+      "İbadethane · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Iglesia de San Francisco",
+      14.46197,
+      -87.64078,
+      "İbadethane · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Museo Casa José Santos Guardiola",
+      14.460456,
+      -87.639553,
+      "Müze · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Archeological Museum",
+      14.4616,
+      -87.64143,
+      "Müze · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Caxa Real",
+      14.46095,
+      -87.64029,
+      "Gezi noktası · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Cabanas House and Historical Museum",
+      14.45937,
+      -87.6401,
+      "Müze · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mang Ying",
+      14.464036,
+      -87.645552,
+      "Restoran · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Bella Vista",
+      14.459059,
+      -87.660583,
+      "Restoran · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Viva la Frida",
+      14.447512,
+      -87.632323,
+      "Restoran · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Popeyes",
+      14.451662,
+      -87.645745,
+      "Restoran · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Repostería Ana",
+      14.462347,
+      -87.645605,
+      "Fırın · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Galería Café",
+      14.453683,
+      -87.643647,
+      "Kafe · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Super Baleadas",
+      14.459693,
+      -87.644709,
+      "Kafe · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Monte del Nance",
+      14.416667,
+      -87.616667,
+      "Tepe · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Villamar Park",
+      14.41954,
+      -87.6159,
+      "Park · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Plaza Juventud",
+      14.4588,
+      -87.63912,
+      "Park · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Plaza Central León Alvarado",
+      14.460181,
+      -87.641518,
+      "Park · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado San Antonio",
+      14.457839,
+      -87.641362,
+      "Pazar · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Comercial Garcia Urbina",
+      14.455963,
+      -87.642923,
+      "Mağaza · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Mercado San Francisco",
+      14.454041,
+      -87.639919,
+      "Pazar · Cathedral of the Immaculate Conception ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

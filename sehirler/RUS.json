@@ -1,0 +1,684 @@
+[
+ {
+  "city": "Sankt Petersburg",
+  "about": "Hermitage, kanallar ve yazın beyaz geceleriyle Neva kıyısındaki imparatorluk başkenti.",
+  "tour": [
+   "Ermitaj Müzesi",
+   "Saint Isaac Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ermitaj Müzesi",
+      59.940556,
+      30.313611,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kışlık Saray",
+      59.939832,
+      30.31456,
+      "Tarihî yapı · Ermitaj Müzesi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Saint Isaac Katedrali",
+      59.934047,
+      30.30595,
+      "Müze · Ermitaj Müzesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Rus Devlet Müzesi",
+      59.938681,
+      30.332386,
+      "Müze · Ermitaj Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Petro ve Pavel Kalesi",
+      59.95,
+      30.316667,
+      "Müze · Ermitaj Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Sankt-Peterburg Tarihî Merkezi ve Bağlantılı Anıtlar",
+      59.938889,
+      30.315556,
+      "Anıt · Ermitaj Müzesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Avrora",
+      59.95566,
+      30.33746,
+      "Müze · Ermitaj Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Yesenin",
+      59.936156,
+      30.310893,
+      "Restoran · Ermitaj Müzesi ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Carre",
+      59.942701,
+      30.328134,
+      "Restoran · Ermitaj Müzesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Janno",
+      59.940987,
+      30.32057,
+      "Restoran · Ermitaj Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Yat",
+      59.940675,
+      30.320098,
+      "Restoran · Ermitaj Müzesi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "River Bar",
+      59.936677,
+      30.300266,
+      "Kafe · Ermitaj Müzesi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "La Brioche",
+      59.932522,
+      30.315769,
+      "Şekerleme dükkânı · Ermitaj Müzesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "The Grand café Neva",
+      59.941097,
+      30.303565,
+      "Kafe · Ermitaj Müzesi ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Palace Bridge",
+      59.940845,
+      30.308238,
+      "Seyir noktası · Ermitaj Müzesi ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Spit of the Vasilievsky Island",
+      59.944287,
+      30.307256,
+      "Seyir noktası · Ermitaj Müzesi ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Troitskaia Square",
+      59.952751,
+      30.325785,
+      "Park · Ermitaj Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Novo-Manezhnaya square",
+      59.935916,
+      30.340623,
+      "Park · Ermitaj Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Viktor Tsoi Garden",
+      59.952346,
+      30.300341,
+      "Park · Ermitaj Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Great Gostiny Dvor",
+      59.933078,
+      30.332125,
+      "Mağaza · Ermitaj Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "DLT",
+      59.938023,
+      30.322158,
+      "Mağaza · Ermitaj Müzesi ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Bambolo",
+      59.936166,
+      30.32858,
+      "Mağaza · Ermitaj Müzesi ile kuş uçuşu yaklaşık 970 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kazan",
+  "about": "Kul Şerif Camii’yle katedralin aynı kremlinde durduğu Tataristan başkenti.",
+  "tour": [
+   "Kul Şerif Camii",
+   "Süyümbike Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kul Şerif Camii",
+      55.798094,
+      49.105175,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Süyümbike Kulesi",
+      55.800525,
+      49.105194,
+      "Gezi noktası · Kul Şerif Camii ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Annunciation Cathedral",
+      55.799792,
+      49.105803,
+      "İbadethane · Kul Şerif Camii ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Galiesgar Kamal Tatar Akademik Tiyatrosu",
+      55.782778,
+      49.116958,
+      "Tiyatro · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Kazan Kremlini",
+      55.797442,
+      49.10724,
+      "Gezi noktası · Kul Şerif Camii ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Kazan City Astronomical Observatory",
+      55.790917,
+      49.119111,
+      "Gezi noktası · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "\"Hazine\" National Gallery of Art",
+      55.7986,
+      49.106,
+      "Sanat galerisi · Kul Şerif Camii ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dom Chaya",
+      55.78953,
+      49.11672,
+      "Restoran · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Rubai",
+      55.78843,
+      49.12257,
+      "Restoran · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Malabar",
+      55.79947,
+      49.12824,
+      "Restoran · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "A'Rome",
+      55.79005,
+      49.11371,
+      "Restoran · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Skuratov, coffee roasters",
+      55.78674,
+      49.12091,
+      "Kafe · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Cups to go",
+      55.802556,
+      49.111365,
+      "Kafe · Kul Şerif Camii ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Le Petit Français",
+      55.803988,
+      49.117491,
+      "Kafe · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Victory Park",
+      55.830008,
+      49.107528,
+      "Park · Kul Şerif Camii ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Lobachevsky Garden Square",
+      55.792093,
+      49.120431,
+      "Park · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Kirov garden",
+      55.785653,
+      49.112862,
+      "Park · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gift bazaar",
+      55.786697,
+      49.124197,
+      "Hediyelik eşya · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "\"Prism\" Shopping center",
+      55.789327,
+      49.123752,
+      "Alışveriş merkezi · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Coliseum",
+      55.792654,
+      49.124202,
+      "Alışveriş merkezi · Kul Şerif Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Veliky Novgorod",
+  "about": "Volhov kıyısında, eski kremlini ve freskli küçük kiliseleriyle bilinen kent.",
+  "tour": [
+   "St. Sophia Cathedral",
+   "St. Nicholas Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Sophia Cathedral",
+      58.522222,
+      31.276667,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Novgorod Detinetleri",
+      58.520972,
+      31.275556,
+      "Gezi noktası · St. Sophia Cathedral ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "St. Nicholas Cathedral",
+      58.517778,
+      31.285278,
+      "İbadethane · St. Sophia Cathedral ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Church of Andrew Stratilat",
+      58.519444,
+      31.275833,
+      "İbadethane · St. Sophia Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Novgorod Drama Theater",
+      58.529794,
+      31.281879,
+      "Tiyatro · St. Sophia Cathedral ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Kokui Tower",
+      58.519722,
+      31.272778,
+      "Gezi noktası · St. Sophia Cathedral ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Dvortsovaya Tower of Veliky Novgorod Detinets",
+      58.518611,
+      31.275833,
+      "Gezi noktası · St. Sophia Cathedral ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fregat Flagman",
+      58.520257,
+      31.282637,
+      "Restoran · St. Sophia Cathedral ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "\"The central cooking\", dining room",
+      58.523257,
+      31.287853,
+      "Restoran · St. Sophia Cathedral ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Mbur",
+      58.528699,
+      31.266301,
+      "Restoran · St. Sophia Cathedral ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Hurma",
+      58.530825,
+      31.280887,
+      "Restoran · St. Sophia Cathedral ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gioia",
+      58.529271,
+      31.279857,
+      "Kafe · St. Sophia Cathedral ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Brand ice",
+      58.524761,
+      31.272079,
+      "Dondurmacı · St. Sophia Cathedral ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "My cake",
+      58.5251,
+      31.274021,
+      "Kafe · St. Sophia Cathedral ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sight at Yaroslav's courtyard and Volkhov river",
+      58.520652,
+      31.278457,
+      "Seyir noktası · St. Sophia Cathedral ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kremliovskiy Park",
+      58.522222,
+      31.2725,
+      "Park · St. Sophia Cathedral ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Hystorical Centre of Veliky Novgorod",
+      58.52114,
+      31.279557,
+      "Doğa alanı · St. Sophia Cathedral ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Zagorodsky End",
+      58.522056,
+      31.266795,
+      "Doğa alanı · St. Sophia Cathedral ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Paraskeva Church at the Marketplace",
+      58.518333,
+      31.285556,
+      "Pazar · St. Sophia Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Church of St. George at the Marketplace",
+      58.519406,
+      31.286583,
+      "Pazar · St. Sophia Cathedral ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Soçi",
+  "about": "Karadeniz kıyısında, sahil yolundan Kafkas Dağları’na çıkılan tatil kenti.",
+  "tour": [
+   "Sochi History Museum",
+   "Park Riviera"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sochi History Museum",
+      43.590253,
+      39.723242,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sochi Art Museum",
+      43.576389,
+      39.728611,
+      "Müze · Sochi History Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Saint Michael's Cathedral, Sochi",
+      43.579514,
+      39.722267,
+      "İbadethane · Sochi History Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Zavokzalny War Memorial",
+      43.587697,
+      39.715075,
+      "Anıt · Sochi History Museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Pushkin's Library, Sochi",
+      43.575576,
+      39.725202,
+      "Gezi noktası · Sochi History Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Winter Theatre",
+      43.572222,
+      39.730556,
+      "Tiyatro · Sochi History Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Nikolai Ostrovsky house-museum",
+      43.577222,
+      39.733333,
+      "Müze · Sochi History Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Prichal",
+      43.579097,
+      39.717561,
+      "Restoran · Sochi History Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "4STARS",
+      43.5907,
+      39.727201,
+      "Restoran · Sochi History Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Promenad",
+      43.58594,
+      39.719213,
+      "Restoran · Sochi History Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Umi Kitchen",
+      43.586631,
+      39.722582,
+      "Restoran · Sochi History Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Oasis street food",
+      43.580861,
+      39.711097,
+      "Kafe · Sochi History Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Soyka",
+      43.578704,
+      39.719471,
+      "Kafe · Sochi History Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Locals Coffee",
+      43.597421,
+      39.715319,
+      "Kafe · Sochi History Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sochinskiy lighthouse",
+      43.5791,
+      39.72085,
+      "Deniz feneri · Sochi History Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bytkha",
+      43.5611,
+      39.7795,
+      "Tepe · Sochi History Museum ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Riviera Park",
+      43.583333,
+      39.716667,
+      "Park · Sochi History Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Frunze Park",
+      43.568629,
+      39.733608,
+      "Park · Sochi History Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Park Riviera",
+      43.591639,
+      39.715161,
+      "Park · Sochi History Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Market",
+      43.594596,
+      39.724073,
+      "Pazar · Sochi History Museum ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "MoreMall",
+      43.60586,
+      39.73224,
+      "Alışveriş merkezi · Sochi History Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "MiraBase",
+      43.586869,
+      39.721724,
+      "Alışveriş merkezi · Sochi History Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

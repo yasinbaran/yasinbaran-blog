@@ -1,0 +1,730 @@
+[
+ {
+  "city": "Petra (Vadi Musa)",
+  "about": "Nebatilerin kayaya oyduğu Petra’nın kapısındaki kasaba.",
+  "tour": [
+   "Hazine, Petra",
+   "Siq"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hazine, Petra",
+      30.32206,
+      35.45145,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Aynimusa",
+      30.32,
+      35.4784,
+      "Gezi noktası · Hazine, Petra ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Siq",
+      30.323006,
+      35.456491,
+      "Gezi noktası · Hazine, Petra ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "The Great Temple",
+      30.328714,
+      35.442284,
+      "İbadethane · Hazine, Petra ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Monastery",
+      30.338228,
+      35.430927,
+      "İbadethane · Hazine, Petra ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Byzantine Church",
+      30.330639,
+      35.444321,
+      "İbadethane · Hazine, Petra ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Nabatean Theatre",
+      30.324773,
+      35.446962,
+      "Tiyatro · Hazine, Petra ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al-Janoub Sweets",
+      30.320785,
+      35.479402,
+      "Restoran · Hazine, Petra ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Al Arabi",
+      30.321679,
+      35.480374,
+      "Restoran · Hazine, Petra ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Zawaya",
+      30.321021,
+      35.480835,
+      "Restoran · Hazine, Petra ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "albokhari restaurant",
+      30.321415,
+      35.478576,
+      "Restoran · Hazine, Petra ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sanabel Bakery",
+      30.321892,
+      35.478662,
+      "Fırın · Hazine, Petra ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Tea Parlour with waterpipe smoking",
+      30.321864,
+      35.479751,
+      "Kafe · Hazine, Petra ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Al Qaysar Cafe",
+      30.326295,
+      35.474269,
+      "Kafe · Hazine, Petra ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jebel al-Madhbah",
+      30.321944,
+      35.4475,
+      "Tepe · Hazine, Petra ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Petra view",
+      30.314779,
+      35.467075,
+      "Seyir noktası · Hazine, Petra ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Victoria Center",
+      30.320405,
+      35.480331,
+      "Alışveriş merkezi · Hazine, Petra ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Treasury Bazaar",
+      30.325305,
+      35.469478,
+      "Hediyelik eşya · Hazine, Petra ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Lawrence Of Arabia Souvenir",
+      30.325281,
+      35.470423,
+      "Hediyelik eşya · Hazine, Petra ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Akabe",
+  "about": "Kızıldeniz kıyısında, dalış noktaları ve eski kalesiyle bilinen liman kenti.",
+  "tour": [
+   "Ayla",
+   "Aqaba Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ayla",
+      29.531173,
+      35.000265,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Aqaba Church",
+      29.5337,
+      34.999,
+      "İbadethane · Ayla ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Akabe Kalesi",
+      29.521465,
+      35.002047,
+      "Tarihî yapı · Ayla ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Aqaba Archaeological Museum",
+      29.521667,
+      35.001389,
+      "Müze · Ayla ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Sharif Hussein bin Ali Mosque, Aqaba",
+      29.527493,
+      35.002447,
+      "İbadethane · Ayla ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Wadi Araba Crossing",
+      29.575,
+      34.978056,
+      "Gezi noktası · Ayla ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Tal Hujayrat Al-Ghuzlan",
+      29.566308,
+      35.034106,
+      "Tarihî kalıntılar · Ayla ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Arabic Moon Restaurant",
+      29.528601,
+      35.003509,
+      "Restoran · Ayla ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Khubza & Seneya",
+      29.531007,
+      35.002822,
+      "Restoran · Ayla ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Al Mohandes Cafeteria",
+      29.530171,
+      35.005412,
+      "Restoran · Ayla ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "The Royal Yacht Club",
+      29.529607,
+      34.999349,
+      "Restoran · Ayla ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Juice Bar",
+      29.529787,
+      35.001256,
+      "Kafe · Ayla ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Al Qadi Sweets",
+      29.523103,
+      35.002216,
+      "Kafe · Ayla ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Waffle & Crepe",
+      29.531001,
+      35.002415,
+      "Kafe · Ayla ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eilat Promenade",
+      29.549751,
+      34.957681,
+      "Seyir noktası · Ayla ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Mount Um al Nusaylah",
+      29.52999,
+      35.03391,
+      "Seyir noktası · Ayla ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Laguna H̱adesha",
+      29.550833,
+      34.97,
+      "Seyir noktası · Ayla ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kings City",
+      29.55081,
+      34.96651,
+      "Park · Ayla ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Park Ofira",
+      29.552222,
+      34.9575,
+      "Park · Ayla ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Eilat botanical garden",
+      29.574158,
+      34.963575,
+      "Bahçe · Ayla ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "City Centre",
+      29.528532,
+      35.003005,
+      "Alışveriş merkezi · Ayla ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Big Label 3",
+      29.539141,
+      35.006862,
+      "Pazar · Ayla ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "abu shkrah",
+      29.5322,
+      35.00485,
+      "Hediyelik eşya · Ayla ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ceraş",
+  "about": "Sütunlu caddesi ve oval meydanıyla iyi korunmuş Roma kenti.",
+  "tour": [
+   "Hadrian's Arch",
+   "Oval Plaza"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hadrian's Arch",
+      32.272262,
+      35.891311,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Temple of Artemis",
+      32.28188,
+      35.890973,
+      "İbadethane · Hadrian's Arch ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Oval Plaza",
+      32.277593,
+      35.890773,
+      "Gezi noktası · Hadrian's Arch ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Agora",
+      32.278807,
+      35.890949,
+      "Gezi noktası · Hadrian's Arch ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Jerash Archaeological Museum",
+      32.271964,
+      35.890166,
+      "Müze · Hadrian's Arch ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Nymphaeum",
+      32.280615,
+      35.892089,
+      "Gezi noktası · Hadrian's Arch ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "South Theater",
+      32.276705,
+      35.889278,
+      "Tiyatro · Hadrian's Arch ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Lebanese House",
+      32.267289,
+      35.888711,
+      "Restoran · Hadrian's Arch ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Artemis",
+      32.266569,
+      35.886991,
+      "Restoran · Hadrian's Arch ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "86 Grill & More",
+      32.283613,
+      35.895751,
+      "Restoran · Hadrian's Arch ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Caravan Food & Juice",
+      32.286724,
+      35.896384,
+      "Restoran · Hadrian's Arch ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Az̧ Z̧ahrah",
+      32.236389,
+      35.946667,
+      "Tepe · Hadrian's Arch ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Ma'wa for Nature and Wildlife",
+      32.302441,
+      35.829974,
+      "Doğa alanı · Hadrian's Arch ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Al Shaeb Nuts",
+      32.270914,
+      35.891642,
+      "Şarküteri · Hadrian's Arch ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Madaba",
+  "about": "Kutsal Topraklar’ı gösteren mozaik haritasıyla tanınan şehir.",
+  "tour": [
+   "Basilica of St. George (Church of the Map)",
+   "Church of the Apostles"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Basilica of St. George (Church of the Map)",
+      31.71766,
+      35.79411,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of the Apostles",
+      31.711833,
+      35.795136,
+      "İbadethane · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Madaba Archaeological Park",
+      31.715928,
+      35.795428,
+      "Tarihî kalıntılar · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Iron Age Fortification Wall on West Acropolis",
+      31.71483,
+      35.792374,
+      "Tarihî yapı · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Burnt Palace",
+      31.716705,
+      35.794863,
+      "Müze · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Madaba Archeological Museum",
+      31.713949,
+      35.792352,
+      "Müze · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "I Love Madaba",
+      31.718193,
+      35.793366,
+      "Sanat eseri · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Haret Jdoudna",
+      31.716598,
+      35.793465,
+      "Restoran · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Darna Take Away",
+      31.717086,
+      35.793641,
+      "Restoran · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Al Mandi",
+      31.72041,
+      35.797405,
+      "Restoran · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Carob House",
+      31.719876,
+      35.793613,
+      "Restoran · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Baklava Shop",
+      31.723618,
+      35.79291,
+      "Şekerleme dükkânı · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Farawla Cake",
+      31.726201,
+      35.792127,
+      "Fırın · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Al Mahaba Coffee",
+      31.723905,
+      35.794997,
+      "Kafe · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tal‘at Muţlaq",
+      31.72838,
+      35.7392,
+      "Tepe · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Madaba City Mall",
+      31.721546,
+      35.793006,
+      "Alışveriş merkezi · Basilica of St. George (Church of the Map) ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Salt",
+  "about": "Sarı taş konakları ve Hammam Caddesi’yle eski bir ticaret kenti.",
+  "tour": [
+   "Es-Salt",
+   "Prophet Jadur Shrine"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Es-Salt",
+      32.039167,
+      35.727222,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Prophet Jadur Shrine",
+      32.033061,
+      35.730853,
+      "İbadethane · Es-Salt ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Historic Old Salt Museum",
+      32.03875,
+      35.726333,
+      "Müze · Es-Salt ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "As-Salt Grand Mosque",
+      32.039333,
+      35.725583,
+      "İbadethane · Es-Salt ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Salt Archaeological Museum",
+      32.03793,
+      35.72927,
+      "Müze · Es-Salt ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Tomb of Joshua",
+      32.0714,
+      35.7091,
+      "İbadethane · Es-Salt ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Salt Türk Şehitliği",
+      32.041154,
+      35.724599,
+      "Anıt · Es-Salt ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Beit Aziz",
+      32.038189,
+      35.725672,
+      "Restoran · Es-Salt ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "City Balcony",
+      32.039467,
+      35.726514,
+      "Restoran · Es-Salt ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "IT Cafeteria",
+      32.023473,
+      35.718822,
+      "Hızlı yemek · Es-Salt ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Akthams",
+      32.039199,
+      35.726069,
+      "Kafe · Es-Salt ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "ateyyat",
+      32.03808,
+      35.743831,
+      "Kafe · Es-Salt ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Joret Al Nahleh",
+      32.01836,
+      35.77221,
+      "Seyir noktası · Es-Salt ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Jabal al Muzawwad",
+      32.0125,
+      35.714444,
+      "Tepe · Es-Salt ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Commercial Buildings",
+      32.037871,
+      35.73926,
+      "Market · Es-Salt ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

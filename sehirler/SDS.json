@@ -1,0 +1,300 @@
+[
+ {
+  "city": "Malakal",
+  "about": "Beyaz Nil kıyısında, savaşta zarar gören liman kenti.",
+  "tour": [
+   "Malakal Cathedral",
+   "Ray Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Malakal Cathedral",
+      9.5363,
+      31.6547,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Saint Charles Lwanga Church",
+      9.522343,
+      31.658081,
+      "İbadethane · Malakal Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ray Park",
+      9.534347,
+      31.650753,
+      "Park · Malakal Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "State Garden",
+      9.512608,
+      31.659803,
+      "Park · Malakal Cathedral ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Malakal Central Market",
+      9.528041,
+      31.65321,
+      "Pazar · Malakal Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Torit",
+  "about": "Imatong Dağları’na yakın doğu kasabası.",
+  "tour": [
+   "Cathedral of Our Lady of the Assumption of Torit",
+   "Grace Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Our Lady of the Assumption of Torit",
+      4.40968,
+      32.5705,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grace Cathedral",
+      4.402574,
+      32.577907,
+      "İbadethane · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "St. Peter and Paul Cathedral",
+      4.394529,
+      32.585358,
+      "İbadethane · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Viola",
+      4.407927,
+      32.569914,
+      "Restoran · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Street Food",
+      4.407115,
+      32.571169,
+      "Restoran · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Safari Link",
+      4.41272,
+      32.556444,
+      "Restoran · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Torit Square",
+      4.407163,
+      32.579135,
+      "Park · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Torit Market",
+      4.409762,
+      32.573261,
+      "Pazar · Cathedral of Our Lady of the Assumption of Torit ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Yei",
+  "about": "Yeşil tarlalarla çevrili güney kasabası.",
+  "tour": [
+   "Yei cathedral",
+   "ECS Dinka Congregation"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yei cathedral",
+      4.09042,
+      30.6875,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "jamia",
+      4.097734,
+      30.676628,
+      "İbadethane · Yei cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "ECS Dinka Congregation",
+      4.098997,
+      30.679128,
+      "İbadethane · Yei cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Adis Ababa Ethiopian Restaurant",
+      4.09574,
+      30.67747,
+      "Restoran · Yei cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Youth Garden",
+      4.092742,
+      30.675834,
+      "Restoran · Yei cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "CWEP Restaurant",
+      4.095214,
+      30.688865,
+      "Restoran · Yei cathedral ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Chapati",
+      4.093566,
+      30.678077,
+      "Hızlı yemek · Yei cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Yei Central Market",
+      4.0968,
+      30.6801,
+      "Pazar · Yei cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cloth Market",
+      4.096798,
+      30.677991,
+      "Pazar · Yei cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "lutaya market yei",
+      4.08196,
+      30.653518,
+      "Pazar · Yei cathedral ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nimule",
+  "about": "Uganda sınırında, filleri olan milli parka komşu kasaba.",
+  "tour": [
+   "Nimule National Park",
+   "CDoT (Nimule Parish)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "CDoT (Nimule Parish)",
+      3.585723,
+      32.068636,
+      "İbadethane · Nimule National Park ile kuş uçuşu yaklaşık 9,6 km mesafede."
+     ],
+     [
+      "Nimule Catholic Church",
+      3.586237,
+      32.069017,
+      "İbadethane · Nimule National Park ile kuş uçuşu yaklaşık 9,6 km mesafede."
+     ],
+     [
+      "St. Stephen Parish Hai Kanisa",
+      3.58053,
+      32.071736,
+      "İbadethane · Nimule National Park ile kuş uçuşu yaklaşık 10,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jabal Ebijo",
+      3.531267,
+      32.099492,
+      "Tepe · Nimule National Park ile kuş uçuşu yaklaşık 15,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nimule National Park",
+      3.621,
+      31.99,
+      "Park · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Elegu Market",
+      3.563381,
+      32.071731,
+      "Pazar · Nimule National Park ile kuş uçuşu yaklaşık 11,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

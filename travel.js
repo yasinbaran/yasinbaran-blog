@@ -55,7 +55,7 @@
     if(city!=='Londra'){
       const note=document.createElement('div');
       note.className='atlas-source';
-      note.append('Mekân verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://openfreemap.org/','OpenFreeMap'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+      note.append('Mekân verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://openfreemap.org/','OpenFreeMap'),' · ',external('https://en.wikivoyage.org/','Wikivoyage'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
       body.firstElementChild.append(note);
     }
     const kml=exportMap(fileTitle('Tümü'),groups,all,city!=='Londra');
@@ -361,10 +361,43 @@
       const picks=box.querySelector('.map-picks');
       itinerary.before(box);
       picks.hidden=g.maps.length<2;
-      let localMap;
-      function select(map,initial){
+      const about=document.createElement('div');
+      about.className='city-about';
+      about.hidden=true;
+      body.before(about);
+      let localMap,cities,chosen;
+      function describe({city,about:text,tour,groups}){
+        about.hidden=!text;
+        if(!text)return;
+        const title=document.createElement('h3'),line=document.createElement('p');
+        title.textContent=city;
+        line.textContent=text;
+        const places=groups.flatMap(group=>group[2]);
+        const at=tour.map(name=>places.find(place=>place[0]===name).slice(1,3).join(','));
+        const day=document.createElement('p');
+        day.append('Bir günün varsa: ',external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(at[0]),tour[0]),' → ',external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(at[1]),tour[1]));
+        const note=document.createElement('small');
+        note.textContent='Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.';
+        about.replaceChildren(title,line,day,note);
+      }
+      async function select(map,initial){
+        chosen=map;
         for(const btn of picks.children)btn.setAttribute('aria-pressed',String(btn.textContent===map.city));
+        if(!map.groups){
+          // Diğer şehirlerin durakları ancak bir şehir seçilince iner.
+          try{
+            cities??=fetch(root+'sehirler/'+code+'.json').then(response=>{if(!response.ok)throw new Error('Şehir verisi bulunamadı');return response.json()});
+            const found=(await cities).find(item=>item.city===map.city);
+            Object.assign(map,found);
+          }catch{
+            cities=undefined;
+            if(chosen===map){localMap?.remove();localMap=undefined;about.hidden=true;body.textContent=map.city+' haritası yüklenemedi. Yeniden dene.'}
+            return;
+          }
+          if(chosen!==map)return;
+        }
         localMap?.remove();
+        describe(map);
         localMap=cityMap(body,map,initial,g.name);
       }
       for(const map of g.maps){

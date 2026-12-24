@@ -1,0 +1,684 @@
+[
+ {
+  "city": "Galway",
+  "about": "Sokak müzisyenleri ve Atlantik rüzgârıyla batı kıyısının en canlı kenti.",
+  "tour": [
+   "Galway Katedrali",
+   "Galway City Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Galway Katedrali",
+      53.2751,
+      -9.0576,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Galway City Museum",
+      53.26989,
+      -9.05355,
+      "Müze · Galway Katedrali ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Lynch's Castle",
+      53.27324,
+      -9.05241,
+      "Tarihî yapı · Galway Katedrali ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Legend of the Claddagh Ring",
+      53.27245,
+      -9.0534,
+      "Gezi noktası · Galway Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Town Hall Theatre",
+      53.2762,
+      -9.0541,
+      "Tiyatro · Galway Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Druid Theater",
+      53.2709,
+      -9.0532,
+      "Tiyatro · Galway Katedrali ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "An Taibhdhearc - Amharclann Náisiúnta na Gaeilge",
+      53.27198,
+      -9.05255,
+      "Tiyatro · Galway Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kirby's",
+      53.2714,
+      -9.0534,
+      "Restoran · Galway Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Freddy's",
+      53.27105,
+      -9.05406,
+      "Restoran · Galway Katedrali ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "McSwiggans",
+      53.2751,
+      -9.0527,
+      "Restoran · Galway Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Oscar's Seafood Bistro",
+      53.2701,
+      -9.0586,
+      "Restoran · Galway Katedrali ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Murphy's Ice Cream",
+      53.27211,
+      -9.05353,
+      "Kafe · Galway Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Candyland",
+      53.275376,
+      -9.0501,
+      "Şekerleme dükkânı · Galway Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Dolly's Coffee",
+      53.267276,
+      -9.05399,
+      "Kafe · Galway Katedrali ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Promenade",
+      53.2626,
+      -9.0706,
+      "Seyir noktası · Galway Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Lough Atalia",
+      53.275,
+      -9.034722,
+      "Seyir noktası · Galway Katedrali ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Rusheen Bay",
+      53.257,
+      -9.118,
+      "Seyir noktası · Galway Katedrali ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Eyre Square",
+      53.2745,
+      -9.049,
+      "Park · Galway Katedrali ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "South Park",
+      53.2656,
+      -9.0529,
+      "Park · Galway Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Millennium Park",
+      53.2759,
+      -9.0598,
+      "Park · Galway Katedrali ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eyre Square Centre",
+      53.2736,
+      -9.0494,
+      "Alışveriş · Galway Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Brown Thomas",
+      53.273926,
+      -9.051431,
+      "Mağaza · Galway Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Planet Retro",
+      53.2707,
+      -9.05218,
+      "Alışveriş · Galway Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cork",
+  "about": "Lee Nehri’nin kolları arasında, English Market’iyle bilinen güney şehri.",
+  "tour": [
+   "St Fin Barre's Cathedral",
+   "The Glucksman"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St Fin Barre's Cathedral",
+      51.8944,
+      -8.4806,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of St Anne, Shandon",
+      51.9032,
+      -8.4762,
+      "İbadethane · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "The Glucksman",
+      51.8947,
+      -8.4903,
+      "Gezi noktası · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Elizabeth Fort",
+      51.8945,
+      -8.4775,
+      "Tarihî yapı · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Cathedral of St Mary and St Anne",
+      51.9047,
+      -8.4763,
+      "İbadethane · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Nano Nagle Place",
+      51.8938,
+      -8.4733,
+      "Gezi noktası · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Crawford Art Gallery",
+      51.901,
+      -8.4734,
+      "Sanat galerisi · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jacques Restaurant",
+      51.898,
+      -8.4698,
+      "Restoran · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Scoozi",
+      51.89855,
+      -8.46993,
+      "Restoran · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Market Lane",
+      51.8984,
+      -8.4681,
+      "Restoran · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Clancys",
+      51.8971,
+      -8.473,
+      "Restoran · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dukes Coffee Company",
+      51.8991,
+      -8.4742,
+      "Kafe · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Café Gusto",
+      51.8987,
+      -8.464,
+      "Kafe · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Café Paradiso",
+      51.8971,
+      -8.4825,
+      "Kafe · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dublin Hill",
+      51.918865,
+      -8.467417,
+      "Seyir noktası · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Bell's Field (Audley Place)",
+      51.904937,
+      -8.470287,
+      "Seyir noktası · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bishop Lucey Park",
+      51.897222,
+      -8.475556,
+      "Park · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Fitzgerald's Park",
+      51.895833,
+      -8.496111,
+      "Park · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Lough park",
+      51.88735,
+      -8.48677,
+      "Park · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "English Market",
+      51.898,
+      -8.474,
+      "Pazar · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Guineys",
+      51.897691,
+      -8.471226,
+      "Mağaza · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Brown Thomas",
+      51.89881,
+      -8.470293,
+      "Mağaza · St Fin Barre's Cathedral ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kilkenny",
+  "about": "Kalesiyle katedrali arasındaki Orta Çağ yolunda yürünen kent.",
+  "tour": [
+   "Kilkenny Castle",
+   "Coolaghmore sheela-na-gig"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kilkenny Castle",
+      52.650278,
+      -7.249167,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "St Canice's Church",
+      52.655,
+      -7.2592,
+      "İbadethane · Kilkenny Castle ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Coolaghmore sheela-na-gig",
+      52.654356,
+      -7.254722,
+      "Anıt · Kilkenny Castle ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "St.Mary Katedrali, Kilkenny",
+      52.65242,
+      -7.25707,
+      "İbadethane · Kilkenny Castle ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Green's Bridge",
+      52.658046,
+      -7.253525,
+      "Gezi noktası · Kilkenny Castle ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Black Abbey",
+      52.653996,
+      -7.257527,
+      "İbadethane · Kilkenny Castle ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Maudlin Castle",
+      52.652646,
+      -7.244695,
+      "Gezi noktası · Kilkenny Castle ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Campagne",
+      52.6559,
+      -7.2467,
+      "Restoran · Kilkenny Castle ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Tasty Bites",
+      52.655245,
+      -7.239475,
+      "Restoran · Kilkenny Castle ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Primo",
+      52.641049,
+      -7.2461,
+      "Restoran · Kilkenny Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Lana",
+      52.6464,
+      -7.251416,
+      "Restoran · Kilkenny Castle ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fusion",
+      52.649358,
+      -7.256416,
+      "Şekerleme dükkânı · Kilkenny Castle ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Arán Deli Bakery",
+      52.656453,
+      -7.246991,
+      "Fırın · Kilkenny Castle ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Doppio",
+      52.640537,
+      -7.246851,
+      "Kafe · Kilkenny Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Famine Memorial Garden",
+      52.655483,
+      -7.245317,
+      "Bahçe · Kilkenny Castle ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Rose Garden",
+      52.650862,
+      -7.250279,
+      "Bahçe · Kilkenny Castle ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Butler House Gardens",
+      52.648997,
+      -7.250306,
+      "Bahçe · Kilkenny Castle ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cass Antiques",
+      52.651542,
+      -7.252441,
+      "Antikacı · Kilkenny Castle ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "D&R Antiques",
+      52.651555,
+      -7.251041,
+      "Antikacı · Kilkenny Castle ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Market Cross Shopping Centre",
+      52.652414,
+      -7.254882,
+      "Alışveriş merkezi · Kilkenny Castle ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Limerick",
+  "about": "Shannon kıyısındaki Kral John Kalesi’yle tanınan şehir.",
+  "tour": [
+   "King John's Castle",
+   "Hunt Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "King John's Castle",
+      52.6697,
+      -8.6257,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hunt Museum",
+      52.6662,
+      -8.6243,
+      "Müze · King John's Castle ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "St John's Cathedral",
+      52.6625,
+      -8.6172,
+      "İbadethane · King John's Castle ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "St Mary's Cathedral",
+      52.6683,
+      -8.6235,
+      "İbadethane · King John's Castle ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Limerick City Gallery of Art",
+      52.659,
+      -8.6285,
+      "Sanat galerisi · King John's Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Fanning's Castle",
+      52.667276,
+      -8.622053,
+      "Anıt · King John's Castle ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "The People's Museum of Limerick",
+      52.658179,
+      -8.62979,
+      "Müze · King John's Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Locke Bar",
+      52.6672,
+      -8.6232,
+      "Restoran · King John's Castle ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Volcano Wings",
+      52.6629,
+      -8.6223,
+      "Restoran · King John's Castle ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Cornstore",
+      52.6626,
+      -8.6253,
+      "Restoran · King John's Castle ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Melody",
+      52.6622,
+      -8.6237,
+      "Restoran · King John's Castle ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Mocha",
+      52.669376,
+      -8.615744,
+      "Kafe · King John's Castle ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Fizzy Land",
+      52.661616,
+      -8.623699,
+      "Şekerleme dükkânı · King John's Castle ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Jack Monday's",
+      52.67015,
+      -8.628318,
+      "Kafe · King John's Castle ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Arthur's Quay Park",
+      52.665494,
+      -8.627105,
+      "Park · King John's Castle ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Hyde Road Park",
+      52.657829,
+      -8.625641,
+      "Park · King John's Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Shelbourne Park",
+      52.670543,
+      -8.638977,
+      "Park · King John's Castle ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Milk Market",
+      52.663653,
+      -8.622056,
+      "Pazar · King John's Castle ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Guineys",
+      52.663272,
+      -8.625684,
+      "Mağaza · King John's Castle ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Brown Thomas",
+      52.663474,
+      -8.6268,
+      "Mağaza · King John's Castle ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

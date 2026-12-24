@@ -1,0 +1,790 @@
+[
+ {
+  "city": "Curepipe",
+  "about": "Trou aux Cerfs kraterinin yanındaki serin yayla kenti.",
+  "tour": [
+   "Trou aux Cerfs",
+   "Curepipe Botanic Gardens"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Trou aux Cerfs",
+      -20.318119,
+      57.511532,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "église Sainte-Thérèse de Curepipe",
+      -20.3195,
+      57.5246,
+      "İbadethane · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "new jerusalem",
+      -20.31599,
+      57.521308,
+      "İbadethane · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Domaine Des Aubineaux - Tea Museum",
+      -20.327882,
+      57.532074,
+      "Müze · Trou aux Cerfs ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Grotto",
+      -20.318203,
+      57.52826,
+      "İbadethane · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Pushkaar",
+      -20.308484,
+      57.525187,
+      "Sanat galerisi · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "The Millenium Tower",
+      -20.302919,
+      57.535583,
+      "Anıt · Trou aux Cerfs ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Peri's Cafe & Grill",
+      -20.324315,
+      57.521431,
+      "Restoran · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sapin d’or",
+      -20.319717,
+      57.517553,
+      "Restoran · Trou aux Cerfs ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Vishnu",
+      -20.304409,
+      57.516566,
+      "Restoran · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Paps",
+      -20.303302,
+      57.522,
+      "Restoran · Trou aux Cerfs ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Blue Ivy Café",
+      -20.3189,
+      57.52484,
+      "Kafe · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Hibiscus",
+      -20.307774,
+      57.525074,
+      "Kafe · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Le Coffee Shop",
+      -20.309691,
+      57.512237,
+      "Kafe · Trou aux Cerfs ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mare aux Vacoas",
+      -20.366667,
+      57.5,
+      "Seyir noktası · Trou aux Cerfs ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Tamarind Falls",
+      -20.344444,
+      57.466389,
+      "Seyir noktası · Trou aux Cerfs ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Butte Chaumon",
+      -20.303333,
+      57.541667,
+      "Tepe · Trou aux Cerfs ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanic Gardens",
+      -20.3291,
+      57.5244,
+      "Bahçe · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Paul et Virginie Garden",
+      -20.317952,
+      57.526356,
+      "Bahçe · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Curepipe Botanic Gardens",
+      -20.32508,
+      57.513143,
+      "Park · Trou aux Cerfs ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Manjoo",
+      -20.316649,
+      57.52355,
+      "Mağaza · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Mille",
+      -20.317247,
+      57.523969,
+      "Mağaza · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Noorah Cold Store",
+      -20.311487,
+      57.521093,
+      "Pazar · Trou aux Cerfs ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Grand Baie",
+  "about": "Koyun çevresindeki kumsal, tekne ve akşam hayatıyla kuzey kasabası.",
+  "tour": [
+   "Maheswarnath Mandir",
+   "Mont Choisy"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Maheswarnath Mandir",
+      -20.0424,
+      57.5524,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre-Dame Auxiliatrice de Cap Malheureux",
+      -19.98654,
+      57.62228,
+      "İbadethane · Maheswarnath Mandir ile kuş uçuşu yaklaşık 9,6 km mesafede."
+     ],
+     [
+      "Grand-Baie Catholic Church",
+      -20.016183,
+      57.57897,
+      "İbadethane · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Pointe Egilise",
+      -19.994745,
+      57.583734,
+      "Gezi noktası · Maheswarnath Mandir ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "N 'JOY",
+      -20.00777,
+      57.578573,
+      "Restoran · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "L'Omelette Resto",
+      -20.00843,
+      57.581851,
+      "Restoran · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "The Garden Grill",
+      -20.008955,
+      57.581819,
+      "Restoran · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Kogi Kogi",
+      -20.017725,
+      57.586813,
+      "Restoran · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Le Fournil",
+      -20.014388,
+      57.590359,
+      "Fırın · Maheswarnath Mandir ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Pain et Moulins",
+      -20.017488,
+      57.587006,
+      "Fırın · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Cafe Müller",
+      -20.015699,
+      57.5747,
+      "Kafe · Maheswarnath Mandir ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pointe aux Canonniers",
+      -20.006111,
+      57.561389,
+      "Seyir noktası · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Mont Choisy",
+      -20.01519,
+      57.55646,
+      "Plaj · Maheswarnath Mandir ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Sunset Boulevard Grand Bay",
+      -20.012932,
+      57.583787,
+      "Liman · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Baie Bazar",
+      -20.010437,
+      57.586631,
+      "Pazar · Maheswarnath Mandir ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Galerie Espace Océan",
+      -20.011309,
+      57.584683,
+      "Alışveriş merkezi · Maheswarnath Mandir ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "loundry open",
+      -20.013582,
+      57.588632,
+      "Alışveriş merkezi · Maheswarnath Mandir ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mahébourg",
+  "about": "Pazartesi pazarı ve deniz tarihi müzesiyle güneydoğu kasabası.",
+  "tour": [
+   "Ile aux Aigrettes",
+   "Musée naval de l'île Maurice"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ile aux Aigrettes",
+      -20.42005,
+      57.73163,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Musée naval de l'île Maurice",
+      -20.4163,
+      57.703,
+      "Müze · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Grand Port Battle Memorial",
+      -20.404272,
+      57.709643,
+      "Anıt · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Dutch Ruins",
+      -20.3783,
+      57.71379,
+      "Tarihî kalıntılar · Ile aux Aigrettes ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Lavoir",
+      -20.407446,
+      57.704337,
+      "Anıt · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Four à chaux",
+      -20.403419,
+      57.702631,
+      "Tarihî kalıntılar · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Monument in Memory of Fishermen lost at Sea",
+      -20.407506,
+      57.709261,
+      "Sanat eseri · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chando's Food Lovers",
+      -20.411986,
+      57.710302,
+      "Restoran · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Le Bistrol",
+      -20.418572,
+      57.710935,
+      "Restoran · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Resto Take",
+      -20.413535,
+      57.708816,
+      "Restoran · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Patrick Resto",
+      -20.412087,
+      57.705592,
+      "Restoran · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coin Casse Croute",
+      -20.40641,
+      57.707233,
+      "Kafe · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "La Flite",
+      -20.415164,
+      57.704916,
+      "Fırın · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Mahe Mine",
+      -20.414621,
+      57.705206,
+      "Kafe · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "baie de Grand Port",
+      -20.392986,
+      57.71925,
+      "Seyir noktası · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Lion Mountain",
+      -20.3606,
+      57.725,
+      "Tepe · Ile aux Aigrettes ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Waterfront Mahebourg",
+      -20.404857,
+      57.709615,
+      "Seyir noktası · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Blue Bay Marine Park",
+      -20.444797,
+      57.709818,
+      "Doğa alanı · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Vallée de Ferney",
+      -20.362259,
+      57.705948,
+      "Doğa alanı · Ile aux Aigrettes ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fish stands",
+      -20.410438,
+      57.70615,
+      "Pazar · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Market of Mahebourg",
+      -20.406963,
+      57.708038,
+      "Pazar · Ile aux Aigrettes ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Librairie Bienvenue",
+      -20.408024,
+      57.705179,
+      "Kitapçı · Ile aux Aigrettes ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Flic en Flac",
+  "about": "Uzun batı kumsalı ve gün batımıyla bilinir.",
+  "tour": [
+   "Baie du Tamarin",
+   "Flic-en-Flac beach"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Casela World of Adventures",
+      -20.290196,
+      57.411991,
+      "Hayvanat bahçesi · Baie du Tamarin ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Bolom Ng Art Gallery",
+      -20.277505,
+      57.369302,
+      "Sanat galerisi · Baie du Tamarin ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "St. Mark",
+      -20.272956,
+      57.374167,
+      "İbadethane · Baie du Tamarin ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pakbo",
+      -20.276972,
+      57.369571,
+      "Restoran · Baie du Tamarin ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Ah Youn",
+      -20.284009,
+      57.365121,
+      "Restoran · Baie du Tamarin ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "La Marmite Mauricienne",
+      -20.283745,
+      57.364746,
+      "Restoran · Baie du Tamarin ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Zub Express",
+      -20.291488,
+      57.363956,
+      "Restoran · Baie du Tamarin ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Crème",
+      -20.276016,
+      57.372397,
+      "Kafe · Baie du Tamarin ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Maison du pain régime",
+      -20.263908,
+      57.376657,
+      "Fırın · Baie du Tamarin ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "La Kaz a Pain",
+      -20.280273,
+      57.36868,
+      "Fırın · Baie du Tamarin ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baie du Tamarin",
+      -20.324104,
+      57.37009,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Flic-en-Flac beach",
+      -20.288958,
+      57.363282,
+      "Plaj · Baie du Tamarin ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Montagne du Rempart",
+      -20.30056,
+      57.42111,
+      "Tepe · Baie du Tamarin ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Le Gouvernail",
+      -20.293295,
+      57.363873,
+      "Hediyelik eşya · Baie du Tamarin ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pamplemousses",
+  "about": "Dev nilüferli botanik bahçesiyle tanınan köy.",
+  "tour": [
+   "SSR Botanical Garden",
+   "L’Aventure du Sucre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "L’Aventure du Sucre",
+      -20.10053,
+      57.57243,
+      "Gezi noktası · SSR Botanical Garden ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Saint François d‘Assise",
+      -20.10766,
+      57.57685,
+      "İbadethane · SSR Botanical Garden ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Dodo Museum",
+      -20.106333,
+      57.577917,
+      "Müze · SSR Botanical Garden ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "château de Labourdonnais",
+      -20.0718,
+      57.6176,
+      "Tarihî yapı · SSR Botanical Garden ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Bust Of Bernadin De Saint Puerre",
+      -20.106501,
+      57.57904,
+      "Anıt · SSR Botanical Garden ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Old Sugar Mill Model",
+      -20.105211,
+      57.581288,
+      "Gezi noktası · SSR Botanical Garden ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Chateau Mon Plaisir",
+      -20.105695,
+      57.582296,
+      "Gezi noktası · SSR Botanical Garden ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Poule Dór",
+      -20.106692,
+      57.57624,
+      "Restoran · SSR Botanical Garden ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Botanic Restaurant",
+      -20.105886,
+      57.577854,
+      "Restoran · SSR Botanical Garden ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Universite des Mascareignes",
+      -20.10235,
+      57.573155,
+      "Restoran · SSR Botanical Garden ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Le Fangourin",
+      -20.098541,
+      57.574437,
+      "Restoran · SSR Botanical Garden ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Wiener Walzer",
+      -20.107513,
+      57.576025,
+      "Kafe · SSR Botanical Garden ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baie aux Tortues",
+      -20.086111,
+      57.513889,
+      "Seyir noktası · SSR Botanical Garden ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ],
+     [
+      "La Nicolière",
+      -20.15,
+      57.61,
+      "Seyir noktası · SSR Botanical Garden ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Bonamour Mountains",
+      -20.15,
+      57.583333,
+      "Tepe · SSR Botanical Garden ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "SSR Botanical Garden",
+      -20.108153,
+      57.577253,
+      "Bahçe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pamplemousses Market",
+      -20.112314,
+      57.578493,
+      "Pazar · SSR Botanical Garden ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Mahogany Shopping Promenade",
+      -20.099997,
+      57.577082,
+      "Alışveriş merkezi · SSR Botanical Garden ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Le Village Boutik",
+      -20.097962,
+      57.574496,
+      "Şarküteri · SSR Botanical Garden ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

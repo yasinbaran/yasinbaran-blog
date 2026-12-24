@@ -1,0 +1,312 @@
+[
+ {
+  "city": "Moundou",
+  "about": "Logone Nehri kıyısında, bira fabrikasıyla bilinen güney kenti.",
+  "tour": [
+   "Sacred Heart Cathedral",
+   "Centre de Jeunesse"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sacred Heart Cathedral",
+      8.567198,
+      16.09303,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Centre Martin Luther King",
+      8.559824,
+      16.068926,
+      "Sanat galerisi · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Centre de Jeunesse",
+      8.564498,
+      16.075031,
+      "İbadethane · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Église Saint-Jean de Dombao",
+      8.562572,
+      16.070101,
+      "İbadethane · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café des Arts",
+      8.563644,
+      16.088072,
+      "Restoran · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Cotton Tchad",
+      8.537799,
+      16.057157,
+      "Restoran · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Molle",
+      8.563622,
+      16.082783,
+      "Fırın · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lac Wey",
+      8.55417,
+      16.0375,
+      "Seyir noktası · Sacred Heart Cathedral ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sarh",
+  "about": "Chari Nehri kıyısında, bölge müzesi olan kent.",
+  "tour": [
+   "Regional museum of Sarh",
+   "Ruine of the house of François Tombalbaye"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Regional museum of Sarh",
+      9.151002,
+      18.388815,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre-Dame-de-l'Immaculée-Conception de Sarh Cathedral",
+      9.156685,
+      18.372389,
+      "İbadethane · Regional museum of Sarh ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Ruine of the house of François Tombalbaye",
+      9.139501,
+      18.387879,
+      "Gezi noktası · Regional museum of Sarh ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café Croisette",
+      9.133479,
+      18.393763,
+      "Restoran · Regional museum of Sarh ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie moderne sarh",
+      9.142748,
+      18.387954,
+      "Fırın · Regional museum of Sarh ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Institut des beaux arts",
+      9.139454,
+      18.385765,
+      "Hediyelik eşya · Regional museum of Sarh ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Abéché",
+  "about": "Eski Ouaddai sultanlığının izlerini taşıyan doğu kenti.",
+  "tour": [
+   "Royal palace",
+   "Rond Point Franco-Arabe"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Royal palace",
+      13.819655,
+      20.818666,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rond Point Franco-Arabe",
+      13.828188,
+      20.822686,
+      "Anıt · Royal palace ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Monument de la Libération",
+      13.828673,
+      20.825282,
+      "Anıt · Royal palace ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Masjid Al-Rahmane",
+      13.835158,
+      20.824419,
+      "İbadethane · Royal palace ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rose des Sables",
+      13.82032,
+      20.832484,
+      "Restoran · Royal palace ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Dar El Salam",
+      13.829892,
+      20.835491,
+      "Restoran · Royal palace ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Restaurant Snase",
+      13.815395,
+      20.83298,
+      "Restoran · Royal palace ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Santana Restaurant",
+      13.841757,
+      20.848601,
+      "Restoran · Royal palace ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Leather & Gift Shop",
+      13.830043,
+      20.830974,
+      "Hediyelik eşya · Royal palace ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Faya-Largeau",
+  "about": "Sahra’nın ortasında, palmiyeli vaha.",
+  "tour": [
+   "Rond point",
+   "Mosquée centrale"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rond point",
+      17.930595,
+      19.104372,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Stade municipal Hussein Habre",
+      17.91858,
+      19.095933,
+      "Gezi noktası · Rond point ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Mosquée centrale",
+      17.935821,
+      19.110412,
+      "İbadethane · Rond point ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Mosquée Kadhafi",
+      17.918519,
+      19.096835,
+      "İbadethane · Rond point ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Église Évangélique",
+      17.929615,
+      19.106496,
+      "İbadethane · Rond point ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rocher de Mao",
+      17.8963,
+      19.0818,
+      "Tepe · Rond point ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Marche",
+      17.93519,
+      19.1101,
+      "Alışveriş · Rond point ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Marché des femmes",
+      17.927058,
+      19.104924,
+      "Pazar · Rond point ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

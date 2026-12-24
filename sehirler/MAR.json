@@ -1,0 +1,910 @@
+[
+ {
+  "city": "Fes",
+  "about": "Dolambaçlı medinası, tabakhaneleri ve medreseleriyle zanaat kenti.",
+  "tour": [
+   "Ebu İnaniye Medresesi",
+   "Nejjarine Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ebu İnaniye Medresesi",
+      34.0622,
+      -4.98273,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Karaviyyin Üniversitesi",
+      34.064444,
+      -4.973333,
+      "İbadethane · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Attârîn Medresesi",
+      34.06513,
+      -4.97356,
+      "Gezi noktası · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Dar Batha Museum",
+      34.06033,
+      -4.98272,
+      "Müze · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Merenid Tombs",
+      34.069767,
+      -4.979242,
+      "Gezi noktası · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Nejjarine Museum",
+      34.06482,
+      -4.97591,
+      "Müze · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Endülüs Camii",
+      34.06324,
+      -4.96817,
+      "İbadethane · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Kasbah de Fes",
+      34.063609,
+      -4.981468,
+      "Restoran · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Chez Maimonide",
+      34.062677,
+      -4.983037,
+      "Restoran · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Bouanania",
+      34.061925,
+      -4.984072,
+      "Restoran · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Mezzanine",
+      34.059625,
+      -4.988713,
+      "Restoran · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Medina cafe",
+      34.061819,
+      -4.984477,
+      "Kafe · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Café Zohour",
+      34.068049,
+      -4.988936,
+      "Kafe · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Café Najid",
+      34.068365,
+      -4.985561,
+      "Kafe · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Beauty view near the walls",
+      34.068818,
+      -4.977525,
+      "Seyir noktası · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Belvedère",
+      34.061686,
+      -4.969184,
+      "Seyir noktası · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Park lake",
+      34.034742,
+      -5.012249,
+      "Su kıyısı · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Garden Jnan Sbil",
+      34.05866,
+      -4.98789,
+      "Bahçe · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Place Maghreb Arabe",
+      34.043019,
+      -5.01226,
+      "Bahçe · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "antenne gsm Meditel",
+      34.040983,
+      -5.014583,
+      "Bahçe · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tannerie Ain Azliten",
+      34.065601,
+      -4.980444,
+      "Pazar · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Qaat Smen",
+      34.064232,
+      -4.980449,
+      "Pazar · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Second hand - renovation items",
+      34.06613,
+      -4.980068,
+      "Pazar · Ebu İnaniye Medresesi ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kazablanka",
+  "about": "Okyanus kıyısındaki II. Hasan Camii ve art deco merkeziyle bilinir.",
+  "tour": [
+   "II. Hasan Camii",
+   "United Nations Square"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "II. Hasan Camii",
+      33.6084,
+      -7.63277,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Moroccan Judaism",
+      33.552137,
+      -7.639021,
+      "Müze · II. Hasan Camii ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "United Nations Square",
+      33.594861,
+      -7.618556,
+      "Gezi noktası · II. Hasan Camii ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Abderrahman Slaoui Museum",
+      33.592387,
+      -7.622583,
+      "Müze · II. Hasan Camii ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Kazablanka Katedrali",
+      33.591111,
+      -7.624444,
+      "İbadethane · II. Hasan Camii ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Mohammadi Mosque",
+      33.576306,
+      -7.606056,
+      "İbadethane · II. Hasan Camii ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Muhammad V Square",
+      33.59111,
+      -7.618589,
+      "Gezi noktası · II. Hasan Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Table du Rétro",
+      33.586139,
+      -7.643269,
+      "Restoran · II. Hasan Camii ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Brasserie La Cigale",
+      33.58891,
+      -7.626709,
+      "Restoran · II. Hasan Camii ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "La Sqala",
+      33.602848,
+      -7.619212,
+      "Restoran · II. Hasan Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Gapi",
+      33.588964,
+      -7.647032,
+      "Restoran · II. Hasan Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chocolats Château Blanc",
+      33.588888,
+      -7.633658,
+      "Çikolata dükkânı · II. Hasan Camii ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Patchi",
+      33.587891,
+      -7.638797,
+      "Çikolata dükkânı · II. Hasan Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Chocodiva Chocolatier",
+      33.587069,
+      -7.638819,
+      "Çikolata dükkânı · II. Hasan Camii ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "El Hank Lighthouse",
+      33.60992,
+      -7.65467,
+      "Deniz feneri · II. Hasan Camii ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "The Corniche",
+      33.59472,
+      -7.67668,
+      "Seyir noktası · II. Hasan Camii ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "The two mosques viewpoint",
+      33.600363,
+      -7.615929,
+      "Seyir noktası · II. Hasan Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Arab League Park of Casablanca",
+      33.587735,
+      -7.62463,
+      "Park · II. Hasan Camii ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Jardin Badr",
+      33.594,
+      -7.638502,
+      "Bahçe · II. Hasan Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Bonnat Square",
+      33.579771,
+      -7.631866,
+      "Park · II. Hasan Camii ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Market",
+      33.594706,
+      -7.612006,
+      "Pazar · II. Hasan Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Armel",
+      33.584911,
+      -7.633637,
+      "Mağaza · II. Hasan Camii ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Centre Commercial El Wassia",
+      33.58576,
+      -7.635005,
+      "Alışveriş merkezi · II. Hasan Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Şafşavan",
+  "about": "Mavi boyalı sokaklarıyla Rif Dağları’nın kasabası.",
+  "tour": [
+   "Grand Mosque of Chefchaouen",
+   "Chefchaouen Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grand Mosque of Chefchaouen",
+      35.1684,
+      -5.26236,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kasbah",
+      35.16854,
+      -5.26166,
+      "Tarihî yapı · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "El Haouta square",
+      35.168982,
+      -5.263642,
+      "Gezi noktası · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Ecomuseum of Talassemtane National Park",
+      35.175011,
+      -5.264496,
+      "Müze · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Chefchaouen Church",
+      35.16936,
+      -5.268507,
+      "İbadethane · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Medina antigua",
+      35.169406,
+      -5.260048,
+      "Anıt · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Souiqah quarter",
+      35.16806,
+      -5.26338,
+      "Gezi noktası · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Aziz snack",
+      35.168355,
+      -5.264924,
+      "Restoran · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Restaurant Populaire Bab Ssour",
+      35.16852,
+      -5.26349,
+      "Restoran · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Restaurant Hamsa",
+      35.168755,
+      -5.262642,
+      "Restoran · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Granada",
+      35.16995,
+      -5.2618,
+      "Restoran · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Clock",
+      35.169565,
+      -5.262983,
+      "Kafe · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Café Hazar",
+      35.173992,
+      -5.270691,
+      "Kafe · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Café 20 Août",
+      35.172673,
+      -5.276136,
+      "Kafe · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "viewpoint on the way to Jebel al-Kalaa",
+      35.1747,
+      -5.2588,
+      "Seyir noktası · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Jebel Kelaa",
+      35.188056,
+      -5.251111,
+      "Tepe · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Photospot with round pillars with mosaic",
+      35.170151,
+      -5.262902,
+      "Seyir noktası · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Telasemtan Millî Parkı",
+      35.18278,
+      -5.235231,
+      "Milli park · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Jardin Andalousie",
+      35.168116,
+      -5.260574,
+      "Park · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Moulay Abderrahman Cherif",
+      35.166099,
+      -5.265546,
+      "Pazar · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Librairie Salhi",
+      35.16763,
+      -5.26766,
+      "Kitapçı · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Librairie Al Nahj",
+      35.167998,
+      -5.265203,
+      "Kitapçı · Grand Mosque of Chefchaouen ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rabat",
+  "about": "Udaya Kasbası ve Hasan Kulesi’yle sakin başkent.",
+  "tour": [
+   "Şella",
+   "National Archaeological Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Şella",
+      34.00682,
+      -6.82113,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "V. Muhammed Mozolesi",
+      34.02331,
+      -6.82213,
+      "Gezi noktası · Şella ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Avdaya Kasbahı",
+      34.0318,
+      -6.83582,
+      "Tarihî yapı · Şella ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "National Archaeological Museum",
+      34.013787,
+      -6.831495,
+      "Müze · Şella ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Bab er-Rouah",
+      34.012806,
+      -6.837639,
+      "Gezi noktası · Şella ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "St. Peter's Cathedral",
+      34.017778,
+      -6.831389,
+      "İbadethane · Şella ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Marinid Madrasa",
+      34.039861,
+      -6.82725,
+      "Gezi noktası · Şella ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Petit Beur",
+      34.017884,
+      -6.834955,
+      "Restoran · Şella ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "La Mamma’s Pizza",
+      34.018346,
+      -6.834972,
+      "Restoran · Şella ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Majestic",
+      34.020743,
+      -6.836037,
+      "Restoran · Şella ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Ty Potes",
+      34.017237,
+      -6.831969,
+      "Restoran · Şella ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Maure",
+      34.030462,
+      -6.835097,
+      "Kafe · Şella ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Patisserie La Comedie",
+      34.021106,
+      -6.838855,
+      "Kafe · Şella ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Jeff de Bruges",
+      34.018029,
+      -6.834639,
+      "Çikolata dükkânı · Şella ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Beach",
+      34.0335,
+      -6.8375,
+      "Plaj · Şella ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Hassan Tower",
+      34.02413,
+      -6.822783,
+      "Seyir noktası · Şella ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bouregreg Marina",
+      34.029558,
+      -6.821984,
+      "Liman · Şella ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin des Livres",
+      33.98983,
+      -6.84004,
+      "Bahçe · Şella ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Essais Botanical Garden",
+      34.008611,
+      -6.846988,
+      "Park · Şella ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Jardin Annasr",
+      34.011462,
+      -6.840491,
+      "Bahçe · Şella ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Medina",
+      34.02621,
+      -6.83737,
+      "Alışveriş · Şella ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Rue des Consuls",
+      34.02798,
+      -6.834044,
+      "Alışveriş · Şella ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Central Market",
+      34.022444,
+      -6.838759,
+      "Pazar · Şella ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Essaouira",
+  "about": "Rüzgârlı kumsalı ve surlu medinasıyla Atlantik limanı.",
+  "tour": [
+   "Mogador island",
+   "Castelo Real"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mogador island",
+      31.49594,
+      -9.78681,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bayt Dakira",
+      31.513452,
+      -9.771118,
+      "Müze · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Essaouira Ramparts",
+      31.51434,
+      -9.77242,
+      "Gezi noktası · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Castelo Real",
+      31.509444,
+      -9.775,
+      "Tarihî yapı · Mogador island ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Essaouira Citadel",
+      31.51016,
+      -9.77382,
+      "Tarihî yapı · Mogador island ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Simon Attias Synagogue",
+      31.515718,
+      -9.768001,
+      "İbadethane · Mogador island ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Bab Doukkala",
+      31.516098,
+      -9.765754,
+      "Tarihî yapı · Mogador island ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Decouverte",
+      31.51295,
+      -9.77086,
+      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Shyadma's Vegan Food",
+      31.51386,
+      -9.77103,
+      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Taros",
+      31.51227,
+      -9.77207,
+      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "La Licorne",
+      31.51334,
+      -9.77248,
+      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Patisserie Driss",
+      31.512816,
+      -9.771485,
+      "Kafe · Mogador island ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Ch`Rif cofe resturant popolar",
+      31.50351,
+      -9.762168,
+      "Kafe · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Street food",
+      31.516476,
+      -9.75984,
+      "Kafe · Mogador island ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sidi Megdoul Lighthouse",
+      31.492222,
+      -9.764444,
+      "Deniz feneri · Mogador island ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Port of Essaouira",
+      31.508436,
+      -9.774619,
+      "Liman · Mogador island ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Othello Garden",
+      31.510856,
+      -9.76985,
+      "Park · Mogador island ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Square Orson Welles",
+      31.510878,
+      -9.771041,
+      "Park · Mogador island ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Place 11 Janvier",
+      31.503684,
+      -9.757892,
+      "Park · Mogador island ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Baguette+",
+      31.51407,
+      -9.76702,
+      "Alışveriş · Mogador island ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Yatout(tout a 10 DH)",
+      31.503684,
+      -9.759094,
+      "Mağaza · Mogador island ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Librairie La Fibule",
+      31.512342,
+      -9.771738,
+      "Kitapçı · Mogador island ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

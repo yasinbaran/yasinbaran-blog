@@ -1,0 +1,582 @@
+[
+ {
+  "city": "Aden",
+  "about": "Volkan kraterine kurulmuş eski mahallesi ve tarihî sarnıçlarıyla liman kenti.",
+  "tour": [
+   "Sira Fortress",
+   "National Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sira Fortress",
+      12.7791,
+      45.0495,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Museum",
+      12.778918,
+      45.043062,
+      "Müze · Sira Fortress ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Cisterns of Tawila",
+      12.774144,
+      45.028619,
+      "Gezi noktası · Sira Fortress ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Aidrus Mosque",
+      12.7724,
+      45.0364,
+      "İbadethane · Sira Fortress ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Al-Maashiq Palace",
+      12.764444,
+      45.054167,
+      "Tarihî yapı · Sira Fortress ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Aban Mosque",
+      12.7813,
+      45.0357,
+      "İbadethane · Sira Fortress ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Aden Mall",
+      12.7835,
+      45.04255,
+      "Gezi noktası · Sira Fortress ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "My restaurants",
+      12.780064,
+      45.043237,
+      "Restoran · Sira Fortress ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Sira Restaurant and Bakery",
+      12.776899,
+      45.045614,
+      "Restoran · Sira Fortress ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Reem Restaurant",
+      12.781691,
+      45.032793,
+      "Restoran · Sira Fortress ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Al Shiraa Restaurant and Bakery",
+      12.777934,
+      45.046579,
+      "Restoran · Sira Fortress ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shbab Seira cafe",
+      12.776543,
+      45.045362,
+      "Kafe · Sira Fortress ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Cupcakes for Pastries",
+      12.790851,
+      45.017493,
+      "Çikolata dükkânı · Sira Fortress ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "French Bakery",
+      12.789988,
+      45.011485,
+      "Şekerleme dükkânı · Sira Fortress ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Front Bay",
+      12.781111,
+      45.046111,
+      "Seyir noktası · Sira Fortress ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Fishermans Bay",
+      12.762222,
+      45.046389,
+      "Seyir noktası · Sira Fortress ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Holkat Bay",
+      12.771667,
+      45.048889,
+      "Seyir noktası · Sira Fortress ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Queen Victoria Park",
+      12.789,
+      44.9845,
+      "Park · Sira Fortress ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ],
+     [
+      "Sira Fun City",
+      12.778426,
+      45.045324,
+      "Park · Sira Fortress ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Aden Public Park",
+      12.788382,
+      45.040544,
+      "Park · Sira Fortress ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central market",
+      12.777548,
+      45.034967,
+      "Pazar · Sira Fortress ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Fish market",
+      12.77804,
+      45.04746,
+      "Pazar · Sira Fortress ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Alkhaleej Mall",
+      12.777061,
+      45.035217,
+      "Alışveriş merkezi · Sira Fortress ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Taiz",
+  "about": "Sabir Dağı’nın eteğinde, kalesi ve beyaz camisiyle bilinen kent.",
+  "tour": [
+   "Ashrafiya mosque",
+   "Al-Qahira citadel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ashrafiya mosque",
+      13.568889,
+      44.008889,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Abdulhadi as-Soudi Mosque",
+      13.569622,
+      44.007964,
+      "İbadethane · Ashrafiya mosque ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Mudhaffar Mosque",
+      13.571672,
+      44.010582,
+      "İbadethane · Ashrafiya mosque ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Al-Qahira citadel",
+      13.567,
+      44.0135,
+      "Tarihî yapı · Ashrafiya mosque ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Al-Zahiriyah Madrasa",
+      13.5699,
+      44.0133,
+      "Tarihî kalıntılar · Ashrafiya mosque ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Old City of Taiz",
+      13.571911,
+      44.011961,
+      "Tarihî kalıntılar · Ashrafiya mosque ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "National Museum Taiz",
+      13.573724,
+      44.023982,
+      "Müze · Ashrafiya mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Reem Restaurant",
+      13.585498,
+      44.037151,
+      "Restoran · Ashrafiya mosque ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "food station",
+      13.57472,
+      44.020709,
+      "Hızlı yemek · Ashrafiya mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jabal al Junāyd",
+      13.592778,
+      44.024444,
+      "Tepe · Ashrafiya mosque ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Al Furais Shopping",
+      13.57436,
+      44.023225,
+      "Market · Ashrafiya mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mukalla",
+  "about": "Beyaz evlerin kıyı boyunca dizildiği Hadramut limanı.",
+  "tour": [
+   "Khor al-Mukalla",
+   "Qu'aiti palace"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Khor al-Mukalla",
+      14.5369,
+      49.1273,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fort Al-Ghwayzi",
+      14.55838,
+      49.13646,
+      "Tarihî yapı · Khor al-Mukalla ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Qu'aiti palace",
+      14.5314,
+      49.1277,
+      "Müze · Khor al-Mukalla ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Martyrs' Grand Mosque",
+      14.548688,
+      49.126605,
+      "İbadethane · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Sik'kat Yaqoub",
+      14.52813,
+      49.13733,
+      "Gezi noktası · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Omar Mosque",
+      14.530507,
+      49.134669,
+      "İbadethane · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Al-Rawdah Mosque",
+      14.528849,
+      49.136509,
+      "İbadethane · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al-Basha Restaurant",
+      14.544046,
+      49.124615,
+      "Restoran · Khor al-Mukalla ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Algwera Restaurant",
+      14.552162,
+      49.129915,
+      "Restoran · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Salalah Restaurant",
+      14.552079,
+      49.129014,
+      "Restoran · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Al-Hamdi Restaurant",
+      14.531381,
+      49.111376,
+      "Restoran · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Internet Cafe",
+      14.543194,
+      49.124722,
+      "Kafe · Khor al-Mukalla ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Qārat al Mukallā",
+      14.5406,
+      49.1433,
+      "Tepe · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Mukalla Port",
+      14.52207,
+      49.149624,
+      "Liman · Khor al-Mukalla ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Peace Garden",
+      14.530748,
+      49.129615,
+      "Bahçe · Khor al-Mukalla ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Ben Azzoun Square",
+      14.537846,
+      49.126466,
+      "Park · Khor al-Mukalla ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Al-Sadda Roundabout",
+      14.53311,
+      49.126101,
+      "Park · Khor al-Mukalla ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Comprehensive Commercial Centre",
+      14.531968,
+      49.122604,
+      "Mağaza · Khor al-Mukalla ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Central Market for Fish and Vegetables",
+      14.530857,
+      49.116917,
+      "Pazar · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Aous Mega Market",
+      14.546705,
+      49.125361,
+      "Mağaza · Khor al-Mukalla ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Seyun",
+  "about": "Büyük beyaz sultan sarayıyla Hadramut Vadisi’nin merkezi.",
+  "tour": [
+   "Sultan el-Kesîrî Sarayı",
+   "Seiyun Palace"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sultan el-Kesîrî Sarayı",
+      15.966667,
+      48.783333,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Seiyun Palace",
+      15.945789,
+      48.784704,
+      "Müze · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Seiyun Museum",
+      15.945799,
+      48.784103,
+      "Müze · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Fort of the Phils",
+      15.933332,
+      48.799998,
+      "Tarihî kalıntılar · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Hassan Mosque",
+      15.945515,
+      48.788036,
+      "İbadethane · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Masjid Jawhar ash Sharqi",
+      15.947527,
+      48.786485,
+      "İbadethane · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Masjid Rasasah",
+      15.946794,
+      48.781995,
+      "İbadethane · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Alwadi Restaurant",
+      15.928204,
+      48.791442,
+      "Restoran · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Alameri Drinking",
+      15.936612,
+      48.790117,
+      "Kafe · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Due Soft Cafe",
+      15.942751,
+      48.78861,
+      "Kafe · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jabal Juthaymah",
+      15.923056,
+      48.816944,
+      "Tepe · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Seiyun Public Park",
+      15.944994,
+      48.787183,
+      "Park · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Unity Park",
+      15.93263,
+      48.790578,
+      "Park · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Alwady Supermarket",
+      15.937216,
+      48.790755,
+      "Market · Sultan el-Kesîrî Sarayı ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

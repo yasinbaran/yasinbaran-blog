@@ -1,0 +1,726 @@
+[
+ {
+  "city": "San Francisco",
+  "about": "Golden Gate, yokuşlu sokaklar ve tramvaylarıyla körfez şehri.",
+  "tour": [
+   "San Francisco Modern Sanat Müzesi",
+   "Union Square"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "San Francisco Modern Sanat Müzesi",
+      37.785718,
+      -122.401051,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Exploratorium",
+      37.8014,
+      -122.3976,
+      "Müze · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Old Saint Mary's Cathedral",
+      37.792795,
+      -122.405789,
+      "İbadethane · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "WWII Pacific War Memorial Hall",
+      37.79327,
+      -122.406369,
+      "Müze · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "California Academy of Sciences",
+      37.77,
+      -122.466389,
+      "Müze · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "De Young Müzesi",
+      37.771469,
+      -122.468676,
+      "Müze · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "The Beat Museum",
+      37.798065,
+      -122.406181,
+      "Müze · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Red's Java House",
+      37.787208,
+      -122.38732,
+      "Restoran · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Dirty Habit",
+      37.785228,
+      -122.405736,
+      "Restoran · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Tad's Steaks",
+      37.785728,
+      -122.406991,
+      "Restoran · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "SeaGlass Restaurant",
+      37.802324,
+      -122.39674,
+      "Restoran · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Socola",
+      37.786623,
+      -122.39513,
+      "Çikolata dükkânı · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Coffee Roaster",
+      37.797297,
+      -122.398242,
+      "Kafe · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Caffe Central",
+      37.786394,
+      -122.407324,
+      "Kafe · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Coit Tower",
+      37.8025,
+      -122.405833,
+      "Seyir noktası · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Twin Peaks",
+      37.7516,
+      -122.448,
+      "Tepe · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Skyline",
+      37.798243,
+      -122.413638,
+      "Seyir noktası · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Union Square",
+      37.788056,
+      -122.4075,
+      "Park · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Alamo Square",
+      37.77629,
+      -122.43467,
+      "Park · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Golden Gate Park",
+      37.769722,
+      -122.476944,
+      "Park · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ross",
+      37.785716,
+      -122.405521,
+      "Mağaza · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "City of Paris Dry Goods Co",
+      37.787365,
+      -122.405918,
+      "Mağaza · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Macy's",
+      37.787013,
+      -122.40719,
+      "Mağaza · San Francisco Modern Sanat Müzesi ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Chicago",
+  "about": "Göl kıyısında, gökdelen mimarisi ve Millennium Park’ıyla bilinir.",
+  "tour": [
+   "Art Institute of Chicago",
+   "Grant Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Art Institute of Chicago",
+      41.879444,
+      -87.623889,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Field Museum of Natural History",
+      41.866278,
+      -87.617039,
+      "Müze · Art Institute of Chicago ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Cloud Gate",
+      41.8827,
+      -87.6233,
+      "Anıt · Art Institute of Chicago ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Adler Planetaryumu",
+      41.866153,
+      -87.606675,
+      "Müze · Art Institute of Chicago ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Two Prudential Plaza",
+      41.885556,
+      -87.622778,
+      "Gezi noktası · Art Institute of Chicago ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Chicago Water Tower",
+      41.89716,
+      -87.62442,
+      "Gezi noktası · Art Institute of Chicago ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Chicago Board of Trade Building Museum",
+      41.877989,
+      -87.632071,
+      "Müze · Art Institute of Chicago ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rafael Restaurant",
+      41.875425,
+      -87.624673,
+      "Restoran · Art Institute of Chicago ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Taco Rio",
+      41.887814,
+      -87.61565,
+      "Restoran · Art Institute of Chicago ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Osaka Sushi & Fresh Fruit Smoothies",
+      41.876907,
+      -87.624577,
+      "Restoran · Art Institute of Chicago ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Thai Spoon and Sushi",
+      41.874286,
+      -87.625805,
+      "Restoran · Art Institute of Chicago ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bobtail Ice Cream & Coffee",
+      41.87483,
+      -87.618644,
+      "Dondurmacı · Art Institute of Chicago ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Fountain Cafe",
+      41.876787,
+      -87.618692,
+      "Kafe · Art Institute of Chicago ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Little Branch Cafe",
+      41.866133,
+      -87.62139,
+      "Kafe · Art Institute of Chicago ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Downtown Docks",
+      41.887195,
+      -87.628756,
+      "Liman · Art Institute of Chicago ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Marina City",
+      41.88787,
+      -87.628815,
+      "Liman · Art Institute of Chicago ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Jane Byrne Interchange and BSB",
+      41.873903,
+      -87.650927,
+      "Seyir noktası · Art Institute of Chicago ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Millennium Park",
+      41.8825,
+      -87.6225,
+      "Park · Art Institute of Chicago ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Grant Park",
+      41.876111,
+      -87.618889,
+      "Park · Art Institute of Chicago ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Light Plate",
+      41.881444,
+      -87.621964,
+      "Bahçe · Art Institute of Chicago ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Christkindlmarket",
+      41.883485,
+      -87.630102,
+      "Pazar · Art Institute of Chicago ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Saks Off 5th",
+      41.881744,
+      -87.628058,
+      "Mağaza · Art Institute of Chicago ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "TJ Maxx",
+      41.882395,
+      -87.627114,
+      "Mağaza · Art Institute of Chicago ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Washington",
+  "about": "Ulusal Alışveriş Yolu’ndaki ücretsiz müzeleri ve anıtlarıyla başkent.",
+  "tour": [
+   "Beyaz Saray",
+   "Washington Anıtı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Beyaz Saray",
+      38.897778,
+      -77.036667,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Smithsonian Enstitüsü",
+      38.888889,
+      -77.026,
+      "Müze · Beyaz Saray ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Washington Anıtı",
+      38.889475,
+      -77.035244,
+      "Anıt · Beyaz Saray ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "National Museum of Natural History",
+      38.8913,
+      -77.0259,
+      "Müze · Beyaz Saray ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Lincoln Anıtı",
+      38.889278,
+      -77.050139,
+      "Anıt · Beyaz Saray ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Thomas Jefferson Anıtı",
+      38.881389,
+      -77.036667,
+      "Anıt · Beyaz Saray ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Washington Ulusal Katedrali",
+      38.930611,
+      -77.070556,
+      "İbadethane · Beyaz Saray ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Matera",
+      38.901475,
+      -77.053626,
+      "Restoran · Beyaz Saray ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Thai Coast Restaurant",
+      38.903533,
+      -77.053986,
+      "Restoran · Beyaz Saray ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "VUE Rooftop",
+      38.896907,
+      -77.033392,
+      "Restoran · Beyaz Saray ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "The Occidental",
+      38.896828,
+      -77.032812,
+      "Restoran · Beyaz Saray ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "House of chocolate",
+      38.898995,
+      -77.032158,
+      "Çikolata dükkânı · Beyaz Saray ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Museum Café",
+      38.887049,
+      -77.033408,
+      "Kafe · Beyaz Saray ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cafe Twelve",
+      38.884135,
+      -77.028338,
+      "Kafe · Beyaz Saray ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Washington Marina Company",
+      38.88183,
+      -77.0291,
+      "Liman · Beyaz Saray ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Tidal Basin Paddle Boats",
+      38.884644,
+      -77.034813,
+      "Liman · Beyaz Saray ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Capitol Yacht Club",
+      38.878322,
+      -77.025313,
+      "Liman · Beyaz Saray ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "National Mall",
+      38.889444,
+      -77.023056,
+      "Park · Beyaz Saray ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Children's Garden",
+      38.896273,
+      -77.037426,
+      "Bahçe · Beyaz Saray ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Big Red One",
+      38.895688,
+      -77.038702,
+      "Bahçe · Beyaz Saray ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Macy's",
+      38.898728,
+      -77.028885,
+      "Mağaza · Beyaz Saray ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Downtown Holiday Market",
+      38.897329,
+      -77.022974,
+      "Pazar · Beyaz Saray ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Dupont Circle Market",
+      38.910387,
+      -77.044775,
+      "Pazar · Beyaz Saray ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "New Orleans",
+  "about": "French Quarter balkonları, cazı ve gumbosuyla ünlü kent.",
+  "tour": [
+   "St. Louis Cathedral",
+   "Congo Square"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Louis Cathedral",
+      29.957856,
+      -90.063504,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Congo Square",
+      29.960833,
+      -90.068333,
+      "Gezi noktası · St. Louis Cathedral ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "The Cabildo",
+      29.957222,
+      -90.064167,
+      "Müze · St. Louis Cathedral ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Old Ursuline Convent",
+      29.960306,
+      -90.060697,
+      "Müze · St. Louis Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "National World War II Museum",
+      29.9431,
+      -90.0704,
+      "Müze · St. Louis Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "St. Patrick's Church",
+      29.946644,
+      -90.069839,
+      "İbadethane · St. Louis Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Audubon Insectarium",
+      29.95,
+      -90.064,
+      "Hayvanat bahçesi · St. Louis Cathedral ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Paladar 511",
+      29.962877,
+      -90.054878,
+      "Restoran · St. Louis Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Dom Zakuski",
+      29.963723,
+      -90.052958,
+      "Restoran · St. Louis Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Port of Call",
+      29.964457,
+      -90.061771,
+      "Restoran · St. Louis Cathedral ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Buffa's",
+      29.965457,
+      -90.062597,
+      "Restoran · St. Louis Cathedral ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Gazebo Café",
+      29.959457,
+      -90.060242,
+      "Kafe · St. Louis Cathedral ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Sound Cafe",
+      29.963537,
+      -90.050667,
+      "Kafe · St. Louis Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mister Apple Candy Store",
+      29.952448,
+      -90.065639,
+      "Şekerleme dükkânı · St. Louis Cathedral ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Little Lake",
+      29.990256,
+      -90.094956,
+      "Su kıyısı · St. Louis Cathedral ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Louis Armstrong Park",
+      29.9624,
+      -90.0672,
+      "Park · St. Louis Cathedral ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "New Orleans Jazz National Historical Park",
+      29.963056,
+      -90.068056,
+      "Park · St. Louis Cathedral ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "City Park",
+      30.002,
+      -90.093,
+      "Park · St. Louis Cathedral ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "French Market",
+      29.959,
+      -90.0603,
+      "Pazar · St. Louis Cathedral ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Mask Market",
+      29.958564,
+      -90.060779,
+      "Pazar · St. Louis Cathedral ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Farmers Market Pavilion",
+      29.959963,
+      -90.059245,
+      "Pazar · St. Louis Cathedral ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

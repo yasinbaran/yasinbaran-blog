@@ -1,0 +1,766 @@
+[
+ {
+  "city": "Almatı",
+  "about": "Dağların eteğinde, Zenkov Katedrali ve Kök Töbe teleferiğiyle ülkenin en büyük şehri.",
+  "tour": [
+   "Voznesensk Katedrali",
+   "Museum of Musical Instruments"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Voznesensk Katedrali",
+      43.2586,
+      76.9533,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Central State Museum",
+      43.2358,
+      76.9507,
+      "Müze · Voznesensk Katedrali ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Museum of Musical Instruments",
+      43.2594,
+      76.9569,
+      "Müze · Voznesensk Katedrali ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "St Nicholas Cathedral",
+      43.2484,
+      76.9281,
+      "İbadethane · Voznesensk Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "M Auezov Literature Memorial House",
+      43.2434,
+      76.9496,
+      "Anıt · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Independence Square",
+      43.2385,
+      76.9455,
+      "Gezi noktası · Voznesensk Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Kasteyev Art Museum",
+      43.2356,
+      76.9195,
+      "Müze · Voznesensk Katedrali ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "MiMi",
+      43.24984,
+      76.958021,
+      "Restoran · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Shashlichny dvor",
+      43.250798,
+      76.962753,
+      "Restoran · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tarhun",
+      43.244824,
+      76.960162,
+      "Restoran · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Marina Roscha",
+      43.256674,
+      76.950318,
+      "Restoran · Voznesensk Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sketo",
+      43.246813,
+      76.960521,
+      "Kafe · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Veloura",
+      43.259917,
+      76.949304,
+      "Şekerleme dükkânı · Voznesensk Katedrali ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Leonidas",
+      43.247829,
+      76.947368,
+      "Çikolata dükkânı · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kök Töbe",
+      43.233056,
+      76.976111,
+      "Seyir noktası · Voznesensk Katedrali ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central Park",
+      43.262143,
+      76.96927,
+      "Park · Voznesensk Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Almaty Botanical Garden",
+      43.225,
+      76.915,
+      "Bahçe · Voznesensk Katedrali ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Heroes Memorial Park",
+      43.258956,
+      76.955623,
+      "Park · Voznesensk Katedrali ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kök Bazaar",
+      43.263715,
+      76.953498,
+      "Pazar · Voznesensk Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Green Bazaar",
+      43.2637,
+      76.9546,
+      "Pazar · Voznesensk Katedrali ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Trading House Passage",
+      43.2622,
+      76.9481,
+      "Alışveriş · Voznesensk Katedrali ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Türkistan",
+  "about": "Ahmed Yesevi Türbesi’nin turkuaz kubbesiyle bilinen bozkır kenti.",
+  "tour": [
+   "Hoca Ahmed Yesevi Türbesi",
+   "Hilvet Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hoca Ahmed Yesevi Türbesi",
+      43.292653,
+      68.27374,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hilvet Mosque",
+      43.2961,
+      68.2709,
+      "İbadethane · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Azret-Sultan",
+      43.296744,
+      68.270797,
+      "Müze · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Mausoleum of Esim Khan",
+      43.296879,
+      68.271958,
+      "İbadethane · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Qumshyq Ata Mosque",
+      43.290402,
+      68.275301,
+      "Tarihî kalıntılar · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Turkestan Railway station complex",
+      43.285881,
+      68.213206,
+      "Gezi noktası · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Ethnographic Museum",
+      43.298444,
+      68.271328,
+      "Müze · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bayterek Restaurant",
+      43.300807,
+      68.262535,
+      "Restoran · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Karavan Saray",
+      43.302067,
+      68.245669,
+      "Restoran · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "ROYAL GRAND",
+      43.295808,
+      68.284814,
+      "Restoran · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Al-Fatih Restaurant",
+      43.302374,
+      68.232041,
+      "Restoran · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Global Coffee Shop",
+      43.295662,
+      68.274795,
+      "Kafe · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Dastan Coffee Shop",
+      43.301375,
+      68.260459,
+      "Kafe · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Qazaq food",
+      43.296074,
+      68.270481,
+      "Kafe · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ethnic Park",
+      43.299377,
+      68.272691,
+      "Park · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Turkistan Plaza",
+      43.300423,
+      68.278184,
+      "Alışveriş merkezi · Hoca Ahmed Yesevi Türbesi ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Çimkent",
+  "about": "Pazarları ve ağaçlı parklarıyla güneyin sıcakkanlı şehri.",
+  "tour": [
+   "Russian Drama theatre",
+   "The big Tulip Fountain"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Russian Drama theatre",
+      42.315818,
+      69.586501,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Independence Monument Shymkent",
+      42.308497,
+      69.601094,
+      "Anıt · Russian Drama theatre ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Local History Museum of South Kazakhstan Region",
+      42.3135,
+      69.6016,
+      "Müze · Russian Drama theatre ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Koshkarata",
+      42.304483,
+      69.606371,
+      "Anıt · Russian Drama theatre ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "The big Tulip Fountain",
+      42.320755,
+      69.588602,
+      "Gezi noktası · Russian Drama theatre ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Soviet mosaic with fairytale motif",
+      42.321006,
+      69.6056,
+      "Gezi noktası · Russian Drama theatre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Soviet mosaic with educational motif",
+      42.307696,
+      69.583804,
+      "Gezi noktası · Russian Drama theatre ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Heaven resto-bar",
+      42.323534,
+      69.586436,
+      "Restoran · Russian Drama theatre ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Aladin restaurant",
+      42.30574,
+      69.580955,
+      "Restoran · Russian Drama theatre ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Abdulla samsa",
+      42.306325,
+      69.57538,
+      "Restoran · Russian Drama theatre ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mozzarella",
+      42.320181,
+      69.600261,
+      "Restoran · Russian Drama theatre ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jeti tandyr",
+      42.315079,
+      69.597343,
+      "Kafe · Russian Drama theatre ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Zamzam",
+      42.322842,
+      69.604273,
+      "Kafe · Russian Drama theatre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Grand Cafe",
+      42.317186,
+      69.589103,
+      "Kafe · Russian Drama theatre ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "İstiklal Parkı",
+      42.306667,
+      69.6,
+      "Park · Russian Drama theatre ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Park Ken-Baba",
+      42.318842,
+      69.605407,
+      "Park · Russian Drama theatre ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Abay Park",
+      42.32544,
+      69.585736,
+      "Park · Russian Drama theatre ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mega Planet Mall",
+      42.319205,
+      69.596007,
+      "Alışveriş merkezi · Russian Drama theatre ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Shymkent Plaza Mall",
+      42.314651,
+      69.587929,
+      "Alışveriş merkezi · Russian Drama theatre ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Soviet Central Shop",
+      42.318142,
+      69.595814,
+      "Alışveriş · Russian Drama theatre ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Karaganda",
+  "about": "Madencilik geçmişi ve yakınındaki sürgün müzesiyle bilinen sanayi kenti.",
+  "tour": [
+   "Karaganda Zoo",
+   "Central park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Karaganda Zoo",
+      49.787,
+      73.061,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ecomuseum",
+      49.806,
+      73.085,
+      "Müze · Karaganda Zoo ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Miners' Palace of Culture",
+      49.809603,
+      73.084498,
+      "Tarihî yapı · Karaganda Zoo ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Cathedral of Our Lady of Fatima",
+      49.782,
+      73.135,
+      "İbadethane · Karaganda Zoo ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Karaganda Regional Historical and Local History Museum",
+      49.8106,
+      73.0908,
+      "Müze · Karaganda Zoo ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Eternal flame, Karaganda",
+      49.810317,
+      73.095156,
+      "Anıt · Karaganda Zoo ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Monument Miner's Glory",
+      49.809047,
+      73.082675,
+      "Anıt · Karaganda Zoo ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Two Brothers Burgers",
+      49.808136,
+      73.080314,
+      "Restoran · Karaganda Zoo ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Napo Pizza",
+      49.80178,
+      73.084145,
+      "Restoran · Karaganda Zoo ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Picasso",
+      49.797666,
+      73.095936,
+      "Restoran · Karaganda Zoo ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "KEMER",
+      49.804819,
+      73.101268,
+      "Restoran · Karaganda Zoo ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rational",
+      49.79279,
+      73.092851,
+      "Kafe · Karaganda Zoo ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Fontan",
+      49.806093,
+      73.078195,
+      "Kafe · Karaganda Zoo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "The Tale",
+      49.80653,
+      73.077723,
+      "Kafe · Karaganda Zoo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gory Terekty",
+      49.8,
+      73.083333,
+      "Tepe · Karaganda Zoo ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central park",
+      49.7989,
+      73.0759,
+      "Park · Karaganda Zoo ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Karaganda Hayvanat Bahçesi",
+      49.786318,
+      73.061689,
+      "Park · Karaganda Zoo ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "CITY MALL",
+      49.80027,
+      73.087696,
+      "Alışveriş merkezi · Karaganda Zoo ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Aktau",
+  "about": "Hazar kıyısında, Mangistau’nun kaya oluşumlarına açılan liman kenti.",
+  "tour": [
+   "Monument to Taras Shevchenko",
+   "Mangyshlak experimental Botanical Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monument to Taras Shevchenko",
+      43.6358,
+      51.15828,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Beket-Ata central mosque",
+      43.660176,
+      51.159575,
+      "İbadethane · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "'I LOVE AKTAU'",
+      43.645905,
+      51.146491,
+      "Anıt · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Oblast Philharmonic Concert Hall",
+      43.636475,
+      51.157676,
+      "Tiyatro · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lanzhou",
+      43.636122,
+      51.16892,
+      "Restoran · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "ARABICA",
+      43.639492,
+      51.163148,
+      "Restoran · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Pinta Bar & Grill",
+      43.64932,
+      51.15102,
+      "Restoran · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Cafe Garden",
+      43.636669,
+      51.173812,
+      "Restoran · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffee and People",
+      43.64367,
+      51.1596,
+      "Kafe · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Kompoti Garden Cafe Aktau",
+      43.629459,
+      51.164398,
+      "Kafe · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Manali",
+      43.641165,
+      51.158127,
+      "Şekerleme dükkânı · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Oymasha Lake",
+      43.650833,
+      51.196667,
+      "Seyir noktası · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mangyshlak experimental Botanical Garden",
+      43.650547,
+      51.160927,
+      "Bahçe · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bazar",
+      43.640396,
+      51.158373,
+      "Pazar · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Shum",
+      43.63745,
+      51.165878,
+      "Alışveriş merkezi · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Astana Mall",
+      43.65299,
+      51.14113,
+      "Alışveriş merkezi · Monument to Taras Shevchenko ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,720 @@
+[
+ {
+  "city": "Salzburg",
+  "about": "Mozart’ın doğduğu, Hohensalzburg Kalesi’nin barok kubbelere baktığı şehir.",
+  "tour": [
+   "Hohensalzburg Kalesi",
+   "Getreidegasse"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hohensalzburg Kalesi",
+      47.795,
+      13.0473,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mirabell Sarayı",
+      47.8055,
+      13.042,
+      "Tarihî yapı · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Salzburg Katedrali",
+      47.797872,
+      13.046639,
+      "İbadethane · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Salzburg Müzesi",
+      47.798611,
+      13.047778,
+      "Müze · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Getreidegasse",
+      47.8,
+      13.04278,
+      "Gezi noktası · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Kapuzinerberg",
+      47.804444,
+      13.057222,
+      "Gezi noktası · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Salzburg Museum of Modern Art",
+      47.798209,
+      13.043069,
+      "Müze · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Uncle Van",
+      47.798536,
+      13.048715,
+      "Restoran · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Zirkel Wirt",
+      47.798151,
+      13.04949,
+      "Restoran · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "KOLLER+KOLLER am Waagplatz - Restaurant & Tagesbar",
+      47.7992,
+      13.04714,
+      "Restoran · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Burrito Factory",
+      47.797719,
+      13.049006,
+      "Restoran · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Bazar",
+      47.8019,
+      13.0439,
+      "Kafe · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Manner-Shop",
+      47.798862,
+      13.046291,
+      "Şekerleme dükkânı · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Die Pâtissière",
+      47.799889,
+      13.053812,
+      "Kafe · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mönchsberg",
+      47.796524,
+      13.040397,
+      "Tepe · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Hettwerbastei",
+      47.801651,
+      13.046184,
+      "Seyir noktası · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Kleiner Linzertor-Kavalier",
+      47.803989,
+      13.049864,
+      "Seyir noktası · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pflanzerei Schallmoos",
+      47.810395,
+      13.051715,
+      "Bahçe · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Schulgarten",
+      47.791276,
+      13.054998,
+      "Bahçe · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Schanzlpark",
+      47.796227,
+      13.053067,
+      "Park · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Alter Markt Square",
+      47.7996,
+      13.045,
+      "Pazar · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Grünmarkt am Universitätsplatz",
+      47.799388,
+      13.043486,
+      "Pazar · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Bio-Bauernmarkt am Kajetanerplatz",
+      47.796692,
+      13.051978,
+      "Pazar · Hohensalzburg Kalesi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Innsbruck",
+  "about": "Altın Çatı’dan teleferikle dakikalar içinde Alp yamaçlarına çıkılan Tirol kenti.",
+  "tour": [
+   "Golden Roof",
+   "Triumphal Arch"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Golden Roof",
+      47.2686,
+      11.3933,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hofburg, Innsbruck",
+      47.268864,
+      11.394899,
+      "Tarihî yapı · Golden Roof ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Alpenzoo",
+      47.281726,
+      11.397726,
+      "Gezi noktası · Golden Roof ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Hofgarten",
+      47.27153,
+      11.39719,
+      "Gezi noktası · Golden Roof ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Triumphal Arch",
+      47.262591,
+      11.394785,
+      "Gezi noktası · Golden Roof ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Bergiselschanze",
+      47.246666,
+      11.399278,
+      "Gezi noktası · Golden Roof ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Ambras Kalesi",
+      47.255755,
+      11.434033,
+      "Tarihî yapı · Golden Roof ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Simay",
+      47.266109,
+      11.389109,
+      "Restoran · Golden Roof ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Yummy Noodles",
+      47.266817,
+      11.391978,
+      "Restoran · Golden Roof ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "FloJos",
+      47.26774,
+      11.391882,
+      "Restoran · Golden Roof ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Shere Punjab",
+      47.269765,
+      11.39079,
+      "Restoran · Golden Roof ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bergisel Sky Panorama Café",
+      47.24675,
+      11.39974,
+      "Kafe · Golden Roof ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "zum Glockengießer",
+      47.271797,
+      11.384717,
+      "Kafe · Golden Roof ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Kaffeehaus zum Grossen Gott",
+      47.268179,
+      11.371499,
+      "Kafe · Golden Roof ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Lans",
+      47.240278,
+      11.418333,
+      "Seyir noktası · Golden Roof ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Natterer See",
+      47.237269,
+      11.341239,
+      "Seyir noktası · Golden Roof ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Nordkette",
+      47.3,
+      11.35,
+      "Tepe · Golden Roof ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanical Garden",
+      47.267852,
+      11.379781,
+      "Bahçe · Golden Roof ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Veldidenapark",
+      47.257789,
+      11.395043,
+      "Park · Golden Roof ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Herlinde-Pissarek-Hudelist-Platz",
+      47.268303,
+      11.396497,
+      "Park · Golden Roof ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kaufhaus Tyrol",
+      47.265481,
+      11.39522,
+      "Alışveriş · Golden Roof ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Völs",
+      47.25,
+      11.333333,
+      "Pazar · Golden Roof ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Bauernmarkt Alte Markthalle",
+      47.266857,
+      11.389067,
+      "Pazar · Golden Roof ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Graz",
+  "about": "Schlossberg’deki saat kulesi ile uzaylıya benzeyen Kunsthaus’u karşı karşıya getiren şehir.",
+  "tour": [
+   "Kunsthaus",
+   "The Schlossberg"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kunsthaus",
+      47.071111,
+      15.434444,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Schlossberg",
+      47.075002,
+      15.436883,
+      "Gezi noktası · Kunsthaus ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Murinsel",
+      47.073056,
+      15.434444,
+      "Gezi noktası · Kunsthaus ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Clock Tower",
+      47.073537,
+      15.437729,
+      "Gezi noktası · Kunsthaus ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Eggenberg Şatosu",
+      47.0739,
+      15.3913,
+      "Tarihî yapı · Kunsthaus ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Joanneum Museum of Styria",
+      47.068393,
+      15.437955,
+      "Müze · Kunsthaus ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Glockenspiel",
+      47.071171,
+      15.441304,
+      "Gezi noktası · Kunsthaus ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zum Jausnstadl",
+      47.066412,
+      15.432264,
+      "Restoran · Kunsthaus ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Gösser Bräu",
+      47.066949,
+      15.43779,
+      "Restoran · Kunsthaus ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Vina",
+      47.067967,
+      15.437805,
+      "Restoran · Kunsthaus ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Artis",
+      47.068993,
+      15.439054,
+      "Restoran · Kunsthaus ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Melody",
+      47.068722,
+      15.423485,
+      "Kafe · Kunsthaus ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Internet Cafe",
+      47.069632,
+      15.423759,
+      "Kafe · Kunsthaus ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Schweitzer",
+      47.064049,
+      15.430099,
+      "Kafe · Kunsthaus ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Thaler See",
+      47.07,
+      15.366944,
+      "Seyir noktası · Kunsthaus ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Rettenbachklamm",
+      47.1106,
+      15.4819,
+      "Seyir noktası · Kunsthaus ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Reinerkogel",
+      47.094411,
+      15.433308,
+      "Tepe · Kunsthaus ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Volksgarten",
+      47.073555,
+      15.427196,
+      "Park · Kunsthaus ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Garten Priesterseminar",
+      47.071934,
+      15.440458,
+      "Bahçe · Kunsthaus ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "City Park",
+      47.060461,
+      15.426916,
+      "Park · Kunsthaus ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Manufactum",
+      47.07132,
+      15.436456,
+      "Mağaza · Kunsthaus ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Kastner und Öhler",
+      47.071883,
+      15.436746,
+      "Mağaza · Kunsthaus ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Bauernmarkt Kaiser-Josef-Platz",
+      47.068525,
+      15.446697,
+      "Pazar · Kunsthaus ile kuş uçuşu yaklaşık 970 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hallstatt",
+  "about": "Göl ile dağ arasındaki dar kıyıya sıkışmış, tuz madeniyle bilinen köy.",
+  "tour": [
+   "Hallstatt Museum",
+   "Rudolfsturm"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hallstatt Museum",
+      47.5619,
+      13.649,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ossuary",
+      47.563638,
+      13.64868,
+      "Gezi noktası · Hallstatt Museum ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Rudolfsturm",
+      47.5611,
+      13.6431,
+      "Gezi noktası · Hallstatt Museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Christuskirche",
+      47.562714,
+      13.649531,
+      "İbadethane · Hallstatt Museum ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Schloss Grub",
+      47.5621,
+      13.6642,
+      "Tarihî yapı · Hallstatt Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Hallstatt - Salt mine",
+      47.5648,
+      13.6313,
+      "Müze · Hallstatt Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Salzwelten",
+      47.563621,
+      13.636649,
+      "Gezi noktası · Hallstatt Museum ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Burgerman The Station",
+      47.555834,
+      13.645823,
+      "Restoran · Hallstatt Museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Marktbeisl Zur Ruth",
+      47.56209,
+      13.64948,
+      "Restoran · Hallstatt Museum ile kuş uçuşu yaklaşık 40 m mesafede."
+     ],
+     [
+      "Pizzeria Jugendherberg",
+      47.56225,
+      13.64863,
+      "Restoran · Hallstatt Museum ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Restaurant am See",
+      47.562372,
+      13.64973,
+      "Restoran · Hallstatt Museum ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Seecafé Frundsberg",
+      47.556365,
+      13.648131,
+      "Kafe · Hallstatt Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Muk's Schmankerl",
+      47.559446,
+      13.647369,
+      "Kafe · Hallstatt Museum ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hallstätter See",
+      47.578611,
+      13.660556,
+      "Seyir noktası · Hallstatt Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Hallstatt-Dachstein Salzkammergut cultural landscape",
+      47.5594,
+      13.6464,
+      "Seyir noktası · Hallstatt Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Hirlatzhöhle",
+      47.5452,
+      13.6324,
+      "Seyir noktası · Hallstatt Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Freizeitzentrum Hallstatt",
+      47.546455,
+      13.664106,
+      "Park · Hallstatt Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hallstatt",
+      47.555833,
+      13.646667,
+      "Pazar · Hallstatt Museum ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Smile Gift-Shop Hallstatt",
+      47.557552,
+      13.646967,
+      "Hediyelik eşya · Hallstatt Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Benediktiner Seifenmanufaktur & Salzkontor",
+      47.561082,
+      13.648211,
+      "Hediyelik eşya · Hallstatt Museum ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

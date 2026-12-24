@@ -1,0 +1,714 @@
+[
+ {
+  "city": "Rotterdam",
+  "about": "Küp evleri, Markthal’i ve limanıyla ülkenin modern mimarlık vitrini.",
+  "tour": [
+   "Museum Boijmans Van Beuningen",
+   "Kunsthal"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museum Boijmans Van Beuningen",
+      51.914215,
+      4.473341,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kunsthal",
+      51.910778,
+      4.473444,
+      "Müze · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Wereldmuseum Rotterdam",
+      51.90778,
+      4.48028,
+      "Müze · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Montevideo",
+      51.903611,
+      4.485556,
+      "Gezi noktası · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Natuurhistorisch Museum Rotterdam",
+      51.910556,
+      4.472222,
+      "Müze · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Mevlânâ Camii, Rotterdam",
+      51.921194,
+      4.441722,
+      "İbadethane · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "St. Laurentius",
+      51.914167,
+      4.4575,
+      "İbadethane · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Munzur",
+      51.927116,
+      4.475062,
+      "Restoran · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Curry Heaven",
+      51.927371,
+      4.487384,
+      "Restoran · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Urban tapri",
+      51.924436,
+      4.479268,
+      "Restoran · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Garam Masala",
+      51.924281,
+      4.478699,
+      "Restoran · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jamin",
+      51.921671,
+      4.476231,
+      "Şekerleme dükkânı · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Coco & Sebas",
+      51.924837,
+      4.469086,
+      "Çikolata dükkânı · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Candy Empire",
+      51.917598,
+      4.475019,
+      "Şekerleme dükkânı · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Euromast",
+      51.905389,
+      4.466583,
+      "Seyir noktası · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Erfgoedhavens Rotterdam",
+      51.920165,
+      4.495468,
+      "Liman · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Veerhaven",
+      51.907386,
+      4.478667,
+      "Liman · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bijenvallei",
+      51.924814,
+      4.453073,
+      "Bahçe · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Daktuin",
+      51.911208,
+      4.467182,
+      "Bahçe · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "DakAkker",
+      51.925465,
+      4.476698,
+      "Bahçe · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "De Bijenkorf",
+      51.920248,
+      4.478871,
+      "Mağaza · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Binnenrotte",
+      51.921939,
+      4.486257,
+      "Pazar · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "De Groene Passage",
+      51.923871,
+      4.48813,
+      "Alışveriş merkezi · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Utrecht",
+  "about": "Dom Kulesi’nin çevresinde, su seviyesindeki rıhtım kafeleriyle bilinen kanal kenti.",
+  "tour": [
+   "Centraal Museum",
+   "Nederlands Spoorwegmuseum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Centraal Museum",
+      52.083333,
+      5.125833,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rietveld Schröder Evi",
+      52.085333,
+      5.147597,
+      "Gezi noktası · Centraal Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Van Speelklok tot Pierement Müzesi",
+      52.090292,
+      5.118899,
+      "Müze · Centraal Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Domtoren",
+      52.090679,
+      5.121297,
+      "Gezi noktası · Centraal Museum ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Museum Catharijneconvent",
+      52.087222,
+      5.124167,
+      "Müze · Centraal Museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Nederlands Spoorwegmuseum",
+      52.087222,
+      5.131389,
+      "Müze · Centraal Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Pieterskerk",
+      52.091389,
+      5.124444,
+      "Gezi noktası · Centraal Museum ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Stadskasteel Oudaen",
+      52.092868,
+      5.11673,
+      "Restoran · Centraal Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Broodje Mario",
+      52.09219,
+      5.117089,
+      "Restoran · Centraal Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Bigoli",
+      52.092732,
+      5.119213,
+      "Restoran · Centraal Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "El Greco",
+      52.092442,
+      5.119937,
+      "Restoran · Centraal Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café De Zaak",
+      52.092105,
+      5.120279,
+      "Kafe · Centraal Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Il Mulino",
+      52.098758,
+      5.114055,
+      "Dondurmacı · Centraal Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bakkerij Brandsma",
+      52.098742,
+      5.120246,
+      "Fırın · Centraal Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Passantenhaven Weerdsluis",
+      52.096864,
+      5.114146,
+      "Liman · Centraal Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Uitzichtheuvel De Schaal",
+      52.10125,
+      5.127177,
+      "Seyir noktası · Centraal Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Passantenhaven Catharijnesingel",
+      52.085661,
+      5.11839,
+      "Liman · Centraal Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Park Lepelenburg",
+      52.089386,
+      5.128437,
+      "Park · Centraal Museum ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "'t Groentje",
+      52.098109,
+      5.116625,
+      "Bahçe · Centraal Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Park Nieuweroord",
+      52.086811,
+      5.114034,
+      "Park · Centraal Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Vredenburg",
+      52.092009,
+      5.114688,
+      "Pazar · Centraal Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Lapjesmarkt",
+      52.095344,
+      5.120788,
+      "Pazar · Centraal Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Bloemenmarkt",
+      52.093673,
+      5.121217,
+      "Pazar · Centraal Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lahey",
+  "about": "Mauritshuis’teki tabloları ve Scheveningen kumsalını aynı güne sığdırabileceğin yönetim merkezi.",
+  "tour": [
+   "Mauritshuis",
+   "Paleis Noordeinde"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mauritshuis",
+      52.08043,
+      4.31426,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Paleis Noordeinde",
+      52.08098,
+      4.3066,
+      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Barış Sarayı",
+      52.08659,
+      4.29525,
+      "Tarihî yapı · Mauritshuis ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Binnenhof",
+      52.07962,
+      4.31337,
+      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Grote Kerk",
+      52.077393,
+      4.307185,
+      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Lange Voorhout",
+      52.08315,
+      4.3134,
+      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Kunstmuseum Den Haag",
+      52.08972,
+      4.28072,
+      "Müze · Mauritshuis ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bodega de Posthoorn",
+      52.08222,
+      4.31316,
+      "Restoran · Mauritshuis ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Calla's",
+      52.08665,
+      4.3131,
+      "Restoran · Mauritshuis ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Poentjak",
+      52.08087,
+      4.3088,
+      "Restoran · Mauritshuis ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Dagelijks Lekker",
+      52.07817,
+      4.313478,
+      "Restoran · Mauritshuis ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Momfer de Mol",
+      52.0791,
+      4.30739,
+      "Kafe · Mauritshuis ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Paard van Troje and Paard Café",
+      52.07458,
+      4.30778,
+      "Kafe · Mauritshuis ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "The Chocolate Shop",
+      52.081959,
+      4.306045,
+      "Çikolata dükkânı · Mauritshuis ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Panorama Mesdag",
+      52.085,
+      4.30426,
+      "Seyir noktası · Mauritshuis ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Oude Mannenberg",
+      52.086683,
+      4.324762,
+      "Seyir noktası · Mauritshuis ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Verheeskade schepen aanlegplaats",
+      52.065087,
+      4.321371,
+      "Liman · Mauritshuis ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Madurodam",
+      52.099403,
+      4.297558,
+      "Park · Mauritshuis ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Palace Gardens",
+      52.08105,
+      4.30434,
+      "Bahçe · Mauritshuis ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Tuin der Hesperiden",
+      52.073627,
+      4.30722,
+      "Bahçe · Mauritshuis ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The American Book Center",
+      52.07882,
+      4.3149,
+      "Alışveriş · Mauritshuis ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "De Bijenkorf",
+      52.07646,
+      4.31276,
+      "Alışveriş · Mauritshuis ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Noordeinde",
+      52.0817,
+      4.3065,
+      "Alışveriş · Mauritshuis ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Haarlem",
+  "about": "Grote Markt çevresinde yürüyerek gezilen, Amsterdam’dan daha sakin bir tarihî kent.",
+  "tour": [
+   "Teylers' Museum",
+   "Frans Hals Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Teylers' Museum",
+      52.380556,
+      4.640278,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grote Kerk",
+      52.38131,
+      4.637359,
+      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Frans Hals Museum",
+      52.376667,
+      4.633333,
+      "Müze · Teylers' Museum ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Rooms-Katholieke Kathedrale Basiliek Sint Bavo",
+      52.376529,
+      4.622133,
+      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Vleeshal",
+      52.381094,
+      4.636161,
+      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Hoofdwacht",
+      52.381685,
+      4.636469,
+      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Museum het Dolhuys",
+      52.39028,
+      4.63778,
+      "Müze · Teylers' Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La-Plume",
+      52.380599,
+      4.638167,
+      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Babbels",
+      52.380078,
+      4.637846,
+      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "El Pincho (tapas)",
+      52.381332,
+      4.638323,
+      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "De Kloosterkeuken",
+      52.378545,
+      4.640331,
+      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffeedate",
+      52.380752,
+      4.63498,
+      "Kafe · Teylers' Museum ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Studentencafé de Koning",
+      52.379254,
+      4.637621,
+      "Kafe · Teylers' Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Eet-Biercafé Bruxelles",
+      52.383041,
+      4.636625,
+      "Kafe · Teylers' Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zuid-Kennemerland National Park",
+      52.396199,
+      4.592096,
+      "Milli park · Teylers' Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Hortus Medicus, Haarlem",
+      52.381428,
+      4.633484,
+      "Bahçe · Teylers' Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Bruiningshofje",
+      52.38005,
+      4.631665,
+      "Bahçe · Teylers' Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Vrijdagmarkt",
+      52.37706,
+      4.649942,
+      "Pazar · Teylers' Museum ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Antiek De Provenier",
+      52.377734,
+      4.63085,
+      "Antikacı · Teylers' Museum ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "De Vries & De Vries",
+      52.380478,
+      4.639251,
+      "Antikacı · Teylers' Museum ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

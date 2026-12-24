@@ -1,0 +1,738 @@
+[
+ {
+  "city": "Helsinki",
+  "about": "Senato Meydanı, tasarım mahallesi ve Suomenlinna adalarıyla Baltık kıyısındaki başkent.",
+  "tour": [
+   "Helsinki Katedrali",
+   "Ateneum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Helsinki Katedrali",
+      60.170378,
+      24.952177,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ateneum",
+      60.170085,
+      24.943979,
+      "Müze · Helsinki Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Senato Meydanı",
+      60.169472,
+      24.952278,
+      "Gezi noktası · Helsinki Katedrali ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Kiasma",
+      60.171667,
+      24.936944,
+      "Müze · Helsinki Katedrali ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Finlandiya Ulusal Müzesi",
+      60.174979,
+      24.931561,
+      "Müze · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Havis Amanda",
+      60.167576,
+      24.9515,
+      "Anıt · Helsinki Katedrali ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Cumhurbaşkanlığı Sarayı",
+      60.168361,
+      24.95632,
+      "Tarihî yapı · Helsinki Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dragon Phoenix",
+      60.165802,
+      24.951909,
+      "Restoran · Helsinki Katedrali ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Båt Bar & Terrace",
+      60.160619,
+      24.926192,
+      "Restoran · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "NJK",
+      60.161257,
+      24.964129,
+      "Restoran · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Seagrill",
+      60.167,
+      24.958159,
+      "Restoran · Helsinki Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Annan Suklaatehdas",
+      60.160747,
+      24.946684,
+      "Çikolata dükkânı · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kahvila Rakastan",
+      60.17465,
+      24.933547,
+      "Kafe · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kaisaniemen puistokuja 6",
+      60.176819,
+      24.941298,
+      "Kafe · Helsinki Katedrali ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ferry Port",
+      60.167633,
+      24.954913,
+      "Seyir noktası · Helsinki Katedrali ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Hietalahdenaltaan venesatama",
+      60.16103,
+      24.928091,
+      "Liman · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Allastelakka",
+      60.158126,
+      24.931095,
+      "Liman · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Linnanmäki",
+      60.188333,
+      24.940278,
+      "Park · Helsinki Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Arkadian kulmapuisto",
+      60.171014,
+      24.930999,
+      "Park · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Museonpuisto",
+      60.17421,
+      24.930038,
+      "Park · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Muji",
+      60.169375,
+      24.933397,
+      "Mağaza · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "M&S Outlet",
+      60.170635,
+      24.93845,
+      "Mağaza · Helsinki Katedrali ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Fredrikintori",
+      60.162012,
+      24.939845,
+      "Pazar · Helsinki Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Turku",
+  "about": "Aura Nehri boyunca kalesiyle katedrali arasında yürünen eski başkent.",
+  "tour": [
+   "Turku Katedrali",
+   "Swedish Theatre of Turku"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Turku Katedrali",
+      60.4524,
+      22.2783,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Turku Art Museum",
+      60.4541,
+      22.26188,
+      "Müze · Turku Katedrali ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Swedish Theatre of Turku",
+      60.4507,
+      22.266,
+      "Tiyatro · Turku Katedrali ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Aboa Vetus et Ars Nova",
+      60.449844,
+      22.273457,
+      "Gezi noktası · Turku Katedrali ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Turku synagogue",
+      60.455746,
+      22.266539,
+      "İbadethane · Turku Katedrali ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Sibelius Museum",
+      60.4537,
+      22.27748,
+      "Müze · Turku Katedrali ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Turku Kalesi",
+      60.4353,
+      22.2287,
+      "Tarihî yapı · Turku Katedrali ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Taco Nito",
+      60.45013,
+      22.26778,
+      "Restoran · Turku Katedrali ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Rax Buffet",
+      60.45122,
+      22.26536,
+      "Restoran · Turku Katedrali ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Tintå",
+      60.44916,
+      22.27006,
+      "Restoran · Turku Katedrali ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Pub Niska",
+      60.4481,
+      22.26623,
+      "Restoran · Turku Katedrali ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fontana Café",
+      60.44962,
+      22.26859,
+      "Kafe · Turku Katedrali ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Café Qwensel",
+      60.44872,
+      22.26731,
+      "Kafe · Turku Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Cosmic Comic Café",
+      60.45074,
+      22.26944,
+      "Kafe · Turku Katedrali ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kakolanmäki",
+      60.443889,
+      22.245,
+      "Tepe · Turku Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Moikoinen beach",
+      60.4167,
+      22.2506,
+      "Plaj · Turku Katedrali ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Ispoinen Beach",
+      60.41441,
+      22.25957,
+      "Plaj · Turku Katedrali ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Urheilupuisto Sports Park",
+      60.4427,
+      22.2632,
+      "Park · Turku Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Vartiovuorenmäki",
+      60.44829,
+      22.27598,
+      "Park · Turku Katedrali ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Kaupungintalon puisto",
+      60.449274,
+      22.268273,
+      "Park · Turku Katedrali ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Turku Market Hall",
+      60.4497,
+      22.2661,
+      "Pazar · Turku Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Market Square",
+      60.4516,
+      22.2671,
+      "Pazar · Turku Katedrali ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "The Medieval Market",
+      60.4506,
+      22.2759,
+      "Pazar · Turku Katedrali ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tampere",
+  "about": "İki göl arasındaki çağlayanın çevresinde, eski tuğla fabrikaları ve saunalarıyla bilinir.",
+  "tour": [
+   "Moomin Museum",
+   "Tampere Orthodox Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Moomin Museum",
+      61.496018,
+      23.782034,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tampere Cathedral",
+      61.5025,
+      23.7698,
+      "İbadethane · Moomin Museum ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Tampere Mineral Museum",
+      61.49823,
+      23.75105,
+      "Müze · Moomin Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Spy Museum",
+      61.501,
+      23.7608,
+      "Müze · Moomin Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Finnish Labour Museum Werstas",
+      61.501586,
+      23.7596,
+      "Müze · Moomin Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Vapriikki",
+      61.50304,
+      23.76051,
+      "Gezi noktası · Moomin Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Tampere Orthodox Church",
+      61.4952,
+      23.772,
+      "İbadethane · Moomin Museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Näsinneula kulesi",
+      61.50495,
+      23.7433,
+      "Restoran · Moomin Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Subham",
+      61.499,
+      23.766,
+      "Restoran · Moomin Museum ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Pancho Villa",
+      61.49813,
+      23.76904,
+      "Restoran · Moomin Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Rioni",
+      61.49931,
+      23.77122,
+      "Restoran · Moomin Museum ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Board game café Taverna",
+      61.500108,
+      23.770996,
+      "Kafe · Moomin Museum ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Cafe Europa",
+      61.4976,
+      23.7674,
+      "Kafe · Moomin Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Tallipihan Suklaapuoti",
+      61.503459,
+      23.75412,
+      "Çikolata dükkânı · Moomin Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Pyynikki observation tower",
+      61.49639,
+      23.73195,
+      "Seyir noktası · Moomin Museum ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Pyhäjärvi",
+      61.483333,
+      23.666667,
+      "Seyir noktası · Moomin Museum ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Iidesjärvi",
+      61.484028,
+      23.809963,
+      "Seyir noktası · Moomin Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Särkänniemi",
+      61.5048,
+      23.7427,
+      "Park · Moomin Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Koskipuisto Park",
+      61.4997,
+      23.765,
+      "Park · Moomin Museum ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Southern Park",
+      61.4903,
+      23.7534,
+      "Park · Moomin Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Market Hall",
+      61.49715,
+      23.75881,
+      "Pazar · Moomin Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Laukontori",
+      61.4952,
+      23.7611,
+      "Alışveriş · Moomin Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Akateeminen kirjakauppa",
+      61.49852,
+      23.76955,
+      "Alışveriş · Moomin Museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Porvoo",
+  "about": "Nehir kıyısındaki kırmızı ahşap depoları ve küçük kafeleriyle Helsinki’den kolay bir kaçamak.",
+  "tour": [
+   "Porvoo Museum",
+   "Iso Linnamäki"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Porvoo Museum",
+      60.3952,
+      25.6581,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Home of J.L. Runeberg",
+      60.39,
+      25.664,
+      "Gezi noktası · Porvoo Museum ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Porvoo Cathedral",
+      60.3972,
+      25.658,
+      "İbadethane · Porvoo Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Iso Linnamäki",
+      60.39975,
+      25.652202,
+      "Tarihî yapı · Porvoo Museum ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Porvoo Doll and Toy Museum",
+      60.3946,
+      25.6578,
+      "Müze · Porvoo Museum ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Porvoo cathedral chapter house",
+      60.398417,
+      25.657389,
+      "İbadethane · Porvoo Museum ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Näsi Manor",
+      60.393573,
+      25.65584,
+      "Tarihî yapı · Porvoo Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Via Armonia",
+      60.394646,
+      25.664151,
+      "Restoran · Porvoo Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Wanha Laamanni",
+      60.39643,
+      25.65819,
+      "Restoran · Porvoo Museum ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Smiley's Döner",
+      60.393583,
+      25.665292,
+      "Restoran · Porvoo Museum ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Meet District",
+      60.3949,
+      25.6581,
+      "Restoran · Porvoo Museum ile kuş uçuşu yaklaşık 30 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Fanny",
+      60.39582,
+      25.65788,
+      "Kafe · Porvoo Museum ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Cafe Cabriole",
+      60.39293,
+      25.66324,
+      "Kafe · Porvoo Museum ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Porvoo Coffee Roastery",
+      60.39381,
+      25.65821,
+      "Kafe · Porvoo Museum ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Papinjärvi",
+      60.42778,
+      25.69944,
+      "Seyir noktası · Porvoo Museum ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Viksberginjärvi",
+      60.445,
+      25.68,
+      "Seyir noktası · Porvoo Museum ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Tervajärvi",
+      60.38803,
+      25.741327,
+      "Seyir noktası · Porvoo Museum ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kaupunginpuisto",
+      60.393584,
+      25.66749,
+      "Park · Porvoo Museum ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Runeberginpuisto",
+      60.392294,
+      25.661949,
+      "Park · Porvoo Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Kirjapuisto",
+      60.396757,
+      25.667962,
+      "Park · Porvoo Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "K-Citymarket Porvoo",
+      60.39364,
+      25.66089,
+      "Alışveriş · Porvoo Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "K-Market Aleksanterinkatu",
+      60.39334,
+      25.67681,
+      "Pazar · Porvoo Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Kellarikirppis",
+      60.39532,
+      25.66275,
+      "Alışveriş · Porvoo Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

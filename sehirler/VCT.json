@@ -1,0 +1,554 @@
+[
+ {
+  "city": "Bequia",
+  "about": "Admiralty Koyu ve tekne ustalarıyla küçük ada.",
+  "tour": [
+   "Admiralty Bay",
+   "Rocky Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bequia Heritage Museum",
+      12.991971,
+      -61.232225,
+      "Müze · Admiralty Bay ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "The Old Hegg Turtle Sanctuary",
+      13.026138,
+      -61.214082,
+      "Gezi noktası · Admiralty Bay ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "St Mary the Virgin Anglican Church",
+      13.009236,
+      -61.235583,
+      "İbadethane · Admiralty Bay ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "St Miichael`s Catholic Church",
+      13.013725,
+      -61.241457,
+      "İbadethane · Admiralty Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Papa's",
+      13.0121,
+      -61.23797,
+      "Restoran · Admiralty Bay ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Fig Tree",
+      13.00633,
+      -61.238072,
+      "Restoran · Admiralty Bay ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Tommy's",
+      13.008718,
+      -61.236173,
+      "Restoran · Admiralty Bay ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "The Green Boley",
+      13.00715,
+      -61.237852,
+      "Restoran · Admiralty Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Marianne's Ice Cream",
+      13.007553,
+      -61.237755,
+      "Dondurmacı · Admiralty Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Admiralty Bay",
+      13.00523,
+      -61.24745,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Princess Margaret Bay",
+      13.001667,
+      -61.241667,
+      "Seyir noktası · Admiralty Bay ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Rocky Bay",
+      13.011111,
+      -61.247778,
+      "Seyir noktası · Admiralty Bay ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bayshore Mall",
+      13.011175,
+      -61.235695,
+      "Alışveriş merkezi · Admiralty Bay ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Pat & Noel's Craft Shop",
+      13.001876,
+      -61.240582,
+      "Hediyelik eşya · Admiralty Bay ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Union Island",
+  "about": "Tobago Cays teknelerinin kalktığı güney adası.",
+  "tour": [
+   "Fort Basin",
+   "Mount Taboi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fort Basin",
+      12.585664,
+      -61.447526,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Union Island Anglican Church",
+      12.594355,
+      -61.435536,
+      "İbadethane · Fort Basin ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "St.Joseph Catholic Church",
+      12.591785,
+      -61.421556,
+      "İbadethane · Fort Basin ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sparrow's Beach Club",
+      12.604255,
+      -61.425816,
+      "Restoran · Fort Basin ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Paradies View Beach Bar and Restaurant",
+      12.604412,
+      -61.447043,
+      "Restoran · Fort Basin ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Sunset Cove Bar and Restaurant",
+      12.60547,
+      -61.447343,
+      "Restoran · Fort Basin ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "The Grill",
+      12.594339,
+      -61.419287,
+      "Restoran · Fort Basin ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Taboi",
+      12.59603,
+      -61.44271,
+      "Tepe · Fort Basin ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Point Lookout Fort",
+      12.60203,
+      -61.415484,
+      "Seyir noktası · Fort Basin ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Ashton Marina (Abandoned)",
+      12.588172,
+      -61.434093,
+      "Liman · Fort Basin ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "SusGren Bird Tower",
+      12.590811,
+      -61.432613,
+      "Park · Fort Basin ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Hugh Mulzac Square",
+      12.596811,
+      -61.417335,
+      "Park · Fort Basin ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Georgetown",
+  "about": "La Soufrière Yanardağı’na giden doğu kıyısı kasabası.",
+  "tour": [
+   "La Soufrière",
+   "Turnoff to La Soufriere"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rabacca Bridge",
+      13.300991,
+      -61.117233,
+      "Gezi noktası · La Soufrière ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ],
+     [
+      "Turnoff to La Soufriere",
+      13.30262,
+      -61.117877,
+      "Gezi noktası · La Soufrière ile kuş uçuşu yaklaşık 7,9 km mesafede."
+     ],
+     [
+      "Georgetown Methodist Church",
+      13.28026,
+      -61.117442,
+      "İbadethane · La Soufrière ile kuş uçuşu yaklaşık 9,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fish",
+      13.2844,
+      -61.105034,
+      "Hızlı yemek · La Soufrière ile kuş uçuşu yaklaşık 10,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "La Soufrière",
+      13.333333,
+      -61.183333,
+      "Yanardağ · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Georgetown Mall",
+      13.28522,
+      -61.116868,
+      "Alışveriş merkezi · La Soufrière ile kuş uçuşu yaklaşık 9,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Barrouallie",
+  "about": "Siyah kumlu batı kıyısında balıkçı kasabası.",
+  "tour": [
+   "Byahaut Bat Cave",
+   "Grand Bonhomme"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pirates of the Caribbean Movie Set Location",
+      13.246739,
+      -61.271278,
+      "Gezi noktası · Byahaut Bat Cave ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rock-Side Cafe",
+      13.245016,
+      -61.27418,
+      "Restoran · Byahaut Bat Cave ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Cumberland Beach & Recreation Park",
+      13.266126,
+      -61.259594,
+      "Restoran · Byahaut Bat Cave ile kuş uçuşu yaklaşık 8,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Byahaut Bat Cave",
+      13.186389,
+      -61.263056,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grand Bonhomme",
+      13.233333,
+      -61.233333,
+      "Tepe · Byahaut Bat Cave ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Anchorage",
+      13.247783,
+      -61.271047,
+      "Liman · Byahaut Bat Cave ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Wallilabou Heritage Park",
+      13.247789,
+      -61.261198,
+      "Park · Byahaut Bat Cave ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mustique",
+  "about": "Özel villaları ve sakin kumsallarıyla bilinen ada.",
+  "tour": [
+   "Black Sand Beach",
+   "Monument Colin Tennant"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monument Colin Tennant",
+      12.884275,
+      -61.185104,
+      "Anıt · Black Sand Beach ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The View",
+      12.882816,
+      -61.188553,
+      "Restoran · Black Sand Beach ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Basil's Bar",
+      12.880677,
+      -61.188236,
+      "Restoran · Black Sand Beach ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Mystique Island Supplies",
+      12.883579,
+      -61.188065,
+      "Restoran · Black Sand Beach ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sweetie Pie Bakery",
+      12.881901,
+      -61.18844,
+      "Fırın · Black Sand Beach ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Black Sand Beach",
+      12.86025,
+      -61.18505,
+      "Plaj · Şehir turunun başlangıcı."
+     ],
+     [
+      "Britannia Bay",
+      12.879291,
+      -61.188955,
+      "Su kıyısı · Black Sand Beach ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fishmarket",
+      12.881744,
+      -61.189116,
+      "Pazar · Black Sand Beach ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Mustique Depot",
+      12.881038,
+      -61.18505,
+      "Mağaza · Black Sand Beach ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Canouan",
+  "about": "Resiflerle çevrili küçük Grenadin adası.",
+  "tour": [
+   "Riley Hill",
+   "Grand Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St Micheal All Angels",
+      12.70306,
+      -61.327057,
+      "İbadethane · Riley Hill ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Wells of living Water",
+      12.701123,
+      -61.337491,
+      "İbadethane · Riley Hill ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sea Grapes Restaurant and Bar",
+      12.70319,
+      -61.329154,
+      "Restoran · Riley Hill ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Pompey's Restaurant and Bar",
+      12.701223,
+      -61.333526,
+      "Restoran · Riley Hill ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "The mangrove Restaurant and Bar",
+      12.701558,
+      -61.333194,
+      "Restoran · Riley Hill ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Glimpses Restaurant and Bar",
+      12.702578,
+      -61.328929,
+      "Restoran · Riley Hill ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Riley Hill",
+      12.70439,
+      -61.32494,
+      "Tepe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grand Bay",
+      12.703698,
+      -61.332024,
+      "Liman · Riley Hill ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Anchorage",
+      12.727853,
+      -61.333242,
+      "Liman · Riley Hill ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

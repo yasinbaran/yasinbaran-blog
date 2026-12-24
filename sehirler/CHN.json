@@ -1,0 +1,702 @@
+[
+ {
+  "city": "Şanghay",
+  "about": "Bund kıyısındaki eski cephelerle Pudong gökdelenlerinin karşılıklı durduğu liman şehri.",
+  "tour": [
+   "Şanghay Müzesi",
+   "Shanghai Grand Theatre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Şanghay Müzesi",
+      31.230278,
+      121.470556,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "People's Square",
+      31.2309,
+      121.4703,
+      "Gezi noktası · Şanghay Müzesi ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Shanghai Grand Theatre",
+      31.232,
+      121.467,
+      "Tiyatro · Şanghay Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Shanghai Urban Planning Exhibition Center",
+      31.233368,
+      121.47048,
+      "Müze · Şanghay Müzesi ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "City God Temple of Shanghai",
+      31.227778,
+      121.488056,
+      "İbadethane · Şanghay Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Jade Buddha Temple",
+      31.243333,
+      121.440278,
+      "İbadethane · Şanghay Müzesi ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Jing'an Temple",
+      31.225,
+      121.440833,
+      "İbadethane · Şanghay Müzesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Godly",
+      31.23272,
+      121.464082,
+      "Restoran · Şanghay Müzesi ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Da Hu Chun (Yunnan South Road Branch)",
+      31.229394,
+      121.47649,
+      "Restoran · Şanghay Müzesi ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Chalet Plus Bar & Grill",
+      31.229601,
+      121.480213,
+      "Restoran · Şanghay Müzesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Saima Restaurant",
+      31.232518,
+      121.466528,
+      "Restoran · Şanghay Müzesi ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "M&M's World",
+      31.236692,
+      121.471555,
+      "Şekerleme dükkânı · Şanghay Müzesi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "THE LOUNGE",
+      31.241683,
+      121.465268,
+      "Kafe · Şanghay Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "CoCo",
+      31.241334,
+      121.46287,
+      "Kafe · Şanghay Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Taiping Lake",
+      31.221862,
+      121.472295,
+      "Su kıyısı · Şanghay Müzesi ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Yuyuan Bahçesi",
+      31.229167,
+      121.4875,
+      "Bahçe · Şanghay Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Music Square",
+      31.228899,
+      121.473293,
+      "Park · Şanghay Müzesi ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Rose Garden",
+      31.219922,
+      121.463444,
+      "Bahçe · Şanghay Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marriage Market",
+      31.234183,
+      121.46817,
+      "Pazar · Şanghay Müzesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "CapitaLand",
+      31.234133,
+      121.472155,
+      "Mağaza · Şanghay Müzesi ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Shanghai First Foodhall",
+      31.237252,
+      121.472279,
+      "Mağaza · Şanghay Müzesi ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Xi'an",
+  "about": "Surlarının üstünde bisiklete binilen, Müslüman mahallesi ve Terakota Ordusu’yla ünlü kent.",
+  "tour": [
+   "Şian Ulu Camii",
+   "Bell Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Şian Ulu Camii",
+      34.2634,
+      108.93661,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Xi'an City Wall",
+      34.25343,
+      108.942337,
+      "Gezi noktası · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Drum Tower",
+      34.26176,
+      108.93892,
+      "Gezi noktası · Şian Ulu Camii ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Bell Tower",
+      34.26096,
+      108.94233,
+      "Gezi noktası · Şian Ulu Camii ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Stel Ormanı",
+      34.255,
+      108.948056,
+      "Müze · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Büyük Vahşi Kaz Pagodası",
+      34.218248,
+      108.961963,
+      "İbadethane · Şian Ulu Camii ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Xi'an Museum",
+      34.238941,
+      108.935543,
+      "Müze · Şian Ulu Camii ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Seine",
+      34.25942,
+      108.94275,
+      "Restoran · Şian Ulu Camii ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Lao Sun Jia",
+      34.259032,
+      108.948544,
+      "Restoran · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Nanliu Alley night market",
+      34.257464,
+      108.951714,
+      "Restoran · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Yongxingfang",
+      34.2619,
+      108.9643,
+      "Restoran · Şian Ulu Camii ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "De Fu Lou Cafe & Bar",
+      34.256044,
+      108.939397,
+      "Kafe · Şian Ulu Camii ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Small World Cafe",
+      34.252182,
+      108.95088,
+      "Kafe · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Candy Here",
+      34.264541,
+      108.938917,
+      "Şekerleme dükkânı · Şian Ulu Camii ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dayu Mountains",
+      34.266667,
+      108.9,
+      "Tepe · Şian Ulu Camii ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Daming Palace National Heritage Park",
+      34.2895,
+      108.9601,
+      "Park · Şian Ulu Camii ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Xincheng Square",
+      34.265512,
+      108.949528,
+      "Park · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Revolution Park",
+      34.273172,
+      108.953546,
+      "Park · Şian Ulu Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Century Ginwa",
+      34.262,
+      108.94083,
+      "Alışveriş · Şian Ulu Camii ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "South Street",
+      34.2589,
+      108.9424,
+      "Alışveriş · Şian Ulu Camii ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "East Street",
+      34.2611,
+      108.9456,
+      "Alışveriş · Şian Ulu Camii ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Chengdu",
+  "about": "Çayevleri, acı biberli mutfağı ve panda üretim merkeziyle bilinen Siçuan başkenti.",
+  "tour": [
+   "Jinli Ancient Street",
+   "People's Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jinli Ancient Street",
+      30.648473,
+      104.047503,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tianfu Square",
+      30.657349,
+      104.065837,
+      "Gezi noktası · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Du Fu's Thatched Cottage",
+      30.66272,
+      104.02603,
+      "Gezi noktası · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Sichuan Art Museum",
+      30.661044,
+      104.059054,
+      "Müze · Jinli Ancient Street ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Yongling Mausoleum",
+      30.67698,
+      104.04478,
+      "Gezi noktası · Jinli Ancient Street ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Anshun Bridge",
+      30.644056,
+      104.083444,
+      "Gezi noktası · Jinli Ancient Street ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Jinsha Archaeological Site",
+      30.68362,
+      104.01106,
+      "Tarihî kalıntılar · Jinli Ancient Street ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lao Ma Ti Hua",
+      30.6639,
+      104.0613,
+      "Restoran · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Pansunshi",
+      30.659712,
+      104.079623,
+      "Restoran · Jinli Ancient Street ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Taolin Restaurant (Wuhouci Branch)",
+      30.64468,
+      104.058466,
+      "Restoran · Jinli Ancient Street ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Lao Chengdu Yi Cheng Xian San Yang Mian",
+      30.6722,
+      104.0565,
+      "Restoran · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Maan Coffee",
+      30.648453,
+      104.064758,
+      "Kafe · Jinli Ancient Street ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "M Stand",
+      30.658615,
+      104.064329,
+      "Kafe · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Youth Zone 88 Cafe and Vegetative Lifestyle Store",
+      30.649335,
+      104.075369,
+      "Kafe · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tianfu Panda Tower",
+      30.66444,
+      104.09222,
+      "Seyir noktası · Jinli Ancient Street ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "People's Park",
+      30.65926,
+      104.05494,
+      "Park · Jinli Ancient Street ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Chengdu Culture Park",
+      30.66293,
+      104.04168,
+      "Park · Jinli Ancient Street ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Babao Square",
+      30.674747,
+      104.058273,
+      "Park · Jinli Ancient Street ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Taikoo Li Chengdu",
+      30.654826,
+      104.083441,
+      "Alışveriş · Jinli Ancient Street ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Chunxi Road area",
+      30.65876,
+      104.07415,
+      "Alışveriş · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Lotus Wholesale Market",
+      30.639116,
+      104.069396,
+      "Pazar · Jinli Ancient Street ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hangzhou",
+  "about": "Batı Gölü çevresindeki pagodalar ve çay bahçeleriyle tanınır.",
+  "tour": [
+   "Batı Gölü",
+   "Three Ponds Mirroring the Moon"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Spring Dawn at Su Causeway",
+      30.2484,
+      120.1327,
+      "Gezi noktası · Batı Gölü ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Zhejiang Provincial Museum",
+      30.253472,
+      120.138611,
+      "Müze · Batı Gölü ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Lingering Snow on Broken Bridge",
+      30.2609,
+      120.14694,
+      "Gezi noktası · Batı Gölü ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Three Ponds Mirroring the Moon",
+      30.2415,
+      120.1411,
+      "Gezi noktası · Batı Gölü ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Fenghuang Temple",
+      30.24808,
+      120.16588,
+      "İbadethane · Batı Gölü ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Zhejiang Museum of Natural History",
+      30.278754,
+      120.160202,
+      "Müze · Batı Gölü ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Wenlan Pavilion",
+      30.253302,
+      120.137856,
+      "Gezi noktası · Batı Gölü ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lou Wai Lou",
+      30.2528,
+      120.1377,
+      "Restoran · Batı Gölü ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Qiantang Chongjin Noodle Restaurant",
+      30.2493,
+      120.1594,
+      "Restoran · Batı Gölü ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "hu qing yu tang yao shan",
+      30.237139,
+      120.151978,
+      "Restoran · Batı Gölü ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Indian Kitchen",
+      30.237602,
+      120.151366,
+      "Restoran · Batı Gölü ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Forget cafe and chocolat",
+      30.261801,
+      120.145438,
+      "Kafe · Batı Gölü ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "IW COFFEE",
+      30.244081,
+      120.153034,
+      "Kafe · Batı Gölü ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "La Luna",
+      30.251973,
+      120.155808,
+      "Kafe · Batı Gölü ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Batı Gölü",
+      30.2375,
+      120.140833,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Autumn Moon over the Calm Lake",
+      30.254202,
+      120.141613,
+      "Seyir noktası · Batı Gölü ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mid-Lake Pavilion",
+      30.24854,
+      120.1397,
+      "Seyir noktası · Batı Gölü ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Solidary Hill And Zhongshan Park",
+      30.25492,
+      120.13763,
+      "Park · Batı Gölü ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Hupao Spring",
+      30.2119,
+      120.12981,
+      "Park · Batı Gölü ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Hangzhou Botanical Garden",
+      30.2722,
+      120.171,
+      "Bahçe · Batı Gölü ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gonglian City Centre",
+      30.25701,
+      120.159965,
+      "Alışveriş merkezi · Batı Gölü ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Hangzhou Tower",
+      30.274913,
+      120.156806,
+      "Mağaza · Batı Gölü ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Intime",
+      30.271341,
+      120.159311,
+      "Mağaza · Batı Gölü ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

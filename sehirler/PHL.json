@@ -1,0 +1,910 @@
+[
+ {
+  "city": "Cebu",
+  "about": "Macellan Haçı ve bazilikasıyla Visayas’ın merkezi.",
+  "tour": [
+   "Magellan's Cross",
+   "Fort San Pedro"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Magellan's Cross",
+      10.29359,
+      123.90195,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fort San Pedro",
+      10.29253,
+      123.90586,
+      "Tarihî yapı · Magellan's Cross ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Basilica of Santo Niño",
+      10.294019,
+      123.901472,
+      "İbadethane · Magellan's Cross ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Cebu Provincial Museum",
+      10.303611,
+      123.906389,
+      "Müze · Magellan's Cross ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "The Chinese Taoist Temple",
+      10.333611,
+      123.888056,
+      "İbadethane · Magellan's Cross ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Jose R. Gullas Halad Museum",
+      10.296973,
+      123.902124,
+      "Müze · Magellan's Cross ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Yap-Sandiego Ancestral House",
+      10.29929,
+      123.90399,
+      "Gezi noktası · Magellan's Cross ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cebu IT Park",
+      10.3272,
+      123.9063,
+      "Restoran · Magellan's Cross ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Orange Brutus",
+      10.3107,
+      123.8933,
+      "Restoran · Magellan's Cross ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Alberto's Pizza",
+      10.309,
+      123.8912,
+      "Restoran · Magellan's Cross ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Muvanz Pocherohan And Seafoods",
+      10.311455,
+      123.894959,
+      "Restoran · Magellan's Cross ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Yoyi's Cake and Pastries",
+      10.311367,
+      123.892994,
+      "Şekerleme dükkânı · Magellan's Cross ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Streetside Cafeteria",
+      10.310164,
+      123.886347,
+      "Kafe · Magellan's Cross ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Med Cafe and Resto",
+      10.302099,
+      123.886927,
+      "Kafe · Magellan's Cross ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Muelle Osmeña Lighthouse",
+      10.313528,
+      123.948,
+      "Deniz feneri · Magellan's Cross ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Beverly View",
+      10.338483,
+      123.888547,
+      "Seyir noktası · Magellan's Cross ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Emerald Lake",
+      10.357808,
+      123.897479,
+      "Su kıyısı · Magellan's Cross ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cebu Business Park",
+      10.315833,
+      123.911389,
+      "Park · Magellan's Cross ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Eukarisyiya Garden",
+      10.308866,
+      123.898133,
+      "Bahçe · Magellan's Cross ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Cebu Ocean Park",
+      10.28105,
+      123.87834,
+      "Park · Magellan's Cross ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Carbon Market",
+      10.2914,
+      123.9,
+      "Pazar · Magellan's Cross ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Pasil Fish Market",
+      10.289643,
+      123.891417,
+      "Pazar · Magellan's Cross ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Robinson Mall Fuente",
+      10.30925,
+      123.89385,
+      "Alışveriş merkezi · Magellan's Cross ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Vigan",
+  "about": "At arabalarının geçtiği Calle Crisologo’suyla İspanyol dönemi kenti.",
+  "tour": [
+   "St. Paul's Metropolitan Cathedral",
+   "Syquia Mansion"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Paul's Metropolitan Cathedral",
+      17.574887,
+      120.388672,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Museum/Padre Burgos House",
+      17.57556,
+      120.38577,
+      "Müze · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Syquia Mansion",
+      17.57105,
+      120.389746,
+      "Gezi noktası · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Bantay Watchtower",
+      17.582235,
+      120.391585,
+      "Gezi noktası · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Museo Nueva Segovia",
+      17.57558,
+      120.38831,
+      "Müze · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Mestizo District",
+      17.57148,
+      120.38881,
+      "Gezi noktası · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Simbaan A Bassit",
+      17.57065,
+      120.385739,
+      "Gezi noktası · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Six Bros. Bar and Grill",
+      17.57252,
+      120.38707,
+      "Restoran · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Casa Vicente Restaurant",
+      17.57273,
+      120.38944,
+      "Restoran · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Insiang's Empanada",
+      17.57129,
+      120.38914,
+      "Restoran · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Calle Brewery",
+      17.5702,
+      120.3891,
+      "Restoran · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "JTC Special Pasalubong Products",
+      17.572996,
+      120.389117,
+      "Şekerleme dükkânı · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Lagasca's Turones de Mani",
+      17.573099,
+      120.390394,
+      "Şekerleme dükkânı · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Cafe Evelyn",
+      17.570552,
+      120.388811,
+      "Kafe · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Subec Lake",
+      17.612778,
+      120.361667,
+      "Seyir noktası · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Mindoro Beach",
+      17.55878,
+      120.34642,
+      "Plaj · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Mira Hills",
+      17.569503,
+      120.381757,
+      "Tepe · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Salcedo (Luneta Park Musical Dancing Fountain)",
+      17.57536,
+      120.38768,
+      "Park · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Vigan Central Park - XentroMall",
+      17.57273,
+      120.38582,
+      "Park · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Hidden Garden",
+      17.559644,
+      120.364865,
+      "Bahçe · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Vigan Public Market",
+      17.568422,
+      120.384816,
+      "Pazar · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Puregold Supermarket",
+      17.567296,
+      120.385151,
+      "Alışveriş · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "JTC Mall",
+      17.58736,
+      120.38861,
+      "Alışveriş merkezi · St. Paul's Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Davao",
+  "about": "Durian meyvesi ve Apo Dağı’na yakınlığıyla Mindanao’nun büyük şehri.",
+  "tour": [
+   "National Museum of the Philippines - Davao",
+   "San Pedro Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Museum of the Philippines - Davao",
+      7.07016,
+      125.60913,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "San Pedro Cathedral",
+      7.064,
+      125.609,
+      "İbadethane · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Museo Dabawenyo",
+      7.079386,
+      125.60449,
+      "Müze · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Lonwa Buddhist temple",
+      7.095642,
+      125.620761,
+      "İbadethane · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Christ for All Nations Cathedral",
+      7.070453,
+      125.61266,
+      "İbadethane · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Dabawenyo Museum",
+      7.055,
+      125.594,
+      "Müze · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Davao City Hall historical marker",
+      7.064616,
+      125.607931,
+      "Gezi noktası · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gardena Fresca Garden Pond & Grill",
+      7.063841,
+      125.588992,
+      "Restoran · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Ellen's Tuna Queen",
+      7.06365,
+      125.591986,
+      "Restoran · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Bakuran",
+      7.078982,
+      125.589008,
+      "Restoran · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Taklobo",
+      7.066434,
+      125.582265,
+      "Restoran · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nishlan",
+      7.06242,
+      125.596626,
+      "Şekerleme dükkânı · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "NB Milktea Ma-a",
+      7.079029,
+      125.589733,
+      "Kafe · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "D'Urban Cafe",
+      7.069756,
+      125.600912,
+      "Kafe · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Talomo Bay",
+      7.030556,
+      125.554167,
+      "Seyir noktası · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "People's Park",
+      7.07,
+      125.608,
+      "Park · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Botanical Garden",
+      7.069516,
+      125.600488,
+      "Bahçe · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Crocodile Park",
+      7.098,
+      125.599,
+      "Park · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fruits Stalls",
+      7.068819,
+      125.601781,
+      "Pazar · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Novo Jeans & Shirts",
+      7.068718,
+      125.605112,
+      "Mağaza · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Gaisano Grand",
+      7.069271,
+      125.606437,
+      "Mağaza · National Museum of the Philippines - Davao ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Baguio",
+  "about": "Çamlı tepeleri ve serin havasıyla yaz başkenti.",
+  "tour": [
+   "Museo Kordilyera",
+   "Burnham Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo Kordilyera",
+      16.40576,
+      120.59777,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Baguio Cathedral",
+      16.412694,
+      120.598556,
+      "İbadethane · Museo Kordilyera ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Session Road",
+      16.41083,
+      120.5995,
+      "Gezi noktası · Museo Kordilyera ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "The Mansion House",
+      16.4124,
+      120.6215,
+      "Gezi noktası · Museo Kordilyera ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Baguio Museum",
+      16.4071,
+      120.5984,
+      "Müze · Museo Kordilyera ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Laperal White House",
+      16.4111,
+      120.6048,
+      "Gezi noktası · Museo Kordilyera ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Teacher's Camp",
+      16.4121,
+      120.6066,
+      "Gezi noktası · Museo Kordilyera ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jamil kebab house halal",
+      16.413608,
+      120.597486,
+      "Restoran · Museo Kordilyera ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Mang Inasal",
+      16.408292,
+      120.599877,
+      "Restoran · Museo Kordilyera ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Edsyl Canteen and Refreshment",
+      16.412235,
+      120.590118,
+      "Restoran · Museo Kordilyera ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Punchy Palate Gastropub",
+      16.40306,
+      120.60301,
+      "Restoran · Museo Kordilyera ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rose Cafe",
+      16.412631,
+      120.596304,
+      "Kafe · Museo Kordilyera ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Café by the Ruins",
+      16.410551,
+      120.593325,
+      "Kafe · Museo Kordilyera ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "113 Wagner Café",
+      16.40127,
+      120.60347,
+      "Kafe · Museo Kordilyera ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kennon Road Viewpoint",
+      16.3754,
+      120.6071,
+      "Seyir noktası · Museo Kordilyera ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Mount Mirador",
+      16.416667,
+      120.583333,
+      "Tepe · Museo Kordilyera ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Hydro Falls",
+      16.3647,
+      120.5991,
+      "Seyir noktası · Museo Kordilyera ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Burnham Park",
+      16.41067,
+      120.5948,
+      "Park · Museo Kordilyera ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Baguio Botanical Garden",
+      16.4148,
+      120.6137,
+      "Bahçe · Museo Kordilyera ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Wright Park",
+      16.4152,
+      120.6179,
+      "Park · Museo Kordilyera ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "SM City Baguio",
+      16.408937,
+      120.599391,
+      "Alışveriş · Museo Kordilyera ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Harrison Night Market",
+      16.412272,
+      120.595872,
+      "Pazar · Museo Kordilyera ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Jadee's Mini Market",
+      16.415915,
+      120.596516,
+      "Pazar · Museo Kordilyera ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Iloilo",
+  "about": "Eski konakları ve kiliseleriyle nehir kıyısında bir kent.",
+  "tour": [
+   "Museo Iloilo",
+   "USA Botanical Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo Iloilo",
+      10.7028,
+      122.56854,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Plaza Libertad",
+      10.6926,
+      122.5736,
+      "Gezi noktası · Museo Iloilo ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Museum of Philippine Economic History",
+      10.693187,
+      122.572536,
+      "Müze · Museo Iloilo ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Molo Plaza",
+      10.697028,
+      122.544089,
+      "Gezi noktası · Museo Iloilo ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Jaro Metropolitan Cathedral",
+      10.72341,
+      122.55618,
+      "İbadethane · Museo Iloilo ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Old Iloilo City Hall",
+      10.698233,
+      122.555251,
+      "Gezi noktası · Museo Iloilo ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Jaro Belfry",
+      10.724277,
+      122.556803,
+      "Gezi noktası · Museo Iloilo ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mang Inasal",
+      10.693281,
+      122.565795,
+      "Restoran · Museo Iloilo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Barrio Inasal",
+      10.699322,
+      122.560454,
+      "Restoran · Museo Iloilo ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Ocean City Seafood Restaurant",
+      10.700609,
+      122.557305,
+      "Restoran · Museo Iloilo ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Waterfront Seafood & Cocktails",
+      10.701407,
+      122.556681,
+      "Restoran · Museo Iloilo ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bluejay Coffee & Co",
+      10.703445,
+      122.550942,
+      "Kafe · Museo Iloilo ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Madge Café",
+      10.708684,
+      122.567857,
+      "Kafe · Museo Iloilo ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Monkey Grounds Coffee",
+      10.70851,
+      122.551485,
+      "Kafe · Museo Iloilo ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Boat Club Iloilo",
+      10.697588,
+      122.572065,
+      "Liman · Museo Iloilo ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "M.V. Captain John B. Lacson",
+      10.694841,
+      122.574168,
+      "Seyir noktası · Museo Iloilo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Balaan bukid",
+      10.66343,
+      122.56644,
+      "Tepe · Museo Iloilo ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "USA Botanical Garden",
+      10.699643,
+      122.562371,
+      "Bahçe · Museo Iloilo ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Sunburst Park",
+      10.693889,
+      122.571944,
+      "Park · Museo Iloilo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Nelly Garden",
+      10.7187,
+      122.5621,
+      "Bahçe · Museo Iloilo ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Iloilo Central Market",
+      10.692792,
+      122.569604,
+      "Pazar · Museo Iloilo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Iloilo Terminal Market",
+      10.692672,
+      122.563885,
+      "Pazar · Museo Iloilo ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "La Paz Public Market",
+      10.709076,
+      122.567717,
+      "Pazar · Museo Iloilo ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

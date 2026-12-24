@@ -1,0 +1,712 @@
+[
+ {
+  "city": "Nizva",
+  "about": "Yuvarlak kulesi ve cuma hayvan pazarıyla iç kesimin eski başkenti.",
+  "tour": [
+   "Nizwa Fort",
+   "Sa'al Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nizwa Fort",
+      22.933264,
+      57.530255,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Umman Kehrizi",
+      22.971443,
+      57.548949,
+      "Gezi noktası · Nizwa Fort ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Al-Shawathna Mosque",
+      22.931332,
+      57.530596,
+      "İbadethane · Nizwa Fort ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Sa'al Mosque",
+      22.931422,
+      57.537511,
+      "İbadethane · Nizwa Fort ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Al Aqr Wall",
+      22.930427,
+      57.531845,
+      "Gezi noktası · Nizwa Fort ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Sultan Qaboos Mosque",
+      22.93356,
+      57.530985,
+      "İbadethane · Nizwa Fort ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bin Ateeq",
+      22.934608,
+      57.532316,
+      "Restoran · Nizwa Fort ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Al Zuhly",
+      22.932829,
+      57.533866,
+      "Restoran · Nizwa Fort ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Altourath Alarabi Restaurant",
+      22.933792,
+      57.531645,
+      "Restoran · Nizwa Fort ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Al-mandy Al-dhahabi",
+      22.932562,
+      57.533995,
+      "Restoran · Nizwa Fort ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jabal Firq",
+      22.9017,
+      57.5383,
+      "Tepe · Nizwa Fort ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nizwa Souq",
+      22.932799,
+      57.531709,
+      "Pazar · Nizwa Fort ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Goat Souq",
+      22.931416,
+      57.532589,
+      "Pazar · Nizwa Fort ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Sweets & Halwa Souk",
+      22.931925,
+      57.531897,
+      "Pazar · Nizwa Fort ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Salalah",
+  "about": "Muson mevsiminde yeşeren dağları ve günlük ağaçlarıyla güney kenti.",
+  "tour": [
+   "Al Baleed Archeological Park",
+   "Museum of Frankincense Land"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Al Baleed Archeological Park",
+      17.006929,
+      54.132433,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sultan Qaboos Grand Mosque",
+      17.017219,
+      54.093803,
+      "İbadethane · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Salalah Museum",
+      17.022544,
+      54.086593,
+      "Müze · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Burj an-Nadha",
+      17.025098,
+      54.111784,
+      "Gezi noktası · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Tomb of Nabi Umran",
+      17.021682,
+      54.111376,
+      "Gezi noktası · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Museum of Frankincense Land",
+      17.009433,
+      54.136085,
+      "Müze · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Stamp World",
+      17.017686,
+      54.106368,
+      "Sanat galerisi · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chinese Cascade",
+      17.015619,
+      54.094265,
+      "Restoran · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Hassan Bin Thabit Restaurant",
+      17.016527,
+      54.098229,
+      "Restoran · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Baalbeck Lebanese Restaurant",
+      17.018204,
+      54.102116,
+      "Restoran · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Annapoorna Restaurant",
+      17.015301,
+      54.090231,
+      "Restoran · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "مقهى Coffee shop",
+      17.020708,
+      54.088633,
+      "Kafe · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Events",
+      17.014085,
+      54.089486,
+      "Çikolata dükkânı · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Passion Cafe",
+      17.020882,
+      54.089363,
+      "Kafe · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "L'Avenue Park",
+      17.02357,
+      54.092034,
+      "Park · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Salalah Public Park",
+      17.01229,
+      54.070947,
+      "Park · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Al Mo'tazza Park and Pond Fountains",
+      17.008166,
+      54.071681,
+      "Park · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Handicraft Souq",
+      17.023047,
+      54.093567,
+      "Pazar · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "New Souq",
+      17.018471,
+      54.099446,
+      "Pazar · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Spinney's",
+      17.026001,
+      54.091636,
+      "Alışveriş · Al Baleed Archeological Park ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sur",
+  "about": "Ahşap dhow teknelerinin yapıldığı tersanesiyle bilinen liman.",
+  "tour": [
+   "Fatih Al-Khair",
+   "Dhow shipyard"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fatih Al-Khair",
+      22.561178,
+      59.531199,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sunaysilah Fort",
+      22.579402,
+      59.504065,
+      "Tarihî yapı · Fatih Al-Khair ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Dhow shipyard",
+      22.561787,
+      59.536869,
+      "Gezi noktası · Fatih Al-Khair ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Al Hamooda Fort",
+      22.565176,
+      59.543165,
+      "Tarihî yapı · Fatih Al-Khair ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bilad Sur Fort",
+      22.55393,
+      59.488766,
+      "Tarihî yapı · Fatih Al-Khair ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Khor al Batar Bridge",
+      22.563714,
+      59.539257,
+      "Gezi noktası · Fatih Al-Khair ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Muslim Mosque",
+      22.5652,
+      59.524854,
+      "İbadethane · Fatih Al-Khair ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zaki Restaurant",
+      22.576019,
+      59.52143,
+      "Restoran · Fatih Al-Khair ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Sur Beach Restaurant",
+      22.568054,
+      59.526329,
+      "Restoran · Fatih Al-Khair ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Kunnath Restaurant",
+      22.568376,
+      59.528689,
+      "Restoran · Fatih Al-Khair ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "mokaa",
+      22.565775,
+      59.537471,
+      "Restoran · Fatih Al-Khair ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Luca",
+      22.56146,
+      59.531554,
+      "Kafe · Fatih Al-Khair ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Bab Al Hara Sweets",
+      22.577569,
+      59.516228,
+      "Fırın · Fatih Al-Khair ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Modern Oman Bakery",
+      22.577713,
+      59.51574,
+      "Fırın · Fatih Al-Khair ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Al Ayjah Lighthouse",
+      22.56902,
+      59.539685,
+      "Deniz feneri · Fatih Al-Khair ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Corniche",
+      22.569872,
+      59.531815,
+      "Seyir noktası · Fatih Al-Khair ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Ayjah / Sur",
+      22.562075,
+      59.539719,
+      "Seyir noktası · Fatih Al-Khair ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fish market",
+      22.567672,
+      59.52187,
+      "Pazar · Fatih Al-Khair ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Souq",
+      22.569708,
+      59.523914,
+      "Pazar · Fatih Al-Khair ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Fruits & Vegetables",
+      22.569277,
+      59.524366,
+      "Pazar · Fatih Al-Khair ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Suhar",
+  "about": "Denizci Sinbad efsanesiyle anılan, beyaz kaleli kıyı kenti.",
+  "tour": [
+   "Sohar Fort and Museum",
+   "Sohar Arts"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sohar Fort and Museum",
+      24.362278,
+      56.749269,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sultan Qaboos Grand Mosque",
+      24.31268,
+      56.75695,
+      "İbadethane · Sohar Fort and Museum ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Sohar Arts",
+      24.350391,
+      56.733693,
+      "Sanat eseri · Sohar Fort and Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "City Cinema Sohar",
+      24.355307,
+      56.72532,
+      "Tiyatro · Sohar Fort and Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Ghail Shaboul Mosque",
+      24.328201,
+      56.755457,
+      "İbadethane · Sohar Fort and Museum ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Sheikh Khalifa Mosque",
+      24.37178,
+      56.711184,
+      "İbadethane · Sohar Fort and Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sunlight Restaurant",
+      24.34891,
+      56.73078,
+      "Restoran · Sohar Fort and Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Milan Vegetarian Restaurant",
+      24.34724,
+      56.73704,
+      "Restoran · Sohar Fort and Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Lobnan Al Akhdhar",
+      24.35314,
+      56.73513,
+      "Restoran · Sohar Fort and Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Al Sarayan",
+      24.340093,
+      56.731811,
+      "Restoran · Sohar Fort and Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Muscat Bakery Restaurant",
+      24.33622,
+      56.73584,
+      "Kafe · Sohar Fort and Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Erteshaf",
+      24.353665,
+      56.726629,
+      "Kafe · Sohar Fort and Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Steel",
+      24.364563,
+      56.749197,
+      "Kafe · Sohar Fort and Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Happy Fun",
+      24.331862,
+      56.741542,
+      "Bahçe · Sohar Fort and Museum ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Saud Bahwan Palm Gardens",
+      24.330796,
+      56.732433,
+      "Bahçe · Sohar Fort and Museum ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Al Qala'a Souq",
+      24.36078,
+      56.746271,
+      "Pazar · Sohar Fort and Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Fish market",
+      24.378342,
+      56.739846,
+      "Pazar · Sohar Fort and Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "AL Jazeera International shopping",
+      24.349931,
+      56.736199,
+      "Alışveriş merkezi · Sohar Fort and Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bahla",
+  "about": "Kerpiç surlarla çevrili büyük kalesi ve çömlekçileriyle bilinir.",
+  "tour": [
+   "Bahla Kalesi",
+   "View on Bahla and fort"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bahla Kalesi",
+      22.964489,
+      57.300883,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mosques of the Saints",
+      22.972653,
+      57.306972,
+      "İbadethane · Bahla Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bahla Gate",
+      22.959312,
+      57.291743,
+      "Müze · Bahla Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Sultan Qaboos Mosque",
+      22.993378,
+      57.312104,
+      "İbadethane · Bahla Kalesi ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Wahat al Tabia",
+      22.96232,
+      57.298658,
+      "Restoran · Bahla Kalesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Dinner ala tayer",
+      22.991954,
+      57.312321,
+      "Restoran · Bahla Kalesi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Taraneem restaurant",
+      22.948144,
+      57.259421,
+      "Restoran · Bahla Kalesi ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Fawanees Bahla Restaurant",
+      22.948369,
+      57.2588,
+      "Restoran · Bahla Kalesi ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shabab Bahla Coffee Shop",
+      22.963609,
+      57.299387,
+      "Kafe · Bahla Kalesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Kadn Bakery",
+      22.964326,
+      57.299173,
+      "Fırın · Bahla Kalesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Coffee Shop",
+      22.964711,
+      57.298486,
+      "Kafe · Bahla Kalesi ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jabal Ḩallah",
+      22.97213,
+      57.33627,
+      "Tepe · Bahla Kalesi ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "View on Bahla and fort",
+      22.966178,
+      57.306705,
+      "Seyir noktası · Bahla Kalesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bahla Souq",
+      22.964291,
+      57.298802,
+      "Pazar · Bahla Kalesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

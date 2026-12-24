@@ -1,0 +1,708 @@
+[
+ {
+  "city": "Pisa",
+  "about": "Eğik kuleden ibaret değil: Mucizeler Meydanı’nda katedral, vaftizhane ve mezarlık yan yana durur.",
+  "tour": [
+   "Pisa Kulesi",
+   "Piazza dei Cavalieri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pisa Kulesi",
+      43.72301,
+      10.39663,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Pisa Katedrali",
+      43.723272,
+      10.395619,
+      "İbadethane · Pisa Kulesi ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Pisa Vaftizhanesi",
+      43.723333,
+      10.393889,
+      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Santa Maria della Spina",
+      43.71524,
+      10.39673,
+      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Piazza dei Cavalieri",
+      43.719444,
+      10.4,
+      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Museo Nazionale di San Matteo",
+      43.714533,
+      10.407614,
+      "Müze · Pisa Kulesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Santo Sepolcro",
+      43.714468,
+      10.403558,
+      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pizzeria L'Arancio",
+      43.717822,
+      10.399585,
+      "Restoran · Pisa Kulesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Pizzeria Tavola Calda La Tana",
+      43.718212,
+      10.399923,
+      "Restoran · Pisa Kulesi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "La Ghiotteria",
+      43.716608,
+      10.402123,
+      "Restoran · Pisa Kulesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Il Montino",
+      43.718132,
+      10.401593,
+      "Restoran · Pisa Kulesi ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Filter Coffee Lab",
+      43.718504,
+      10.397288,
+      "Kafe · Pisa Kulesi ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Gelateria Naturale Artigianale De' Coltelli",
+      43.716697,
+      10.398391,
+      "Kafe · Pisa Kulesi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Zanzibar",
+      43.718664,
+      10.410249,
+      "Kafe · Pisa Kulesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Scuola botanica",
+      43.719206,
+      10.396205,
+      "Bahçe · Pisa Kulesi ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Idrofitorio",
+      43.719734,
+      10.396022,
+      "Bahçe · Pisa Kulesi ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "eigenOrto",
+      43.72206,
+      10.407738,
+      "Bahçe · Pisa Kulesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gli Anni in Tasca",
+      43.716562,
+      10.401193,
+      "Kitapçı · Pisa Kulesi ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Libreria Pellegrini",
+      43.717927,
+      10.399933,
+      "Kitapçı · Pisa Kulesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Libreria Musetti Stefano",
+      43.716768,
+      10.403618,
+      "Kitapçı · Pisa Kulesi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Como",
+  "about": "Göl kıyısındaki katedral meydanı ve Brunate tepesine çıkan füniküleriyle bilinir.",
+  "tour": [
+   "Como Katedrali",
+   "Tempio Voltiano"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Como Katedrali",
+      45.811632,
+      9.083462,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tempio Voltiano",
+      45.814825,
+      9.075233,
+      "Gezi noktası · Como Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Villa Olmo",
+      45.81905,
+      9.065386,
+      "Gezi noktası · Como Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Casa del Fascio",
+      45.812315,
+      9.085934,
+      "Anıt · Como Katedrali ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Pinacoteca Civica",
+      45.807324,
+      9.083344,
+      "Gezi noktası · Como Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Museo Storico Giuseppe Garibaldi",
+      45.808411,
+      9.086219,
+      "Müze · Como Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Basilica di San Fedele",
+      45.809756,
+      9.084628,
+      "İbadethane · Como Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Panino Buono",
+      45.8112,
+      9.0789,
+      "Restoran · Como Katedrali ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "La pizzaccia",
+      45.80321,
+      9.08347,
+      "Restoran · Como Katedrali ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Bar Giuliani",
+      45.817476,
+      9.083006,
+      "Restoran · Como Katedrali ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "magrif",
+      45.813445,
+      9.068763,
+      "Restoran · Como Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffetteria Olybar",
+      45.810402,
+      9.092925,
+      "Kafe · Como Katedrali ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Cafearium",
+      45.803005,
+      9.080184,
+      "Kafe · Como Katedrali ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Como Caffe",
+      45.808794,
+      9.073028,
+      "Kafe · Como Katedrali ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Faro Voltiano",
+      45.825986,
+      9.100311,
+      "Deniz feneri · Como Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Piz Belvedere",
+      45.817906,
+      9.094641,
+      "Seyir noktası · Como Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Monte Bisbino",
+      45.87366,
+      9.06647,
+      "Tepe · Como Katedrali ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Piazzale Venosto Lucati",
+      45.808091,
+      9.081665,
+      "Bahçe · Como Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Parco Antonio Sant'Elia",
+      45.812073,
+      9.075624,
+      "Park · Como Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Giardino di Via Anzani",
+      45.8013,
+      9.091374,
+      "Park · Como Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Coin",
+      45.811505,
+      9.082158,
+      "Mağaza · Como Katedrali ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Bianco Corredo Ferraio",
+      45.813726,
+      9.084798,
+      "Mağaza · Como Katedrali ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Mercato Comunale",
+      45.806737,
+      9.087968,
+      "Pazar · Como Katedrali ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Prato",
+  "about": "Floransa’nın yanı başında, dokuma geçmişi ve katedral freskleriyle öne çıkan Toskana kenti.",
+  "tour": [
+   "Duomo of Prato",
+   "Textile Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Duomo of Prato",
+      43.88189,
+      11.09787,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Castello dell'Imperatore",
+      43.87894,
+      11.09856,
+      "Gezi noktası · Duomo of Prato ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Palazzo Comunale",
+      43.88085,
+      11.09677,
+      "Gezi noktası · Duomo of Prato ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Madonna del Giglio",
+      43.88,
+      11.098333,
+      "İbadethane · Duomo of Prato ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "San Francesco, Prato",
+      43.87923,
+      11.09711,
+      "İbadethane · Duomo of Prato ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Teatro Metastasio",
+      43.8797,
+      11.0994,
+      "Tiyatro · Duomo of Prato ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Textile Museum",
+      43.876516,
+      11.097908,
+      "Müze · Duomo of Prato ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ristorante Pizzeria Lo Scoglio",
+      43.87988,
+      11.09987,
+      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "La vecchia cucina di Soldano",
+      43.876114,
+      11.100757,
+      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Fantastico",
+      43.886998,
+      11.097946,
+      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Sushi Yi",
+      43.879737,
+      11.103401,
+      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Il lingotto",
+      43.879061,
+      11.102344,
+      "Dondurmacı · Duomo of Prato ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Caffè le Mura",
+      43.87577,
+      11.097012,
+      "Kafe · Duomo of Prato ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "L'oasi dei golosi",
+      43.887459,
+      11.100048,
+      "Kafe · Duomo of Prato ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Monte Retaia",
+      43.90664,
+      11.1404,
+      "Tepe · Duomo of Prato ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Villa Gherardi",
+      43.894947,
+      11.116405,
+      "Seyir noktası · Duomo of Prato ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Giardino Buonamici",
+      43.879962,
+      11.097103,
+      "Park · Duomo of Prato ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Giardini della Passerella",
+      43.88319,
+      11.100081,
+      "Park · Duomo of Prato ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Piazza Giovanni Ciardi",
+      43.885622,
+      11.097704,
+      "Park · Duomo of Prato ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Biscottificio Antonio Mattei",
+      43.87984,
+      11.09627,
+      "Alışveriş · Duomo of Prato ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Piazza del Mercato Nuovo",
+      43.888031,
+      11.099142,
+      "Pazar · Duomo of Prato ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "La Feltrinelli",
+      43.880352,
+      11.099802,
+      "Kitapçı · Duomo of Prato ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Napoli",
+  "about": "Dar sokakları, arkeoloji müzesi ve pizza geleneğiyle güneyin en hareketli şehri.",
+  "tour": [
+   "Napoli Ulusal Arkeoloji Müzesi",
+   "Cappella Sansevero"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Napoli Ulusal Arkeoloji Müzesi",
+      40.853378,
+      14.250486,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Castel Nuovo",
+      40.8383,
+      14.2532,
+      "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Santa Chiara",
+      40.846611,
+      14.252833,
+      "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Cappella Sansevero",
+      40.84928,
+      14.25489,
+      "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Reale Sarayı",
+      40.83619,
+      14.249565,
+      "Tarihî yapı · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Certosa di San Martino",
+      40.843333,
+      14.24124,
+      "Müze · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Sant’Elmo Kalesi",
+      40.8438,
+      14.239,
+      "Tarihî yapı · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Drago d'Oro",
+      40.844444,
+      14.251252,
+      "Restoran · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "120 Grammi Spaghetti Takeaway",
+      40.84806,
+      14.255554,
+      "Restoran · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Neapolis Specialità Greche",
+      40.847294,
+      14.257104,
+      "Restoran · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Il Cuoppo",
+      40.849217,
+      14.257641,
+      "Restoran · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Happy Rock Cafe",
+      40.834726,
+      14.234679,
+      "Kafe · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Molo Beverello",
+      40.83842,
+      14.255158,
+      "Kafe · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Candy Lisa",
+      40.837735,
+      14.248458,
+      "Şekerleme dükkânı · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Porticciolo del Molosiglio",
+      40.834236,
+      14.253007,
+      "Liman · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Belvedere",
+      40.865497,
+      14.250362,
+      "Seyir noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Porticciolo di Santa Lucia",
+      40.828639,
+      14.248999,
+      "Liman · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Chiostro Piccolo",
+      40.843863,
+      14.253184,
+      "Bahçe · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Giardino di Porta di Massa",
+      40.844484,
+      14.257974,
+      "Bahçe · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Chiostro della Maternità",
+      40.853334,
+      14.253843,
+      "Bahçe · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pignasecca",
+      40.846359,
+      14.247663,
+      "Alışveriş · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Campagna amica",
+      40.841342,
+      14.251065,
+      "Pazar · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Porta Nolana",
+      40.850297,
+      14.267932,
+      "Alışveriş · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

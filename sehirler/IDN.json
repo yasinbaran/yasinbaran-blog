@@ -1,0 +1,880 @@
+[
+ {
+  "city": "Yogyakarta",
+  "about": "Sultan sarayı ve batik atölyeleriyle Borobudur ile Prambanan’a giden yolun merkezi.",
+  "tour": [
+   "Benteng Vredeburg",
+   "Kauman Ulu Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Benteng Vredeburg",
+      -7.8003,
+      110.3665,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sonobudoyo Museum",
+      -7.8023,
+      110.36394,
+      "Müze · Benteng Vredeburg ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Kauman Ulu Camii",
+      -7.8039,
+      110.3625,
+      "İbadethane · Benteng Vredeburg ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Kraton Yogyakarta",
+      -7.80577,
+      110.364112,
+      "Gezi noktası · Benteng Vredeburg ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Tugu Monument",
+      -7.782903,
+      110.366968,
+      "Anıt · Benteng Vredeburg ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Water Castle",
+      -7.810033,
+      110.359072,
+      "Tarihî yapı · Benteng Vredeburg ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Kotabaru",
+      -7.78694,
+      110.375,
+      "Gezi noktası · Benteng Vredeburg ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mie Bandung",
+      -7.798577,
+      110.36223,
+      "Restoran · Benteng Vredeburg ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Gudeg Wijilan Yu Djum",
+      -7.80349,
+      110.36669,
+      "Restoran · Benteng Vredeburg ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Rame Rame Vegetarian",
+      -7.79708,
+      110.36349,
+      "Restoran · Benteng Vredeburg ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Kedai Rakjat Djelata",
+      -7.793096,
+      110.378056,
+      "Restoran · Benteng Vredeburg ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cokelat Dalem shop",
+      -7.799556,
+      110.36207,
+      "Kafe · Benteng Vredeburg ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Kopi Pakpos",
+      -7.801645,
+      110.365289,
+      "Kafe · Benteng Vredeburg ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Kopi Aceh",
+      -7.805099,
+      110.36552,
+      "Kafe · Benteng Vredeburg ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Danau Lembah UGM",
+      -7.769112,
+      110.383297,
+      "Su kıyısı · Benteng Vredeburg ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ruang Tunggu Pengemudi TKP Senopati",
+      -7.801698,
+      110.367638,
+      "Park · Benteng Vredeburg ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Lapangan Upacara",
+      -7.80022,
+      110.364382,
+      "Park · Benteng Vredeburg ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Kebun Liar",
+      -7.815771,
+      110.372842,
+      "Bahçe · Benteng Vredeburg ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Beringharjo Pazari",
+      -7.798767,
+      110.36563,
+      "Pazar · Benteng Vredeburg ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Jalan Malioboro",
+      -7.793359,
+      110.365713,
+      "Alışveriş · Benteng Vredeburg ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Pasar Ngasem",
+      -7.808125,
+      110.360237,
+      "Pazar · Benteng Vredeburg ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ubud",
+  "about": "Bali’nin iç kesiminde, tapınakları, pirinç tarlaları ve atölyeleriyle bilinen kasaba.",
+  "tour": [
+   "Goa Gajah",
+   "Pura Beji Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Goa Gajah",
+      -8.523389,
+      115.286333,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Puri Saren Agung",
+      -8.50673,
+      115.262622,
+      "Gezi noktası · Goa Gajah ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Agung Rai Museum of Art",
+      -8.518353,
+      115.262083,
+      "Müze · Goa Gajah ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Neka Art Museum",
+      -8.492112,
+      115.25381,
+      "Müze · Goa Gajah ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Monkey Forest",
+      -8.518735,
+      115.258586,
+      "Gezi noktası · Goa Gajah ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Pura Gunung Lebah",
+      -8.50531,
+      115.26033,
+      "Gezi noktası · Goa Gajah ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Blanco Renaissance Museum",
+      -8.5058,
+      115.2543,
+      "Müze · Goa Gajah ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Milk & Madu Ubud",
+      -8.50628,
+      115.26239,
+      "Restoran · Goa Gajah ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Casa Luna",
+      -8.5063,
+      115.2606,
+      "Restoran · Goa Gajah ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Warung Babi Guling Ibu Oka 1",
+      -8.505953,
+      115.26434,
+      "Restoran · Goa Gajah ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Nomad",
+      -8.5079,
+      115.2647,
+      "Restoran · Goa Gajah ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Seniman Coffee Studio",
+      -8.506937,
+      115.265062,
+      "Kafe · Goa Gajah ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Cafe des Artistes",
+      -8.5064,
+      115.2592,
+      "Kafe · Goa Gajah ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Clear Cafe",
+      -8.5092,
+      115.265,
+      "Kafe · Goa Gajah ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nice view of Mt Agung (with clear skies)",
+      -8.495091,
+      115.261667,
+      "Seyir noktası · Goa Gajah ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Partial viewpoint on Mount Agung",
+      -8.49681,
+      115.255342,
+      "Seyir noktası · Goa Gajah ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanic Garden",
+      -8.497753,
+      115.263025,
+      "Bahçe · Goa Gajah ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Pura Beji Park",
+      -8.528117,
+      115.295506,
+      "Park · Goa Gajah ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ubud Market",
+      -8.507755,
+      115.263007,
+      "Pazar · Goa Gajah ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Threads of Life",
+      -8.5036,
+      115.2627,
+      "Alışveriş · Goa Gajah ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Ubud Street Market",
+      -8.508636,
+      115.262627,
+      "Pazar · Goa Gajah ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bandung",
+  "about": "Art deco yapıları ve çevresindeki volkanlarla serin yayla kenti.",
+  "tour": [
+   "Bandung Cathedral",
+   "Bandung Sister Cities -  Fort Worth, Texas"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bandung Cathedral",
+      -6.91484,
+      107.611,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sri Baduga Museum",
+      -6.93781,
+      107.604,
+      "Müze · Bandung Cathedral ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Grand Mosque of Bandung",
+      -6.921734,
+      107.606259,
+      "İbadethane · Bandung Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Bandung Sister Cities -  Fort Worth, Texas",
+      -6.909167,
+      107.608402,
+      "Anıt · Bandung Cathedral ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Gong",
+      -6.923413,
+      107.606916,
+      "Anıt · Bandung Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Zerotoys Toy Museum",
+      -6.919973,
+      107.617688,
+      "Müze · Bandung Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Asian-African Conference Monument",
+      -6.922364,
+      107.617709,
+      "Anıt · Bandung Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ngopi Doeloe",
+      -6.926746,
+      107.627622,
+      "Restoran · Bandung Cathedral ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Nichi Izakaya Bar & Yakiniku",
+      -6.914626,
+      107.618138,
+      "Restoran · Bandung Cathedral ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Sakura Nusa",
+      -6.918231,
+      107.634012,
+      "Restoran · Bandung Cathedral ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "The Larder",
+      -6.913098,
+      107.626217,
+      "Restoran · Bandung Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Critoe",
+      -6.914876,
+      107.625793,
+      "Kafe · Bandung Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Roti",
+      -6.920574,
+      107.621496,
+      "Kafe · Bandung Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Lasco Koffie Haus",
+      -6.93246,
+      107.61846,
+      "Kafe · Bandung Cathedral ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jalan Cipaera",
+      -6.921698,
+      107.624264,
+      "Seyir noktası · Bandung Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Gedung Sate",
+      -6.901541,
+      107.618771,
+      "Seyir noktası · Bandung Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Jalan Majalengka Dalam",
+      -6.919637,
+      107.630455,
+      "Seyir noktası · Bandung Cathedral ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "RTH Sempadan Rel Kereta",
+      -6.916298,
+      107.616293,
+      "Bahçe · Bandung Cathedral ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Taman RW",
+      -6.917922,
+      107.614828,
+      "Bahçe · Bandung Cathedral ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "RTH Sempadan Jalan Citarum",
+      -6.905716,
+      107.621378,
+      "Park · Bandung Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pasar Cikapundung",
+      -6.919009,
+      107.608713,
+      "Pazar · Bandung Cathedral ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Pasar Cihapit",
+      -6.908523,
+      107.622478,
+      "Pazar · Bandung Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Heritage The Factory Outlet",
+      -6.905684,
+      107.617044,
+      "Mağaza · Bandung Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Surabaya",
+  "about": "Eski Arap mahallesi ve liman geçmişiyle Doğu Java’nın büyük şehri.",
+  "tour": [
+   "Monumen Kapal Selam (KRI Pasopati (410))",
+   "Grahadi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monumen Kapal Selam (KRI Pasopati (410))",
+      -7.265466,
+      112.750306,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grahadi",
+      -7.262946,
+      112.74326,
+      "Gezi noktası · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Tugu Pahlawan & Museum Sepuluh November",
+      -7.2455,
+      112.7378,
+      "Müze · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Muhammad Cheng Hoo Mosque",
+      -7.251944,
+      112.746667,
+      "İbadethane · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Masjid Ampel",
+      -7.23031,
+      112.743,
+      "İbadethane · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Surabaya Cathedral (Katedral Hati Kudus Yesus)",
+      -7.281263,
+      112.742294,
+      "İbadethane · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Jembatan Merah",
+      -7.23667,
+      112.73833,
+      "Gezi noktası · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sate Klopo Ondomohen Bu Asih",
+      -7.26008,
+      112.74423,
+      "Restoran · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Rujak Cingur Genteng Durasim",
+      -7.257713,
+      112.740547,
+      "Restoran · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rawon Setan Embong Malang",
+      -7.259187,
+      112.735187,
+      "Restoran · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Kafe Bromo",
+      -7.263042,
+      112.738189,
+      "Restoran · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Zangrandi Ice Cream",
+      -7.263438,
+      112.746062,
+      "Kafe · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Jasmine Ice Cream and Pastries",
+      -7.261938,
+      112.750438,
+      "Kafe · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "TGC",
+      -7.264464,
+      112.741764,
+      "Kafe · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kenjeran Beach",
+      -7.23746,
+      112.79583,
+      "Plaj · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Danau Cinta UNAIR",
+      -7.269173,
+      112.783177,
+      "Su kıyısı · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Taman Apsari",
+      -7.26382,
+      112.742772,
+      "Park · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Taman Ekspresi",
+      -7.25712,
+      112.743738,
+      "Park · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Taman Gantung",
+      -7.256854,
+      112.737504,
+      "Park · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pasar Genteng",
+      -7.25853,
+      112.74077,
+      "Pazar · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Pasar Keputran",
+      -7.274812,
+      112.743063,
+      "Pazar · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "BG Junction",
+      -7.254722,
+      112.733333,
+      "Alışveriş · Monumen Kapal Selam (KRI Pasopati (410)) ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Denpasar",
+  "about": "Bali’nin müzesi, tapınakları ve geleneksel pazarlarıyla günlük hayatın döndüğü merkezi.",
+  "tour": [
+   "Bali Museum",
+   "Pura Maospahit"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bali Museum",
+      -8.6575,
+      115.218528,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bajra Sandhi Monument",
+      -8.671667,
+      115.233889,
+      "Anıt · Bali Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Pura Maospahit",
+      -8.653794,
+      115.210089,
+      "İbadethane · Bali Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Holy Spirit Cathedral",
+      -8.674019,
+      115.229851,
+      "İbadethane · Bali Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Sidik Jari Museum",
+      -8.6633,
+      115.2404,
+      "Müze · Bali Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Alun-Alun Puputan",
+      -8.657139,
+      115.21767,
+      "Gezi noktası · Bali Museum ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Pura Agung Jagatnata",
+      -8.6566,
+      115.2188,
+      "Gezi noktası · Bali Museum ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Atoom Bara",
+      -8.655272,
+      115.212081,
+      "Restoran · Bali Museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Ayam Taliwang",
+      -8.669226,
+      115.212956,
+      "Restoran · Bali Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Warung Wardani",
+      -8.651106,
+      115.215829,
+      "Restoran · Bali Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Hanamasa",
+      -8.665953,
+      115.233566,
+      "Restoran · Bali Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bali Bakery",
+      -8.661188,
+      115.239937,
+      "Kafe · Bali Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Batan Poh Cafe",
+      -8.657115,
+      115.229888,
+      "Kafe · Bali Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Roti Babi Queen",
+      -8.662435,
+      115.216708,
+      "Fırın · Bali Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sanur Beach",
+      -8.683333,
+      115.266667,
+      "Plaj · Bali Museum ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Anugrah park",
+      -8.671482,
+      115.215447,
+      "Park · Bali Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "halaman cave",
+      -8.673248,
+      115.217823,
+      "Park · Bali Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "park hayam wuruk",
+      -8.658028,
+      115.224073,
+      "Park · Bali Museum ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Suci Sari Jaya Market",
+      -8.659104,
+      115.214546,
+      "Pazar · Bali Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Pasar Badung",
+      -8.656543,
+      115.212432,
+      "Pazar · Bali Museum ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Pasar Sesetan Kaja",
+      -8.675889,
+      115.21681,
+      "Pazar · Bali Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

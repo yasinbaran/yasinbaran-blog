@@ -1,0 +1,892 @@
+[
+ {
+  "city": "Tiran",
+  "about": "İskender Bey Meydanı’ndan renkli cephelere ve sığınaktan müzeye çevrilmiş yapılara uzanan başkent.",
+  "tour": [
+   "Tiran Piramidi",
+   "Gizli Gözetim Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tiran Piramidi",
+      41.323022,
+      19.821567,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "National History Museum",
+      41.329167,
+      19.816944,
+      "Müze · Tiran Piramidi ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Tiran Saat Kulesi",
+      41.3275,
+      19.819444,
+      "Gezi noktası · Tiran Piramidi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Gizli Gözetim Müzesi",
+      41.326594,
+      19.816486,
+      "Müze · Tiran Piramidi ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "National Archaeological Museum",
+      41.318286,
+      19.8219,
+      "Müze · Tiran Piramidi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Resurrection of Christ Orthodox Cathedral",
+      41.326469,
+      19.817369,
+      "İbadethane · Tiran Piramidi ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Aziz Paul Katedrali",
+      41.324722,
+      19.821389,
+      "İbadethane · Tiran Piramidi ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Yamato restaurant",
+      41.32254,
+      19.82298,
+      "Restoran · Tiran Piramidi ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Birrari Ke Tori",
+      41.322418,
+      19.815403,
+      "Restoran · Tiran Piramidi ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Chinese Garden",
+      41.32635,
+      19.82535,
+      "Restoran · Tiran Piramidi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "King House restaurant",
+      41.32791,
+      19.81614,
+      "Restoran · Tiran Piramidi ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nektar Bookcafe",
+      41.32868,
+      19.81289,
+      "Kafe · Tiran Piramidi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "D'Angelo Chocolate & Coffee",
+      41.320163,
+      19.823493,
+      "Şekerleme dükkânı · Tiran Piramidi ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Pizzeria Çezma",
+      41.312383,
+      19.826696,
+      "Kafe · Tiran Piramidi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Farka",
+      41.314722,
+      19.860556,
+      "Seyir noktası · Tiran Piramidi ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Lake view",
+      41.313012,
+      19.816267,
+      "Seyir noktası · Tiran Piramidi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Kodra Kazazit",
+      41.308289,
+      19.79938,
+      "Tepe · Tiran Piramidi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tiran Büyük Parkı",
+      41.3139,
+      19.8239,
+      "Park · Tiran Piramidi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Rinia Park",
+      41.324806,
+      19.818389,
+      "Park · Tiran Piramidi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Tiran Botanik Bahçesi",
+      41.309911,
+      19.806042,
+      "Bahçe · Tiran Piramidi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The New Bazaar",
+      41.33009,
+      19.8247,
+      "Pazar · Tiran Piramidi ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Fruit & Vegetables Market",
+      41.32555,
+      19.82858,
+      "Pazar · Tiran Piramidi ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Adrion International Bookshop",
+      41.32847,
+      19.81923,
+      "Alışveriş · Tiran Piramidi ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gjirokastër",
+  "about": "Gri taş çatıları ve tepedeki kalesiyle Osmanlı dönemi sokak dokusunu koruyan kent.",
+  "tour": [
+   "Ergiri Kalesi",
+   "Ethnographic Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ergiri Kalesi",
+      40.074,
+      20.141,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Zekate Evi",
+      40.0748,
+      20.1323,
+      "Gezi noktası · Ergiri Kalesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Ethnographic Museum",
+      40.075556,
+      20.134722,
+      "Müze · Ergiri Kalesi ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Kadare House",
+      40.076194,
+      20.136278,
+      "Gezi noktası · Ergiri Kalesi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Gjirokaster Mosque",
+      40.07388,
+      20.13798,
+      "İbadethane · Ergiri Kalesi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Skenduli House",
+      40.07519,
+      20.1354,
+      "Gezi noktası · Ergiri Kalesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Saint Sotira Church",
+      40.075808,
+      20.143296,
+      "İbadethane · Ergiri Kalesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Piazza La Crêpa",
+      40.080343,
+      20.137012,
+      "Restoran · Ergiri Kalesi ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Ali Pasha's Table",
+      40.069418,
+      20.134823,
+      "Restoran · Ergiri Kalesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Kuka",
+      40.073716,
+      20.13728,
+      "Restoran · Ergiri Kalesi ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Gerald",
+      40.083892,
+      20.144929,
+      "Restoran · Ergiri Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Visi",
+      40.082143,
+      20.143899,
+      "Fırın · Ergiri Kalesi ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Buondi",
+      40.084836,
+      20.143701,
+      "Kafe · Ergiri Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Iliria",
+      40.082554,
+      20.143529,
+      "Kafe · Ergiri Kalesi ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Maja e Keshajit",
+      40.0692,
+      20.0642,
+      "Tepe · Ergiri Kalesi ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Viroit Park",
+      40.10204,
+      20.12128,
+      "Park · Ergiri Kalesi ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Viroi",
+      40.1,
+      20.125,
+      "Doğa alanı · Ergiri Kalesi ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Flea Market",
+      40.08328,
+      20.131148,
+      "Pazar · Ergiri Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Drinks & More",
+      40.074648,
+      20.140112,
+      "Hediyelik eşya · Ergiri Kalesi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Idea Workshop",
+      40.074348,
+      20.138766,
+      "Hediyelik eşya · Ergiri Kalesi ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "İşkodra",
+  "about": "Rozafa Kalesi’nden göle bakan, bisikletin çok kullanıldığı kuzey şehri.",
+  "tour": [
+   "Rozafa Kalesi",
+   "İşkodra Kurşunlu Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rozafa Kalesi",
+      42.04653,
+      19.49391,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ebu Beker Mosque",
+      42.067717,
+      19.514042,
+      "İbadethane · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "İşkodra Kurşunlu Camii",
+      42.046519,
+      19.499422,
+      "İbadethane · Rozafa Kalesi ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Marubi National Museum of Photography",
+      42.0685,
+      19.5156,
+      "Müze · Rozafa Kalesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "İşkodra Katedrali",
+      42.065414,
+      19.519983,
+      "İbadethane · Rozafa Kalesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Shkodër Historical Museum",
+      42.06917,
+      19.5091,
+      "Müze · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Migjeni Theatre",
+      42.068911,
+      19.511164,
+      "Tiyatro · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant PURI",
+      42.06924,
+      19.510065,
+      "Restoran · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Shkreli fast food",
+      42.066033,
+      19.510655,
+      "Restoran · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Pizzeria Italia",
+      42.067849,
+      19.511107,
+      "Restoran · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "San Francisco Bar & Restorant",
+      42.068,
+      19.515,
+      "Restoran · Rozafa Kalesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Oraldi",
+      42.06402,
+      19.50753,
+      "Kafe · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "NERANXI",
+      42.056088,
+      19.500904,
+      "Şekerleme dükkânı · Rozafa Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Enri",
+      42.075538,
+      19.503474,
+      "Kafe · Rozafa Kalesi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Molo Promenade",
+      42.0521,
+      19.4946,
+      "Seyir noktası · Rozafa Kalesi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Gajtan Cave",
+      42.06326,
+      19.574866,
+      "Seyir noktası · Rozafa Kalesi ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "Lake Shkodra",
+      42.05968,
+      19.4564,
+      "Seyir noktası · Rozafa Kalesi ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lake Shkodër Nature Reserve",
+      42.071667,
+      19.491667,
+      "Doğa alanı · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Shatërvani",
+      42.065316,
+      19.509911,
+      "Park · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Parku Isa Boletini",
+      42.061357,
+      19.513795,
+      "Park · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Clothes & beauty",
+      42.068805,
+      19.507272,
+      "Pazar · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Fruits & vegetables",
+      42.068689,
+      19.508007,
+      "Pazar · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Tourist Market",
+      42.067148,
+      19.513929,
+      "Pazar · Rozafa Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dıraç",
+  "about": "Roma amfitiyatrosu ile Adriyatik kumsalının aynı yürüyüşe sığdığı liman kenti.",
+  "tour": [
+   "Dıraç Amfitiyatrosu",
+   "King Zog's Villa"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dıraç Amfitiyatrosu",
+      41.312222,
+      19.444867,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dıraç Arkeoloji Müzesi",
+      41.311389,
+      19.440278,
+      "Müze · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Dıraç Fatih Camii",
+      41.311102,
+      19.44597,
+      "İbadethane · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Dıraç Büyük Camii",
+      41.313297,
+      19.445461,
+      "İbadethane · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Venetian Tower",
+      41.3097,
+      19.4469,
+      "Gezi noktası · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "King Zog's Villa",
+      41.314724,
+      19.438698,
+      "Gezi noktası · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Epidamnos",
+      41.3167,
+      19.45,
+      "Tarihî kalıntılar · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sema",
+      41.313309,
+      19.446844,
+      "Restoran · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Rehat Kebab",
+      41.314457,
+      19.447138,
+      "Restoran · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Restorant Piazza",
+      41.30889,
+      19.4464,
+      "Restoran · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Mema House",
+      41.310814,
+      19.441229,
+      "Restoran · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cialda",
+      41.311876,
+      19.436295,
+      "Şekerleme dükkânı · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Embelsira Tradicionale",
+      41.315454,
+      19.4469,
+      "Şekerleme dükkânı · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Gelateria Cela",
+      41.31051,
+      19.439562,
+      "Kafe · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Beach of Durrës",
+      41.305833,
+      19.486667,
+      "Plaj · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Villa Hill",
+      41.318185,
+      19.433438,
+      "Seyir noktası · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Keneta e Durresit",
+      41.36667,
+      19.46667,
+      "Seyir noktası · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sheshi Demokracia",
+      41.317927,
+      19.448177,
+      "Park · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Vollga Promenade",
+      41.30978,
+      19.443575,
+      "Park · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Vala Park",
+      41.328692,
+      19.449449,
+      "Park · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fresh food markets",
+      41.3191,
+      19.4521,
+      "Pazar · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Ancient Roman Marketplace",
+      41.31499,
+      19.445946,
+      "Pazar · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Industrial Market",
+      41.320312,
+      19.453418,
+      "Pazar · Dıraç Amfitiyatrosu ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sarandë",
+  "about": "İyon Denizi kıyısında, Butrint antik kentine geçmek için kullanılan sahil şehri.",
+  "tour": [
+   "Ruins of a 5th-century synagogue",
+   "Chaonia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ruins of a 5th-century synagogue",
+      39.87453,
+      20.0068,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chaonia",
+      39.877778,
+      20.0,
+      "Gezi noktası · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Kırk Azizler Manastırı",
+      39.872222,
+      20.021667,
+      "İbadethane · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Saranda Mosque",
+      39.87456,
+      20.00576,
+      "İbadethane · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Lekursi Kalesi",
+      39.8659,
+      20.02567,
+      "Tarihî yapı · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Museum of Archaeology",
+      39.874237,
+      20.00902,
+      "Müze · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Phoenice",
+      39.912324,
+      20.057744,
+      "Tarihî kalıntılar · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restorant Te Bequa",
+      39.874817,
+      20.007759,
+      "Restoran · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Bar Restaurant \"La Banana\"",
+      39.873968,
+      20.007297,
+      "Restoran · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Haxhi",
+      39.873612,
+      20.012235,
+      "Restoran · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Restaurant La Petite",
+      39.868713,
+      20.014813,
+      "Restoran · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Maliq coffee shop",
+      39.877324,
+      20.005766,
+      "Kafe · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Tradita",
+      39.876579,
+      20.003915,
+      "Fırın · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Coffee House",
+      39.878407,
+      20.002971,
+      "Kafe · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gjiri i Sarandes",
+      39.85667,
+      20.005,
+      "Seyir noktası · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Maja e Eremecit",
+      39.8933,
+      19.9792,
+      "Tepe · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Port of Sarandë",
+      39.871289,
+      20.003062,
+      "Liman · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central Park",
+      39.875031,
+      20.007385,
+      "Park · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Souvenir Pit-Stop",
+      39.873549,
+      20.011178,
+      "Hediyelik eşya · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Arla Souvenirs",
+      39.872895,
+      20.004768,
+      "Hediyelik eşya · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Souvenir The Eagle",
+      39.874031,
+      20.008319,
+      "Hediyelik eşya · Ruins of a 5th-century synagogue ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

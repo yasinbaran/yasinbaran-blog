@@ -1,0 +1,932 @@
+[
+ {
+  "city": "Mindelo",
+  "about": "Koyun çevresinde, morna müziği ve karnavalıyla kültür kenti.",
+  "tour": [
+   "Pro-Cathedral of Our Lady of the Light, Mindelo",
+   "Centro Nacional de Artesanato"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pro-Cathedral of Our Lady of the Light, Mindelo",
+      16.8855,
+      -24.9881,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Centro Nacional de Artesanato",
+      16.8903,
+      -24.9878,
+      "Sanat galerisi · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Fortim d'El-Rei",
+      16.8907,
+      -24.9931,
+      "Tarihî yapı · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Corsino Antonio Fortes",
+      16.89541,
+      -24.986349,
+      "Anıt · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Franci Corgala",
+      16.885452,
+      -24.986268,
+      "Anıt · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Luís Morais",
+      16.88827,
+      -24.989541,
+      "Anıt · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Manuel d'Novas",
+      16.889219,
+      -24.992818,
+      "Anıt · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La bodeguita de Mindelo",
+      16.88863,
+      -24.98482,
+      "Restoran · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Pizzeria O Cocktail",
+      16.88875,
+      -24.98802,
+      "Restoran · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Restaurant Anchote",
+      16.889883,
+      -24.990396,
+      "Restoran · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Restaurante Chave Douro",
+      16.886694,
+      -24.98836,
+      "Restoran · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pastelaria Arco Iris",
+      16.882064,
+      -24.986869,
+      "Fırın · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Pastelaria Morabeza",
+      16.887818,
+      -24.987025,
+      "Fırın · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Pastelaria Algarve",
+      16.886653,
+      -24.987384,
+      "Kafe · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Porto Grande Bay",
+      16.883333,
+      -25.008333,
+      "Seyir noktası · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Sao Vicente",
+      16.85,
+      -24.97,
+      "Seyir noktası · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Ponta João Ribeiro",
+      16.906,
+      -24.999,
+      "Seyir noktası · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Uni CV Universidade Cabo Verde",
+      16.886494,
+      -24.98652,
+      "Park · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Largo do Madeiral",
+      16.885082,
+      -24.987738,
+      "Park · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 60 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal",
+      16.886329,
+      -24.987856,
+      "Pazar · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Papelaria Soft",
+      16.886088,
+      -24.987062,
+      "Mağaza · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Digital",
+      16.887402,
+      -24.987701,
+      "Mağaza · Pro-Cathedral of Our Lady of the Light, Mindelo ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cidade Velha",
+  "about": "İlk Avrupa yerleşimlerinden biri, kalesi ve taş sokağıyla bilinir.",
+  "tour": [
+   "São Felipe Royal Fort",
+   "Pelourinho monument"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "São Felipe Royal Fort",
+      14.916033,
+      -23.601732,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Pelourinho monument",
+      14.91501,
+      -23.605092,
+      "Anıt · São Felipe Royal Fort ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Fort Real de São Filipe",
+      14.917222,
+      -23.601944,
+      "Tarihî yapı · São Felipe Royal Fort ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Nossa Senhora do Rosário church",
+      14.9166,
+      -23.6053,
+      "İbadethane · São Felipe Royal Fort ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Sé Catedral (Cidade Velha)",
+      14.913555,
+      -23.603826,
+      "Tarihî kalıntılar · São Felipe Royal Fort ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Capela de São Sebastião",
+      14.915375,
+      -23.603826,
+      "İbadethane · São Felipe Royal Fort ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "São Pedro de Salineiro",
+      14.938218,
+      -23.603879,
+      "İbadethane · São Felipe Royal Fort ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kusa di kasa",
+      14.91396,
+      -23.602629,
+      "Restoran · São Felipe Royal Fort ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Cruzeiro",
+      14.919418,
+      -23.600462,
+      "Restoran · São Felipe Royal Fort ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Orizonti Triangular",
+      14.915515,
+      -23.60315,
+      "Restoran · São Felipe Royal Fort ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Espaço Batuku",
+      14.916064,
+      -23.604984,
+      "Restoran · São Felipe Royal Fort ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Real Fortaleza de São Filipe",
+      14.91664,
+      -23.601578,
+      "Kafe · São Felipe Royal Fort ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Santíssimo Nome de Jesus",
+      14.94,
+      -23.6,
+      "Seyir noktası · São Felipe Royal Fort ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "São Nicolau Tolentino",
+      15.01,
+      -23.57,
+      "Seyir noktası · São Felipe Royal Fort ile kuş uçuşu yaklaşık 11,0 km mesafede."
+     ],
+     [
+      "Monte do Facho",
+      14.931563,
+      -23.582427,
+      "Tepe · São Felipe Royal Fort ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santa Maria",
+  "about": "Sal adasında, uzun kumsalı ve balıkçı iskelesiyle tanınır.",
+  "tour": [
+   "Museu do Sal",
+   "Ponta de Vera Cruz Lighthouse"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museu do Sal",
+      16.598086,
+      -22.905319,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Art hands",
+      16.599258,
+      -22.905786,
+      "Sanat galerisi · Museu do Sal ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Artefactos de pedra",
+      16.597356,
+      -22.902476,
+      "Sanat eseri · Museu do Sal ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Paróquia Nossa Senhora das Dores",
+      16.59842,
+      -22.906387,
+      "İbadethane · Museu do Sal ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "avião",
+      16.602862,
+      -22.909761,
+      "Gezi noktası · Museu do Sal ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Pentacostal Igreja",
+      16.600754,
+      -22.901446,
+      "İbadethane · Museu do Sal ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Historic Salt Scales",
+      16.597865,
+      -22.907733,
+      "Gezi noktası · Museu do Sal ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pidrinha d'Sal",
+      16.600585,
+      -22.900191,
+      "Restoran · Museu do Sal ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "The Bounty",
+      16.594081,
+      -22.914455,
+      "Restoran · Museu do Sal ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Da Giorgio",
+      16.601926,
+      -22.908184,
+      "Restoran · Museu do Sal ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Nós casa",
+      16.600312,
+      -22.907996,
+      "Restoran · Museu do Sal ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "A Padaria Portuguesa",
+      16.600754,
+      -22.906746,
+      "Fırın · Museu do Sal ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Cafés Mambo",
+      16.598775,
+      -22.904745,
+      "Kafe · Museu do Sal ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Giramondo",
+      16.598868,
+      -22.906784,
+      "Dondurmacı · Museu do Sal ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Farol da Ponta do Sinó",
+      16.589064,
+      -22.921681,
+      "Deniz feneri · Museu do Sal ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Santa Maria Beach",
+      16.5914,
+      -22.9147,
+      "Plaj · Museu do Sal ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Ponta de Vera Cruz Lighthouse",
+      16.596389,
+      -22.904167,
+      "Deniz feneri · Museu do Sal ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Santa Maria saltpans",
+      16.61,
+      -22.902778,
+      "Doğa alanı · Museu do Sal ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal",
+      16.601325,
+      -22.902326,
+      "Pazar · Museu do Sal ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "My Little Gift Shop",
+      16.596991,
+      -22.902015,
+      "Hediyelik eşya · Museu do Sal ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Coolgifts",
+      16.598749,
+      -22.90805,
+      "Hediyelik eşya · Museu do Sal ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sal Rei",
+  "about": "Boa Vista’da kum tepelerine yakın küçük liman.",
+  "tour": [
+   "Boa Vista",
+   "Museo dos Naufragos"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Forte Duque de Bragança",
+      16.166667,
+      -22.933333,
+      "Tarihî yapı · Boa Vista ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Capela de Nossa Senhora de Fatima",
+      16.1962,
+      -22.9143,
+      "Gezi noktası · Boa Vista ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Museo dos Naufragos",
+      16.1782,
+      -22.9162,
+      "Müze · Boa Vista ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Ilheu de Sal Rei",
+      16.17,
+      -22.928,
+      "Gezi noktası · Boa Vista ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Chaminé de Chaves",
+      16.1305,
+      -22.9054,
+      "Gezi noktası · Boa Vista ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "CAC",
+      16.17643,
+      -22.914492,
+      "Sanat galerisi · Boa Vista ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Fishing with local Fisherman",
+      16.179675,
+      -22.922518,
+      "Gezi noktası · Boa Vista ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café Alma Criola",
+      16.181092,
+      -22.917953,
+      "Restoran · Boa Vista ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Blu Mery",
+      16.171994,
+      -22.910501,
+      "Restoran · Boa Vista ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Maresias",
+      16.175064,
+      -22.916579,
+      "Restoran · Boa Vista ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Ca Nixa",
+      16.178521,
+      -22.917362,
+      "Restoran · Boa Vista ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Padaria Santos",
+      16.178104,
+      -22.917303,
+      "Fırın · Boa Vista ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Café de Holanda",
+      16.179603,
+      -22.913935,
+      "Kafe · Boa Vista ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Kanta Morna Café",
+      16.176131,
+      -22.918993,
+      "Kafe · Boa Vista ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boa Vista",
+      16.176044,
+      -22.917078,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Praia de Cabral",
+      16.185,
+      -22.918,
+      "Plaj · Boa Vista ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Ponta da Escuma Lighthouse",
+      16.1725,
+      -22.931944,
+      "Deniz feneri · Boa Vista ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Morro de Areia Nature Reserve",
+      16.076,
+      -22.947,
+      "Doğa alanı · Boa Vista ile kuş uçuşu yaklaşık 11,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercadinho",
+      16.176023,
+      -22.915254,
+      "Pazar · Boa Vista ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Mercado do peixe",
+      16.176074,
+      -22.919959,
+      "Pazar · Boa Vista ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Mercado Municipal",
+      16.18154,
+      -22.916456,
+      "Pazar · Boa Vista ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "São Filipe",
+  "about": "Fogo Yanardağı’nın eteğinde, sobrado evleriyle bilinen kent.",
+  "tour": [
+   "Museu Municipal de São Filipe",
+   "Aguarinho"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museu Municipal de São Filipe",
+      14.89409,
+      -24.49992,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Carlota Fort",
+      14.892696,
+      -24.50101,
+      "Tarihî yapı · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Aguarinho",
+      14.897058,
+      -24.497597,
+      "Gezi noktası · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Praça do Presídio",
+      14.89559,
+      -24.5004,
+      "Gezi noktası · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Vila Baixa (Bila Baxo)",
+      14.89651,
+      -24.499925,
+      "Gezi noktası · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Igreja de Nossa Senhora de Fátima",
+      14.982324,
+      -24.459126,
+      "İbadethane · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 10,7 km mesafede."
+     ],
+     [
+      "Santa Filomena",
+      14.896733,
+      -24.494571,
+      "İbadethane · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tropical Club",
+      14.895734,
+      -24.498267,
+      "Restoran · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Pipi's Bar",
+      14.895087,
+      -24.498766,
+      "Restoran · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Bidon",
+      14.897081,
+      -24.499619,
+      "Restoran · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Lua Negra Bar Restaurante",
+      14.898745,
+      -24.496256,
+      "Restoran · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café De Manha",
+      14.904359,
+      -24.499651,
+      "Kafe · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Stop",
+      14.895095,
+      -24.49728,
+      "Kafe · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Fixe",
+      14.89496,
+      -24.497795,
+      "Kafe · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nossa Senhora da Conceição",
+      14.89,
+      -24.43,
+      "Seyir noktası · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ],
+     [
+      "Porto de Vale de Cavaleiros",
+      14.916667,
+      -24.516667,
+      "Seyir noktası · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "São Lourenço",
+      14.98,
+      -24.44,
+      "Seyir noktası · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 11,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal de São Filipe",
+      14.895222,
+      -24.499467,
+      "Pazar · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Mercado Municipal",
+      14.895754,
+      -24.497344,
+      "Pazar · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "J.L.F. Mercado de Peixe",
+      14.892939,
+      -24.497602,
+      "Pazar · Museu Municipal de São Filipe ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Assomada",
+  "about": "Santiago’nun iç kesiminde, renkli pazarıyla bilinen yayla kenti.",
+  "tour": [
+   "Museu da Tabanka",
+   "Santa Catarina"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museu da Tabanka",
+      15.096444,
+      -23.667,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Igreja Nossa Senhora de Fátima",
+      15.095613,
+      -23.667442,
+      "İbadethane · Museu da Tabanka ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Igreja do Nacareno",
+      15.097156,
+      -23.668413,
+      "İbadethane · Museu da Tabanka ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Igreja Santa Catarina",
+      15.114123,
+      -23.675832,
+      "İbadethane · Museu da Tabanka ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Time Out",
+      15.096141,
+      -23.664052,
+      "Restoran · Museu da Tabanka ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Espaço Ecológico Nhagar",
+      15.105391,
+      -23.671723,
+      "Restoran · Museu da Tabanka ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Asa Branca",
+      15.097281,
+      -23.665436,
+      "Restoran · Museu da Tabanka ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Restaurante ELDS",
+      15.095623,
+      -23.666342,
+      "Restoran · Museu da Tabanka ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Santa Catarina",
+      15.0975,
+      -23.667778,
+      "Seyir noktası · Museu da Tabanka ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Sao Salvador do Mundo",
+      15.083686,
+      -23.632128,
+      "Seyir noktası · Museu da Tabanka ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Sao Lourenco dos Orgaos",
+      15.066667,
+      -23.6,
+      "Seyir noktası · Museu da Tabanka ile kuş uçuşu yaklaşık 7,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim Botânico",
+      15.048823,
+      -23.603654,
+      "Bahçe · Museu da Tabanka ile kuş uçuşu yaklaşık 8,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado  Municipal",
+      15.096597,
+      -23.667968,
+      "Pazar · Museu da Tabanka ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Assomada market",
+      15.093386,
+      -23.666477,
+      "Pazar · Museu da Tabanka ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

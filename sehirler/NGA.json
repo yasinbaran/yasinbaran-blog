@@ -1,0 +1,772 @@
+[
+ {
+  "city": "Lagos",
+  "about": "Lagünleri, sanat galerileri ve müziğiyle ülkenin en büyük şehri.",
+  "tour": [
+   "Nigerian National Museum, Lagos",
+   "Tafawa Balewa Square"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nigerian National Museum, Lagos",
+      6.442833,
+      3.402861,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of the Holy Cross, Lagos",
+      6.449932,
+      3.396573,
+      "İbadethane · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Tinubu Square",
+      6.4538,
+      3.3894,
+      "Anıt · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Lagos Central Mosque",
+      6.4574,
+      3.3882,
+      "İbadethane · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Tafawa Balewa Square",
+      6.447222,
+      3.401389,
+      "Anıt · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Shitta-Bey Mosque",
+      6.457709,
+      3.3867,
+      "İbadethane · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Rio de la plata",
+      6.465426,
+      3.390015,
+      "Anıt · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Iya Eba",
+      6.44708,
+      3.404909,
+      "Restoran · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Balo's Place",
+      6.447171,
+      3.404539,
+      "Restoran · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Ghana High",
+      6.446312,
+      3.405477,
+      "Restoran · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Churrasco",
+      6.437282,
+      3.414731,
+      "Restoran · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hans & Rene Gelataria",
+      6.436419,
+      3.416394,
+      "Dondurmacı · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "My Coffee House",
+      6.437975,
+      3.41221,
+      "Kafe · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cafè Neo @ cre8",
+      6.428156,
+      3.418964,
+      "Kafe · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tarkwa Bay Beach",
+      6.401443,
+      3.395645,
+      "Plaj · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Lagos Yacht Club",
+      6.440523,
+      3.402066,
+      "Liman · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Fiki Marina",
+      6.43926,
+      3.424484,
+      "Liman · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Freedom Park",
+      6.448902,
+      3.396512,
+      "Park · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Apapa Amusement Park",
+      6.443771,
+      3.3665,
+      "Park · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Muri Okunola Park",
+      6.437826,
+      3.425079,
+      "Park · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ebute Ero market",
+      6.463431,
+      3.387079,
+      "Pazar · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Oyingbo Market",
+      6.481944,
+      3.386389,
+      "Pazar · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Jankara Market",
+      6.461046,
+      3.393166,
+      "Pazar · Nigerian National Museum, Lagos ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kano",
+  "about": "Eski kent surları, indigo boya kuyuları ve Kurmi Pazarı’yla bilinir.",
+  "tour": [
+   "Great Mosque of Kano",
+   "Dalla Hill"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Great Mosque of Kano",
+      12.01265,
+      8.52999,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gidan Makama Museum",
+      11.988802,
+      8.521058,
+      "Müze · Great Mosque of Kano ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Kano Emirate Council",
+      11.99008,
+      8.52075,
+      "Tarihî yapı · Great Mosque of Kano ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Kofar Gadon Kaya",
+      11.98293,
+      8.51409,
+      "Gezi noktası · Great Mosque of Kano ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Kofar Dan Agundi",
+      11.981411,
+      8.522983,
+      "Tarihî yapı · Great Mosque of Kano ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Ancient Kano City Walls",
+      11.9555,
+      8.49754,
+      "Tarihî yapı · Great Mosque of Kano ile kuş uçuşu yaklaşık 7,3 km mesafede."
+     ],
+     [
+      "Gidan Dan Hausa Museum and Kano State Cultural Centre",
+      11.982376,
+      8.545645,
+      "Müze · Great Mosque of Kano ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chickenza",
+      12.0221,
+      8.5217,
+      "Restoran · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Marietta's Restaurant",
+      12.0221,
+      8.5241,
+      "Restoran · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Falamanki",
+      12.0022,
+      8.5429,
+      "Restoran · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Halal Meat Restaurant",
+      12.000263,
+      8.535406,
+      "Restoran · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Big Treat",
+      12.005274,
+      8.545362,
+      "Fırın · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Oasis Bakery",
+      11.978676,
+      8.540046,
+      "Fırın · Great Mosque of Kano ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dalla Hill",
+      12.00928,
+      8.50698,
+      "Seyir noktası · Great Mosque of Kano ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Goron Dutse Hill",
+      12.000833,
+      8.493333,
+      "Tepe · Great Mosque of Kano ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hoff's Memorial Park",
+      11.996113,
+      8.536377,
+      "Park · Great Mosque of Kano ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Brandos Rec",
+      11.985838,
+      8.531715,
+      "Park · Great Mosque of Kano ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Hajjo Events",
+      12.000494,
+      8.541639,
+      "Park · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kurmi market",
+      12.00257,
+      8.51278,
+      "Pazar · Great Mosque of Kano ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Sabon Gari Market",
+      12.0154,
+      8.5399,
+      "Pazar · Great Mosque of Kano ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ado Bayero Mall",
+      11.97791,
+      8.53457,
+      "Alışveriş merkezi · Great Mosque of Kano ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ibadan",
+  "about": "Tepelere yayılan paslı çatıları ve köklü üniversitesiyle şehir.",
+  "tour": [
+   "Agodi Gardens",
+   "Bower Memorial Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cleora",
+      7.3875,
+      3.8789,
+      "Gezi noktası · Agodi Gardens ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "National Museum of Unity",
+      7.385933,
+      3.868811,
+      "Müze · Agodi Gardens ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Mapo Hall",
+      7.3758,
+      3.897,
+      "Gezi noktası · Agodi Gardens ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Bower Memorial Tower",
+      7.3919,
+      3.8968,
+      "Anıt · Agodi Gardens ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Our Lady of the Annunciation Cathedral, Ibadan",
+      7.37594,
+      3.86369,
+      "İbadethane · Agodi Gardens ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Cathedral of St. Mary",
+      7.38719,
+      3.88644,
+      "İbadethane · Agodi Gardens ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Cathedral of St. Peters",
+      7.3774,
+      3.9164,
+      "İbadethane · Agodi Gardens ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Platimum",
+      7.417043,
+      3.910553,
+      "Restoran · Agodi Gardens ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Mr Biggs",
+      7.4085,
+      3.94352,
+      "Restoran · Agodi Gardens ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Ibachi",
+      7.415618,
+      3.915333,
+      "Restoran · Agodi Gardens ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mr Bigs",
+      7.4189,
+      3.910865,
+      "Restoran · Agodi Gardens ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eleyele Lake",
+      7.432973,
+      3.867275,
+      "Seyir noktası · Agodi Gardens ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Agodi Gardens",
+      7.4066,
+      3.9011,
+      "Bahçe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Trans-Amusement park",
+      7.3775,
+      3.947,
+      "Park · Agodi Gardens ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Old Bodija Roundabout",
+      7.417974,
+      3.901836,
+      "Park · Agodi Gardens ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bodija Market",
+      7.4351,
+      3.9143,
+      "Pazar · Agodi Gardens ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Foodco Supermarket Bodija",
+      7.42457,
+      3.91611,
+      "Alışveriş · Agodi Gardens ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "The Ventura Mall",
+      7.427,
+      3.9018,
+      "Alışveriş merkezi · Agodi Gardens ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Calabar",
+  "about": "Karnavalı ve eski valilik binasındaki müzesiyle güneydoğu kenti.",
+  "tour": [
+   "Slave History Museum",
+   "Duke Town church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Slave History Museum",
+      4.966444,
+      8.318583,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Calabar Old Residency Museum",
+      4.9757,
+      8.3417,
+      "Müze · Slave History Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Sacred Heart Cathedral",
+      4.95744,
+      8.31831,
+      "İbadethane · Slave History Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "National Museum",
+      4.96749,
+      8.3207,
+      "Müze · Slave History Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Duke Town church",
+      4.96079,
+      8.31651,
+      "İbadethane · Slave History Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Drill Monkey Rehab Centre",
+      4.98106,
+      8.33949,
+      "Gezi noktası · Slave History Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "The Old Residency",
+      4.999222,
+      8.350556,
+      "Anıt · Slave History Museum ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chef Green Signature Local Cusine Hub",
+      4.980858,
+      8.342169,
+      "Restoran · Slave History Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Crunchies Fried Chicken",
+      4.968401,
+      8.338666,
+      "Hızlı yemek · Slave History Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Millennium Park",
+      4.964858,
+      8.32525,
+      "Park · Slave History Museum ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Watt Market",
+      4.95812,
+      8.32181,
+      "Pazar · Slave History Museum ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Marian Market",
+      4.97596,
+      8.33923,
+      "Pazar · Slave History Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Calabar Mall",
+      4.960791,
+      8.326837,
+      "Alışveriş merkezi · Slave History Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Benin City",
+  "about": "Bronz döküm ustaları ve Oba’nın sarayıyla tanınır.",
+  "tour": [
+   "Benin City National Museum",
+   "Benin Moat"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Benin City National Museum",
+      6.332922,
+      5.622252,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Benin Obası Kraliyet Sarayı",
+      6.33207,
+      5.62012,
+      "Tarihî yapı · Benin City National Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Benin Moat",
+      6.328611,
+      5.618889,
+      "Tarihî kalıntılar · Benin City National Museum ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Museum of West African Art",
+      6.329093,
+      5.622664,
+      "Müze · Benin City National Museum ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Edohen Palace",
+      6.335266,
+      5.608258,
+      "Tarihî yapı · Benin City National Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kada Plaza Cinema & Entertainment Centre",
+      6.3333,
+      5.6203,
+      "Gezi noktası · Benin City National Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Ancient Gates of Benin kingdom",
+      6.33,
+      5.62,
+      "Anıt · Benin City National Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Claypot resturant and bar",
+      6.324512,
+      5.614336,
+      "Restoran · Benin City National Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Two Sister Food Centre",
+      6.344319,
+      5.636019,
+      "Restoran · Benin City National Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Debbis Kitchen",
+      6.327754,
+      5.629656,
+      "Restoran · Benin City National Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Jonvee Kitchen and Bar",
+      6.3138,
+      5.626872,
+      "Restoran · Benin City National Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Benos United Bread",
+      6.337041,
+      5.603827,
+      "Fırın · Benin City National Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Wanmore Bakery",
+      6.297895,
+      5.62993,
+      "Fırın · Benin City National Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Oredo park",
+      6.332691,
+      5.621154,
+      "Park · Benin City National Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "wildlife of Nigeria",
+      6.290088,
+      5.585367,
+      "Doğa alanı · Benin City National Museum ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Image Garden",
+      6.318306,
+      5.608955,
+      "Bahçe · Benin City National Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Oba Market",
+      6.3406,
+      5.6227,
+      "Pazar · Benin City National Museum ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Eyanga Market",
+      6.336135,
+      5.617914,
+      "Pazar · Benin City National Museum ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Yanga Market",
+      6.335399,
+      5.617688,
+      "Pazar · Benin City National Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

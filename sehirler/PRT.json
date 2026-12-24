@@ -1,0 +1,536 @@
+[
+ {
+  "city": "Porto",
+  "about": "Ribeira rıhtımından karşı kıyıdaki şarap mahzenlerine Dom Luís Köprüsü’yle bağlanan nehir kenti.",
+  "tour": [
+   "Livraria Lello",
+   "Porto Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Livraria Lello",
+      41.14682,
+      -8.61486,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Porto Katedrali",
+      41.142818,
+      -8.611203,
+      "İbadethane · Livraria Lello ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Casa da Música",
+      41.158886,
+      -8.630711,
+      "Gezi noktası · Livraria Lello ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Igreja de São Francisco",
+      41.141,
+      -8.616,
+      "İbadethane · Livraria Lello ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "City Hall",
+      41.149947,
+      -8.610803,
+      "Gezi noktası · Livraria Lello ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Torre dos Clérigos",
+      41.14565,
+      -8.61464,
+      "Gezi noktası · Livraria Lello ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "National Museum Soares dos Reis",
+      41.147708,
+      -8.62155,
+      "Müze · Livraria Lello ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trinkas Petisqueira Lounge",
+      41.147272,
+      -8.615181,
+      "Restoran · Livraria Lello ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Galeria de Paris Restaurante Bar",
+      41.1471,
+      -8.6143,
+      "Restoran · Livraria Lello ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Laurear",
+      41.147333,
+      -8.612572,
+      "Restoran · Livraria Lello ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "MUU Steakhouse",
+      41.1476,
+      -8.6122,
+      "Restoran · Livraria Lello ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Piolho / Âncora d'Ouro",
+      41.1469,
+      -8.6166,
+      "Kafe · Livraria Lello ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Araponga",
+      41.147682,
+      -8.615872,
+      "Kafe · Livraria Lello ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "At Street.Coffee",
+      41.147723,
+      -8.613861,
+      "Kafe · Livraria Lello ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Port Wine Institute",
+      41.141961,
+      -8.615486,
+      "Seyir noktası · Livraria Lello ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Miradouro da Vitória",
+      41.143122,
+      -8.615765,
+      "Seyir noktası · Livraria Lello ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Vista sobre a Torre dos Clérigos",
+      41.146147,
+      -8.607155,
+      "Seyir noktası · Livraria Lello ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim da Praça de Guilherme Gomes Fernandes",
+      41.147622,
+      -8.614805,
+      "Bahçe · Livraria Lello ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Jardim da Sé",
+      41.142912,
+      -8.611988,
+      "Bahçe · Livraria Lello ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Jardim do Campo 24 de Agosto",
+      41.149561,
+      -8.598899,
+      "Bahçe · Livraria Lello ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado do Bolhão",
+      41.149167,
+      -8.606944,
+      "Pazar · Livraria Lello ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Aguas Furtadas",
+      41.1462,
+      -8.6122,
+      "Alışveriş · Livraria Lello ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Feira de Numismática, Filatelia e Colecionismo",
+      41.147416,
+      -8.609108,
+      "Pazar · Livraria Lello ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Coimbra",
+  "about": "Tepedeki tarihî üniversitesi ve barok kütüphanesiyle öğrencilerin şehri.",
+  "tour": [
+   "Yeni Coimbra Katedrali",
+   "Museu Municipal"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yeni Coimbra Katedrali",
+      40.209444,
+      -8.424444,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santa Cruz de Coimbra Manastırı",
+      40.210945,
+      -8.428761,
+      "İbadethane · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Eski Coimbra Katedrali",
+      40.208561,
+      -8.426922,
+      "İbadethane · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Machado de Castro Ulusal Müzesi",
+      40.208792,
+      -8.425494,
+      "Müze · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Museu Municipal",
+      40.212424,
+      -8.428879,
+      "Müze · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Núcleo da Guitarra e do Fado de Coimbra",
+      40.20988,
+      -8.428311,
+      "Müze · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Penedo da Saudade",
+      40.205167,
+      -8.414833,
+      "Gezi noktası · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "João dos Leitões",
+      40.2099,
+      -8.4306,
+      "Restoran · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Restaurante Vitória",
+      40.2087,
+      -8.4312,
+      "Restoran · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Fangas Mercearia Bar",
+      40.2082,
+      -8.4286,
+      "Restoran · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Zé Manel dos Ossos",
+      40.2077,
+      -8.4303,
+      "Restoran · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Dom João",
+      40.199666,
+      -8.417373,
+      "Kafe · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Bar do Choupal",
+      40.219925,
+      -8.446131,
+      "Kafe · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Kroisant",
+      40.211126,
+      -8.429287,
+      "Kafe · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Miradouro António Nogueira",
+      40.213092,
+      -8.423595,
+      "Seyir noktası · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Lago do Anfiteatro",
+      40.197028,
+      -8.434834,
+      "Su kıyısı · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Portugal dos Pequenitos",
+      40.2023,
+      -8.4344,
+      "Park · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Jardim da Manga",
+      40.211275,
+      -8.427839,
+      "Bahçe · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Parque Dr. Manuel Braga",
+      40.2048,
+      -8.4273,
+      "Park · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Loja Chinesa Bin Ding",
+      40.209602,
+      -8.429743,
+      "Mağaza · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Hiper Coimbra",
+      40.209594,
+      -8.430972,
+      "Mağaza · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Forum Coimbra",
+      40.2124,
+      -8.4448,
+      "Alışveriş · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Aveiro",
+  "about": "Renkli moliceiro teknelerinin dolaştığı kanalları ve art nouveau cepheleriyle tanınır.",
+  "tour": [
+   "Cathedral of Aveiro",
+   "Praça do Peixe"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Aveiro",
+      40.639722,
+      -8.650278,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Praça do Peixe",
+      40.6424,
+      -8.6554,
+      "Gezi noktası · Cathedral of Aveiro ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Jesus, compreendendo o túmulo de Santa Joana Manastırı",
+      40.639428,
+      -8.651169,
+      "Müze · Cathedral of Aveiro ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Circular Pedestrian Bridge",
+      40.6442,
+      -8.65639,
+      "Gezi noktası · Cathedral of Aveiro ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "City Museum Aveiro",
+      40.641625,
+      -8.654459,
+      "Müze · Cathedral of Aveiro ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Edifício das Obras Públicas de Aveiro",
+      40.638643,
+      -8.653658,
+      "Gezi noktası · Cathedral of Aveiro ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "São Gonçalinho (Paulo Noves)",
+      40.643119,
+      -8.655226,
+      "Anıt · Cathedral of Aveiro ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trincaxá",
+      40.6397,
+      -8.6531,
+      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "La Mamaroma",
+      40.6399,
+      -8.6578,
+      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Porta 35",
+      40.6422,
+      -8.6547,
+      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Restaurante O Moliceiro",
+      40.6423,
+      -8.6561,
+      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Maravilhas Café",
+      40.642,
+      -8.6494,
+      "Kafe · Cathedral of Aveiro ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Cafe Zig-Zag",
+      40.6422,
+      -8.6499,
+      "Kafe · Cathedral of Aveiro ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Atrium",
+      40.637347,
+      -8.641106,
+      "Kafe · Cathedral of Aveiro ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago da Fonte Nova",
+      40.638857,
+      -8.644534,
+      "Su kıyısı · Cathedral of Aveiro ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dom Pedro Children's Park",
+      40.6352,
+      -8.6533,
+      "Park · Cathedral of Aveiro ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Santo António Park",
+      40.63789,
+      -8.65539,
+      "Park · Cathedral of Aveiro ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Parque dos Amores",
+      40.633683,
+      -8.65072,
+      "Park · Cathedral of Aveiro ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Forum Aveiro",
+      40.640906,
+      -8.653711,
+      "Alışveriş · Cathedral of Aveiro ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Grupo 3 Metades",
+      40.643013,
+      -8.65269,
+      "Alışveriş · Cathedral of Aveiro ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Mercado de Santiago",
+      40.626765,
+      -8.653648,
+      "Pazar · Cathedral of Aveiro ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

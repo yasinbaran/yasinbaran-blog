@@ -1,0 +1,460 @@
+[
+ {
+  "city": "Kaesong",
+  "about": "Koryo hanedanının başkenti, eski mahallesi ve sınır bölgesine yakınlığıyla bilinir.",
+  "tour": [
+   "Koryo Museum",
+   "Namdaemun"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Koryo Museum",
+      37.9703,
+      126.5543,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nam Gate",
+      37.9716,
+      126.5558,
+      "Gezi noktası · Koryo Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Sonjuk Bridge",
+      37.976748,
+      126.565318,
+      "Gezi noktası · Koryo Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Manwoldae",
+      37.985,
+      126.543333,
+      "Tarihî yapı · Koryo Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Kaesong Chomsongdae Observatory",
+      37.9747,
+      126.5306,
+      "Gezi noktası · Koryo Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Namdaemun",
+      37.9692,
+      126.5581,
+      "Tarihî yapı · Koryo Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Tomb of King Wanggon",
+      37.985,
+      126.5053,
+      "Gezi noktası · Koryo Museum ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kaesong Noodle Restaurant",
+      37.976672,
+      126.552098,
+      "Restoran · Koryo Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Tongil Restaurant",
+      37.972544,
+      126.557704,
+      "Restoran · Koryo Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "mont Songak",
+      38.0039,
+      126.537,
+      "Tepe · Koryo Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kaesong Department Store",
+      37.972735,
+      126.558831,
+      "Mağaza · Koryo Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Koryo Souvenir Shop",
+      37.990257,
+      126.570981,
+      "Hediyelik eşya · Koryo Museum ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Wonsan",
+  "about": "Doğu kıyısında, uzun kumsalları olan liman kenti.",
+  "tour": [
+   "Wonsan History Museum",
+   "Haean Fun Fair"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wonsan History Museum",
+      39.171794,
+      127.433238,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Haean Fun Fair",
+      39.166204,
+      127.441735,
+      "Gezi noktası · Wonsan History Museum ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Songdowon International Children's Union Camp",
+      39.187222,
+      127.407778,
+      "Gezi noktası · Wonsan History Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Jo Kun-sil Statue",
+      39.167127,
+      127.4355,
+      "Sanat eseri · Wonsan History Museum ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Songdowon Youth Outdoor Theatre",
+      39.174663,
+      127.425485,
+      "Tiyatro · Wonsan History Museum ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ragwon Restaurant",
+      39.161716,
+      127.441138,
+      "Restoran · Wonsan History Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Daesong Restaurant",
+      39.167589,
+      127.437941,
+      "Restoran · Wonsan History Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Dangwan Restaurant",
+      39.173636,
+      127.431536,
+      "Restoran · Wonsan History Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Kumgang Restaurant",
+      39.173761,
+      127.432394,
+      "Restoran · Wonsan History Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Songdowŏn",
+      39.184602,
+      127.412868,
+      "Plaj · Wonsan History Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Wonsan Beach",
+      39.190107,
+      127.481757,
+      "Plaj · Wonsan History Museum ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Wonsan Bay",
+      39.172791,
+      127.451344,
+      "Su kıyısı · Wonsan History Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wonsan Department Store",
+      39.168704,
+      127.43587,
+      "Mağaza · Wonsan History Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Wonsan Market",
+      39.154682,
+      127.422223,
+      "Pazar · Wonsan History Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hamhung",
+  "about": "Sanayi geçmişi ve büyük tiyatrosuyla doğu kıyısının ikinci büyük şehri.",
+  "tour": [
+   "Hamhung Grand Theatre",
+   "Hamhung Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hamhung Grand Theatre",
+      39.915,
+      127.537,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hamhung Cathedral",
+      39.916,
+      127.534,
+      "İbadethane · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Sonhwa Hall",
+      39.914048,
+      127.523857,
+      "Gezi noktası · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Tower of Immortality",
+      39.909028,
+      127.513086,
+      "Anıt · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Kim Il-sung and Kim Jong-il Statues",
+      39.912962,
+      127.52088,
+      "Sanat eseri · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sinhung Noodle Restaurant",
+      39.914336,
+      127.526405,
+      "Restoran · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Tonghung",
+      39.919883,
+      127.521867,
+      "Tepe · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hamhung Youth Park",
+      39.919208,
+      127.541077,
+      "Park · Hamhung Grand Theatre ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rason",
+  "about": "Çin ve Rusya sınırına yakın özel ekonomi bölgesi.",
+  "tour": [
+   "Art Gallery",
+   "Rajin Cultural Center"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Art Gallery",
+      42.250388,
+      130.29613,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rajin Cultural Center",
+      42.249651,
+      130.302038,
+      "Kültür merkezi · Art Gallery ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Kim Il-Sung Statue",
+      42.253867,
+      130.300518,
+      "Sanat eseri · Art Gallery ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chinese Pier",
+      42.230027,
+      130.286696,
+      "İskele · Art Gallery ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Korean Pier",
+      42.227453,
+      130.284717,
+      "İskele · Art Gallery ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Russian Pier",
+      42.224199,
+      130.283115,
+      "İskele · Art Gallery ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Haean Park",
+      42.241064,
+      130.302524,
+      "Park · Art Gallery ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Rajin Market",
+      42.252564,
+      130.309203,
+      "Pazar · Art Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Changpyeong Market",
+      42.235536,
+      130.281066,
+      "Pazar · Art Gallery ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Foreign Language Bookstore",
+      42.250035,
+      130.306209,
+      "Kitapçı · Art Gallery ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sinuiju",
+  "about": "Yalu Nehri’nin Çin’e bakan kıyısındaki sınır kenti.",
+  "tour": [
+   "Kim Il-sung Square",
+   "North Pyongan Province Revolutionary Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kim Il-sung Square",
+      40.107317,
+      124.400453,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Immortality Tower",
+      40.09983,
+      124.412044,
+      "Anıt · Kim Il-sung Square ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "North Pyongan Province Revolutionary Museum",
+      40.107914,
+      124.399234,
+      "Müze · Kim Il-sung Square ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Sinuiju Youth Outdoor Theatre",
+      40.104357,
+      124.423744,
+      "Tiyatro · Kim Il-sung Square ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Kim Il Sung Mural",
+      40.048204,
+      124.436295,
+      "Sanat eseri · Kim Il-sung Square ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Wihwa Island",
+      40.1478,
+      124.439963,
+      "Ada · Kim Il-sung Square ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

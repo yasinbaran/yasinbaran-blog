@@ -1,0 +1,802 @@
+[
+ {
+  "city": "Limasol",
+  "about": "Kalesi, yenilenen marinası ve uzun sahil parkıyla güney kıyısının hareketli kenti.",
+  "tour": [
+   "Limasol Kalesi",
+   "Town Hall Gardens"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Limasol Kalesi",
+      34.672308,
+      33.041625,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sourp Kevork",
+      34.683125,
+      33.042847,
+      "İbadethane · Limasol Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "St. Catherine's Church, Limassol",
+      34.6794,
+      33.0518,
+      "İbadethane · Limasol Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Agia Napa",
+      34.673763,
+      33.044503,
+      "İbadethane · Limasol Kalesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Limassol Zoo",
+      34.683158,
+      33.055986,
+      "Hayvanat bahçesi · Limasol Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Old Carob Mill",
+      34.672125,
+      33.040851,
+      "Müze · Limasol Kalesi ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Paradox Museum",
+      34.670576,
+      33.040583,
+      "Müze · Limasol Kalesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fries with Benefits - Burger Bistro",
+      34.675545,
+      33.04338,
+      "Restoran · Limasol Kalesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Souvlaki Livadias",
+      34.676017,
+      33.042201,
+      "Restoran · Limasol Kalesi ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Hfwlia Tou Koukou",
+      34.67644,
+      33.047792,
+      "Restoran · Limasol Kalesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Dionysus Mansion",
+      34.678903,
+      33.039579,
+      "Restoran · Limasol Kalesi ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Manoushe Lebanese Food & Bakery",
+      34.677254,
+      33.041335,
+      "Kafe · Limasol Kalesi ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "GSpot Beach Cafe",
+      34.68227,
+      33.05669,
+      "Kafe · Limasol Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Astoria",
+      34.679885,
+      33.04989,
+      "Şekerleme dükkânı · Limasol Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Limassol Old Port",
+      34.669742,
+      33.043061,
+      "Liman · Limasol Kalesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Kalentzi",
+      34.7,
+      32.983333,
+      "Tepe · Limasol Kalesi ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Lemesos Marina",
+      34.667536,
+      33.039418,
+      "Liman · Limasol Kalesi ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Limassol Molos",
+      34.676583,
+      33.049791,
+      "Park · Limasol Kalesi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Town Hall Gardens",
+      34.674944,
+      33.044214,
+      "Bahçe · Limasol Kalesi ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Argyros Drousiotis Park",
+      34.676669,
+      33.039279,
+      "Park · Limasol Kalesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Loukas",
+      34.674679,
+      33.042508,
+      "Antikacı · Limasol Kalesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "The Custom T-Shirt",
+      34.676832,
+      33.043528,
+      "Hediyelik eşya · Limasol Kalesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Univercity",
+      34.674379,
+      33.043833,
+      "Kitapçı · Limasol Kalesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Baf",
+  "about": "Roma villalarının mozaikleri ve Kral Mezarları’yla açık hava müzesi gibi bir sahil kenti.",
+  "tour": [
+   "Baf Kalesi",
+   "Paphos Archaeological Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Baf Kalesi",
+      34.75367,
+      32.406911,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Paphos Archaeological Park",
+      34.755667,
+      32.404167,
+      "Tarihî kalıntılar · Baf Kalesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "The Tombs of the Kings",
+      34.775833,
+      32.405556,
+      "Gezi noktası · Baf Kalesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Saranta Kolones Kalesi",
+      34.757656,
+      32.409644,
+      "Tarihî yapı · Baf Kalesi ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Paphos Archaeological Museum",
+      34.7716,
+      32.4302,
+      "Müze · Baf Kalesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Church of Panagia Theoskepasti",
+      34.757,
+      32.4159,
+      "İbadethane · Baf Kalesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Paphos Walkway",
+      34.763703,
+      32.413175,
+      "Gezi noktası · Baf Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Thomas's Jungle Pub",
+      34.766647,
+      32.410361,
+      "Restoran · Baf Kalesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Laterna Taverna",
+      34.769319,
+      32.41039,
+      "Restoran · Baf Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Tramps Bar",
+      34.770834,
+      32.410558,
+      "Restoran · Baf Kalesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Chef's Garden",
+      34.75933,
+      32.412982,
+      "Restoran · Baf Kalesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Omikron Brunch",
+      34.773089,
+      32.425144,
+      "Kafe · Baf Kalesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Onlyfood BRUNCH",
+      34.776905,
+      32.41272,
+      "Kafe · Baf Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "epafes",
+      34.754919,
+      32.420552,
+      "Kafe · Baf Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Paphos Lighthouse",
+      34.7606,
+      32.4063,
+      "Deniz feneri · Baf Kalesi ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Amphitheater view point in Paphos",
+      34.761466,
+      32.413795,
+      "Seyir noktası · Baf Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Alykes Beach, Paphos",
+      34.75477,
+      32.416831,
+      "Plaj · Baf Kalesi ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Aphrodite Water Park",
+      34.742283,
+      32.441382,
+      "Park · Baf Kalesi ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Paphos Chinese Garden",
+      34.778372,
+      32.426491,
+      "Park · Baf Kalesi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Ivis Maliotou Park",
+      34.77401,
+      32.420005,
+      "Park · Baf Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Municipal Open air Market",
+      34.778452,
+      32.418766,
+      "Pazar · Baf Kalesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Titania",
+      34.775588,
+      32.421432,
+      "Alışveriş merkezi · Baf Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Kings Avenue Mall",
+      34.765792,
+      32.413729,
+      "Alışveriş merkezi · Baf Kalesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ayia Napa",
+  "about": "Açık renkli kumsalları, deniz mağaraları ve eski manastırıyla bilinir.",
+  "tour": [
+   "Ayia Napa Monastery",
+   "Thalassa Municipal Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ayia Napa Monastery",
+      34.989479,
+      33.999546,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Thalassa Municipal Museum",
+      34.9875,
+      34.0025,
+      "Müze · Ayia Napa Monastery ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Agios Georgios Chapel",
+      34.98208,
+      34.00151,
+      "İbadethane · Ayia Napa Monastery ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Country House Museum",
+      34.98877,
+      33.999708,
+      "Müze · Ayia Napa Monastery ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Love Bridge, Agia Napa",
+      34.98255,
+      34.016465,
+      "Anıt · Ayia Napa Monastery ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Family - Guarantee of Peace, Agia Napa",
+      34.98258,
+      34.003403,
+      "Anıt · Ayia Napa Monastery ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Makronissos Tombs",
+      34.98106,
+      33.95396,
+      "Gezi noktası · Ayia Napa Monastery ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Queen Vic",
+      34.982938,
+      34.001485,
+      "Restoran · Ayia Napa Monastery ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Sesoula Kalamaki",
+      34.982692,
+      34.001716,
+      "Restoran · Ayia Napa Monastery ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Sawadee Thai Food",
+      34.986737,
+      33.996853,
+      "Restoran · Ayia Napa Monastery ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Fiji Polynesian Cuisine",
+      34.9881,
+      34.0005,
+      "Restoran · Ayia Napa Monastery ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Paradisos Bar",
+      34.983856,
+      34.004268,
+      "Kafe · Ayia Napa Monastery ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Jello",
+      34.983887,
+      34.001194,
+      "Kafe · Ayia Napa Monastery ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "ice cream",
+      34.984546,
+      34.00054,
+      "Kafe · Ayia Napa Monastery ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nissi Plajı",
+      34.988,
+      33.969,
+      "Plaj · Ayia Napa Monastery ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Cape Greco",
+      35.0,
+      34.016667,
+      "Seyir noktası · Ayia Napa Monastery ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Sea Caves near Cape Greco",
+      34.9683,
+      34.0546,
+      "Seyir noktası · Ayia Napa Monastery ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ayia Napa Sculpture Park",
+      34.985,
+      34.019,
+      "Park · Ayia Napa Monastery ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Parko Paliatso",
+      34.98555,
+      33.99769,
+      "Park · Ayia Napa Monastery ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "WaterWorld Water Park",
+      34.98601,
+      33.9432,
+      "Park · Ayia Napa Monastery ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Plus",
+      34.987376,
+      34.004381,
+      "Mağaza · Ayia Napa Monastery ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Napa Shoping Center",
+      34.988471,
+      33.993609,
+      "Alışveriş merkezi · Ayia Napa Monastery ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Giftland",
+      34.983641,
+      34.001371,
+      "Hediyelik eşya · Ayia Napa Monastery ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lefkoşa (Güney)",
+  "about": "Venedik surlarının içindeki eski kentin yeşil hatla bölünen güney yarısı.",
+  "tour": [
+   "Holy Mother of God Cathedral",
+   "Sourp Amenapergitch"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Mother of God Cathedral",
+      35.1524,
+      33.3672,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sourp Amenapergitch",
+      35.149186,
+      33.364861,
+      "İbadethane · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Kyriakos Karaolis",
+      35.154653,
+      33.393095,
+      "Anıt · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Gallery K",
+      35.152271,
+      33.374357,
+      "Sanat galerisi · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Agios Demetrios",
+      35.15196,
+      33.358971,
+      "İbadethane · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Skali",
+      35.151955,
+      33.397735,
+      "Tiyatro · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "ESOBGA",
+      35.154903,
+      33.352717,
+      "Restoran · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Doddo",
+      35.156697,
+      33.357625,
+      "Restoran · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Pandesia",
+      35.1536,
+      33.366112,
+      "Restoran · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "India india",
+      35.155508,
+      33.358161,
+      "Restoran · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafee Lab",
+      35.153157,
+      33.352647,
+      "Kafe · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Deliyard",
+      35.156311,
+      33.363869,
+      "Kafe · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Kawacom's Ifigenias",
+      35.154297,
+      33.36874,
+      "Kafe · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Public Park",
+      35.155819,
+      33.369802,
+      "Bahçe · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Thrakis Park",
+      35.153126,
+      33.378949,
+      "Park · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Spyros Kyprianou Park",
+      35.156126,
+      33.383567,
+      "Park · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Panayiotides",
+      35.155583,
+      33.357099,
+      "Hediyelik eşya · Holy Mother of God Cathedral ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Omodos",
+  "about": "Troodos eteklerinde, taş meydanı ve şarap mahzenleriyle bilinen köy.",
+  "tour": [
+   "Monastery of Stavros",
+   "Kountourolaona"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monastery of Stavros",
+      34.84769,
+      32.80843,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Winemaker's House 1886",
+      34.848876,
+      32.80944,
+      "Müze · Monastery of Stavros ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Cave Agiou Timona",
+      34.835417,
+      32.789163,
+      "İbadethane · Monastery of Stavros ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Agios Georgios",
+      34.838063,
+      32.792489,
+      "İbadethane · Monastery of Stavros ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Omodhos Taverna",
+      34.850632,
+      32.80906,
+      "Restoran · Monastery of Stavros ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Playa Restaurant",
+      34.853855,
+      32.807584,
+      "Restoran · Monastery of Stavros ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Village Inn",
+      34.848484,
+      32.807257,
+      "Restoran · Monastery of Stavros ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Stou Kir Yianni",
+      34.848378,
+      32.809097,
+      "Restoran · Monastery of Stavros ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Traditional Products",
+      34.847771,
+      32.807252,
+      "Şekerleme dükkânı · Monastery of Stavros ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "George's Daughter & Son",
+      34.847502,
+      32.807606,
+      "Kafe · Monastery of Stavros ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "George's",
+      34.847242,
+      32.807702,
+      "Fırın · Monastery of Stavros ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kountourolaona",
+      34.846,
+      32.8006,
+      "Tepe · Monastery of Stavros ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

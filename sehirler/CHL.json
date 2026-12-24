@@ -1,0 +1,732 @@
+[
+ {
+  "city": "Valparaíso",
+  "about": "Renkli tepeleri, asansörleri ve duvar resimleriyle liman kenti.",
+  "tour": [
+   "Museo del Inmigrante",
+   "Plaza Sotomayor"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Inmigrante",
+      -33.043039,
+      -71.626992,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Universitario del Grabado",
+      -33.042909,
+      -71.629094,
+      "Müze · Museo del Inmigrante ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "La Sebastiana",
+      -33.053672,
+      -71.62275,
+      "Gezi noktası · Museo del Inmigrante ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Plaza Sotomayor",
+      -33.038454,
+      -71.628734,
+      "Gezi noktası · Museo del Inmigrante ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Museo Liceo Eduardo de la Barra",
+      -33.049663,
+      -71.613951,
+      "Müze · Museo del Inmigrante ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Museo Sindicato N°1 de Estibadores Portuarios",
+      -33.037058,
+      -71.629014,
+      "Müze · Museo del Inmigrante ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Baburizza Palace",
+      -33.040039,
+      -71.628864,
+      "Tarihî yapı · Museo del Inmigrante ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Navoli",
+      -33.04697,
+      -71.618294,
+      "Restoran · Museo del Inmigrante ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "La Pica de Vitorio",
+      -33.047099,
+      -71.618948,
+      "Restoran · Museo del Inmigrante ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Delirios de Valparaso",
+      -33.047469,
+      -71.625387,
+      "Restoran · Museo del Inmigrante ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Nazca Restaurante Peruano",
+      -33.042114,
+      -71.624488,
+      "Restoran · Museo del Inmigrante ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Turri",
+      -33.041557,
+      -71.626524,
+      "Kafe · Museo del Inmigrante ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Pastelería Stefani",
+      -33.046641,
+      -71.62034,
+      "Şekerleme dükkânı · Museo del Inmigrante ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Más q' Pan",
+      -33.050584,
+      -71.608618,
+      "Fırın · Museo del Inmigrante ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Paseo Atkinson",
+      -33.042353,
+      -71.625482,
+      "Seyir noktası · Museo del Inmigrante ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Valparaíso Bay",
+      -33.02428,
+      -71.6109,
+      "Seyir noktası · Museo del Inmigrante ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Caleta Portales",
+      -33.031317,
+      -71.590328,
+      "Seyir noktası · Museo del Inmigrante ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Museo del Mar",
+      -33.038722,
+      -71.630441,
+      "Park · Museo del Inmigrante ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Quinta Vergara",
+      -33.028056,
+      -71.553611,
+      "Park · Museo del Inmigrante ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Plaza de los Sueños",
+      -33.047963,
+      -71.619819,
+      "Park · Museo del Inmigrante ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado El Cardonal",
+      -33.045135,
+      -71.607541,
+      "Pazar · Museo del Inmigrante ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Casa Ximena",
+      -33.047091,
+      -71.616011,
+      "Mağaza · Museo del Inmigrante ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Falabella",
+      -33.04768,
+      -71.618328,
+      "Mağaza · Museo del Inmigrante ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Pedro de Atacama",
+  "about": "Çöl vadileri, gayzerleri ve yıldızlı göğüyle bilinen kasaba.",
+  "tour": [
+   "Pukará de Quitor",
+   "Puerta del Sol"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pukará de Quitor",
+      -22.89121,
+      -68.21494,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo del Meteorito",
+      -22.908194,
+      -68.201699,
+      "Müze · Pukará de Quitor ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Iglesia de San Pedro",
+      -22.911001,
+      -68.200493,
+      "İbadethane · Pukará de Quitor ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "R.P. Gustavo Le Paige archaeological museum",
+      -22.91,
+      -68.19969,
+      "Müze · Pukará de Quitor ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Jaguart",
+      -22.911267,
+      -68.201124,
+      "Sanat galerisi · Pukará de Quitor ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Espacio Cultural Fundación Minera Escondida",
+      -22.910333,
+      -68.197551,
+      "Sanat galerisi · Pukará de Quitor ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Puerta del Sol",
+      -22.893394,
+      -68.217496,
+      "Tarihî yapı · Pukará de Quitor ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Estrella Negra",
+      -22.911557,
+      -68.199441,
+      "Restoran · Pukará de Quitor ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "La Picada Del Indio",
+      -22.910927,
+      -68.201211,
+      "Restoran · Pukará de Quitor ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Tierra Todo Naturale",
+      -22.91173,
+      -68.200683,
+      "Restoran · Pukará de Quitor ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Los Gor2",
+      -22.910076,
+      -68.201197,
+      "Restoran · Pukará de Quitor ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Franchuteria",
+      -22.910378,
+      -68.196843,
+      "Fırın · Pukará de Quitor ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Masas de Aaron",
+      -22.900925,
+      -68.199225,
+      "Fırın · Pukará de Quitor ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Breakfast",
+      -22.911099,
+      -68.199965,
+      "Kafe · Pukará de Quitor ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "two upper sunset viewpoints",
+      -22.91674,
+      -68.25374,
+      "Seyir noktası · Pukará de Quitor ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Cerro de la Guacha",
+      -22.871944,
+      -68.212222,
+      "Tepe · Pukará de Quitor ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plazoleta La Apacheta",
+      -22.911336,
+      -68.197423,
+      "Park · Pukará de Quitor ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Plaza Sector Aduana",
+      -22.907952,
+      -68.193324,
+      "Park · Pukará de Quitor ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Parque de Ajedrez",
+      -22.903504,
+      -68.201779,
+      "Park · Pukará de Quitor ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Feria Artesanal",
+      -22.910022,
+      -68.200352,
+      "Pazar · Pukará de Quitor ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Qormaki",
+      -22.911672,
+      -68.200089,
+      "Hediyelik eşya · Pukará de Quitor ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Qorimaki",
+      -22.911564,
+      -68.201993,
+      "Hediyelik eşya · Pukará de Quitor ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Punta Arenas",
+  "about": "Macellan Boğazı kıyısında, penguen adasına açılan güney kenti.",
+  "tour": [
+   "Catedral de Punta Arenas",
+   "Costanera del Estrecho"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catedral de Punta Arenas",
+      -53.162,
+      -70.909,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Regional de Magallanes",
+      -53.16209,
+      -70.90604,
+      "Müze · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Palacio Sara Braun",
+      -53.1619,
+      -70.9079,
+      "Gezi noktası · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Museo Maggiorino Borgatello",
+      -53.155297,
+      -70.902108,
+      "Müze · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Plaza Muñoz Gamero",
+      -53.1626,
+      -70.9081,
+      "Gezi noktası · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Costanera del Estrecho",
+      -53.165,
+      -70.9029,
+      "Gezi noktası · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Museo Naval y Marítimo",
+      -53.163523,
+      -70.904377,
+      "Müze · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lomito’s",
+      -53.16112,
+      -70.9068,
+      "Restoran · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Restaurante Pali-Aike",
+      -53.160246,
+      -70.908649,
+      "Restoran · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Kiosko Roca",
+      -53.16391,
+      -70.90689,
+      "Restoran · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Xiaoyan Gourmet",
+      -53.159203,
+      -70.90474,
+      "Restoran · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Chocolatta",
+      -53.1605,
+      -70.9071,
+      "Kafe · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Cafe Parque Costanera",
+      -53.163819,
+      -70.896894,
+      "Kafe · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Chocolates del fin del mundo",
+      -53.157258,
+      -70.8994,
+      "Çikolata dükkânı · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro de la Cruz",
+      -53.16018,
+      -70.91579,
+      "Seyir noktası · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Laguna Lynch",
+      -53.176111,
+      -71.008056,
+      "Seyir noktası · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Cerro Charqueria",
+      -53.1835,
+      -70.9668,
+      "Tepe · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque María Behety",
+      -53.179884,
+      -70.925693,
+      "Park · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Plaza Gabriela Mistral",
+      -53.162144,
+      -70.900633,
+      "Park · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Plaza Sampaio",
+      -53.159548,
+      -70.901894,
+      "Park · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Corona",
+      -53.161085,
+      -70.907763,
+      "Mağaza · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Johnson",
+      -53.160178,
+      -70.90684,
+      "Mağaza · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Vieja Patagonia",
+      -53.162105,
+      -70.904018,
+      "Antikacı · Catedral de Punta Arenas ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Puerto Varas",
+  "about": "Llanquihue Gölü’nden Osorno Yanardağı’na bakan kasaba.",
+  "tour": [
+   "Casa Yunge",
+   "Casa Kuschel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Casa Yunge",
+      -41.318238,
+      -72.988913,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Casa Maldonado, Puerto Varas",
+      -41.31526,
+      -72.989935,
+      "Gezi noktası · Casa Yunge ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Casa Kuschel",
+      -41.313616,
+      -72.982915,
+      "Gezi noktası · Casa Yunge ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Iglesia del Sagrado Corazón de Jesús, Puerto Varas",
+      -41.320718,
+      -72.986162,
+      "İbadethane · Casa Yunge ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Pablo Fierro museum",
+      -41.322731,
+      -72.975366,
+      "Müze · Casa Yunge ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Templo luterano de Puerto Varas",
+      -41.325391,
+      -72.972188,
+      "İbadethane · Casa Yunge ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Casa Götschlich",
+      -41.318227,
+      -72.990568,
+      "Gezi noktası · Casa Yunge ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Doña Inés Grill and Wine",
+      -41.318499,
+      -72.98126,
+      "Restoran · Casa Yunge ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Cassis Café",
+      -41.317694,
+      -72.982167,
+      "Restoran · Casa Yunge ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Balandra",
+      -41.317984,
+      -72.981775,
+      "Restoran · Casa Yunge ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Mesa Tropera",
+      -41.314531,
+      -72.981781,
+      "Restoran · Casa Yunge ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Local",
+      -41.313487,
+      -72.994232,
+      "Fırın · Casa Yunge ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Café Folks",
+      -41.319144,
+      -72.988985,
+      "Kafe · Casa Yunge ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Mercado El Encanto",
+      -41.31024,
+      -72.991378,
+      "Kafe · Casa Yunge ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Philippi",
+      -41.307222,
+      -72.9825,
+      "Tepe · Casa Yunge ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Mirador Lago Llanquihue",
+      -41.317029,
+      -72.98126,
+      "Seyir noktası · Casa Yunge ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Club de Yates Puerto Varas",
+      -41.313733,
+      -72.980552,
+      "Liman · Casa Yunge ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kunstgarten - Galería de Arte Bosque Nativo",
+      -41.315163,
+      -72.983782,
+      "Park · Casa Yunge ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Plaza Paseo Puerto Varas",
+      -41.318741,
+      -72.985353,
+      "Park · Casa Yunge ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Plaza José Luis Martínez",
+      -41.31661,
+      -72.98273,
+      "Park · Casa Yunge ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tricot",
+      -41.318379,
+      -72.98435,
+      "Mağaza · Casa Yunge ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "ABC",
+      -41.31692,
+      -72.985225,
+      "Mağaza · Casa Yunge ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Dimarsa",
+      -41.31686,
+      -72.986893,
+      "Mağaza · Casa Yunge ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

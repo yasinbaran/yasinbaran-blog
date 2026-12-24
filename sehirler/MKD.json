@@ -1,0 +1,742 @@
+[
+ {
+  "city": "Üsküp",
+  "about": "Taş Köprü’yle Osmanlı çarşısına bağlanan, iki yakası birbirinden çok farklı başkent.",
+  "tour": [
+   "Üsküp Kalesi",
+   "Porta Macedonia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Üsküp Kalesi",
+      42.0,
+      21.434444,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Porta Macedonia",
+      41.994444,
+      21.432222,
+      "Müze · Üsküp Kalesi ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Makedonya Meydanı",
+      41.996123,
+      21.431698,
+      "Gezi noktası · Üsküp Kalesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Art Bridge",
+      41.9958,
+      21.4359,
+      "Gezi noktası · Üsküp Kalesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Makedonya Müzesi",
+      42.0025,
+      21.435833,
+      "Müze · Üsküp Kalesi ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Rahibe Teresa Anıt Evi",
+      41.993806,
+      21.430917,
+      "Müze · Üsküp Kalesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Mustafa Paşa Camii",
+      42.001944,
+      21.435417,
+      "İbadethane · Üsküp Kalesi ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Destan",
+      41.999668,
+      21.436065,
+      "Restoran · Üsküp Kalesi ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Pelister",
+      41.99584,
+      21.43139,
+      "Restoran · Üsküp Kalesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Dropstop Gastrobar",
+      41.996182,
+      21.427254,
+      "Restoran · Üsküp Kalesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Matto Napoletano",
+      41.996384,
+      21.424094,
+      "Restoran · Üsküp Kalesi ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Slatkarnica Ohrid",
+      42.000369,
+      21.437303,
+      "Şekerleme dükkânı · Üsküp Kalesi ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Evropa - Cair",
+      42.002163,
+      21.438687,
+      "Şekerleme dükkânı · Üsküp Kalesi ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Rigara",
+      41.99948,
+      21.435742,
+      "Şekerleme dükkânı · Üsküp Kalesi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Vodno",
+      41.965278,
+      21.394444,
+      "Tepe · Üsküp Kalesi ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Havanska 4",
+      42.001238,
+      21.398658,
+      "Seyir noktası · Üsküp Kalesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Kratovska 15",
+      41.98228,
+      21.428023,
+      "Seyir noktası · Üsküp Kalesi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Green roof of GTC",
+      41.994796,
+      21.433092,
+      "Bahçe · Üsküp Kalesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Ibni Pajko Park",
+      41.998304,
+      21.436381,
+      "Park · Üsküp Kalesi ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Journalist Park",
+      41.992754,
+      21.423672,
+      "Park · Üsküp Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bit pazar",
+      42.003718,
+      21.439487,
+      "Pazar · Üsküp Kalesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Flower market",
+      41.99342,
+      21.421586,
+      "Pazar · Üsküp Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bunjakovec Marketplace",
+      41.999336,
+      21.420953,
+      "Pazar · Üsküp Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bitola",
+  "about": "Manastır adıyla da bilinir. Širok Sokak’ın cepheleri ve Heraclea kalıntıları yan yanadır.",
+  "tour": [
+   "Manastır Saat Kulesi",
+   "Haydar Kadı Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Manastır Saat Kulesi",
+      41.030839,
+      21.333894,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Heraclea Lyncestis",
+      41.0112,
+      21.3432,
+      "Gezi noktası · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Şirok Sokak",
+      41.0286,
+      21.3358,
+      "Gezi noktası · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "İshak Çelebi Camii",
+      41.031944,
+      21.333889,
+      "İbadethane · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Haydar Kadı Camii",
+      41.033637,
+      21.337067,
+      "İbadethane · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Magnolia Square",
+      41.030145,
+      21.334966,
+      "Gezi noktası · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Bitola Zoo",
+      41.014575,
+      21.342029,
+      "Gezi noktası · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kus Kus",
+      41.0294,
+      21.3345,
+      "Restoran · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Skandal",
+      41.023682,
+      21.341216,
+      "Restoran · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Kuko",
+      41.019935,
+      21.342627,
+      "Restoran · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Arena",
+      41.036458,
+      21.353334,
+      "Restoran · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Aero",
+      41.024856,
+      21.336833,
+      "Kafe · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Roxy Cafe",
+      41.022517,
+      21.332059,
+      "Kafe · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Internet Club Alex",
+      41.024629,
+      21.336629,
+      "Kafe · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Stiv Naumov Park",
+      41.028996,
+      21.326811,
+      "Park · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "City Park",
+      41.02075,
+      21.33972,
+      "Park · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "The Champions Park",
+      41.02089,
+      21.33825,
+      "Park · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Old Bazaar",
+      41.031916,
+      21.336669,
+      "Pazar · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Green Market",
+      41.031549,
+      21.319462,
+      "Pazar · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Vero",
+      41.02663,
+      21.31261,
+      "Alışveriş · Manastır Saat Kulesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tetovo",
+  "about": "Çiçek bezemeli cephesiyle benzersiz görünen Alaca Cami’nin kenti.",
+  "tour": [
+   "Alaca Cami, Kalkandelen",
+   "Harabati Baba Tekkesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Alaca Cami, Kalkandelen",
+      42.005643,
+      20.966822,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Harabati Baba Tekkesi",
+      42.0026,
+      20.9556,
+      "Gezi noktası · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Tetovo Fortress",
+      42.019145,
+      20.959666,
+      "Tarihî yapı · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kalkandelen Kalesi",
+      42.019722,
+      20.960278,
+      "Tarihî kalıntılar · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Šipkovica village",
+      42.035474,
+      20.914431,
+      "Gezi noktası · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Alim Bey's House",
+      42.00589,
+      20.97019,
+      "Gezi noktası · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Church of Saints Cyril and Methodius",
+      42.01354,
+      20.96699,
+      "İbadethane · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "3 Fenera",
+      42.0075,
+      20.9705,
+      "Restoran · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Era",
+      41.999568,
+      20.961421,
+      "Restoran · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Arena",
+      42.001681,
+      20.970422,
+      "Restoran · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Restaurant Boss",
+      41.997654,
+      20.961125,
+      "Restoran · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Saccaria",
+      42.006584,
+      20.961587,
+      "Kafe · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Red'n'Black",
+      42.006077,
+      20.963303,
+      "Kafe · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Beko's Caffe",
+      42.001266,
+      20.951802,
+      "Kafe · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Popova Šapka",
+      42.014167,
+      20.88,
+      "Tepe · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Žena Park",
+      42.0078,
+      20.983,
+      "Park · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "City Shopping Center",
+      42.00913,
+      20.96993,
+      "Alışveriş merkezi · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Vero Supermarket",
+      42.0068,
+      20.9803,
+      "Alışveriş · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Komercijalna Banka AD Skopje",
+      42.0059,
+      20.9795,
+      "Alışveriş · Alaca Cami, Kalkandelen ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mavrovo",
+  "about": "Göl kıyısı, dağ köyleri ve kışın kayak pistleriyle bilinen milli park yerleşimi.",
+  "tour": [
+   "Galičnik",
+   "House of Kuze Frčkovski"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Galičnik",
+      41.594167,
+      20.653056,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Submerged church of St. Nicholas",
+      41.660011,
+      20.735508,
+      "İbadethane · Galičnik ile kuş uçuşu yaklaşık 10,0 km mesafede."
+     ],
+     [
+      "Aziz Jovan Bigorski Manastırı",
+      41.621944,
+      20.611667,
+      "İbadethane · Galičnik ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Church of Saint Nicholas (Summer)",
+      41.664444,
+      20.733333,
+      "İbadethane · Galičnik ile kuş uçuşu yaklaşık 10,3 km mesafede."
+     ],
+     [
+      "House of Kuze Frčkovski",
+      41.591225,
+      20.648329,
+      "Gezi noktası · Galičnik ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Šarkova Hole",
+      41.675556,
+      20.734167,
+      "Gezi noktası · Galičnik ile kuş uçuşu yaklaşık 11,3 km mesafede."
+     ],
+     [
+      "House of Slavko Brezovski",
+      41.592992,
+      20.652383,
+      "Gezi noktası · Galičnik ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Glamour",
+      41.651091,
+      20.736382,
+      "Restoran · Galičnik ile kuş uçuşu yaklaşık 9,4 km mesafede."
+     ],
+     [
+      "Restaurant Mavrovski Merak",
+      41.661347,
+      20.733768,
+      "Restoran · Galičnik ile kuş uçuşu yaklaşık 10,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Veli Vrh",
+      41.6,
+      20.7,
+      "Tepe · Galičnik ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mavrova Millî Parkı",
+      41.637222,
+      20.666944,
+      "Milli park · Galičnik ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Struga",
+  "about": "Kara Drin’in Ohri Gölü’nden çıktığı noktada, köprülerinde şiir okunan göl kasabası.",
+  "tour": [
+   "Bridge of Poetry",
+   "Nikola Nezlobinski Nature Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bridge of Poetry",
+      41.174327,
+      20.678171,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nikola Nezlobinski Nature Museum",
+      41.180317,
+      20.677322,
+      "Müze · Bridge of Poetry ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Church of Saint George",
+      41.177,
+      20.674,
+      "İbadethane · Bridge of Poetry ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Miladinovci House",
+      41.178314,
+      20.677172,
+      "Gezi noktası · Bridge of Poetry ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Mustafa Çelebi Mosque",
+      41.178417,
+      20.681111,
+      "İbadethane · Bridge of Poetry ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Kališta Monastery",
+      41.144389,
+      20.650156,
+      "İbadethane · Bridge of Poetry ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Halveti Tekje",
+      41.17787,
+      20.68321,
+      "Gezi noktası · Bridge of Poetry ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Versus Beach Bar",
+      41.171822,
+      20.66908,
+      "Restoran · Bridge of Poetry ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Restaurant Aquarius",
+      41.17402,
+      20.671682,
+      "Restoran · Bridge of Poetry ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Vodenica",
+      41.183761,
+      20.635221,
+      "Restoran · Bridge of Poetry ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Izvor",
+      41.183963,
+      20.631992,
+      "Restoran · Bridge of Poetry ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Furra Bereqeti-Ag",
+      41.177919,
+      20.684295,
+      "Fırın · Bridge of Poetry ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Leone",
+      41.17762,
+      20.676312,
+      "Kafe · Bridge of Poetry ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Soho",
+      41.174939,
+      20.675148,
+      "Kafe · Bridge of Poetry ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake of Shum",
+      41.183721,
+      20.632823,
+      "Su kıyısı · Bridge of Poetry ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Drini Mall",
+      41.177628,
+      20.678169,
+      "Alışveriş merkezi · Bridge of Poetry ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,566 @@
+[
+ {
+  "city": "Teyateyaneng",
+  "about": "Dokuma atölyeleriyle bilinen, kısaca TY denilen kasaba.",
+  "tour": [
+   "Taoana Square",
+   "TY LEC"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "TY LEC",
+      -29.152386,
+      27.742694,
+      "İbadethane · Taoana Square ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Gregg Memorial",
+      -29.146684,
+      27.749807,
+      "İbadethane · Taoana Square ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "St. Agnes",
+      -29.150212,
+      27.720577,
+      "İbadethane · Taoana Square ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hungry Lion",
+      -29.150934,
+      27.74374,
+      "Restoran · Taoana Square ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "R&J Delight",
+      -29.148849,
+      27.748498,
+      "Restoran · Taoana Square ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Moea Take Aways",
+      -29.14705,
+      27.748868,
+      "Hızlı yemek · Taoana Square ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Capital",
+      -29.148652,
+      27.747855,
+      "Hızlı yemek · Taoana Square ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Batsoeneng Bakers",
+      -29.147748,
+      27.752715,
+      "Fırın · Taoana Square ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Koti-Sphola Restaurant",
+      -29.15024,
+      27.741031,
+      "Kafe · Taoana Square ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "The Fish and Chips Co",
+      -29.147884,
+      27.748622,
+      "Kafe · Taoana Square ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Malotoaneng",
+      -29.120556,
+      27.728333,
+      "Tepe · Taoana Square ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "manga site",
+      -29.153033,
+      27.762998,
+      "Seyir noktası · Taoana Square ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Taoana Square",
+      -29.145246,
+      27.740232,
+      "Park · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "TY Shopping Centre",
+      -29.148282,
+      27.750027,
+      "Alışveriş merkezi · Taoana Square ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Mphahama Fast Food",
+      -29.151042,
+      27.742544,
+      "Şarküteri · Taoana Square ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Morija",
+  "about": "Müzesi ve dinozor ayak izleriyle bilinen kültür köyü.",
+  "tour": [
+   "Morija Museum & Archives",
+   "Maeder House Gallery"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Morija Museum & Archives",
+      -29.626268,
+      27.508795,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Maeder House Gallery",
+      -29.625488,
+      27.507432,
+      "Sanat eseri · Morija Museum & Archives ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "St Louis Roman Catholic Church",
+      -29.600635,
+      27.563716,
+      "İbadethane · Morija Museum & Archives ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lindy's Catering",
+      -29.623114,
+      27.497873,
+      "Restoran · Morija Museum & Archives ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tea Room",
+      -29.626817,
+      27.508585,
+      "Kafe · Morija Museum & Archives ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Cafe Mojo",
+      -29.624919,
+      27.508795,
+      "Kafe · Morija Museum & Archives ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Makhoarane",
+      -29.6458,
+      27.55,
+      "Tepe · Morija Museum & Archives ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Profi",
+      -29.590886,
+      27.491183,
+      "Market · Morija Museum & Archives ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Leribe",
+  "about": "Dinozor ayak izlerine yakın, el sanatlarıyla bilinen kuzey kenti.",
+  "tour": [
+   "Cathedral of St. Monica",
+   "St. Saviours Anglican Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of St. Monica",
+      -28.89981,
+      27.95781,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Saviours Anglican Church",
+      -28.871731,
+      28.044426,
+      "İbadethane · Cathedral of St. Monica ile kuş uçuşu yaklaşık 9,0 km mesafede."
+     ],
+     [
+      "Hlotse Mosque",
+      -28.864816,
+      28.05456,
+      "İbadethane · Cathedral of St. Monica ile kuş uçuşu yaklaşık 10,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kingdom Restaurant",
+      -28.871825,
+      28.047709,
+      "Restoran · Cathedral of St. Monica ile kuş uçuşu yaklaşık 9,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sebatwani",
+      -28.866667,
+      28.083333,
+      "Tepe · Cathedral of St. Monica ile kuş uçuşu yaklaşık 12,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Qoqolosing Park",
+      -28.872295,
+      28.048514,
+      "Park · Cathedral of St. Monica ile kuş uçuşu yaklaşık 9,3 km mesafede."
+     ],
+     [
+      "Malinaka Leisure Park",
+      -28.859,
+      28.058181,
+      "Park · Cathedral of St. Monica ile kuş uçuşu yaklaşık 10,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Puretec",
+      -28.873624,
+      28.041245,
+      "Mağaza · Cathedral of St. Monica ile kuş uçuşu yaklaşık 8,6 km mesafede."
+     ],
+     [
+      "Englican Shopping Complex",
+      -28.870683,
+      28.044357,
+      "Alışveriş merkezi · Cathedral of St. Monica ile kuş uçuşu yaklaşık 9,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Butha-Buthe",
+  "about": "Moshoeshoe’nin ilk kalesine yakın kuzey kasabası.",
+  "tour": [
+   "Liphofung Sit Alanı",
+   "St Paul's Mission"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Liphofung Sit Alanı",
+      -28.784444,
+      28.233611,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "St Paul's Mission",
+      -28.777689,
+      28.25866,
+      "İbadethane · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "IPHC",
+      -28.751289,
+      28.273144,
+      "İbadethane · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Real Fish Chicken and Chips",
+      -28.7674,
+      28.252083,
+      "Hızlı yemek · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Chicken Grill",
+      -28.764226,
+      28.249862,
+      "Hızlı yemek · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Patlo's cafe",
+      -28.766719,
+      28.230572,
+      "Kafe · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sikhaming",
+      -28.769167,
+      28.286111,
+      "Tepe · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kimberlite Park",
+      -28.755301,
+      28.247867,
+      "Park · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "traditional hedge",
+      -28.789842,
+      28.190913,
+      "Park · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Village Walk Mall",
+      -28.769145,
+      28.249111,
+      "Alışveriş merkezi · Liphofung Sit Alanı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Quthing",
+  "about": "Masitise mağara evi ve kaya izleriyle bilinen güney kasabası.",
+  "tour": [
+   "Moyeni Parish",
+   "Holy Trinity Anglican Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Moyeni Parish",
+      -30.406845,
+      27.702777,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masitise Cave House",
+      -30.405489,
+      27.64224,
+      "Gezi noktası · Moyeni Parish ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Holy Trinity Anglican Church",
+      -30.405378,
+      27.707332,
+      "İbadethane · Moyeni Parish ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Dinosaur Footprints",
+      -30.395028,
+      27.693046,
+      "Sanat galerisi · Moyeni Parish ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "St. Saviour RC Mission",
+      -30.414922,
+      27.715153,
+      "İbadethane · Moyeni Parish ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mokotla Wa Tsuene",
+      -30.5,
+      27.683333,
+      "Tepe · Moyeni Parish ile kuş uçuşu yaklaşık 10,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Welcome Supermarket",
+      -30.407992,
+      27.701865,
+      "Market · Moyeni Parish ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Roma",
+  "about": "Üniversitesi ve misyon yapılarıyla vadi kasabası.",
+  "tour": [
+   "Pro-Cathedral of Mater Jesu",
+   "Roman Catholic Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pro-Cathedral of Mater Jesu",
+      -29.46306,
+      27.72669,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roman Catholic Church",
+      -29.449861,
+      27.724616,
+      "İbadethane · Pro-Cathedral of Mater Jesu ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "St Michael's Church",
+      -29.42667,
+      27.68081,
+      "İbadethane · Pro-Cathedral of Mater Jesu ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Masutsa",
+      -29.449099,
+      27.723066,
+      "Kafe · Pro-Cathedral of Mater Jesu ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Thabana Tsekanyane",
+      -29.468889,
+      27.801111,
+      "Tepe · Pro-Cathedral of Mater Jesu ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wen Hui Enterprise",
+      -29.451874,
+      27.720625,
+      "Market · Pro-Cathedral of Mater Jesu ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

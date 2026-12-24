@@ -1,0 +1,696 @@
+[
+ {
+  "city": "Pokhara",
+  "about": "Phewa Gölü’ne yansıyan Annapurna sırasıyla yürüyüşçülerin buluşma noktası.",
+  "tour": [
+   "World Peace Pagoda (Shanti Stupa)",
+   "Tal Barahi Temple"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "World Peace Pagoda (Shanti Stupa)",
+      28.20125,
+      83.94497,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gupteshwor Mahadev Cave",
+      28.18881,
+      83.95902,
+      "Gezi noktası · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Tal Barahi Temple",
+      28.2074,
+      83.9536,
+      "İbadethane · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "International Mountain Museum",
+      28.18917,
+      83.97981,
+      "Müze · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Bat Cave",
+      28.26758,
+      83.9757,
+      "Gezi noktası · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ],
+     [
+      "Bindhyabasini Temple",
+      28.237778,
+      83.984167,
+      "İbadethane · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "B.P Koirala statue",
+      28.223822,
+      83.987866,
+      "Anıt · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Once upon a time",
+      28.21037,
+      83.9572,
+      "Restoran · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Moondance",
+      28.20812,
+      83.95769,
+      "Restoran · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Sweet Memories Restaurant",
+      28.215,
+      83.95838,
+      "Restoran · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Pokhara Thakali Kitchen",
+      28.205,
+      83.96248,
+      "Restoran · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Asian Teahouse",
+      28.21105,
+      83.95756,
+      "Kafe · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Perky Beans Cafe",
+      28.21285,
+      83.95708,
+      "Kafe · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Pokhara Java Coffee House",
+      28.2139,
+      83.9587,
+      "Kafe · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Devi's Falls (Patale Chhango)",
+      28.19,
+      83.96,
+      "Seyir noktası · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Phewa Lake",
+      28.214167,
+      83.947222,
+      "Seyir noktası · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Phewa/Fewa Lake (Phewa/Fewa Tal)",
+      28.21,
+      83.94,
+      "Seyir noktası · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vegetable",
+      28.206706,
+      83.96341,
+      "Bahçe · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Shivalaya Park",
+      28.209249,
+      83.982604,
+      "Park · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Ganeshman smriti park",
+      28.211579,
+      83.981552,
+      "Park · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Angel Hands Cashmere and Pashmina Store",
+      28.210034,
+      83.956892,
+      "Mağaza · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "As You Like it Departmental Store",
+      28.211215,
+      83.957053,
+      "Mağaza · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Pokhara Mini Market",
+      28.21218,
+      83.981198,
+      "Pazar · World Peace Pagoda (Shanti Stupa) ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Patan",
+  "about": "Durbar Meydanı ve metal ustalarıyla vadinin sanat merkezi.",
+  "tour": [
+   "Palace",
+   "Baglamukhi Mandir"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Palace",
+      27.673,
+      85.32531,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Golden Temple",
+      27.67525,
+      85.32464,
+      "İbadethane · Palace ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Baglamukhi Mandir",
+      27.67666,
+      85.32595,
+      "Gezi noktası · Palace ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Central Zoo",
+      27.67321,
+      85.31084,
+      "Gezi noktası · Palace ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Assumption of the Blessed Virgin Mary Cathedral, Kathmandu",
+      27.672769,
+      85.306561,
+      "İbadethane · Palace ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Manga Hiti",
+      27.67365,
+      85.32551,
+      "Gezi noktası · Palace ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Jagan Narayan Temple",
+      27.67342,
+      85.32488,
+      "İbadethane · Palace ile kuş uçuşu yaklaşık 60 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Roadhouse",
+      27.676129,
+      85.313023,
+      "Restoran · Palace ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "ABC Sekuwa Corner Restaurant",
+      27.659213,
+      85.311424,
+      "Restoran · Palace ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Revive Leisure Park",
+      27.663608,
+      85.319524,
+      "Restoran · Palace ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Drop In Restaurant",
+      27.671286,
+      85.307288,
+      "Restoran · Palace ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hermann Helmer's German Bakery",
+      27.67835,
+      85.31178,
+      "Kafe · Palace ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ranibu Bakery Udhyog",
+      27.658234,
+      85.312282,
+      "Fırın · Palace ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Sweet Shop",
+      27.673756,
+      85.324212,
+      "Şekerleme dükkânı · Palace ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Taudaha Lake",
+      27.6487,
+      85.282,
+      "Seyir noktası · Palace ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Abhiyantra Consulting (Engineering)",
+      27.688359,
+      85.327302,
+      "Seyir noktası · Palace ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Chobhar Gorge",
+      27.659213,
+      85.293834,
+      "Seyir noktası · Palace ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Love Park",
+      27.68129,
+      85.31803,
+      "Park · Palace ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Rotary Club",
+      27.67701,
+      85.316327,
+      "Bahçe · Palace ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Machhindra park",
+      27.670469,
+      85.311772,
+      "Park · Palace ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bhat Bhateni Supermarket",
+      27.67949,
+      85.31949,
+      "Alışveriş · Palace ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "miraze enterprises",
+      27.675457,
+      85.315645,
+      "Pazar · Palace ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Sasto Bazaar",
+      27.674839,
+      85.323552,
+      "Pazar · Palace ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bhaktapur",
+  "about": "Tuğla sokakları, çömlekçiler meydanı ve ahşap oymalarıyla tanınır.",
+  "tour": [
+   "Bhaktapur Durbar Square",
+   "Pujarimath Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bhaktapur Durbar Square",
+      27.672183,
+      85.428453,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nyatapola Temple",
+      27.6714,
+      85.4293,
+      "İbadethane · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Pujarimath Museum",
+      27.673263,
+      85.435578,
+      "Müze · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Suryavinayak Temple",
+      27.6563,
+      85.4234,
+      "İbadethane · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Changu Narayan Temple",
+      27.716389,
+      85.427778,
+      "İbadethane · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Kailashnath Mahadev Statue",
+      27.646017,
+      85.474774,
+      "Anıt · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Pottery Square (Talako Tole)",
+      27.669899,
+      85.427746,
+      "Gezi noktası · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Red Chilli Restaurant",
+      27.67178,
+      85.42789,
+      "Restoran · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Bishransthal Khajaghar and Cold Store",
+      27.682474,
+      85.42973,
+      "Restoran · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Indian Khaja Ghar",
+      27.675101,
+      85.428641,
+      "Restoran · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Baal Bhai Newari Khaja Ghar",
+      27.674963,
+      85.427955,
+      "Restoran · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mi:loco Cafe' n Restaurant",
+      27.671188,
+      85.421688,
+      "Kafe · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Cafe Beyond",
+      27.67291,
+      85.42614,
+      "Kafe · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Narayan Sweets",
+      27.670331,
+      85.428529,
+      "Şekerleme dükkânı · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dandipakha",
+      27.682022,
+      85.408943,
+      "Seyir noktası · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Subarneshowr Viewpoint",
+      27.661418,
+      85.412564,
+      "Seyir noktası · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Shakhal Basti",
+      27.678179,
+      85.407473,
+      "Seyir noktası · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Banasi",
+      27.675866,
+      85.445175,
+      "Park · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Chakrapani Chalise Park",
+      27.663751,
+      85.403917,
+      "Park · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Gundu Chaur",
+      27.650418,
+      85.419157,
+      "Park · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "MINI SHOP",
+      27.667276,
+      85.427043,
+      "Pazar · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Ajima Open Market",
+      27.669742,
+      85.431742,
+      "Pazar · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Binod Mini Store",
+      27.661541,
+      85.420777,
+      "Mağaza · Bhaktapur Durbar Square ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lumbini",
+  "about": "Buda’nın doğduğu yer kabul edilen bahçe ve manastırlar bölgesi.",
+  "tour": [
+   "Maya Devi Temple",
+   "Royal Thai Monastery Lumbini Nepal"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Maya Devi Temple",
+      27.469554,
+      83.275788,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Royal Thai Monastery Lumbini Nepal",
+      27.480881,
+      83.278363,
+      "İbadethane · Maya Devi Temple ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "World Peace Pagoda, Lumbini",
+      27.498857,
+      83.276276,
+      "İbadethane · Maya Devi Temple ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Mahendra Pillar",
+      27.46755,
+      83.275176,
+      "Anıt · Maya Devi Temple ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Korean 108-Temple Pilgrimage and Repatriation",
+      27.489205,
+      83.276067,
+      "Anıt · Maya Devi Temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Pancha Sila",
+      27.469773,
+      83.278084,
+      "Gezi noktası · Maya Devi Temple ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Lumbini Museum",
+      27.489148,
+      83.276984,
+      "Müze · Maya Devi Temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Newa: Restaurant",
+      27.469059,
+      83.28413,
+      "Restoran · Maya Devi Temple ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Amma Cafe & Restaurant",
+      27.474623,
+      83.275557,
+      "Restoran · Maya Devi Temple ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Romeo Restaurant",
+      27.474889,
+      83.284108,
+      "Restoran · Maya Devi Temple ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "GG Cafe and Restaurant",
+      27.470439,
+      83.284526,
+      "Restoran · Maya Devi Temple ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shanti Cafe",
+      27.487634,
+      83.267875,
+      "Kafe · Maya Devi Temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "The Natural Cafe",
+      27.469564,
+      83.284038,
+      "Kafe · Maya Devi Temple ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Wood Cafe and Restro",
+      27.490575,
+      83.284473,
+      "Kafe · Maya Devi Temple ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tharuiniya Lake",
+      27.471691,
+      83.308666,
+      "Su kıyısı · Maya Devi Temple ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Buddhism Bookshop",
+      27.474628,
+      83.27589,
+      "Kitapçı · Maya Devi Temple ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Kanaiya Cosmetic and Gift House",
+      27.491379,
+      83.285304,
+      "Hediyelik eşya · Maya Devi Temple ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

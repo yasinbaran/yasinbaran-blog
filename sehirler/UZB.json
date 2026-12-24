@@ -1,0 +1,606 @@
+[
+ {
+  "city": "Semerkant",
+  "about": "Registan Meydanı ve Şah-ı Zinde türbeleriyle Timur’un başkenti.",
+  "tour": [
+   "Gur-i Emir",
+   "Registan"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gur-i Emir",
+      39.6486,
+      66.9692,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Registan",
+      39.6547,
+      66.9756,
+      "Gezi noktası · Gur-i Emir ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Afrasiyab",
+      39.6693,
+      66.9934,
+      "Gezi noktası · Gur-i Emir ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Bibi Hanım Camii",
+      39.6606,
+      66.9797,
+      "İbadethane · Gur-i Emir ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Şah-ı Zinde",
+      39.6618,
+      66.9879,
+      "Gezi noktası · Gur-i Emir ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Rukhabad Mausoleum",
+      39.65,
+      66.968,
+      "Gezi noktası · Gur-i Emir ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Tomb of Prophet Daniel",
+      39.6733,
+      66.9946,
+      "Gezi noktası · Gur-i Emir ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Merci",
+      39.6445,
+      66.9548,
+      "Restoran · Gur-i Emir ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Karim Bek",
+      39.6472,
+      66.9367,
+      "Restoran · Gur-i Emir ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Historic",
+      39.653,
+      66.9779,
+      "Restoran · Gur-i Emir ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Samarkand",
+      39.654395,
+      66.950673,
+      "Restoran · Gur-i Emir ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Magistr",
+      39.6526,
+      66.9616,
+      "Kafe · Gur-i Emir ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "El Merosi",
+      39.656898,
+      66.956327,
+      "Kafe · Gur-i Emir ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rêve café",
+      39.647543,
+      66.96336,
+      "Kafe · Gur-i Emir ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chupan-Ata Mausoleum",
+      39.685,
+      67.028056,
+      "Tepe · Gur-i Emir ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Amir Temur Park",
+      39.6511,
+      66.9698,
+      "Park · Gur-i Emir ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Botanical garden",
+      39.648745,
+      66.965194,
+      "Bahçe · Gur-i Emir ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Yoshlik Attraction Park",
+      39.6768,
+      66.9305,
+      "Park · Gur-i Emir ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Siyob Bazaar",
+      39.661893,
+      66.979915,
+      "Pazar · Gur-i Emir ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Makon Mall",
+      39.6551,
+      66.9571,
+      "Alışveriş merkezi · Gur-i Emir ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Marmar Dehon Bozori",
+      39.654659,
+      66.958805,
+      "Pazar · Gur-i Emir ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Buhara",
+  "about": "Kalon Minaresi, kubbeli çarşıları ve havuz başı çayhaneleriyle bilinir.",
+  "tour": [
+   "Ark Kalesi",
+   "Ulugbek Madrassah"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ark Kalesi",
+      39.7778,
+      64.4108,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chor Minor",
+      39.7747,
+      64.4275,
+      "Gezi noktası · Ark Kalesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Magok-i-Attari Camii",
+      39.7731,
+      64.4183,
+      "İbadethane · Ark Kalesi ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Khoja Gaukushan complex",
+      39.7727,
+      64.4166,
+      "Gezi noktası · Ark Kalesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Ulugbek Madrassah",
+      39.7764,
+      64.4175,
+      "Gezi noktası · Ark Kalesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Fayzulla Xoʻjayev House",
+      39.7683,
+      64.4139,
+      "Gezi noktası · Ark Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Namozgoh Mosque",
+      39.7614,
+      64.4119,
+      "İbadethane · Ark Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Davlat aka National House",
+      39.769414,
+      64.419805,
+      "Restoran · Ark Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mangal",
+      39.761888,
+      64.425818,
+      "Restoran · Ark Kalesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Fatkhobod",
+      39.765934,
+      64.440313,
+      "Restoran · Ark Kalesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Rudizar restourant",
+      39.765224,
+      64.44064,
+      "Restoran · Ark Kalesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Amore mio",
+      39.770523,
+      64.429235,
+      "Kafe · Ark Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Sladkiy mir",
+      39.773141,
+      64.424279,
+      "Şekerleme dükkânı · Ark Kalesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Olmos",
+      39.763051,
+      64.421189,
+      "Kafe · Ark Kalesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sitorabonu",
+      39.782875,
+      64.428168,
+      "Park · Ark Kalesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Abu Ali ibn Sina Fountain Square",
+      39.764136,
+      64.42312,
+      "Park · Ark Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Abdurauf Fitrat",
+      39.77298,
+      64.439197,
+      "Park · Ark Kalesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Green Bazaar",
+      39.769727,
+      64.416656,
+      "Pazar · Ark Kalesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Bozori Kord",
+      39.774893,
+      64.417176,
+      "Pazar · Ark Kalesi ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Media Park",
+      39.770679,
+      64.42959,
+      "Alışveriş merkezi · Ark Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hive",
+  "about": "İçan Kale’nin surları arasında açık hava müzesi gibi bir kent.",
+  "tour": [
+   "Ak Mosque",
+   "Nurullabay's palace"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ak Mosque",
+      41.37734,
+      60.36158,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kuhna Ark",
+      41.37898,
+      60.35808,
+      "Gezi noktası · Ak Mosque ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Uc Avlija Mausoleum",
+      41.37858,
+      60.36109,
+      "Gezi noktası · Ak Mosque ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Hive Cuma Camii",
+      41.377587,
+      60.359981,
+      "İbadethane · Ak Mosque ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Muhammed Rahim Han Medresesi",
+      41.378481,
+      60.359326,
+      "İbadethane · Ak Mosque ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Ditchan Kala",
+      41.384722,
+      60.353611,
+      "Tarihî yapı · Ak Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Nurullabay's palace",
+      41.382055,
+      60.356158,
+      "Tarihî yapı · Ak Mosque ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café Alexander",
+      41.384086,
+      60.371686,
+      "Restoran · Ak Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Dilnura",
+      41.377408,
+      60.373001,
+      "Restoran · Ak Mosque ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Sofra Kafe",
+      41.378125,
+      60.374545,
+      "Restoran · Ak Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Xon Saroy",
+      41.378362,
+      60.374889,
+      "Restoran · Ak Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dilnura Kafe",
+      41.383076,
+      60.371912,
+      "Kafe · Ak Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "AIM Coffee",
+      41.378077,
+      60.367191,
+      "Kafe · Ak Mosque ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Skazka",
+      41.383865,
+      60.358184,
+      "Kafe · Ak Mosque ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alleyah",
+      41.384601,
+      60.360362,
+      "Park · Ak Mosque ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Khiva Amusement Park",
+      41.383917,
+      60.356854,
+      "Park · Ak Mosque ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Square of remembrance and honour",
+      41.386332,
+      60.362567,
+      "Park · Ak Mosque ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Khiva Bazaar",
+      41.395717,
+      60.369916,
+      "Pazar · Ak Mosque ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Ma'rifat",
+      41.388867,
+      60.360292,
+      "Kitapçı · Ak Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Dashyak Bazar",
+      41.390022,
+      60.344467,
+      "Pazar · Ak Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Şehrisebz",
+  "about": "Timur’un doğduğu kent ve Ak Saray’ın dev kapısı.",
+  "tour": [
+   "Ak Saray, Şehr-i Sebz",
+   "Koba Kervansarayı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ak Saray, Şehr-i Sebz",
+      39.060776,
+      66.829475,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dorut Tilavat",
+      39.04956,
+      66.82718,
+      "Gezi noktası · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Amir Temur Museum",
+      39.05685,
+      66.8302,
+      "Müze · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Dorus Saodat complex",
+      39.049982,
+      66.829822,
+      "İbadethane · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Koba Kervansarayı",
+      39.055139,
+      66.827807,
+      "Tarihî yapı · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Amir Timur underground tomb",
+      39.049682,
+      66.830474,
+      "Gezi noktası · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Crypt of Temur",
+      39.04958,
+      66.83174,
+      "Gezi noktası · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Maysa",
+      39.047532,
+      66.826492,
+      "Restoran · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Kesh",
+      39.057963,
+      66.831186,
+      "Restoran · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Sezam",
+      39.054268,
+      66.826594,
+      "Restoran · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Temurkhan",
+      39.04649,
+      66.820403,
+      "Restoran · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sardoba",
+      39.050373,
+      66.828606,
+      "Kafe · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Chorsu Bazaar and Baths",
+      39.05354,
+      66.82766,
+      "Pazar · Ak Saray, Şehr-i Sebz ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

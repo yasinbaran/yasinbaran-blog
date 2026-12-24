@@ -1,0 +1,910 @@
+[
+ {
+  "city": "Trinidad",
+  "about": "Arnavut kaldırımlı meydanı ve pastel evleriyle şeker dönemi kenti.",
+  "tour": [
+   "Palacio Cantero",
+   "José Martí"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Palacio Cantero",
+      21.80472,
+      -79.985329,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Plaza Mayor",
+      21.80517,
+      -79.98456,
+      "Gezi noktası · Palacio Cantero ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Museum of the War Against the Bandits",
+      21.806337,
+      -79.984948,
+      "Müze · Palacio Cantero ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Casa de la Música",
+      21.80532,
+      -79.98368,
+      "Gezi noktası · Palacio Cantero ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "José Martí",
+      21.800457,
+      -79.984433,
+      "Anıt · Palacio Cantero ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Teatro Brunet",
+      21.803349,
+      -79.985861,
+      "Tiyatro · Palacio Cantero ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Casa de Los Mártires",
+      21.802524,
+      -79.985742,
+      "Müze · Palacio Cantero ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Paladar San José",
+      21.80189,
+      -79.98366,
+      "Restoran · Palacio Cantero ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "La Botija",
+      21.80653,
+      -79.98405,
+      "Restoran · Palacio Cantero ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Local food stall",
+      21.80023,
+      -79.98412,
+      "Restoran · Palacio Cantero ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "La Ceiba",
+      21.806285,
+      -79.986686,
+      "Restoran · Palacio Cantero ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Don Pepe",
+      21.806061,
+      -79.984599,
+      "Kafe · Palacio Cantero ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Gelatería Artigianale Italiana",
+      21.805921,
+      -79.985506,
+      "Kafe · Palacio Cantero ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Que Mao",
+      21.802843,
+      -79.984809,
+      "Kafe · Palacio Cantero ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Viewpoint Cerro de la Vigía",
+      21.8138,
+      -79.9767,
+      "Seyir noktası · Palacio Cantero ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Laguna La Chorrera",
+      21.78306,
+      -80.02056,
+      "Seyir noktası · Palacio Cantero ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Waterfall",
+      21.84761,
+      -79.97012,
+      "Seyir noktası · Palacio Cantero ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plazuela Punta Brava",
+      21.800557,
+      -79.982132,
+      "Park · Palacio Cantero ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Zoológico de Trinidad",
+      21.796303,
+      -79.980125,
+      "Park · Palacio Cantero ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Parque Primero de Mayo",
+      21.793967,
+      -79.978795,
+      "Park · Palacio Cantero ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Agropecuario",
+      21.795432,
+      -79.984369,
+      "Pazar · Palacio Cantero ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Mercado Agropercuario",
+      21.79594,
+      -79.98085,
+      "Pazar · Palacio Cantero ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "souvenirs",
+      21.80618,
+      -79.985704,
+      "Pazar · Palacio Cantero ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santiago de Cuba",
+  "about": "Morro Kalesi ve son müziğiyle doğunun kenti.",
+  "tour": [
+   "Museo del Ron",
+   "Plaza de Marte"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Ron",
+      20.020396,
+      -75.827647,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Moncada kışlası",
+      20.026389,
+      -75.819167,
+      "Anıt · Museo del Ron ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Museo Municipal Emilio Bacardi Moreau",
+      20.021583,
+      -75.827889,
+      "Müze · Museo del Ron ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Museo Arquidiocesano",
+      20.020674,
+      -75.829353,
+      "Müze · Museo del Ron ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Plaza de Marte",
+      20.02227,
+      -75.82183,
+      "Gezi noktası · Museo del Ron ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Museo de Ambiente Histórico Cubano",
+      20.021606,
+      -75.829858,
+      "Müze · Museo del Ron ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Casa Dranguet",
+      20.021294,
+      -75.830437,
+      "Müze · Museo del Ron ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Paladar Salon Tropical",
+      20.02046,
+      -75.80728,
+      "Restoran · Museo del Ron ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Restaurante San Agustín",
+      20.018496,
+      -75.823415,
+      "Restoran · Museo del Ron ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Primos Twice",
+      20.02583,
+      -75.825362,
+      "Restoran · Museo del Ron ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Restaurant El Expreso",
+      20.025815,
+      -75.834686,
+      "Restoran · Museo del Ron ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dulcería \"La Corona\"",
+      20.018663,
+      -75.829841,
+      "Şekerleme dükkânı · Museo del Ron ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Dulcería \"La Vía Central\"",
+      20.023592,
+      -75.820137,
+      "Şekerleme dükkânı · Museo del Ron ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "La Pelota",
+      20.01589,
+      -75.829906,
+      "Kafe · Museo del Ron ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Juan Hill",
+      20.02021,
+      -75.79831,
+      "Seyir noktası · Museo del Ron ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Playa los Coquitos",
+      20.0,
+      -75.85,
+      "Plaj · Museo del Ron ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Playa de Aguadores",
+      19.965556,
+      -75.831389,
+      "Plaj · Museo del Ron ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "parque zoologico santiago",
+      20.021389,
+      -75.801389,
+      "Park · Museo del Ron ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Jardín de los Helechos de Santiago de Cuba",
+      20.0166,
+      -75.8166,
+      "Bahçe · Museo del Ron ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Parque del Ajedrez",
+      20.022327,
+      -75.829611,
+      "Park · Museo del Ron ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "José Antonio Saco street",
+      20.02239,
+      -75.82759,
+      "Alışveriş · Museo del Ron ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Mercado climatizado",
+      20.023441,
+      -75.830453,
+      "Pazar · Museo del Ron ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Mercado Ideal \"La Galaxia\"",
+      20.022413,
+      -75.826762,
+      "Pazar · Museo del Ron ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cienfuegos",
+  "about": "Fransız izli planı ve deniz kenarındaki Punta Gorda’sıyla bilinir.",
+  "tour": [
+   "Tomas Terry Theatre",
+   "Museo del Ferrocarril"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tomas Terry Theatre",
+      22.146496,
+      -80.452782,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Our Lady of the Immaculate Conception Cathedral, Cienfuegos",
+      22.14606,
+      -80.45186,
+      "İbadethane · Tomas Terry Theatre ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Palacio de Valle",
+      22.121342,
+      -80.451503,
+      "Tarihî yapı · Tomas Terry Theatre ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Ferrer Palace",
+      22.145808,
+      -80.454158,
+      "Müze · Tomas Terry Theatre ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Museo del Ferrocarril",
+      22.145664,
+      -80.457317,
+      "Müze · Tomas Terry Theatre ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Busto de Fray Bartolomé de las Casas",
+      22.146395,
+      -80.442334,
+      "Anıt · Tomas Terry Theatre ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Benny Moré",
+      22.144949,
+      -80.448348,
+      "Anıt · Tomas Terry Theatre ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Te Quedara's",
+      22.145178,
+      -80.448941,
+      "Restoran · Tomas Terry Theatre ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Food stalls",
+      22.14375,
+      -80.44836,
+      "Restoran · Tomas Terry Theatre ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Palatino",
+      22.145526,
+      -80.453298,
+      "Restoran · Tomas Terry Theatre ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Club Cienfuegos",
+      22.12652,
+      -80.45116,
+      "Restoran · Tomas Terry Theatre ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Triple A",
+      22.146728,
+      -80.456588,
+      "Dondurmacı · Tomas Terry Theatre ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Rapidito",
+      22.134107,
+      -80.449056,
+      "Kafe · Tomas Terry Theatre ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Cafetería de Paula",
+      22.138927,
+      -80.441208,
+      "Kafe · Tomas Terry Theatre ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Malecon",
+      22.1355,
+      -80.449,
+      "Seyir noktası · Tomas Terry Theatre ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Laguna del Cura",
+      22.12222,
+      -80.4425,
+      "Seyir noktası · Tomas Terry Theatre ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Ensenada Calicito",
+      22.126667,
+      -80.505556,
+      "Seyir noktası · Tomas Terry Theatre ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "La Casona de Toki",
+      22.129704,
+      -80.45074,
+      "Bahçe · Tomas Terry Theatre ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Parque La Mar",
+      22.142494,
+      -80.451749,
+      "Park · Tomas Terry Theatre ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Parque de Las Esculturas",
+      22.123999,
+      -80.451416,
+      "Park · Tomas Terry Theatre ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Boulevar pedestrian street",
+      22.145325,
+      -80.450831,
+      "Alışveriş · Tomas Terry Theatre ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Mercado Municipal",
+      22.147438,
+      -80.451154,
+      "Pazar · Tomas Terry Theatre ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Mercado Arizona",
+      22.141893,
+      -80.436235,
+      "Pazar · Tomas Terry Theatre ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Viñales",
+  "about": "Mogote tepeleri ve tütün tarlalarıyla vadi köyü.",
+  "tour": [
+   "Casa de la Cultura",
+   "Casa del campesino"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Casa de la Cultura",
+      22.61697,
+      -83.70899,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mogote de Valle",
+      22.6231,
+      -83.7274,
+      "Gezi noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Casa del campesino",
+      22.612738,
+      -83.714624,
+      "Müze · Casa de la Cultura ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Tobacco Farm Casa del Veguero",
+      22.607935,
+      -83.71208,
+      "Gezi noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mural de la Prehistoria",
+      22.61953,
+      -83.74269,
+      "Gezi noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Museo Municipal de Viñales Adela Azcuy Labrador",
+      22.614952,
+      -83.710772,
+      "Müze · Casa de la Cultura ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Cueva del Indio",
+      22.6702,
+      -83.7058,
+      "Gezi noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casa de Don Tomás",
+      22.61487,
+      -83.71161,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Don Carmelo",
+      22.61517,
+      -83.70968,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Bar Tapas 3J",
+      22.61699,
+      -83.70795,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Balcón del Valle",
+      22.5968,
+      -83.7214,
+      "Restoran · Casa de la Cultura ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ellilo La Complaciente",
+      22.622835,
+      -83.714887,
+      "Kafe · Casa de la Cultura ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Finca Raúl Reyes",
+      22.623236,
+      -83.715895,
+      "Kafe · Casa de la Cultura ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "La Tarta de Mamá",
+      22.614209,
+      -83.712398,
+      "Kafe · Casa de la Cultura ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sierra de los Órganos",
+      22.616667,
+      -83.716667,
+      "Tepe · Casa de la Cultura ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Mirador del Porri",
+      22.629247,
+      -83.700843,
+      "Seyir noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "rent and amount of horses",
+      22.631782,
+      -83.708916,
+      "Seyir noktası · Casa de la Cultura ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardín botánico Orquideario Soroa",
+      22.5833,
+      -83.6666,
+      "Bahçe · Casa de la Cultura ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Jardín Botánico",
+      22.619621,
+      -83.706272,
+      "Bahçe · Casa de la Cultura ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Parque Nacional Viñales",
+      22.633523,
+      -83.738068,
+      "Milli park · Casa de la Cultura ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Convenience store",
+      22.61613,
+      -83.70923,
+      "Alışveriş · Casa de la Cultura ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Fruit cars",
+      22.6145,
+      -83.7092,
+      "Alışveriş · Casa de la Cultura ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "El Arte Sano",
+      22.61561,
+      -83.709871,
+      "Hediyelik eşya · Casa de la Cultura ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santa Clara",
+  "about": "Che Guevara anıt mezarı ve zırhlı tren anıtıyla tanınır.",
+  "tour": [
+   "Che Guevara Mozolesi",
+   "Villa Clara Provincial Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Che Guevara Mozolesi",
+      22.402636,
+      -79.979383,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tren Blindado",
+      22.409806,
+      -79.960278,
+      "Anıt · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Museo de Artes Decorativas",
+      22.407626,
+      -79.965003,
+      "Müze · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Teatro La Caridad",
+      22.4074,
+      -79.9659,
+      "Tiyatro · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Che con niño",
+      22.41182,
+      -79.95668,
+      "Anıt · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Villa Clara Provincial Museum",
+      22.412333,
+      -79.971944,
+      "Müze · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Our Lady of Mount Carmel Church, Santa Clara, Cuba",
+      22.411389,
+      -79.966944,
+      "İbadethane · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dino's Pizza",
+      22.40707,
+      -79.96636,
+      "Restoran · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Restaurante Bar Santa Clara",
+      22.404051,
+      -79.987845,
+      "Restoran · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Ranchón",
+      22.415631,
+      -79.993536,
+      "Restoran · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Vista Hermosa",
+      22.41272,
+      -79.985104,
+      "Restoran · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coppelia Sueños de Mujer",
+      22.408187,
+      -79.999314,
+      "Dondurmacı · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Panadería Riviera",
+      22.415874,
+      -79.995355,
+      "Fırın · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Valle Blanco",
+      22.405132,
+      -79.980726,
+      "Fırın · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Loma Capiro",
+      22.409167,
+      -79.945556,
+      "Tepe · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Leoncio Vidal",
+      22.406919,
+      -79.964939,
+      "Park · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Parque de los Mártires",
+      22.4132,
+      -79.9664,
+      "Park · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Parque The Beatles",
+      22.408033,
+      -79.963587,
+      "Park · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado La Selecta",
+      22.41023,
+      -79.964574,
+      "Pazar · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Cuentapropistas (Candonga)",
+      22.411653,
+      -80.000054,
+      "Pazar · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Tienda Mayorista La Riviera",
+      22.409848,
+      -79.981434,
+      "Mağaza · Che Guevara Mozolesi ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

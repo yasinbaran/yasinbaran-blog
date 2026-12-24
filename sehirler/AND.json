@@ -1,0 +1,760 @@
+[
+ {
+  "city": "Ordino",
+  "about": "Taş evleri ve dağ patikalarına açılan sokaklarıyla ülkenin sakin yüzü.",
+  "tour": [
+   "Casa d'Areny-Plandolit",
+   "Museu de la Miniatura"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Casa d'Areny-Plandolit",
+      42.556679,
+      1.533439,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museu de la Miniatura",
+      42.555327,
+      1.533068,
+      "Müze · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Auditori Nacional d'Andorra",
+      42.556917,
+      1.534776,
+      "Sanat galerisi · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Església de Santa Bàrbara d'Ordino",
+      42.555534,
+      1.52931,
+      "İbadethane · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Sant Roc de Sornàs",
+      42.565061,
+      1.527802,
+      "İbadethane · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Clota",
+      42.553503,
+      1.528457,
+      "Restoran · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "El Raco Burgues",
+      42.556467,
+      1.534476,
+      "Restoran · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Restaurant Cal Tonet",
+      42.573065,
+      1.518586,
+      "Restoran · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Borda Raubert",
+      42.559217,
+      1.503609,
+      "Restoran · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fleca Font",
+      42.555562,
+      1.532249,
+      "Kafe · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Break Pizza & Caffee",
+      42.572484,
+      1.518881,
+      "Kafe · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pic dels Aspres",
+      42.573889,
+      1.452489,
+      "Tepe · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "Mirador d'Ordino",
+      42.549468,
+      1.540715,
+      "Seyir noktası · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Rock",
+      42.559122,
+      1.518602,
+      "Seyir noktası · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaça de la Covanella",
+      42.555364,
+      1.537662,
+      "Park · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Prat de Call",
+      42.556408,
+      1.535683,
+      "Park · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Parc Natural Comunal de les Valls del Comapedrosa",
+      42.569391,
+      1.497185,
+      "Doğa alanı · Casa d'Areny-Plandolit ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Encamp",
+  "about": "Funicamp teleferiğiyle yaylalara çıkılan, araba müzesi olan vadi kasabası.",
+  "tour": [
+   "Església de Sant Romà de les Bons",
+   "Museu Etnogràfic Casa Cristo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Església de Sant Romà de les Bons",
+      42.538889,
+      1.586944,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museu Nacional de l'Automobil",
+      42.533116,
+      1.577878,
+      "Müze · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Museu Etnogràfic Casa Cristo",
+      42.535148,
+      1.582417,
+      "Müze · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Museu d'Art Sacre de Santa Eulàlia",
+      42.534745,
+      1.576666,
+      "Müze · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Edifici Radio Andorra",
+      42.528767,
+      1.569729,
+      "Gezi noktası · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Sant Roma de les Bons Church",
+      42.534883,
+      1.579851,
+      "İbadethane · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Els Jocs d'aigua",
+      42.521751,
+      1.570916,
+      "Gezi noktası · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Borda del Tremat",
+      42.534667,
+      1.58326,
+      "Restoran · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Orlando's Bar",
+      42.534335,
+      1.585609,
+      "Restoran · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Llac i Cel",
+      42.522186,
+      1.572472,
+      "Restoran · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "la Dama del Llac",
+      42.522498,
+      1.571903,
+      "Restoran · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Engolasters",
+      42.5197,
+      1.56861,
+      "Seyir noktası · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Mirador del Bosc de les Allaus",
+      42.534303,
+      1.602282,
+      "Seyir noktası · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Coll d'Ordino",
+      42.554969,
+      1.57222,
+      "Seyir noktası · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Madriu-Perafita-Claror Vadisi",
+      42.492147,
+      1.594426,
+      "Doğa alanı · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Parc de l'Ossa",
+      42.533923,
+      1.578062,
+      "Park · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Parc de la Gent Gran",
+      42.535382,
+      1.581291,
+      "Park · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "ECO River",
+      42.536034,
+      1.582058,
+      "Market · Església de Sant Romà de les Bons ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Canillo",
+  "about": "Meritxell kutsal alanı ve yüksek asma köprüsüyle bilinen dağ yerleşimi.",
+  "tour": [
+   "Sant Joan de Caselles",
+   "Església de la Santa Creu de Canillo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sant Joan de Caselles",
+      42.570855,
+      1.607794,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Our Lady of Meritxell",
+      42.554811,
+      1.590862,
+      "İbadethane · Sant Joan de Caselles ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Església de la Santa Creu de Canillo",
+      42.56585,
+      1.59974,
+      "İbadethane · Sant Joan de Caselles ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Motorcycle Museum",
+      42.570667,
+      1.607,
+      "Müze · Sant Joan de Caselles ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Museu de la Moto",
+      42.565871,
+      1.601204,
+      "Müze · Sant Joan de Caselles ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Oratori",
+      42.555882,
+      1.591644,
+      "Anıt · Sant Joan de Caselles ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Cascada del Riu d'Urina",
+      42.559268,
+      1.583903,
+      "Gezi noktası · Sant Joan de Caselles ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Cantina dels Racons",
+      42.56235,
+      1.590196,
+      "Restoran · Sant Joan de Caselles ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Cal Lulu",
+      42.565867,
+      1.597084,
+      "Restoran · Sant Joan de Caselles ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "La Fonclette Canillo",
+      42.565649,
+      1.597454,
+      "Restoran · Sant Joan de Caselles ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "El molí del peano",
+      42.567826,
+      1.602411,
+      "Restoran · Sant Joan de Caselles ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Les delícies del Jimmy",
+      42.56612,
+      1.598543,
+      "Fırın · Sant Joan de Caselles ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "coffee house",
+      42.566289,
+      1.59902,
+      "Kafe · Sant Joan de Caselles ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Casamanya",
+      42.587342,
+      1.570304,
+      "Tepe · Sant Joan de Caselles ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Mirador 1",
+      42.56834,
+      1.589434,
+      "Seyir noktası · Sant Joan de Caselles ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mirador Roc del Quer",
+      42.567151,
+      1.591038,
+      "Seyir noktası · Sant Joan de Caselles ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sorteny nature park",
+      42.6186,
+      1.56388,
+      "Doğa alanı · Sant Joan de Caselles ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Petit Mercat de Canillo",
+      42.565851,
+      1.597942,
+      "Market · Sant Joan de Caselles ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "La Massana",
+  "about": "Pal ve Arinsal yamaçlarına çıkan, yazın bisikletçilerin buluştuğu kasaba.",
+  "tour": [
+   "Church of Sant Iscle and Santa Victòria",
+   "Farga Rossell"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Church of Sant Iscle and Santa Victòria",
+      42.545,
+      1.51414,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Església de Sant Climent de Pal",
+      42.545984,
+      1.475185,
+      "Gezi noktası · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Les Fontetes",
+      42.546662,
+      1.514509,
+      "Tiyatro · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Museu Casa Rull",
+      42.532366,
+      1.514214,
+      "Müze · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "El pes de la llum",
+      42.549069,
+      1.522964,
+      "Sanat eseri · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Sant Armengol de l'Aldosa",
+      42.543544,
+      1.522534,
+      "İbadethane · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Sant Antoni de la Grella",
+      42.52763,
+      1.520716,
+      "İbadethane · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "V.O",
+      42.544753,
+      1.514997,
+      "Restoran · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "La Capricciosa",
+      42.542378,
+      1.517267,
+      "Restoran · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "la Borda d l’avi",
+      42.551535,
+      1.510427,
+      "Restoran · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Mon Bohemi",
+      42.545291,
+      1.516306,
+      "Restoran · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bura Tino",
+      42.544485,
+      1.515765,
+      "Kafe · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Sucr' & Salat Select",
+      42.544093,
+      1.51621,
+      "Kafe · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Forn Xamba",
+      42.544813,
+      1.523747,
+      "Fırın · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pic del Port Vell",
+      42.571761,
+      1.443464,
+      "Tepe · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Rock",
+      42.559122,
+      1.518602,
+      "Seyir noktası · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Farga Rossell",
+      42.546101,
+      1.521113,
+      "Park · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "La Massana outdoor swimming pool",
+      42.544963,
+      1.516542,
+      "Park · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Parc Prat Gran",
+      42.549259,
+      1.511709,
+      "Park · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Garralla",
+      42.546524,
+      1.513731,
+      "Market · Church of Sant Iscle and Santa Victòria ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sant Julià de Lòria",
+  "about": "Ülkenin güney girişinde, Naturland ormanına ve kiliselere yakın yerleşim.",
+  "tour": [
+   "Església de Sant Serni de Nagol",
+   "Església de Sant Julià i Sant Germà"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Església de Sant Serni de Nagol",
+      42.46955,
+      1.50092,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Església de Sant Julià i Sant Germà",
+      42.463817,
+      1.490985,
+      "İbadethane · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Església de Santa Coloma d'Andorra",
+      42.4942,
+      1.4976,
+      "İbadethane · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Museu del Tabac",
+      42.464503,
+      1.491523,
+      "Müze · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Història de la Marratxa",
+      42.465073,
+      1.490412,
+      "Sanat eseri · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Pont de la Margineda",
+      42.484287,
+      1.491909,
+      "Gezi noktası · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant San Telmo",
+      42.465797,
+      1.495031,
+      "Restoran · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Pizzeria Angelo",
+      42.469331,
+      1.492671,
+      "Restoran · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Borda de les Pubilles",
+      42.462584,
+      1.502354,
+      "Restoran · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Delgado",
+      42.475753,
+      1.487371,
+      "Restoran · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Art i Pa",
+      42.465287,
+      1.490976,
+      "Kafe · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Pastisseria Caminito",
+      42.462473,
+      1.491045,
+      "Kafe · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Coll de la Gallina",
+      42.459446,
+      1.45004,
+      "Tepe · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "El Coll de Jou",
+      42.456723,
+      1.479887,
+      "Seyir noktası · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Mirador Solanes de la Peguera",
+      42.45852,
+      1.516092,
+      "Seyir noktası · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Super Basar Bon Perú",
+      42.466351,
+      1.491566,
+      "Mağaza · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Traldis Porta",
+      42.456335,
+      1.485284,
+      "Mağaza · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Centre Comercial Sant Eloi",
+      42.458001,
+      1.487076,
+      "Alışveriş merkezi · Església de Sant Serni de Nagol ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

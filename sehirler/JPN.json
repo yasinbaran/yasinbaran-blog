@@ -1,0 +1,732 @@
+[
+ {
+  "city": "Kyoto",
+  "about": "Binlerce tapınağı, Gion sokakları ve torii kapılı Fushimi Inari yoluyla eski başkent.",
+  "tour": [
+   "Kiyomizu Tapınağı",
+   "Kiyomizu Higashiyama Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kiyomizu Tapınağı",
+      34.994831,
+      135.785003,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kyoto İmparatorluk Sarayı",
+      35.025278,
+      135.762222,
+      "Tarihî yapı · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Nijō Kalesi",
+      35.014167,
+      135.7475,
+      "Tarihî yapı · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Honnō-ji",
+      35.010294,
+      135.768281,
+      "İbadethane · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Kyoto Ulusal Müzesi",
+      34.989993,
+      135.773121,
+      "Müze · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Heian Tapınağı",
+      35.016667,
+      135.782222,
+      "İbadethane · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Kyoto Ulusal Modern Sanat Müzesi",
+      35.012389,
+      135.781943,
+      "Müze · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Nowvelle vagne Kyoto",
+      35.011932,
+      135.767155,
+      "Restoran · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Oonishi",
+      35.012841,
+      135.767332,
+      "Restoran · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Osteria Italiana 7 EMBERS",
+      35.010003,
+      135.769161,
+      "Restoran · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Le Bouchon",
+      35.01332,
+      135.767568,
+      "Restoran · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tsuzure",
+      35.021272,
+      135.768855,
+      "Kafe · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "BRUNBRUN",
+      35.016312,
+      135.760739,
+      "Şekerleme dükkânı · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Grandir",
+      35.011549,
+      135.767139,
+      "Fırın · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kyoto Kulesi",
+      34.9875,
+      135.759167,
+      "Seyir noktası · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Sakura viewpoint",
+      35.030453,
+      135.771044,
+      "Seyir noktası · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Historic Kyoto view",
+      35.002656,
+      135.787502,
+      "Seyir noktası · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Toei Kyoto Studio Park",
+      35.016389,
+      135.708333,
+      "Park · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Jōkō-in Temple Precinct",
+      35.003012,
+      135.774263,
+      "Bahçe · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Kiyomizu Higashiyama Garden",
+      34.996904,
+      135.779718,
+      "Bahçe · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nishiki Market",
+      35.005025,
+      135.765572,
+      "Pazar · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "BAL",
+      35.007006,
+      135.769451,
+      "Mağaza · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "OPA",
+      35.004502,
+      135.768775,
+      "Mağaza · Kiyomizu Tapınağı ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Osaka",
+  "about": "Dōtonbori’nin sokak lezzetleri ve kalesiyle ülkenin en iştah açıcı şehri.",
+  "tour": [
+   "National Museum of Art, Osaka",
+   "Kosetsu Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Museum of Art, Osaka",
+      34.691786,
+      135.492024,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Osaka Castle Park",
+      34.687378,
+      135.525844,
+      "Tarihî yapı · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Shitennō-ji",
+      34.6539,
+      135.51645,
+      "İbadethane · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Kusuri Doshucho Museum",
+      34.688637,
+      135.505993,
+      "Müze · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Kamigata Ukiyo-e Museum",
+      34.667969,
+      135.502206,
+      "Müze · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Hankyu Brick Museum",
+      34.70627,
+      135.498118,
+      "Müze · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Kosetsu Museum",
+      34.693184,
+      135.495393,
+      "Müze · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Smorrebrod kitchen Nakanoshima",
+      34.693374,
+      135.50308,
+      "Restoran · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "OTTONOVE",
+      34.695191,
+      135.499969,
+      "Restoran · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Awake",
+      34.693453,
+      135.503982,
+      "Restoran · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "sumile OSAKA",
+      34.694803,
+      135.503928,
+      "Restoran · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mon cher",
+      34.694838,
+      135.495468,
+      "Şekerleme dükkânı · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Cacaotier Gokan",
+      34.689713,
+      135.504261,
+      "Çikolata dükkânı · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Yotteco Coffee ToGo",
+      34.689131,
+      135.492797,
+      "Şekerleme dükkânı · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tsūtenkaku",
+      34.652222,
+      135.506111,
+      "Seyir noktası · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Tenku-no-noen Farm",
+      34.703469,
+      135.496445,
+      "Seyir noktası · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "View of Osaka Castle over the garden pond",
+      34.685853,
+      135.525016,
+      "Seyir noktası · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rose Garden",
+      34.692412,
+      135.507828,
+      "Bahçe · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Nozaki Park",
+      34.701321,
+      135.507088,
+      "Park · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Nishi-Umeda Park",
+      34.697559,
+      135.491107,
+      "Park · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hanshin Umeda Main Store",
+      34.701167,
+      135.498607,
+      "Mağaza · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Hankyu Umeda Main Store",
+      34.702711,
+      135.49843,
+      "Mağaza · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Daimaru",
+      34.701992,
+      135.496729,
+      "Mağaza · National Museum of Art, Osaka ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hiroşima",
+  "about": "Barış Parkı ve Miyajima’ya geçilen feribotuyla bilinen kent.",
+  "tour": [
+   "Hiroşima Barış Anıtı",
+   "Hiroshima Museum of Art"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hiroşima Barış Anıtı",
+      34.395472,
+      132.453528,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hiroshima Museum of Art",
+      34.398669,
+      132.458061,
+      "Müze · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Hiroşima Şehir Çağdaş Sanatlar Müzesi",
+      34.38638,
+      132.473365,
+      "Müze · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Shukkei-en",
+      34.400278,
+      132.4675,
+      "Gezi noktası · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Hiroshima Prefectural Museum of Art",
+      34.399908,
+      132.466275,
+      "Müze · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Hiroşima Kalesi",
+      34.40275,
+      132.459028,
+      "Müze · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Gokoku Shrine",
+      34.401167,
+      132.45875,
+      "İbadethane · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Otis!",
+      34.3889,
+      132.4499,
+      "Restoran · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "uutora",
+      34.391771,
+      132.458034,
+      "Restoran · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Okonomi-mura",
+      34.391309,
+      132.461928,
+      "Restoran · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Kanawa (Oyster Boat)",
+      34.3935,
+      132.4545,
+      "Restoran · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cusco Cafe",
+      34.3969,
+      132.4635,
+      "Kafe · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Sakai coffe",
+      34.377494,
+      132.455544,
+      "Kafe · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Quatre Feuille Honten",
+      34.377601,
+      132.465763,
+      "Şekerleme dükkânı · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hiroshima Orizuru Tower",
+      34.395663,
+      132.454686,
+      "Seyir noktası · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Tram View Deck",
+      34.377548,
+      132.458945,
+      "Seyir noktası · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Chuo Park",
+      34.401389,
+      132.454667,
+      "Park · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Hijiyama Park",
+      34.384059,
+      132.473484,
+      "Park · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Kokutai-ji Temple",
+      34.389974,
+      132.456644,
+      "Bahçe · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "SOGO",
+      34.396,
+      132.4571,
+      "Alışveriş · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Hiroshima PARCO",
+      34.3921,
+      132.4619,
+      "Alışveriş · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "SunMall",
+      34.3943,
+      132.4566,
+      "Alışveriş merkezi · Hiroşima Barış Anıtı ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nara",
+  "about": "Büyük Buda’nın tapınağı ve parkta dolaşan geyikleriyle tanınır.",
+  "tour": [
+   "Tōdai-ji",
+   "Nara Ulusal Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tōdai-ji",
+      34.688985,
+      135.839816,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kōfuku-ji",
+      34.682883,
+      135.832227,
+      "Gezi noktası · Tōdai-ji ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Nara Ulusal Müzesi",
+      34.6837,
+      135.8364,
+      "Müze · Tōdai-ji ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Shin-Yakushi-ji",
+      34.675866,
+      135.846177,
+      "Gezi noktası · Tōdai-ji ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kasuga Taisha",
+      34.68138,
+      135.848386,
+      "Gezi noktası · Tōdai-ji ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Gangō-ji",
+      34.677799,
+      135.831298,
+      "Gezi noktası · Tōdai-ji ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Yakushi-ji",
+      34.668647,
+      135.784567,
+      "Gezi noktası · Tōdai-ji ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Totogin",
+      34.68398,
+      135.82901,
+      "Restoran · Tōdai-ji ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Hiraso",
+      34.6801,
+      135.83046,
+      "Restoran · Tōdai-ji ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Maguro Koya",
+      34.68546,
+      135.82899,
+      "Restoran · Tōdai-ji ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Yatagarasu",
+      34.68239,
+      135.82621,
+      "Restoran · Tōdai-ji ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kashiya",
+      34.678579,
+      135.830525,
+      "Şekerleme dükkânı · Tōdai-ji ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Kojoato",
+      34.689501,
+      135.835825,
+      "Kafe · Tōdai-ji ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Nakanishi Yosaburo",
+      34.6782,
+      135.82891,
+      "Şekerleme dükkânı · Tōdai-ji ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Wakakusa Dağı",
+      34.691111,
+      135.854444,
+      "Tepe · Tōdai-ji ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Garden of tea flowers",
+      34.684803,
+      135.837402,
+      "Seyir noktası · Tōdai-ji ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Pond Garden",
+      34.685465,
+      135.836619,
+      "Seyir noktası · Tōdai-ji ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nara Parkı",
+      34.685453,
+      135.843411,
+      "Park · Tōdai-ji ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Isui-en Garden",
+      34.685697,
+      135.83767,
+      "Bahçe · Tōdai-ji ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Man'yō Botanical Garden",
+      34.682306,
+      135.8445,
+      "Bahçe · Tōdai-ji ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "je êt nous",
+      34.68655,
+      135.83661,
+      "Alışveriş · Tōdai-ji ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Yamazaki-ya",
+      34.68242,
+      135.82882,
+      "Alışveriş · Tōdai-ji ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Higashimuki Shopping Street",
+      34.68318,
+      135.82876,
+      "Alışveriş merkezi · Tōdai-ji ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

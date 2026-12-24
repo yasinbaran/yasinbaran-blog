@@ -1,0 +1,520 @@
+[
+ {
+  "city": "Port-Gentil",
+  "about": "Ogooué deltasında, petrol ve plajlarıyla bilinen liman kenti.",
+  "tour": [
+   "Cathedrale Saint Louis",
+   "Le Parc"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedrale Saint Louis",
+      -0.72295,
+      8.78608,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Balance",
+      -0.724547,
+      8.788633,
+      "Sanat eseri · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Centre Culturel Lambert Ona Ovono",
+      -0.726248,
+      8.788805,
+      "Sanat galerisi · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Église Évangélique du Gabon",
+      -0.724644,
+      8.781289,
+      "İbadethane · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Paroisse Saint-Paul des Bois",
+      -0.731746,
+      8.776,
+      "İbadethane · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Planete Grill",
+      -0.72755,
+      8.78361,
+      "Restoran · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Flamingo",
+      -0.718282,
+      8.777143,
+      "Restoran · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Chez Parfait",
+      -0.715407,
+      8.772492,
+      "Restoran · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Le Nautilus",
+      -0.716362,
+      8.781322,
+      "Restoran · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Leon Mba Park Café",
+      -0.718169,
+      8.777443,
+      "Kafe · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Nautilus-Chaud",
+      -0.716271,
+      8.77408,
+      "Fırın · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Le Tube",
+      -0.713438,
+      8.785543,
+      "Kafe · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Beach Sogara",
+      -0.6761,
+      8.7663,
+      "Plaj · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Le Parc",
+      -0.723936,
+      8.782175,
+      "Park · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Parc Municipal Émile Otando",
+      -0.715745,
+      8.786225,
+      "Park · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de la Balise",
+      -0.722133,
+      8.775303,
+      "Pazar · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Marché du Grang Village",
+      -0.728501,
+      8.777642,
+      "Pazar · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "IOTA Gabon",
+      -0.701235,
+      8.770335,
+      "Mağaza · Cathedrale Saint Louis ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lambaréné",
+  "about": "Albert Schweitzer’in hastanesiyle tanınan nehir kenti.",
+  "tour": [
+   "Musée Albert Schweitzer",
+   "St. Francis Xavier Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Musée Albert Schweitzer",
+      -0.679093,
+      10.230578,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Saint Joseph",
+      -0.70742,
+      10.222102,
+      "İbadethane · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Roi Nkombé",
+      -0.687235,
+      10.219506,
+      "Sanat eseri · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "St. Francis Xavier Church",
+      -0.689059,
+      10.228685,
+      "İbadethane · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Eglise Protestante",
+      -0.702796,
+      10.222387,
+      "İbadethane · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "L’Escale du Pont",
+      -0.696327,
+      10.226914,
+      "Restoran · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Madame M’Baye",
+      -0.69895,
+      10.225106,
+      "Restoran · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Cafeteria Restaurant Burger Place",
+      -0.702136,
+      10.222371,
+      "Restoran · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "La Nourrice",
+      -0.704947,
+      10.229414,
+      "Restoran · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Bakery Materiaux",
+      -0.703241,
+      10.223245,
+      "Kafe · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Internet Cafe",
+      -0.704169,
+      10.22295,
+      "Kafe · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Net Dama",
+      -0.700769,
+      10.23664,
+      "Kafe · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lac Zilé",
+      -0.676389,
+      10.28,
+      "Seyir noktası · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Materiaux Market",
+      -0.70101,
+      10.22369,
+      "Pazar · Musée Albert Schweitzer ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Franceville",
+  "about": "Bongoué Şelaleleri ve maymun araştırma merkeziyle doğu kenti.",
+  "tour": [
+   "Saint-Hilaire cathedral in Franceville",
+   "Statue d'Omar Bongo Ondimba"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint-Hilaire cathedral in Franceville",
+      -1.631728,
+      13.607387,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Statue d'Omar Bongo Ondimba",
+      -1.632832,
+      13.597725,
+      "Anıt · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Pierre Savorgnan de Brazza",
+      -1.637991,
+      13.599916,
+      "Anıt · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Statue de Savorgnan de Brazza",
+      -1.631945,
+      13.589453,
+      "Anıt · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Mausolée Omar Bongo Ondimba",
+      -1.61143,
+      13.590463,
+      "Anıt · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bord de mer",
+      -1.620739,
+      13.602238,
+      "Restoran · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Le gourmet",
+      -1.632847,
+      13.58158,
+      "Restoran · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Centr'Affaires",
+      -1.629,
+      13.6036,
+      "Alışveriş · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Nouveau marche",
+      -1.6277,
+      13.6056,
+      "Alışveriş · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Geant Mirna",
+      -1.6236,
+      13.6037,
+      "Alışveriş · Saint-Hilaire cathedral in Franceville ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Oyem",
+  "about": "Kuzeyin kakao bölgesinde göllü bir kent.",
+  "tour": [
+   "Saint-Charles-Lwanga d'Oyem cathedral",
+   "Lac Mfoua"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint-Charles-Lwanga d'Oyem cathedral",
+      1.597347,
+      11.580317,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Paroisse Sainte-Thérèse d'Angone",
+      1.617595,
+      11.608952,
+      "Gezi noktası · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Eglise Protestante de Nfoul",
+      1.560307,
+      11.577095,
+      "Tarihî yapı · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Sanctuaire Notre-Dame de l'Expérance d'Angone",
+      1.604237,
+      11.608395,
+      "İbadethane · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Gourmandise",
+      1.610127,
+      11.580609,
+      "Restoran · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lac Mfoua",
+      1.603435,
+      11.574574,
+      "Su kıyısı · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Fair Marketplace",
+      1.601456,
+      11.571779,
+      "Pazar · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ngouéma market",
+      1.576198,
+      11.570599,
+      "Pazar · Saint-Charles-Lwanga d'Oyem cathedral ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mouila",
+  "about": "Ngounié Nehri kıyısında, Mavi Göl’e yakın kent.",
+  "tour": [
+   "Iroungou cave",
+   "Mouila's cathedral of Saint John the Apostle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Iroungou cave",
+      -1.866667,
+      11.055,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mouila's cathedral of Saint John the Apostle",
+      -1.867147,
+      11.059176,
+      "İbadethane · Iroungou cave ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Cathedral of Saint John the Apostle",
+      -1.87328,
+      11.042826,
+      "İbadethane · Iroungou cave ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "lac Bleu de Mouila",
+      -1.914485,
+      11.043185,
+      "Seyir noktası · Iroungou cave ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Lac Bleu",
+      -1.914167,
+      11.0425,
+      "Seyir noktası · Iroungou cave ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Dufur du bapambu",
+      -1.885596,
+      11.059155,
+      "Tepe · Iroungou cave ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché central",
+      -1.864525,
+      11.058104,
+      "Pazar · Iroungou cave ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

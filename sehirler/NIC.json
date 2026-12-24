@@ -1,0 +1,880 @@
+[
+ {
+  "city": "Granada",
+  "about": "Göl kıyısında, sarı katedralli renkli sömürge kenti.",
+  "tour": [
+   "Mi Museo - Museo arqueológico de cerámica precolombina",
+   "Convento de San Francisco"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mi Museo - Museo arqueológico de cerámica precolombina",
+      11.931579,
+      -85.955422,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Catedral de Nuestra Señora de la Asunción",
+      11.929836,
+      -85.953125,
+      "İbadethane · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Convento de San Francisco",
+      11.932217,
+      -85.951964,
+      "Müze · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Iglesia de la Merced",
+      11.92945,
+      -85.956939,
+      "İbadethane · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Fortaleza La Polvora",
+      11.928677,
+      -85.965212,
+      "Tarihî yapı · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "La Sirena",
+      11.931417,
+      -85.952611,
+      "Sanat galerisi · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Galería el Portal",
+      11.93116,
+      -85.953426,
+      "Sanat galerisi · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Garaje",
+      11.932561,
+      -85.950004,
+      "Restoran · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Chico Tripa",
+      11.940192,
+      -85.952622,
+      "Restoran · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "El Musetto de Carlos",
+      11.928058,
+      -85.946013,
+      "Restoran · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Sol Y Arena Bar Y Restaurante",
+      11.921534,
+      -85.939983,
+      "Restoran · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café de las Sonrisas",
+      11.92926,
+      -85.956,
+      "Kafe · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "La Sultana y el Café",
+      11.93264,
+      -85.95379,
+      "Kafe · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Verde",
+      11.932718,
+      -85.952386,
+      "Kafe · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Punta Caliente",
+      11.88991,
+      -85.927689,
+      "Seyir noktası · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Loma Posintepe",
+      11.905196,
+      -85.949345,
+      "Tepe · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Malecón de Granada",
+      11.929543,
+      -85.941845,
+      "Seyir noktası · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza la Fuente",
+      11.929874,
+      -85.95215,
+      "Park · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Granada Central Park",
+      11.930026,
+      -85.954011,
+      "Park · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Plaza La Paz",
+      11.936613,
+      -85.963656,
+      "Park · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nueva Serie",
+      11.93053,
+      -85.951849,
+      "Mağaza · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Tropicas",
+      11.928651,
+      -85.955363,
+      "Mağaza · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "La Favorita Center",
+      11.927869,
+      -85.955068,
+      "Mağaza · Mi Museo - Museo arqueológico de cerámica precolombina ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "León",
+  "about": "Beyaz katedralin çatısından volkanlara bakılan üniversite kenti.",
+  "tour": [
+   "León Cathedral",
+   "Rubén Darío Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "León Cathedral",
+      12.43497,
+      -86.87812,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Myths and Legends",
+      12.43191,
+      -86.8788,
+      "Müze · León Cathedral ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "San Francisco Church",
+      12.43518,
+      -86.88165,
+      "İbadethane · León Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Museo Entomológico",
+      12.437551,
+      -86.874583,
+      "Müze · León Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Rubén Darío Museum",
+      12.43495,
+      -86.88298,
+      "Müze · León Cathedral ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Museum of the Revolution",
+      12.43458,
+      -86.87952,
+      "Müze · León Cathedral ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "La Recolección Church",
+      12.43761,
+      -86.87717,
+      "İbadethane · León Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Sesteo",
+      12.43529,
+      -86.87871,
+      "Restoran · León Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "El Bodegón",
+      12.43564,
+      -86.88053,
+      "Restoran · León Cathedral ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Asados Pelibuey",
+      12.43698,
+      -86.8806,
+      "Restoran · León Cathedral ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Coco Calala",
+      12.43698,
+      -86.8747,
+      "Restoran · León Cathedral ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mañana Mañana Café",
+      12.4354,
+      -86.87766,
+      "Kafe · León Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Café Retorno",
+      12.4358,
+      -86.87583,
+      "Kafe · León Cathedral ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Café Libélula",
+      12.43499,
+      -86.88253,
+      "Kafe · León Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Grande",
+      12.393838,
+      -86.888323,
+      "Tepe · León Cathedral ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Fotin de Acosasco",
+      12.400386,
+      -86.893884,
+      "Seyir noktası · León Cathedral ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central Park",
+      12.43487,
+      -86.87897,
+      "Park · León Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "La Merced Park",
+      12.43625,
+      -86.87901,
+      "Park · León Cathedral ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Park of the Poets",
+      12.43502,
+      -86.88044,
+      "Park · León Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Metropolitan Market",
+      12.4357,
+      -86.8772,
+      "Pazar · León Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Central Market",
+      12.43661,
+      -86.87685,
+      "Pazar · León Cathedral ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "La Colonia",
+      12.43612,
+      -86.88311,
+      "Alışveriş · León Cathedral ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Juan del Sur",
+  "about": "Hilal koyu ve İsa heykeliyle Pasifik kasabası.",
+  "tour": [
+   "Christ of the Mercy",
+   "Bahía San Juan del Sur"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Christ of the Mercy",
+      11.261754,
+      -85.881862,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fortaleza el Vigia",
+      11.245461,
+      -85.878072,
+      "Tarihî yapı · Christ of the Mercy ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Iglesia El Nazareno",
+      11.254937,
+      -85.869977,
+      "İbadethane · Christ of the Mercy ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chabad Nicaragua",
+      11.2542,
+      -85.87006,
+      "Restoran · Christ of the Mercy ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "El Menú",
+      11.25309,
+      -85.868953,
+      "Restoran · Christ of the Mercy ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Restaurante de Pelican Eyes",
+      11.253927,
+      -85.86641,
+      "Restoran · Christ of the Mercy ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Josseline's Restuarant",
+      11.256899,
+      -85.865289,
+      "Restoran · Christ of the Mercy ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Lacayo's Candy",
+      11.253148,
+      -85.871442,
+      "Şekerleme dükkânı · Christ of the Mercy ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Chocolateria",
+      11.252527,
+      -85.870605,
+      "Şekerleme dükkânı · Christ of the Mercy ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "El Gato Negro - (black cat) bookstore & coffee house",
+      11.25449,
+      -85.871592,
+      "Kafe · Christ of the Mercy ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bahía San Juan del Sur",
+      11.255833,
+      -85.877778,
+      "Seyir noktası · Christ of the Mercy ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Playa Maderas",
+      11.292106,
+      -85.908154,
+      "Plaj · Christ of the Mercy ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Playa Majagual",
+      11.299942,
+      -85.915956,
+      "Plaj · Christ of the Mercy ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Central",
+      11.252338,
+      -85.870069,
+      "Park · Christ of the Mercy ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Finca Las Nubes",
+      11.277086,
+      -85.847232,
+      "Doğa alanı · Christ of the Mercy ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Market SJDS",
+      11.253622,
+      -85.870482,
+      "Pazar · Christ of the Mercy ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Plaza del Arte",
+      11.256015,
+      -85.872713,
+      "Pazar · Christ of the Mercy ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Masaya",
+  "about": "El sanatları pazarı ve yakındaki etkin yanardağıyla bilinir.",
+  "tour": [
+   "Museo del Folclor",
+   "7 Esquinas Masaya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Folclor",
+      11.974157,
+      -86.093529,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "El Coyotepe",
+      11.99595,
+      -86.09825,
+      "Gezi noktası · Museo del Folclor ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Our Lady of the Assumption Church",
+      11.974014,
+      -86.0961,
+      "İbadethane · Museo del Folclor ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Centro Cultural Alejandro Vega Matus",
+      11.975905,
+      -86.096919,
+      "Müze · Museo del Folclor ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Volcán Masaya Museum",
+      11.977327,
+      -86.097354,
+      "Müze · Museo del Folclor ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "7 Esquinas Masaya",
+      11.97656,
+      -86.09854,
+      "Gezi noktası · Museo del Folclor ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Museo Paleontológico El Hato",
+      12.0006,
+      -86.1162,
+      "Müze · Museo del Folclor ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Placita",
+      11.96714,
+      -86.09411,
+      "Restoran · Museo del Folclor ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Las Carballo, El mejor cerdo frito de Masaya",
+      11.973879,
+      -86.100996,
+      "Restoran · Museo del Folclor ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Comida tradicional",
+      11.973806,
+      -86.101506,
+      "Restoran · Museo del Folclor ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Comedor Blanca Luna",
+      11.970363,
+      -86.095015,
+      "Restoran · Museo del Folclor ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pulpería \"angelita\"",
+      11.969587,
+      -86.084619,
+      "Şekerleme dükkânı · Museo del Folclor ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Panadería Gimenez",
+      11.949618,
+      -86.085622,
+      "Fırın · Museo del Folclor ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Dulcería el Carmen",
+      11.98397,
+      -86.09067,
+      "Şekerleme dükkânı · Museo del Folclor ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Laguna de Masaya",
+      11.96962,
+      -86.11451,
+      "Seyir noktası · Museo del Folclor ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "El Malecón",
+      11.97437,
+      -86.10501,
+      "Seyir noktası · Museo del Folclor ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Volcán Masaya",
+      11.98216,
+      -86.162124,
+      "Tepe · Museo del Folclor ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Masaya Volcano National Park",
+      11.983333,
+      -86.15,
+      "Milli park · Museo del Folclor ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Rotonda San Jerónimo",
+      11.988048,
+      -86.096393,
+      "Bahçe · Museo del Folclor ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Parque San Jerónimo",
+      11.978445,
+      -86.097477,
+      "Park · Museo del Folclor ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Casa de las Artesanias",
+      11.972641,
+      -86.104038,
+      "Pazar · Museo del Folclor ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Local market Ernesto Fernández",
+      11.973486,
+      -86.0867,
+      "Pazar · Museo del Folclor ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Mercado Municipal Ernesto Fernandez",
+      11.972714,
+      -86.08633,
+      "Pazar · Museo del Folclor ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Matagalpa",
+  "about": "Kahve tepeleri arasındaki serin kuzey kenti.",
+  "tour": [
+   "Casa Museo Comandante Carlos Fonseca",
+   "Museo del Café"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Casa Museo Comandante Carlos Fonseca",
+      12.921014,
+      -85.919089,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo del Café",
+      12.926593,
+      -85.918654,
+      "Müze · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Monumento A la Virgen de Guadalupe",
+      12.925181,
+      -85.91793,
+      "Anıt · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Estatua Tomas Borge",
+      12.927894,
+      -85.918595,
+      "Anıt · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Aziz Petrus Katedrali",
+      12.928658,
+      -85.918316,
+      "İbadethane · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Monumento Hélice de Helicóptero",
+      12.935172,
+      -85.916905,
+      "Anıt · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "anfiteatro unan farem matagalpa",
+      12.923529,
+      -85.92169,
+      "İbadethane · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gordicarnes",
+      12.928721,
+      -85.912812,
+      "Restoran · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "La República",
+      12.930237,
+      -85.925381,
+      "Restoran · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Casa Blanca restaurante",
+      12.920799,
+      -85.919539,
+      "Restoran · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "El Picoteo",
+      12.92208,
+      -85.917732,
+      "Restoran · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Panadería Belén",
+      12.921275,
+      -85.920129,
+      "Kafe · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Danny Buffet & Café",
+      12.923518,
+      -85.918322,
+      "Kafe · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Chill Zone",
+      12.922059,
+      -85.919357,
+      "Kafe · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Apante",
+      12.894184,
+      -85.937784,
+      "Tepe · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Cerro de la Paz",
+      12.910352,
+      -85.908633,
+      "Seyir noktası · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Coffee Plantation",
+      12.906703,
+      -85.906284,
+      "Seyir noktası · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Rubén Darío",
+      12.921751,
+      -85.919813,
+      "Park · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Cerro Apante Natural Reserve",
+      12.897222,
+      -85.899033,
+      "Doğa alanı · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Parque Las Estrellas",
+      12.918101,
+      -85.926862,
+      "Park · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Sur Matagalpa Veduras",
+      12.920993,
+      -85.924914,
+      "Pazar · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Mercado Guanuca",
+      12.934717,
+      -85.912297,
+      "Pazar · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Amagar",
+      12.920088,
+      -85.920559,
+      "Kitapçı · Casa Museo Comandante Carlos Fonseca ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

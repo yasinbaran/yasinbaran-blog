@@ -1,0 +1,600 @@
+[
+ {
+  "city": "Salmiya",
+  "about": "Körfez kıyısındaki yürüyüş yolu, bilim merkezi ve alışveriş caddeleriyle bilinir.",
+  "tour": [
+   "Zain al-Abidin Mosque",
+   "Boulevard Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Zain al-Abidin Mosque",
+      29.326217,
+      48.079731,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tariq Rajab Museum",
+      29.316956,
+      48.047193,
+      "Müze · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Masjid Al-Zibn",
+      29.331759,
+      48.057922,
+      "İbadethane · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Ghanima Al-Muzainin Mosque",
+      29.326984,
+      48.063576,
+      "İbadethane · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Al-Hashemi-II (Ship)",
+      29.301646,
+      48.089309,
+      "Gezi noktası · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Homeslice Pizzeria",
+      29.332082,
+      48.06879,
+      "Restoran · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "White Café",
+      29.33912,
+      48.064751,
+      "Restoran · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Manuella",
+      29.334106,
+      48.06635,
+      "Restoran · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bayan Restaurant",
+      29.334116,
+      48.066747,
+      "Restoran · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Appetizer",
+      29.333372,
+      48.075517,
+      "Kafe · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Baskin Robbins",
+      29.3282,
+      48.066816,
+      "Dondurmacı · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "LouCafe",
+      29.338371,
+      48.070716,
+      "Kafe · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rumaithiya Public Park of Block 8",
+      29.317639,
+      48.073838,
+      "Park · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Boulevard Park",
+      29.331712,
+      48.074316,
+      "Park · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Salmiya Public Park",
+      29.325253,
+      48.066688,
+      "Park · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Laila Gallery",
+      29.342014,
+      48.07651,
+      "Alışveriş merkezi · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "The Cube Mall",
+      29.343445,
+      48.0771,
+      "Alışveriş merkezi · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Boulevard Salmiya Mall",
+      29.329449,
+      48.077143,
+      "Alışveriş merkezi · Zain al-Abidin Mosque ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cehra",
+  "about": "Kırmızı Kale’siyle bilinen, çöl yönündeki yerleşim.",
+  "tour": [
+   "Kuwaiti Red Fort",
+   "Hamad Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kuwaiti Red Fort",
+      29.348,
+      47.68,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Saud Shalsh Mosque",
+      29.350108,
+      47.664469,
+      "İbadethane · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Hamad Mosque",
+      29.342491,
+      47.675149,
+      "İbadethane · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Aisha Mosque",
+      29.347093,
+      47.663552,
+      "İbadethane · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Keep Restaurant",
+      29.342192,
+      47.675906,
+      "Restoran · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Swaikhat Al Jahra",
+      29.341519,
+      47.674195,
+      "Restoran · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Friday's",
+      29.346415,
+      47.673036,
+      "Restoran · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Applebee's",
+      29.350534,
+      47.667194,
+      "Restoran · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Halaw Kakkaw",
+      29.353138,
+      47.670075,
+      "Çikolata dükkânı · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Typica Cafe",
+      29.34944,
+      47.672328,
+      "Kafe · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "CAke Bake",
+      29.355738,
+      47.667468,
+      "Fırın · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al-Jahra Natural Reserve",
+      29.369984,
+      47.698301,
+      "Doğa alanı · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Jahra Nature Reserve",
+      29.363181,
+      47.695926,
+      "Doğa alanı · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Jahra Mall",
+      29.312,
+      47.658,
+      "Alışveriş merkezi · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Sahari Mall",
+      29.347116,
+      47.671797,
+      "Alışveriş merkezi · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Mutla Al-Jahra",
+      29.36299,
+      47.66574,
+      "Alışveriş merkezi · Kuwaiti Red Fort ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Feheyhil",
+  "about": "Balık pazarı ve sahil çarşısıyla güneydeki eski liman.",
+  "tour": [
+   "Our Lady of Arabia Parish, Ahmadi",
+   "Meziad Halal Al Otebi B 7"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of Arabia Parish, Ahmadi",
+      29.091944,
+      48.0675,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ajial Theater",
+      29.082783,
+      48.136355,
+      "Tiyatro · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Fahad Sanad Abdullhadi Al Ajmi",
+      29.078043,
+      48.140631,
+      "İbadethane · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 7,3 km mesafede."
+     ],
+     [
+      "Meziad Halal Al Otebi B 7",
+      29.078469,
+      48.131409,
+      "İbadethane · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Kuwait mangef room",
+      29.095547,
+      48.135197,
+      "Sanat eseri · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Fahra Classical",
+      29.080935,
+      48.123507,
+      "Restoran · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Torino",
+      29.081868,
+      48.123255,
+      "Restoran · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Mea - Mea",
+      29.08658,
+      48.131688,
+      "Restoran · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Failakka",
+      29.094296,
+      48.133019,
+      "Restoran · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffee Republic",
+      29.081357,
+      48.142573,
+      "Kafe · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Skyzone",
+      29.094549,
+      48.132552,
+      "Kafe · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Al Jarah Bakery",
+      29.078479,
+      48.133405,
+      "Fırın · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fahaheel Sea Club",
+      29.09205,
+      48.140132,
+      "Liman · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ],
+     [
+      "Barge Harbour",
+      29.039306,
+      48.158494,
+      "Su kıyısı · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 10,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Fahaheel Park",
+      29.087461,
+      48.137192,
+      "Park · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fahaheel Bazaar",
+      29.079112,
+      48.137031,
+      "Pazar · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "Fruits and Vegetable Market",
+      29.079965,
+      48.141999,
+      "Pazar · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Al Hashan Commercial Complex",
+      29.080443,
+      48.133072,
+      "Alışveriş merkezi · Our Lady of Arabia Parish, Ahmadi ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hawalli",
+  "about": "Çok kültürlü lokantaları ve dükkânlarıyla başkente bitişik kent.",
+  "tour": [
+   "Sheikh Abdullah Al Salem Cultural Centre",
+   "Winter wonderland Park est 2022"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sheikh Abdullah Al Salem Cultural Centre",
+      29.343917,
+      48.041278,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Islamic Antiquities Museum of Kuwait",
+      29.346503,
+      48.001241,
+      "Müze · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "bait alothman museum",
+      29.341037,
+      48.013998,
+      "Müze · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Tariq Rajab Museum",
+      29.316956,
+      48.047193,
+      "Müze · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Walid Isa Al-Sh'aib Mosque",
+      29.321834,
+      48.023922,
+      "İbadethane · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Abdulaziz Al-Wazzan Mosque",
+      29.342945,
+      48.007733,
+      "İbadethane · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Al-Balool Mosque",
+      29.337852,
+      48.021648,
+      "İbadethane · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al-Jawad Pies",
+      29.324257,
+      48.037414,
+      "Restoran · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Tasty Corner Kuwait",
+      29.328144,
+      48.025945,
+      "Restoran · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Khookh & Mishmish",
+      29.323499,
+      48.02875,
+      "Restoran · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Man'oushe",
+      29.323219,
+      48.028804,
+      "Restoran · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Toby's Estate",
+      29.325646,
+      48.03264,
+      "Kafe · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Dip 'n Dip",
+      29.340354,
+      48.029003,
+      "Kafe · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Kuwait Flour Mills & Bakery Co",
+      29.348257,
+      48.025902,
+      "Şekerleme dükkânı · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Park/Garden",
+      29.343291,
+      48.041942,
+      "Park · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Hawally Public Park",
+      29.336926,
+      48.025183,
+      "Park · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Winter wonderland Park est 2022",
+      29.342155,
+      48.043985,
+      "Park · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Alarabiya Electrical",
+      29.335135,
+      48.025784,
+      "Mağaza · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Al Fajer",
+      29.330463,
+      48.028691,
+      "Mağaza · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Fruit and Vegetable Market",
+      29.316802,
+      48.034464,
+      "Pazar · Sheikh Abdullah Al Salem Cultural Centre ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

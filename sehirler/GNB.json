@@ -1,0 +1,306 @@
+[
+ {
+  "city": "Bafatá",
+  "about": "Geba Nehri kıyısında, Amílcar Cabral’ın doğduğu kent.",
+  "tour": [
+   "Our Lady of Grace Cathedral, Bafatá",
+   "Amílcar Cabral monument"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of Grace Cathedral, Bafatá",
+      12.167917,
+      -14.66125,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Amílcar Cabral monument",
+      12.172028,
+      -14.656505,
+      "Anıt · Our Lady of Grace Cathedral, Bafatá ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Birth house of Amílcar Cabral",
+      12.165176,
+      -14.661348,
+      "Müze · Our Lady of Grace Cathedral, Bafatá ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Oliveira Muzanty monument",
+      12.165192,
+      -14.663888,
+      "Anıt · Our Lady of Grace Cathedral, Bafatá ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Samba",
+      12.175446,
+      -14.653391,
+      "Restoran · Our Lady of Grace Cathedral, Bafatá ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Porto de Bafatá",
+      12.164151,
+      -14.664656,
+      "Liman · Our Lady of Grace Cathedral, Bafatá ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bolama",
+  "about": "Terk edilmiş sömürge yapılarıyla ada üzerindeki eski başkent.",
+  "tour": [
+   "Paços do Concelho de Bolama",
+   "Jardim Honório Barreto"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Paços do Concelho de Bolama",
+      11.576139,
+      -15.476159,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Monumento aos Aviadores Italianos",
+      11.57928,
+      -15.47227,
+      "Anıt · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Castelo",
+      11.57628,
+      -15.47792,
+      "Gezi noktası · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Igreja de São José de Bolama",
+      11.57586,
+      -15.4754,
+      "İbadethane · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Cine Bolama",
+      11.57855,
+      -15.47289,
+      "Tiyatro · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Ruinas de casa comercial",
+      11.578294,
+      -15.473841,
+      "Tarihî kalıntılar · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Casa Pinto",
+      11.579739,
+      -15.474125,
+      "Tarihî kalıntılar · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cervejaria A. Mateus dos Santos",
+      11.578804,
+      -15.474785,
+      "Restoran · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Restaurante-Bar Gã-Muria",
+      11.578814,
+      -15.475123,
+      "Restoran · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim Honório Barreto",
+      11.57874,
+      -15.47216,
+      "Bahçe · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Reserva de Biosfera do Arquipélago Bolama Bijagós",
+      11.600651,
+      -15.482002,
+      "Doğa alanı · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Central de Bolama",
+      11.578983,
+      -15.473937,
+      "Market · Paços do Concelho de Bolama ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bubaque",
+  "about": "Bijagós takımadalarının ana yerleşimi.",
+  "tour": [
+   "Ruined pier",
+   "Catholic Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ruined pier",
+      11.298502,
+      -15.825232,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Catholic Church",
+      11.299023,
+      -15.831615,
+      "İbadethane · Ruined pier ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Saldo Mar Restaurant",
+      11.299524,
+      -15.828641,
+      "Restoran · Ruined pier ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Chez Malaika",
+      11.29856,
+      -15.827034,
+      "Restoran · Ruined pier ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Bar Dalilann",
+      11.29958,
+      -15.826444,
+      "Restoran · Ruined pier ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Spargueti",
+      11.298697,
+      -15.826594,
+      "Hızlı yemek · Ruined pier ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fish Market",
+      11.299859,
+      -15.826793,
+      "Pazar · Ruined pier ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cacheu",
+  "about": "Eski kalesi ve köle ticareti anıt merkeziyle nehir kasabası.",
+  "tour": [
+   "Forte de Cacheu",
+   "Memorial da Escravatura e do Tráfico Negreiro"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Forte de Cacheu",
+      12.277028,
+      -16.167261,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Memorial da Escravatura e do Tráfico Negreiro",
+      12.27773,
+      -16.166552,
+      "Müze · Forte de Cacheu ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Padrão da Rotunda do Porto",
+      12.278287,
+      -16.165379,
+      "Anıt · Forte de Cacheu ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cacheu Mangroves Natural Park",
+      12.3,
+      -16.179444,
+      "Park · Forte de Cacheu ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Parque Natural dos Tarrafes do Rio Cacheu",
+      12.293751,
+      -16.180199,
+      "Milli park · Forte de Cacheu ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal de Cacheu",
+      12.27725,
+      -16.165373,
+      "Pazar · Forte de Cacheu ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,726 @@
+[
+ {
+  "city": "Ho Chi Minh",
+  "about": "Motosiklet akışı, savaş müzesi ve Ben Thanh Pazarı’yla güneyin metropolü.",
+  "tour": [
+   "Yeniden Birleşme Sarayı",
+   "War Remnants Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yeniden Birleşme Sarayı",
+      10.7771,
+      106.69551,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "War Remnants Museum",
+      10.7795,
+      106.692,
+      "Müze · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Notre Dame Cathedral",
+      10.77977,
+      106.69904,
+      "İbadethane · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Ho Chi Minh Museum",
+      10.776111,
+      106.699722,
+      "Müze · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Saigon Opera House",
+      10.776522,
+      106.703094,
+      "Tiyatro · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Landmark 81",
+      10.794931,
+      106.722083,
+      "Gezi noktası · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Museum of Vietnamese History",
+      10.7875,
+      106.7051,
+      "Müze · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Quan An Ngon",
+      10.777256,
+      106.699561,
+      "Restoran · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Anan Saigon",
+      10.771727,
+      106.702857,
+      "Restoran · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Bánh Mì 37",
+      10.770735,
+      106.69251,
+      "Restoran · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Nhà Hàng Chay Ngọc Thọ",
+      10.768512,
+      106.694327,
+      "Restoran · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Acoustic Cafe",
+      10.781165,
+      106.689742,
+      "Kafe · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Tonkin Speciality Coffee",
+      10.77449,
+      106.697808,
+      "Kafe · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Cafés Le",
+      10.774284,
+      106.698688,
+      "Kafe · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cảng Tôn Thất Thuyết (Bến 42C)",
+      10.752867,
+      106.704664,
+      "Liman · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Vinhomes Central Park Marina",
+      10.794957,
+      106.725451,
+      "Liman · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Turtle Lake",
+      10.78261,
+      106.69593,
+      "Su kıyısı · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Saigon Zoo and Botanical Gardens",
+      10.788056,
+      106.704722,
+      "Bahçe · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Tao Dan Park",
+      10.774722,
+      106.693056,
+      "Park · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Twenty-Three September Park",
+      10.7687,
+      106.6918,
+      "Park · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ben Thanh Market",
+      10.77252,
+      106.69806,
+      "Pazar · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "War Surplus Market",
+      10.766347,
+      106.69811,
+      "Pazar · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Saigon Center",
+      10.7733,
+      106.700956,
+      "Alışveriş · Yeniden Birleşme Sarayı ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hoi An",
+  "about": "Fenerli sokakları ve Japon Köprüsü’yle nehir kıyısındaki eski liman.",
+  "tour": [
+   "Japanese Covered Bridge",
+   "Minh Huong Communal House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Japanese Covered Bridge",
+      15.87713,
+      108.32605,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Trade Ceramics",
+      15.87735,
+      108.32944,
+      "Müze · Japanese Covered Bridge ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Precious Heritage Art Gallery Museum",
+      15.877233,
+      108.334205,
+      "Müze · Japanese Covered Bridge ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Hoi An Museum",
+      15.879,
+      108.329,
+      "Müze · Japanese Covered Bridge ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Quan Cong Temple",
+      15.87753,
+      108.33106,
+      "İbadethane · Japanese Covered Bridge ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Minh Huong Communal House",
+      15.877639,
+      108.331993,
+      "Gezi noktası · Japanese Covered Bridge ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Old house of Duc An",
+      15.87706,
+      108.32767,
+      "Gezi noktası · Japanese Covered Bridge ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Banana fritters stall",
+      15.88556,
+      108.32884,
+      "Restoran · Japanese Covered Bridge ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Dingo Deli",
+      15.879819,
+      108.337468,
+      "Restoran · Japanese Covered Bridge ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Thành Nam Quán",
+      15.88242,
+      108.32762,
+      "Restoran · Japanese Covered Bridge ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Bale Well Restaurant",
+      15.878733,
+      108.329964,
+      "Restoran · Japanese Covered Bridge ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bazar Cafe & Restaurant",
+      15.877454,
+      108.330712,
+      "Kafe · Japanese Covered Bridge ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Kite Coffee",
+      15.882196,
+      108.340757,
+      "Kafe · Japanese Covered Bridge ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "smile cafe",
+      15.889528,
+      108.328602,
+      "Kafe · Japanese Covered Bridge ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "An Bang Beach",
+      15.9137,
+      108.34074,
+      "Plaj · Japanese Covered Bridge ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hoi An Park",
+      15.880313,
+      108.334085,
+      "Park · Japanese Covered Bridge ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Tượng Đài Nguyễn Duy Hiệu",
+      15.885054,
+      108.325324,
+      "Park · Japanese Covered Bridge ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Công Viên Vườn Tượng",
+      15.876448,
+      108.324836,
+      "Park · Japanese Covered Bridge ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Morning Market",
+      15.88506,
+      108.32979,
+      "Pazar · Japanese Covered Bridge ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Central Market",
+      15.8768,
+      108.3313,
+      "Pazar · Japanese Covered Bridge ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Night Market",
+      15.87578,
+      108.32592,
+      "Pazar · Japanese Covered Bridge ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hue",
+  "about": "İmparatorluk kalesi ve Parfüm Nehri kıyısındaki kral mezarlarıyla bilinir.",
+  "tour": [
+   "Imperial City of Hue",
+   "Hue Museum of Royal Fine Arts"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Imperial City of Hue",
+      16.46955,
+      107.57782,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cầu Trường Tiền (Bridge)",
+      16.46889,
+      107.58886,
+      "Gezi noktası · Imperial City of Hue ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Nhà thờ Phủ Cam (Cathedral)",
+      16.45251,
+      107.58784,
+      "İbadethane · Imperial City of Hue ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Thiên Mụ Tapınağı",
+      16.45355,
+      107.54461,
+      "İbadethane · Imperial City of Hue ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Hue Museum of Royal Fine Arts",
+      16.4713,
+      107.5819,
+      "Müze · Imperial City of Hue ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Hall of Supreme Harmony",
+      16.468734,
+      107.578388,
+      "Tarihî yapı · Imperial City of Hue ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Thế Miếu",
+      16.46716,
+      107.576715,
+      "İbadethane · Imperial City of Hue ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Family Home Restaurant",
+      16.464526,
+      107.592838,
+      "Restoran · Imperial City of Hue ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Banh Bao",
+      16.466126,
+      107.594579,
+      "Restoran · Imperial City of Hue ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Hanh Pancake",
+      16.466349,
+      107.595238,
+      "Restoran · Imperial City of Hue ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Lien Hoa",
+      16.464974,
+      107.597214,
+      "Restoran · Imperial City of Hue ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Garden river Bar coffee",
+      16.47233,
+      107.59555,
+      "Kafe · Imperial City of Hue ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Nina's Cafe Restaurant",
+      16.464231,
+      107.592767,
+      "Kafe · Imperial City of Hue ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Phuc Long Coffee & Tea",
+      16.463445,
+      107.587481,
+      "Kafe · Imperial City of Hue ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bến thuyền Tòa Khâm",
+      16.469608,
+      107.591836,
+      "Liman · Imperial City of Hue ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "The Back Lake",
+      16.471579,
+      107.575947,
+      "Seyir noktası · Imperial City of Hue ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Núi Bân",
+      16.44209,
+      107.590259,
+      "Tepe · Imperial City of Hue ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Thuong Bac Park",
+      16.468441,
+      107.585936,
+      "Park · Imperial City of Hue ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Công viên Hai Bà Trưng",
+      16.462092,
+      107.58917,
+      "Park · Imperial City of Hue ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Công viên 3 Tháng 2",
+      16.468718,
+      107.591498,
+      "Park · Imperial City of Hue ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Đông Ba Market",
+      16.4725,
+      107.588611,
+      "Pazar · Imperial City of Hue ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cống Market",
+      16.470128,
+      107.599395,
+      "Pazar · Imperial City of Hue ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Fruit Market",
+      16.472407,
+      107.589358,
+      "Pazar · Imperial City of Hue ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Da Nang",
+  "about": "Ejderha Köprüsü, Mermer Dağları ve uzun kumsalıyla kıyı kenti.",
+  "tour": [
+   "Ejderha Köprüsü",
+   "Museum of Cham Sculpture"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ejderha Köprüsü",
+      16.061111,
+      108.226667,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Cham Sculpture",
+      16.06006,
+      108.22307,
+      "Müze · Ejderha Köprüsü ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Han River Bridge",
+      16.072278,
+      108.226722,
+      "Gezi noktası · Ejderha Köprüsü ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tran Thi Ly Bridge",
+      16.050278,
+      108.229444,
+      "Gezi noktası · Ejderha Köprüsü ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Da Nang Cathedral",
+      16.066685,
+      108.22315,
+      "İbadethane · Ejderha Köprüsü ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Nguyen Van Troi Bridge",
+      16.051056,
+      108.228806,
+      "Gezi noktası · Ejderha Köprüsü ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Thuận Phước Bridge",
+      16.0919,
+      108.222,
+      "Gezi noktası · Ejderha Köprüsü ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pizza 4P's Hoang Van Thu",
+      16.062714,
+      108.222786,
+      "Restoran · Ejderha Köprüsü ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Limoncello",
+      16.064713,
+      108.223506,
+      "Restoran · Ejderha Köprüsü ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Edo Sushi",
+      16.064991,
+      108.222814,
+      "Restoran · Ejderha Köprüsü ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Cơm gà A.Hải",
+      16.065306,
+      108.219749,
+      "Restoran · Ejderha Köprüsü ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Vi Lan",
+      16.064,
+      108.21915,
+      "Kafe · Ejderha Köprüsü ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Tuy Anh Chinese Chess Coffee Shop",
+      16.0643,
+      108.222,
+      "Kafe · Ejderha Köprüsü ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Long Coffee",
+      16.07486,
+      108.21995,
+      "Kafe · Ejderha Köprüsü ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "My Khe Beach",
+      16.07035,
+      108.24623,
+      "Plaj · Ejderha Köprüsü ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Han River Promenade",
+      16.06491,
+      108.22464,
+      "Seyir noktası · Ejderha Köprüsü ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Hồ Vĩnh Trung",
+      16.063645,
+      108.211116,
+      "Su kıyısı · Ejderha Köprüsü ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "March 29 Park",
+      16.062705,
+      108.204812,
+      "Park · Ejderha Köprüsü ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Công viên Nguyễn Văn Linh",
+      16.061367,
+      108.219978,
+      "Park · Ejderha Köprüsü ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Công viên Nam Dương",
+      16.060511,
+      108.217725,
+      "Park · Ejderha Köprüsü ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Son Tra Night Market",
+      16.06188,
+      108.23168,
+      "Pazar · Ejderha Köprüsü ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Han Market",
+      16.06823,
+      108.22432,
+      "Pazar · Ejderha Köprüsü ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Big C supermarket",
+      16.0668,
+      108.21357,
+      "Alışveriş · Ejderha Köprüsü ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

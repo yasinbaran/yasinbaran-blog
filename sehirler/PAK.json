@@ -1,0 +1,850 @@
+[
+ {
+  "city": "Lahor",
+  "about": "Badşahi Camii, kalesi ve yemek sokağıyla Babür mirasının şehri.",
+  "tour": [
+   "Lahore Museum",
+   "Çauburji"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lahore Museum",
+      31.568213,
+      74.308392,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lahor Kalesi",
+      31.588228,
+      74.315125,
+      "Tarihî yapı · Lahore Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Badşahi Camii",
+      31.588229,
+      74.310074,
+      "İbadethane · Lahore Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Şahı Hamam",
+      31.58209,
+      74.325974,
+      "Gezi noktası · Lahore Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Vezir Han Camii",
+      31.583179,
+      74.323594,
+      "İbadethane · Lahore Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Çauburji",
+      31.55403,
+      74.30467,
+      "Gezi noktası · Lahore Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Islamic Summit Minar",
+      31.560293,
+      74.324993,
+      "Gezi noktası · Lahore Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gawal Mandi Food Street",
+      31.572151,
+      74.318814,
+      "Restoran · Lahore Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Bundu Khan",
+      31.56546,
+      74.31552,
+      "Restoran · Lahore Museum ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Butt Karachi",
+      31.567196,
+      74.323583,
+      "Restoran · Lahore Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Babar Restaurant",
+      31.561186,
+      74.31295,
+      "Restoran · Lahore Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chamman Ice Cream",
+      31.562275,
+      74.320017,
+      "Kafe · Lahore Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Hafiz Juice Corner",
+      31.567873,
+      74.310016,
+      "Kafe · Lahore Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Pak Tea House",
+      31.567503,
+      74.311835,
+      "Kafe · Lahore Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Panorama mall",
+      31.56211,
+      74.3213,
+      "Seyir noktası · Lahore Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mazang",
+      31.548825,
+      74.315016,
+      "Seyir noktası · Lahore Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Old Building Erected 1858",
+      31.574418,
+      74.307119,
+      "Seyir noktası · Lahore Museum ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Şalemar Bahçeleri",
+      31.58705,
+      74.38176,
+      "Bahçe · Lahore Museum ile kuş uçuşu yaklaşık 7,3 km mesafede."
+     ],
+     [
+      "Bagh-e-Jinnah",
+      31.553727,
+      74.331304,
+      "Bahçe · Lahore Museum ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Hazuri Bagh",
+      31.588389,
+      74.311786,
+      "Bahçe · Lahore Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tollinton market",
+      31.567791,
+      74.309454,
+      "Pazar · Lahore Museum ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Anarkali bazaar",
+      31.57321,
+      74.31245,
+      "Pazar · Lahore Museum ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Ferozsons Book Centre",
+      31.560941,
+      74.322807,
+      "Alışveriş · Lahore Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Karaçi",
+  "about": "Cinnah’ın mozolesi ve Clifton kıyısıyla ülkenin en büyük kenti.",
+  "tour": [
+   "National Museum of Pakistan",
+   "Holy Trinity Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Museum of Pakistan",
+      24.85261,
+      67.01791,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Quaid-e-Azam House",
+      24.84888,
+      67.03415,
+      "Gezi noktası · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Frere Hall",
+      24.84709,
+      67.03254,
+      "Gezi noktası · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Masjid e Tooba",
+      24.8432,
+      67.05418,
+      "İbadethane · National Museum of Pakistan ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Saint Patrick's Cathedral",
+      24.86193,
+      67.03508,
+      "İbadethane · National Museum of Pakistan ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Holy Trinity Cathedral",
+      24.852,
+      67.03,
+      "İbadethane · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Karachi Zoo",
+      24.87612,
+      67.02312,
+      "Gezi noktası · National Museum of Pakistan ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pompei",
+      24.841401,
+      67.040672,
+      "Restoran · National Museum of Pakistan ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Fujiyama",
+      24.852151,
+      67.032088,
+      "Restoran · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Dynasty",
+      24.852302,
+      67.03248,
+      "Restoran · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Chandni",
+      24.84715,
+      67.02515,
+      "Restoran · National Museum of Pakistan ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Khairabad Tea Shop",
+      24.850708,
+      67.018549,
+      "Kafe · National Museum of Pakistan ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Shikarpur Sweets",
+      24.837657,
+      67.033258,
+      "Fırın · National Museum of Pakistan ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Maqqah Bakery",
+      24.832423,
+      67.044089,
+      "Fırın · National Museum of Pakistan ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Clifton Beach",
+      24.79005,
+      67.0436,
+      "Plaj · National Museum of Pakistan ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Port Grand",
+      24.84419,
+      66.99201,
+      "Seyir noktası · National Museum of Pakistan ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Bahria Complex 4",
+      24.824575,
+      67.043976,
+      "Liman · National Museum of Pakistan ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hill Park",
+      24.86884,
+      67.07128,
+      "Park · National Museum of Pakistan ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Aliyan windscreen & dor glass",
+      24.864604,
+      67.019772,
+      "Bahçe · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Zamzama Park",
+      24.815,
+      67.0386,
+      "Park · National Museum of Pakistan ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Empress Market",
+      24.86274,
+      67.02948,
+      "Pazar · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Co-operative market",
+      24.859444,
+      67.026167,
+      "Pazar · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Zainab Market",
+      24.855601,
+      67.028482,
+      "Pazar · National Museum of Pakistan ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Peşaver",
+  "about": "Kıssahani Çarşısı ve müzesiyle Hayber yolundaki tarihî kent.",
+  "tour": [
+   "Muhabbet Han Mescidi",
+   "All Saints Church, Peshawar"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Muhabbet Han Mescidi",
+      34.01065,
+      71.573181,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gorkhatri",
+      34.008611,
+      71.581111,
+      "Müze · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Bala Hisar Fort",
+      34.012778,
+      71.569722,
+      "Tarihî yapı · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Cunningham Clock Tower",
+      34.009722,
+      71.575556,
+      "Anıt · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Peshawar Museum",
+      34.007747,
+      71.558262,
+      "Müze · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "All Saints Church, Peshawar",
+      34.0053,
+      71.5712,
+      "İbadethane · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "House of Dilip Kumar",
+      34.00729,
+      71.57177,
+      "Gezi noktası · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Namak Mandi Restaurants",
+      34.005645,
+      71.565987,
+      "Restoran · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Namak Mandi",
+      34.005121,
+      71.565666,
+      "Restoran · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Fazal Raheem Kabab House",
+      34.005018,
+      71.569496,
+      "Restoran · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Haleem Ghar",
+      34.015224,
+      71.578642,
+      "Restoran · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jan's Sweets And Bakers",
+      34.015001,
+      71.584409,
+      "Fırın · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Quetta Chai",
+      34.01473,
+      71.580101,
+      "Kafe · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Dita Sweet House",
+      34.004227,
+      71.566765,
+      "Fırın · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chacha Younas Park",
+      34.015184,
+      71.578068,
+      "Seyir noktası · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Khwaja Town",
+      34.031283,
+      71.560049,
+      "Seyir noktası · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shahi Bagh",
+      34.019194,
+      71.575583,
+      "Park · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Wazir Bagh",
+      33.996278,
+      71.574722,
+      "Park · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Jinnah Park",
+      34.015556,
+      71.570556,
+      "Park · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Qisa Khwani Bazaar",
+      34.007904,
+      71.570258,
+      "Pazar · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "StateBook Agency",
+      34.014601,
+      71.584892,
+      "Mağaza · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sabzi Mandi",
+      34.017038,
+      71.57478,
+      "Pazar · Muhabbet Han Mescidi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Multan",
+  "about": "Mavi çinili türbeleriyle evliyalar şehri olarak anılır.",
+  "tour": [
+   "Mausoleum of Shah Rukn-e-Alam",
+   "shrine of Bahauddin Zakariya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mausoleum of Shah Rukn-e-Alam",
+      30.1992,
+      71.471692,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Multan Sun Temple",
+      30.197778,
+      71.469722,
+      "İbadethane · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "shrine of Bahauddin Zakariya",
+      30.200556,
+      71.476389,
+      "İbadethane · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Şahı İdgah Mescid",
+      30.210794,
+      71.478939,
+      "İbadethane · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Vans Agnew Monument",
+      30.19872,
+      71.47483,
+      "Anıt · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Multan Fort",
+      30.198889,
+      71.473333,
+      "Tarihî yapı · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Ghanta Ghar Chowk",
+      30.198333,
+      71.468889,
+      "Gezi noktası · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "DomEno Pizza",
+      30.197037,
+      71.46615,
+      "Restoran · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Naveed Biryani House",
+      30.199443,
+      71.470034,
+      "Restoran · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Daulat Gate Ice Cream",
+      30.197876,
+      71.47866,
+      "Restoran · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Chaman Ice Cream Parlor",
+      30.19751,
+      71.480141,
+      "Restoran · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "lodhi burger point",
+      30.221069,
+      71.465828,
+      "Kafe · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Baskin-Robbins",
+      30.215956,
+      71.470109,
+      "Dondurmacı · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "DD DAILY DOSE",
+      30.209272,
+      71.450272,
+      "Dondurmacı · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Qasim Gate",
+      30.198715,
+      71.470705,
+      "Seyir noktası · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Delhi Gate Bazar",
+      30.192345,
+      71.478708,
+      "Seyir noktası · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shah Gardez Park",
+      30.195141,
+      71.465684,
+      "Park · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Aam Khas Bagh",
+      30.197454,
+      71.481568,
+      "Park · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Bagh Langay Khan",
+      30.196425,
+      71.459595,
+      "Park · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sadiq Kariyna Store",
+      30.19987,
+      71.462846,
+      "Mağaza · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Muhammad Arcade",
+      30.209453,
+      71.46813,
+      "Alışveriş merkezi · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Beacon Books",
+      30.222789,
+      71.47336,
+      "Kitapçı · Mausoleum of Shah Rukn-e-Alam ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hunza (Karimabad)",
+  "about": "Baltit Kalesi’nden karlı zirvelere bakan dağ yerleşimi.",
+  "tour": [
+   "Baltit Fort",
+   "Altit Fort"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Baltit Fort",
+      36.325478,
+      74.669728,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Altit Fort",
+      36.316197,
+      74.681532,
+      "Tarihî yapı · Baltit Fort ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Sacred Rock of Hunza",
+      36.313182,
+      74.686035,
+      "Gezi noktası · Baltit Fort ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Gatehouse",
+      36.325585,
+      74.668778,
+      "Gezi noktası · Baltit Fort ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Garnish",
+      36.313145,
+      74.668772,
+      "Tarihî kalıntılar · Baltit Fort ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pizza Pamir",
+      36.324212,
+      74.669108,
+      "Restoran · Baltit Fort ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Sweet Tooth Hunza",
+      36.318939,
+      74.666189,
+      "Restoran · Baltit Fort ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Soup",
+      36.326838,
+      74.662957,
+      "Restoran · Baltit Fort ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Nadeem Restaurant",
+      36.32447,
+      74.660865,
+      "Restoran · Baltit Fort ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe de Hunza",
+      36.321282,
+      74.670251,
+      "Kafe · Baltit Fort ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ladyfinger Peak",
+      36.37,
+      74.65,
+      "Tepe · Baltit Fort ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "zero point",
+      36.319158,
+      74.666471,
+      "Seyir noktası · Baltit Fort ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Queen Victoria Memorial",
+      36.334768,
+      74.672753,
+      "Seyir noktası · Baltit Fort ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Original North Gemstone Centre",
+      36.324643,
+      74.66904,
+      "Hediyelik eşya · Baltit Fort ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

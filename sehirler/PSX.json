@@ -1,0 +1,868 @@
+[
+ {
+  "city": "Beytüllahim",
+  "about": "Doğuş Kilisesi ve ayrım duvarındaki resimlerle bilinen şehir.",
+  "tour": [
+   "Milk Grotto Chapel",
+   "Doğuş Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Milk Grotto Chapel",
+      31.70333,
+      35.2087,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Doğuş Kilisesi",
+      31.704306,
+      35.207583,
+      "İbadethane · Milk Grotto Chapel ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Solomon's Pools",
+      31.688992,
+      35.169819,
+      "Gezi noktası · Milk Grotto Chapel ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Rahel Türbesi",
+      31.718668,
+      35.201845,
+      "İbadethane · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Ain Sakhri aşıklar heykelciği",
+      31.70306,
+      35.19556,
+      "Anıt · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Shepherds' Fields",
+      31.707417,
+      35.229157,
+      "Gezi noktası · Milk Grotto Chapel ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Herodium",
+      31.66583,
+      35.24139,
+      "Tarihî kalıntılar · Milk Grotto Chapel ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mundo Restaurant",
+      31.711157,
+      35.206888,
+      "Restoran · Milk Grotto Chapel ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Al-Husani Restaurant",
+      31.704776,
+      35.193989,
+      "Restoran · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Al-Sham Restaurant",
+      31.705191,
+      35.194182,
+      "Restoran · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "December Restaurant",
+      31.704525,
+      35.194214,
+      "Restoran · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Al-Radi Bakery",
+      31.704826,
+      35.194429,
+      "Fırın · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Nice Sweets",
+      31.703712,
+      35.186457,
+      "Şekerleme dükkânı · Milk Grotto Chapel ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Fawanees Sweets",
+      31.709079,
+      35.197502,
+      "Şekerleme dükkânı · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Yahudiye Dağları",
+      31.666667,
+      35.166667,
+      "Tepe · Milk Grotto Chapel ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Soler Garden",
+      31.686738,
+      35.185969,
+      "Bahçe · Milk Grotto Chapel ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bethlehem Marketplace",
+      31.696414,
+      35.190362,
+      "Pazar · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Old Market (Al Souq)",
+      31.704433,
+      35.203848,
+      "Pazar · Milk Grotto Chapel ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Al-Balboul Mall",
+      31.703215,
+      35.194895,
+      "Alışveriş merkezi · Milk Grotto Chapel ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nablus",
+  "about": "Eski çarşısı, sabunhaneleri ve künefesiyle tanınır.",
+  "tour": [
+   "Tell Balata Archaeological Park",
+   "Yakup Kuyusu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tell Balata Archaeological Park",
+      32.213,
+      35.28204,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Yakup Kuyusu",
+      32.209447,
+      35.285431,
+      "Tarihî kalıntılar · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Nasr Camii",
+      32.2189,
+      35.2614,
+      "İbadethane · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Great Mosque of Nablus",
+      32.218006,
+      35.269344,
+      "İbadethane · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Hanbeli Camii, Nablus",
+      32.219583,
+      35.26175,
+      "İbadethane · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "The Samaritan Museum",
+      32.203806,
+      35.270444,
+      "Müze · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Abd al-Hadi Palace",
+      32.217778,
+      35.259167,
+      "Tarihî yapı · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Abu Salha Sweets",
+      32.22211,
+      35.26181,
+      "Restoran · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "borda koktel",
+      32.210781,
+      35.282137,
+      "Restoran · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Super Market",
+      32.202947,
+      35.270823,
+      "Restoran · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Malaky Broast 2",
+      32.217008,
+      35.271601,
+      "Restoran · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Friends cafe",
+      32.218361,
+      35.274396,
+      "Kafe · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "abu Janet coffee shop",
+      32.216096,
+      35.271714,
+      "Kafe · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Yahoo Cafe",
+      32.203537,
+      35.270228,
+      "Kafe · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gerizim Dağı",
+      32.199444,
+      35.272778,
+      "Tepe · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Mount Gerizim",
+      32.2033,
+      35.26973,
+      "Seyir noktası · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kamin Hasif",
+      32.177222,
+      35.226111,
+      "Seyir noktası · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gamal-Abdel-Nasser-Park",
+      32.226561,
+      35.253056,
+      "Park · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Jamal Abd Al NasirPark",
+      32.225014,
+      35.253754,
+      "Park · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Family Park",
+      32.224301,
+      35.253051,
+      "Park · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Abu Saied Al Safadi",
+      32.219677,
+      35.259649,
+      "Mağaza · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Al Susa Building Materials",
+      32.225109,
+      35.254419,
+      "Mağaza · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Daffah Import and Export Co",
+      32.22402,
+      35.249301,
+      "Mağaza · Tell Balata Archaeological Park ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Eriha",
+  "about": "Hişam Sarayı mozaikleri ve Ayartma Dağı teleferiğiyle dünyanın eski yerleşimlerinden.",
+  "tour": [
+   "Tell es-Sultan",
+   "Tower of Jericho"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tell es-Sultan",
+      31.86937,
+      35.44382,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Herod's Palace (ruins)",
+      31.85188,
+      35.43623,
+      "Tarihî yapı · Tell es-Sultan ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Hişam Sarayı",
+      31.8819,
+      35.4598,
+      "Tarihî yapı · Tell es-Sultan ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Tower of Jericho",
+      31.8708,
+      35.4439,
+      "Tarihî kalıntılar · Tell es-Sultan ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Wadi Qelt Synagogue",
+      31.85353,
+      35.43705,
+      "İbadethane · Tell es-Sultan ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Russian museum and Sycamore Tree",
+      31.85885,
+      35.457488,
+      "Müze · Tell es-Sultan ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Aziz Georgios Kozibalı Manastırı",
+      31.843194,
+      35.414722,
+      "İbadethane · Tell es-Sultan ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Limonä Restaurant Jericho",
+      31.861425,
+      35.45315,
+      "Restoran · Tell es-Sultan ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Al Naorah",
+      31.863635,
+      35.451014,
+      "Restoran · Tell es-Sultan ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Alwadi Alakhdar",
+      31.861371,
+      35.452757,
+      "Restoran · Tell es-Sultan ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Terrace Beirut",
+      31.862018,
+      35.452398,
+      "Restoran · Tell es-Sultan ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kinder Shop",
+      31.864838,
+      35.448219,
+      "Çikolata dükkânı · Tell es-Sultan ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Waffella Shop",
+      31.853634,
+      35.454512,
+      "Şekerleme dükkânı · Tell es-Sultan ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Moon Cafe",
+      31.851939,
+      35.45184,
+      "Kafe · Tell es-Sultan ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount of Temptation",
+      31.874722,
+      35.430556,
+      "Tepe · Tell es-Sultan ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "emran samarat house",
+      31.870109,
+      35.437254,
+      "Seyir noktası · Tell es-Sultan ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Mount of Temptation Viewpoint",
+      31.875325,
+      35.438434,
+      "Seyir noktası · Tell es-Sultan ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Banana Land Amusement Park",
+      31.893585,
+      35.426866,
+      "Park · Tell es-Sultan ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Larder Garden",
+      31.860255,
+      35.45022,
+      "Bahçe · Tell es-Sultan ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Spanish Park",
+      31.858437,
+      35.465299,
+      "Park · Tell es-Sultan ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Temptation Gallery",
+      31.876628,
+      35.438681,
+      "Hediyelik eşya · Tell es-Sultan ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "El Halil",
+  "about": "Harem-i İbrahim ve cam ustalarıyla bilinen güney kenti.",
+  "tour": [
+   "Atababalar Mağarası",
+   "Abraham's Well"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Atababalar Mağarası",
+      31.52487,
+      35.11071,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Abraham's Well",
+      31.524319,
+      35.104022,
+      "Gezi noktası · Atababalar Mağarası ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Mamre",
+      31.556536,
+      35.105336,
+      "Tarihî kalıntılar · Atababalar Mağarası ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Abraham's Oak Holy Trinity Monastery",
+      31.537931,
+      35.085044,
+      "İbadethane · Atababalar Mağarası ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Women in Hebron co-operative",
+      31.526122,
+      35.104974,
+      "Tiyatro · Atababalar Mağarası ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Tel Rumeida",
+      31.525087,
+      35.10222,
+      "Gezi noktası · Atababalar Mağarası ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Sheikh Ali al-Bakka Mosque",
+      31.52842,
+      35.10374,
+      "İbadethane · Atababalar Mağarası ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Falafel No. 2",
+      31.527165,
+      35.103633,
+      "Restoran · Atababalar Mağarası ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Falafel Shorla",
+      31.533705,
+      35.098352,
+      "Restoran · Atababalar Mağarası ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Abu Saadee Falafel",
+      31.527307,
+      35.103152,
+      "Restoran · Atababalar Mağarası ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Al Aqsa Sweets",
+      31.540134,
+      35.089999,
+      "Restoran · Atababalar Mağarası ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Badran Café",
+      31.5253,
+      35.1064,
+      "Kafe · Atababalar Mağarası ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Abu-Eishah",
+      31.538424,
+      35.104001,
+      "Fırın · Atababalar Mağarası ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Ali baba smoker center",
+      31.535004,
+      35.08301,
+      "Kafe · Atababalar Mağarası ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Nabi Yunis",
+      31.579444,
+      35.105,
+      "Tepe · Atababalar Mağarası ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "sharawi",
+      31.529262,
+      35.084801,
+      "Seyir noktası · Atababalar Mağarası ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "anas qafesha home",
+      31.521808,
+      35.102139,
+      "Seyir noktası · Atababalar Mağarası ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Meir Kahane Park",
+      31.532019,
+      35.1146,
+      "Park · Atababalar Mağarası ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Ibn Rushd Garden",
+      31.531575,
+      35.097719,
+      "Bahçe · Atababalar Mağarası ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Friendship Garden",
+      31.524538,
+      35.109091,
+      "Bahçe · Atababalar Mağarası ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Old Town/Market (Souq)",
+      31.525762,
+      35.105745,
+      "Pazar · Atababalar Mağarası ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Hebron Glass and Ceramics Factory",
+      31.532551,
+      35.099853,
+      "Alışveriş · Atababalar Mağarası ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Hirbawi Kafiyya Factory",
+      31.533634,
+      35.100539,
+      "Alışveriş · Atababalar Mağarası ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cenin",
+  "about": "Özgürlük Tiyatrosu ve hareketli çarşısıyla kuzeydeki kent.",
+  "tour": [
+   "The Saray",
+   "German Memorial"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Saray",
+      32.4622,
+      35.301907,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Freedom Theatre",
+      32.463367,
+      35.287232,
+      "Tiyatro · The Saray ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "German Memorial",
+      32.462,
+      35.29669,
+      "Anıt · The Saray ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Burqin Church",
+      32.457222,
+      35.26,
+      "İbadethane · The Saray ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Holy Redeemer Church",
+      32.4615,
+      35.2978,
+      "İbadethane · The Saray ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "The Jenin Horse",
+      32.460833,
+      35.292222,
+      "Anıt · The Saray ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Ibleam",
+      32.452128,
+      35.287817,
+      "Tarihî kalıntılar · The Saray ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hummus, Shawarma, etc",
+      32.46095,
+      35.30083,
+      "Restoran · The Saray ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Al-Manqal Restaurant",
+      32.46807,
+      35.304152,
+      "Restoran · The Saray ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Kumpir",
+      32.48468,
+      35.29957,
+      "Restoran · The Saray ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Alibaba Restaurant",
+      32.4664,
+      35.296937,
+      "Restoran · The Saray ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "7Nero",
+      32.468409,
+      35.294775,
+      "Kafe · The Saray ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Hasanien Baker",
+      32.465856,
+      35.292678,
+      "Fırın · The Saray ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Al Hashash Baker",
+      32.464965,
+      35.304742,
+      "Fırın · The Saray ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jabal as Sa‘ādah",
+      32.4735,
+      35.2725,
+      "Tepe · The Saray ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Mohafaza Garden",
+      32.465196,
+      35.293263,
+      "Bahçe · The Saray ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Green Valley Park",
+      32.462009,
+      35.310252,
+      "Bahçe · The Saray ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mahalat Alamana wassfe Abu al rob",
+      32.46095,
+      35.299072,
+      "Mağaza · The Saray ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Spark Graphix",
+      32.46305,
+      35.298965,
+      "Hediyelik eşya · The Saray ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "alselawi trading establishment",
+      32.463354,
+      35.297077,
+      "Hediyelik eşya · The Saray ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

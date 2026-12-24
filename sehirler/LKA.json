@@ -1,0 +1,886 @@
+[
+ {
+  "city": "Kandy",
+  "about": "Göl kıyısındaki Diş Tapınağı’yla bilinen yayla kenti.",
+  "tour": [
+   "Temple of the Tooth",
+   "Kandy Clock Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Temple of the Tooth",
+      7.29365,
+      80.641258,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Museum of Kandy",
+      7.29326,
+      80.64214,
+      "Müze · Temple of the Tooth ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Royal Palace of Kandy",
+      7.29474,
+      80.64114,
+      "Tarihî yapı · Temple of the Tooth ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Kandy Clock Tower",
+      7.293056,
+      80.634722,
+      "Anıt · Temple of the Tooth ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Asgiri Maha Viharaya",
+      7.298889,
+      80.632861,
+      "İbadethane · Temple of the Tooth ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Malwathu Maha Viharaya",
+      7.289889,
+      80.641361,
+      "İbadethane · Temple of the Tooth ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Ceylon Tea Museum",
+      7.268665,
+      80.630545,
+      "Müze · Temple of the Tooth ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Wok",
+      7.295209,
+      80.626758,
+      "Restoran · Temple of the Tooth ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Aroma Food Corner",
+      7.30765,
+      80.642921,
+      "Restoran · Temple of the Tooth ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Cafetaria",
+      7.295438,
+      80.640973,
+      "Restoran · Temple of the Tooth ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Lyon's Cafe",
+      7.287441,
+      80.622869,
+      "Restoran · Temple of the Tooth ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rathnayake Bakery",
+      7.297875,
+      80.650211,
+      "Fırın · Temple of the Tooth ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Choco More (Gift Shop)",
+      7.293517,
+      80.635346,
+      "Çikolata dükkânı · Temple of the Tooth ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Celonese Kandy",
+      7.298758,
+      80.637041,
+      "Kafe · Temple of the Tooth ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Arthur's Seat Viewpoint",
+      7.289,
+      80.64,
+      "Seyir noktası · Temple of the Tooth ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Hanthana Mountain Range",
+      7.258611,
+      80.628611,
+      "Tepe · Temple of the Tooth ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kraliyet Botanik Bahceleri",
+      7.272432,
+      80.592964,
+      "Bahçe · Temple of the Tooth ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Royal Palace Park",
+      7.29047,
+      80.63736,
+      "Park · Temple of the Tooth ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "National Herbarium of Sri Lanka",
+      7.27111,
+      80.5956,
+      "Park · Temple of the Tooth ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kandy City Centre",
+      7.29231,
+      80.63713,
+      "Alışveriş · Temple of the Tooth ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Laksala",
+      7.291596,
+      80.635142,
+      "Alışveriş · Temple of the Tooth ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Central Market",
+      7.292147,
+      80.632337,
+      "Pazar · Temple of the Tooth ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Galle",
+  "about": "Okyanusa bakan Hollanda kalesinin içindeki sokaklarıyla tanınır.",
+  "tour": [
+   "All Saint's Church",
+   "Dharmapala Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "All Saint's Church",
+      6.02745,
+      80.21747,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Sea Museum",
+      6.02801,
+      80.21766,
+      "Müze · All Saint's Church ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "St. Mary's Cathedral, Galle",
+      6.03606,
+      80.2127,
+      "İbadethane · All Saint's Church ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "National Museum of Galle",
+      6.029278,
+      80.216694,
+      "Müze · All Saint's Church ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Meeran Masjid",
+      6.02455,
+      80.21873,
+      "İbadethane · All Saint's Church ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Historical Mansion Museum",
+      6.02642,
+      80.21899,
+      "Müze · All Saint's Church ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Fort's walls",
+      6.02404,
+      80.21776,
+      "Tarihî yapı · All Saint's Church ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Karunadasa Restaurant",
+      6.02591,
+      80.21704,
+      "Restoran · All Saint's Church ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Aluroma",
+      6.037286,
+      80.226502,
+      "Restoran · All Saint's Church ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ajantha bake house",
+      6.034794,
+      80.214631,
+      "Restoran · All Saint's Church ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Family Restaurant",
+      6.033055,
+      80.216063,
+      "Restoran · All Saint's Church ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe The Pedler's Inn",
+      6.02611,
+      80.21659,
+      "Kafe · All Saint's Church ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Dangedara Bakery",
+      6.050003,
+      80.218579,
+      "Fırın · All Saint's Church ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Old Railway Café",
+      6.033994,
+      80.214738,
+      "Kafe · All Saint's Church ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Galle Lighthouse",
+      6.024556,
+      80.219361,
+      "Deniz feneri · All Saint's Church ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Galle Port",
+      6.0358,
+      80.2286,
+      "Seyir noktası · All Saint's Church ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Residency Hill",
+      6.0392,
+      80.2179,
+      "Tepe · All Saint's Church ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dharmapala Park",
+      6.03234,
+      80.2138,
+      "Park · All Saint's Church ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Bickay Nature Reserve",
+      6.05203,
+      80.212893,
+      "Park · All Saint's Church ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Green Market",
+      6.03574,
+      80.21983,
+      "Pazar · All Saint's Church ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Fruit and Flower Market",
+      6.03422,
+      80.2188,
+      "Pazar · All Saint's Church ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Municipal Shopping",
+      6.03352,
+      80.21808,
+      "Alışveriş merkezi · All Saint's Church ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Anuradhapura",
+  "about": "Dev dagobaları ve kutsal incir ağacıyla eski başkent.",
+  "tour": [
+   "Ruwanwelisaya",
+   "Thuparamaya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ruwanwelisaya",
+      8.35,
+      80.396389,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Thuparamaya",
+      8.35528,
+      80.3961,
+      "İbadethane · Ruwanwelisaya ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Anuradhapura Museum",
+      8.3473,
+      80.3936,
+      "Müze · Ruwanwelisaya ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Dakkhina Stupa",
+      8.341111,
+      80.395,
+      "İbadethane · Ruwanwelisaya ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Jetavana or Jetavanaramaya",
+      8.352016,
+      80.404923,
+      "Gezi noktası · Ruwanwelisaya ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Samadhi Statue",
+      8.369855,
+      80.398607,
+      "Anıt · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Vessagiri",
+      8.35,
+      80.3833,
+      "Tarihî kalıntılar · Ruwanwelisaya ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Arachchi restaurant",
+      8.33061,
+      80.401565,
+      "Restoran · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "The Pub",
+      8.33491,
+      80.410314,
+      "Restoran · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Rasa Gedara",
+      8.336789,
+      80.411156,
+      "Restoran · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Lulu’s Buffet",
+      8.323238,
+      80.415781,
+      "Restoran · Ruwanwelisaya ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Salgado's Baker",
+      8.332378,
+      80.409434,
+      "Fırın · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "P&S (Perfera and Sons)",
+      8.33741,
+      80.411795,
+      "Fırın · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Hot Pot",
+      8.333604,
+      80.414187,
+      "Kafe · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tissa Wewa",
+      8.332417,
+      80.385,
+      "Seyir noktası · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Abhayagiriya Museum",
+      8.366431,
+      80.394993,
+      "Seyir noktası · Ruwanwelisaya ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ranmasu Uyana",
+      8.338056,
+      80.389444,
+      "Park · Ruwanwelisaya ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mahamevnāwa Park in Anuradhapura",
+      8.361609,
+      80.393538,
+      "Park · Ruwanwelisaya ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Harischandra Park",
+      8.338211,
+      80.405561,
+      "Park · Ruwanwelisaya ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Jana Alewi sela",
+      8.3281,
+      80.407439,
+      "Pazar · Ruwanwelisaya ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Weekend produce market",
+      8.322542,
+      80.404746,
+      "Pazar · Ruwanwelisaya ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "State Timber Corporation Sale's Depot",
+      8.31957,
+      80.396125,
+      "Mağaza · Ruwanwelisaya ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ella",
+  "about": "Çay tepeleri arasında, Dokuz Kemerli Köprü’süyle bilinen dağ köyü.",
+  "tour": [
+   "Ella Rock",
+   "Ancient Rawana Buddhist temple"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ella Rock",
+      6.854722,
+      81.051944,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nine Arch Bridge",
+      6.876709,
+      81.061622,
+      "Gezi noktası · Ella Rock ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Ancient Rawana Buddhist temple",
+      6.863972,
+      81.051389,
+      "İbadethane · Ella Rock ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Halpe Pattini Devalaya",
+      6.890028,
+      81.041472,
+      "İbadethane · Ella Rock ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Dhowa Temple",
+      6.856363,
+      81.02216,
+      "İbadethane · Ella Rock ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Outpsyd",
+      6.874567,
+      81.047103,
+      "Sanat galerisi · Ella Rock ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Uva Halpewatte Tea Factory",
+      6.889564,
+      81.03477,
+      "Gezi noktası · Ella Rock ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Matey Hut",
+      6.87376,
+      81.04631,
+      "Restoran · Ella Rock ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Hrun Restaurant",
+      6.858701,
+      81.044045,
+      "Restoran · Ella Rock ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Lanka Restaurant",
+      6.871302,
+      81.051877,
+      "Restoran · Ella Rock ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Garden View Restaurant",
+      6.866375,
+      81.040269,
+      "Restoran · Ella Rock ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tea Center",
+      6.863249,
+      81.054152,
+      "Kafe · Ella Rock ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Heavens cafe",
+      6.857161,
+      81.058481,
+      "Kafe · Ella Rock ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Ella Rock Rest Point",
+      6.861193,
+      81.043283,
+      "Kafe · Ella Rock ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ravana Falls",
+      6.903889,
+      81.051667,
+      "Seyir noktası · Ella Rock ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Little Adam's Peak",
+      6.863534,
+      81.063779,
+      "Seyir noktası · Ella Rock ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Rawana (Ravana) Falls",
+      6.841,
+      81.054506,
+      "Seyir noktası · Ella Rock ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ella Organic Tea Garden",
+      6.856204,
+      81.033676,
+      "Bahçe · Ella Rock ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Ella Spice Garden",
+      6.874034,
+      81.049452,
+      "Bahçe · Ella Rock ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Memo Gallery",
+      6.874481,
+      81.048133,
+      "Hediyelik eşya · Ella Rock ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Maya",
+      6.873475,
+      81.049222,
+      "Hediyelik eşya · Ella Rock ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Ceylon Tea Supermarket",
+      6.868894,
+      81.06038,
+      "Hediyelik eşya · Ella Rock ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jaffna",
+  "about": "Kuzeyin Tamil kültürünü taşıyan tapınakları ve kalesiyle ayrı bir dünya.",
+  "tour": [
+   "Nallur Kandaswamy temple",
+   "Jaffna Archaeological Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nallur Kandaswamy temple",
+      9.674722,
+      80.029722,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jaffna Archaeological Museum",
+      9.66905,
+      80.02422,
+      "Müze · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Jaffna Library",
+      9.66206,
+      80.0118,
+      "Gezi noktası · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Jaffna Fort",
+      9.662124,
+      80.008303,
+      "Tarihî yapı · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "St. Mary's Cathedral",
+      9.65614,
+      80.0228,
+      "İbadethane · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Kachcheri Ruins",
+      9.658722,
+      80.029472,
+      "Tarihî kalıntılar · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Vannarpannai Vaitheeswaran Temple",
+      9.671528,
+      80.01025,
+      "İbadethane · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Akshathai/Nila",
+      9.66777,
+      80.01764,
+      "Restoran · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mangos",
+      9.65877,
+      80.02203,
+      "Restoran · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Rice & Spice",
+      9.672,
+      80.0122,
+      "Restoran · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Juice Spot",
+      9.65856,
+      80.018858,
+      "Restoran · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rio Ice cream",
+      9.673455,
+      80.024828,
+      "Kafe · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Malayan Cafe",
+      9.66776,
+      80.01022,
+      "Kafe · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Sokkar Cafe",
+      9.670381,
+      80.026925,
+      "Kafe · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Navanthurai Jetty",
+      9.676838,
+      80.000231,
+      "Liman · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Subramaniyam park",
+      9.66091,
+      80.012655,
+      "Park · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Ariyalai Community Centre Park",
+      9.659853,
+      80.037439,
+      "Park · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Children Park",
+      9.676532,
+      80.001331,
+      "Park · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Jaffna Market",
+      9.66736,
+      80.00988,
+      "Pazar · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Thirunelveli Market",
+      9.68882,
+      80.02809,
+      "Pazar · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Fish Market",
+      9.65401,
+      80.01431,
+      "Pazar · Nallur Kandaswamy temple ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

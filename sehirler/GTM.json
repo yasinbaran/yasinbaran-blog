@@ -1,0 +1,880 @@
+[
+ {
+  "city": "Guatemala",
+  "about": "Arkeoloji ve dokuma müzeleriyle ülkenin başkenti.",
+  "tour": [
+   "Guatemala City Railway Museum",
+   "Catedral Metropolitana de Santiago de Guatemala"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Guatemala City Railway Museum",
+      14.6299,
+      -90.5114,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Catedral Metropolitana de Santiago de Guatemala",
+      14.641601,
+      -90.512516,
+      "Gezi noktası · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Ixchel Museum of Indigenous Textiles and Clothing",
+      14.60795,
+      -90.505957,
+      "Müze · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "National Palace of Culture",
+      14.642942,
+      -90.513228,
+      "Tarihî yapı · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Kaminaljuyu",
+      14.6328,
+      -90.5491,
+      "Tarihî kalıntılar · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Museum of Modern Art",
+      14.597429,
+      -90.52881,
+      "Müze · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Miraflores Museum",
+      14.620443,
+      -90.554226,
+      "Müze · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Changarro D'Guicho y La Flaca",
+      14.619864,
+      -90.499824,
+      "Restoran · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "La Antigua Estacion",
+      14.631362,
+      -90.504776,
+      "Restoran · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "La Esquina VIP",
+      14.624271,
+      -90.499266,
+      "Restoran · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Saul Bistro",
+      14.621588,
+      -90.513407,
+      "Restoran · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Alimentos y Más U. Galileo",
+      14.609888,
+      -90.505232,
+      "Kafe · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Panadería Erika Maria",
+      14.620809,
+      -90.499873,
+      "Fırın · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Café Lacky",
+      14.618453,
+      -90.509883,
+      "Kafe · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago Biblioteca Ludwig von Mises",
+      14.605486,
+      -90.505478,
+      "Su kıyısı · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanical Garden of Guatemala",
+      14.6146,
+      -90.512305,
+      "Bahçe · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Jardines Botánico",
+      14.614491,
+      -90.512957,
+      "Bahçe · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Kaminal Juyu Parque Arqueologico",
+      14.63313,
+      -90.548583,
+      "Park · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Artemis Edinter",
+      14.62507,
+      -90.51694,
+      "Alışveriş · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Librería SOPHOS",
+      14.60002,
+      -90.51234,
+      "Alışveriş · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Plaza del Comercio Popular",
+      14.629628,
+      -90.511975,
+      "Pazar · Guatemala City Railway Museum ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Quetzaltenango",
+  "about": "Volkanlarla çevrili, dil okulları ve merkez parkıyla Xela.",
+  "tour": [
+   "Quetzaltenango Municipal Theatre",
+   "Holy Spirit Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Quetzaltenango Municipal Theatre",
+      14.837989,
+      -91.518867,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Ixkik´ del Traje Maya",
+      14.845119,
+      -91.524176,
+      "Müze · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Holy Spirit Cathedral",
+      14.833663,
+      -91.520289,
+      "İbadethane · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Catedral del Espíritu Santo",
+      14.833519,
+      -91.517867,
+      "İbadethane · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Museo de Historia Natural y Casa de la Cultura de Occidente",
+      14.833213,
+      -91.518763,
+      "Müze · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Chocolatería Doña Pancha",
+      14.839094,
+      -91.52004,
+      "Müze · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Don Juanito",
+      14.843341,
+      -91.519611,
+      "Anıt · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Woon Kooc",
+      14.843973,
+      -91.515963,
+      "Restoran · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Las Margaritas",
+      14.852197,
+      -91.518377,
+      "Restoran · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Restaurante Albamar",
+      14.843958,
+      -91.516929,
+      "Restoran · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Restaurante Monte Cristo",
+      14.851243,
+      -91.518254,
+      "Restoran · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nostalgias Café",
+      14.847292,
+      -91.516671,
+      "Kafe · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cafe Luna",
+      14.847702,
+      -91.51459,
+      "Kafe · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "sosa madrid",
+      14.844129,
+      -91.503941,
+      "Fırın · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Almolonga",
+      14.796542,
+      -91.518694,
+      "Tepe · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cerro El Baúl",
+      14.831111,
+      -91.502778,
+      "Milli park · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Parque Revolución",
+      14.838928,
+      -91.516811,
+      "Park · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Parque Gabriel Pinillos",
+      14.839187,
+      -91.518098,
+      "Park · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado la Democracia",
+      14.841925,
+      -91.52011,
+      "Pazar · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "La Curacao",
+      14.842687,
+      -91.519799,
+      "Mağaza · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Comercial Nueva Luna",
+      14.840338,
+      -91.521279,
+      "Mağaza · Quetzaltenango Municipal Theatre ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Flores",
+  "about": "Petén Itzá Gölü’nde, Tikal’e giden ada kasaba.",
+  "tour": [
+   "Tayasal",
+   "Parque Concordia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tayasal",
+      16.930397,
+      -89.891733,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Petén Havzası",
+      16.9,
+      -89.9,
+      "Tarihî kalıntılar · Tayasal ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Petencito Zoo",
+      16.928,
+      -89.868,
+      "Gezi noktası · Tayasal ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Ak'tun Kan",
+      16.9031,
+      -89.8954,
+      "Gezi noktası · Tayasal ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Nixtun Ch'ich'",
+      16.948,
+      -89.931,
+      "Tarihî kalıntılar · Tayasal ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Museo de San Miguel",
+      16.938793,
+      -89.883968,
+      "Müze · Tayasal ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Love Tree",
+      16.938793,
+      -89.894353,
+      "Gezi noktası · Tayasal ile kuş uçuşu yaklaşık 970 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Zotz",
+      16.929259,
+      -89.890667,
+      "Restoran · Tayasal ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Maracuyá",
+      16.930464,
+      -89.890067,
+      "Restoran · Tayasal ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Veamar",
+      16.935,
+      -89.888833,
+      "Restoran · Tayasal ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Maya Internacional",
+      16.923197,
+      -89.888839,
+      "Restoran · Tayasal ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Isla Panadería y Pastelería",
+      16.931162,
+      -89.890577,
+      "Fırın · Tayasal ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "L'Idiot",
+      16.930756,
+      -89.891408,
+      "Kafe · Tayasal ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Valentina’s Crepes y más",
+      16.928873,
+      -89.891312,
+      "Kafe · Tayasal ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ensenada San Pedro",
+      16.916667,
+      -89.866667,
+      "Seyir noktası · Tayasal ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "View to Cenote and Flores",
+      16.938629,
+      -89.890469,
+      "Seyir noktası · Tayasal ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Sunset place !!",
+      16.928811,
+      -89.893511,
+      "Seyir noktası · Tayasal ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Concordia",
+      16.926507,
+      -89.89121,
+      "Park · Tayasal ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Playa del Pueblo",
+      16.92116,
+      -89.885588,
+      "Park · Tayasal ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Parque Santa Elena",
+      16.922032,
+      -89.892245,
+      "Park · Tayasal ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Central",
+      16.918167,
+      -89.892787,
+      "Pazar · Tayasal ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Santa Elena Market",
+      16.919543,
+      -89.894037,
+      "Pazar · Tayasal ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mercado Nuevo",
+      16.912229,
+      -89.892513,
+      "Pazar · Tayasal ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Panajachel",
+  "about": "Atitlán Gölü teknelerinin kalktığı kıyı kasabası.",
+  "tour": [
+   "Museo Lacustre Atitlán",
+   "Casa Cakchiquel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo Lacustre Atitlán",
+      14.739203,
+      -91.16078,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Casa Cakchiquel",
+      14.741387,
+      -91.158183,
+      "Müze · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Azul Maya Archaeological Museum",
+      14.741097,
+      -91.160265,
+      "Müze · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Riviera de Atitlan",
+      14.74862,
+      -91.16744,
+      "Gezi noktası · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Arte Manual Kique",
+      14.743436,
+      -91.156751,
+      "Sanat galerisi · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Cathedral of Our Lady of the Assumption",
+      14.76981,
+      -91.18331,
+      "İbadethane · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Galaria La Momosteca",
+      14.742051,
+      -91.158103,
+      "Sanat galerisi · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Atitlán Restaurante (Playa Pública)",
+      14.735574,
+      -91.159141,
+      "Restoran · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Atitlán Restaurante (Embarcadero)",
+      14.736344,
+      -91.159391,
+      "Restoran · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Restaurante AJ Payá",
+      14.736495,
+      -91.159101,
+      "Restoran · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Restaurante Catamaran",
+      14.735878,
+      -91.159068,
+      "Restoran · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chinajul Cafe",
+      14.737361,
+      -91.159084,
+      "Kafe · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Sunset Café",
+      14.738622,
+      -91.161289,
+      "Kafe · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Sombrilandia",
+      14.739763,
+      -91.160404,
+      "Dondurmacı · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Atitlán",
+      14.7,
+      -91.2,
+      "Seyir noktası · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Mirador Ventana del Tiempo",
+      14.73857,
+      -91.161584,
+      "Seyir noktası · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Carazon de Panajachel",
+      14.740059,
+      -91.154262,
+      "Seyir noktası · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Lago",
+      14.737584,
+      -91.160554,
+      "Park · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Plaza Asis",
+      14.746969,
+      -91.152486,
+      "Pazar · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "El Ranchos Postal Boxes",
+      14.744235,
+      -91.155104,
+      "Alışveriş merkezi · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Jardín de América",
+      14.744007,
+      -91.153495,
+      "Alışveriş merkezi · Museo Lacustre Atitlán ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Chichicastenango",
+  "about": "Perşembe ve pazar kurulan renkli Maya pazarıyla bilinir.",
+  "tour": [
+   "Iglesia Santo Tomas",
+   "Museo De Máscaras Ceremoniales"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Iglesia Santo Tomas",
+      14.94195,
+      -91.111247,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Regional",
+      14.942256,
+      -91.111872,
+      "Müze · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Museo De Máscaras Ceremoniales",
+      14.938949,
+      -91.114056,
+      "Müze · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Arco Gucumatz",
+      14.944546,
+      -91.110687,
+      "Anıt · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Iglesia de Cristo",
+      14.943396,
+      -91.113047,
+      "İbadethane · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Capilla del Calvario",
+      14.942675,
+      -91.112682,
+      "İbadethane · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Casa Bethania",
+      14.941328,
+      -91.110638,
+      "Gezi noktası · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Las Brasas",
+      14.94352,
+      -91.11143,
+      "Restoran · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Casa San Juan Restaurante",
+      14.94209,
+      -91.11079,
+      "Restoran · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Restaurante La Hacienda",
+      14.951523,
+      -91.107806,
+      "Restoran · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Comedor Maribel",
+      14.948304,
+      -91.109136,
+      "Restoran · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Comedor La Covacha",
+      14.944355,
+      -91.108573,
+      "Kafe · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Antojitos El Torito",
+      14.937876,
+      -91.11066,
+      "Kafe · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "eliza Salvador",
+      14.949258,
+      -91.106063,
+      "Fırın · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Laguna Lemoa",
+      14.98333,
+      -91.11667,
+      "Seyir noktası · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Cerro Turcaj",
+      14.933333,
+      -91.116667,
+      "Tepe · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "El Mirador",
+      14.913954,
+      -91.104861,
+      "Seyir noktası · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Casa Tzocoma parque ecológico",
+      14.949994,
+      -91.110971,
+      "Park · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Plaza Ceremonial Oxlajuj Baq'tun",
+      14.943106,
+      -91.117049,
+      "Park · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Chichi Market",
+      14.943128,
+      -91.111655,
+      "Pazar · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Centro Comercial Chuguila",
+      14.94351,
+      -91.110751,
+      "Pazar · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Moreria Santo Tomas Fabrica De Mascaras",
+      14.941463,
+      -91.112339,
+      "Hediyelik eşya · Iglesia Santo Tomas ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

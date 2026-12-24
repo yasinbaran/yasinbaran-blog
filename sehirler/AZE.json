@@ -1,0 +1,838 @@
+[
+ {
+  "city": "Gence",
+  "about": "Nizami’nin kenti. Şişe Ev ve eski camisiyle ülkenin batısındaki merkez.",
+  "tour": [
+   "Çökek Hamam",
+   "Bottle House"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Çökek Hamam",
+      40.677379,
+      46.358236,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Aleksandr Nevski Kilisesi",
+      40.679167,
+      46.356389,
+      "İbadethane · Çökek Hamam ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Xan bağı",
+      40.6771,
+      46.3545,
+      "Gezi noktası · Çökek Hamam ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Aziz Kiril ve Methodios Kilisesi",
+      40.670556,
+      46.360833,
+      "İbadethane · Çökek Hamam ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Nizami Gencevi Gence Devlet Tarih ve Etnografya Müzesi",
+      40.680278,
+      46.357778,
+      "Müze · Çökek Hamam ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Bottle House",
+      40.68168,
+      46.35566,
+      "Gezi noktası · Çökek Hamam ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Hüseyniyye Camii",
+      40.68104,
+      46.35738,
+      "İbadethane · Çökek Hamam ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Furor Restaurant and Pub",
+      40.684189,
+      46.362305,
+      "Restoran · Çökek Hamam ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Ayulduz şadlıq sarayı",
+      40.67921,
+      46.350541,
+      "Restoran · Çökek Hamam ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Kolorit Kafe",
+      40.673177,
+      46.360282,
+      "Restoran · Çökek Hamam ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Osmanlı dönər",
+      40.681785,
+      46.358786,
+      "Restoran · Çökek Hamam ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kafe Xan Bağı",
+      40.676537,
+      46.355626,
+      "Kafe · Çökek Hamam ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Park House",
+      40.67491,
+      46.365534,
+      "Kafe · Çökek Hamam ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "İstanbul Kafe",
+      40.673795,
+      46.360164,
+      "Kafe · Çökek Hamam ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Promenade of Elizavetpol Governorate",
+      40.6696,
+      46.3584,
+      "Seyir noktası · Çökek Hamam ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Haydar Aliyev Parkı, Gence",
+      40.6865,
+      46.3268,
+      "Park · Çökek Hamam ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "CinemaPlus \"Khamsa Park\"",
+      40.67976,
+      46.36828,
+      "Park · Çökek Hamam ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Aura Park",
+      40.6979,
+      46.3684,
+      "Park · Çökek Hamam ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bazarstore",
+      40.6748,
+      46.37,
+      "Pazar · Çökek Hamam ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Mərkəzi Bazar",
+      40.678475,
+      46.364885,
+      "Pazar · Çökek Hamam ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Gəncə Mall",
+      40.677111,
+      46.359891,
+      "Alışveriş merkezi · Çökek Hamam ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Şeki",
+  "about": "Vitray pencereli Han Sarayı ve kervansaraylarıyla ipek yolu kasabası.",
+  "tour": [
+   "Juma Mosque",
+   "Ömer Efendi Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Juma Mosque",
+      41.20252,
+      47.18118,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şeki Hanları Sarayı",
+      41.204409,
+      47.197604,
+      "Tarihî yapı · Juma Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Sheki State Art Gallery",
+      41.2034,
+      47.1956,
+      "Sanat galerisi · Juma Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "İmam Ali Camii",
+      41.201389,
+      47.193889,
+      "İbadethane · Juma Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ömer Efendi Camii",
+      41.200452,
+      47.187641,
+      "İbadethane · Juma Mosque ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Sabit Rehmanın Ev Müzesi",
+      41.201613,
+      47.188995,
+      "Müze · Juma Mosque ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Rashid Bey Afandiyev house house museum",
+      41.1992,
+      47.192,
+      "Müze · Juma Mosque ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "MinAli",
+      41.201922,
+      47.182513,
+      "Restoran · Juma Mosque ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Qafqaz Restoranı",
+      41.205196,
+      47.18202,
+      "Restoran · Juma Mosque ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Restaurant with local food",
+      41.201422,
+      47.182251,
+      "Restoran · Juma Mosque ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Ali Mammadin Piti House",
+      41.204187,
+      47.176865,
+      "Restoran · Juma Mosque ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Xalidin Şəki Halvası",
+      41.204372,
+      47.178243,
+      "Şekerleme dükkânı · Juma Mosque ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Sehirli təndir",
+      41.203234,
+      47.178957,
+      "Şekerleme dükkânı · Juma Mosque ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Local cafe",
+      41.202375,
+      47.175041,
+      "Kafe · Juma Mosque ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ağcaqayın Dağı",
+      41.1703,
+      47.1968,
+      "Tepe · Juma Mosque ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Bala Təpə",
+      41.175658,
+      47.18585,
+      "Seyir noktası · Juma Mosque ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vahabzadə Parkı",
+      41.203222,
+      47.180148,
+      "Park · Juma Mosque ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Füzuli Parkı",
+      41.201688,
+      47.176167,
+      "Park · Juma Mosque ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Axundov Bağı",
+      41.203626,
+      47.178485,
+      "Park · Juma Mosque ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Taza Bazar",
+      41.200845,
+      47.166324,
+      "Pazar · Juma Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Şəki Təzə Bazar",
+      41.201402,
+      47.166082,
+      "Pazar · Juma Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Magna Şəki Mərkəzi",
+      41.204889,
+      47.16538,
+      "Mağaza · Juma Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kebele",
+  "about": "Tufandağ teleferiği ve ormanlarıyla Kafkas eteklerindeki dinlenme yeri.",
+  "tour": [
+   "Kebele Ulu Camii",
+   "Şəhidlər Abidəsi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kebele Ulu Camii",
+      40.979444,
+      47.85,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şəhidlər Abidəsi",
+      40.977132,
+      47.856386,
+      "Anıt · Kebele Ulu Camii ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Tarix Muzeyi",
+      40.976103,
+      47.845309,
+      "Müze · Kebele Ulu Camii ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Mədəniyyət Evi",
+      40.978177,
+      47.85232,
+      "Tiyatro · Kebele Ulu Camii ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Qəbələ / Giriş",
+      40.965313,
+      47.835932,
+      "Gezi noktası · Kebele Ulu Camii ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Yeni Məscid Qəbələ",
+      40.966297,
+      47.835857,
+      "İbadethane · Kebele Ulu Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Salehlər Məscidi",
+      40.98824,
+      47.843635,
+      "İbadethane · Kebele Ulu Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Elvet Restoran",
+      40.981951,
+      47.841066,
+      "Restoran · Kebele Ulu Camii ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Qəbələ Restoranı",
+      40.975613,
+      47.854745,
+      "Restoran · Kebele Ulu Camii ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Lalə Şadlıq Sarayı",
+      40.974301,
+      47.841586,
+      "Restoran · Kebele Ulu Camii ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Antep Süfrəsi",
+      40.977225,
+      47.852358,
+      "Restoran · Kebele Ulu Camii ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bizim Kafe",
+      40.972644,
+      47.832198,
+      "Kafe · Kebele Ulu Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Çayxana",
+      40.975022,
+      47.861719,
+      "Kafe · Kebele Ulu Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nohurqışlaq Su Anbarı",
+      40.96,
+      47.883056,
+      "Seyir noktası · Kebele Ulu Camii ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Yeddi gozel Waterfall",
+      40.97513,
+      47.911061,
+      "Seyir noktası · Kebele Ulu Camii ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Nohur gölü",
+      40.959958,
+      47.882023,
+      "Su kıyısı · Kebele Ulu Camii ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nizami Parkı",
+      40.982514,
+      47.850094,
+      "Park · Kebele Ulu Camii ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Heydər Əliyev parkı",
+      40.979517,
+      47.852159,
+      "Park · Kebele Ulu Camii ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Zərifə Əliyeva parkı",
+      40.975966,
+      47.857363,
+      "Park · Kebele Ulu Camii ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Günəş Ticarət",
+      40.980137,
+      47.8482,
+      "Mağaza · Kebele Ulu Camii ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "21-ci əsrTicarət",
+      40.97959,
+      47.847916,
+      "Mağaza · Kebele Ulu Camii ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Bərəkət Ticarət",
+      40.971689,
+      47.840534,
+      "Mağaza · Kebele Ulu Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lenkeran",
+  "about": "Çay bahçeleri ve Hazar kıyısıyla ülkenin yeşil güneyi.",
+  "tour": [
+   "Küçük Pazar Camii",
+   "Lankaran Lighthouse"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Küçük Pazar Camii",
+      38.765083,
+      48.852361,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Büyük Pazar Camii",
+      38.751528,
+      48.847056,
+      "İbadethane · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Zindan Kulesi",
+      38.750833,
+      48.856111,
+      "Tarihî yapı · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "House-Museum of Hazi Aslanov",
+      38.750139,
+      48.851866,
+      "Müze · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Isa bey house",
+      38.754347,
+      48.851325,
+      "Tarihî yapı · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mirakhmad khan house",
+      38.754163,
+      48.856298,
+      "Müze · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "1 saylı Musiqi Məktəbi",
+      38.752983,
+      48.851872,
+      "Sanat galerisi · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Wedding Place",
+      38.743402,
+      48.840843,
+      "Restoran · Küçük Pazar Camii ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Silk way",
+      38.757363,
+      48.854045,
+      "Şekerleme dükkânı · Küçük Pazar Camii ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Tor Coffee Shop",
+      38.757012,
+      48.854774,
+      "Kafe · Küçük Pazar Camii ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lankaran Lighthouse",
+      38.759463,
+      48.855359,
+      "Deniz feneri · Küçük Pazar Camii ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Beaches",
+      38.703468,
+      48.868825,
+      "Plaj · Küçük Pazar Camii ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Heydar Aliyev Park",
+      38.752879,
+      48.847528,
+      "Park · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rövşən Abdullayev Parkı",
+      38.757459,
+      48.857156,
+      "Park · Küçük Pazar Camii ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Həzi Aslanov Parkı",
+      38.758848,
+      48.855595,
+      "Park · Küçük Pazar Camii ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dosa Mall",
+      38.753652,
+      48.85192,
+      "Alışveriş merkezi · Küçük Pazar Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Guba",
+  "about": "Elma bahçeleri ve karşı kıyıdaki Kırmızı Kasaba mahallesiyle bilinen kuzey kenti.",
+  "tour": [
+   "Kuba Ulu Camii",
+   "Dağ Yahudileri Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kuba Ulu Camii",
+      41.363264,
+      48.512157,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sekinehanım Camisi",
+      41.361215,
+      48.511642,
+      "İbadethane · Kuba Ulu Camii ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Haji Jeffer Mosque",
+      41.36288,
+      48.509679,
+      "İbadethane · Kuba Ulu Camii ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Dağ Yahudileri Müzesi",
+      41.36745,
+      48.50966,
+      "Müze · Kuba Ulu Camii ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Museum of History and Ethnography in Quba",
+      41.359722,
+      48.5125,
+      "Müze · Kuba Ulu Camii ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Tağ Köprüsü",
+      41.365892,
+      48.505059,
+      "Gezi noktası · Kuba Ulu Camii ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Kuba Soykırım Anıtı",
+      41.362119,
+      48.492997,
+      "Müze · Kuba Ulu Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mahir Restoran",
+      41.363206,
+      48.519343,
+      "Restoran · Kuba Ulu Camii ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Buta Restoran",
+      41.365464,
+      48.522116,
+      "Restoran · Kuba Ulu Camii ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Mübarək Şadlıq Sarayı",
+      41.365062,
+      48.529025,
+      "Restoran · Kuba Ulu Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Lüks Dönər Evi",
+      41.363954,
+      48.523698,
+      "Hızlı yemek · Kuba Ulu Camii ile kuş uçuşu yaklaşık 970 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Diyar",
+      41.36509,
+      48.504601,
+      "Kafe · Kuba Ulu Camii ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Kafe Nikat (Teahouse)",
+      41.362054,
+      48.505513,
+      "Kafe · Kuba Ulu Camii ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Napoleon Kafe",
+      41.364977,
+      48.528242,
+      "Kafe · Kuba Ulu Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Alpan Dağı",
+      41.37622,
+      48.43985,
+      "Tepe · Kuba Ulu Camii ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nizami park",
+      41.36272,
+      48.505235,
+      "Park · Kuba Ulu Camii ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Meydan Parkı",
+      41.362344,
+      48.512728,
+      "Park · Kuba Ulu Camii ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Quba Bazarı",
+      41.361361,
+      48.528328,
+      "Pazar · Kuba Ulu Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Əşya Bazarı",
+      41.361502,
+      48.52424,
+      "Alışveriş merkezi · Kuba Ulu Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Əli Ticarət Mərkəzi",
+      41.363294,
+      48.52343,
+      "Alışveriş merkezi · Kuba Ulu Camii ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

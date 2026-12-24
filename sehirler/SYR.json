@@ -1,0 +1,908 @@
+[
+ {
+  "city": "Halep",
+  "about": "Kalesi ve büyük bölümü zarar gören kapalı çarşısıyla ülkenin kuzeyindeki tarihî kent.",
+  "tour": [
+   "Halep Kalesi",
+   "Halep Ulucamii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Halep Kalesi",
+      36.199332,
+      37.162769,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Halep Ulusal Müzesi",
+      36.203491,
+      37.150337,
+      "Müze · Halep Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Aziz İlyas Katedrali",
+      36.20713,
+      37.155815,
+      "İbadethane · Halep Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Halep Merkez Sinagogu",
+      36.201961,
+      37.1497,
+      "İbadethane · Halep Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Halep Ulucamii",
+      36.199492,
+      37.156911,
+      "İbadethane · Halep Kalesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Halep Antik Şehri",
+      36.183333,
+      37.15,
+      "Tarihî yapı · Halep Kalesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Kinnesrin Kapısı",
+      36.194444,
+      37.155556,
+      "Tarihî yapı · Halep Kalesi ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "DAAm",
+      36.201339,
+      37.160836,
+      "Restoran · Halep Kalesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Caballero Mexican Restaurant",
+      36.210282,
+      37.150097,
+      "Restoran · Halep Kalesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Beit as-Sissi",
+      36.207494,
+      37.156695,
+      "Restoran · Halep Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Al Mir Restaurant",
+      36.207732,
+      37.157789,
+      "Restoran · Halep Kalesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Al Attar Cafe",
+      36.197807,
+      37.161095,
+      "Kafe · Halep Kalesi ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Butterfly effect",
+      36.211948,
+      37.143059,
+      "Kafe · Halep Kalesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Monro café",
+      36.212039,
+      37.153519,
+      "Kafe · Halep Kalesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Karm al-Qaterji district",
+      36.201153,
+      37.182246,
+      "Seyir noktası · Halep Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Qal'at al-Sharif district",
+      36.193975,
+      37.157698,
+      "Seyir noktası · Halep Kalesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Kallaseh district",
+      36.192278,
+      37.147522,
+      "Seyir noktası · Halep Kalesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Halep Halk Parkı",
+      36.209722,
+      37.147222,
+      "Park · Halep Kalesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Maysaloun Park",
+      36.211697,
+      37.163567,
+      "Park · Halep Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Gamal Abdel Nasser Park",
+      36.203166,
+      37.148488,
+      "Park · Halep Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "El-Medine Çarşısı",
+      36.198003,
+      37.156421,
+      "Pazar · Halep Kalesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "YAREN YİĞENİN HOUSESİ",
+      36.196651,
+      37.158659,
+      "Alışveriş merkezi · Halep Kalesi ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Hagop Wazirian",
+      36.220245,
+      37.162194,
+      "Pazar · Halep Kalesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lazkiye",
+  "about": "Akdeniz kıyısında, Ugarit kalıntılarına yakın liman kenti.",
+  "tour": [
+   "Lazkiye Ulusal Müzesi",
+   "Accân Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lazkiye Ulusal Müzesi",
+      35.517799,
+      35.772163,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of the Sacred Heart of Jesus",
+      35.514742,
+      35.774338,
+      "İbadethane · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Laodicea ad Mare",
+      35.518923,
+      35.77663,
+      "Tarihî kalıntılar · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Septimius Severus Kemeri, Laodicea",
+      35.5139,
+      35.7821,
+      "Anıt · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Vezir Süleyman Paşa el-Azm Camii",
+      35.517417,
+      35.78026,
+      "İbadethane · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Accân Camii",
+      35.521245,
+      35.776976,
+      "İbadethane · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Aʻmidat Bākhūs",
+      35.515015,
+      35.783209,
+      "Anıt · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "STILLE CAFE",
+      35.518766,
+      35.788795,
+      "Restoran · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Al andlus",
+      35.528297,
+      35.776232,
+      "Restoran · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Chanata",
+      35.520229,
+      35.771388,
+      "Restoran · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Al Malaki",
+      35.526123,
+      35.793516,
+      "Restoran · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Photo Cafe",
+      35.521238,
+      35.790737,
+      "Kafe · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Limova Caffe",
+      35.517587,
+      35.789123,
+      "Kafe · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "BlueSea Cafe",
+      35.519552,
+      35.788908,
+      "Kafe · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Latakia Lighthouse",
+      35.529575,
+      35.775521,
+      "Deniz feneri · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Jabal al Mukhattarah",
+      35.572778,
+      35.818611,
+      "Tepe · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Haroun Roundabout",
+      35.524259,
+      35.791376,
+      "Park · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Panorama Park",
+      35.529157,
+      35.786859,
+      "Park · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Mashrou' Yassin Park",
+      35.516801,
+      35.796853,
+      "Park · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "ABDU",
+      35.522735,
+      35.78217,
+      "Mağaza · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Rashwan Mall",
+      35.517845,
+      35.797947,
+      "Alışveriş merkezi · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Lattakia City Center",
+      35.529227,
+      35.802614,
+      "Alışveriş merkezi · Lazkiye Ulusal Müzesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hama",
+  "about": "Asi Nehri üzerindeki tarihî su dolaplarıyla bilinir.",
+  "tour": [
+   "Hama Ulu Camii",
+   "Hama Waterwheels"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hama Ulu Camii",
+      35.134545,
+      36.745291,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hama Waterwheels",
+      35.135999,
+      36.753111,
+      "Gezi noktası · Hama Ulu Camii ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Azm Sarayı",
+      35.133977,
+      36.75353,
+      "Tarihî yapı · Hama Ulu Camii ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Nureddin Camii",
+      35.135,
+      36.7525,
+      "İbadethane · Hama Ulu Camii ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Hama Kalesi",
+      35.1365,
+      36.75,
+      "Tarihî yapı · Hama Ulu Camii ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Ebülfeda Camii",
+      35.139528,
+      36.749053,
+      "İbadethane · Hama Ulu Camii ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Museum of Hama",
+      35.140063,
+      36.754143,
+      "Müze · Hama Ulu Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "River restuarant",
+      35.135866,
+      36.743442,
+      "Restoran · Hama Ulu Camii ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "kitaz restaurants",
+      35.131628,
+      36.739274,
+      "Restoran · Hama Ulu Camii ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Orontes",
+      35.134593,
+      36.752883,
+      "Restoran · Hama Ulu Camii ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Four Norias",
+      35.135054,
+      36.768124,
+      "Restoran · Hama Ulu Camii ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rawaa",
+      35.130912,
+      36.738056,
+      "Kafe · Hama Ulu Camii ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Alrawadi sweets",
+      35.130706,
+      36.76792,
+      "Şekerleme dükkânı · Hama Ulu Camii ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Orient Cafe",
+      35.131399,
+      36.753666,
+      "Kafe · Hama Ulu Camii ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Long Market",
+      35.13068,
+      36.750614,
+      "Pazar · Hama Ulu Camii ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Khan Asad Pasha",
+      35.127174,
+      36.751011,
+      "Pazar · Hama Ulu Camii ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "City Center",
+      35.131865,
+      36.750571,
+      "Alışveriş merkezi · Hama Ulu Camii ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Humus",
+  "about": "Halid bin Velid Camii ve Şövalyeler Kalesi’ne yakınlığıyla bilinen kent.",
+  "tour": [
+   "Halid bin Velid Camii",
+   "Büyük El Nuri Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Halid bin Velid Camii",
+      34.73678,
+      36.71559,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Büyük El Nuri Camii",
+      34.730678,
+      36.71443,
+      "İbadethane · Halid bin Velid Camii ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Humus Kalesi",
+      34.723689,
+      36.714482,
+      "Tarihî yapı · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "St. Mary Church of the Holy Belt",
+      34.7293,
+      36.72,
+      "İbadethane · Halid bin Velid Camii ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Homs Museum",
+      34.731878,
+      36.711327,
+      "Müze · Halid bin Velid Camii ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Ezherî Konağı",
+      34.730409,
+      36.720433,
+      "Tarihî yapı · Halid bin Velid Camii ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Emesa Nekropolü",
+      34.729889,
+      36.697889,
+      "Tarihî kalıntılar · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ma'zaher",
+      34.732015,
+      36.719468,
+      "Restoran · Halid bin Velid Camii ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Burger House",
+      34.729009,
+      36.71928,
+      "Restoran · Halid bin Velid Camii ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Al jajeh resturant",
+      34.726571,
+      36.710086,
+      "Restoran · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "La Luna",
+      34.729384,
+      36.69918,
+      "Restoran · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tête à tête",
+      34.729727,
+      36.719865,
+      "Kafe · Halid bin Velid Camii ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Old Homs",
+      34.725182,
+      36.724226,
+      "Dondurmacı · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Virgin café lounge",
+      34.72572,
+      36.70021,
+      "Kafe · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tall Nafar",
+      34.67326,
+      36.72107,
+      "Tepe · Halid bin Velid Camii ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ],
+     [
+      "zen house",
+      34.721659,
+      36.706384,
+      "Seyir noktası · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Homs panorama",
+      34.722752,
+      36.713889,
+      "Seyir noktası · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "alzoribe park",
+      34.715508,
+      36.723931,
+      "Park · Halid bin Velid Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Al-mohagren park",
+      34.733805,
+      36.742895,
+      "Park · Halid bin Velid Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Supermarket TURKMANI",
+      34.721994,
+      36.719667,
+      "Market · Halid bin Velid Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Palmira",
+  "about": "Çöldeki sütunlu caddesi savaşta ağır zarar gören antik kent.",
+  "tour": [
+   "Palmira Antik Tiyatrosu",
+   "Lion of Al-lāt"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Palmira Antik Tiyatrosu",
+      34.550583,
+      38.268796,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Baalshamin Tapınağı",
+      34.553297,
+      38.270467,
+      "Tarihî kalıntılar · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Palmyra Castle",
+      34.562635,
+      38.257146,
+      "Tarihî yapı · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Lion of Al-lāt",
+      34.554444,
+      38.262778,
+      "Anıt · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Temple of Al-Lat",
+      34.55504,
+      38.26255,
+      "Tarihî kalıntılar · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Camp of Diocletian",
+      34.5548,
+      38.261,
+      "Tarihî kalıntılar · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Temple of Nabu",
+      34.549801,
+      38.270394,
+      "Tarihî kalıntılar · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Venus Restaurant",
+      34.555536,
+      38.277397,
+      "Restoran · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Nabu Restaurant",
+      34.554961,
+      38.277397,
+      "Restoran · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Casa Mia Restaurant",
+      34.554741,
+      38.276281,
+      "Restoran · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Umm el Belqis",
+      34.551712,
+      38.257165,
+      "Tepe · Palmira Antik Tiyatrosu ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tartus",
+  "about": "Eski katedral müzesi ve Arvad Adası’na geçilen kıyısıyla liman kenti.",
+  "tour": [
+   "Tartus Meryem Ana Katedrali",
+   "Tartus Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tartus Meryem Ana Katedrali",
+      34.891719,
+      35.878408,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tartus Kalesi",
+      34.8935,
+      35.8765,
+      "Tarihî yapı · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Roundabout Clock",
+      34.890591,
+      35.881149,
+      "Anıt · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Temple of Amrit",
+      34.8387,
+      35.9069,
+      "İbadethane · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Mar Danial Church For Greek Orthodox",
+      34.888699,
+      35.889223,
+      "İbadethane · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Khdija Masjed",
+      34.903223,
+      35.883579,
+      "İbadethane · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "big Baet",
+      34.89265,
+      35.886331,
+      "Restoran · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Via medoos 2 Sport",
+      34.897041,
+      35.890521,
+      "Restoran · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Fikar Döner",
+      34.893231,
+      35.885478,
+      "Restoran · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "The Cave",
+      34.893803,
+      35.875871,
+      "Restoran · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pages Cafe",
+      34.8954,
+      35.873848,
+      "Kafe · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "al manch coffee",
+      34.896966,
+      35.875742,
+      "Kafe · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Al Mohandessin Café",
+      34.899839,
+      35.883719,
+      "Kafe · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tallat al Ghamaqah",
+      34.872222,
+      35.886389,
+      "Tepe · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Basel Park",
+      34.892597,
+      35.881943,
+      "Park · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "City Store",
+      34.893398,
+      35.887163,
+      "Alışveriş merkezi · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "White Centre",
+      34.884206,
+      35.889255,
+      "Alışveriş merkezi · Tartus Meryem Ana Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

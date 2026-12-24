@@ -95,6 +95,9 @@ try{
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
   }
 
+  await open('rehber/yunanistan.html?sehir=Selanik',true);
+  await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
+
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
   await open('index.html');
   const questions=JSON.parse(readFileSync(new URL('sorular.json',import.meta.url),'utf8'));

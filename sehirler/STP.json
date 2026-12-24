@@ -1,0 +1,318 @@
+[
+ {
+  "city": "Santo António",
+  "about": "Príncipe adasında, dünyanın en küçük kentlerinden sayılan yerleşim.",
+  "tour": [
+   "Fortaleza de Santo António da Ponta da Mina",
+   "Praça Marcelo da Veiga"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fortaleza de Santo António da Ponta da Mina",
+      1.650167,
+      7.439833,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Igreja Católica",
+      1.639218,
+      7.419543,
+      "İbadethane · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Leve-Leve",
+      1.641261,
+      7.421297,
+      "Sanat eseri · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Beira Mar by Juditinha",
+      1.640194,
+      7.422279,
+      "Restoran · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Baratucho da Genu",
+      1.632751,
+      7.416662,
+      "Restoran · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Rosa Pão (Rosita)",
+      1.640333,
+      7.42193,
+      "Restoran · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Rito Rito",
+      1.639802,
+      7.423609,
+      "Restoran · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café do Aeroporto",
+      1.665701,
+      7.412912,
+      "Kafe · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Praia das Burras",
+      1.68333,
+      7.43333,
+      "Plaj · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Praia das Bananas",
+      1.69015,
+      7.441481,
+      "Plaj · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Praia da Ribeira Izé",
+      1.68333,
+      7.4,
+      "Plaj · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Natural Obô do Príncipe",
+      1.58,
+      7.38,
+      "Park · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 10,3 km mesafede."
+     ],
+     [
+      "Praça Marcelo da Veiga",
+      1.640156,
+      7.42068,
+      "Park · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Zona Tampão do Parque Natural Obô do Príncipe",
+      1.601591,
+      7.420058,
+      "Milli park · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Regional",
+      1.637373,
+      7.418658,
+      "Pazar · Fortaleza de Santo António da Ponta da Mina ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trindade",
+  "about": "Kakao çiftliklerine yakın iç kesim kasabası.",
+  "tour": [
+   "Morro da Trindade",
+   "Igrejá de Batepá"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Igrejá de Batepá",
+      0.300749,
+      6.660579,
+      "İbadethane · Morro da Trindade ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morro da Trindade",
+      0.294006,
+      6.682734,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado da Cidade da Trindade",
+      0.295986,
+      6.68098,
+      "Pazar · Morro da Trindade ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Mercado  do Cruzeiro",
+      0.290305,
+      6.680675,
+      "Pazar · Morro da Trindade ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Mercado Bobo Forro",
+      0.324208,
+      6.705791,
+      "Pazar · Morro da Trindade ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Neves",
+  "about": "Kuzeybatı kıyısında, lagün ve plajlara giden yolun kasabası.",
+  "tour": [
+   "Pico de São Tomé",
+   "Jardim Botânico do Bom Sucesso"
+  ],
+  "groups": [
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Santola",
+      0.358604,
+      6.551204,
+      "Restoran · Pico de São Tomé ile kuş uçuşu yaklaşık 10,4 km mesafede."
+     ],
+     [
+      "Mucumbli",
+      0.350434,
+      6.541141,
+      "Restoran · Pico de São Tomé ile kuş uçuşu yaklaşık 9,4 km mesafede."
+     ],
+     [
+      "Restaurant Monte Forte",
+      0.33941,
+      6.530063,
+      "Restoran · Pico de São Tomé ile kuş uçuşu yaklaşık 8,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pico de São Tomé",
+      0.266667,
+      6.533333,
+      "Yanardağ · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim Botânico do Bom Sucesso",
+      0.288969,
+      6.612257,
+      "Bahçe · Pico de São Tomé ile kuş uçuşu yaklaşık 9,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santana",
+  "about": "Doğu kıyısında, küçük koylarıyla bilinen yerleşim.",
+  "tour": [
+   "Ilhéu de Santana",
+   "Salão de Catequese Paróquia de Santana"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ilhéu de Santana",
+      0.241382,
+      6.759371,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Salão de Catequese Paróquia de Santana",
+      0.25784,
+      6.742768,
+      "İbadethane · Ilhéu de Santana ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Leve leve",
+      0.241087,
+      6.731626,
+      "Restoran · Ilhéu de Santana ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sameiro",
+      0.288438,
+      6.743401,
+      "Tepe · Ilhéu de Santana ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado de Cova Água Santana",
+      0.260088,
+      6.742001,
+      "Pazar · Ilhéu de Santana ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

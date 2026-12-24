@@ -1,0 +1,518 @@
+[
+ {
+  "city": "Budva",
+  "about": "Surlarla çevrili küçük eski kenti ve kumsallarıyla Karadağ kıyısının en hareketli noktası.",
+  "tour": [
+   "Museum of the Town of Budva / Archaeology Museum",
+   "Mogren"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museum of the Town of Budva / Archaeology Museum",
+      42.2781,
+      18.8385,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of St. Trinity",
+      42.277455,
+      18.837841,
+      "İbadethane · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Mogren Fortress",
+      42.275,
+      18.826944,
+      "Tarihî yapı · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Budva Dancer",
+      42.277543,
+      18.835159,
+      "Anıt · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Podmaine Monastery",
+      42.297944,
+      18.844556,
+      "İbadethane · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Grbalj",
+      42.316667,
+      18.783333,
+      "Gezi noktası · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Podlastva Monastery",
+      42.3073,
+      18.8078,
+      "İbadethane · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jadran",
+      42.282097,
+      18.838266,
+      "Restoran · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Restaurant Porto",
+      42.281381,
+      18.838073,
+      "Restoran · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "O Sole Mio",
+      42.280538,
+      18.836943,
+      "Restoran · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Restaurant Konoba Demizana",
+      42.2794,
+      18.836642,
+      "Restoran · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Branka",
+      42.280809,
+      18.835684,
+      "Şekerleme dükkânı · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Citadela",
+      42.277063,
+      18.838377,
+      "Kafe · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Good food",
+      42.284556,
+      18.8354,
+      "Fırın · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jaz Plajı",
+      42.283333,
+      18.804722,
+      "Plaj · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Mogren",
+      42.27714,
+      18.83274,
+      "Plaj · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "City beach",
+      42.277842,
+      18.836754,
+      "Plaj · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gradski Park",
+      42.280016,
+      18.837213,
+      "Park · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Zelena Pijaca",
+      42.284469,
+      18.836966,
+      "Pazar · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Trznica",
+      42.29035,
+      18.84034,
+      "Pazar · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Budva Shop",
+      42.283167,
+      18.838554,
+      "Hediyelik eşya · Museum of the Town of Budva / Archaeology Museum ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cetinje",
+  "about": "Lovćen’in eteğinde, manastırı ve eski elçilik binalarıyla ülkenin tarihî başkenti.",
+  "tour": [
+   "Cetinje Monastery",
+   "Karadağ Ulusal Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cetinje Monastery",
+      42.387778,
+      18.921667,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Karadağ Ulusal Müzesi",
+      42.38928,
+      18.92286,
+      "Müze · Cetinje Monastery ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Lipa Cave",
+      42.374,
+      18.9534,
+      "Gezi noktası · Cetinje Monastery ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Vlah Church",
+      42.39086,
+      18.92442,
+      "İbadethane · Cetinje Monastery ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Ethnographic Museum of Montenegro",
+      42.387975,
+      18.924658,
+      "Müze · Cetinje Monastery ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Royal Theatre Zetski Dom",
+      42.388611,
+      18.926667,
+      "Tiyatro · Cetinje Monastery ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Muzej novca",
+      42.391476,
+      18.922309,
+      "Müze · Cetinje Monastery ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kole",
+      42.392162,
+      18.92144,
+      "Restoran · Cetinje Monastery ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Restoran TavèRna",
+      42.392007,
+      18.922368,
+      "Restoran · Cetinje Monastery ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "NYC",
+      42.389535,
+      18.924492,
+      "Restoran · Cetinje Monastery ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Crna Gora",
+      42.389131,
+      18.925377,
+      "Restoran · Cetinje Monastery ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Montenegro",
+      42.39106,
+      18.926611,
+      "Kafe · Cetinje Monastery ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Wine House",
+      42.384614,
+      18.925109,
+      "Kafe · Cetinje Monastery ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Slatka Kuca",
+      42.39396,
+      18.917744,
+      "Şekerleme dükkânı · Cetinje Monastery ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cetinje Cave",
+      42.388118,
+      18.920917,
+      "Seyir noktası · Cetinje Monastery ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Orlov krš",
+      42.386111,
+      18.919167,
+      "Tepe · Cetinje Monastery ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Ladnica",
+      42.396111,
+      18.966667,
+      "Seyir noktası · Cetinje Monastery ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lovćen National Park",
+      42.3667,
+      18.8667,
+      "Milli park · Cetinje Monastery ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Home Market Centar",
+      42.391789,
+      18.922979,
+      "Mağaza · Cetinje Monastery ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Luča",
+      42.390137,
+      18.924615,
+      "Kitapçı · Cetinje Monastery ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Masha",
+      42.390089,
+      18.923591,
+      "Hediyelik eşya · Cetinje Monastery ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Herceg Novi",
+  "about": "Kotor Körfezi’nin girişinde, merdivenli sokakları ve kaleleriyle bilinen sahil kenti.",
+  "tour": [
+   "I. Tvrtko",
+   "Kanlı Kule"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "I. Tvrtko",
+      42.450102,
+      18.534995,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kanlı Kule",
+      42.452372,
+      18.538067,
+      "Gezi noktası · I. Tvrtko ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Savina monastery",
+      42.453472,
+      18.555056,
+      "İbadethane · I. Tvrtko ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Citadel",
+      42.449,
+      18.537,
+      "Tarihî yapı · I. Tvrtko ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Forte Mare",
+      42.45,
+      18.536,
+      "Tarihî yapı · I. Tvrtko ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Clock Tower",
+      42.4517,
+      18.5371,
+      "Gezi noktası · I. Tvrtko ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Tower of St. Jerome",
+      42.450454,
+      18.537701,
+      "Gezi noktası · I. Tvrtko ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bluefin Caffe Restaurant Bar Skver",
+      42.450885,
+      18.533571,
+      "Restoran · I. Tvrtko ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Belveder",
+      42.45326,
+      18.539584,
+      "Restoran · I. Tvrtko ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Pizzeria Pic-Nic",
+      42.451407,
+      18.540834,
+      "Restoran · I. Tvrtko ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Vidikovac",
+      42.452963,
+      18.541108,
+      "Restoran · I. Tvrtko ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sol",
+      42.451653,
+      18.532133,
+      "Kafe · I. Tvrtko ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Bumerang",
+      42.455369,
+      18.527262,
+      "Kafe · I. Tvrtko ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Herc Ogniste",
+      42.456885,
+      18.529269,
+      "Kafe · I. Tvrtko ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Topaljski Zaliv",
+      42.45,
+      18.51667,
+      "Seyir noktası · I. Tvrtko ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Milašinović Beach",
+      42.45619,
+      18.52339,
+      "Plaj · I. Tvrtko ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Punta Oštro",
+      42.392593,
+      18.533544,
+      "Seyir noktası · I. Tvrtko ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Park Svetog Leopolda",
+      42.452741,
+      18.53194,
+      "Park · I. Tvrtko ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gradska pjaca",
+      42.452013,
+      18.536301,
+      "Pazar · I. Tvrtko ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "BAJERM - proizvodnja aluminijumske stolarije",
+      42.451376,
+      18.543506,
+      "Pazar · I. Tvrtko ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Fjumanto",
+      42.451455,
+      18.537911,
+      "Hediyelik eşya · I. Tvrtko ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

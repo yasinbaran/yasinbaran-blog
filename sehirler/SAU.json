@@ -1,0 +1,808 @@
+[
+ {
+  "city": "Cidde",
+  "about": "Mercan taşı evleriyle El Belad mahallesi ve uzun sahil yoluyla Kızıldeniz kenti.",
+  "tour": [
+   "King Fahd's Fountain",
+   "Hassan Enany Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "King Fahd's Fountain",
+      21.515556,
+      39.145,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "King Saud Mosque",
+      21.521667,
+      39.1825,
+      "İbadethane · King Fahd's Fountain ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Abdul Raouf Khalil Museum",
+      21.5806,
+      39.1769,
+      "Müze · King Fahd's Fountain ile kuş uçuşu yaklaşık 7,9 km mesafede."
+     ],
+     [
+      "Royal State Palace, Jeddah",
+      21.5385,
+      39.1439,
+      "Tarihî yapı · King Fahd's Fountain ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Hassan Enany Mosque",
+      21.531111,
+      39.157222,
+      "İbadethane · King Fahd's Fountain ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "House of Islamic Arts",
+      21.556466,
+      39.184035,
+      "Gezi noktası · King Fahd's Fountain ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Kayyal Roundabout Monument",
+      21.566151,
+      39.153069,
+      "Anıt · King Fahd's Fountain ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sushi Yoshi",
+      21.558637,
+      39.152779,
+      "Restoran · King Fahd's Fountain ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Butcher Shop & Grill",
+      21.559805,
+      39.153085,
+      "Restoran · King Fahd's Fountain ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Pizza Fusion",
+      21.558617,
+      39.153407,
+      "Restoran · King Fahd's Fountain ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Soy Restaurant",
+      21.558313,
+      39.146326,
+      "Restoran · King Fahd's Fountain ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "icepresso",
+      21.566615,
+      39.144298,
+      "Kafe · King Fahd's Fountain ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Grabery",
+      21.565058,
+      39.142511,
+      "Kafe · King Fahd's Fountain ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Barns",
+      21.563686,
+      39.143069,
+      "Kafe · King Fahd's Fountain ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al-Shalal Theme Park",
+      21.567657,
+      39.111435,
+      "Park · King Fahd's Fountain ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Muntazah al Yamāmah",
+      21.58,
+      39.151389,
+      "Park · King Fahd's Fountain ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ],
+     [
+      "Malāhī an Nawras",
+      21.559722,
+      39.112778,
+      "Park · King Fahd's Fountain ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Al Khayyat Center",
+      21.54895,
+      39.15103,
+      "Alışveriş · King Fahd's Fountain ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Star's Avenue",
+      21.57297,
+      39.12816,
+      "Alışveriş · King Fahd's Fountain ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Tahlia Center",
+      21.54982,
+      39.14811,
+      "Alışveriş · King Fahd's Fountain ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mekke",
+  "about": "Kâbe’nin bulunduğu şehir. Giriş yalnızca Müslümanlara açıktır.",
+  "tour": [
+   "Mescid-i Haram",
+   "Ebrac el-Beyt"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mescid-i Haram",
+      21.4225,
+      39.826389,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Merve Tepesi",
+      21.423611,
+      39.827222,
+      "Gezi noktası · Mescid-i Haram ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Ebrac el-Beyt",
+      21.418889,
+      39.826389,
+      "Anıt · Mescid-i Haram ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Hira Mağarası",
+      21.457556,
+      39.859417,
+      "Gezi noktası · Mescid-i Haram ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Cennetülmualla",
+      21.436991,
+      39.829213,
+      "Gezi noktası · Mescid-i Haram ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Clock Tower Museum",
+      21.419091,
+      39.825376,
+      "Müze · Mescid-i Haram ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Sevr Dağı",
+      21.383333,
+      39.85,
+      "Gezi noktası · Mescid-i Haram ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Faisalabad Restaurant",
+      21.419516,
+      39.826416,
+      "Restoran · Mescid-i Haram ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "The Oasis",
+      21.4206,
+      39.822057,
+      "Restoran · Mescid-i Haram ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Al Qasr",
+      21.420606,
+      39.825879,
+      "Restoran · Mescid-i Haram ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Al-Tayebat Restaurant",
+      21.421744,
+      39.822833,
+      "Restoran · Mescid-i Haram ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Zamzam Cafe",
+      21.421944,
+      39.822447,
+      "Kafe · Mescid-i Haram ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "The Creamery",
+      21.419289,
+      39.825085,
+      "Dondurmacı · Mescid-i Haram ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Al Samah Ice Cream & Juices",
+      21.419818,
+      39.82442,
+      "Dondurmacı · Mescid-i Haram ile kuş uçuşu yaklaşık 360 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ebukubeys",
+      21.42222,
+      39.82972,
+      "Tepe · Mescid-i Haram ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Sevr Mağarası",
+      21.37682,
+      39.85004,
+      "Seyir noktası · Mescid-i Haram ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ḩadīqat Jarīn Lānd",
+      21.408333,
+      39.82,
+      "Park · Mescid-i Haram ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Ḩadīqat al Iḩsān",
+      21.42,
+      39.855556,
+      "Park · Mescid-i Haram ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Majmū‘at al Awā'il at Tarfīhīyah",
+      21.3973,
+      39.80256,
+      "Park · Mescid-i Haram ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Souq Al Khalil",
+      21.419683,
+      39.822317,
+      "Pazar · Mescid-i Haram ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Dawah Corner Bookstore - Ground Floor/Hilton Tower",
+      21.419663,
+      39.823626,
+      "Kitapçı · Mescid-i Haram ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Al Faisal Islamic Recording",
+      21.421426,
+      39.821818,
+      "Kitapçı · Mescid-i Haram ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Medine",
+  "about": "Mescid-i Nebevi’nin çevresinde büyüyen şehir. Harem bölgesinin giriş kurallarını önceden incele.",
+  "tour": [
+   "Mescid-i Nebevi",
+   "Cennetü'l-Bakı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mescid-i Nebevi",
+      24.468333,
+      39.610833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mescid-i Kıbleteyn",
+      24.4841,
+      39.5789,
+      "İbadethane · Mescid-i Nebevi ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Kuba Mescidi",
+      24.439167,
+      39.617222,
+      "İbadethane · Mescid-i Nebevi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Cennetü'l-Bakı",
+      24.466944,
+      39.616389,
+      "Gezi noktası · Mescid-i Nebevi ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Al-Madinah Museum",
+      24.461981,
+      39.600894,
+      "Müze · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Peygamberin Hayatı ve İslam Şehri Müzesi",
+      24.465839,
+      39.609406,
+      "Müze · Mescid-i Nebevi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Hicaz Demiryolu Müzesi",
+      24.4617,
+      39.6002,
+      "Müze · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Abu Khattab Restaurant",
+      24.469729,
+      39.599093,
+      "Restoran · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Balkis Restaurant",
+      24.470373,
+      39.598069,
+      "Restoran · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Kebap",
+      24.455749,
+      39.59537,
+      "Restoran · Mescid-i Nebevi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Zeyn Restaurant",
+      24.45823,
+      39.59801,
+      "Restoran · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kaki Bakeries and Sweets",
+      24.4599,
+      39.610847,
+      "Fırın · Mescid-i Nebevi ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "family cafe",
+      24.486275,
+      39.593058,
+      "Kafe · Mescid-i Nebevi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Lider Cafe",
+      24.464846,
+      39.610723,
+      "Kafe · Mescid-i Nebevi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Uhud Dağı",
+      24.510278,
+      39.613889,
+      "Seyir noktası · Mescid-i Nebevi ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Sela",
+      24.475,
+      39.599444,
+      "Tepe · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Boustan Mostazal",
+      24.440465,
+      39.615212,
+      "Bahçe · Mescid-i Nebevi ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "family retaurant park",
+      24.486782,
+      39.593337,
+      "Park · Mescid-i Nebevi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Al Aswaf Garden",
+      24.48273,
+      39.620095,
+      "Park · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kurban Fish Market",
+      24.459128,
+      39.611506,
+      "Pazar · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "spor giyim",
+      24.456345,
+      39.617413,
+      "Mağaza · Mescid-i Nebevi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Namia Centre",
+      24.471955,
+      39.612767,
+      "Alışveriş merkezi · Mescid-i Nebevi ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dammam",
+  "about": "Körfez kıyısındaki yürüyüş yolu ve parklarıyla doğunun merkezi.",
+  "tour": [
+   "Mosque of Imam Hussein",
+   "Alquds Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mosque of Imam Hussein",
+      26.446972,
+      50.072306,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Masjid Ar Rayyan",
+      26.437919,
+      50.108219,
+      "İbadethane · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Bait shawaya dammam",
+      26.428322,
+      50.096616,
+      "Sanat eseri · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Alquds Mosque",
+      26.454408,
+      50.07225,
+      "İbadethane · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Horizon Restaurant",
+      26.439061,
+      50.105388,
+      "Restoran · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Hamza Restaurant",
+      26.443994,
+      50.098451,
+      "Restoran · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "New Shalimar Breakfast & Snacks",
+      26.443675,
+      50.09816,
+      "Restoran · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Madura Restaurant",
+      26.444532,
+      50.097724,
+      "Restoran · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Al Shallal Pastry",
+      26.441949,
+      50.120321,
+      "Kafe · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Al Aker Sweets",
+      26.441834,
+      50.121678,
+      "Kafe · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Ahla almumasbat",
+      26.431603,
+      50.080994,
+      "Şekerleme dükkânı · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Saihat Lake",
+      26.467298,
+      50.067347,
+      "Su kıyısı · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Al-Dhana Mall",
+      26.441517,
+      50.10625,
+      "Alışveriş merkezi · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Home",
+      26.4373,
+      50.115268,
+      "Mağaza · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Green Shopping Centre",
+      26.436526,
+      50.106561,
+      "Alışveriş merkezi · Mosque of Imam Hussein ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Taif",
+  "about": "Gül bahçeleri ve serin havasıyla dağ kenti.",
+  "tour": [
+   "Abdullah bin Abbas Camii",
+   "Al Gadhi Rose Factory"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Abdullah bin Abbas Camii",
+      21.270365,
+      40.408467,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Shubra palace",
+      21.286358,
+      40.415042,
+      "Müze · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Medhun Mescidi",
+      21.256083,
+      40.391333,
+      "İbadethane · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Al-Kateb House",
+      21.269367,
+      40.399373,
+      "Gezi noktası · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Bab Alrea",
+      21.272468,
+      40.4065,
+      "Gezi noktası · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Al Gadhi Rose Factory",
+      21.270418,
+      40.402801,
+      "Gezi noktası · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Al-Jouhrah Grand Mosque",
+      21.255777,
+      40.410123,
+      "İbadethane · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Vitamin Palace",
+      21.278794,
+      40.4138,
+      "Restoran · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "The Hat",
+      21.278356,
+      40.417576,
+      "Restoran · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Queen Taste",
+      21.25432,
+      40.412956,
+      "Restoran · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Koshary Albashawat",
+      21.282503,
+      40.414851,
+      "Restoran · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Indian Pakistan cafe",
+      21.277068,
+      40.410161,
+      "Kafe · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Ben Ban Cafe",
+      21.276963,
+      40.404534,
+      "Kafe · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Queen's Taste Sweets",
+      21.248427,
+      40.414431,
+      "Şekerleme dükkânı · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "King Abdullah Park",
+      21.271052,
+      40.453769,
+      "Park · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Al Shalal Park",
+      21.289679,
+      40.387577,
+      "Park · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Al Rudaf Park",
+      21.229121,
+      40.42517,
+      "Park · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bab Alhazm",
+      21.275331,
+      40.40965,
+      "Alışveriş · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Taif's Heart Mall",
+      21.287735,
+      40.418529,
+      "Alışveriş merkezi · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Alangari Mall",
+      21.273708,
+      40.430327,
+      "Alışveriş merkezi · Abdullah bin Abbas Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

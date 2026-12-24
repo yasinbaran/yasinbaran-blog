@@ -1,0 +1,910 @@
+[
+ {
+  "city": "São Paulo",
+  "about": "Paulista Bulvarı’nın müzeleri ve dünya mutfaklarıyla dev metropol.",
+  "tour": [
+   "Edifício Itália",
+   "São Paulo Belediye Tiyatrosu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Edifício Itália",
+      -23.545417,
+      -46.643611,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "São Paulo Sanat Müzesi",
+      -23.561111,
+      -46.655833,
+      "Müze · Edifício Itália ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "São Paulo Katedrali",
+      -23.551247,
+      -46.634374,
+      "İbadethane · Edifício Itália ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "São Paulo Belediye Tiyatrosu",
+      -23.545278,
+      -46.638611,
+      "Tiyatro · Edifício Itália ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Praça da Sé",
+      -23.550535,
+      -46.633479,
+      "Gezi noktası · Edifício Itália ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Pinacoteca do Estado de São Paulo",
+      -23.534444,
+      -46.633889,
+      "Müze · Edifício Itália ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Portekizce Müzesi",
+      -23.534732,
+      -46.635213,
+      "Müze · Edifício Itália ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Cantinho de Minas",
+      -23.550641,
+      -46.624035,
+      "Restoran · Edifício Itália ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Restaurante Edna",
+      -23.551256,
+      -46.622372,
+      "Restoran · Edifício Itália ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Flor da Sé",
+      -23.548984,
+      -46.632961,
+      "Restoran · Edifício Itália ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Piero Pasta e Café",
+      -23.548748,
+      -46.632215,
+      "Restoran · Edifício Itália ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bombonieri Senador",
+      -23.541494,
+      -46.62978,
+      "Şekerleme dükkânı · Edifício Itália ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Dolce Vita",
+      -23.541991,
+      -46.629227,
+      "Şekerleme dükkânı · Edifício Itália ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Dona Diva Doces",
+      -23.54207,
+      -46.629651,
+      "Şekerleme dükkânı · Edifício Itália ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sampa Sky",
+      -23.542148,
+      -46.635777,
+      "Seyir noktası · Edifício Itália ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Belvedere Avanhandava",
+      -23.551369,
+      -46.647729,
+      "Seyir noktası · Edifício Itália ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Crista da Colina de Piratininga",
+      -23.547339,
+      -46.635482,
+      "Tepe · Edifício Itália ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ibirapuera Parkı",
+      -23.588333,
+      -46.658889,
+      "Park · Edifício Itália ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Horta Edifício Cristália",
+      -23.564164,
+      -46.649939,
+      "Bahçe · Edifício Itália ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Vladimir Herzog square and memorial",
+      -23.550017,
+      -46.640321,
+      "Park · Edifício Itália ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal Kinjo Yamato",
+      -23.540358,
+      -46.630257,
+      "Pazar · Edifício Itália ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mercado Municipal de São Paulo",
+      -23.541735,
+      -46.629522,
+      "Pazar · Edifício Itália ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Nova Feira da Madrugada",
+      -23.539035,
+      -46.626427,
+      "Pazar · Edifício Itália ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Salvador",
+  "about": "Pelourinho’nun renkli sokakları ve Afro-Brezilya ritimleriyle bilinir.",
+  "tour": [
+   "Museu Afro-Brasileiro",
+   "Elevador Lacerda"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museu Afro-Brasileiro",
+      -12.972519,
+      -38.510025,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Igreja de São Francisco",
+      -12.97474,
+      -38.5092,
+      "İbadethane · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Elevador Lacerda",
+      -12.974217,
+      -38.513144,
+      "Gezi noktası · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Largo do Pelourinho",
+      -12.97132,
+      -38.50831,
+      "Gezi noktası · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Rio Branco Palace",
+      -12.975883,
+      -38.511763,
+      "Tarihî yapı · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Solar do Unhão",
+      -12.98232,
+      -38.5203,
+      "Gezi noktası · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Praça Terreiro de Jesus",
+      -12.97315,
+      -38.50988,
+      "Gezi noktası · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Maxwell",
+      -12.970058,
+      -38.512622,
+      "Restoran · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Savoy",
+      -12.972118,
+      -38.513051,
+      "Restoran · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Tempero Caseiro",
+      -12.976065,
+      -38.504081,
+      "Restoran · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Dona Mariquita - Casa de Veraneio",
+      -12.971365,
+      -38.514606,
+      "Restoran · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café no Porto",
+      -12.969745,
+      -38.513201,
+      "Kafe · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Chocolat du Jour",
+      -12.975228,
+      -38.51282,
+      "Çikolata dükkânı · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Pão Bel Delicatessen",
+      -12.97608,
+      -38.504419,
+      "Fırın · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dique do Tororó",
+      -12.9844,
+      -38.5058,
+      "Seyir noktası · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Porto da Barra Beach",
+      -13.00327,
+      -38.5333,
+      "Plaj · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Porto Salvador Marina",
+      -12.972442,
+      -38.515593,
+      "Liman · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Praça Duque de Caxias",
+      -12.978762,
+      -38.510503,
+      "Park · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Largo do Campo da Pólvora",
+      -12.979065,
+      -38.507783,
+      "Park · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Largo do Campo Grande",
+      -12.988981,
+      -38.521478,
+      "Park · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Modelo",
+      -12.97293,
+      -38.51397,
+      "Pazar · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Mercado São Miguel",
+      -12.975401,
+      -38.507203,
+      "Pazar · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Micro som",
+      -12.974732,
+      -38.512058,
+      "Mağaza · Museu Afro-Brasileiro ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Brasília",
+  "about": "Niemeyer’in kıvrımlı yapılarıyla planlı başkent.",
+  "tour": [
+   "Brasilia Katedrali",
+   "National Theater Claudio Santoro"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Brasilia Katedrali",
+      -15.798333,
+      -47.875556,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Üç Erk Meydanı",
+      -15.80075,
+      -47.861316,
+      "Gezi noktası · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Palácio do Planalto",
+      -15.798999,
+      -47.860834,
+      "Gezi noktası · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "National Theater Claudio Santoro",
+      -15.7922,
+      -47.8802,
+      "Tiyatro · Brasilia Katedrali ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Brasilia Televizyon Kulesi",
+      -15.790536,
+      -47.892975,
+      "Gezi noktası · Brasilia Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Dom Bosco Church",
+      -15.800556,
+      -47.894722,
+      "İbadethane · Brasilia Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Itamaraty Palace",
+      -15.801,
+      -47.867,
+      "Tarihî yapı · Brasilia Katedrali ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Brasileirinho Restaurante",
+      -15.797539,
+      -47.887415,
+      "Restoran · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Qui Lanche",
+      -15.804506,
+      -47.885265,
+      "Restoran · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Churrasquinho do Galego",
+      -15.789284,
+      -47.888329,
+      "Restoran · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Lanches Embaixador",
+      -15.798145,
+      -47.888427,
+      "Restoran · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cacau Show",
+      -15.79548,
+      -47.892521,
+      "Çikolata dükkânı · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Kopenhagen",
+      -15.787143,
+      -47.889206,
+      "Çikolata dükkânı · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Rafaela Brandão Doceria",
+      -15.801519,
+      -47.896786,
+      "Kafe · Brasilia Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Centrejufe",
+      -15.820668,
+      -47.848366,
+      "Liman · Brasilia Katedrali ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Orla da Ponte JK",
+      -15.820322,
+      -47.832944,
+      "Seyir noktası · Brasilia Katedrali ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Paranoá Lake",
+      -15.75215,
+      -47.861196,
+      "Su kıyısı · Brasilia Katedrali ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "City Park",
+      -15.800343,
+      -47.9078,
+      "Park · Brasilia Katedrali ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Parque Olhos D'Água",
+      -15.743813,
+      -47.884526,
+      "Park · Brasilia Katedrali ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Horta comunitária 307 sul",
+      -15.811822,
+      -47.903979,
+      "Bahçe · Brasilia Katedrali ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Leal",
+      -15.802107,
+      -47.894828,
+      "Pazar · Brasilia Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Casas Bahia",
+      -15.792037,
+      -47.883707,
+      "Mağaza · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Lojas Americanas",
+      -15.786322,
+      -47.888718,
+      "Mağaza · Brasilia Katedrali ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Foz do Iguaçu",
+  "about": "Yüzlerce koldan dökülen Iguaçu Şelaleleri’nin kenti.",
+  "tour": [
+   "Ömer bin Hattab Camii",
+   "Praça América"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ömer bin Hattab Camii",
+      -25.520556,
+      -54.578611,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cine Cataratas",
+      -25.546898,
+      -54.588172,
+      "Tiyatro · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Cinemark Foz do Iguaçu",
+      -25.568924,
+      -54.558353,
+      "Tiyatro · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Boa Constrictor",
+      -25.53264,
+      -54.58945,
+      "Gezi noktası · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "CEPAC",
+      -25.543056,
+      -54.581317,
+      "İbadethane · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Parque Zoológico Bosque Guarani",
+      -25.533138,
+      -54.589718,
+      "Hayvanat bahçesi · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "SDAC - Downtown Foz",
+      -25.534077,
+      -54.589133,
+      "İbadethane · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Terramar",
+      -25.537017,
+      -54.581743,
+      "Restoran · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "La Bella Pizza",
+      -25.537135,
+      -54.586768,
+      "Restoran · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Restaurante Tempero da Bahia - Foz do Iguaçu",
+      -25.540426,
+      -54.581801,
+      "Restoran · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "La Caverna Parrilla Uruguaya",
+      -25.540916,
+      -54.580832,
+      "Restoran · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mais Sabor Padaria e Confeitaria",
+      -25.538879,
+      -54.573566,
+      "Fırın · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Sodiê Doces",
+      -25.542979,
+      -54.585024,
+      "Şekerleme dükkânı · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Engenho Doce Panificadora e Confeitaria",
+      -25.540452,
+      -54.576296,
+      "Fırın · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago Monjolo",
+      -25.519681,
+      -54.58297,
+      "Su kıyısı · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "parque caixa da água sanepar",
+      -25.549155,
+      -54.585614,
+      "Park · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Praça América",
+      -25.524967,
+      -54.587234,
+      "Park · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Praça da Paz",
+      -25.545239,
+      -54.588168,
+      "Park · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Feira Iguaçú",
+      -25.535791,
+      -54.58644,
+      "Pazar · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Havan",
+      -25.53308,
+      -54.574719,
+      "Mağaza · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "encoprint",
+      -25.540883,
+      -54.586526,
+      "Kitapçı · Ömer bin Hattab Camii ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ouro Preto",
+  "about": "Barok kiliseleri ve dik sokaklarıyla altın dönemi kasabası.",
+  "tour": [
+   "Praça Tiradentes",
+   "Museu de Arte Sacra"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Praça Tiradentes",
+      -20.38525,
+      -43.5036,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Igreja de São Francisco de Assis",
+      -20.387,
+      -43.5028,
+      "İbadethane · Praça Tiradentes ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Museu de Arte Sacra",
+      -20.3867,
+      -43.50774,
+      "Müze · Praça Tiradentes ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Museu de Mineralogia",
+      -20.38432,
+      -43.50358,
+      "Müze · Praça Tiradentes ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Teatro Municipal",
+      -20.38576,
+      -43.50497,
+      "Gezi noktası · Praça Tiradentes ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Igreja Nossa Senhora do Rosário",
+      -20.38359,
+      -43.51013,
+      "İbadethane · Praça Tiradentes ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Casa dos Contos",
+      -20.38429,
+      -43.50613,
+      "Gezi noktası · Praça Tiradentes ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Casa do Ouvidor",
+      -20.38525,
+      -43.50438,
+      "Restoran · Praça Tiradentes ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Restaurante do Nazareno",
+      -20.384703,
+      -43.504521,
+      "Restoran · Praça Tiradentes ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Mr. Cheff",
+      -20.385279,
+      -43.505254,
+      "Restoran · Praça Tiradentes ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Bené da Flauta",
+      -20.38647,
+      -43.50249,
+      "Restoran · Praça Tiradentes ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Geraes",
+      -20.38511,
+      -43.5049,
+      "Kafe · Praça Tiradentes ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Cafe Cultural Ouro Preto",
+      -20.385594,
+      -43.503354,
+      "Kafe · Praça Tiradentes ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Frutos De Goiás",
+      -20.385871,
+      -43.503799,
+      "Dondurmacı · Praça Tiradentes ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Andorinhas Falls",
+      -20.367131,
+      -43.500376,
+      "Seyir noktası · Praça Tiradentes ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Morro da Forca",
+      -20.38949,
+      -43.505392,
+      "Tepe · Praça Tiradentes ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Mirante do Morro São Sebastião",
+      -20.381224,
+      -43.502582,
+      "Seyir noktası · Praça Tiradentes ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Estadual do Itacolomi",
+      -20.408076,
+      -43.48765,
+      "Park · Praça Tiradentes ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Itacolomi State Park",
+      -20.4085,
+      -43.508,
+      "Park · Praça Tiradentes ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Anfiteatro",
+      -20.386122,
+      -43.506793,
+      "Park · Praça Tiradentes ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Soapstone market",
+      -20.38598,
+      -43.50268,
+      "Pazar · Praça Tiradentes ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Mineiros",
+      -20.385529,
+      -43.504127,
+      "Hediyelik eşya · Praça Tiradentes ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Gemas & Joias",
+      -20.385695,
+      -43.502035,
+      "Hediyelik eşya · Praça Tiradentes ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

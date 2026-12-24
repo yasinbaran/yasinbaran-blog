@@ -1,0 +1,640 @@
+[
+ {
+  "city": "English Harbour",
+  "about": "Nelson Tersanesi ve Shirley Heights manzarasıyla denizcilik koyu.",
+  "tour": [
+   "Nelson Tersanesi",
+   "Clarence Evi, İngiliz Limanı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nelson Tersanesi",
+      17.008333,
+      -61.764444,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dockyard Museum",
+      17.007987,
+      -61.76529,
+      "Müze · Nelson Tersanesi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Clarence Evi, İngiliz Limanı",
+      17.010071,
+      -61.762206,
+      "Tarihî yapı · Nelson Tersanesi ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Middle Ground Fort",
+      17.004908,
+      -61.768661,
+      "Tarihî yapı · Nelson Tersanesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Fort Berkeley",
+      17.00419,
+      -61.76283,
+      "Tarihî yapı · Nelson Tersanesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Water Cistern",
+      17.010171,
+      -61.768699,
+      "Gezi noktası · Nelson Tersanesi ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Rhythm of Blue Art Gallery",
+      17.011931,
+      -61.768709,
+      "Sanat galerisi · Nelson Tersanesi ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "SUN RA",
+      17.011387,
+      -61.772368,
+      "Restoran · Nelson Tersanesi ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Abracadabra",
+      17.009499,
+      -61.768012,
+      "Restoran · Nelson Tersanesi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Pillars Restaurant",
+      17.008658,
+      -61.766086,
+      "Restoran · Nelson Tersanesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Bumkins Beach Cafe",
+      17.010515,
+      -61.77527,
+      "Restoran · Nelson Tersanesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Island Fusion Cafe",
+      17.017543,
+      -61.769074,
+      "Kafe · Nelson Tersanesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Dionne's Home Cooking",
+      17.018363,
+      -61.767583,
+      "Kafe · Nelson Tersanesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sea Breeze",
+      17.011956,
+      -61.770303,
+      "Kafe · Nelson Tersanesi ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Falmouth Harbour",
+      17.017361,
+      -61.772417,
+      "Seyir noktası · Nelson Tersanesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Dieppe Bay",
+      17.01212,
+      -61.78639,
+      "Seyir noktası · Nelson Tersanesi ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Willoughby Bay",
+      17.0333,
+      -61.7333,
+      "Seyir noktası · Nelson Tersanesi ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Covent Garden",
+      17.011023,
+      -61.767921,
+      "Market · Nelson Tersanesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Codrington",
+  "about": "Barbuda’nın tek yerleşimi, fırkateyn kuşu lagününün kıyısında.",
+  "tour": [
+   "Codrington Lagoon",
+   "The Ginnery"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Ginnery",
+      17.641667,
+      -61.827222,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Guava",
+      17.615461,
+      -61.817622,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Martello Tower",
+      17.594722,
+      -61.829444,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "Highland House",
+      17.665833,
+      -61.790278,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Strombus Line",
+      17.593333,
+      -61.821944,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Darby Cave",
+      17.659167,
+      -61.775,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Taylor House",
+      17.58765,
+      -61.813706,
+      "Gezi noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jazz Cafe",
+      17.641241,
+      -61.828179,
+      "Restoran · Codrington Lagoon ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Burons Cafe",
+      17.641798,
+      -61.828367,
+      "Restoran · Codrington Lagoon ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "It's Dit Fish",
+      17.627566,
+      -61.826763,
+      "Restoran · Codrington Lagoon ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Double D's Ice Cream Parlour",
+      17.637683,
+      -61.823507,
+      "Dondurmacı · Codrington Lagoon ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Codrington Lagoon",
+      17.65,
+      -61.833333,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Low Bay",
+      17.65,
+      -61.85,
+      "Seyir noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Cuffy Creek",
+      17.68061,
+      -61.83557,
+      "Seyir noktası · Codrington Lagoon ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Codrington Lagoon Magnificent Frigate Bird Sanctuary",
+      17.696997,
+      -61.867014,
+      "Doğa alanı · Codrington Lagoon ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Codrington Lagoon Reserve",
+      17.655781,
+      -61.846121,
+      "Doğa alanı · Codrington Lagoon ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Country Gift Store",
+      17.64142,
+      -61.823405,
+      "Hediyelik eşya · Codrington Lagoon ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jolly Harbour",
+  "about": "Marinası ve batı kumsallarıyla tatil yerleşimi.",
+  "tour": [
+   "Mount Obama",
+   "Bolans Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bolans Church",
+      17.065313,
+      -61.877328,
+      "İbadethane · Mount Obama ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bodog Beach Club (formerly Castaways)",
+      17.067462,
+      -61.888379,
+      "Restoran · Mount Obama ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Sandy´s Beachbar",
+      17.067205,
+      -61.88847,
+      "Restoran · Mount Obama ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "The Crow's Nest",
+      17.064846,
+      -61.884602,
+      "Restoran · Mount Obama ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Mangrovs",
+      17.061646,
+      -61.888261,
+      "Restoran · Mount Obama ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Petal's",
+      17.065062,
+      -61.883621,
+      "Kafe · Mount Obama ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Obama",
+      17.05,
+      -61.85,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Epicurean Jolly Beach (2nd store)",
+      17.064159,
+      -61.883706,
+      "Market · Mount Obama ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dickenson Bay",
+  "about": "Sığ turkuaz suyuyla bilinen kuzeybatı kumsalı.",
+  "tour": [
+   "Boon Point",
+   "Weatheralls Mill"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fort Barrington",
+      17.129853,
+      -61.886257,
+      "Tarihî yapı · Boon Point ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Fort James",
+      17.154118,
+      -61.855452,
+      "Tarihî yapı · Boon Point ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Longford Sugar Mill",
+      17.158162,
+      -61.826688,
+      "Tarihî kalıntılar · Boon Point ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Weatheralls Mill",
+      17.161489,
+      -61.836478,
+      "Tarihî kalıntılar · Boon Point ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Red phone booth",
+      17.156717,
+      -61.84961,
+      "Gezi noktası · Boon Point ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Nicole's Table",
+      17.142385,
+      -61.831489,
+      "Gezi noktası · Boon Point ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Nigel's Restaurant and Bar",
+      17.157403,
+      -61.844745,
+      "Restoran · Boon Point ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Stella Ristorante",
+      17.15401,
+      -61.844337,
+      "Restoran · Boon Point ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Pescari",
+      17.160776,
+      -61.847003,
+      "Restoran · Boon Point ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Bay House",
+      17.15665,
+      -61.842733,
+      "Restoran · Boon Point ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cool Runnings",
+      17.137638,
+      -61.844058,
+      "Kafe · Boon Point ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boon Point",
+      17.166667,
+      -61.833333,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jumby Bay",
+      17.15559,
+      -61.76108,
+      "Seyir noktası · Boon Point ile kuş uçuşu yaklaşık 7,8 km mesafede."
+     ],
+     [
+      "Santa Maria Hill",
+      17.1561,
+      -61.81999,
+      "Tepe · Boon Point ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Island Mantra",
+      17.145004,
+      -61.840265,
+      "Hediyelik eşya · Boon Point ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Falmouth",
+  "about": "Yatların demirlediği, tarihî limana komşu kasaba.",
+  "tour": [
+   "Falmouth Harbour",
+   "Dive Carib Antigua"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dive Carib Antigua",
+      17.01762,
+      -61.769267,
+      "Gezi noktası · Falmouth Harbour ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "St Barnabus Anglican",
+      17.038808,
+      -61.790076,
+      "İbadethane · Falmouth Harbour ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Gracehill Moravian Church",
+      17.037393,
+      -61.789362,
+      "İbadethane · Falmouth Harbour ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Pilgram Weslyan Holiness",
+      17.035895,
+      -61.789057,
+      "İbadethane · Falmouth Harbour ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Papa's by the Sea",
+      17.022908,
+      -61.777368,
+      "Restoran · Falmouth Harbour ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Cambusa Italian Ristorante",
+      17.021595,
+      -61.775882,
+      "Restoran · Falmouth Harbour ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Famous Mauro's",
+      17.023744,
+      -61.767363,
+      "Restoran · Falmouth Harbour ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "le Zest (was Alberto's)",
+      17.027596,
+      -61.7409,
+      "Restoran · Falmouth Harbour ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ionie's Cake Shop",
+      17.023447,
+      -61.774594,
+      "Fırın · Falmouth Harbour ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Dionne's Home Cooking",
+      17.018363,
+      -61.767583,
+      "Kafe · Falmouth Harbour ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Falmouth Harbour",
+      17.017361,
+      -61.772417,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dieppe Bay",
+      17.01212,
+      -61.78639,
+      "Seyir noktası · Falmouth Harbour ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Willoughby Bay",
+      17.0333,
+      -61.7333,
+      "Seyir noktası · Falmouth Harbour ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Crab Hole Liquors",
+      17.023211,
+      -61.769214,
+      "Market · Falmouth Harbour ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

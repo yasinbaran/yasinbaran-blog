@@ -1,0 +1,604 @@
+[
+ {
+  "city": "Kankan",
+  "about": "Milo Nehri kıyısında, Mande kültürünün müzik kenti.",
+  "tour": [
+   "Cathedral of Our Lady of Victories and Peace",
+   "Great Mosque of Kankan"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Our Lady of Victories and Peace",
+      10.372917,
+      -9.301639,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Great Mosque of Kankan",
+      10.377005,
+      -9.295298,
+      "İbadethane · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Musée du Camp Soundiata Keita",
+      10.375113,
+      -9.311158,
+      "Müze · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Place des martyrs",
+      10.371325,
+      -9.303368,
+      "Anıt · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Elhadj Fila Camara",
+      10.370601,
+      -9.306293,
+      "Tarihî yapı · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "La statue du militaire",
+      10.371924,
+      -9.309567,
+      "Anıt · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Centre culturel de la Grande Mamaya de Kankan",
+      10.395405,
+      -9.296552,
+      "Kültür merkezi · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "chawarma place kankan",
+      10.383601,
+      -9.297271,
+      "Restoran · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Restaurant La Gourmandise",
+      10.37222,
+      -9.319759,
+      "Hızlı yemek · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand marché de Kankan",
+      10.375802,
+      -9.299583,
+      "Pazar · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Centre commercial El hadj Fanta karamo camara",
+      10.37451,
+      -9.298586,
+      "Alışveriş merkezi · Cathedral of Our Lady of Victories and Peace ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Labé",
+  "about": "Fouta Djallon yaylasının pazar merkezi.",
+  "tour": [
+   "Fouta Djallon Museum",
+   "Futa Calon"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fouta Djallon Museum",
+      11.313182,
+      -12.306539,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grande Mosquée Karamoko Alfa de Labé",
+      11.318491,
+      -12.277377,
+      "İbadethane · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Église Protestante",
+      11.316818,
+      -12.278,
+      "İbadethane · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "AK Décor",
+      11.317481,
+      -12.293674,
+      "Sanat galerisi · Fouta Djallon Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Paroisse Notre Dame du Mont",
+      11.314983,
+      -12.27639,
+      "İbadethane · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Fouta",
+      11.321584,
+      -12.283992,
+      "Restoran · Fouta Djallon Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Restaurant le SLM Labé",
+      11.316434,
+      -12.282254,
+      "Restoran · Fouta Djallon Museum ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Restaurant Maldives",
+      11.313031,
+      -12.304022,
+      "Restoran · Fouta Djallon Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Soft Ice",
+      11.316308,
+      -12.281905,
+      "Hızlı yemek · Fouta Djallon Museum ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chawarma",
+      11.318686,
+      -12.288498,
+      "Kafe · Fouta Djallon Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Attaya",
+      11.317129,
+      -12.277619,
+      "Kafe · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "VIP café",
+      11.32343,
+      -12.301421,
+      "Kafe · Fouta Djallon Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Futa Calon",
+      11.315,
+      -12.2975,
+      "Tepe · Fouta Djallon Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Koto Alpha",
+      11.305256,
+      -12.280312,
+      "Bahçe · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Domaine de paturage CFEL",
+      11.355336,
+      -12.272109,
+      "Park · Fouta Djallon Museum ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand marché de Labé",
+      11.315661,
+      -12.277238,
+      "Pazar · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Marché de Daka",
+      11.331504,
+      -12.281948,
+      "Pazar · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Papeterie",
+      11.317523,
+      -12.278289,
+      "Kitapçı · Fouta Djallon Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kindia",
+  "about": "Gelin Duvağı Şelalesi ve kumaş boyacılarıyla bilinir.",
+  "tour": [
+   "cascade de Tabouna",
+   "Grande mosquée de la Gare"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grande mosquée de la Gare",
+      10.045171,
+      -12.845839,
+      "İbadethane · cascade de Tabouna ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Eglise Catholique",
+      10.049492,
+      -12.85689,
+      "İbadethane · cascade de Tabouna ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "GRANDE MOSQUEE DE KINDIA",
+      10.045567,
+      -12.870929,
+      "İbadethane · cascade de Tabouna ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Gargote",
+      10.048325,
+      -12.857448,
+      "Restoran · cascade de Tabouna ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Restaurant Fria Plus",
+      10.017377,
+      -12.889659,
+      "Restoran · cascade de Tabouna ile kuş uçuşu yaklaşık 9,4 km mesafede."
+     ],
+     [
+      "Restaurant Djenabou Barry",
+      10.017847,
+      -12.893502,
+      "Restoran · cascade de Tabouna ile kuş uçuşu yaklaşık 9,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "cascade de Tabouna",
+      10.064775,
+      -12.818091,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mont Gangan",
+      10.077204,
+      -12.910143,
+      "Tepe · cascade de Tabouna ile kuş uçuşu yaklaşık 10,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Place des Martyrs",
+      10.047601,
+      -12.861514,
+      "Park · cascade de Tabouna ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Marché",
+      10.048647,
+      -12.856343,
+      "Pazar · cascade de Tabouna ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "ley commany",
+      10.048695,
+      -12.855232,
+      "Alışveriş merkezi · cascade de Tabouna ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "SANS LOI YA",
+      10.049471,
+      -12.855533,
+      "Alışveriş merkezi · cascade de Tabouna ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dalaba",
+  "about": "Serin havası ve eski palaver evi ile yayla kasabası.",
+  "tour": [
+   "Musée Africain American",
+   "Centre d'Exposition et de Vente Touristique"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Musée Africain American",
+      10.683534,
+      -12.258854,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mosquée centrale de Dalaba",
+      10.691041,
+      -12.247347,
+      "İbadethane · Musée Africain American ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Case des palabres",
+      10.681457,
+      -12.264975,
+      "Anıt · Musée Africain American ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Centre d'Exposition et de Vente Touristique",
+      10.687509,
+      -12.255726,
+      "Gezi noktası · Musée Africain American ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Case Myriam Makeba",
+      10.684652,
+      -12.26211,
+      "Gezi noktası · Musée Africain American ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Église Saint-Michel",
+      10.686086,
+      -12.253264,
+      "İbadethane · Musée Africain American ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "BINTA",
+      10.690608,
+      -12.250684,
+      "Restoran · Musée Africain American ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tangama",
+      10.687235,
+      -12.258237,
+      "Restoran · Musée Africain American ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Restaurant moderne",
+      10.68559,
+      -12.257422,
+      "Restoran · Musée Africain American ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mont Kavendou",
+      10.683333,
+      -12.2,
+      "Tepe · Musée Africain American ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Vue sur Dalaba centre",
+      10.689986,
+      -12.259262,
+      "Seyir noktası · Musée Africain American ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Terrasse de l'hôtel du Fouta",
+      10.688479,
+      -12.265651,
+      "Seyir noktası · Musée Africain American ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin botanique de Dalaba",
+      10.691247,
+      -12.241812,
+      "Bahçe · Musée Africain American ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Big Marketplace of Dalaba",
+      10.690355,
+      -12.247819,
+      "Pazar · Musée Africain American ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nzérékoré",
+  "about": "Orman bölgesinin merkezi, Nimba Dağı yönündeki şehir.",
+  "tour": [
+   "Immaculate Heart of Mary Cathedral, Nzérékoré",
+   "Mosqué Sékou Touré"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Immaculate Heart of Mary Cathedral, Nzérékoré",
+      7.7518,
+      -8.8116,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Place des Martyrs",
+      7.746118,
+      -8.820133,
+      "Anıt · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mosquée Ossud I",
+      7.740972,
+      -8.818111,
+      "İbadethane · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mosqué Sékou Touré",
+      7.754261,
+      -8.816421,
+      "İbadethane · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Les Bas-Fonds",
+      7.734939,
+      -8.797989,
+      "Gezi noktası · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Point de Vente de Riz",
+      7.750934,
+      -8.816915,
+      "Restoran · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Restaurant zaly la source",
+      7.74792,
+      -8.821796,
+      "Restoran · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cuisine de Saran Camara",
+      7.74372,
+      -8.812961,
+      "Restoran · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Chez Aly Chawarma",
+      7.748116,
+      -8.818272,
+      "Restoran · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kiosque",
+      7.756143,
+      -8.818293,
+      "Kafe · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Magasin de café",
+      7.755367,
+      -8.818288,
+      "Kafe · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Kiosque de vente café",
+      7.757716,
+      -8.802999,
+      "Kafe · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand marché de N'Zérékoré",
+      7.751353,
+      -8.821254,
+      "Pazar · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Centre d'Exposition Artisanale de N'Zérékoré",
+      7.765115,
+      -8.815332,
+      "Hediyelik eşya · Immaculate Heart of Mary Cathedral, Nzérékoré ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

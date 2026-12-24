@@ -1,0 +1,782 @@
+[
+ {
+  "city": "Freeport",
+  "about": "Grand Bahama’da, Port Lucaya pazarı ve bahçeleriyle bilinir.",
+  "tour": [
+   "Luis de Torres Synagogue",
+   "Mary Star of the Sea Church, Freeport"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Luis de Torres Synagogue",
+      26.517039,
+      -78.681319,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mary Star of the Sea Church, Freeport",
+      26.517428,
+      -78.689424,
+      "İbadethane · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Rand Nature Center",
+      26.539,
+      -78.673,
+      "Gezi noktası · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Cummings Young Temple",
+      26.540244,
+      -78.685788,
+      "İbadethane · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Grand Bahama Arts and Crafts Center",
+      26.51614,
+      -78.684157,
+      "Sanat galerisi · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "The Golden Knights",
+      26.540085,
+      -78.678852,
+      "Sanat eseri · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Regency Theatre",
+      26.519351,
+      -78.721864,
+      "Tiyatro · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Popeyes",
+      26.529517,
+      -78.692971,
+      "Restoran · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Mary Ann's Restaurant and Lounge",
+      26.538708,
+      -78.697059,
+      "Restoran · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Donna's Kitchen",
+      26.542005,
+      -78.696898,
+      "Restoran · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Big Brother's",
+      26.541468,
+      -78.696597,
+      "Restoran · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mr. Baker",
+      26.53221,
+      -78.694119,
+      "Fırın · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Get Your Ice Cream",
+      26.534557,
+      -78.697788,
+      "Dondurmacı · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Grand Papa's",
+      26.547836,
+      -78.702815,
+      "Kafe · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Port Lucaya",
+      26.513,
+      -78.643,
+      "Seyir noktası · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Silver Point Beach",
+      26.49682,
+      -78.66958,
+      "Plaj · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cl griffin community park",
+      26.531567,
+      -78.703271,
+      "Park · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Grand Bahama Community Park",
+      26.516534,
+      -78.696436,
+      "Park · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Anita Doherty",
+      26.513961,
+      -78.685616,
+      "Park · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Park and Shop",
+      26.531331,
+      -78.695642,
+      "Mağaza · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Hallmark",
+      26.533208,
+      -78.694977,
+      "Hediyelik eşya · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Triple Boots Gifta",
+      26.52191,
+      -78.699178,
+      "Hediyelik eşya · Luis de Torres Synagogue ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dunmore Town",
+  "about": "Pembe kumsalı ve pastel evleriyle Harbour Island yerleşimi.",
+  "tour": [
+   "Pink Sand beach",
+   "Wesley Methodist Church 1843"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint John s Angelican Church",
+      25.500093,
+      -76.635894,
+      "İbadethane · Pink Sand beach ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Wesley Methodist Church 1843",
+      25.501608,
+      -76.636629,
+      "İbadethane · Pink Sand beach ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Blessed Sacrament Catholic Church",
+      25.499444,
+      -76.636301,
+      "İbadethane · Pink Sand beach ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Queen Conch",
+      25.50283,
+      -76.63922,
+      "Restoran · Pink Sand beach ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Runaway Hill Inn",
+      25.49944,
+      -76.63232,
+      "Restoran · Pink Sand beach ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Blue Bar",
+      25.50508,
+      -76.63247,
+      "Restoran · Pink Sand beach ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "The Dunmore Clubhouse",
+      25.502296,
+      -76.632273,
+      "Restoran · Pink Sand beach ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Arthur's Bakery & Cafe",
+      25.502349,
+      -76.637224,
+      "Kafe · Pink Sand beach ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pink Sand beach",
+      25.50085,
+      -76.63239,
+      "Plaj · Şehir turunun başlangıcı."
+     ],
+     [
+      "Man Island Lighthouse",
+      25.547778,
+      -76.641111,
+      "Deniz feneri · Pink Sand beach ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Old Jean's Bay",
+      25.533333,
+      -76.733333,
+      "Seyir noktası · Pink Sand beach ile kuş uçuşu yaklaşık 10,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "A&A Hidden Treasures",
+      25.492006,
+      -76.63289,
+      "Hediyelik eşya · Pink Sand beach ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "George Town (Exuma)",
+  "about": "Yelken yarışlarının yapıldığı Exuma merkezi.",
+  "tour": [
+   "Moriah Harbour Cay National Park",
+   "Pirates Lair Cave"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Andrew's Anglican/Episcopal Church",
+      23.506622,
+      -75.770452,
+      "İbadethane · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Eddie's Edgewater Restaurant & Bar",
+      23.503468,
+      -75.771155,
+      "Restoran · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Shirley's Seafood",
+      23.514408,
+      -75.782361,
+      "Restoran · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Julian",
+      23.505741,
+      -75.768585,
+      "Hızlı yemek · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Chat 'n' Chill Conch Bar",
+      23.518363,
+      -75.755635,
+      "Hızlı yemek · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Towne Cafe",
+      23.505505,
+      -75.768923,
+      "Kafe · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Exuma Harbour",
+      23.56667,
+      -75.8,
+      "Seyir noktası · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 11,8 km mesafede."
+     ],
+     [
+      "Tidal Pond",
+      23.51768,
+      -75.749263,
+      "Seyir noktası · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Pirates Lair Cave",
+      23.516258,
+      -75.744547,
+      "Seyir noktası · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Moriah Harbour Cay National Park",
+      23.498,
+      -75.712,
+      "Milli park · Şehir turunun başlangıcı."
+     ],
+     [
+      "Regatta Park",
+      23.506051,
+      -75.768698,
+      "Park · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Rolle's Air-conditioning & Refrigeration",
+      23.502784,
+      -75.76998,
+      "Mağaza · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Sandpiper Arts & Crafts",
+      23.5067,
+      -75.769819,
+      "Hediyelik eşya · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Just B Cuz",
+      23.505421,
+      -75.768376,
+      "Hediyelik eşya · Moriah Harbour Cay National Park ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Marsh Harbour",
+  "about": "Abaco adalarının tekne merkezi.",
+  "tour": [
+   "Marsh Harbour Memorial Garden",
+   "Harbour View Marina"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catholic Church",
+      26.522582,
+      -77.065701,
+      "İbadethane · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Saint Andrews Methodist Church",
+      26.545105,
+      -77.078125,
+      "İbadethane · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Islands",
+      26.544424,
+      -77.055514,
+      "Restoran · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Mangoes",
+      26.545998,
+      -77.05272,
+      "Restoran · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Jib Room",
+      26.552116,
+      -77.054608,
+      "Restoran · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Curley Tails",
+      26.546823,
+      -77.052049,
+      "Restoran · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Junovia's Diner",
+      26.538593,
+      -77.059693,
+      "Kafe · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Just Chicken Ice Cream Parlour",
+      26.541256,
+      -77.059001,
+      "Dondurmacı · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Harbour View Marina",
+      26.545686,
+      -77.053251,
+      "Liman · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Marsh Harbour Memorial Garden",
+      26.547164,
+      -77.050756,
+      "Park · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Healthy Way Nutrition Centre",
+      26.541664,
+      -77.060101,
+      "Mağaza · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Corner Value",
+      26.542509,
+      -77.059323,
+      "Mağaza · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Monkey's Uncle",
+      26.543022,
+      -77.057446,
+      "Hediyelik eşya · Marsh Harbour Memorial Garden ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Governor's Harbour",
+  "about": "Eleuthera’da, eski kütüphanesi olan sakin koy.",
+  "tour": [
+   "Sinky Bay",
+   "Globe Princess Theatre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Globe Princess Theatre",
+      25.192263,
+      -76.241196,
+      "Tiyatro · Sinky Bay ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Saint Patrick Anglican Church",
+      25.193136,
+      -76.245621,
+      "İbadethane · Sinky Bay ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Buccaneer Club",
+      25.196296,
+      -76.243191,
+      "Restoran · Sinky Bay ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Pammy’s Restaurant and Takeaway",
+      25.194408,
+      -76.243519,
+      "Restoran · Sinky Bay ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sinky Bay",
+      25.21667,
+      -76.23333,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "North Palmetto Point Lighthouse",
+      25.180278,
+      -76.19,
+      "Deniz feneri · Sinky Bay ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Alabaster Bluff",
+      25.25673,
+      -76.32142,
+      "Seyir noktası · Sinky Bay ile kuş uçuşu yaklaşık 9,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Leon Levy Native Plant Preserve",
+      25.186923,
+      -76.212732,
+      "Milli park · Sinky Bay ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Norma's Gift Shop",
+      25.195563,
+      -76.244323,
+      "Hediyelik eşya · Sinky Bay ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Alice Town",
+  "about": "Hemingway’in balık tuttuğu Bimini yerleşimi.",
+  "tour": [
+   "Fountain of Youth",
+   "Bimini Sands Marina"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fountain of Youth",
+      25.708198,
+      -79.28914,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Pirate's Well",
+      25.70538,
+      -79.299772,
+      "Gezi noktası · Fountain of Youth ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Holy Name Catholic Church",
+      25.73201,
+      -79.294923,
+      "İbadethane · Fountain of Youth ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Our Lady & St. Stephen Anglican Church",
+      25.731556,
+      -79.295325,
+      "İbadethane · Fountain of Youth ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Big John's",
+      25.722765,
+      -79.299236,
+      "Restoran · Fountain of Youth ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Edith's Pizza & Bahamian Food",
+      25.741114,
+      -79.287053,
+      "Restoran · Fountain of Youth ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Big Game bar & grill",
+      25.726322,
+      -79.29599,
+      "Restoran · Fountain of Youth ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Healing Hole Rum Bar",
+      25.747081,
+      -79.281179,
+      "Restoran · Fountain of Youth ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nate's Bakery",
+      25.733281,
+      -79.294327,
+      "Fırın · Fountain of Youth ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "A Taste of Heaven Bakery & Take-Awayy",
+      25.726583,
+      -79.296806,
+      "Fırın · Fountain of Youth ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Browns Marina",
+      25.722219,
+      -79.299086,
+      "Liman · Fountain of Youth ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bimini Sands Marina",
+      25.709353,
+      -79.299611,
+      "Liman · Fountain of Youth ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Fisherman's Village",
+      25.747502,
+      -79.28126,
+      "Liman · Fountain of Youth ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bimini War Veterans Memorial",
+      25.72766,
+      -79.295631,
+      "Park · Fountain of Youth ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "North Bimini Marine Protected Area",
+      25.730664,
+      -79.282491,
+      "Milli park · Fountain of Youth ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Roberts Groceries",
+      25.729347,
+      -79.295159,
+      "Market · Fountain of Youth ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

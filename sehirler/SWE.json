@@ -1,0 +1,720 @@
+[
+ {
+  "city": "Göteborg",
+  "about": "Haga’nın kafeleri, kanalları ve takımadalara açılan limanıyla batı kıyısının büyük şehri.",
+  "tour": [
+   "Gothenburg Art Museum",
+   "Dünya Kültürleri Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gothenburg Art Museum",
+      57.6968,
+      11.9803,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dünya Kültürleri Müzesi",
+      57.6947,
+      11.98915,
+      "Müze · Gothenburg Art Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Gothenburg Cathedral",
+      57.70454,
+      11.96528,
+      "İbadethane · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Röhsska Müzesi",
+      57.69995,
+      11.9735,
+      "Müze · Gothenburg Art Museum ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "GöteborgsOperan",
+      57.71092,
+      11.96415,
+      "Tiyatro · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Universeum",
+      57.69579,
+      11.98833,
+      "Gezi noktası · Gothenburg Art Museum ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Feskekôrka",
+      57.70101,
+      11.9578,
+      "Gezi noktası · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Sunset Falafelkungen",
+      57.6996,
+      11.9679,
+      "Restoran · Gothenburg Art Museum ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Enoteca del Signore",
+      57.699928,
+      11.969632,
+      "Restoran · Gothenburg Art Museum ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Koka",
+      57.69854,
+      11.965506,
+      "Restoran · Gothenburg Art Museum ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Gourmetkorv",
+      57.702766,
+      11.963957,
+      "Restoran · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Husaren",
+      57.6984,
+      11.9599,
+      "Kafe · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Café Hängmattan",
+      57.6979,
+      11.9308,
+      "Kafe · Gothenburg Art Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Blue Brunch & Bar",
+      57.697758,
+      11.965356,
+      "Kafe · Gothenburg Art Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bastion Christina Regina",
+      57.701487,
+      11.960018,
+      "Seyir noktası · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Epis",
+      57.690983,
+      11.974009,
+      "Seyir noktası · Gothenburg Art Museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Lilla Bommen guest harbour",
+      57.711621,
+      11.965249,
+      "Liman · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanical Gardens",
+      57.682881,
+      11.950389,
+      "Bahçe · Gothenburg Art Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Liseberg",
+      57.695556,
+      11.99,
+      "Park · Gothenburg Art Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Rya Forest",
+      57.695294,
+      11.886264,
+      "Doğa alanı · Gothenburg Art Museum ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Victoriapassagen",
+      57.703322,
+      11.965408,
+      "Alışveriş · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Saluhallen",
+      57.70352,
+      11.96786,
+      "Alışveriş · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Sci-fi Bookshop",
+      57.703839,
+      11.962447,
+      "Alışveriş · Gothenburg Art Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Malmö",
+  "about": "Öresund Köprüsü’nün ucunda, Turning Torso ile küçük meydanların yan yana geldiği kent.",
+  "tour": [
+   "Malmöhus Castle",
+   "Stortorget"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Malmöhus Castle",
+      55.60482,
+      12.98743,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "S:t Petri kyrka",
+      55.6069,
+      13.0036,
+      "Gezi noktası · Malmöhus Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Malmö Konsthall",
+      55.59542,
+      12.99919,
+      "Gezi noktası · Malmöhus Castle ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "S:t Johannes kyrka",
+      55.5942,
+      13.0017,
+      "Gezi noktası · Malmöhus Castle ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Museum of Modern Art",
+      55.604678,
+      13.009422,
+      "Müze · Malmöhus Castle ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Turning Torso",
+      55.613333,
+      12.976389,
+      "Gezi noktası · Malmöhus Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Stortorget",
+      55.60615,
+      13.00015,
+      "Gezi noktası · Malmöhus Castle ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Två Krögare - Bullen",
+      55.599984,
+      13.001457,
+      "Restoran · Malmöhus Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Malmö City Pizzeria",
+      55.600709,
+      13.002182,
+      "Restoran · Malmöhus Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Davidshall",
+      55.597758,
+      13.000053,
+      "Restoran · Malmöhus Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Elysée",
+      55.602717,
+      13.003359,
+      "Restoran · Malmöhus Castle ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "1998 Coffee Shop",
+      55.597238,
+      13.00028,
+      "Kafe · Malmöhus Castle ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Lakritsroten",
+      55.599047,
+      13.000914,
+      "Şekerleme dükkânı · Malmöhus Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Pappas flickor",
+      55.60142,
+      13.010682,
+      "Kafe · Malmöhus Castle ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Citadellshamnen",
+      55.605684,
+      12.983614,
+      "Liman · Malmöhus Castle ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Dockan Marina",
+      55.617791,
+      12.988388,
+      "Liman · Malmöhus Castle ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pildammsparken",
+      55.590278,
+      12.992222,
+      "Park · Malmöhus Castle ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kungsparken",
+      55.603056,
+      12.991667,
+      "Bahçe · Malmöhus Castle ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Folkets park",
+      55.5934,
+      13.0139,
+      "Park · Malmöhus Castle ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hansa",
+      55.6032,
+      13.0041,
+      "Alışveriş · Malmöhus Castle ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Triangeln",
+      55.5954,
+      13.0019,
+      "Alışveriş · Malmöhus Castle ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Entré",
+      55.6076,
+      13.0247,
+      "Alışveriş · Malmöhus Castle ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Uppsala",
+  "about": "İskandinavya’nın en büyük katedrallerinden biri ve köklü üniversitesiyle bilinen öğrenci şehri.",
+  "tour": [
+   "Uppsala Cathedral",
+   "Uppsala Castle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Uppsala Cathedral",
+      59.8581,
+      17.6336,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gustavianum",
+      59.857668,
+      17.631903,
+      "Gezi noktası · Uppsala Cathedral ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Uppsala Castle",
+      59.85344,
+      17.63564,
+      "Tarihî yapı · Uppsala Cathedral ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Linnéträdgården & Linnémuseet",
+      59.862571,
+      17.634654,
+      "Gezi noktası · Uppsala Cathedral ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Upplandsmuseet",
+      59.85889,
+      17.63503,
+      "Gezi noktası · Uppsala Cathedral ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Helga Trefaldighets kyrka",
+      59.856912,
+      17.632741,
+      "Gezi noktası · Uppsala Cathedral ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Uppsala Gamla Kyrkogård",
+      59.854167,
+      17.622222,
+      "Gezi noktası · Uppsala Cathedral ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Stationen",
+      59.8587,
+      17.645947,
+      "Restoran · Uppsala Cathedral ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Golden China",
+      59.856449,
+      17.642595,
+      "Restoran · Uppsala Cathedral ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Dylan's Grill",
+      59.85963,
+      17.64089,
+      "Restoran · Uppsala Cathedral ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Peppar Peppar",
+      59.85651,
+      17.648567,
+      "Restoran · Uppsala Cathedral ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bierhuis Ölcafé",
+      59.861769,
+      17.637734,
+      "Kafe · Uppsala Cathedral ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Café Årummet",
+      59.860128,
+      17.634123,
+      "Kafe · Uppsala Cathedral ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Café Linné Konstantina and Café Linné Hörnan",
+      59.86145,
+      17.633473,
+      "Kafe · Uppsala Cathedral ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Uppsala gästhamn",
+      59.852685,
+      17.644477,
+      "Liman · Uppsala Cathedral ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Uppsala Botanical Garden",
+      59.8525,
+      17.629167,
+      "Bahçe · Uppsala Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Engelska parken",
+      59.854444,
+      17.628889,
+      "Park · Uppsala Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Observatorieparken",
+      59.8575,
+      17.621667,
+      "Park · Uppsala Cathedral ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Uppsala Auktionskammare",
+      59.85463,
+      17.64782,
+      "Alışveriş · Uppsala Cathedral ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Röda rummet",
+      59.857355,
+      17.644081,
+      "Alışveriş · Uppsala Cathedral ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Akademibokhandeln",
+      59.858294,
+      17.639221,
+      "Alışveriş · Uppsala Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Visby",
+  "about": "Gotland adasında, uzun surları ve kilise kalıntılarıyla Orta Çağ’dan kalma bir Hansa kenti.",
+  "tour": [
+   "Visby Cathedral",
+   "Gotland Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Visby Cathedral",
+      57.641667,
+      18.297778,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gotland Müzesi",
+      57.639598,
+      18.292479,
+      "Müze · Visby Cathedral ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "City wall of Visby",
+      57.640278,
+      18.294444,
+      "Tarihî yapı · Visby Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "St. Clemens ruins",
+      57.642799,
+      18.295534,
+      "Tarihî kalıntılar · Visby Cathedral ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "St. Hans and St. Per ruins",
+      57.637778,
+      18.292778,
+      "Tarihî kalıntılar · Visby Cathedral ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Saint Catherine in Visby",
+      57.640464,
+      18.295596,
+      "İbadethane · Visby Cathedral ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Visborg",
+      57.635417,
+      18.286111,
+      "Tarihî yapı · Visby Cathedral ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Strykjärnet Visby Crêperie & Logi",
+      57.638704,
+      18.295721,
+      "Restoran · Visby Cathedral ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Gamla Masters",
+      57.640067,
+      18.296588,
+      "Restoran · Visby Cathedral ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Bakfickan",
+      57.640722,
+      18.295362,
+      "Restoran · Visby Cathedral ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Bolaget",
+      57.640611,
+      18.296827,
+      "Restoran · Visby Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Siesta Konditori & Café",
+      57.637905,
+      18.300165,
+      "Kafe · Visby Cathedral ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Brödboden",
+      57.634992,
+      18.292134,
+      "Kafe · Visby Cathedral ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Hemmakväll",
+      57.636454,
+      18.301211,
+      "Şekerleme dükkânı · Visby Cathedral ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Svajdvät",
+      57.6023,
+      18.3536,
+      "Seyir noktası · Visby Cathedral ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Fiskehamnen",
+      57.636147,
+      18.282559,
+      "Liman · Visby Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Gästhamnen",
+      57.638303,
+      18.287135,
+      "Liman · Visby Cathedral ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "DBW's Botanical Gardens",
+      57.643773,
+      18.293916,
+      "Bahçe · Visby Cathedral ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Almedalen",
+      57.640556,
+      18.290833,
+      "Park · Visby Cathedral ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Palissaderna",
+      57.634783,
+      18.284714,
+      "Park · Visby Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gute Art & Design",
+      57.638355,
+      18.293869,
+      "Alışveriş · Visby Cathedral ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Gotlandssmycken",
+      57.641474,
+      18.292756,
+      "Alışveriş · Visby Cathedral ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Visby Glasblåseri",
+      57.641755,
+      18.294313,
+      "Alışveriş · Visby Cathedral ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

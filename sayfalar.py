@@ -105,6 +105,13 @@ def article(code, guide):
     if planned:
         out.append('<p>Bu rota henüz gezilmedi. Haritalar ve açık kaynaklar taranarak hazırlandı.</p>')
     out.append('</div>')
+    file = ROOT / 'sehirler' / (code + '.json')
+    if file.is_file():
+        out.append('<section id="sehirler"><h2>Diğer şehirler</h2>')
+        for city in json.loads(file.read_text(encoding='utf-8')):
+            places = [place[0] for group in city['groups'] if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]
+            out.append('<h3>%s</h3><p>%s Öne çıkan duraklar: %s.</p>' % (escape(city['city']), escape(city['about']), escape(', '.join(places))))
+        out.append('<p>Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.</p></section>')
     if guide.get('routes'):
         routes = json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8'))
         kinds = [kind for kind in ('Yürüyüş', 'Bisiklet', 'Koşu') if any(route['kind'] == kind for route in routes)]

@@ -1,0 +1,808 @@
+[
+ {
+  "city": "Trablusşam",
+  "about": "Memlük çarşıları, hamamları ve sabunlarıyla kuzeyin tarihî kenti.",
+  "tour": [
+   "Rachid Karami International Fair",
+   "Nawfal Palace"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rachid Karami International Fair",
+      34.438,
+      35.8238,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Trablusşam Kalesi",
+      34.4334,
+      35.8445,
+      "Tarihî yapı · Rachid Karami International Fair ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Lion Tower",
+      34.4498,
+      35.8305,
+      "Tarihî yapı · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mansuri Ulu Cami",
+      34.4345,
+      35.8425,
+      "İbadethane · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Muallak Camii",
+      34.4323,
+      35.8419,
+      "İbadethane · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Üveysiyye Camii",
+      34.435278,
+      35.844833,
+      "İbadethane · Rachid Karami International Fair ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Nawfal Palace",
+      34.437089,
+      35.837461,
+      "Tarihî yapı · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Una Pizza",
+      34.433447,
+      35.830514,
+      "Restoran · Rachid Karami International Fair ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Loukoum",
+      34.436753,
+      35.829425,
+      "Restoran · Rachid Karami International Fair ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Vip",
+      34.425456,
+      35.83148,
+      "Restoran · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Dip N Dip",
+      34.427045,
+      35.828358,
+      "Restoran · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bon Goût",
+      34.438602,
+      35.837365,
+      "Şekerleme dükkânı · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Café Abou Ali",
+      34.443495,
+      35.830477,
+      "Kafe · Rachid Karami International Fair ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Café Moussa",
+      34.431527,
+      35.840632,
+      "Kafe · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hammam el Maqloub",
+      34.447778,
+      35.806667,
+      "Seyir noktası · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Tallet en Namel",
+      34.45,
+      35.8775,
+      "Tepe · Rachid Karami International Fair ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Al Manshieh Park",
+      34.437208,
+      35.83832,
+      "Park · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Al Tell Square",
+      34.436266,
+      35.838695,
+      "Park · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Public park",
+      34.4514,
+      35.814877,
+      "Park · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "ABC",
+      34.436788,
+      35.840626,
+      "Alışveriş merkezi · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Soap Factory",
+      34.436766,
+      35.843529,
+      "Mağaza · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Book Shop & Stationary",
+      34.439734,
+      35.837815,
+      "Kitapçı · Rachid Karami International Fair ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cübeyl (Biblos)",
+  "about": "Haçlı kalesi ve küçük balıkçı limanıyla dünyanın eski yerleşimlerinden.",
+  "tour": [
+   "The Crusader Castle",
+   "Kings Tomb"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Crusader Castle",
+      34.119855,
+      35.646469,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kings Tomb",
+      34.1193,
+      35.6461,
+      "Gezi noktası · The Crusader Castle ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "St John Church",
+      34.121486,
+      35.645203,
+      "İbadethane · The Crusader Castle ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Royal necropolis of Byblos",
+      34.119444,
+      35.645278,
+      "Tarihî kalıntılar · The Crusader Castle ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Temple of the Obelisks",
+      34.118889,
+      35.647222,
+      "Tarihî kalıntılar · The Crusader Castle ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Bird's Nest",
+      34.120735,
+      35.645759,
+      "Müze · The Crusader Castle ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Persian fortress",
+      34.119332,
+      35.648081,
+      "Tarihî yapı · The Crusader Castle ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "zagg food",
+      34.121988,
+      35.650656,
+      "Restoran · The Crusader Castle ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Bab Al-Mina",
+      34.121828,
+      35.643924,
+      "Restoran · The Crusader Castle ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "La pêche du Jour",
+      34.115193,
+      35.648704,
+      "Restoran · The Crusader Castle ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "falafel abou andre",
+      34.119803,
+      35.652475,
+      "Restoran · The Crusader Castle ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wooden Bakery",
+      34.121437,
+      35.652013,
+      "Fırın · The Crusader Castle ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Surgel",
+      34.11657,
+      35.651413,
+      "Dondurmacı · The Crusader Castle ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Nashawaty",
+      34.123431,
+      35.653676,
+      "Dondurmacı · The Crusader Castle ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dahr Mazraat Slîbâ",
+      34.151667,
+      35.674167,
+      "Tepe · The Crusader Castle ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Port de Pêche",
+      34.121544,
+      35.643409,
+      "Liman · The Crusader Castle ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hage Superstore",
+      34.12058,
+      35.650914,
+      "Market · The Crusader Castle ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sayda",
+  "about": "Denizin içindeki kalesi ve taş çarşısıyla güney kenti.",
+  "tour": [
+   "Sidon Deniz Kalesi",
+   "Saint Louis Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sidon Deniz Kalesi",
+      33.567,
+      35.3711,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eshmun Temple",
+      33.58573,
+      35.398204,
+      "İbadethane · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Saint Louis Kalesi",
+      33.560267,
+      35.37066,
+      "Tarihî yapı · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Debbane Palace",
+      33.56514,
+      35.37161,
+      "Müze · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Sidon Soap Museum",
+      33.56264,
+      35.37135,
+      "Müze · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Sidon Synagogue",
+      33.560556,
+      35.398056,
+      "İbadethane · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Sidon Mithraeum",
+      33.564167,
+      35.372222,
+      "Tarihî kalıntılar · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Baba snack",
+      33.56671,
+      35.37637,
+      "Restoran · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "El Padrino",
+      33.56203,
+      35.38319,
+      "Restoran · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Al Mamlouk",
+      33.56169,
+      35.385,
+      "Restoran · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Zawat",
+      33.566,
+      35.37297,
+      "Restoran · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Drop by Ghassan Naffaa",
+      33.567708,
+      35.38206,
+      "Kafe · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Naddaf Bakery",
+      33.569027,
+      35.383589,
+      "Fırın · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Melt L'Artisan Du Chocolat",
+      33.568477,
+      35.392719,
+      "Şekerleme dükkânı · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fishing port",
+      33.564657,
+      35.368979,
+      "Seyir noktası · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Dahr el Aouq",
+      33.569167,
+      35.396111,
+      "Tepe · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sheikh Zayed Al-Nahyan Park",
+      33.562326,
+      35.367302,
+      "Park · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Mohammad Zaidan Garden",
+      33.577796,
+      35.384597,
+      "Park · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Nabih Berri Garden",
+      33.556403,
+      35.395562,
+      "Bahçe · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Anwar Sweets",
+      33.56179,
+      35.37836,
+      "Alışveriş · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Groupy Sweets",
+      33.57473,
+      35.38088,
+      "Alışveriş · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "The Spot Sidon",
+      33.56491,
+      35.380059,
+      "Alışveriş merkezi · Sidon Deniz Kalesi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Baalbek",
+  "about": "Devasa sütunlu Roma tapınaklarıyla Bekaa Vadisi’nin kenti.",
+  "tour": [
+   "Balebek",
+   "Jüpiter Tapınağı, Baalbek"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Balebek",
+      34.006111,
+      36.208611,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Temple of Bacchus",
+      34.006067,
+      36.203944,
+      "Tarihî kalıntılar · Balebek ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Jüpiter Tapınağı, Baalbek",
+      34.006667,
+      36.203333,
+      "Tarihî kalıntılar · Balebek ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Baalbek Taşları",
+      33.99845,
+      36.198792,
+      "Tarihî kalıntılar · Balebek ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "temples of Baalbek",
+      34.007611,
+      36.2044,
+      "Tarihî kalıntılar · Balebek ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Venus Temple",
+      34.0061,
+      36.2063,
+      "İbadethane · Balebek ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Umayyad Mosque of Baalbek",
+      34.0071,
+      36.2073,
+      "İbadethane · Balebek ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tavern Cesar",
+      34.006455,
+      36.206812,
+      "Restoran · Balebek ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "al nawras",
+      33.999308,
+      36.215926,
+      "Restoran · Balebek ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Halini Kitchen",
+      34.00018,
+      36.197972,
+      "Restoran · Balebek ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "COMIDA LOCAL EN BAALBEK",
+      33.999908,
+      36.194179,
+      "Restoran · Balebek ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jebbeh Sweets",
+      34.006103,
+      36.208159,
+      "Şekerleme dükkânı · Balebek ile kuş uçuşu yaklaşık 40 m mesafede."
+     ],
+     [
+      "Al Sohat Bakery",
+      33.991601,
+      36.193895,
+      "Fırın · Balebek ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hassan Tayara",
+      34.013889,
+      36.2475,
+      "Tepe · Balebek ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Al Jaleel Supermarket",
+      33.999797,
+      36.192586,
+      "Market · Balebek ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sur",
+  "about": "Deniz kıyısındaki Roma kalıntıları ve hipodromuyla bilinir.",
+  "tour": [
+   "Al-Bass Tyre necropolis",
+   "Tyre Hippodrome"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Al-Bass Tyre necropolis",
+      33.269863,
+      35.213966,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tyre Hippodrome",
+      33.269089,
+      35.209704,
+      "Gezi noktası · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Sur Kervansarayı",
+      33.271917,
+      35.197306,
+      "Tarihî yapı · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Maronite Cathedral Our Lady of the Seas",
+      33.275278,
+      35.194083,
+      "İbadethane · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Beit Al Medina, Tyre",
+      33.270917,
+      35.195306,
+      "Tarihî yapı · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Old Mosque of Tyre",
+      33.272,
+      35.196139,
+      "İbadethane · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Abdul Hussein Mosque of Tyre",
+      33.271472,
+      35.195972,
+      "İbadethane · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Masmakit Al Hara",
+      33.274099,
+      35.194686,
+      "Restoran · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Al Fanar",
+      33.275839,
+      35.193168,
+      "Restoran · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Le Phénicien",
+      33.275009,
+      35.194654,
+      "Restoran · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Asamina",
+      33.275727,
+      35.193651,
+      "Restoran · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Kamil Doro",
+      33.274372,
+      35.194375,
+      "Kafe · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Ms. Caramel",
+      33.273031,
+      35.195442,
+      "Çikolata dükkânı · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Nano Cafe",
+      33.268596,
+      35.197856,
+      "Kafe · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tyre lighthouse",
+      33.276339,
+      35.193323,
+      "Deniz feneri · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Port of Tyros",
+      33.274337,
+      35.196145,
+      "Liman · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Om el Haoua",
+      33.265833,
+      35.266667,
+      "Tepe · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tyre Coast Nature Reserve",
+      33.250778,
+      35.21275,
+      "Doğa alanı · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Tyre Municipal Park",
+      33.263837,
+      35.208934,
+      "Park · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hamza",
+      33.270565,
+      35.199906,
+      "Alışveriş merkezi · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Tyre Municipal Green Market",
+      33.264353,
+      35.213365,
+      "Pazar · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Arenas Centre",
+      33.266676,
+      35.204642,
+      "Alışveriş merkezi · Al-Bass Tyre necropolis ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

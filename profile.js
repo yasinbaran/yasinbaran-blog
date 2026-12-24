@@ -76,19 +76,32 @@
         /^(?:[dt][ae](?:n|ki)?|y?[aei]|n?in|nin|ya|ye|yi|yu)$/.test(value.slice(token.length));
     }));
   }
+  // Günlük dilde başka anlama gelen şehir adları yalnızca ek veya gezi sözcüğüyle şehir sayılır: “Nice’te”, “Nice rehberi”.
+  const COMMON = new Set('kara sur bor man bo ho mir same hama salt ham bar david mary arta laura nida bata goma sola nui nice os oran humus eger hue iskele nis kep keren ella narin tamale susa seki patan seria salto rita labe turku derne colon akka bender atar hive'.split(' '));
   async function showGuide(query, data, current) {
     // “Sana nasıl ulaşırım?” ve “programlama dili” şehir sormaz, “Sana’da ne yenir?” sorar.
     query = query.filter((word,i) => !['sana','dili'].includes(word) || /^(da|dan|ya|nin)$/.test(query[i+1]));
     const items = Object.entries(data);
     const match = items.find(([,g]) => [g.name,...(g.aliases||[])].some(name=>matchesPlace(query,name))) ||
-      items.find(([,g]) => [g.city,...(g.maps||[]).map(m=>m.city),...(g.visitedPlaces||[]).map(place=>place.name),...(g.days||[]).map(day=>day[0].split(',')[0])].some(city=>matchesPlace(query,city)));
+      items.find(([,g]) => [g.city,...(g.maps||[]).filter(m=>m.groups&&!m.about||g.atlasFile&&m===g.maps[0]).map(m=>m.city),...(g.visitedPlaces||[]).map(place=>place.name),...(g.days||[]).map(day=>day[0].split(',')[0])].some(city=>matchesPlace(query,city))) ||
+      // Aynı adı taşıyanlarda uzun ad kazanır: “San Pedro de Atacama”, “San Pedro”dan önce gelir.
+      items.flatMap(([code,g]) => (g.maps||[]).filter(m=>matchesPlace(query,m.city) && !(COMMON.has(words(m.city).join(' ')) && !query.some((word,i)=>word===words(m.city)[0] && /^([dt][ae]n?|y[aeiu]|n?[iu]n|gez.*|rehber.*|harita.*|rota.*|seh[ir].*)$/.test(query[i+1])))).map(m=>[words(m.city).length,code,g])).sort((a,b)=>b[0]-a[0]).map(([,code,g])=>[code,g])[0];
     if (!match) return false;
     const [code,g] = match;
+    const single = g.maps.filter(m=>m.groups&&!m.about).length===1 || g.atlasFile;
     if(g.atlasFile && !g.maps[0].groups){
       try{
         const response=await fetch('maps/'+code+'.json');
         if(response.ok)g.maps[0].groups=await response.json();
       }catch{ /* Rota bilgileri çevrimdışı da okunabilir. */ }
+      if(current!==request)return true;
+    }
+    const asked = g.maps.find(m=>!m.groups && matchesPlace(query,m.city));
+    if(asked){
+      try{
+        const response=await fetch('sehirler/'+code+'.json');
+        if(response.ok)Object.assign(asked,(await response.json()).find(item=>item.city===asked.city));
+      }catch{ /* Ülke rotası yine yanıtlanır. */ }
       if(current!==request)return true;
     }
     const personal = query.some(w => /^(gezmis|gezdi|gitti|gitmis|gormus|gordu|dolasti|yasin|ziyaret)/.test(w));
@@ -105,7 +118,7 @@
     if (g.caution)reply.append('Bu rota yalnızca bir taslak. Seyahat öncesinde resmi uyarıları kontrol et. ');
     if (code === 'UKR') reply.append('Savaş nedeniyle bu rota yalnızca geleceğe yönelik bir taslaktır. ');
     const wantsCategory=query.some(w=>/^(park|kahve|kafe|tatli|alisveris|muze|manzara|restoran|magaza|fotograf)/.test(w));
-    const cityMap=g.maps.find(m=>m.groups && (matchesPlace(query,m.city)||(wantsCategory && g.maps.length===1)));
+    const cityMap=g.maps.filter(m=>m.groups && matchesPlace(query,m.city)).sort((a,b)=>words(b.city).length-words(a.city).length)[0] || (wantsCategory && single ? g.maps.find(m=>m.groups) : undefined);
     if(cityMap && !personal){
       // Kahve ve tatlı, genel yeme içmeden önce denenir: “kahve nerede içilir” kafeleri sorar.
       const kinds=[
@@ -116,6 +129,7 @@
         [/^(park|doga)/,'Parklar','parklar'],
         [/^(alisveris|magaza)/,'Alışveriş','alisveris']];
       const [,category,id]=kinds.find(([pattern])=>query.some(word=>pattern.test(word)))||[];
+      if(cityMap.about && !category)reply.append(cityMap.city+' ('+g.name+'): '+cityMap.about,document.createElement('br'));
       if(category==='Yeme içme')reply.append(g.name+' mutfağından: '+g.food+' '+g.drink,document.createElement('br'));
       const places=category ? cityMap.groups.find(group=>group[0]===category)?.[2] : cityMap.groups.map(group=>group[2][0]);
       const mapLink=document.createElement('a');

@@ -1,0 +1,370 @@
+[
+ {
+  "city": "Anvers",
+  "about": "Görkemli tren garı, Rubens’in izleri ve moda mahallesiyle bilinen liman kenti.",
+  "tour": [
+   "Plantin-Moretus Müzesi",
+   "Rubenshuis"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Plantin-Moretus Müzesi",
+      51.218294,
+      4.398164,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rubenshuis",
+      51.21707,
+      4.40935,
+      "Gezi noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "The hidden street Vlaeykensgang",
+      51.22042,
+      4.39954,
+      "Gezi noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Anvers Kraliyet Güzel Sanatlar Müzesi",
+      51.20844,
+      4.39488,
+      "Müze · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Museum aan de Stroom",
+      51.22893,
+      4.40474,
+      "Müze · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Boerentoren",
+      51.21882,
+      4.40394,
+      "Gezi noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Het Steen",
+      51.22273,
+      4.39742,
+      "Gezi noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kumpir Eethuis",
+      51.220478,
+      4.398945,
+      "Restoran · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Rooden Hoed",
+      51.220114,
+      4.400094,
+      "Restoran · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Falafel Tof",
+      51.21994,
+      4.398363,
+      "Restoran · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Bourla",
+      51.21617,
+      4.40832,
+      "Restoran · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Yellow Window Coffee House",
+      51.219864,
+      4.396762,
+      "Kafe · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Chateau Blanc",
+      51.220993,
+      4.40172,
+      "Çikolata dükkânı · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Philip's Biscuits",
+      51.216491,
+      4.40467,
+      "Şekerleme dükkânı · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Berggeiten",
+      51.214509,
+      4.421718,
+      "Seyir noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Stokstaartjes",
+      51.215167,
+      4.421766,
+      "Seyir noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Bonapartedok",
+      51.228673,
+      4.403206,
+      "Liman · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kathedraaltuin",
+      51.22008,
+      4.402304,
+      "Bahçe · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Calvary Garden",
+      51.223732,
+      4.401044,
+      "Bahçe · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Falconpark",
+      51.225694,
+      4.405856,
+      "Bahçe · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "City Hall/Old Market Square",
+      51.2213,
+      4.39916,
+      "Pazar · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Antiekmarkt zondag",
+      51.218598,
+      4.396334,
+      "Pazar · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Exotische Markt (Zaterdag)",
+      51.214892,
+      4.409755,
+      "Pazar · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Leuven",
+  "about": "Taş işçiliğiyle dikkat çeken belediye binası ve köklü üniversitesiyle canlı bir öğrenci şehri.",
+  "tour": [
+   "Aziz Petrus Kilisesi, Leuven",
+   "St. Gertrude Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Petrus Kilisesi, Leuven",
+      50.879444,
+      4.701111,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Town Hall",
+      50.8789,
+      4.7012,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Keizersberg Abbey",
+      50.88861,
+      4.696482,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Castle of Arenberg",
+      50.863,
+      4.683,
+      "Tarihî yapı · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "M Leuven",
+      50.878889,
+      4.704444,
+      "Müze · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "St. Gertrude Church",
+      50.884114,
+      4.699018,
+      "İbadethane · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Ladeuzeplein",
+      50.87852,
+      4.706469,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Past-a-Porter",
+      50.879083,
+      4.699552,
+      "Restoran · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Cappadocia",
+      50.880767,
+      4.692686,
+      "Restoran · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "PepeNero",
+      50.878077,
+      4.702985,
+      "Restoran · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Grill Pyramid",
+      50.877393,
+      4.700625,
+      "Restoran · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Leffe",
+      50.879436,
+      4.704633,
+      "Kafe · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Musicafé",
+      50.878297,
+      4.702165,
+      "Kafe · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Café Belge",
+      50.877909,
+      4.698998,
+      "Kafe · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jachthaven Leuven",
+      50.887401,
+      4.70379,
+      "Liman · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Verzonken tuin",
+      50.877359,
+      4.689783,
+      "Seyir noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Kesselberg",
+      50.906044,
+      4.722115,
+      "Seyir noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sint-Donatus Park",
+      50.87555,
+      4.70291,
+      "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Dijlepark",
+      50.8739,
+      4.69666,
+      "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Park Abbey",
+      50.86444,
+      4.717083,
+      "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tartufo",
+      50.88073,
+      4.70898,
+      "Alışveriş · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Zaterdagmarkt",
+      50.879498,
+      4.699724,
+      "Pazar · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Galeria Inno",
+      50.880656,
+      4.704552,
+      "Mağaza · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

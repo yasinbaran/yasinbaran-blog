@@ -1,0 +1,712 @@
+[
+ {
+  "city": "Mary",
+  "about": "Antik Merv’e giden yolun üstündeki vaha kenti.",
+  "tour": [
+   "Mary Museum",
+   "Kurbankulu Hacı Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mary Museum",
+      37.5854,
+      61.8544,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kurbankulu Hacı Camii",
+      37.58935,
+      61.8528,
+      "İbadethane · Mary Museum ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Pokrovskaya Church",
+      37.597319,
+      61.854381,
+      "İbadethane · Mary Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Mary Theatre",
+      37.589984,
+      61.84923,
+      "Tiyatro · Mary Museum ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "World War II Monument",
+      37.594091,
+      61.839895,
+      "Anıt · Mary Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Saparmurad Niyazov",
+      37.591311,
+      61.839879,
+      "Anıt · Mary Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mollanepes Monument",
+      37.591286,
+      61.84424,
+      "Anıt · Mary Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kafe Karawanbasny",
+      37.595064,
+      61.848355,
+      "Restoran · Mary Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Gyzylgum",
+      37.582678,
+      61.860992,
+      "Restoran · Mary Museum ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Bereket Döner",
+      37.602082,
+      61.849782,
+      "Hızlı yemek · Mary Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sanjar",
+      37.595268,
+      61.835464,
+      "Kafe · Mary Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Aladdin Coffee & Food",
+      37.588357,
+      61.843259,
+      "Kafe · Mary Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Ak Burgut",
+      37.588816,
+      61.846944,
+      "Kafe · Mary Museum ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mary Seýilgähi",
+      37.589237,
+      61.847073,
+      "Park · Mary Museum ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Bagtyýarlyk seýilgähi",
+      37.594406,
+      61.841242,
+      "Park · Mary Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Merw Bazary",
+      37.591154,
+      61.83474,
+      "Pazar · Mary Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Gök Bazar",
+      37.593194,
+      61.845651,
+      "Pazar · Mary Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Türkmenbaşı",
+  "about": "Hazar kıyısındaki liman ve tatil bölgesinin kenti.",
+  "tour": [
+   "Oil Workers' Palace of Culture",
+   "Church of Archangel Michael"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Oil Workers' Palace of Culture",
+      40.005,
+      52.994,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Church of Archangel Michael",
+      40.008512,
+      52.999186,
+      "İbadethane · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Armenian Church",
+      40.000839,
+      52.987828,
+      "İbadethane · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Fisherman",
+      40.003724,
+      52.953292,
+      "Sanat eseri · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Türkmen Metjidi",
+      40.011149,
+      52.998396,
+      "İbadethane · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dostluk",
+      40.003436,
+      52.959042,
+      "Restoran · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Towus",
+      40.003962,
+      52.956296,
+      "Restoran · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Lezzet Kafe",
+      39.999861,
+      52.967201,
+      "Restoran · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Zemin",
+      40.002105,
+      52.982544,
+      "Restoran · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jeren",
+      40.00321,
+      52.961547,
+      "Kafe · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Arabica",
+      40.002545,
+      52.980098,
+      "Kafe · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mary Çorek",
+      40.009148,
+      52.995552,
+      "Fırın · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kuba-Dag",
+      40.038056,
+      52.943056,
+      "Tepe · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Salkyn",
+      40.000153,
+      52.995772,
+      "Park · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Turkmenbashy Market",
+      39.998184,
+      52.9685,
+      "Pazar · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Kenar Bazary",
+      39.998558,
+      52.969095,
+      "Pazar · Oil Workers' Palace of Culture ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Daşoguz",
+  "about": "Köhne Ürgenç’e geçiş noktası olan kuzey kenti.",
+  "tour": [
+   "Daşoğuz Camii",
+   "Agricultural Institute Cultural Center"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Daşoğuz Camii",
+      41.840278,
+      59.910833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eternal Flame",
+      41.82921,
+      59.963486,
+      "Anıt · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Regional Historical Museum",
+      41.831312,
+      59.966421,
+      "Müze · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Daşoguz Medeniýet Öýi",
+      41.835537,
+      59.964066,
+      "Tiyatro · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Andalyp Music and Drama Theater",
+      41.825608,
+      59.963341,
+      "Tiyatro · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Agricultural Institute Cultural Center",
+      41.82612,
+      59.941304,
+      "Tiyatro · Daşoğuz Camii ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Church of the Holy Virgin",
+      41.822358,
+      59.96583,
+      "İbadethane · Daşoğuz Camii ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Marat",
+      41.831324,
+      59.971479,
+      "Restoran · Daşoğuz Camii ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Sha Tugy",
+      41.836928,
+      59.963996,
+      "Restoran · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Ayna",
+      41.840449,
+      59.973351,
+      "Restoran · Daşoğuz Camii ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Şabat Kafe",
+      41.840197,
+      59.964666,
+      "Restoran · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Berk Kafe",
+      41.838411,
+      59.97782,
+      "Kafe · Daşoğuz Camii ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Aşgabat Kafe Bar",
+      41.835225,
+      59.957408,
+      "Kafe · Daşoğuz Camii ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Mechta",
+      41.838139,
+      59.953267,
+      "Kafe · Daşoğuz Camii ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nygmat",
+      41.827443,
+      59.970417,
+      "Pazar · Daşoğuz Camii ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Dashoguz Central Farmers Market",
+      41.847135,
+      59.966732,
+      "Pazar · Daşoğuz Camii ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Bahar Bazary",
+      41.840972,
+      59.984971,
+      "Pazar · Daşoğuz Camii ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Türkmenabat",
+  "about": "Ceyhun Nehri kıyısındaki doğu şehri.",
+  "tour": [
+   "Görogly Ýadygärligi",
+   "Dostluk seýilgähi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Görogly Ýadygärligi",
+      39.072424,
+      63.577913,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Islam Karimov Monument",
+      39.081028,
+      63.594607,
+      "Anıt · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Medeniýet Öýi",
+      39.051777,
+      63.573879,
+      "Tiyatro · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Turkmenabat Yurt",
+      39.05728,
+      63.591962,
+      "Tiyatro · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Seyitnazar Seydi State Music and Drama Theater",
+      39.079724,
+      63.585337,
+      "Tiyatro · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Abu Yusup Mosque",
+      39.050952,
+      63.591303,
+      "İbadethane · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "40 Gyz Cafe",
+      39.065669,
+      63.58478,
+      "Restoran · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "TOHTAGUL",
+      39.068363,
+      63.583739,
+      "Restoran · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Aynura Restaurant",
+      39.069388,
+      63.58766,
+      "Restoran · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "DIYAR Cafe",
+      39.072291,
+      63.581142,
+      "Restoran · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "\"Sherbet\" sweet-shop",
+      39.072345,
+      63.583535,
+      "Kafe · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Ak Altyn",
+      39.056197,
+      63.584227,
+      "Kafe · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Lebapçörek",
+      39.051398,
+      63.581024,
+      "Şekerleme dükkânı · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gurbansoltan Eje Adyndaky Seýilgähi",
+      39.062436,
+      63.582537,
+      "Park · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Dostluk seýilgähi",
+      39.074819,
+      63.579608,
+      "Park · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gurluşyk Harytlar Bazary",
+      39.067147,
+      63.582746,
+      "Pazar · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Azyk Bazary № 2",
+      39.068905,
+      63.582022,
+      "Pazar · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Miras Bazary",
+      39.048981,
+      63.587231,
+      "Pazar · Görogly Ýadygärligi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Köneürgenç",
+  "about": "Uzun minaresi ve türbeleriyle Harezm’in eski başkenti.",
+  "tour": [
+   "Gürgenç",
+   "Necmeddin Kübra Türbesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gürgenç",
+      42.326134,
+      59.153071,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Necmeddin Kübra Türbesi",
+      42.325725,
+      59.14596,
+      "İbadethane · Gürgenç ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Turabek Hanım Türbesi",
+      42.3112,
+      59.1372,
+      "İbadethane · Gürgenç ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Fahreddin Razi Türbesi",
+      42.30446,
+      59.14566,
+      "İbadethane · Gürgenç ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Dash Mosque Museum",
+      42.325519,
+      59.148411,
+      "Müze · Gürgenç ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Baydak Square (Flag Square)",
+      42.322136,
+      59.151587,
+      "Anıt · Gürgenç ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "S.Turkmenbashy statue",
+      42.32473,
+      59.151769,
+      "Sanat eseri · Gürgenç ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kakow Wedding Restaurant",
+      42.330901,
+      59.150884,
+      "Restoran · Gürgenç ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Altyn Asyr Wedding Restaurant",
+      42.331821,
+      59.15884,
+      "Restoran · Gürgenç ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Serdar Wedding Restaurant",
+      42.335782,
+      59.150562,
+      "Restoran · Gürgenç ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Rahman Rozmetow",
+      42.315964,
+      59.157724,
+      "Restoran · Gürgenç ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Home kitchen",
+      42.331932,
+      59.158201,
+      "Kafe · Gürgenç ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Ice cream",
+      42.328319,
+      59.152402,
+      "Dondurmacı · Gürgenç ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Çörek bişirýän öý",
+      42.319974,
+      59.169107,
+      "Fırın · Gürgenç ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kyrk Molla Hill",
+      42.308494,
+      59.146389,
+      "Seyir noktası · Gürgenç ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Daýhan Bazar",
+      42.332443,
+      59.147741,
+      "Pazar · Gürgenç ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Däne Bazary",
+      42.335556,
+      59.151673,
+      "Pazar · Gürgenç ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

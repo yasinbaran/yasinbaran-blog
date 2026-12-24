@@ -1,0 +1,738 @@
+[
+ {
+  "city": "Medellín",
+  "about": "Metrokabloları, Botero heykelleri ve Comuna 13’üyle dönüşen şehir.",
+  "tour": [
+   "Museo de la Vida",
+   "Metropolitan Cathedral of Medellín"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo de la Vida",
+      6.251371,
+      -75.567318,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Antioquia",
+      6.2525,
+      -75.569167,
+      "Müze · Museo de la Vida ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Metropolitan Cathedral of Medellín",
+      6.25398,
+      -75.56394,
+      "İbadethane · Museo de la Vida ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Medellín Museum of Modern Art",
+      6.223611,
+      -75.574167,
+      "Müze · Museo de la Vida ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Medellín Metropolitan Theatre",
+      6.24298,
+      -75.5774,
+      "Tiyatro · Museo de la Vida ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "EPM Water Museum",
+      6.245077,
+      -75.576511,
+      "Müze · Museo de la Vida ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Lido Theater",
+      6.2524,
+      -75.5645,
+      "Tiyatro · Museo de la Vida ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Los Asados",
+      6.244423,
+      -75.576711,
+      "Restoran · Museo de la Vida ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Candilejas",
+      6.244481,
+      -75.575809,
+      "Restoran · Museo de la Vida ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Aquí Paró Lucho",
+      6.243223,
+      -75.579114,
+      "Restoran · Museo de la Vida ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "La Fonda del Pueblo",
+      6.236258,
+      -75.580278,
+      "Restoran · Museo de la Vida ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Haiku Cafe Maid",
+      6.254874,
+      -75.579731,
+      "Kafe · Museo de la Vida ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Cigarreria Baco",
+      6.245916,
+      -75.588765,
+      "Şekerleme dükkânı · Museo de la Vida ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Panadería Carmelina",
+      6.240076,
+      -75.583336,
+      "Fırın · Museo de la Vida ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Nutibara",
+      6.236667,
+      -75.580278,
+      "Tepe · Museo de la Vida ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Terraza Fabricato",
+      6.24968,
+      -75.566679,
+      "Seyir noktası · Museo de la Vida ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "1er.retorno Las Palmas",
+      6.23108,
+      -75.565767,
+      "Seyir noktası · Museo de la Vida ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Barefoot Park",
+      6.244722,
+      -75.577222,
+      "Park · Museo de la Vida ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Botero Plaza",
+      6.251944,
+      -75.568333,
+      "Park · Museo de la Vida ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Parque de Los Deseos",
+      6.268333,
+      -75.566111,
+      "Park · Museo de la Vida ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dolarcity",
+      6.246396,
+      -75.574533,
+      "Mağaza · Museo de la Vida ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Centro Comercial El Hueco",
+      6.248769,
+      -75.571572,
+      "Mağaza · Museo de la Vida ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Centro comercial Punto de la Oriental",
+      6.246252,
+      -75.56618,
+      "Mağaza · Museo de la Vida ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cartagena",
+  "about": "Surları ve çiçekli balkonlarıyla Karayip limanı.",
+  "tour": [
+   "Plaza de los Coches",
+   "Iglesia de Santo Domingo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Plaza de los Coches",
+      10.42316,
+      -75.54927,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Castillo de San Felipe",
+      10.42273,
+      -75.53908,
+      "Gezi noktası · Plaza de los Coches ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Plaza de Bolívar",
+      10.42326,
+      -75.55122,
+      "Gezi noktası · Plaza de los Coches ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Convento & Iglesia de San Pedro Claver",
+      10.42168,
+      -75.55104,
+      "İbadethane · Plaza de los Coches ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Plaza de la Aduana",
+      10.42221,
+      -75.55026,
+      "Gezi noktası · Plaza de los Coches ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Iglesia de Santo Domingo",
+      10.42421,
+      -75.55226,
+      "İbadethane · Plaza de los Coches ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Museo Naval del Caribe",
+      10.42169,
+      -75.55173,
+      "Müze · Plaza de los Coches ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Torre Fuerte",
+      10.423989,
+      -75.549171,
+      "Restoran · Plaza de los Coches ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Restaurante Espiritu Santo",
+      10.424864,
+      -75.54955,
+      "Restoran · Plaza de los Coches ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Otro Mundo",
+      10.42409,
+      -75.54861,
+      "Restoran · Plaza de los Coches ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Punto Tropical",
+      10.425274,
+      -75.550594,
+      "Restoran · Plaza de los Coches ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe El Santisimo",
+      10.42674,
+      -75.54748,
+      "Kafe · Plaza de los Coches ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Cafe del Mar",
+      10.42446,
+      -75.55408,
+      "Kafe · Plaza de los Coches ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Coffee and",
+      10.422339,
+      -75.551106,
+      "Çikolata dükkânı · Plaza de los Coches ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago del Cabrero",
+      10.430278,
+      -75.540833,
+      "Seyir noktası · Plaza de los Coches ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cartagena Bay",
+      10.365,
+      -75.53,
+      "Seyir noktası · Plaza de los Coches ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Balneario de Marbella",
+      10.440278,
+      -75.528333,
+      "Plaj · Plaza de los Coches ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Centenario",
+      10.42259,
+      -75.54718,
+      "Park · Plaza de los Coches ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Plaza del estudiante",
+      10.425357,
+      -75.549513,
+      "Park · Plaza de los Coches ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "El Pozo",
+      10.419169,
+      -75.545694,
+      "Park · Plaza de los Coches ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ábaco",
+      10.42492,
+      -75.55128,
+      "Alışveriş · Plaza de los Coches ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Bóvedas",
+      10.43011,
+      -75.5464,
+      "Alışveriş · Plaza de los Coches ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Instituto Geográfico Agustín Codazzi",
+      10.42282,
+      -75.5507,
+      "Alışveriş · Plaza de los Coches ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cali",
+  "about": "Salsa salonları ve San Antonio tepesiyle tanınan şehir.",
+  "tour": [
+   "Metropolitan Cathedral",
+   "Iglesia la Merced"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Metropolitan Cathedral",
+      3.4508,
+      -76.5324,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Calima Gold Museum",
+      3.450047,
+      -76.535725,
+      "Müze · Metropolitan Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Puente Ortiz",
+      3.45354,
+      -76.5335,
+      "Gezi noktası · Metropolitan Cathedral ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Iglesia la Merced",
+      3.45068,
+      -76.5367,
+      "İbadethane · Metropolitan Cathedral ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Torre Mudéjar",
+      3.45,
+      -76.533889,
+      "Gezi noktası · Metropolitan Cathedral ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "El Gato del Rio",
+      3.451292,
+      -76.544758,
+      "Anıt · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Teatro Jorge Isaacs",
+      3.45334,
+      -76.5323,
+      "Tiyatro · Metropolitan Cathedral ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Barra de Mayolo",
+      3.456674,
+      -76.53633,
+      "Restoran · Metropolitan Cathedral ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Platillos Voladores",
+      3.453584,
+      -76.53729,
+      "Restoran · Metropolitan Cathedral ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Restaurante central",
+      3.452995,
+      -76.532468,
+      "Restoran · Metropolitan Cathedral ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "El Pizzaron",
+      3.446757,
+      -76.541834,
+      "Restoran · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Vaca Original",
+      3.450575,
+      -76.541861,
+      "Şekerleme dükkânı · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "La Cabañita",
+      3.452465,
+      -76.523348,
+      "Fırın · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Dulce San Antonio",
+      3.44589,
+      -76.539999,
+      "Şekerleme dükkânı · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Centro Comercial La Fortuna",
+      3.452412,
+      -76.530274,
+      "Seyir noktası · Metropolitan Cathedral ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Puente elevado la luna",
+      3.431625,
+      -76.527495,
+      "Seyir noktası · Metropolitan Cathedral ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Cuchilla La Estaca",
+      3.456326,
+      -76.5403,
+      "Tepe · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Artesanal Loma de La Cruz",
+      3.44301,
+      -76.5374,
+      "Park · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Parque de la Hoja",
+      3.468294,
+      -76.529431,
+      "Bahçe · Metropolitan Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Parque VIZCAYA REAL",
+      3.461392,
+      -76.530011,
+      "Park · Metropolitan Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Centro Comercial Shangai",
+      3.450104,
+      -76.529099,
+      "Mağaza · Metropolitan Cathedral ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "cento comercial el caleño",
+      3.448262,
+      -76.529973,
+      "Mağaza · Metropolitan Cathedral ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Cntro Comercial Pasaje Cali",
+      3.449231,
+      -76.528847,
+      "Mağaza · Metropolitan Cathedral ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santa Marta",
+  "about": "Tayrona Parkı’na yakın, eski katedralli kıyı kenti.",
+  "tour": [
+   "Museo del Oro",
+   "Playa de Bahia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Oro",
+      11.24535,
+      -74.21308,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Quinta de San Pedro Alejandrino",
+      11.228056,
+      -74.179167,
+      "Müze · Museo del Oro ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Cathedral of Santa Marta",
+      11.243417,
+      -74.211194,
+      "İbadethane · Museo del Oro ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Teatro Santa Marta",
+      11.24338,
+      -74.21027,
+      "Tiyatro · Museo del Oro ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Rodadero Sea Aquarium and Museum",
+      11.216969,
+      -74.237151,
+      "Müze · Museo del Oro ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Simon Bolivar's place of death",
+      11.228039,
+      -74.177441,
+      "Gezi noktası · Museo del Oro ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Parque Taikú",
+      11.239479,
+      -74.205394,
+      "Tarihî kalıntılar · Museo del Oro ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Andrés Santa Marta",
+      11.243857,
+      -74.211706,
+      "Restoran · Museo del Oro ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Restaurante LamArt",
+      11.243711,
+      -74.21279,
+      "Restoran · Museo del Oro ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Merkabar / Welcome Restaurant",
+      11.247135,
+      -74.212769,
+      "Restoran · Museo del Oro ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "BrosFy",
+      11.243691,
+      -74.201826,
+      "Restoran · Museo del Oro ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Panadería y restaurante Baraca",
+      11.246347,
+      -74.21198,
+      "Kafe · Museo del Oro ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Mundo pastelero",
+      11.244341,
+      -74.204809,
+      "Şekerleme dükkânı · Museo del Oro ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Panaderia La Reina",
+      11.24554,
+      -74.198629,
+      "Fırın · Museo del Oro ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Playa de Bahia",
+      11.242123,
+      -74.216036,
+      "Plaj · Museo del Oro ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Playa El Rodadero",
+      11.200193,
+      -74.228388,
+      "Plaj · Museo del Oro ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "beach near the port",
+      11.246823,
+      -74.214706,
+      "Plaj · Museo del Oro ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque San Miguel",
+      11.241268,
+      -74.208537,
+      "Park · Museo del Oro ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Parque Sesquicentenario",
+      11.243867,
+      -74.206837,
+      "Park · Museo del Oro ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Boyfriend's park",
+      11.242204,
+      -74.213301,
+      "Park · Museo del Oro ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "big supermarket Exito",
+      11.241743,
+      -74.210562,
+      "Alışveriş · Museo del Oro ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "three BBVA ATMs",
+      11.244614,
+      -74.213489,
+      "Alışveriş · Museo del Oro ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Mercado Publico de Santa Marta",
+      11.245414,
+      -74.205775,
+      "Pazar · Museo del Oro ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

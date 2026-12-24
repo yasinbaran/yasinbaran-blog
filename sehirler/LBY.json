@@ -1,0 +1,806 @@
+[
+ {
+  "city": "Bingazi",
+  "about": "Akdeniz kıyısında, ülkenin ikinci büyük şehri.",
+  "tour": [
+   "Benghazi Cathedral",
+   "Atiq Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Benghazi Cathedral",
+      32.113889,
+      20.059444,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Atiq Mosque",
+      32.121548,
+      20.061499,
+      "İbadethane · Benghazi Cathedral ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Maydan al Shajara",
+      32.115,
+      20.0625,
+      "Gezi noktası · Benghazi Cathedral ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Euesperides",
+      32.109789,
+      20.091198,
+      "Tarihî kalıntılar · Benghazi Cathedral ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "August 9th Square",
+      32.11723,
+      20.058396,
+      "Gezi noktası · Benghazi Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Osman Mosque",
+      32.1222,
+      20.0613,
+      "İbadethane · Benghazi Cathedral ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Bingazi Hayvanat Bahçesi",
+      32.0825,
+      20.0956,
+      "Hayvanat bahçesi · Benghazi Cathedral ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Oran Restaurant",
+      32.105802,
+      20.076495,
+      "Restoran · Benghazi Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Pizza Queen",
+      32.109546,
+      20.087686,
+      "Restoran · Benghazi Cathedral ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Chelsea Restaurant",
+      32.135465,
+      20.098806,
+      "Restoran · Benghazi Cathedral ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "AL MAEDA Restaurant",
+      32.097777,
+      20.074119,
+      "Restoran · Benghazi Cathedral ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Al Dewaneya Cafe",
+      32.125839,
+      20.088769,
+      "Kafe · Benghazi Cathedral ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Wanis Coffee",
+      32.116112,
+      20.08495,
+      "Kafe · Benghazi Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Coffee &Internet",
+      32.121882,
+      20.091591,
+      "Kafe · Benghazi Cathedral ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "23rd July Lake",
+      32.104167,
+      20.063889,
+      "Seyir noktası · Benghazi Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Benghazi Lighthouse",
+      32.124722,
+      20.063611,
+      "Deniz feneri · Benghazi Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Benghazi Park",
+      32.108056,
+      20.071944,
+      "Park · Benghazi Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Ra's Obidah Park",
+      32.104961,
+      20.090459,
+      "Bahçe · Benghazi Cathedral ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Teacher's Square",
+      32.11593,
+      20.065477,
+      "Park · Benghazi Cathedral ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Africa Market",
+      32.126602,
+      20.074151,
+      "Pazar · Benghazi Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Assalmani General Food Market",
+      32.112418,
+      20.085728,
+      "Pazar · Benghazi Cathedral ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Vegetable Market",
+      32.123795,
+      20.071115,
+      "Pazar · Benghazi Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Homs (Leptis Magna)",
+  "about": "Leptis Magna’nın tiyatro ve hamamlarına komşu kıyı kenti.",
+  "tour": [
+   "Arch of Septimius Severus",
+   "Severan Basilica"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Arch of Septimius Severus",
+      32.6357,
+      14.2891,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Leptis Magna Amfitiyatrosu",
+      32.632219,
+      14.30922,
+      "Tiyatro · Arch of Septimius Severus ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Leptis Magna Museum",
+      32.63604,
+      14.285792,
+      "Müze · Arch of Septimius Severus ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Severan Basilica",
+      32.637524,
+      14.294285,
+      "İbadethane · Arch of Septimius Severus ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Leptis Magna Roma Tiyatrosu",
+      32.63834,
+      14.290515,
+      "Tarihî kalıntılar · Arch of Septimius Severus ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Arch of Antonius Pius",
+      32.637649,
+      14.287242,
+      "Anıt · Arch of Septimius Severus ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Arch of Marcus Aurelius",
+      32.638508,
+      14.286116,
+      "Anıt · Arch of Septimius Severus ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Annas coffee",
+      32.637658,
+      14.282259,
+      "Restoran · Arch of Septimius Severus ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Fast Food",
+      32.650455,
+      14.258242,
+      "Hızlı yemek · Arch of Septimius Severus ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rancelio",
+      32.653522,
+      14.263746,
+      "Kafe · Arch of Septimius Severus ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Spiaggia Cafe",
+      32.65284,
+      14.264368,
+      "Kafe · Arch of Septimius Severus ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Costa Cafe",
+      32.652745,
+      14.262813,
+      "Kafe · Arch of Septimius Severus ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Al Khums Lighthouse",
+      32.656944,
+      14.268611,
+      "Deniz feneri · Arch of Septimius Severus ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Libya Garden",
+      32.645798,
+      14.263998,
+      "Bahçe · Arch of Septimius Severus ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Leptis Magna",
+      32.636484,
+      14.290981,
+      "Doğa alanı · Arch of Septimius Severus ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Washing machines and air conditioners shop",
+      32.651386,
+      14.265983,
+      "Mağaza · Arch of Septimius Severus ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Library international",
+      32.650392,
+      14.266648,
+      "Kitapçı · Arch of Septimius Severus ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gadamis",
+  "about": "Üstü kapalı sokakları ve beyaz evleriyle çöl vahası.",
+  "tour": [
+   "Atiq Mosque",
+   "Ghadames Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Atiq Mosque",
+      30.132753,
+      9.497335,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Limes Tripolitanus",
+      30.141667,
+      9.508333,
+      "Tarihî kalıntılar · Atiq Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Ghadames Museum",
+      30.131801,
+      9.495034,
+      "Müze · Atiq Mosque ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Raid on Ghadames",
+      30.133333,
+      9.5,
+      "Tiyatro · Atiq Mosque ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Gadames Castle",
+      30.130008,
+      9.495106,
+      "Tarihî yapı · Atiq Mosque ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Ras al-Ghul",
+      30.18333,
+      9.48333,
+      "Tarihî yapı · Atiq Mosque ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Mosque of Salam neighborhood",
+      30.124064,
+      9.495653,
+      "İbadethane · Atiq Mosque ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Perugina Resturant",
+      30.123025,
+      9.492418,
+      "Restoran · Atiq Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Pizza Abbas",
+      30.130346,
+      9.49392,
+      "Restoran · Atiq Mosque ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sebha",
+  "about": "Fizan’ın merkezi, Sahra yollarının kavşağı.",
+  "tour": [
+   "Pont Batal eloubour",
+   "Al Qurda Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pont Batal eloubour",
+      27.028917,
+      14.438071,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Old Town",
+      27.049934,
+      14.413687,
+      "Tarihî kalıntılar · Pont Batal eloubour ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Teatro Sabha",
+      27.0426,
+      14.42521,
+      "Tiyatro · Pont Batal eloubour ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Al-Turki Mosque",
+      27.048405,
+      14.416761,
+      "İbadethane · Pont Batal eloubour ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Muhammad bin Othman Mosque",
+      27.049815,
+      14.419068,
+      "İbadethane · Pont Batal eloubour ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Ahl Alhadeeth Mosque",
+      27.044249,
+      14.416959,
+      "İbadethane · Pont Batal eloubour ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Algmmuedi",
+      27.035701,
+      14.441823,
+      "Restoran · Pont Batal eloubour ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Pizza",
+      27.028978,
+      14.433948,
+      "Restoran · Pont Batal eloubour ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "restaurant raheb",
+      27.027893,
+      14.433852,
+      "Restoran · Pont Batal eloubour ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Kudo",
+      27.023812,
+      14.433852,
+      "Hızlı yemek · Pont Batal eloubour ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Vazza",
+      27.032709,
+      14.431926,
+      "Kafe · Pont Batal eloubour ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "ACACOS Cafe",
+      27.039213,
+      14.429137,
+      "Kafe · Pont Batal eloubour ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Bab Sukrah",
+      27.045027,
+      14.423043,
+      "Fırın · Pont Batal eloubour ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Garden Aqaid",
+      27.037966,
+      14.426948,
+      "Bahçe · Pont Batal eloubour ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Al Qurda Garden",
+      27.029618,
+      14.436303,
+      "Park · Pont Batal eloubour ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Al-Jadid Park",
+      27.047488,
+      14.417995,
+      "Park · Pont Batal eloubour ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Local Market -Manshiya",
+      27.034109,
+      14.426749,
+      "Pazar · Pont Batal eloubour ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Cleaning House hold",
+      27.029857,
+      14.428267,
+      "Mağaza · Pont Batal eloubour ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Vegetables and fruit Local Market",
+      27.046647,
+      14.426975,
+      "Pazar · Pont Batal eloubour ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Derne",
+  "about": "Vadi ağzındaki sahil kenti, 2023 selinde ağır zarar gördü.",
+  "tour": [
+   "As-Sahabah Mosque",
+   "Abu Huraira Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "As-Sahabah Mosque",
+      32.761384,
+      22.642372,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hamza Mosque",
+      32.750878,
+      22.655118,
+      "İbadethane · As-Sahabah Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Abu Huraira Mosque",
+      32.753314,
+      22.650681,
+      "İbadethane · As-Sahabah Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Happy Chicken",
+      32.761366,
+      22.644142,
+      "Restoran · As-Sahabah Mosque ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Burger",
+      32.762454,
+      22.650397,
+      "Hızlı yemek · As-Sahabah Mosque ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Pizza Forno",
+      32.769197,
+      22.632421,
+      "Hızlı yemek · As-Sahabah Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Pizza",
+      32.766987,
+      22.613565,
+      "Hızlı yemek · As-Sahabah Mosque ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Clock Café",
+      32.765323,
+      22.635784,
+      "Kafe · As-Sahabah Mosque ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Sweets",
+      32.771367,
+      22.645285,
+      "Şekerleme dükkânı · As-Sahabah Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Philadelphia Cafe",
+      32.769121,
+      22.647597,
+      "Kafe · As-Sahabah Mosque ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Derna waterfalls",
+      32.7181,
+      22.6147,
+      "Seyir noktası · As-Sahabah Mosque ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "‘Urqūb al Arbad",
+      32.740556,
+      22.618611,
+      "Tepe · As-Sahabah Mosque ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ritaj Mall",
+      32.763604,
+      22.62667,
+      "Alışveriş merkezi · As-Sahabah Mosque ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tobruk",
+  "about": "İkinci Dünya Savaşı mezarlıklarıyla bilinen doğu limanı.",
+  "tour": [
+   "Ali bin Abi Talib Mosque",
+   "the National Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ali bin Abi Talib Mosque",
+      32.080444,
+      23.984444,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "the National Museum",
+      32.081911,
+      23.976647,
+      "Müze · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Fatima Alzahra Mosque",
+      32.085856,
+      23.976502,
+      "İbadethane · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "al-malek",
+      32.079984,
+      23.977865,
+      "İbadethane · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sayyad Khaleej Restaurant",
+      32.06782,
+      23.962539,
+      "Restoran · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Annaba Restaurant",
+      32.084956,
+      23.970274,
+      "Restoran · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Happy tchcin",
+      32.080879,
+      23.976958,
+      "Restoran · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Arabian Restaurant",
+      32.088792,
+      23.936951,
+      "Restoran · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bad Al Harah Cafe",
+      32.074461,
+      23.964561,
+      "Kafe · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sweets",
+      32.082175,
+      23.945121,
+      "Şekerleme dükkânı · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Bridge Cafe",
+      32.080793,
+      23.972393,
+      "Kafe · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ḩajāj an Nāz̧ūrah",
+      32.041111,
+      23.988333,
+      "Tepe · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "bridge's ship",
+      32.080434,
+      23.971218,
+      "Seyir noktası · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tobruk’s Bay",
+      32.072806,
+      23.976159,
+      "Seyir noktası · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Souk El Arab For Clothes, Shoes & Tools",
+      32.092169,
+      23.94482,
+      "Pazar · Ali bin Abi Talib Mosque ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

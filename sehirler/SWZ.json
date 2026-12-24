@@ -1,0 +1,582 @@
+[
+ {
+  "city": "Mbabane",
+  "about": "Dalgalı tepelerin arasında, Swazi pazarıyla ülkenin yönetim merkezi.",
+  "tour": [
+   "Indingilizi Gallery",
+   "Mater Dolorosa Church, Mbabane"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Indingilizi Gallery",
+      -26.320556,
+      31.144444,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Holy Resurrection church of Mbabane",
+      -26.304415,
+      31.147669,
+      "İbadethane · Indingilizi Gallery ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Mater Dolorosa Church, Mbabane",
+      -26.325,
+      31.1499,
+      "İbadethane · Indingilizi Gallery ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Sibebe Rock",
+      -26.2611,
+      31.1726,
+      "Gezi noktası · Indingilizi Gallery ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ],
+     [
+      "Masjid-e-Yusuf Mbabane",
+      -26.324706,
+      31.138596,
+      "İbadethane · Indingilizi Gallery ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Art Centre",
+      -26.322874,
+      31.135629,
+      "Sanat galerisi · Indingilizi Gallery ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mediterranean Restaurant",
+      -26.322138,
+      31.143676,
+      "Restoran · Indingilizi Gallery ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Plaza Tandoori",
+      -26.32834,
+      31.14204,
+      "Restoran · Indingilizi Gallery ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "The Albert Millin",
+      -26.319532,
+      31.143354,
+      "Restoran · Indingilizi Gallery ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Finesse",
+      -26.325835,
+      31.140178,
+      "Restoran · Indingilizi Gallery ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sugar Snap Cafe",
+      -26.330211,
+      31.148182,
+      "Kafe · Indingilizi Gallery ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Thyme @TheMall",
+      -26.32635,
+      31.140313,
+      "Kafe · Indingilizi Gallery ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "E-dish cafe",
+      -26.319849,
+      31.134063,
+      "Kafe · Indingilizi Gallery ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lupohlo Kop",
+      -26.3833,
+      31.1267,
+      "Tepe · Indingilizi Gallery ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ],
+     [
+      "Gobholo Cave",
+      -26.357204,
+      31.169318,
+      "Seyir noktası · Indingilizi Gallery ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Corronation park",
+      -26.319253,
+      31.142576,
+      "Park · Indingilizi Gallery ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Coronation Park",
+      -26.319397,
+      31.141042,
+      "Park · Indingilizi Gallery ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Mlilwane Wildlife Sanctuary",
+      -26.367682,
+      31.130336,
+      "Doğa alanı · Indingilizi Gallery ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "SuperSpar",
+      -26.3284,
+      31.14025,
+      "Alışveriş · Indingilizi Gallery ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Mbabane Market",
+      -26.326778,
+      31.143574,
+      "Pazar · Indingilizi Gallery ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Swazi Plaza",
+      -26.327826,
+      31.141863,
+      "Alışveriş merkezi · Indingilizi Gallery ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Manzini",
+  "about": "Perşembe el sanatları pazarıyla ülkenin en büyük kenti.",
+  "tour": [
+   "Our Lady of Assumption Cathedral, Manzini",
+   "Millennium Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of Assumption Cathedral, Manzini",
+      -26.5006,
+      31.3774,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lutheran",
+      -26.495258,
+      31.375322,
+      "İbadethane · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Zion Church",
+      -26.496938,
+      31.361638,
+      "İbadethane · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gil Vicente Restaurant",
+      -26.49366,
+      31.3834,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Nando's",
+      -26.498781,
+      31.374764,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "L's Chillers Lifestyle Center",
+      -26.514201,
+      31.37617,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ocean Cuisine",
+      -26.498205,
+      31.373128,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Baker's Delight",
+      -26.49906,
+      31.379635,
+      "Fırın · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Njingo",
+      -26.4867,
+      31.38,
+      "Tepe · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Millennium Park",
+      -26.497999,
+      31.374148,
+      "Park · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Manzini City Council Park",
+      -26.497591,
+      31.375027,
+      "Park · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Jubilee Park",
+      -26.496933,
+      31.379828,
+      "Park · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Manzini Market",
+      -26.49905,
+      31.37586,
+      "Pazar · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Edgars",
+      -26.498095,
+      31.372495,
+      "Mağaza · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Bhunu Mall",
+      -26.496871,
+      31.377677,
+      "Alışveriş merkezi · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ezulwini",
+  "about": "El sanatları pazarları ve doğa parklarıyla bilinen vadi.",
+  "tour": [
+   "Ezulwini Handicrafts Centre",
+   "Ezulwini Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ezulwini Handicrafts Centre",
+      -26.415,
+      31.181,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ezulwini Mosque",
+      -26.399083,
+      31.169556,
+      "İbadethane · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Village culturel du Swaziland",
+      -26.4464,
+      31.1621,
+      "Müze · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lihawu",
+      -26.413732,
+      31.186388,
+      "Restoran · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Mdzimba Shisanyama",
+      -26.400923,
+      31.186779,
+      "Restoran · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "The Velvel Monkey",
+      -26.423388,
+      31.17789,
+      "Restoran · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "pizza Vesuvio",
+      -26.439356,
+      31.183131,
+      "Restoran · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lupohlo Kop",
+      -26.3833,
+      31.1267,
+      "Tepe · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Sheba’s summit - 1171m",
+      -26.430676,
+      31.168696,
+      "Seyir noktası · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Mantenga Falls",
+      -26.442334,
+      31.159056,
+      "Seyir noktası · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mantenga Nature Reserve",
+      -26.434975,
+      31.156717,
+      "Doğa alanı · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Mlilwane Wildlife Sanctuary",
+      -26.369877,
+      31.140427,
+      "Doğa alanı · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Corner Plaza Mall",
+      -26.398285,
+      31.175814,
+      "Alışveriş merkezi · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "African Fairy Tale",
+      -26.439183,
+      31.187074,
+      "Hediyelik eşya · Ezulwini Handicrafts Centre ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Matsapha",
+  "about": "Manzini’ye komşu sanayi ve eğitim kasabası.",
+  "tour": [
+   "Our Lady of Assumption Cathedral, Manzini",
+   "Millennium Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of Assumption Cathedral, Manzini",
+      -26.5006,
+      31.3774,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lozitha Palace",
+      -26.471208,
+      31.264639,
+      "Tarihî yapı · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 11,7 km mesafede."
+     ],
+     [
+      "Eswatini National Museum",
+      -26.446509,
+      31.20785,
+      "Müze · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 17,9 km mesafede."
+     ],
+     [
+      "Lutheran",
+      -26.495258,
+      31.375322,
+      "İbadethane · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Zion Church",
+      -26.496938,
+      31.361638,
+      "İbadethane · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "S&B Restaurant",
+      -26.49266,
+      31.30853,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "N.K.S. Restaurant & take-away food",
+      -26.502329,
+      31.318181,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Palm Cascades",
+      -26.531379,
+      31.277094,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 10,6 km mesafede."
+     ],
+     [
+      "L's Chillers Lifestyle Center",
+      -26.514201,
+      31.37617,
+      "Restoran · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bakers corner",
+      -26.493697,
+      31.306819,
+      "Kafe · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ],
+     [
+      "Baker's Delight",
+      -26.49906,
+      31.379635,
+      "Fırın · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Njingo",
+      -26.4867,
+      31.38,
+      "Tepe · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Millennium Park",
+      -26.497999,
+      31.374148,
+      "Park · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Jubilee Park",
+      -26.496933,
+      31.379828,
+      "Park · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Edgars",
+      -26.498095,
+      31.372495,
+      "Mağaza · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Manzini Market",
+      -26.498993,
+      31.37595,
+      "Pazar · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Bhunu Mall",
+      -26.496871,
+      31.377677,
+      "Alışveriş merkezi · Our Lady of Assumption Cathedral, Manzini ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,854 @@
+[
+ {
+  "city": "Cotonou",
+  "about": "Dantokpa Pazarı ve sanat vakfıyla ülkenin en hareketli şehri.",
+  "tour": [
+   "Cotonou Cathedral",
+   "Fondation Zinzou"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cotonou Cathedral",
+      6.356347,
+      2.439173,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Etoile Rouge",
+      6.37139,
+      2.40979,
+      "Gezi noktası · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Place de l'Amazone",
+      6.34953,
+      2.407574,
+      "Gezi noktası · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Place des Martyrs",
+      6.3542,
+      2.4029,
+      "Gezi noktası · Cotonou Cathedral ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Fondation Zinzou",
+      6.3638,
+      2.4193,
+      "Gezi noktası · Cotonou Cathedral ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Place de la Bulgarie",
+      6.3622,
+      2.414,
+      "Gezi noktası · Cotonou Cathedral ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Place du Souvenir",
+      6.35407,
+      2.40474,
+      "Anıt · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ci'gusta",
+      6.3554,
+      2.4174,
+      "Restoran · Cotonou Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Bangkok Terrasse",
+      6.3542,
+      2.4174,
+      "Restoran · Cotonou Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Chez Maman Bénin",
+      6.3625,
+      2.4227,
+      "Restoran · Cotonou Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Rousski Dom",
+      6.3545,
+      2.3991,
+      "Restoran · Cotonou Cathedral ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Citronnelle",
+      6.354838,
+      2.417303,
+      "Fırın · Cotonou Cathedral ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Bamboo NumériK",
+      6.356064,
+      2.40769,
+      "Kafe · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Boulangerie pâtisserie AL-MONA",
+      6.363171,
+      2.408259,
+      "Fırın · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Obama Beach",
+      6.3438,
+      2.40315,
+      "Plaj · Cotonou Cathedral ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Airplane on the beach",
+      6.34765,
+      2.37977,
+      "Plaj · Cotonou Cathedral ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Air de Jeux Plage Erevan",
+      6.34786,
+      2.37849,
+      "Plaj · Cotonou Cathedral ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc Cardinal Bernardin Gantin",
+      6.354918,
+      2.407503,
+      "Park · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Jardin de l'établissement 'Beer Garden'",
+      6.355275,
+      2.455589,
+      "Park · Cotonou Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dantokpa Market",
+      6.372048,
+      2.434158,
+      "Pazar · Cotonou Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Centre Artisanal",
+      6.35944,
+      2.41894,
+      "Alışveriş · Cotonou Cathedral ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Marché des Arts de Cotonou",
+      6.359242,
+      2.41166,
+      "Pazar · Cotonou Cathedral ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ouidah",
+  "about": "Köle Yolu ve Piton Tapınağı’yla vodun geleneğinin merkezi.",
+  "tour": [
+   "Basilica of the Immaculate Conception",
+   "Ouidah Museum of History"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Basilica of the Immaculate Conception",
+      6.360614,
+      2.084896,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ouidah Museum of History",
+      6.358889,
+      2.09,
+      "Müze · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Temple des Pythons",
+      6.35997,
+      2.08504,
+      "İbadethane · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Brazilian Mansion",
+      6.356265,
+      2.075498,
+      "Gezi noktası · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Door of No Return",
+      6.324275,
+      2.089619,
+      "Gezi noktası · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Memorial Zomachi",
+      6.341237,
+      2.08797,
+      "Anıt · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Zinsou Foundation Museum",
+      6.361516,
+      2.085376,
+      "Müze · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Kantre",
+      6.366471,
+      2.082258,
+      "Restoran · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Kolè",
+      6.36959,
+      2.085873,
+      "Restoran · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Merveille d'amour",
+      6.374628,
+      2.08546,
+      "Restoran · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Tropicana",
+      6.362158,
+      2.081442,
+      "Restoran · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafétéria Mea-culpa",
+      6.366914,
+      2.086968,
+      "Kafe · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Cafétéria La Montagne Chez Dadjè",
+      6.37015,
+      2.077092,
+      "Kafe · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Boulangerie de l'Espoir",
+      6.357802,
+      2.085525,
+      "Fırın · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lagune de Ouidah",
+      6.327778,
+      2.0825,
+      "Seyir noktası · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Forêt sacrée de Kpassè",
+      6.36463,
+      2.095942,
+      "Doğa alanı · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Jardin d'Essai",
+      6.367569,
+      2.125131,
+      "Bahçe · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Villa Dallys Tom MEDALI",
+      6.366647,
+      2.101747,
+      "Park · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Kpassè",
+      6.373711,
+      2.088566,
+      "Pazar · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Marché de Zobè",
+      6.359572,
+      2.087649,
+      "Pazar · Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Abomey",
+  "about": "Dahomey krallarının kabartmalı saraylarıyla bilinen eski başkent.",
+  "tour": [
+   "Musée Historique d'Abomey",
+   "Historical Museum of Abomey"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Musée Historique d'Abomey",
+      7.18639,
+      1.99391,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Saints Peter and Paul Cathedral of Abomey",
+      7.17844,
+      1.99256,
+      "İbadethane · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Historical Museum of Abomey",
+      7.185556,
+      1.988056,
+      "Müze · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Béhanzin statue",
+      7.184239,
+      2.007489,
+      "Anıt · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Palace Gbehanzin",
+      7.183635,
+      1.993139,
+      "Tarihî kalıntılar · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Le palais du Roi Houégbadja",
+      7.192098,
+      1.984336,
+      "Tarihî yapı · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Atelier de Tenture et temple Vodum",
+      7.183066,
+      1.993402,
+      "Müze · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Maquis Finafa",
+      7.18908,
+      1.999893,
+      "Restoran · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Bokabo",
+      7.184572,
+      1.982823,
+      "Restoran · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "LA MAISON DU LAOIN",
+      7.175279,
+      1.975946,
+      "Restoran · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "chez CICA",
+      7.186419,
+      2.007,
+      "Restoran · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafetaria chez AGBADO",
+      7.193732,
+      1.988128,
+      "Kafe · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Place Singbodji",
+      7.185839,
+      1.994668,
+      "Park · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché Houndjro",
+      7.180682,
+      1.991723,
+      "Pazar · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Marché des féticheurs",
+      7.172097,
+      2.004801,
+      "Pazar · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Établissement 2P J-C'' ESSENAME''",
+      7.182182,
+      1.99073,
+      "Alışveriş merkezi · Musée Historique d'Abomey ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ganvié",
+  "about": "Nokoué Gölü’nde kazıklar üstünde kurulu köy.",
+  "tour": [
+   "Nokoué Gölü",
+   "Maison de la francophonie"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Maison de la francophonie",
+      6.463615,
+      2.394032,
+      "Müze · Nokoué Gölü ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Mosquée Guedevié",
+      6.465331,
+      2.392375,
+      "İbadethane · Nokoué Gölü ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Église celeste Ganvie Centre Agbongamey",
+      6.465656,
+      2.394939,
+      "İbadethane · Nokoué Gölü ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Atelier d'art",
+      6.466131,
+      2.394639,
+      "Sanat galerisi · Nokoué Gölü ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "MISA ( Église Évangélique)",
+      6.47217,
+      2.389623,
+      "İbadethane · Nokoué Gölü ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "Chez Raphael",
+      6.464089,
+      2.389194,
+      "Sanat eseri · Nokoué Gölü ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Buvette chez Gnonmi",
+      6.462933,
+      2.388722,
+      "Restoran · Nokoué Gölü ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Chez Sœur Ahoho",
+      6.464606,
+      2.392391,
+      "Restoran · Nokoué Gölü ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nokoué Gölü",
+      6.432778,
+      2.425556,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Embarcadère pour Sô-Ava",
+      6.494722,
+      2.398823,
+      "Liman · Nokoué Gölü ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Centre commercial grâce divine",
+      6.465171,
+      2.389521,
+      "Alışveriş merkezi · Nokoué Gölü ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Commerce",
+      6.473391,
+      2.392563,
+      "Alışveriş merkezi · Nokoué Gölü ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Grand-Popo",
+  "about": "Hindistan cevizi ağaçları arasında sakin bir sahil yerleşimi.",
+  "tour": [
+   "Villa Karo",
+   "Musée Karo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Villa Karo",
+      6.2789,
+      1.8255,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Vieux pont de Grand-Popo",
+      6.285,
+      1.844,
+      "Gezi noktası · Villa Karo ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Musée Karo",
+      6.279606,
+      1.825388,
+      "Müze · Villa Karo ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Village de Pêcheur",
+      6.270922,
+      1.794287,
+      "Gezi noktası · Villa Karo ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Mosquée Adjaha",
+      6.327071,
+      1.835417,
+      "İbadethane · Villa Karo ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Boca del Rio",
+      6.276513,
+      1.810877,
+      "Restoran · Villa Karo ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Chez Paterne",
+      6.27743,
+      1.804596,
+      "Restoran · Villa Karo ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Dieu Seul Peut Tout",
+      6.27518,
+      1.806731,
+      "Restoran · Villa Karo ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Coco Beach",
+      6.274663,
+      1.805894,
+      "Restoran · Villa Karo ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Grand-Popo Lagoon",
+      6.28975,
+      1.87145,
+      "Seyir noktası · Villa Karo ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Lagune de Grand-Popo",
+      6.291667,
+      1.883333,
+      "Seyir noktası · Villa Karo ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Île aux Oiseaux",
+      6.292295,
+      1.89018,
+      "Ada · Villa Karo ile kuş uçuşu yaklaşık 7,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Hountigonmè",
+      6.286127,
+      1.810652,
+      "Pazar · Villa Karo ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "L'heure de Dieu TCHENAWA",
+      6.274657,
+      1.805207,
+      "Alışveriş merkezi · Villa Karo ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Natitingou",
+  "about": "Atakora dağlarında, tata evlerine yakın kuzey kasabası.",
+  "tour": [
+   "Musée régional de Natitingou",
+   "Cathedral of the Immaculate Conception"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Musée régional de Natitingou",
+      10.3109,
+      1.38031,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of the Immaculate Conception",
+      10.30106,
+      1.37794,
+      "İbadethane · Musée régional de Natitingou ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Stèle de Kaba",
+      10.254444,
+      1.381389,
+      "Müze · Musée régional de Natitingou ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Mosqué central",
+      10.301667,
+      1.383714,
+      "İbadethane · Musée régional de Natitingou ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Maison BALOGOUN",
+      10.291211,
+      1.381139,
+      "Sanat eseri · Musée régional de Natitingou ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Natitingou la nuit",
+      10.308633,
+      1.351565,
+      "Gezi noktası · Musée régional de Natitingou ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Evêché de Natitingou",
+      10.290651,
+      1.382539,
+      "İbadethane · Musée régional de Natitingou ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mini Maquis",
+      10.302722,
+      1.37798,
+      "Restoran · Musée régional de Natitingou ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Restaurant Bellevue",
+      10.305952,
+      1.385517,
+      "Restoran · Musée régional de Natitingou ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Chez Nadine",
+      10.307441,
+      1.37703,
+      "Restoran · Musée régional de Natitingou ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Le Maire",
+      10.310169,
+      1.379567,
+      "Restoran · Musée régional de Natitingou ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Buvette Rehoboth",
+      10.311293,
+      1.375045,
+      "Kafe · Musée régional de Natitingou ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Bar La Terrasse",
+      10.298817,
+      1.38174,
+      "Kafe · Musée régional de Natitingou ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Happy Club - Bar & Games",
+      10.294594,
+      1.370657,
+      "Kafe · Musée régional de Natitingou ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "La Croix",
+      10.302559,
+      1.367728,
+      "Seyir noktası · Musée régional de Natitingou ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Petit Marché",
+      10.305002,
+      1.380179,
+      "Pazar · Musée régional de Natitingou ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Grand Marché de Natitingou",
+      10.308312,
+      1.381134,
+      "Pazar · Musée régional de Natitingou ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Marché de Tchoukoutou",
+      10.310301,
+      1.381086,
+      "Pazar · Musée régional de Natitingou ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

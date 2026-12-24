@@ -1,0 +1,830 @@
+[
+ {
+  "city": "Kpalimé",
+  "about": "Kahve ve kakao tepeleri, şelaleleri ve zanaat merkeziyle bilinir.",
+  "tour": [
+   "Holy Spirit Cathedral, Kpalimé",
+   "Place du 30 Aout"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Spirit Cathedral, Kpalimé",
+      6.908576,
+      0.63073,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chateau Vial",
+      6.93461,
+      0.623475,
+      "Gezi noktası · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Place du 30 Aout",
+      6.905498,
+      0.633318,
+      "Anıt · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Temple de Victoire",
+      6.90348,
+      0.636579,
+      "İbadethane · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Monument aux morts",
+      6.901792,
+      0.633929,
+      "Anıt · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Menuiserie",
+      6.907655,
+      0.632186,
+      "Sanat eseri · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Béthel Art",
+      6.911947,
+      0.630963,
+      "Sanat galerisi · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "le bon vivant (new adresse)",
+      6.917464,
+      0.628211,
+      "Restoran · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "IZE",
+      6.924632,
+      0.62842,
+      "Restoran · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Asanka havana",
+      6.919669,
+      0.630802,
+      "Restoran · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Restaurant MAWUNYO",
+      6.923328,
+      0.629997,
+      "Restoran · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "gomido",
+      6.903938,
+      0.63386,
+      "Kafe · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Cyber",
+      6.907389,
+      0.630228,
+      "Kafe · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "CAFETARIA AC",
+      6.904204,
+      0.638913,
+      "Kafe · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kamalo Falls",
+      6.95207,
+      0.59788,
+      "Seyir noktası · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Mélakouto",
+      6.93,
+      0.5792,
+      "Tepe · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Flower Jardin",
+      6.917326,
+      0.624708,
+      "Bahçe · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Yesuvito",
+      6.904518,
+      0.632041,
+      "Park · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Market of Kpalimé",
+      6.9107,
+      0.6324,
+      "Pazar · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Grand Marché de Kpalimé",
+      6.906169,
+      0.633892,
+      "Pazar · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "SAMEX",
+      6.910105,
+      0.631827,
+      "Mağaza · Holy Spirit Cathedral, Kpalimé ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Togoville",
+  "about": "Togo Gölü kıyısında, vodun geleneği ve kilisesiyle tanınan kasaba.",
+  "tour": [
+   "cathédrale Notre-Dame du Lac Togo, Togoville",
+   "Mosqué d'Agbodrafo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "cathédrale Notre-Dame du Lac Togo, Togoville",
+      6.23231,
+      1.47761,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wood Home",
+      6.203819,
+      1.476846,
+      "Müze · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Nouvelle Eglise Catholique",
+      6.206341,
+      1.482022,
+      "İbadethane · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Mosqué d'Agbodrafo",
+      6.208288,
+      1.476851,
+      "İbadethane · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Marie Claire",
+      6.210975,
+      1.478965,
+      "Restoran · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Auberge Du Lac",
+      6.216895,
+      1.450346,
+      "Restoran · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Restaurant Résidence Moeris",
+      6.213226,
+      1.452599,
+      "Restoran · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Miva Du Nu",
+      6.237735,
+      1.476631,
+      "Hızlı yemek · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché de Togoville",
+      6.245772,
+      1.481749,
+      "Pazar · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Centre Adanu",
+      6.231443,
+      1.477468,
+      "Hediyelik eşya · cathédrale Notre-Dame du Lac Togo, Togoville ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kara",
+  "about": "Kuzey yaylalarının merkezi, Koutammakou evlerine giden yol.",
+  "tour": [
+   "Cathedral of St. Peter and St. Paul of Kara",
+   "Place Gnassingbé Eyadéma"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of St. Peter and St. Paul of Kara",
+      9.552764,
+      1.18883,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kara Bölge Müzesi",
+      9.560589,
+      1.181108,
+      "Müze · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Place Gnassingbé Eyadéma",
+      9.55,
+      1.19,
+      "Anıt · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Palais des congrès de Kara",
+      9.560398,
+      1.180215,
+      "Anıt · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Grande mosquee Taohid",
+      9.542928,
+      1.18567,
+      "İbadethane · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Place de la Victoire",
+      9.559502,
+      1.182269,
+      "Anıt · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Eglise Temple de Reveil",
+      9.552318,
+      1.210186,
+      "İbadethane · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Marox",
+      9.553635,
+      1.185515,
+      "Restoran · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Cantine de la CNSS",
+      9.554942,
+      1.185037,
+      "Restoran · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Kara-pizza restaurant",
+      9.557745,
+      1.187763,
+      "Restoran · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "chez navi",
+      9.546335,
+      1.190348,
+      "Restoran · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafétéria",
+      9.551625,
+      1.189506,
+      "Kafe · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Super Kfet l'Elysée N°1",
+      9.549831,
+      1.191496,
+      "Kafe · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Cafétéria la Douceur N°2",
+      9.562199,
+      1.202692,
+      "Kafe · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "sculterie",
+      9.548959,
+      1.183847,
+      "Seyir noktası · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "camel",
+      9.546626,
+      1.19199,
+      "Mağaza · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "TOGOGRAIN",
+      9.54843,
+      1.194468,
+      "Mağaza · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "marche de wakada",
+      9.544197,
+      1.172994,
+      "Pazar · Cathedral of St. Peter and St. Paul of Kara ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Atakpamé",
+  "about": "Tepelere kurulmuş dokumacılar kenti.",
+  "tour": [
+   "Atakpamé Cathedral of Our Lady of the Trinity",
+   "Monument des martires"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Atakpamé Cathedral of Our Lady of the Trinity",
+      7.521528,
+      1.139185,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jumelage Niort Atakpamé",
+      7.524538,
+      1.131672,
+      "Anıt · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Monument des martires",
+      7.519268,
+      1.143909,
+      "Anıt · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "ONG STADD",
+      7.520528,
+      1.137214,
+      "Anıt · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "La Delivrance",
+      7.525277,
+      1.129167,
+      "İbadethane · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Pentecôte",
+      7.523788,
+      1.13112,
+      "İbadethane · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Maquis la bonne bouffe",
+      7.535291,
+      1.105,
+      "Restoran · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "DOKI",
+      7.530925,
+      1.121351,
+      "Restoran · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Café restau Jérusalem",
+      7.53042,
+      1.12119,
+      "Restoran · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Oupidja Naamon",
+      7.530505,
+      1.123749,
+      "Restoran · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafeteria Djiffa",
+      7.52107,
+      1.147631,
+      "Kafe · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Ets Gnimassou",
+      7.539524,
+      1.146237,
+      "Kafe · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Any Oluwa",
+      7.539913,
+      1.146124,
+      "Fırın · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Loboto",
+      7.4825,
+      1.1125,
+      "Tepe · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Park Fontaine Omidoudou",
+      7.529319,
+      1.127204,
+      "Park · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "BLAKPA (GRAND MARCHÉ)",
+      7.532116,
+      1.121963,
+      "Pazar · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Librairies Bon Pasteur",
+      7.529782,
+      1.124543,
+      "Kitapçı · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Librairie bel oiseaux",
+      7.533207,
+      1.124248,
+      "Kitapçı · Atakpamé Cathedral of Our Lady of the Trinity ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Aného",
+  "about": "Lagünle okyanus arasında, eski Alman başkenti.",
+  "tour": [
+   "Saint-Pierre-et-Saint-Paul d'Aného cathedral",
+   "Memorial d'Adokoin Kpadji"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint-Pierre-et-Saint-Paul d'Aného cathedral",
+      6.231201,
+      1.593056,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Temple Nazareth",
+      6.235101,
+      1.605034,
+      "İbadethane · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Memorial d'Adokoin Kpadji",
+      6.228926,
+      1.601445,
+      "Anıt · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Monument de Jesus",
+      6.237821,
+      1.609975,
+      "Anıt · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Place Akofin",
+      6.228611,
+      1.602405,
+      "Tiyatro · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Paroisse d'ADJIDO CANAAN",
+      6.236818,
+      1.606472,
+      "İbadethane · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Galerie Africa Ligth",
+      6.229283,
+      1.603425,
+      "Sanat galerisi · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Le Monument",
+      6.229107,
+      1.602395,
+      "Restoran · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "RESTAURANT MIADJOE COCO BAR",
+      6.230798,
+      1.603414,
+      "Restoran · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Les SAINTS INNOCENTS",
+      6.234371,
+      1.605645,
+      "Hızlı yemek · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Don de Dieu",
+      6.22811,
+      1.596644,
+      "Kafe · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Cyber Virthis plus",
+      6.226745,
+      1.587385,
+      "Kafe · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Cyber café God Will",
+      6.238434,
+      1.617249,
+      "Kafe · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Vogan",
+      6.2825,
+      1.5639,
+      "Seyir noktası · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marche Municipal Ablodessime",
+      6.236024,
+      1.607979,
+      "Pazar · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "ETS HAOJIA et Fils",
+      6.236578,
+      1.608161,
+      "Mağaza · Saint-Pierre-et-Saint-Paul d'Aného cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sokodé",
+  "about": "Tem kültürü ve ateş dansıyla bilinen orta kent.",
+  "tour": [
+   "Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé",
+   "Rond-point Sokodé"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé",
+      8.989052,
+      1.136616,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rond-point Sokodé",
+      8.985912,
+      1.140261,
+      "Anıt · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Centre National de Tissage",
+      8.981843,
+      1.13811,
+      "Müze · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "EGLISE CATHEDRALE",
+      8.988424,
+      1.135776,
+      "İbadethane · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Grande Mosquée de Kpangalam",
+      9.004075,
+      1.135481,
+      "İbadethane · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Centre Padre Francisco",
+      8.975008,
+      1.158403,
+      "Sanat galerisi · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Escale Utile",
+      8.970853,
+      1.136404,
+      "Restoran · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Bon Coin Foufou Bar",
+      8.981615,
+      1.139681,
+      "Restoran · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "La Transparence",
+      8.970975,
+      1.136919,
+      "Restoran · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "RESTO KENANHILDA",
+      8.985748,
+      1.141103,
+      "Restoran · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Bazzar Tchanada",
+      8.989706,
+      1.133888,
+      "Kafe · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Moulin à ventilo",
+      8.992472,
+      1.159803,
+      "Fırın · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "CAFETERIAT CHOCO CHOCO",
+      8.979199,
+      1.154246,
+      "Kafe · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Petit Marché",
+      8.987332,
+      1.141972,
+      "Pazar · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "ETS AL-HERI",
+      8.985356,
+      1.141747,
+      "Mağaza · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Marché de Betail",
+      8.987449,
+      1.142696,
+      "Pazar · Cathedral of Sainte-Thérèse-de-l'Enfant-Jesus in Sokodé ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

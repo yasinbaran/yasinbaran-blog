@@ -1,0 +1,898 @@
+[
+ {
+  "city": "Agra",
+  "about": "Tac Mahal ve Agra Kalesi’nin Yamuna Nehri’ne baktığı şehir.",
+  "tour": [
+   "Tac Mahal",
+   "Mehtab Bagh"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tac Mahal",
+      27.175,
+      78.041944,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Agra Kalesi",
+      27.179583,
+      78.021297,
+      "Tarihî yapı · Tac Mahal ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Cuma Camii",
+      27.181944,
+      78.016111,
+      "İbadethane · Tac Mahal ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Mirza Gıyas Bey Türbesi",
+      27.1925,
+      78.031389,
+      "İbadethane · Tac Mahal ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Musamman Burj",
+      27.1789,
+      78.0236,
+      "Gezi noktası · Tac Mahal ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Cihangir Mahal",
+      27.177889,
+      78.023,
+      "Tarihî yapı · Tac Mahal ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Chini Ka Rauza",
+      27.200833,
+      78.034167,
+      "Anıt · Tac Mahal ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Kesar",
+      27.171821,
+      78.017918,
+      "Restoran · Tac Mahal ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Pankhuri Restaurant",
+      27.179318,
+      78.005489,
+      "Restoran · Tac Mahal ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "GMB restaurant",
+      27.166643,
+      78.001074,
+      "Restoran · Tac Mahal ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Rak darbar restaurant",
+      27.166829,
+      78.014511,
+      "Restoran · Tac Mahal ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Saad Local Baazar",
+      27.160557,
+      78.011454,
+      "Şekerleme dükkânı · Tac Mahal ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "G MB Sweet Shop",
+      27.176092,
+      77.988982,
+      "Şekerleme dükkânı · Tac Mahal ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Sweets House",
+      27.189263,
+      78.030396,
+      "Şekerleme dükkânı · Tac Mahal ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Taj View Point",
+      27.171654,
+      78.046065,
+      "Seyir noktası · Tac Mahal ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mehtab Bagh",
+      27.179722,
+      78.041944,
+      "Bahçe · Tac Mahal ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Paliwal Park",
+      27.200556,
+      78.014167,
+      "Park · Tac Mahal ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Saraswati Garden",
+      27.184968,
+      78.002184,
+      "Park · Tac Mahal ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Raja Mandi",
+      27.189439,
+      78.000623,
+      "Pazar · Tac Mahal ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Sabji Mandi",
+      27.176092,
+      77.988612,
+      "Pazar · Tac Mahal ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Kinari Bazar",
+      27.181895,
+      78.01176,
+      "Pazar · Tac Mahal ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jaipur",
+  "about": "Hava Mahal ve pembe cepheli çarşılarıyla Racastan’ın başkenti.",
+  "tour": [
+   "Rüzgâr Sarayı",
+   "Govind Devji Temple"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rüzgâr Sarayı",
+      26.924,
+      75.82672,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jantar Mantar, Jaipur",
+      26.924722,
+      75.825,
+      "Gezi noktası · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "City Palace",
+      26.9255,
+      75.8236,
+      "Tarihî yapı · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Albert Hall Museum",
+      26.9118,
+      75.8195,
+      "Müze · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Govind Devji Temple",
+      26.92883,
+      75.82403,
+      "İbadethane · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Nahargarh Fort",
+      26.939946,
+      75.816768,
+      "Tarihî yapı · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Su Sarayı",
+      26.953333,
+      75.846111,
+      "Tarihî yapı · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "LMB",
+      26.9196,
+      75.8256,
+      "Restoran · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Natraj",
+      26.91625,
+      75.81126,
+      "Restoran · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Jal Mahal",
+      26.916,
+      75.8102,
+      "Restoran · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Old Take Away",
+      26.9162,
+      75.8081,
+      "Restoran · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sahu Ki Chai",
+      26.918392,
+      75.821312,
+      "Kafe · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Anokhi Cafe",
+      26.911,
+      75.798,
+      "Kafe · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "India Coffe Housepk look ii",
+      26.917162,
+      75.81459,
+      "Kafe · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Man Sagar Lake",
+      26.956111,
+      75.846111,
+      "Seyir noktası · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "rooftop view",
+      26.924093,
+      75.82077,
+      "Seyir noktası · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Chhoti roundabout view",
+      26.924203,
+      75.818619,
+      "Seyir noktası · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ram Niwas Garden",
+      26.9153,
+      75.8187,
+      "Bahçe · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Zoological Garden",
+      26.912236,
+      75.821436,
+      "Bahçe · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Central Park",
+      26.904008,
+      75.808915,
+      "Park · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sari market",
+      26.92228,
+      75.826339,
+      "Pazar · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Jayanti Market",
+      26.91666,
+      75.80891,
+      "Pazar · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Sikar House , Jaipur",
+      26.930631,
+      75.804564,
+      "Pazar · Rüzgâr Sarayı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Varanasi",
+  "about": "Ganj’a inen basamaklarında gün doğumunun izlendiği kutsal şehir.",
+  "tour": [
+   "Gyanvapi Camii",
+   "Manikarnika Ghat"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gyanvapi Camii",
+      25.31125,
+      83.01043,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Durga Mandir",
+      25.2886,
+      82.9993,
+      "Gezi noktası · Gyanvapi Camii ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Panchganga Ghat",
+      25.31502,
+      83.01789,
+      "Gezi noktası · Gyanvapi Camii ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Dashashwamedh Ghat",
+      25.30818,
+      83.00993,
+      "Gezi noktası · Gyanvapi Camii ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Manikarnika Ghat",
+      25.31087,
+      83.01409,
+      "Gezi noktası · Gyanvapi Camii ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Assi Ghat",
+      25.28865,
+      83.00676,
+      "Gezi noktası · Gyanvapi Camii ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Bharat Mata Temple",
+      25.31725,
+      82.9893,
+      "İbadethane · Gyanvapi Camii ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Keshari",
+      25.309289,
+      83.007658,
+      "Restoran · Gyanvapi Camii ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Marwadi Bhojanalay",
+      25.31184,
+      83.01092,
+      "Restoran · Gyanvapi Camii ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Phulwari Restaurant",
+      25.309963,
+      83.007197,
+      "Restoran · Gyanvapi Camii ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Kashi Chat",
+      25.309352,
+      83.006247,
+      "Restoran · Gyanvapi Camii ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Blue Lassi Shop",
+      25.312373,
+      83.011354,
+      "Kafe · Gyanvapi Camii ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Shiva cafe & German bakery",
+      25.30266,
+      83.007261,
+      "Kafe · Gyanvapi Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Lucy's Heritage Cafe",
+      25.303324,
+      83.008296,
+      "Kafe · Gyanvapi Camii ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lahartara Pond",
+      25.314665,
+      82.968863,
+      "Seyir noktası · Gyanvapi Camii ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "lotus lake",
+      25.262798,
+      82.989146,
+      "Su kıyısı · Gyanvapi Camii ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Colony Park",
+      25.293886,
+      83.002079,
+      "Park · Gyanvapi Camii ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Shaheed Udhyan Park",
+      25.312844,
+      82.987638,
+      "Park · Gyanvapi Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Ratnakar Park",
+      25.295264,
+      83.00438,
+      "Park · Gyanvapi Camii ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pdr Mall",
+      25.310055,
+      83.002814,
+      "Mağaza · Gyanvapi Camii ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Gowdalia Chowk",
+      25.3103,
+      82.9674,
+      "Alışveriş · Gyanvapi Camii ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "IP Vijaya Mall",
+      25.297558,
+      83.001124,
+      "Alışveriş merkezi · Gyanvapi Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mumbai",
+  "about": "Hindistan Kapısı, Viktorya dönemi garı ve Marine Drive’ıyla Arap Denizi kıyısındaki metropol.",
+  "tour": [
+   "Riwa Fort",
+   "Sion Hillock Fort"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Riwa Fort",
+      19.051108,
+      72.859982,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sion Hillock Fort",
+      19.04666,
+      72.86773,
+      "Tarihî yapı · Riwa Fort ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Mahim Fort",
+      19.039848,
+      72.837768,
+      "Tarihî yapı · Riwa Fort ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Siddhivinayak Temple, Mumbai",
+      19.01692,
+      72.830409,
+      "İbadethane · Riwa Fort ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Nita Mukesh Ambani Cultural Centre",
+      19.065129,
+      72.866581,
+      "Sanat galerisi · Riwa Fort ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Mount Mary Church",
+      19.046667,
+      72.8225,
+      "İbadethane · Riwa Fort ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Chaitya Bhoomi",
+      19.025,
+      72.833889,
+      "Anıt · Riwa Fort ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Origami Japanese & Korean Restaurant",
+      19.061114,
+      72.868152,
+      "Restoran · Riwa Fort ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Metro",
+      19.060465,
+      72.872781,
+      "Restoran · Riwa Fort ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Saheel Restaurant",
+      19.047408,
+      72.860727,
+      "Restoran · Riwa Fort ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Kyma",
+      19.060374,
+      72.865368,
+      "Restoran · Riwa Fort ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Instaa",
+      19.041937,
+      72.861189,
+      "Kafe · Riwa Fort ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Metro Bakery and Confectionery Works",
+      19.07021,
+      72.881042,
+      "Fırın · Riwa Fort ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "The cake house",
+      19.045198,
+      72.84752,
+      "Kafe · Riwa Fort ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mahim Bay",
+      19.03,
+      72.825,
+      "Seyir noktası · Riwa Fort ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Bandstand promenade",
+      19.05435,
+      72.822758,
+      "Seyir noktası · Riwa Fort ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Antop Hill",
+      19.02076,
+      72.865255,
+      "Tepe · Riwa Fort ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shivaji Park",
+      19.026722,
+      72.838047,
+      "Park · Riwa Fort ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Kings Circle",
+      19.026896,
+      72.855631,
+      "Bahçe · Riwa Fort ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "BEST Garden",
+      19.044046,
+      72.863157,
+      "Park · Riwa Fort ile kuş uçuşu yaklaşık 850 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dinesh Stores",
+      19.042343,
+      72.863297,
+      "Mağaza · Riwa Fort ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Hindustan Unilever",
+      19.113744,
+      72.855436,
+      "Pazar · Riwa Fort ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Mahila Fish Market, Mahim",
+      19.040401,
+      72.843985,
+      "Pazar · Riwa Fort ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kolkata",
+  "about": "Kitapçıları, tatlıcıları ve Victoria Memorial’ıyla doğunun kültür merkezi.",
+  "tour": [
+   "Indian Museum",
+   "Tipu Sultan Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Indian Museum",
+      22.558056,
+      88.350833,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Howrah Bridge",
+      22.58527,
+      88.34694,
+      "Gezi noktası · Indian Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Marble Palace",
+      22.582378,
+      88.360143,
+      "Müze · Indian Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Jorasanko Thakur Bari",
+      22.585,
+      88.3592,
+      "Tarihî yapı · Indian Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Lok Bhavan",
+      22.567261,
+      88.34752,
+      "Tarihî yapı · Indian Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Tipu Sultan Mosque",
+      22.565518,
+      88.352093,
+      "İbadethane · Indian Museum ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Nakhoda Masjid",
+      22.576389,
+      88.355833,
+      "İbadethane · Indian Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Shree Ram Dhaba",
+      22.579333,
+      88.358933,
+      "Restoran · Indian Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Sea Voi Eating House",
+      22.573622,
+      88.356364,
+      "Restoran · Indian Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Bharat Biryani",
+      22.572111,
+      88.352399,
+      "Restoran · Indian Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Thakur Mahal",
+      22.581007,
+      88.35623,
+      "Restoran · Indian Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Paramount Juices & Shakes",
+      22.574033,
+      88.364555,
+      "Kafe · Indian Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Sen Sweets",
+      22.564061,
+      88.367962,
+      "Şekerleme dükkânı · Indian Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "KC Das Sweet Shop",
+      22.565468,
+      88.351509,
+      "Şekerleme dükkânı · Indian Museum ile kuş uçuşu yaklaşık 830 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rabindra Sarobar",
+      22.511016,
+      88.359706,
+      "Seyir noktası · Indian Museum ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Mirania Lake",
+      22.534117,
+      88.392295,
+      "Su kıyısı · Indian Museum ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Maidan",
+      22.551389,
+      88.347222,
+      "Park · Indian Museum ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Sradhananda Park",
+      22.572368,
+      88.36727,
+      "Park · Indian Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Lebutala Children's Park",
+      22.565854,
+      88.3658,
+      "Park · Indian Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kole Market",
+      22.566226,
+      88.368203,
+      "Pazar · Indian Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "SS Hogg Market",
+      22.560316,
+      88.352255,
+      "Pazar · Indian Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Kolkata New market",
+      22.560152,
+      88.352957,
+      "Pazar · Indian Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,856 @@
+[
+ {
+  "city": "Luksor",
+  "about": "Karnak’tan Krallar Vadisi’ne Nil’in iki yakasına yayılan antik Teb.",
+  "tour": [
+   "Luksor Tapınağı",
+   "Luxor Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Luksor Tapınağı",
+      25.7,
+      32.639167,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Karnak tapınak kompleksi",
+      25.718333,
+      32.658333,
+      "Tarihî kalıntılar · Luksor Tapınağı ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Luxor Museum",
+      25.707725,
+      32.644489,
+      "Müze · Luksor Tapınağı ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Teb",
+      25.720556,
+      32.610278,
+      "Tarihî kalıntılar · Luksor Tapınağı ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Ramesseum",
+      25.727778,
+      32.610556,
+      "Tarihî kalıntılar · Luksor Tapınağı ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Deir el-Bahari",
+      25.7375,
+      32.6075,
+      "Tarihî kalıntılar · Luksor Tapınağı ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Teb Nekropolü",
+      25.733333,
+      32.6,
+      "Tarihî kalıntılar · Luksor Tapınağı ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Assad younan",
+      25.70072,
+      32.649066,
+      "Restoran · Luksor Tapınağı ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Chez Omar / Egyptian Corner",
+      25.701958,
+      32.643766,
+      "Restoran · Luksor Tapınağı ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Oum Hashim",
+      25.702238,
+      32.643975,
+      "Restoran · Luksor Tapınağı ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Al Mina",
+      25.709948,
+      32.638911,
+      "Restoran · Luksor Tapınağı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffee Shop Aal al‑Bayt",
+      25.701653,
+      32.643144,
+      "Kafe · Luksor Tapınağı ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Abo Eltaher",
+      25.695882,
+      32.641749,
+      "Kafe · Luksor Tapınağı ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Ghoreya Cafe",
+      25.715066,
+      32.649329,
+      "Kafe · Luksor Tapınağı ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kutsal Göl",
+      25.716806,
+      32.658754,
+      "Su kıyısı · Luksor Tapınağı ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Karnak Park",
+      25.717594,
+      32.651474,
+      "Park · Luksor Tapınağı ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Touist Market",
+      25.700232,
+      32.641872,
+      "Pazar · Luksor Tapınağı ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Fruit & Vegetable Market",
+      25.692788,
+      32.638852,
+      "Pazar · Luksor Tapınağı ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Shopping Center",
+      25.688336,
+      32.638358,
+      "Pazar · Luksor Tapınağı ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Asvan",
+  "about": "Philae Tapınağı ve felukalarıyla Nil’in en sakin kenti.",
+  "tour": [
+   "Unfinished Obelisk",
+   "Nübye Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Unfinished Obelisk",
+      24.0769,
+      32.8954,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Elefantin",
+      24.091,
+      32.89,
+      "Müze · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Nübye Müzesi",
+      24.0791,
+      32.8885,
+      "Müze · Unfinished Obelisk ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Mausoleum of Mohammed Shah Aga Khan",
+      24.088333,
+      32.878889,
+      "Gezi noktası · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Seheyl Island",
+      24.06,
+      32.871111,
+      "Gezi noktası · Unfinished Obelisk ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Kubbet el-Hawa",
+      24.1025,
+      32.888889,
+      "Gezi noktası · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Aswan Museum",
+      24.0847,
+      32.8867,
+      "Müze · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aswan Moon",
+      24.090505,
+      32.894964,
+      "Restoran · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Panorama",
+      24.086158,
+      32.891717,
+      "Restoran · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Chef Khalil",
+      24.098503,
+      32.901588,
+      "Restoran · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Al-Masry Restaurant",
+      24.092582,
+      32.899319,
+      "Restoran · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "King Jamaica restaurant & Cafe and breakfast",
+      24.089343,
+      32.890978,
+      "Kafe · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Nubian dreams restaurant & cafe",
+      24.089451,
+      32.89048,
+      "Kafe · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "B.Laban Aswan",
+      24.091707,
+      32.896001,
+      "Şekerleme dükkânı · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gebel Tingar",
+      24.085278,
+      32.868056,
+      "Tepe · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kitchener Adası",
+      24.093611,
+      32.886944,
+      "Bahçe · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Ferial Gardens",
+      24.08354,
+      32.88904,
+      "Bahçe · Unfinished Obelisk ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Peace Park",
+      24.09964,
+      32.8996,
+      "Park · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aswan Market",
+      24.095693,
+      32.899777,
+      "Pazar · Unfinished Obelisk ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Grand Mall BenZion",
+      24.090757,
+      32.895657,
+      "Alışveriş merkezi · Unfinished Obelisk ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "İskenderiye",
+  "about": "Kayıtbay Kalesi ve yeni kütüphanesiyle Akdeniz limanı.",
+  "tour": [
+   "Yeni İskenderiye Kütüphanesi",
+   "Alexandria National Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yeni İskenderiye Kütüphanesi",
+      31.208889,
+      29.909167,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Alexandria National Museum",
+      31.2011,
+      29.9132,
+      "Müze · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Graeco-Roman Museum",
+      31.1993,
+      29.9069,
+      "Müze · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kom el-Dikka",
+      31.194612,
+      29.904097,
+      "Gezi noktası · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Kayıtbay Kalesi",
+      31.213,
+      29.8852,
+      "Tarihî yapı · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Ebu’l-Abbas el-Mürsî Camii",
+      31.205609,
+      29.882246,
+      "İbadethane · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Pompey's Pillar",
+      31.182494,
+      29.896453,
+      "Gezi noktası · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Gaby au Ritrovo",
+      31.196641,
+      29.902467,
+      "Restoran · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Foul Mohamed Ahmed",
+      31.200156,
+      29.900644,
+      "Restoran · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Athineos",
+      31.202076,
+      29.901191,
+      "Restoran · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Trianon",
+      31.200473,
+      29.900027,
+      "Restoran · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe de la Paix",
+      31.20306,
+      29.90237,
+      "Kafe · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Robusta",
+      31.196963,
+      29.905611,
+      "Kafe · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Cilantro",
+      31.208535,
+      29.907618,
+      "Kafe · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Mariout",
+      31.1575,
+      29.904444,
+      "Seyir noktası · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Double decker bus ride along the Corniche",
+      31.208812,
+      29.882288,
+      "Seyir noktası · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Swan Lake",
+      31.205548,
+      29.946252,
+      "Su kıyısı · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shallalat Gardens",
+      31.203333,
+      29.913889,
+      "Park · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Al Khartoum Square",
+      31.201446,
+      29.907703,
+      "Park · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "El Selsela Park",
+      31.209874,
+      29.907998,
+      "Bahçe · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mahatet Masr Produce, Poultry, and Fish",
+      31.191121,
+      29.902473,
+      "Pazar · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Bab Omar Pasha Produce, Poultry, and Fish",
+      31.189529,
+      29.901507,
+      "Pazar · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Kamal hamode antiques",
+      31.194095,
+      29.899351,
+      "Antikacı · Yeni İskenderiye Kütüphanesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hurgada",
+  "about": "Kızıldeniz resiflerine açılan dalış ve sahil kenti.",
+  "tour": [
+   "Al-Mina Mosque",
+   "El Sakia Beach"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Al-Mina Mosque",
+      27.229611,
+      33.842861,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Saint Shenouda Coptic Orthodox Church",
+      27.254372,
+      33.814848,
+      "İbadethane · Al-Mina Mosque ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Hurghada Museum",
+      27.159978,
+      33.82136,
+      "Müze · Al-Mina Mosque ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ],
+     [
+      "Star Fish",
+      27.228708,
+      33.839039,
+      "Anıt · Al-Mina Mosque ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Anemone Beach",
+      27.212174,
+      33.843266,
+      "Sanat eseri · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Moschee",
+      27.217154,
+      33.835643,
+      "İbadethane · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "mobark 2",
+      27.196277,
+      33.829683,
+      "Gezi noktası · Al-Mina Mosque ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Acropolis Greek Taverna",
+      27.217977,
+      33.838142,
+      "Restoran · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Abo Adam",
+      27.218261,
+      33.837183,
+      "Restoran · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Kahramana",
+      27.224911,
+      33.840879,
+      "Restoran · Al-Mina Mosque ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Charly’s Hot Stone Steak Hurghada",
+      27.212679,
+      33.841528,
+      "Restoran · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Syrian Bakery",
+      27.216318,
+      33.837739,
+      "Kafe · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Praha Cafe",
+      27.21378,
+      33.83926,
+      "Kafe · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "World of Sweets",
+      27.223451,
+      33.837204,
+      "Şekerleme dükkânı · Al-Mina Mosque ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "El Sakia Beach",
+      27.221206,
+      33.842636,
+      "Plaj · Al-Mina Mosque ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Orange Beach",
+      27.212997,
+      33.842632,
+      "Plaj · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "El Sawaky Beach",
+      27.259237,
+      33.824132,
+      "Plaj · Al-Mina Mosque ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nasr st Gardens",
+      27.25844,
+      33.809234,
+      "Bahçe · Al-Mina Mosque ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marina Bazar",
+      27.227577,
+      33.842188,
+      "Pazar · Al-Mina Mosque ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Fish Market",
+      27.22898,
+      33.84237,
+      "Pazar · Al-Mina Mosque ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "La Passage",
+      27.215256,
+      33.838824,
+      "Alışveriş merkezi · Al-Mina Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dahab",
+  "about": "Mavi Çukur’a yakın, sahil kafeleriyle bilinen Sina kasabası.",
+  "tour": [
+   "Mashraba",
+   "Laguna Beach"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mashraba",
+      28.491665,
+      34.51462,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Al Hoda Mosque",
+      28.494182,
+      34.513839,
+      "İbadethane · Mashraba ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Nabataens Port",
+      28.494134,
+      34.517182,
+      "Tarihî yapı · Mashraba ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "grotto",
+      28.513349,
+      34.494007,
+      "Gezi noktası · Mashraba ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Big Mosque",
+      28.511355,
+      34.514446,
+      "İbadethane · Mashraba ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Doplhins",
+      28.486242,
+      34.509489,
+      "Sanat eseri · Mashraba ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tota Restaurant",
+      28.499957,
+      34.517798,
+      "Restoran · Mashraba ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "El Dorado",
+      28.504464,
+      34.519783,
+      "Restoran · Mashraba ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Art Cafe Amanda",
+      28.503167,
+      34.519955,
+      "Restoran · Mashraba ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Shark",
+      28.49826,
+      34.517793,
+      "Restoran · Mashraba ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Yalla Bar",
+      28.498929,
+      34.518678,
+      "Kafe · Mashraba ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Leila's Bakery",
+      28.500197,
+      34.516125,
+      "Kafe · Mashraba ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Athanor Pizza",
+      28.499787,
+      34.519864,
+      "Kafe · Mashraba ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Lagoon",
+      28.475,
+      34.503,
+      "Seyir noktası · Mashraba ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Khalīj al Qārah",
+      28.476667,
+      34.493333,
+      "Seyir noktası · Mashraba ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Laguna Beach",
+      28.48,
+      34.513,
+      "Plaj · Mashraba ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Eel Garden",
+      28.506,
+      34.52,
+      "Bahçe · Mashraba ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Ali Enb Abi Taleb Garden",
+      28.505609,
+      34.518029,
+      "Bahçe · Mashraba ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Family bed",
+      28.509489,
+      34.515615,
+      "Mağaza · Mashraba ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "New Ramses Dahab Mall",
+      28.492324,
+      34.513598,
+      "Alışveriş merkezi · Mashraba ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Book Shop",
+      28.496237,
+      34.516618,
+      "Kitapçı · Mashraba ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

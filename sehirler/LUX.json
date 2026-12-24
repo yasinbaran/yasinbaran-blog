@@ -1,0 +1,462 @@
+[
+ {
+  "city": "Echternach",
+  "about": "Müllerthal patikalarına açılan, manastır çevresinde büyümüş ülkenin eski kentlerinden.",
+  "tour": [
+   "Lac d'Echternach",
+   "Roman Villa"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lac d'Echternach",
+      49.7991,
+      6.4133,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roman Villa",
+      49.80391,
+      6.41178,
+      "Gezi noktası · Lac d'Echternach ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Lauterborn Castle",
+      49.796111,
+      6.387222,
+      "Tarihî yapı · Lac d'Echternach ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Breechkaul",
+      49.81563,
+      6.35855,
+      "Tiyatro · Lac d'Echternach ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Église Sainte Catherine",
+      49.78682,
+      6.44272,
+      "İbadethane · Lac d'Echternach ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Église Sainte-Marie-Madeleine",
+      49.783673,
+      6.471548,
+      "İbadethane · Lac d'Echternach ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Chapelle de l'Assomption de la Bienheureuse-Vierge-Marie",
+      49.784222,
+      6.498222,
+      "İbadethane · Lac d'Echternach ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Nonnemillen",
+      49.80566,
+      6.40596,
+      "Restoran · Lac d'Echternach ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Rizelli",
+      49.804947,
+      6.404461,
+      "Restoran · Lac d'Echternach ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Lakeside",
+      49.803192,
+      6.408205,
+      "Restoran · Lac d'Echternach ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "de grénge Schapp",
+      49.799328,
+      6.41557,
+      "Hızlı yemek · Lac d'Echternach ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "AD Delhaize Echternach",
+      49.80537,
+      6.40637,
+      "Alışveriş · Lac d'Echternach ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Nonnenmillen Center",
+      49.805079,
+      6.405292,
+      "Alışveriş merkezi · Lac d'Echternach ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Vianden",
+  "about": "Our vadisine bakan şatosu ve ona çıkan telesiyejiyle bilinen küçük kasaba.",
+  "tour": [
+   "Vianden Pumped Storage Plant",
+   "Chapelle Saint-Jean-Évangéliste"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Vianden Pumped Storage Plant",
+      49.95,
+      6.178056,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Brandenbourg Kalesi",
+      49.911667,
+      6.137778,
+      "Tarihî yapı · Vianden Pumped Storage Plant ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Bettendorf Kalesi",
+      49.875833,
+      6.220556,
+      "Tarihî yapı · Vianden Pumped Storage Plant ile kuş uçuşu yaklaşık 8,8 km mesafede."
+     ],
+     [
+      "Chapelle Saint-Jean-Évangéliste",
+      49.92516,
+      6.17228,
+      "İbadethane · Vianden Pumped Storage Plant ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Chapelle Saint-Aubin",
+      49.95948,
+      6.14172,
+      "İbadethane · Vianden Pumped Storage Plant ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Herrenberg",
+      49.883333,
+      6.166667,
+      "Tepe · Vianden Pumped Storage Plant ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ],
+     [
+      "Fuerner Knupp",
+      49.923902,
+      6.197142,
+      "Seyir noktası · Vianden Pumped Storage Plant ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Esch-sur-Alzette",
+  "about": "Çelik geçmişini Belval’deki yüksek fırınlarda gösteren güneydeki sanayi kenti.",
+  "tour": [
+   "National Resistance Museum",
+   "Bains du Parc indoor pool and sauna"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "National Resistance Museum",
+      49.4924,
+      5.97605,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Théâtre d’Esch",
+      49.49274,
+      5.97747,
+      "Tiyatro · National Resistance Museum ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Kulturfabrik Esch-sur-Alzette",
+      49.503889,
+      5.9875,
+      "Sanat galerisi · National Resistance Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "National Mining Museum, Luxembourg",
+      49.461389,
+      6.026667,
+      "Müze · National Resistance Museum ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Sanem Kalesi",
+      49.54341,
+      5.92594,
+      "Tarihî yapı · National Resistance Museum ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "Dudelange Kalesi",
+      49.4905,
+      6.060333,
+      "Tarihî yapı · National Resistance Museum ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Musée National des Mines de Fer Luxembourgeoises",
+      49.46082,
+      6.02292,
+      "Müze · National Resistance Museum ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Il Mangia",
+      49.496131,
+      5.981814,
+      "Restoran · National Resistance Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Cômo",
+      49.496138,
+      5.980344,
+      "Restoran · National Resistance Museum ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Il Belvedere",
+      49.491044,
+      5.987608,
+      "Restoran · National Resistance Museum ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Brasserie K116",
+      49.50367,
+      5.987946,
+      "Restoran · National Resistance Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Casablanca",
+      49.49294,
+      5.9782,
+      "Kafe · National Resistance Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Bar/Lounge/Café La Strada",
+      49.50034,
+      5.97698,
+      "Kafe · National Resistance Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Café Tavern um Poteau",
+      49.491727,
+      5.996196,
+      "Kafe · National Resistance Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gaalgebierg",
+      49.48475,
+      5.98562,
+      "Tepe · National Resistance Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ellergronn nature reserve",
+      49.4737,
+      5.9763,
+      "Park · National Resistance Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Bains du Parc indoor pool and sauna",
+      49.49981,
+      5.97744,
+      "Park · National Resistance Museum ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Place de Lodève",
+      49.502409,
+      5.980119,
+      "Park · National Resistance Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cactus",
+      49.5048,
+      5.9888,
+      "Alışveriş · National Resistance Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Match",
+      49.5103,
+      5.9567,
+      "Alışveriş · National Resistance Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "M&S Outlet",
+      49.4945,
+      5.982774,
+      "Mağaza · National Resistance Museum ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Clervaux",
+  "about": "Şatosunda sergilenen The Family of Man fotoğraflarıyla tanınan kuzey kasabası.",
+  "tour": [
+   "Battle of the Bulge Museum",
+   "Abbey of St. Maurice and St. Maurus"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Battle of the Bulge Museum",
+      50.05426,
+      6.02984,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Robbesscheier",
+      50.0325,
+      6.03797,
+      "Müze · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Église Saints-Côme-et-Damien",
+      50.055361,
+      6.0285,
+      "İbadethane · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Chapelle Notre-Dame de Lorette",
+      50.05972,
+      6.02519,
+      "İbadethane · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Abbey of St. Maurice and St. Maurus",
+      50.0571,
+      6.0223,
+      "Gezi noktası · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "The Family of Man",
+      50.05445,
+      6.03065,
+      "Gezi noktası · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Chapelle Sainte-Anne",
+      50.04005,
+      6.01575,
+      "İbadethane · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Les Ecuries du Parc",
+      50.05664,
+      6.02998,
+      "Restoran · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Openrice",
+      50.05376,
+      6.031253,
+      "Restoran · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Restaurant chinois Muraille de Jade",
+      50.060507,
+      6.024086,
+      "Restoran · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "A Peitesch",
+      50.0629,
+      6.0021,
+      "Restoran · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ösling",
+      50.0,
+      6.0,
+      "Tepe · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nordstrooss Shopping Mile Marnach",
+      50.0499,
+      6.0719,
+      "Alışveriş merkezi · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Au Petit Luxembourg",
+      50.054015,
+      6.031462,
+      "Hediyelik eşya · Battle of the Bulge Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,642 @@
+[
+ {
+  "city": "Počitelj",
+  "about": "Neretva’nın üstünde, taş kulesi ve basamaklı sokaklarıyla küçük bir Osmanlı yerleşimi.",
+  "tour": [
+   "Počitelj Kalesi",
+   "Walled town of Počitelj"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Počitelj Kalesi",
+      43.13533,
+      17.731574,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şişman İbrahim Paşa Camii",
+      43.134361,
+      17.731194,
+      "İbadethane · Počitelj Kalesi ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Walled town of Počitelj",
+      43.134499,
+      17.732639,
+      "Tarihî yapı · Počitelj Kalesi ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Mustafa Bey Köprüsü",
+      43.099543,
+      17.721776,
+      "Anıt · Počitelj Kalesi ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Mogorjelo",
+      43.0995,
+      17.6997,
+      "Tarihî kalıntılar · Počitelj Kalesi ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Franjo Tuđman Bridge",
+      43.108889,
+      17.706667,
+      "Gezi noktası · Počitelj Kalesi ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Latta Castle",
+      43.178125,
+      17.682343,
+      "Tarihî yapı · Počitelj Kalesi ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Počitelj",
+      43.135919,
+      17.73115,
+      "Restoran · Počitelj Kalesi ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Jelčić",
+      43.122937,
+      17.727873,
+      "Restoran · Počitelj Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Astorija",
+      43.115955,
+      17.71253,
+      "Restoran · Počitelj Kalesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Burek",
+      43.119323,
+      17.739701,
+      "Hızlı yemek · Počitelj Kalesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pekara Magistrala Počitelj",
+      43.136216,
+      17.730555,
+      "Fırın · Počitelj Kalesi ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Cafe bar Key",
+      43.113461,
+      17.707048,
+      "Kafe · Počitelj Kalesi ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Škrka Lake",
+      43.081111,
+      17.744722,
+      "Seyir noktası · Počitelj Kalesi ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Veliki Vidar",
+      43.141389,
+      17.746944,
+      "Tepe · Počitelj Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Počitelj panorama",
+      43.133629,
+      17.730786,
+      "Seyir noktası · Počitelj Kalesi ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "TC Robot Čapljina",
+      43.116813,
+      17.712514,
+      "Market · Počitelj Kalesi ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trebinje",
+  "about": "Trebišnjica kıyısında, Arslanagiç Köprüsü ve çınar gölgeli meydanıyla sakin bir güney kenti.",
+  "tour": [
+   "Arslanağa Köprüsü",
+   "Herzegovina Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Arslanağa Köprüsü",
+      42.714721,
+      18.353983,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of the Birth of Mary",
+      42.711111,
+      18.344167,
+      "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Herzegovina Museum",
+      42.711214,
+      18.347161,
+      "Müze · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Hercegovačka Gračanica",
+      42.710722,
+      18.359833,
+      "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Osman Paşa Camii, Trebinje",
+      42.710764,
+      18.346461,
+      "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Mostaći Eski Köprü",
+      42.708001,
+      18.316079,
+      "Gezi noktası · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Mičevac Kalesi",
+      42.705471,
+      18.386912,
+      "Tarihî yapı · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Vukoje",
+      42.715564,
+      18.343568,
+      "Restoran · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Harizma",
+      42.704594,
+      18.34425,
+      "Restoran · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Porto Galo",
+      42.712273,
+      18.348595,
+      "Restoran · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Vukoje -Vinogradi 2",
+      42.71997,
+      18.352742,
+      "Restoran · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Most",
+      42.705568,
+      18.343703,
+      "Kafe · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Slatka Kuća",
+      42.711224,
+      18.350483,
+      "Şekerleme dükkânı · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Pekara Kruna",
+      42.712296,
+      18.341439,
+      "Fırın · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Leotar",
+      42.745,
+      18.344167,
+      "Tepe · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gradski park",
+      42.709868,
+      18.344555,
+      "Park · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Gornje Polje",
+      42.707692,
+      18.337185,
+      "Park · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Buvlja pijaca",
+      42.70908,
+      18.347822,
+      "Pazar · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Pijaca Tini",
+      42.705374,
+      18.349818,
+      "Pazar · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Knjižara Hercegovina",
+      42.709348,
+      18.346701,
+      "Kitapçı · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jajce",
+  "about": "Şehir merkezinde iki nehrin birleştiği yerde dökülen şelalesi ve kalesiyle tanınır.",
+  "tour": [
+   "Underground church - Catacombs",
+   "Pliva Waterfall"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Underground church - Catacombs",
+      44.33953,
+      17.26828,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fortress",
+      44.34084,
+      17.2691,
+      "Tarihî yapı · Underground church - Catacombs ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Museum of the National Struggle for Liberation",
+      44.338158,
+      17.268197,
+      "Müze · Underground church - Catacombs ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Ethno museum",
+      44.3395,
+      17.2695,
+      "Müze · Underground church - Catacombs ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Jajce Mithraeum",
+      44.340762,
+      17.266034,
+      "Tarihî kalıntılar · Underground church - Catacombs ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Franciscan monastery",
+      44.3412,
+      17.2738,
+      "İbadethane · Underground church - Catacombs ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Esma Sultan Camii",
+      44.339786,
+      17.27127,
+      "İbadethane · Underground church - Catacombs ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cevab Dzinica Dedo",
+      44.33834,
+      17.271241,
+      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Konoba Slapovi",
+      44.345658,
+      17.247543,
+      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Dea",
+      44.339404,
+      17.271511,
+      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Beach Bar Ležaja",
+      44.34865,
+      17.240773,
+      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffe bar Amadeus",
+      44.338667,
+      17.270765,
+      "Kafe · Underground church - Catacombs ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Non Stop",
+      44.341142,
+      17.266656,
+      "Fırın · Underground church - Catacombs ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Kinder",
+      44.339254,
+      17.271983,
+      "Kafe · Underground church - Catacombs ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pliva Waterfall",
+      44.33754,
+      17.27065,
+      "Seyir noktası · Underground church - Catacombs ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Veliko Plivsko Lake",
+      44.34417,
+      17.20889,
+      "Seyir noktası · Underground church - Catacombs ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Malo Plivsko Lake",
+      44.34833,
+      17.23111,
+      "Seyir noktası · Underground church - Catacombs ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gradski park",
+      44.338706,
+      17.269306,
+      "Park · Underground church - Catacombs ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Slapovi na Plivi",
+      44.346799,
+      17.242797,
+      "Doğa alanı · Underground church - Catacombs ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "TROPIC Supermarket",
+      44.34033,
+      17.26721,
+      "Alışveriş · Underground church - Catacombs ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Gradska tržnica",
+      44.340812,
+      17.264704,
+      "Pazar · Underground church - Catacombs ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Travnik",
+  "about": "Renkli camisi ve kalesiyle, Bosna vezirlerinin uzun süre oturduğu kent.",
+  "tour": [
+   "Alaca Camii, Travnik",
+   "Travnik Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Alaca Camii, Travnik",
+      44.225833,
+      17.666389,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Birth house of Andrić",
+      44.2265,
+      17.6681,
+      "Gezi noktası · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Travnik Kalesi",
+      44.229972,
+      17.670876,
+      "Tarihî yapı · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Pozorište",
+      44.225762,
+      17.657518,
+      "Tiyatro · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Lonçarica Camii",
+      44.227492,
+      17.669615,
+      "İbadethane · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Crkva sv. Ivana Krstitelja",
+      44.226662,
+      17.661864,
+      "İbadethane · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Hrvatsko Kazalište Travnik",
+      44.235564,
+      17.644746,
+      "Tiyatro · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Čevapdžinica Bajra",
+      44.225251,
+      17.659873,
+      "Restoran · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Kastel na Hendeku",
+      44.229722,
+      17.670109,
+      "Restoran · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "London",
+      44.226185,
+      17.654332,
+      "Restoran · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Smajić",
+      44.223671,
+      17.686191,
+      "Restoran · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffe Gaj",
+      44.224125,
+      17.662974,
+      "Kafe · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Gazmir",
+      44.22509,
+      17.658688,
+      "Fırın · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Shisha club plan B",
+      44.226462,
+      17.654455,
+      "Kafe · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Meokrnje",
+      44.28,
+      17.66,
+      "Tepe · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Plava voda",
+      44.229568,
+      17.672796,
+      "Seyir noktası · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Trg grada Leipziga",
+      44.22665,
+      17.660866,
+      "Park · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pijaca",
+      44.226643,
+      17.665334,
+      "Pazar · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "ILM",
+      44.226339,
+      17.669658,
+      "Kitapçı · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

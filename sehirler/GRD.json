@@ -1,0 +1,830 @@
+[
+ {
+  "city": "Grand Anse",
+  "about": "Üç kilometreye yakın kumsalıyla adanın sahil merkezi.",
+  "tour": [
+   "Memorial to the Cuban Internationalist Martyrs",
+   "Magazin Beach"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Memorial to the Cuban Internationalist Martyrs",
+      12.0084,
+      -61.7855,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Grand Anse R.C. Church",
+      12.013481,
+      -61.763452,
+      "İbadethane · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Blessed Sacrament Church",
+      12.02781,
+      -61.755449,
+      "İbadethane · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Fuller Island Casa",
+      12.007861,
+      -61.767127,
+      "Gezi noktası · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Horizon Yacht Charters",
+      12.000888,
+      -61.768972,
+      "Gezi noktası · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Gateway Assembly",
+      12.013365,
+      -61.773441,
+      "İbadethane · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Umbrellas Beach Bar",
+      12.023686,
+      -61.76194,
+      "Restoran · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Arawakabana",
+      12.023985,
+      -61.761135,
+      "Restoran · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Carbet",
+      12.023633,
+      -61.761044,
+      "Restoran · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Grill Master",
+      12.022663,
+      -61.758453,
+      "Restoran · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Spice Island Coffee",
+      12.009614,
+      -61.764917,
+      "Kafe · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Knife & Fork Cafe-Bistri",
+      12.021687,
+      -61.760491,
+      "Kafe · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Cuban Bakery - Tierra Y Mar",
+      12.024189,
+      -61.740809,
+      "Kafe · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morne Rouge Beach",
+      12.01948,
+      -61.77244,
+      "Plaj · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bagadi Bay",
+      12.0,
+      -61.76667,
+      "Seyir noktası · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Magazin Beach",
+      12.0,
+      -61.78333,
+      "Plaj · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Laura Herb and Spice Garden",
+      12.0416,
+      -61.6967,
+      "Bahçe · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 10,3 km mesafede."
+     ],
+     [
+      "Camerhogne Park",
+      12.023938,
+      -61.759842,
+      "Park · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Public access to L'Anse Aux Epines Beach",
+      12.001003,
+      -61.75805,
+      "Park · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Spiceland Mall",
+      12.0213,
+      -61.7612,
+      "Alışveriş merkezi · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "CK's Super-Valu",
+      12.0161,
+      -61.7582,
+      "Alışveriş · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Grand Anse Shopping Centre",
+      12.0242,
+      -61.7559,
+      "Alışveriş merkezi · Memorial to the Cuban Internationalist Martyrs ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gouyave",
+  "about": "Cuma balık akşamı ve muskat işleme evi olan balıkçı kasabası.",
+  "tour": [
+   "Nutmeg Museum",
+   "St John's Anglican Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nutmeg Museum",
+      12.166663,
+      -61.73088,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gouyave Methodist Church",
+      12.167124,
+      -61.729104,
+      "İbadethane · Nutmeg Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Gouyave Gospel Hall",
+      12.165399,
+      -61.731732,
+      "İbadethane · Nutmeg Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "St John's Anglican Church",
+      12.16402,
+      -61.730778,
+      "İbadethane · Nutmeg Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Dougaldston Estate",
+      12.157885,
+      -61.729404,
+      "Gezi noktası · Nutmeg Museum ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Fisher Man Restaurant & Bar",
+      12.168257,
+      -61.728058,
+      "Restoran · Nutmeg Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Spice isle Restaurante and bar",
+      12.16283,
+      -61.731706,
+      "Restoran · Nutmeg Museum ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Den's Cravings Restaurant & Bar",
+      12.165709,
+      -61.731389,
+      "Restoran · Nutmeg Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Riding West Bakery",
+      12.164109,
+      -61.731266,
+      "Fırın · Nutmeg Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Ice cream Treats",
+      12.163569,
+      -61.731614,
+      "Dondurmacı · Nutmeg Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Palmiste Lake",
+      12.133333,
+      -61.733333,
+      "Seyir noktası · Nutmeg Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Mount Saint Catherine",
+      12.162222,
+      -61.675278,
+      "Yanardağ · Nutmeg Museum ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Concord Falls",
+      12.116667,
+      -61.716667,
+      "Seyir noktası · Nutmeg Museum ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mount Saint Catherine Forest Reserve",
+      12.168286,
+      -61.696613,
+      "Doğa alanı · Nutmeg Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Mount St. Catherine Forest Reserve",
+      12.166988,
+      -61.672236,
+      "Doğa alanı · Nutmeg Museum ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gouyave Fish Friday",
+      12.167738,
+      -61.729029,
+      "Pazar · Nutmeg Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Vendors Market",
+      12.16391,
+      -61.731652,
+      "Pazar · Nutmeg Museum ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Vision Books & Gift Shop",
+      12.163092,
+      -61.73184,
+      "Kitapçı · Nutmeg Museum ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Grenville",
+  "about": "Doğu kıyısının pazar kasabası.",
+  "tour": [
+   "Telescope Point",
+   "Progress Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grenville Nutmeg Station",
+      12.122579,
+      -61.623784,
+      "Gezi noktası · Telescope Point ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "St Andrew's Catholic Church",
+      12.123119,
+      -61.621912,
+      "İbadethane · Telescope Point ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Sulphur Spring",
+      12.141056,
+      -61.660455,
+      "Gezi noktası · Telescope Point ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bain's Restaurant & Bar",
+      12.123497,
+      -61.622454,
+      "Restoran · Telescope Point ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "By the Sea",
+      12.141082,
+      -61.60996,
+      "Restoran · Telescope Point ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sugar & Spice Cafe",
+      12.121179,
+      -61.624015,
+      "Kafe · Telescope Point ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Telescope Point",
+      12.12486,
+      -61.60462,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Soubise Point",
+      12.10207,
+      -61.62221,
+      "Seyir noktası · Telescope Point ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "South East Mountain",
+      12.087222,
+      -61.671389,
+      "Tepe · Telescope Point ile kuş uçuşu yaklaşık 8,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Progress Park",
+      12.13257,
+      -61.620126,
+      "Park · Telescope Point ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "MNIB",
+      12.122642,
+      -61.622432,
+      "Market · Telescope Point ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hillsborough",
+  "about": "Carriacou adasının küçük merkezi.",
+  "tour": [
+   "St. Patrick's Church",
+   "Hillsborough Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Patrick's Church",
+      12.480611,
+      -61.461472,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Windmill Tower",
+      12.4881,
+      -61.4453,
+      "Gezi noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Dumfries",
+      12.4636,
+      -61.4578,
+      "Gezi noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Tibeau",
+      12.4976,
+      -61.4239,
+      "Gezi noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Sandy Island",
+      12.4855,
+      -61.4825,
+      "Gezi noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Mabouye",
+      12.4866,
+      -61.4929,
+      "Gezi noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "North Point",
+      12.5266,
+      -61.4387,
+      "Gezi noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hillsborough, Grenada",
+      12.485552,
+      -61.456495,
+      "Restoran · St. Patrick's Church ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Bogles Round House",
+      12.502626,
+      -61.449033,
+      "Restoran · St. Patrick's Church ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Kayak Cafe",
+      12.483667,
+      -61.457756,
+      "Restoran · St. Patrick's Church ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Callaloo Restaurant",
+      12.481231,
+      -61.460223,
+      "Restoran · St. Patrick's Church ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Patty’s deli sandwiches & Panini",
+      12.482494,
+      -61.458619,
+      "Fırın · St. Patrick's Church ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "High North Peak",
+      12.5078,
+      -61.4407,
+      "Seyir noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Jew Bay",
+      12.48333,
+      -61.41667,
+      "Seyir noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Hillsborough Bay",
+      12.483333,
+      -61.466667,
+      "Seyir noktası · St. Patrick's Church ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hillsborough Public Market",
+      12.483353,
+      -61.456774,
+      "Pazar · St. Patrick's Church ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sauteurs",
+  "about": "Leapers' Hill anıtıyla bilinen kuzey kasabası.",
+  "tour": [
+   "Lake Antoine",
+   "Belmont Estate"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Belmont Estate",
+      12.1748,
+      -61.6269,
+      "Gezi noktası · Lake Antoine ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sandy Island",
+      12.222,
+      -61.586,
+      "Gezi noktası · Lake Antoine ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Windmill Ruins",
+      12.230615,
+      -61.657666,
+      "Tarihî kalıntılar · Lake Antoine ile kuş uçuşu yaklaşık 7,3 km mesafede."
+     ],
+     [
+      "St Patricks Catholic Church",
+      12.225352,
+      -61.640505,
+      "İbadethane · Lake Antoine ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Hosanna Worship Centre(PAWI)",
+      12.210048,
+      -61.658347,
+      "İbadethane · Lake Antoine ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aggie's Restaurant and Bar",
+      12.212281,
+      -61.610937,
+      "Restoran · Lake Antoine ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Helena's Ocean View Restaurant & Bar",
+      12.225168,
+      -61.640913,
+      "Restoran · Lake Antoine ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Petite Anse",
+      12.232781,
+      -61.654158,
+      "Restoran · Lake Antoine ile kuş uçuşu yaklaşık 7,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Antoine",
+      12.184,
+      -61.611,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mount Rich Petroglyphs",
+      12.1938,
+      -61.6431,
+      "Seyir noktası · Lake Antoine ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Leapers Hill",
+      12.2261,
+      -61.6395,
+      "Seyir noktası · Lake Antoine ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Levera Natural Park",
+      12.22,
+      -61.613,
+      "Park · Lake Antoine ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Levera National Park",
+      12.224445,
+      -61.610116,
+      "Doğa alanı · Lake Antoine ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Centre Grocery Bar Eatery",
+      12.224649,
+      -61.639309,
+      "Market · Lake Antoine ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Victoria",
+  "about": "Batı kıyısında, Karayip kaya oymalarına yakın balıkçı köyü.",
+  "tour": [
+   "Mount Saint Catherine",
+   "Mount St. Catherine Forest Reserve"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Amerindian Petroglyphs",
+      12.194308,
+      -61.708628,
+      "Gezi noktası · Mount Saint Catherine ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "St. Mark's Anglican Church",
+      12.195917,
+      -61.705602,
+      "İbadethane · Mount Saint Catherine ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "St Mark's Catholic Church",
+      12.195676,
+      -61.706171,
+      "İbadethane · Mount Saint Catherine ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Windmill Ruins",
+      12.230615,
+      -61.657666,
+      "Tarihî kalıntılar · Mount Saint Catherine ile kuş uçuşu yaklaşık 7,8 km mesafede."
+     ],
+     [
+      "Hosanna Worship Centre(PAWI)",
+      12.210048,
+      -61.658347,
+      "İbadethane · Mount Saint Catherine ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mount Edgecombe",
+      12.188393,
+      -61.715612,
+      "Restoran · Mount Saint Catherine ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Diamond Chocolate Factory (Jouvay Chocolate)",
+      12.188755,
+      -61.700909,
+      "Çikolata dükkânı · Mount Saint Catherine ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Crayfish Bay Organic Cocoa Estate",
+      12.2114,
+      -61.690426,
+      "Çikolata dükkânı · Mount Saint Catherine ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mount Saint Catherine",
+      12.162222,
+      -61.675278,
+      "Yanardağ · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tufton Hall Waterfall",
+      12.179944,
+      -61.685639,
+      "Seyir noktası · Mount Saint Catherine ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mount Saint Catherine Forest Reserve",
+      12.168286,
+      -61.696613,
+      "Doğa alanı · Mount Saint Catherine ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Mount St. Catherine Forest Reserve",
+      12.166988,
+      -61.672236,
+      "Doğa alanı · Mount Saint Catherine ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Barry's Plaza",
+      12.195938,
+      -61.704878,
+      "Market · Mount Saint Catherine ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

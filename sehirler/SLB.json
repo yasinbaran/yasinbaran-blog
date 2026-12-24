@@ -1,0 +1,270 @@
+[
+ {
+  "city": "Auki",
+  "about": "Malaita’da, Langa Langa Lagünü’ne yakın kasaba.",
+  "tour": [
+   "St. Augustine Cathedral",
+   "Auki Harbour"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Augustine Cathedral",
+      -8.76269,
+      160.69619,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Reba Cabe",
+      -8.750993,
+      160.705996,
+      "Gezi noktası · St. Augustine Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Riba Cave",
+      -8.745575,
+      160.738735,
+      "Gezi noktası · St. Augustine Cathedral ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Auki markets",
+      -8.773167,
+      160.697671,
+      "Restoran · St. Augustine Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Onebulu Beach",
+      -8.719701,
+      160.683985,
+      "Plaj · St. Augustine Cathedral ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Auki Harbour",
+      -8.775005,
+      160.69803,
+      "Su kıyısı · St. Augustine Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Auki Central Market",
+      -8.773197,
+      160.69935,
+      "Pazar · St. Augustine Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gizo",
+  "about": "Batık gemileri ve resifleriyle Batı Adaları’nın merkezi.",
+  "tour": [
+   "St. Peter's Cathedral, Gizo",
+   "Lembu Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Peter's Cathedral, Gizo",
+      -8.105556,
+      156.838889,
+      "İbadethane · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Waterfront",
+      -8.101172,
+      156.839983,
+      "Restoran · St. Peter's Cathedral, Gizo ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lembu Bay",
+      -8.0775,
+      156.826389,
+      "Seyir noktası · St. Peter's Cathedral, Gizo ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Konggulavata Bay",
+      -8.052222,
+      156.805833,
+      "Seyir noktası · St. Peter's Cathedral, Gizo ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Maringe Hill",
+      -8.065278,
+      156.781667,
+      "Tepe · St. Peter's Cathedral, Gizo ile kuş uçuşu yaklaşık 7,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gizo Market",
+      -8.103503,
+      156.843122,
+      "Pazar · St. Peter's Cathedral, Gizo ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lata",
+  "about": "Temotu bölgesinin Santa Cruz adasındaki merkezi.",
+  "tour": [
+   "Cape Trevanion",
+   "Graciosa Bay"
+  ],
+  "groups": [
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cape Trevanion",
+      -10.651944,
+      165.804444,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Graciosa Bay",
+      -10.736739,
+      165.815256,
+      "Su kıyısı · Cape Trevanion ile kuş uçuşu yaklaşık 9,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Shops",
+      -10.724643,
+      165.797526,
+      "Mağaza · Cape Trevanion ile kuş uçuşu yaklaşık 8,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tenaru",
+  "about": "Guadalcanal’da, savaş alanlarına ve şelaleye yakın köy.",
+  "tour": [
+   "Holy Cross Cathedral",
+   "Mataniko Falls"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holy Cross Cathedral",
+      -9.436252,
+      159.963472,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Guadalcanal American Memorial",
+      -9.44261,
+      159.958,
+      "Anıt · Holy Cross Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Cathedral Church of St Barnabas, Honiara",
+      -9.436145,
+      159.973103,
+      "İbadethane · Holy Cross Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Solomon Islands National Museum",
+      -9.431111,
+      159.954167,
+      "Müze · Holy Cross Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mataniko Falls",
+      -9.434722,
+      159.966944,
+      "Seyir noktası · Holy Cross Cathedral ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Mount Austen",
+      -9.480833,
+      159.984167,
+      "Tepe · Holy Cross Cathedral ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Queen Elizabeth National Park",
+      -9.492778,
+      159.964444,
+      "Milli park · Holy Cross Cathedral ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Honiara Central Market",
+      -9.431944,
+      159.955556,
+      "Pazar · Holy Cross Cathedral ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

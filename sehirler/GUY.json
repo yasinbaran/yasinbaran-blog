@@ -1,0 +1,652 @@
+[
+ {
+  "city": "Linden",
+  "about": "Demerara kıyısında, boksit madenciliği geçmişi olan kent.",
+  "tour": [
+   "Linden Museum",
+   "Egbert Benjamin Exhibition & Conference Centre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Linden Museum",
+      6.007144,
+      -58.305178,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Egbert Benjamin Exhibition & Conference Centre",
+      6.011919,
+      -58.303381,
+      "Anıt · Linden Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Blue Lake",
+      6.007309,
+      -58.277058,
+      "Anıt · Linden Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "St. Aidans Anglican Church",
+      6.00652,
+      -58.307914,
+      "İbadethane · Linden Museum ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "St. Joseph The Worker Roman Catholic Church",
+      6.00907,
+      -58.304572,
+      "İbadethane · Linden Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Our Lady of Mt Carmel Roman Catholic Church",
+      6.012874,
+      -58.31131,
+      "İbadethane · Linden Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gifted Hands Catering",
+      6.003361,
+      -58.303408,
+      "Restoran · Linden Museum ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Red Bud Garden",
+      6.008419,
+      -58.303451,
+      "Restoran · Linden Museum ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "L and L catering hall",
+      6.008398,
+      -58.302904,
+      "Restoran · Linden Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Greenheart Fish Shop",
+      6.0023,
+      -58.313161,
+      "Hızlı yemek · Linden Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "one routes",
+      6.006098,
+      -58.302019,
+      "Şekerleme dükkânı · Linden Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Nk's Eatery & Smoothie Cafe",
+      6.00636,
+      -58.303596,
+      "Kafe · Linden Museum ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "rotors",
+      6.011326,
+      -58.301842,
+      "Fırın · Linden Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sky Lake",
+      6.00873,
+      -58.34452,
+      "Seyir noktası · Linden Museum ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Entry to Blue Lake, Linden",
+      6.011695,
+      -58.282251,
+      "Seyir noktası · Linden Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "mec",
+      6.008254,
+      -58.302233,
+      "Park · Linden Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mackenzie Market",
+      6.006541,
+      -58.305398,
+      "Pazar · Linden Museum ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Wismar market",
+      6.0047,
+      -58.308526,
+      "Pazar · Linden Museum ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "New Amsterdam",
+  "about": "Berbice Nehri kıyısında, ahşap yapılarıyla eski Hollanda kenti.",
+  "tour": [
+   "Berbice Bridge",
+   "Fort St. Andries"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Berbice Bridge",
+      6.281,
+      -57.529,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fort St. Andries",
+      6.25873,
+      -57.512387,
+      "Tarihî kalıntılar · Berbice Bridge ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "New Amsterdam Central Jamaat Masjid",
+      6.249638,
+      -57.517768,
+      "İbadethane · Berbice Bridge ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Presbyterian Church",
+      6.251024,
+      -57.517467,
+      "İbadethane · Berbice Bridge ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Cazarene Church",
+      6.25055,
+      -57.518299,
+      "İbadethane · Berbice Bridge ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Caribe Diner",
+      6.25,
+      -57.518,
+      "Restoran · Berbice Bridge ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Golden Eagle Resturant",
+      6.247633,
+      -57.518604,
+      "Restoran · Berbice Bridge ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Lucky House Resturant",
+      6.243783,
+      -57.519726,
+      "Restoran · Berbice Bridge ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Sue Brother's",
+      6.247291,
+      -57.518814,
+      "Restoran · Berbice Bridge ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "S.A.Archer Cafe",
+      6.259151,
+      -57.500381,
+      "Kafe · Berbice Bridge ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "District #6 Stanley Town Base",
+      6.230899,
+      -57.525696,
+      "Seyir noktası · Berbice Bridge ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "No.4 sideline",
+      6.235357,
+      -57.542117,
+      "Seyir noktası · Berbice Bridge ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Keith Flower Garden",
+      6.240476,
+      -57.518143,
+      "Bahçe · Berbice Bridge ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "41 Scheme Ball field",
+      6.231342,
+      -57.519452,
+      "Park · Berbice Bridge ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Wyburg-Caracus Play park",
+      6.227305,
+      -57.499201,
+      "Park · Berbice Bridge ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Daily Market Stalls",
+      6.273554,
+      -57.540529,
+      "Pazar · Berbice Bridge ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Rosignol - Zeelust N.D.C. weekly market",
+      6.270994,
+      -57.537611,
+      "Pazar · Berbice Bridge ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Rosignol shopping Mall",
+      6.274348,
+      -57.540153,
+      "Alışveriş merkezi · Berbice Bridge ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bartica",
+  "about": "Essequibo Nehri’nin üç kolunun birleştiği iç kesim kapısı.",
+  "tour": [
+   "Sluice",
+   "Small drain"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Triveni Mandir",
+      6.403544,
+      -58.62148,
+      "İbadethane · Sluice ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Bartica Church",
+      6.406876,
+      -58.618037,
+      "İbadethane · Sluice ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "St. Anthony Roman Catholic Church",
+      6.402595,
+      -58.619227,
+      "İbadethane · Sluice ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pam's Family Circle Restaurant and Bar",
+      6.406199,
+      -58.622918,
+      "Restoran · Sluice ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sluice",
+      6.401486,
+      -58.619303,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Small drain",
+      6.397371,
+      -58.621733,
+      "Seyir noktası · Sluice ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Tubing needs culvert",
+      6.397691,
+      -58.621116,
+      "Seyir noktası · Sluice ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bartica Municipal Market",
+      6.402488,
+      -58.618616,
+      "Pazar · Sluice ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lethem",
+  "about": "Rupununi savanlarında, Brezilya sınırındaki kasaba.",
+  "tour": [
+   "Takutu River Bridge",
+   "Cashew Grove Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Takutu River Bridge",
+      3.38056,
+      -59.81139,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Ignatius",
+      3.3557,
+      -59.8031,
+      "Gezi noktası · Takutu River Bridge ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "English colonial-style houses all over the town",
+      3.3797,
+      -59.7958,
+      "Gezi noktası · Takutu River Bridge ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "I Love Lethem Monument",
+      3.386477,
+      -59.790248,
+      "Anıt · Takutu River Bridge ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "One Guyana Monument",
+      3.369512,
+      -59.798278,
+      "Anıt · Takutu River Bridge ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "The Universal Church of the Kingdom of God",
+      3.375092,
+      -59.79271,
+      "İbadethane · Takutu River Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant T & M",
+      3.3855,
+      -59.8031,
+      "Restoran · Takutu River Bridge ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Golden City Chinese",
+      3.377272,
+      -59.7986,
+      "Restoran · Takutu River Bridge ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Restaurant Local Food",
+      3.375349,
+      -59.792436,
+      "Restoran · Takutu River Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "T & M Restaurant",
+      3.385256,
+      -59.803224,
+      "Restoran · Takutu River Bridge ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago do Bicho",
+      3.35,
+      -59.833333,
+      "Seyir noktası · Takutu River Bridge ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Arapari Lake",
+      3.433333,
+      -59.8,
+      "Seyir noktası · Takutu River Bridge ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "RDC House",
+      3.370926,
+      -59.803058,
+      "Seyir noktası · Takutu River Bridge ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lethem Park",
+      3.371997,
+      -59.803122,
+      "Park · Takutu River Bridge ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Play Ground",
+      3.37626,
+      -59.798208,
+      "Park · Takutu River Bridge ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Cashew Grove Park",
+      3.374391,
+      -59.806663,
+      "Park · Takutu River Bridge ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "W J Variery Store",
+      3.384619,
+      -59.791884,
+      "Mağaza · Takutu River Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Amazon",
+      3.376983,
+      -59.791546,
+      "Mağaza · Takutu River Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Xin Hua Variety Store",
+      3.381154,
+      -59.79278,
+      "Mağaza · Takutu River Bridge ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Anna Regina",
+  "about": "Pirinç tarlalı Essequibo kıyısının kasabası.",
+  "tour": [
+   "Damon Monument",
+   "Anna Regina Masjid"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Damon Monument",
+      7.263447,
+      -58.480745,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Anna Regina SeaWall",
+      7.26234,
+      -58.4778,
+      "Gezi noktası · Damon Monument ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Anna Regina Mandir",
+      7.262308,
+      -58.482896,
+      "İbadethane · Damon Monument ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Anna Regina Masjid",
+      7.259967,
+      -58.482971,
+      "İbadethane · Damon Monument ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Anna Regina Anglican Church",
+      7.265687,
+      -58.479511,
+      "İbadethane · Damon Monument ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Red Bud",
+      7.258152,
+      -58.480605,
+      "Restoran · Damon Monument ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "At-Tayyib Fry Chicken",
+      7.259866,
+      -58.482596,
+      "Hızlı yemek · Damon Monument ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Reliance Bakery",
+      7.24768,
+      -58.483315,
+      "Fırın · Damon Monument ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Independence Park",
+      7.262463,
+      -58.48016,
+      "Park · Damon Monument ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Anna Regina Old Market",
+      7.26325,
+      -58.481995,
+      "Pazar · Damon Monument ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Anna Regina New Market",
+      7.254901,
+      -58.48067,
+      "Pazar · Damon Monument ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

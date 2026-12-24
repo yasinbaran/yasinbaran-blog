@@ -1,0 +1,444 @@
+[
+ {
+  "city": "Massawa",
+  "about": "Mercan taşı yapılarıyla Kızıldeniz’deki eski liman.",
+  "tour": [
+   "Sahabeler Camii",
+   "Shaafi Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sahabeler Camii",
+      15.611996,
+      39.480615,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şeyh Hanefi Camii",
+      15.607619,
+      39.47542,
+      "İbadethane · Sahabeler Camii ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Shaafi Mosque",
+      15.609418,
+      39.475347,
+      "İbadethane · Sahabeler Camii ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "war memorial",
+      15.60279,
+      39.46438,
+      "Anıt · Sahabeler Camii ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "YeFerensay Wetader Metasebīya Hawilt",
+      15.616667,
+      39.466667,
+      "Anıt · Sahabeler Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Boat to Green Island",
+      15.607811,
+      39.471447,
+      "Gezi noktası · Sahabeler Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Northern Red Sea Region Museum",
+      15.605502,
+      39.451781,
+      "Müze · Sahabeler Camii ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Harat Restaurant",
+      15.606985,
+      39.472992,
+      "Restoran · Sahabeler Camii ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Bar and Restaurant Rora",
+      15.607073,
+      39.454393,
+      "Restoran · Sahabeler Camii ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Cafeteria Mantay",
+      15.608566,
+      39.472402,
+      "Restoran · Sahabeler Camii ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Selam Fish restaurant",
+      15.608519,
+      39.475492,
+      "Restoran · Sahabeler Camii ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Yasmin Cafeteria",
+      15.609134,
+      39.472708,
+      "Kafe · Sahabeler Camii ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Russian Air Cafe",
+      15.608803,
+      39.444861,
+      "Kafe · Sahabeler Camii ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Umberto",
+      15.601,
+      39.4211,
+      "Tepe · Sahabeler Camii ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Covered Market",
+      15.610069,
+      39.450923,
+      "Pazar · Sahabeler Camii ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Old Market",
+      15.609243,
+      39.474462,
+      "Pazar · Sahabeler Camii ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Friday market",
+      15.61055,
+      39.444941,
+      "Pazar · Sahabeler Camii ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Keren",
+  "about": "Deve pazarı ve gümüşçüler sokağıyla bilinen yayla kenti.",
+  "tour": [
+   "Saint Michael's Cathedral, Keren",
+   "Cinema Impero"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint Michael's Cathedral, Keren",
+      15.769044,
+      38.452405,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cinema Impero",
+      15.780284,
+      38.456117,
+      "Tiyatro · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Great Mosque of Keren",
+      15.781497,
+      38.459606,
+      "İbadethane · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Mariam Dearit",
+      15.794461,
+      38.468453,
+      "İbadethane · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Fort Tigu",
+      15.78368,
+      38.452188,
+      "Tarihî yapı · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Fort Rapto",
+      15.837811,
+      38.477904,
+      "Tarihî yapı · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 8,1 km mesafede."
+     ],
+     [
+      "Croix du sacrifice",
+      15.773049,
+      38.439572,
+      "Tarihî yapı · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fayore",
+      15.780216,
+      38.457475,
+      "Restoran · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dologorodok",
+      15.757222,
+      38.424722,
+      "Tepe · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Hot spring",
+      15.771775,
+      38.42157,
+      "Doğal güzellik · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Covered Clothes Market",
+      15.781176,
+      38.458468,
+      "Pazar · Saint Michael's Cathedral, Keren ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mendefera",
+  "about": "Tepeli pazar kenti, güney yaylasının merkezi.",
+  "tour": [
+   "Lahaki",
+   "La’elay Azarna"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Ghiorgis",
+      14.885971,
+      38.814687,
+      "İbadethane · Lahaki ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "La’elay Azarna",
+      14.917466,
+      38.802198,
+      "İbadethane · Lahaki ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Adi Mongonti Mariam Orthodox Church",
+      14.910833,
+      38.787285,
+      "İbadethane · Lahaki ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Wintana Fast Food",
+      14.887308,
+      38.815202,
+      "Restoran · Lahaki ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Bar and Restaurant Semhar",
+      14.880138,
+      38.813657,
+      "Restoran · Lahaki ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Green Belt Bar & Restaurant",
+      14.887417,
+      38.814408,
+      "Restoran · Lahaki ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Siye Recreation Center",
+      14.885888,
+      38.813989,
+      "Restoran · Lahaki ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafeteria Aughet አውገት",
+      14.88666,
+      38.814048,
+      "Kafe · Lahaki ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Cafeteria Red Sea",
+      14.884141,
+      38.813109,
+      "Kafe · Lahaki ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lahaki",
+      14.9131,
+      38.8119,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Adi Keyh",
+  "about": "Qohaito kalıntılarına çıkan yolun kasabası.",
+  "tour": [
+   "Qohaito",
+   "Tomb"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Qohaito",
+      14.866,
+      39.424,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tomb",
+      14.86569,
+      39.428398,
+      "Gezi noktası · Qohaito ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "St. George Othodox Church",
+      14.852145,
+      39.366519,
+      "İbadethane · Qohaito ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Petroglyphs Rock Paintings",
+      14.852052,
+      39.430138,
+      "Sanat eseri · Qohaito ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kokob Tsibah Restaurant",
+      14.844196,
+      39.375027,
+      "Restoran · Qohaito ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "recreation center",
+      14.845462,
+      39.372699,
+      "Restoran · Qohaito ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Midre genet Cafe",
+      14.843818,
+      39.374501,
+      "Kafe · Qohaito ile kuş uçuşu yaklaşık 5,9 km mesafede."
+     ],
+     [
+      "cafe momona",
+      14.846281,
+      39.373831,
+      "Kafe · Qohaito ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kasasat",
+      14.811389,
+      39.420833,
+      "Seyir noktası · Qohaito ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Karni",
+      14.81528,
+      39.37139,
+      "Tepe · Qohaito ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Animals Market",
+      14.842962,
+      39.37986,
+      "Pazar · Qohaito ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,548 @@
+[
+ {
+  "city": "Málaga",
+  "about": "Alcazaba’dan limana inen, Picasso’nun doğduğu Endülüs kenti.",
+  "tour": [
+   "Alkazaba",
+   "Málaga Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Alkazaba",
+      36.721389,
+      -4.415556,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Málaga Katedrali",
+      36.720172,
+      -4.41972,
+      "İbadethane · Alkazaba ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Picasso Müzesi, Malaga",
+      36.721771,
+      -4.41847,
+      "Müze · Alkazaba ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Museum Jorge Rando",
+      36.726831,
+      -4.423723,
+      "Müze · Alkazaba ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Roma Tiyatrosu, Malaca",
+      36.721189,
+      -4.416871,
+      "Tiyatro · Alkazaba ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Interactive Museum of Music",
+      36.72334,
+      -4.419733,
+      "Müze · Alkazaba ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Museo Carmen Thyssen",
+      36.721462,
+      -4.422971,
+      "Müze · Alkazaba ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mesón Lo Güeno",
+      36.71925,
+      -4.42211,
+      "Restoran · Alkazaba ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Taberna Quitapenas Sánchez Pastor",
+      36.721243,
+      -4.421057,
+      "Restoran · Alkazaba ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "La Campana",
+      36.721886,
+      -4.41958,
+      "Restoran · Alkazaba ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Taberna La Antigua",
+      36.71717,
+      -4.422018,
+      "Restoran · Alkazaba ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Cereal Boom",
+      36.715903,
+      -4.42197,
+      "Kafe · Alkazaba ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Cafe Bar torrú",
+      36.710945,
+      -4.427174,
+      "Kafe · Alkazaba ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Heladeria Giolatto Málaga",
+      36.71961,
+      -4.42027,
+      "Dondurmacı · Alkazaba ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Castillo de Gibralfaro",
+      36.723344,
+      -4.411653,
+      "Deniz feneri · Alkazaba ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Playa de la Caleta",
+      36.72121,
+      -4.40037,
+      "Plaj · Alkazaba ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mirador de la Alcazaba",
+      36.721485,
+      -4.41622,
+      "Seyir noktası · Alkazaba ile kuş uçuşu yaklaşık 60 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Manuel Atienza García Gardens",
+      36.721549,
+      -4.417421,
+      "Bahçe · Alkazaba ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Cathedral Gardens",
+      36.72047,
+      -4.418854,
+      "Park · Alkazaba ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Jardín María Zambrano",
+      36.717787,
+      -4.417861,
+      "Bahçe · Alkazaba ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Market",
+      36.71842,
+      -4.42406,
+      "Pazar · Alkazaba ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Mercado de la Merced",
+      36.724537,
+      -4.417802,
+      "Pazar · Alkazaba ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Mercado de El Carmen",
+      36.713895,
+      -4.429727,
+      "Pazar · Alkazaba ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Granada",
+  "about": "Elhamra’nın karşısında, Albaicín yokuşlarından gün batımının izlendiği şehir.",
+  "tour": [
+   "Granada Katedrali",
+   "Puerta de Elvira"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Granada Katedrali",
+      37.17599,
+      -3.59904,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Elhamra Sarayı",
+      37.17634,
+      -3.58821,
+      "Tarihî yapı · Granada Katedrali ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Generalife",
+      37.17706,
+      -3.58512,
+      "Gezi noktası · Granada Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Genil",
+      37.1691,
+      -3.593,
+      "Gezi noktası · Granada Katedrali ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Puerta de Elvira",
+      37.18216,
+      -3.60018,
+      "Gezi noktası · Granada Katedrali ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Granada Üniversitesi",
+      37.184889,
+      -3.600944,
+      "Müze · Granada Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Palace of Charles V",
+      37.17678,
+      -3.5899,
+      "Tarihî yapı · Granada Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bella y Bestia",
+      37.177678,
+      -3.597793,
+      "Restoran · Granada Katedrali ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Bodegas Castañeda",
+      37.17687,
+      -3.59689,
+      "Restoran · Granada Katedrali ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Shawarma King (Taj Halal)",
+      37.175779,
+      -3.596811,
+      "Restoran · Granada Katedrali ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Bar Poë",
+      37.174373,
+      -3.603459,
+      "Restoran · Granada Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Fútbol",
+      37.172028,
+      -3.596788,
+      "Kafe · Granada Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Artesanas de Granada",
+      37.178069,
+      -3.600941,
+      "Kafe · Granada Katedrali ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Rue de la Crêpe",
+      37.178172,
+      -3.601488,
+      "Kafe · Granada Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Nicolas Viewpoint",
+      37.18112,
+      -3.59266,
+      "Seyir noktası · Granada Katedrali ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Mirador de San Cristobal",
+      37.18312,
+      -3.59625,
+      "Seyir noktası · Granada Katedrali ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Mirador de la Churra",
+      37.177505,
+      -3.593618,
+      "Seyir noktası · Granada Katedrali ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de las Ciencias",
+      37.1624,
+      -3.6054,
+      "Park · Granada Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Triunfo Gardens",
+      37.1839,
+      -3.6021,
+      "Bahçe · Granada Katedrali ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Jardines del Carmen de los Cipreses",
+      37.178676,
+      -3.594654,
+      "Bahçe · Granada Katedrali ile kuş uçuşu yaklaşık 490 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Zumerío",
+      37.17742,
+      -3.599079,
+      "Pazar · Granada Katedrali ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Calle Mesones",
+      37.17454,
+      -3.6004,
+      "Alışveriş · Granada Katedrali ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "El Corte Inglés",
+      37.1706,
+      -3.5976,
+      "Alışveriş · Granada Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Valencia",
+  "about": "Eski ipek borsasıyla Sanat ve Bilim Şehri arasında, Turia parkının bağladığı Akdeniz kenti.",
+  "tour": [
+   "Valensiya Katedrali",
+   "Museu de Belles Arts de València"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Valensiya Katedrali",
+      39.4756,
+      -0.37506,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Llotja de la Seda",
+      39.47441,
+      -0.37843,
+      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Museu de Belles Arts de València",
+      39.4793,
+      -0.3708,
+      "Müze · Valensiya Katedrali ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Pont de l'Assut de l'Or",
+      39.4547,
+      -0.3497,
+      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Torres de Quart",
+      39.47573,
+      -0.3839,
+      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Torres de Serrano",
+      39.4792,
+      -0.37601,
+      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Museu Taurí de València",
+      39.46628,
+      -0.37564,
+      "Müze · Valensiya Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Navarro",
+      39.46931,
+      -0.37803,
+      "Restoran · Valensiya Katedrali ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Rías Gallegas",
+      39.46611,
+      -0.37416,
+      "Restoran · Valensiya Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "El Poblet Restaurante",
+      39.46973,
+      -0.37445,
+      "Restoran · Valensiya Katedrali ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Tasca Ángel",
+      39.47486,
+      -0.37766,
+      "Restoran · Valensiya Katedrali ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Madrigal",
+      39.46077,
+      -0.37706,
+      "Kafe · Valensiya Katedrali ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Café Lisboa",
+      39.47443,
+      -0.37759,
+      "Kafe · Valensiya Katedrali ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Mayan Coffees",
+      39.475842,
+      -0.383555,
+      "Kafe · Valensiya Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mirador Valencia",
+      39.4709,
+      -0.37621,
+      "Seyir noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Lago vivo",
+      39.452979,
+      -0.346659,
+      "Su kıyısı · Valensiya Katedrali ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc Gulliver",
+      39.46247,
+      -0.35959,
+      "Park · Valensiya Katedrali ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Jardín de Viveros",
+      39.48063,
+      -0.36769,
+      "Bahçe · Valensiya Katedrali ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Bioparc Valencia",
+      39.47802,
+      -0.40783,
+      "Park · Valensiya Katedrali ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercat Central",
+      39.47353,
+      -0.37895,
+      "Alışveriş · Valensiya Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Plaça Redona",
+      39.47358,
+      -0.3766,
+      "Alışveriş · Valensiya Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Casa del Libro",
+      39.46771,
+      -0.37498,
+      "Alışveriş · Valensiya Katedrali ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

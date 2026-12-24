@@ -1,0 +1,738 @@
+[
+ {
+  "city": "Vancouver",
+  "about": "Stanley Parkı, Granville Adası ve dağ manzarasıyla Pasifik kenti.",
+  "tour": [
+   "Vancouver Art Gallery",
+   "Cathedral of Our Lady of the Rosary, Vancouver"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Vancouver Art Gallery",
+      49.2829,
+      -123.12,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cathedral of Our Lady of the Rosary, Vancouver",
+      49.281944,
+      -123.114722,
+      "İbadethane · Vancouver Art Gallery ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Christ Church Cathedral",
+      49.284167,
+      -123.120278,
+      "İbadethane · Vancouver Art Gallery ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Vancouver Maritime Museum",
+      49.2775,
+      -123.147,
+      "Müze · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Holy Trinity Ukrainian Orthodox Cathedral",
+      49.261759,
+      -123.102016,
+      "İbadethane · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Mount Pleasant Brewery Creek",
+      49.263583,
+      -123.099902,
+      "Anıt · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Chinese Cultural Centre Museum",
+      49.279761,
+      -123.102542,
+      "Müze · Vancouver Art Gallery ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bae Side",
+      49.269124,
+      -123.118587,
+      "Restoran · Vancouver Art Gallery ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Riviera Cafe & Restaurant",
+      49.268526,
+      -123.118624,
+      "Restoran · Vancouver Art Gallery ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Toshi",
+      49.256746,
+      -123.101898,
+      "Restoran · Vancouver Art Gallery ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Hachibei",
+      49.256914,
+      -123.121569,
+      "Restoran · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Drunken Chocolatier",
+      49.263275,
+      -123.110057,
+      "Çikolata dükkânı · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Solly's Bagelry",
+      49.264668,
+      -123.112594,
+      "Fırın · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "The Mighy Oak",
+      49.254624,
+      -123.109623,
+      "Kafe · Vancouver Art Gallery ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jericho Beach",
+      49.272,
+      -123.192,
+      "Plaj · Vancouver Art Gallery ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Vancouver Lookout",
+      49.284611,
+      -123.112316,
+      "Seyir noktası · Vancouver Art Gallery ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "False Creek Yacht Club",
+      49.272992,
+      -123.13284,
+      "Liman · Vancouver Art Gallery ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Stanley Park",
+      49.3,
+      -123.14,
+      "Park · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Queen Elizabeth Park",
+      49.2422,
+      -123.115,
+      "Park · Vancouver Art Gallery ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Cathedral Square",
+      49.282494,
+      -123.11371,
+      "Park · Vancouver Art Gallery ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Main St. Station Farmers Market",
+      49.273776,
+      -123.098711,
+      "Pazar · Vancouver Art Gallery ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Canadian Tire",
+      49.265134,
+      -123.1143,
+      "Mağaza · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Mount Pleasant Farmers Market",
+      49.263964,
+      -123.094897,
+      "Pazar · Vancouver Art Gallery ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Montreal",
+  "about": "Eski limanı, bagelleri ve Mont Royal tepesiyle Fransızca konuşulan şehir.",
+  "tour": [
+   "Montréal Güzel Sanatlar Müzesi",
+   "McCord Stewart Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Montréal Güzel Sanatlar Müzesi",
+      45.49915,
+      -73.579757,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre-Dame de Montréal Bazilikası",
+      45.504444,
+      -73.556111,
+      "İbadethane · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "McCord Stewart Müzesi",
+      45.504294,
+      -73.573396,
+      "Müze · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Hydro-Québec",
+      45.508333,
+      -73.5625,
+      "Tiyatro · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Musée de l'Illusion Montréal",
+      45.506091,
+      -73.557753,
+      "Müze · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Pointe-à-Callière Müzesi",
+      45.502595,
+      -73.55418,
+      "Müze · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Les fortifications de Montréal - escarpe 1717 à 1806",
+      45.50111,
+      -73.560027,
+      "Anıt · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "McGill Pizza",
+      45.507039,
+      -73.576013,
+      "Restoran · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Terrasses Bonsecours",
+      45.508486,
+      -73.547426,
+      "Restoran · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "East",
+      45.502832,
+      -73.56941,
+      "Restoran · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Burger T!",
+      45.503241,
+      -73.570729,
+      "Restoran · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dragon's Beard Candy",
+      45.507527,
+      -73.56029,
+      "Şekerleme dükkânı · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Café des amis du belvédère",
+      45.503888,
+      -73.587445,
+      "Kafe · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Laura Secord",
+      45.502625,
+      -73.571261,
+      "Çikolata dükkânı · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Belvédère Léo-Ayotte",
+      45.523221,
+      -73.568745,
+      "Seyir noktası · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Du chemin qui marche",
+      45.513008,
+      -73.548751,
+      "Seyir noktası · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Port d'escale du Vieux Port, quai Jacques-Cartier",
+      45.506118,
+      -73.550699,
+      "Liman · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Communautaire Rivard",
+      45.525468,
+      -73.584881,
+      "Bahçe · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Le Jardin d'art de la Grande Bibliothèque",
+      45.516095,
+      -73.563659,
+      "Bahçe · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Jardin du Gouverneur",
+      45.508648,
+      -73.552925,
+      "Bahçe · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tabagie Voilà",
+      45.503565,
+      -73.571185,
+      "Mağaza · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Simons",
+      45.501151,
+      -73.572189,
+      "Mağaza · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Centre Eaton",
+      45.503008,
+      -73.571282,
+      "Alışveriş merkezi · Montréal Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Quebec",
+  "about": "Surları ve Château Frontenac’ıyla Kuzey Amerika’nın eski kenti.",
+  "tour": [
+   "Château Frontenac",
+   "The Citadel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Château Frontenac",
+      46.81198,
+      -71.20495,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Basilique-cathédrale Notre-Dame de Québec",
+      46.813751,
+      -71.20599,
+      "Gezi noktası · Château Frontenac ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Place d'Armes",
+      46.812576,
+      -71.205715,
+      "Gezi noktası · Château Frontenac ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "The Citadel",
+      46.80723,
+      -71.20739,
+      "Tarihî yapı · Château Frontenac ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Musée de la civilisation",
+      46.81511,
+      -71.20249,
+      "Müze · Château Frontenac ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Musée national des Beaux-arts du Québec",
+      46.79935,
+      -71.22428,
+      "Müze · Château Frontenac ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Chapel of the Ursuline convent",
+      46.81214,
+      -71.208013,
+      "İbadethane · Château Frontenac ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casse-Crêpe Breton",
+      46.81414,
+      -71.21045,
+      "Restoran · Château Frontenac ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Chez Boulay Bistro Boreal",
+      46.813979,
+      -71.210772,
+      "Restoran · Château Frontenac ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Le Continental",
+      46.81189,
+      -71.20693,
+      "Restoran · Château Frontenac ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Aux Anciens Canadiens",
+      46.8117,
+      -71.20743,
+      "Restoran · Château Frontenac ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe-Boulangerie Paillard",
+      46.81371,
+      -71.21072,
+      "Kafe · Château Frontenac ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Café le Saint-Malo",
+      46.816254,
+      -71.20403,
+      "Kafe · Château Frontenac ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Madame Gigi Confiserie",
+      46.811218,
+      -71.203589,
+      "Şekerleme dükkânı · Château Frontenac ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Vieux-Port",
+      46.81763,
+      -71.19949,
+      "Seyir noktası · Château Frontenac ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Cap Diamant",
+      46.809167,
+      -71.201667,
+      "Seyir noktası · Château Frontenac ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Promenade des Gouverneurs",
+      46.8065,
+      -71.206,
+      "Seyir noktası · Château Frontenac ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "The Battlefields Park",
+      46.8015,
+      -71.2175,
+      "Park · Château Frontenac ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Park d'Artillerie",
+      46.813374,
+      -71.213317,
+      "Park · Château Frontenac ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Plains of Abraham",
+      46.799722,
+      -71.220833,
+      "Park · Château Frontenac ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "L’intermarché",
+      46.811645,
+      -71.216763,
+      "Pazar · Château Frontenac ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "The Artisans of the Quebec Cathedral",
+      46.812933,
+      -71.206625,
+      "Pazar · Château Frontenac ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Simons",
+      46.814302,
+      -71.20729,
+      "Mağaza · Château Frontenac ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ottawa",
+  "about": "Parlamento Tepesi ve Rideau Kanalı’yla ülkenin başkenti.",
+  "tour": [
+   "Canadian Museum of Nature",
+   "Confederation Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Canadian Museum of Nature",
+      45.41278,
+      -75.68863,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Canadian War Museum",
+      45.41699,
+      -75.71738,
+      "Müze · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Kanada Bankası Müzesi",
+      45.42068,
+      -75.70283,
+      "Müze · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Notre-Dame Cathedral Ottawa",
+      45.4297,
+      -75.6965,
+      "İbadethane · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Rideau Hall",
+      45.44431,
+      -75.68548,
+      "Gezi noktası · Canadian Museum of Nature ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "National Gallery of Canada",
+      45.42946,
+      -75.69863,
+      "Sanat galerisi · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Royal Canadian Mint",
+      45.4315,
+      -75.69921,
+      "Gezi noktası · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rangoon",
+      45.418822,
+      -75.698337,
+      "Restoran · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "La Bottega Nicastro",
+      45.426859,
+      -75.694021,
+      "Restoran · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Beckta",
+      45.41646,
+      -75.6992,
+      "Restoran · Canadian Museum of Nature ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "3 Brothers Shawarma",
+      45.4269,
+      -75.6897,
+      "Restoran · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Laura Secord",
+      45.425331,
+      -75.693001,
+      "Çikolata dükkânı · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Tavern on the Hill",
+      45.428391,
+      -75.699116,
+      "Kafe · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Purdys Chocolatier",
+      45.424811,
+      -75.690313,
+      "Çikolata dükkânı · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chaudière Falls",
+      45.4206,
+      -75.7222,
+      "Seyir noktası · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Lac Leamy",
+      45.451389,
+      -75.722222,
+      "Seyir noktası · Canadian Museum of Nature ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Mooney's Bay Ski Centre",
+      45.36802,
+      -75.69222,
+      "Seyir noktası · Canadian Museum of Nature ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Confederation Park",
+      45.4221,
+      -75.6925,
+      "Park · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Strathcona Park",
+      45.4275,
+      -75.6726,
+      "Park · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Commissioners Park",
+      45.3983,
+      -75.7031,
+      "Park · Canadian Museum of Nature ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "ByWard Market",
+      45.427562,
+      -75.692691,
+      "Pazar · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Rideau Centre",
+      45.4252,
+      -75.6913,
+      "Alışveriş · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Rentabike",
+      45.424688,
+      -75.693688,
+      "Alışveriş · Canadian Museum of Nature ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

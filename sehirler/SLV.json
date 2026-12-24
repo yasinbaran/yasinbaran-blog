@@ -1,0 +1,844 @@
+[
+ {
+  "city": "Santa Ana",
+  "about": "Neogotik katedrali ve yanardağına yakınlığıyla batı kenti.",
+  "tour": [
+   "Museo AJA",
+   "Museo de Anatomia Humana de UNASA"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo AJA",
+      13.99725,
+      -89.56026,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo de Anatomia Humana de UNASA",
+      13.9928,
+      -89.55799,
+      "Müze · Museo AJA ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Catedral de Santa Ana",
+      13.99492,
+      -89.55593,
+      "Gezi noktası · Museo AJA ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Teatro de Santa Ana",
+      13.99519,
+      -89.55667,
+      "Gezi noktası · Museo AJA ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Iglesia Catolica El Carmen",
+      13.99103,
+      -89.55697,
+      "İbadethane · Museo AJA ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Iglesia El Calvario",
+      13.99564,
+      -89.56124,
+      "İbadethane · Museo AJA ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Parroquia San Lorenzo",
+      13.9983,
+      -89.55565,
+      "Gezi noktası · Museo AJA ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rancho Santaneco",
+      13.99455,
+      -89.55809,
+      "Restoran · Museo AJA ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "China Hermosa",
+      13.99404,
+      -89.55544,
+      "Restoran · Museo AJA ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Lover's Steak House",
+      13.98373,
+      -89.55802,
+      "Restoran · Museo AJA ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "La Pampa",
+      13.98337,
+      -89.56419,
+      "Restoran · Museo AJA ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Expresso",
+      13.98888,
+      -89.55836,
+      "Kafe · Museo AJA ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Bites Bakery",
+      13.9838,
+      -89.55832,
+      "Kafe · Museo AJA ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Panadería El Regalo de Dios",
+      13.999213,
+      -89.562473,
+      "Fırın · Museo AJA ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Santa Lucia",
+      13.995,
+      -89.581944,
+      "Tepe · Museo AJA ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Finca El Prado",
+      13.975778,
+      -89.545671,
+      "Seyir noktası · Museo AJA ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "El Caracol",
+      13.978189,
+      -89.53756,
+      "Seyir noktası · Museo AJA ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Ecologico San Lorenzo",
+      14.0116,
+      -89.5461,
+      "Park · Museo AJA ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Parque Anita Alvarado",
+      13.989797,
+      -89.553718,
+      "Park · Museo AJA ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Parque Isidro Menéndez",
+      13.995569,
+      -89.560558,
+      "Park · Museo AJA ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "market hall",
+      13.98961,
+      -89.56379,
+      "Pazar · Museo AJA ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Mercado Colon",
+      13.98851,
+      -89.56342,
+      "Pazar · Museo AJA ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Centro",
+      13.99539,
+      -89.55782,
+      "Alışveriş · Museo AJA ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Suchitoto",
+  "about": "Suchitlán Gölü’ne bakan beyaz kiliseli sanat kasabası.",
+  "tour": [
+   "Teatro Alejandro Cotto",
+   "Waterfall El Cubo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Teatro Alejandro Cotto",
+      13.937811,
+      -89.02719,
+      "Tiyatro · Şehir turunun başlangıcı."
+     ],
+     [
+      "Casa de la Cultura de Suchitoto",
+      13.937071,
+      -89.025457,
+      "Sanat galerisi · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Casa del Escultor",
+      13.938003,
+      -89.024196,
+      "Sanat eseri · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Galeria de Pascal",
+      13.937691,
+      -89.025988,
+      "Sanat galerisi · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Iglesia de Santa Lucia",
+      13.936509,
+      -89.025403,
+      "İbadethane · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Centro de Arte para la Paz",
+      13.938638,
+      -89.028906,
+      "Sanat galerisi · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Iglesia del Principe de Paz",
+      13.933489,
+      -89.028949,
+      "İbadethane · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Comedor y Liquados",
+      13.932198,
+      -89.029368,
+      "Restoran · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Guazapa Cafe",
+      13.922029,
+      -89.031599,
+      "Restoran · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Villa & Restaurant Suchimex",
+      13.933677,
+      -89.028037,
+      "Restoran · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Villa Balanza",
+      13.938977,
+      -89.027742,
+      "Restoran · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cyber Spave",
+      13.935879,
+      -89.028043,
+      "Kafe · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Cafe Museo",
+      13.938232,
+      -89.028702,
+      "Kafe · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Panadería El Buengusto",
+      13.936431,
+      -89.027678,
+      "Fırın · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Waterfall El Cubo",
+      13.936519,
+      -89.032259,
+      "Seyir noktası · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Rock Viewpoint",
+      13.941372,
+      -89.008361,
+      "Seyir noktası · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Central",
+      13.936764,
+      -89.026052,
+      "Park · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Parque San Martin",
+      13.938769,
+      -89.027436,
+      "Park · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Parque Infantil de Suchitoto",
+      13.934447,
+      -89.028917,
+      "Park · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Libreria Cuscatleca",
+      13.936223,
+      -89.027039,
+      "Kitapçı · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Libreria Y Variedades Maritza",
+      13.936988,
+      -89.027925,
+      "Kitapçı · Teatro Alejandro Cotto ile kuş uçuşu yaklaşık 120 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "La Libertad",
+  "about": "Balık iskelesi ve sörf dalgalarıyla kıyı kasabası.",
+  "tour": [
+   "Puerto la Libertad Pier",
+   "Playa el Obispo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Puente San Antonio",
+      13.486113,
+      -89.291728,
+      "Gezi noktası · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Artesanias Kevin",
+      13.4864,
+      -89.323552,
+      "Sanat galerisi · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Centro Obrero del MTPS",
+      13.484465,
+      -89.336336,
+      "Gezi noktası · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante El Hawaiano",
+      13.4864,
+      -89.31366,
+      "Restoran · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Pacífico Mar Restaurante",
+      13.486257,
+      -89.30844,
+      "Restoran · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Vista Al Mar",
+      13.485644,
+      -89.323724,
+      "Restoran · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Anthony",
+      13.487062,
+      -89.326589,
+      "Restoran · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kimberley Valentina Minutas",
+      13.483114,
+      -89.324808,
+      "Dondurmacı · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Panadería Orellana",
+      13.487819,
+      -89.322506,
+      "Fırın · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Panadería La Espiga Dorada",
+      13.489076,
+      -89.319969,
+      "Fırın · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Puerto la Libertad Pier",
+      13.485646,
+      -89.318418,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Playa el Obispo",
+      13.486856,
+      -89.313097,
+      "Plaj · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Playa San Blas",
+      13.48695,
+      -89.359461,
+      "Plaj · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sunset Park, La Libertad",
+      13.486944,
+      -89.320833,
+      "Park · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Parque Nacional Walter Deininger",
+      13.497222,
+      -89.269722,
+      "Park · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Walter Thilo Deininger National Park",
+      13.483,
+      -89.2698,
+      "Park · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado del Mar, Puerto de La Libertad",
+      13.487,
+      -89.318692,
+      "Pazar · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Centro Comercial el Faro",
+      13.486635,
+      -89.31218,
+      "Alışveriş merkezi · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Bitcoin Farmers Market",
+      13.486191,
+      -89.346238,
+      "Pazar · Puerto la Libertad Pier ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Miguel",
+  "about": "Chaparrastique Yanardağı’nın eteğindeki doğu kenti.",
+  "tour": [
+   "Catedral San Miguel",
+   "Iglesia El Calvario"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catedral San Miguel",
+      13.48288,
+      -88.17472,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "East Regional Museum",
+      13.47399,
+      -88.170947,
+      "Müze · Catedral San Miguel ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Teatro Nacional Francisco Gavidia",
+      13.482297,
+      -88.174069,
+      "Tiyatro · Catedral San Miguel ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Iglesia El Calvario",
+      13.477908,
+      -88.174686,
+      "İbadethane · Catedral San Miguel ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Catedral Basilica San Miguel",
+      13.485831,
+      -88.17517,
+      "İbadethane · Catedral San Miguel ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Iglesia Oración al Espiritu Santo",
+      13.485054,
+      -88.179134,
+      "İbadethane · Catedral San Miguel ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Comedor y Cafeteria el Buen Paladar",
+      13.472487,
+      -88.179166,
+      "Restoran · Catedral San Miguel ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "El Borrego",
+      13.468178,
+      -88.178287,
+      "Restoran · Catedral San Miguel ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Pupuseria Roosevelt",
+      13.467505,
+      -88.175969,
+      "Restoran · Catedral San Miguel ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Cafeteria Mary",
+      13.475711,
+      -88.1896,
+      "Restoran · Catedral San Miguel ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Distribuidora de Helados",
+      13.471934,
+      -88.179016,
+      "Dondurmacı · Catedral San Miguel ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Panadería Espiga de Oro",
+      13.47533,
+      -88.189632,
+      "Fırın · Catedral San Miguel ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Pastelería",
+      13.47328,
+      -88.183957,
+      "Fırın · Catedral San Miguel ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Loma Los Escuerzos",
+      13.4825,
+      -88.133611,
+      "Tepe · Catedral San Miguel ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Fe y Alegría",
+      13.471543,
+      -88.190614,
+      "Park · Catedral San Miguel ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Parque Marista",
+      13.473066,
+      -88.188136,
+      "Park · Catedral San Miguel ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "parque medalla milagrosa",
+      13.482644,
+      -88.18268,
+      "Park · Catedral San Miguel ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercados Municipales No. 3 y 4",
+      13.481058,
+      -88.178206,
+      "Pazar · Catedral San Miguel ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Mercados Municipales No 1 y 2",
+      13.481742,
+      -88.178163,
+      "Pazar · Catedral San Miguel ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Mercado San Miguel 2",
+      13.481903,
+      -88.177053,
+      "Pazar · Catedral San Miguel ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Juayúa",
+  "about": "Hafta sonu yemek festivaliyle Çiçekler Yolu kasabası.",
+  "tour": [
+   "Germinal Museo de la Imprenta",
+   "Mirador de Juayúa"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Germinal Museo de la Imprenta",
+      13.830215,
+      -89.757721,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Feria Gastronomica sàbado y domingo 0800 a 1700",
+      13.843023,
+      -89.74688,
+      "Gezi noktası · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Iglesia Josué",
+      13.843403,
+      -89.745662,
+      "İbadethane · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Iglesia Apostalica de la Fe en Cristo Jesus",
+      13.844388,
+      -89.743715,
+      "İbadethane · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "La Calera",
+      13.83572,
+      -89.731318,
+      "Gezi noktası · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Parque y Restaurante La Colina",
+      13.832715,
+      -89.757314,
+      "Restoran · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Cafe Restaurante Carbon y Leñas",
+      13.83446,
+      -89.761128,
+      "Restoran · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "La Fonda de Mama Lety",
+      13.842549,
+      -89.747658,
+      "Restoran · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "With Love Crepes",
+      13.843309,
+      -89.748071,
+      "Restoran · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Nayita Chocolate",
+      13.834423,
+      -89.763134,
+      "Çikolata dükkânı · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "The Coffee Factory",
+      13.829475,
+      -89.757094,
+      "Kafe · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "El Pan Nuestro",
+      13.828016,
+      -89.757689,
+      "Fırın · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro de Apaneca",
+      13.841289,
+      -89.798942,
+      "Yanardağ · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Parque Esmeralda",
+      13.846278,
+      -89.744396,
+      "Seyir noktası · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Mirador de Juayúa",
+      13.841611,
+      -89.764212,
+      "Seyir noktası · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Reserva de La Biosfera Apaneca-Ilamatepec",
+      13.850947,
+      -89.771553,
+      "Doğa alanı · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nuevo Mercado Municipal Ex Rastro",
+      13.841893,
+      -89.747754,
+      "Pazar · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Feria Gastronómica Juayúa",
+      13.842971,
+      -89.747915,
+      "Pazar · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Plaza Turística Quetzalcoatl",
+      13.82922,
+      -89.757941,
+      "Alışveriş merkezi · Germinal Museo de la Imprenta ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

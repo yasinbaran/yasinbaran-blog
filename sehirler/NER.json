@@ -1,0 +1,718 @@
+[
+ {
+  "city": "Agadez",
+  "about": "Kerpiç minaresiyle Sahra kervanlarının eski kenti.",
+  "tour": [
+   "Agadez Ulu Cami",
+   "Sultan's Palace of Agadez"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Agadez Ulu Cami",
+      16.9742,
+      7.9884,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sultan's Palace of Agadez",
+      16.9748,
+      7.9887,
+      "Tarihî yapı · Agadez Ulu Cami ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "El Hadji Bianou Mosque",
+      16.972943,
+      7.98993,
+      "İbadethane · Agadez Ulu Cami ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Grande Mosquée",
+      16.967492,
+      7.98382,
+      "İbadethane · Agadez Ulu Cami ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Caligraphe de l'Air",
+      16.97134,
+      7.989952,
+      "Sanat galerisi · Agadez Ulu Cami ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Podium et tribune de la maison de Jeunes MJC",
+      16.982043,
+      7.988622,
+      "Tiyatro · Agadez Ulu Cami ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Centre d’Artisanal d’Agadez",
+      16.970324,
+      7.983257,
+      "Sanat galerisi · Agadez Ulu Cami ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Dubai",
+      16.975291,
+      7.99544,
+      "Restoran · Agadez Ulu Cami ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Restaurant wadata",
+      16.978195,
+      7.989931,
+      "Restoran · Agadez Ulu Cami ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Restaurant Hirondelle",
+      16.971628,
+      7.999077,
+      "Restoran · Agadez Ulu Cami ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Restaurant Patisserie Dubai",
+      16.970052,
+      7.994716,
+      "Restoran · Agadez Ulu Cami ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Patisserie Madara Rahama",
+      16.970417,
+      7.990091,
+      "Fırın · Agadez Ulu Cami ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Boulangerie Pâtisserie Agzamadaran",
+      16.977713,
+      7.983863,
+      "Fırın · Agadez Ulu Cami ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Maison de boulange Esalé",
+      16.973003,
+      7.991363,
+      "Fırın · Agadez Ulu Cami ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tchi-m-Bououenane",
+      16.949444,
+      7.931389,
+      "Tepe · Agadez Ulu Cami ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Historic Centre of Agadez",
+      16.972053,
+      7.991481,
+      "Doğa alanı · Agadez Ulu Cami ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marche Gari (Kassouwa Gari)",
+      16.973911,
+      7.99147,
+      "Pazar · Agadez Ulu Cami ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Rotch Marche de Nuit",
+      16.975896,
+      7.989925,
+      "Pazar · Agadez Ulu Cami ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Marche Tôle",
+      16.971689,
+      7.987168,
+      "Pazar · Agadez Ulu Cami ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zinder",
+  "about": "Birni mahallesi ve sultan sarayıyla eski başkent.",
+  "tour": [
+   "Zinder Grand Mosque",
+   "gida"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Zinder Grand Mosque",
+      13.79408,
+      9.00126,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sultan's palace of Zinder",
+      13.79388,
+      9.00199,
+      "Tarihî yapı · Zinder Grand Mosque ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Centre Culturel Franco-Nigérien de Zinder",
+      13.80427,
+      8.99031,
+      "Sanat galerisi · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Palais de Tambari - le chef des Touareg",
+      13.808857,
+      8.985588,
+      "Tarihî yapı · Zinder Grand Mosque ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Musée Régional de Zinder",
+      13.798464,
+      8.991864,
+      "Müze · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "gida",
+      13.800314,
+      9.00167,
+      "Tarihî yapı · Zinder Grand Mosque ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Grande Mosquée de Nassarawa Idi",
+      13.800491,
+      9.007035,
+      "İbadethane · Zinder Grand Mosque ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Ataba",
+      13.806154,
+      8.992648,
+      "Restoran · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Restaurant El Ali",
+      13.798938,
+      8.999916,
+      "Restoran · Zinder Grand Mosque ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Restaurant Maggi",
+      13.802783,
+      8.983845,
+      "Restoran · Zinder Grand Mosque ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Restaurant régal du sahel",
+      13.805742,
+      8.991113,
+      "Restoran · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie de l'Espoir",
+      13.809175,
+      8.985744,
+      "Fırın · Zinder Grand Mosque ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Boulangerie Albarka",
+      13.808664,
+      8.984284,
+      "Fırın · Zinder Grand Mosque ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Boulangerie La Racine",
+      13.815822,
+      8.97944,
+      "Fırın · Zinder Grand Mosque ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Petit Marché",
+      13.804961,
+      8.989729,
+      "Pazar · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Marché Sabon Gari",
+      13.805711,
+      8.993275,
+      "Pazar · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Grand Marché Dolé",
+      13.80819,
+      8.993951,
+      "Pazar · Zinder Grand Mosque ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Maradi",
+  "about": "Geniş pazarıyla güneyin ticaret merkezi.",
+  "tour": [
+   "Sultan's Palace",
+   "Our Lady of Lourdes Cathedral"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sultan's Palace",
+      13.493954,
+      7.096835,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Our Lady of Lourdes Cathedral",
+      13.492064,
+      7.104496,
+      "İbadethane · Sultan's Palace ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Artisans' Center",
+      13.516169,
+      7.105138,
+      "Gezi noktası · Sultan's Palace ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Maradi Grand Mosque",
+      13.47281,
+      7.1196,
+      "İbadethane · Sultan's Palace ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Mosquée grande priere",
+      13.484084,
+      7.124634,
+      "İbadethane · Sultan's Palace ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Martaba",
+      13.498924,
+      7.106947,
+      "Restoran · Sultan's Palace ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Restaurant Sénégalais",
+      13.502023,
+      7.107682,
+      "Restoran · Sultan's Palace ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Maradi Restaurant Los Tallos",
+      13.496697,
+      7.124414,
+      "Restoran · Sultan's Palace ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Restaurant Rosario",
+      13.495612,
+      7.117231,
+      "Restoran · Sultan's Palace ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie La Racine",
+      13.503045,
+      7.102264,
+      "Fırın · Sultan's Palace ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Boulangerie Gousaou",
+      13.500354,
+      7.100741,
+      "Fırın · Sultan's Palace ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Boulangerie Nassarou Minallahi",
+      13.503462,
+      7.10441,
+      "Fırın · Sultan's Palace ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Marché",
+      13.495799,
+      7.108309,
+      "Pazar · Sultan's Palace ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Marché Oriba de Maradi",
+      13.500406,
+      7.108219,
+      "Pazar · Sultan's Palace ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Marché Kadro",
+      13.499681,
+      7.109581,
+      "Pazar · Sultan's Palace ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dosso",
+  "about": "Djermakoy sarayı ve müzesiyle bilinen güneybatı kenti.",
+  "tour": [
+   "Dosso Grand Mosque",
+   "Regional Museum \"Djermakoye\""
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dosso Grand Mosque",
+      13.04729,
+      3.19712,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Regional Museum \"Djermakoye\"",
+      13.04268,
+      3.19878,
+      "Müze · Dosso Grand Mosque ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Rondpoint Toubal Dosso",
+      13.044195,
+      3.196952,
+      "Anıt · Dosso Grand Mosque ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Artisanat",
+      13.041409,
+      3.199452,
+      "Müze · Dosso Grand Mosque ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Dosso vous Souhaite la bienvenue",
+      13.039967,
+      3.214177,
+      "Anıt · Dosso Grand Mosque ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Mosquée Cheikh Nourou",
+      13.0501,
+      3.196201,
+      "İbadethane · Dosso Grand Mosque ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Mosquée (Zawiya)",
+      13.042016,
+      3.194382,
+      "İbadethane · Dosso Grand Mosque ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Daoula",
+      13.050978,
+      3.188481,
+      "Restoran · Dosso Grand Mosque ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Restaurant Stade",
+      13.056021,
+      3.209488,
+      "Restoran · Dosso Grand Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Restaurant tchambou wasso",
+      13.044697,
+      3.197542,
+      "Restoran · Dosso Grand Mosque ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "La Teranga",
+      13.039758,
+      3.206109,
+      "Restoran · Dosso Grand Mosque ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mouderne",
+      13.051579,
+      3.197477,
+      "Fırın · Dosso Grand Mosque ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Alimentation Saraouniya",
+      13.042016,
+      3.197789,
+      "Şekerleme dükkânı · Dosso Grand Mosque ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Boulangerie Moderne",
+      13.042543,
+      3.200986,
+      "Fırın · Dosso Grand Mosque ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Place Dosso Soga",
+      13.047242,
+      3.196222,
+      "Bahçe · Dosso Grand Mosque ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Marché de Dosso",
+      13.0483,
+      3.1952,
+      "Pazar · Dosso Grand Mosque ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "habou keyna",
+      13.046176,
+      3.197086,
+      "Pazar · Dosso Grand Mosque ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Alimentation Koira",
+      13.051694,
+      3.205379,
+      "Pazar · Dosso Grand Mosque ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tahoua",
+  "about": "Azawagh pazar yollarının buluştuğu kent.",
+  "tour": [
+   "Monument Roumbou",
+   "Avenu Mamadou Tandja"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monument Roumbou",
+      14.890248,
+      5.264463,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Avenu Mamadou Tandja",
+      14.892011,
+      5.269709,
+      "Anıt · Monument Roumbou ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "La Grande Mosquée de Zoulanké",
+      14.893545,
+      5.267939,
+      "İbadethane · Monument Roumbou ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Grande Mosquée",
+      14.890165,
+      5.263347,
+      "İbadethane · Monument Roumbou ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Grande Mosquée - Priere de Vendredi",
+      14.884022,
+      5.268894,
+      "İbadethane · Monument Roumbou ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Centre Artisanal - Tahoua",
+      14.898434,
+      5.267118,
+      "Sanat galerisi · Monument Roumbou ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Tannerie Coopérative des Tanneurs (Tahoua Commune)",
+      14.87514,
+      5.243644,
+      "Sanat galerisi · Monument Roumbou ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "RESTAURANT lumiere de l'ader",
+      14.900772,
+      5.258562,
+      "Restoran · Monument Roumbou ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Restaurant YOUSMIN",
+      14.897335,
+      5.249244,
+      "Restoran · Monument Roumbou ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Restaurant Alhamdoulilah",
+      14.890212,
+      5.274945,
+      "Restoran · Monument Roumbou ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "RESTAURANT DADIN KOWA",
+      14.897288,
+      5.245913,
+      "Restoran · Monument Roumbou ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boulangerie ADER",
+      14.888522,
+      5.260305,
+      "Fırın · Monument Roumbou ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Boulangerie Tassigui",
+      14.892876,
+      5.264189,
+      "Fırın · Monument Roumbou ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Boulangerie Alkama 2",
+      14.893032,
+      5.264871,
+      "Fırın · Monument Roumbou ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "jardin club servire",
+      14.885463,
+      5.251755,
+      "Bahçe · Monument Roumbou ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Marché",
+      14.891383,
+      5.263406,
+      "Pazar · Monument Roumbou ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Vente Ceréale",
+      14.890279,
+      5.265257,
+      "Mağaza · Monument Roumbou ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Magazin depot de dattes",
+      14.890803,
+      5.263916,
+      "Mağaza · Monument Roumbou ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

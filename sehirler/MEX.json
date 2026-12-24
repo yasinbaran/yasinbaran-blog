@@ -1,0 +1,868 @@
+[
+ {
+  "city": "Oaxaca",
+  "about": "Santo Domingo Kilisesi, mole sosları ve el sanatlarıyla kültür kenti.",
+  "tour": [
+   "Oaxaca Katedrali",
+   "Museo de las Culturas de Oaxaca"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Oaxaca Katedrali",
+      17.06154,
+      -96.72507,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santo Domingo de Guzmán Kilisesi",
+      17.06567,
+      -96.72306,
+      "İbadethane · Oaxaca Katedrali ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Museo de las Culturas de Oaxaca",
+      17.06629,
+      -96.72303,
+      "Müze · Oaxaca Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Museo de Arte Prehispánico de México Rufino Tamayo",
+      17.063652,
+      -96.727027,
+      "Müze · Oaxaca Katedrali ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Museo de los Pintores Oaxaqueños",
+      17.0623,
+      -96.72574,
+      "Müze · Oaxaca Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Museo Textil de Oaxaca",
+      17.06077,
+      -96.72292,
+      "Müze · Oaxaca Katedrali ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Museo Belber Jiménez",
+      17.06439,
+      -96.726937,
+      "Müze · Oaxaca Katedrali ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Terranova",
+      17.06031,
+      -96.7248,
+      "Restoran · Oaxaca Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "La Casa de la Abuela",
+      17.06103,
+      -96.72584,
+      "Restoran · Oaxaca Katedrali ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "La Red Marisquerias",
+      17.05903,
+      -96.72525,
+      "Restoran · Oaxaca Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Cabuche",
+      17.0605,
+      -96.7221,
+      "Restoran · Oaxaca Katedrali ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Los Cuiles",
+      17.0647,
+      -96.72335,
+      "Kafe · Oaxaca Katedrali ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Coffee Beans",
+      17.06492,
+      -96.72282,
+      "Kafe · Oaxaca Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Café Kioo",
+      17.06554,
+      -96.72489,
+      "Kafe · Oaxaca Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Escarpada",
+      17.080395,
+      -96.734056,
+      "Seyir noktası · Oaxaca Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardín Etnobotánico",
+      17.06576,
+      -96.7221,
+      "Bahçe · Oaxaca Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Área de descanso de la panorámica del fortín",
+      17.066498,
+      -96.732613,
+      "Park · Oaxaca Katedrali ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Mercado at El Llano Park",
+      17.0682,
+      -96.7196,
+      "Park · Oaxaca Katedrali ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Benito Juarez",
+      17.0589,
+      -96.7266,
+      "Pazar · Oaxaca Katedrali ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Mercado de la Merced",
+      17.06159,
+      -96.71605,
+      "Pazar · Oaxaca Katedrali ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Mercado de Artesanías",
+      17.0571,
+      -96.72843,
+      "Pazar · Oaxaca Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Guadalajara",
+  "about": "Mariachi, Orozco freskleri ve Tlaquepaque atölyeleriyle bilinir.",
+  "tour": [
+   "Guadalajara Cathedral",
+   "Plaza de los Mariachis"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Guadalajara Cathedral",
+      20.67697,
+      -103.347,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Paleontology of Guadalajara",
+      20.6591,
+      -103.34628,
+      "Müze · Guadalajara Cathedral ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Plaza Guadalajara",
+      20.67704,
+      -103.34783,
+      "Gezi noktası · Guadalajara Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Plaza de Armas",
+      20.67619,
+      -103.34694,
+      "Gezi noktası · Guadalajara Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Plaza de la Liberación",
+      20.67703,
+      -103.34591,
+      "Gezi noktası · Guadalajara Cathedral ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Minerva Roundabout",
+      20.674167,
+      -103.387222,
+      "Gezi noktası · Guadalajara Cathedral ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Plaza de los Mariachis",
+      20.67495,
+      -103.3414,
+      "Gezi noktası · Guadalajara Cathedral ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Birrería Las Nueve Esquinas",
+      20.67067,
+      -103.34847,
+      "Restoran · Guadalajara Cathedral ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "La Chata",
+      20.67469,
+      -103.34665,
+      "Restoran · Guadalajara Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Taquería Reforma",
+      20.67576,
+      -103.358617,
+      "Restoran · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "El Vegano Urbano",
+      20.676445,
+      -103.358445,
+      "Restoran · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Paletería",
+      20.663591,
+      -103.347777,
+      "Şekerleme dükkânı · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "David y barreto",
+      20.666226,
+      -103.350331,
+      "Fırın · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Café Galeano",
+      20.666944,
+      -103.351285,
+      "Kafe · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago Parque Alcalde",
+      20.689784,
+      -103.350636,
+      "Su kıyısı · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Revolución",
+      20.675,
+      -103.355833,
+      "Park · Guadalajara Cathedral ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Parque Morelos",
+      20.680278,
+      -103.340556,
+      "Park · Guadalajara Cathedral ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Blue Water Park",
+      20.6596,
+      -103.3482,
+      "Park · Guadalajara Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "San Juan de Dios Market",
+      20.675556,
+      -103.34,
+      "Pazar · Guadalajara Cathedral ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "big supermarket Soriana Súper",
+      20.674889,
+      -103.351708,
+      "Alışveriş · Guadalajara Cathedral ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Mercado Corona",
+      20.67771,
+      -103.349226,
+      "Pazar · Guadalajara Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mérida",
+  "about": "Paseo de Montejo konaklarıyla Yucatán’ın merkezi.",
+  "tour": [
+   "Museo de Arte Contemporaneo Arteneo de Yucatán",
+   "Museo de la Canción Yucateca"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo de Arte Contemporaneo Arteneo de Yucatán",
+      20.96657,
+      -89.62263,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo de la Ciudad de Mérida",
+      20.96438,
+      -89.6214,
+      "Müze · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Palacio Municipal",
+      20.96712,
+      -89.6245,
+      "Gezi noktası · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Casa de los Montejo",
+      20.96619,
+      -89.62398,
+      "Gezi noktası · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Museo Regional de Antropología",
+      20.97792,
+      -89.61944,
+      "Müze · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Museo de la Canción Yucateca",
+      20.96847,
+      -89.61494,
+      "Müze · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Ermita de Santa Isabel",
+      20.95653,
+      -89.62975,
+      "Gezi noktası · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pizzeria La Fogatta",
+      20.96859,
+      -89.62318,
+      "Restoran · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "El Marlin Azul",
+      20.969264,
+      -89.623901,
+      "Restoran · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "La Chaya Maya Centro",
+      20.96985,
+      -89.62388,
+      "Restoran · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "La Chaya Maya Casona",
+      20.97089,
+      -89.62325,
+      "Restoran · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Pop",
+      20.97002,
+      -89.62336,
+      "Kafe · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Maiz Candela y Cilantro",
+      20.972159,
+      -89.627978,
+      "Kafe · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Casa Cacao",
+      20.974278,
+      -89.62161,
+      "Çikolata dükkânı · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lago del Poniente",
+      20.976733,
+      -89.659102,
+      "Su kıyısı · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque La Plancha",
+      20.978214,
+      -89.611492,
+      "Park · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Parque \"Eulogio Rosado\"",
+      20.964966,
+      -89.621208,
+      "Park · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Parque Hidalgo",
+      20.968418,
+      -89.622549,
+      "Park · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Lucas de Galvez",
+      20.96361,
+      -89.62122,
+      "Pazar · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Bazar de Artesanías García Rejón",
+      20.96499,
+      -89.62334,
+      "Pazar · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Mercado San Benito",
+      20.96239,
+      -89.62059,
+      "Pazar · Museo de Arte Contemporaneo Arteneo de Yucatán ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Guanajuato",
+  "about": "Renkli yamaçları ve yeraltı sokaklarıyla gümüş kenti.",
+  "tour": [
+   "Alhóndiga de Granaditas",
+   "Teatro Juárez"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Alhóndiga de Granaditas",
+      21.01877,
+      -101.25762,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Teatro Juárez",
+      21.01533,
+      -101.25299,
+      "Gezi noktası · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Museum of the Mummies",
+      21.02001,
+      -101.26636,
+      "Müze · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Basilica of Our Lady of Guanajuato",
+      21.01658,
+      -101.25382,
+      "İbadethane · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "El Pípila",
+      21.01444,
+      -101.25439,
+      "Gezi noktası · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Mina de Valenciana",
+      21.03952,
+      -101.26138,
+      "Gezi noktası · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Don Quixote Iconographic Museum",
+      21.01457,
+      -101.25212,
+      "Müze · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Delica Mitsu",
+      21.01797,
+      -101.25623,
+      "Restoran · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Mestizo",
+      21.01842,
+      -101.25619,
+      "Restoran · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Truco 7",
+      21.0164,
+      -101.25285,
+      "Restoran · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "La Bohemia Restaurant-Bar",
+      21.01606,
+      -101.25251,
+      "Restoran · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Antik Café",
+      21.01663,
+      -101.25205,
+      "Kafe · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Santo Café",
+      21.01367,
+      -101.25126,
+      "Kafe · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Café Tal",
+      21.01246,
+      -101.25126,
+      "Kafe · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "El Cerro de La Bufa",
+      20.994407,
+      -101.253255,
+      "Seyir noktası · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Cerro de Sirena",
+      21.022832,
+      -101.235849,
+      "Tepe · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardín de la Unión",
+      21.01594,
+      -101.2529,
+      "Bahçe · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Los Milagros Garden",
+      21.027344,
+      -101.259398,
+      "Park · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Jardin del templo de San Javier",
+      21.02794,
+      -101.259001,
+      "Park · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Hidalgo",
+      21.0174,
+      -101.2581,
+      "Pazar · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Mercado Embajadoras",
+      21.01102,
+      -101.24932,
+      "Pazar · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "DelSol",
+      21.01833,
+      -101.2583,
+      "Alışveriş · Alhóndiga de Granaditas ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Puebla",
+  "about": "Talavera çinili cepheleri ve mole poblano’suyla tanınır.",
+  "tour": [
+   "Biblioteca Palafoxiana",
+   "Capilla del Rosario"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Biblioteca Palafoxiana",
+      19.04254,
+      -98.1989,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Capilla del Rosario",
+      19.046777,
+      -98.198395,
+      "Gezi noktası · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Zocalo",
+      19.0436,
+      -98.1981,
+      "Gezi noktası · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Museo urbano interactivo",
+      19.043362,
+      -98.195516,
+      "Müze · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Fuerte de Loreto",
+      19.0577,
+      -98.1871,
+      "Gezi noktası · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Amparo Museum",
+      19.0408,
+      -98.1985,
+      "Müze · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Museo Nacional de los Ferrocarriles Mexicanos",
+      19.053109,
+      -98.203826,
+      "Müze · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Viejo Rosario",
+      19.047251,
+      -98.196443,
+      "Restoran · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "La Mexicana",
+      19.045078,
+      -98.201777,
+      "Restoran · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Caramia, pizzería artesanal",
+      19.044352,
+      -98.196454,
+      "Restoran · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Bajo El Cielo de Jalisco",
+      19.043095,
+      -98.201473,
+      "Restoran · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Roma",
+      19.046601,
+      -98.202791,
+      "Kafe · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Dulcerias Candy",
+      19.048524,
+      -98.197147,
+      "Şekerleme dükkânı · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Cremería Chayito",
+      19.052144,
+      -98.196482,
+      "Şekerleme dükkânı · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro de San Juan",
+      19.055,
+      -98.227222,
+      "Tepe · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de Santiago",
+      19.043053,
+      -98.212259,
+      "Park · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Paseo Bravo",
+      19.046775,
+      -98.207796,
+      "Park · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Puente de Ovando",
+      19.040406,
+      -98.19322,
+      "Park · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 640 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "El Parián",
+      19.043669,
+      -98.19345,
+      "Pazar · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Uriarte Talavera",
+      19.049772,
+      -98.20482,
+      "Alışveriş · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Mercado Venustiano Carranza",
+      19.050025,
+      -98.206149,
+      "Pazar · Biblioteca Palafoxiana ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

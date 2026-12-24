@@ -1,0 +1,862 @@
+[
+ {
+  "city": "Mérida",
+  "about": "And Dağları’na çıkan yüksek teleferiğiyle öğrenci kenti.",
+  "tour": [
+   "Cathedral Basilica of the Immaculate Conception",
+   "Iglesia San Miguel del Llano"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral Basilica of the Immaculate Conception",
+      8.597083,
+      -71.143833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo de Arqueología",
+      8.597549,
+      -71.14524,
+      "Müze · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Iglesia San Miguel del Llano",
+      8.59475,
+      -71.148889,
+      "İbadethane · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Plaza Bolívar de Mérida",
+      8.597627,
+      -71.144265,
+      "Gezi noktası · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Museo de Arte Colonial",
+      8.598424,
+      -71.142574,
+      "Müze · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Science and Technology Museum of  Merida",
+      8.563056,
+      -71.190083,
+      "Müze · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Our Lady of the Mirror Church",
+      8.594405,
+      -71.141128,
+      "İbadethane · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Cardamomo",
+      8.577621,
+      -71.1707,
+      "Restoran · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Pollos En Brasa",
+      8.587556,
+      -71.166322,
+      "Restoran · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Alejandro Burger",
+      8.572062,
+      -71.166258,
+      "Restoran · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Tasca Restaurant",
+      8.587355,
+      -71.166907,
+      "Restoran · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Panadería Las Delicias de Santa Juana",
+      8.574163,
+      -71.166751,
+      "Fırın · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Cafe Freddy",
+      8.578396,
+      -71.157948,
+      "Kafe · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Panadería Los Carvalhos",
+      8.587068,
+      -71.166987,
+      "Fırın · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Las Flores",
+      8.618333,
+      -71.163333,
+      "Tepe · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Botanical Garden of Mérida",
+      8.623694,
+      -71.144111,
+      "Bahçe · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Plaza Salas",
+      8.58797,
+      -71.155277,
+      "Park · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Parque Tibisay",
+      8.581854,
+      -71.165534,
+      "Park · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado de las Flores",
+      8.587546,
+      -71.155679,
+      "Pazar · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Mercado Popular \"Guillermo Soto Rosa\"",
+      8.577679,
+      -71.1646,
+      "Pazar · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Almacen Japonés",
+      8.596589,
+      -71.145015,
+      "Pazar · Cathedral Basilica of the Immaculate Conception ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Maracaibo",
+  "about": "Uzun göl köprüsü ve renkli Santa Lucía mahallesiyle bilinir.",
+  "tour": [
+   "Basilica de Nuestra Señora de Chiquinquira",
+   "Baralt Theater"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Basilica de Nuestra Señora de Chiquinquira",
+      10.64297,
+      -71.61592,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Baralt Theater",
+      10.6423,
+      -71.60812,
+      "Tiyatro · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Museo Rafael Urdaneta",
+      10.64654,
+      -71.60976,
+      "Müze · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "St. Peter and St. Paul Cathedral, Maracaibo",
+      10.641389,
+      -71.606944,
+      "İbadethane · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Church of St. Lucia",
+      10.646667,
+      -71.604167,
+      "İbadethane · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Centro de Arte Lía de Bermúdez",
+      10.63925,
+      -71.60955,
+      "Gezi noktası · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Plaza y Monumento a la Chinita",
+      10.6425,
+      -71.6125,
+      "Gezi noktası · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 380 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Arepas Santa Rita",
+      10.67366,
+      -71.61045,
+      "Restoran · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Mi Vaquita",
+      10.66733,
+      -71.60602,
+      "Restoran · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Chop's",
+      10.67852,
+      -71.614,
+      "Restoran · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Da Vinci",
+      10.66665,
+      -71.61321,
+      "Restoran · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dulces de Andrea",
+      10.66617,
+      -71.613168,
+      "Şekerleme dükkânı · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Hoob",
+      10.67365,
+      -71.610153,
+      "Kafe · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Panaderia, cigarros",
+      10.661973,
+      -71.61262,
+      "Fırın · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Los Andes Yacht Club",
+      10.673893,
+      -71.588888,
+      "Liman · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Marina del Club Náutico",
+      10.682074,
+      -71.591458,
+      "Liman · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vereda del Lago",
+      10.655556,
+      -71.593056,
+      "Park · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Aguamania",
+      10.658464,
+      -71.593085,
+      "Park · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Parque La Marina",
+      10.688333,
+      -71.598056,
+      "Park · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Centro Comercial Costa Verde",
+      10.67798,
+      -71.60676,
+      "Alışveriş · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Mall Delicias Plaza",
+      10.68525,
+      -71.62553,
+      "Alışveriş merkezi · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Jeevante",
+      10.671673,
+      -71.604692,
+      "Pazar · Basilica de Nuestra Señora de Chiquinquira ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ciudad Bolívar",
+  "about": "Orinoco kıyısında, Angel Şelalesi yolunun eski kenti.",
+  "tour": [
+   "Jesús Soto Modern Art Museum",
+   "Casa San Isidro"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jesús Soto Modern Art Museum",
+      8.132273,
+      -63.537292,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Thomas Cathedral",
+      8.143902,
+      -63.551278,
+      "İbadethane · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Casa San Isidro",
+      8.136702,
+      -63.547237,
+      "Gezi noktası · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Fortín El Zamuro",
+      8.137052,
+      -63.552119,
+      "Tarihî yapı · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Museo de Ciudad Bolívar",
+      8.145351,
+      -63.552743,
+      "Müze · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Teatro Italiano",
+      8.120715,
+      -63.548629,
+      "Tiyatro · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Trípode de Panadería",
+      8.103817,
+      -63.535384,
+      "Sanat eseri · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Romero Pollos La Fundación 2",
+      8.105203,
+      -63.55572,
+      "Restoran · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Cachapera Mi Maizal",
+      8.102165,
+      -63.535046,
+      "Restoran · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Cafetín de la UDO",
+      8.116191,
+      -63.554814,
+      "Restoran · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Damasco's Food",
+      8.118602,
+      -63.54497,
+      "Restoran · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Confitería Luisito",
+      8.111597,
+      -63.539423,
+      "Şekerleme dükkânı · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Panadería Nueva Viasa",
+      8.094661,
+      -63.555565,
+      "Fırın · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Bodegón y Panadería Donde Jairo, C.A",
+      8.094639,
+      -63.533726,
+      "Fırın · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Comando fluvial",
+      8.14663,
+      -63.539997,
+      "Liman · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Club Nautico Orinoco",
+      8.148367,
+      -63.533893,
+      "Liman · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Laguna del Medio",
+      8.145983,
+      -63.528593,
+      "Su kıyısı · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Dalla Costa",
+      8.1125,
+      -63.492778,
+      "Park · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Placita de La Cierva",
+      8.107189,
+      -63.530416,
+      "Park · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Plaza Manuel Marmión",
+      8.104672,
+      -63.532766,
+      "Park · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "C.C. Walter",
+      8.11293,
+      -63.540072,
+      "Alışveriş merkezi · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "C.C. Canaima",
+      8.111645,
+      -63.542127,
+      "Alışveriş merkezi · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "C.C. Gino",
+      8.112171,
+      -63.539434,
+      "Alışveriş merkezi · Jesús Soto Modern Art Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Coro",
+  "about": "Kerpiç sömürge evleri ve kum tepeleriyle kuzey kenti.",
+  "tour": [
+   "Basílica Catedral of St. Ann",
+   "Arco de la Federación"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Basílica Catedral of St. Ann",
+      11.40755,
+      -69.67779,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Coro Synagogue",
+      11.407993,
+      -69.676396,
+      "Müze · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Iglesia de San Clemente",
+      11.409149,
+      -69.678909,
+      "İbadethane · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Arco de la Federación",
+      11.410797,
+      -69.671386,
+      "Anıt · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Monument to the Venezuelan Federation",
+      11.424194,
+      -69.644917,
+      "Anıt · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Indio Manaure",
+      11.411169,
+      -69.669312,
+      "Sanat eseri · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Iglesia San Francisco",
+      11.409424,
+      -69.678034,
+      "İbadethane · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Olé Olé Plaza",
+      11.412536,
+      -69.664468,
+      "Restoran · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Gerald's Café",
+      11.423737,
+      -69.669397,
+      "Restoran · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Once Once",
+      11.419835,
+      -69.653057,
+      "Restoran · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Milhojas",
+      11.410454,
+      -69.67113,
+      "Kafe · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Donatella",
+      11.412642,
+      -69.665374,
+      "Kafe · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Mykonos",
+      11.412668,
+      -69.664135,
+      "Dondurmacı · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fila El Malecón",
+      11.363333,
+      -69.639722,
+      "Tepe · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Nacional Médanos de Coro",
+      11.42128,
+      -69.686466,
+      "Milli park · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Viejo",
+      11.405164,
+      -69.679815,
+      "Pazar · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Mercado Municipal de Coro",
+      11.404218,
+      -69.66406,
+      "Pazar · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Centro Comercial Costa Azul",
+      11.413078,
+      -69.663384,
+      "Alışveriş merkezi · Basílica Catedral of St. Ann ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Valencia",
+  "about": "Akvaryumu ve Carabobo savaş alanına yakınlığıyla sanayi kenti.",
+  "tour": [
+   "Cathedral Basilica of Our Lady of Help",
+   "Museo Casa de los Celis"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral Basilica of Our Lady of Help",
+      10.182583,
+      -68.002694,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Casa de los Celis",
+      10.180111,
+      -68.0075,
+      "Müze · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Teatro Municipal de Valencia",
+      10.182222,
+      -68.006111,
+      "Tiyatro · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Casa Museo General José Antonio Páez",
+      10.18175,
+      -68.001639,
+      "Gezi noktası · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Valencia's Aquarium",
+      10.189021,
+      -68.01124,
+      "Hayvanat bahçesi · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Museo de Arte Valencia",
+      10.189369,
+      -68.004593,
+      "Müze · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Museo de la Cultura",
+      10.1857,
+      -67.99822,
+      "Müze · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Fogón de Pola",
+      10.164131,
+      -67.993382,
+      "Restoran · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Arepera La Esquina",
+      10.17902,
+      -67.994658,
+      "Restoran · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Asados Sierra Nevada",
+      10.177996,
+      -68.004883,
+      "Restoran · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Asados El Greco's",
+      10.177621,
+      -68.007544,
+      "Restoran · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 770 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Parada Pan",
+      10.169495,
+      -68.001578,
+      "Fırın · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ache del Pan",
+      10.170546,
+      -68.001659,
+      "Fırın · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "DIstribuidora Mega Candy",
+      10.167336,
+      -68.00985,
+      "Şekerleme dükkânı · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fila La Guacamaya",
+      10.1669,
+      -68.0468,
+      "Tepe · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hipolita Bolívar and Fernando Peñalver Park",
+      10.2056,
+      -68.0028,
+      "Park · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Parque Municipal Fila De La Guacamaya",
+      10.183922,
+      -68.024013,
+      "Park · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Plaza Santa Rosa",
+      10.165614,
+      -68.000548,
+      "Park · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Periférico La Candelaria",
+      10.167853,
+      -68.010542,
+      "Pazar · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Centro Comercial Valencia Center",
+      10.17561,
+      -68.00675,
+      "Alışveriş merkezi · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "C.C. Metro Lara",
+      10.176122,
+      -68.002421,
+      "Alışveriş merkezi · Cathedral Basilica of Our Lady of Help ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

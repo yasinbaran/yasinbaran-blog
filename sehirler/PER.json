@@ -1,0 +1,880 @@
+[
+ {
+  "city": "Cusco",
+  "about": "İnka duvarlarının üstünde yükselen kiliseleriyle And başkenti.",
+  "tour": [
+   "Coricancha",
+   "Museo Histórico Regional"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Coricancha",
+      -13.520111,
+      -71.975722,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sacsayhuamán",
+      -13.509054,
+      -71.981273,
+      "Gezi noktası · Coricancha ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Museo Histórico Regional",
+      -13.517601,
+      -71.980376,
+      "Müze · Coricancha ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Cusco Cathedral",
+      -13.5164,
+      -71.978,
+      "İbadethane · Coricancha ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Piedra de los doce ángulos",
+      -13.515938,
+      -71.976188,
+      "Gezi noktası · Coricancha ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Museo Municipal de Arte Contemporáneo",
+      -13.516604,
+      -71.980392,
+      "Müze · Coricancha ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Museo de las Plantas Sagradas",
+      -13.513055,
+      -71.978399,
+      "Müze · Coricancha ile kuş uçuşu yaklaşık 840 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tunupa",
+      -13.516639,
+      -71.979434,
+      "Restoran · Coricancha ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Inka Grill",
+      -13.516044,
+      -71.979405,
+      "Restoran · Coricancha ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Morena Peruvian Kitchen",
+      -13.515714,
+      -71.978989,
+      "Restoran · Coricancha ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Gato's Market",
+      -13.516698,
+      -71.97654,
+      "Restoran · Coricancha ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bagdad Cafe",
+      -13.51579,
+      -71.978635,
+      "Kafe · Coricancha ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Jack's Cafe",
+      -13.515899,
+      -71.975463,
+      "Kafe · Coricancha ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "The Lost City Roasters",
+      -13.515159,
+      -71.979521,
+      "Kafe · Coricancha ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pukamuqu",
+      -13.5098,
+      -71.978,
+      "Tepe · Coricancha ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mirador Qosqo Qhawarina",
+      -13.513806,
+      -71.974,
+      "Seyir noktası · Coricancha ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Square San Blas and Cusco",
+      -13.514953,
+      -71.974016,
+      "Seyir noktası · Coricancha ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Tricentenario",
+      -13.51536,
+      -71.978892,
+      "Park · Coricancha ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Jardín Sagrado",
+      -13.521171,
+      -71.975513,
+      "Park · Coricancha ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Parque Orellana Pumaqchupan",
+      -13.524248,
+      -71.972959,
+      "Park · Coricancha ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado San Pedro",
+      -13.520925,
+      -71.982677,
+      "Pazar · Coricancha ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Artisan Market",
+      -13.524834,
+      -71.972308,
+      "Pazar · Coricancha ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Mercado de San Blas",
+      -13.51544,
+      -71.972742,
+      "Pazar · Coricancha ile kuş uçuşu yaklaşık 610 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Arequipa",
+  "about": "Beyaz taş yapıları ve Santa Catalina Manastırı’yla bilinir.",
+  "tour": [
+   "Cathedral Basilica of Arequipa",
+   "Monasterio de Santa Catalina"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral Basilica of Arequipa",
+      -16.3981,
+      -71.5364,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Monasterio de Santa Catalina",
+      -16.395207,
+      -71.536792,
+      "Gezi noktası · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Museo Santuarios Andinos",
+      -16.39987,
+      -71.537594,
+      "Müze · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Museo Arqueológico José María Morante (UNSA)",
+      -16.400698,
+      -71.53695,
+      "Müze · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Iglesia de la Compañía de Jesús de Arequipa",
+      -16.3999,
+      -71.53657,
+      "İbadethane · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Plaza de Armas",
+      -16.3988,
+      -71.536906,
+      "Gezi noktası · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Casa del Moral",
+      -16.39884,
+      -71.53864,
+      "Gezi noktası · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chicha Por Gaston Acurio",
+      -16.396366,
+      -71.536357,
+      "Restoran · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Tacos y Tequilas",
+      -16.39655,
+      -71.5352,
+      "Restoran · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Mandala",
+      -16.397,
+      -71.53448,
+      "Restoran · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Zingaro",
+      -16.39591,
+      -71.53528,
+      "Restoran · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chaqchao Cafe and Chocolate Factory",
+      -16.396729,
+      -71.536647,
+      "Kafe · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "arrayanes",
+      -16.409951,
+      -71.550146,
+      "Fırın · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "La Chocolateria",
+      -16.398599,
+      -71.53607,
+      "Çikolata dükkânı · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mirador de Yanahuara",
+      -16.387472,
+      -71.541751,
+      "Seyir noktası · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Mirador de Sachaca",
+      -16.426273,
+      -71.567473,
+      "Seyir noktası · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Selva Alegre",
+      -16.389404,
+      -71.532284,
+      "Park · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Parque 1",
+      -16.401568,
+      -71.525803,
+      "Park · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Parque Universitario",
+      -16.402463,
+      -71.523839,
+      "Park · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "San Camilo Market",
+      -16.402745,
+      -71.53487,
+      "Pazar · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Edsa",
+      -16.400909,
+      -71.53356,
+      "Pazar · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "San Martín de Porres",
+      -16.403359,
+      -71.536751,
+      "Pazar · Cathedral Basilica of Arequipa ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Machu Picchu (Aguas Calientes)",
+  "about": "İnka kentine çıkılan vadi dibindeki tren kasabası.",
+  "tour": [
+   "Sun Gate",
+   "Inca Bridge"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sun Gate",
+      -13.169637,
+      -72.533929,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Moon Temple",
+      -13.152142,
+      -72.546479,
+      "İbadethane · Sun Gate ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Wiñay Wayna",
+      -13.192778,
+      -72.536389,
+      "Tarihî kalıntılar · Sun Gate ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Intihuatana",
+      -13.16307,
+      -72.545579,
+      "Gezi noktası · Sun Gate ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Inca Bridge",
+      -13.170777,
+      -72.543829,
+      "Tarihî kalıntılar · Sun Gate ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Temple of the Condor",
+      -13.163577,
+      -72.544544,
+      "İbadethane · Sun Gate ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Puente Pantigoso",
+      -13.1549,
+      -72.5235,
+      "Gezi noktası · Sun Gate ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Inka Tambo",
+      -13.154543,
+      -72.526685,
+      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Concession stand",
+      -13.16573,
+      -72.54311,
+      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Extraterrestres",
+      -13.154298,
+      -72.527103,
+      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Pizzería La Roca Sagrada",
+      -13.154298,
+      -72.528396,
+      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "TAO Dulce Salado",
+      -13.154501,
+      -72.526288,
+      "Kafe · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "La casa de la empanadas",
+      -13.158623,
+      -72.539801,
+      "Kafe · Sun Gate ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Cafe Latino",
+      -13.154131,
+      -72.525585,
+      "Kafe · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Huayna Picchu",
+      -13.1575,
+      -72.547222,
+      "Tepe · Sun Gate ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza Del Amauta",
+      -13.156424,
+      -72.522951,
+      "Park · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mandor",
+      -13.144362,
+      -72.537564,
+      "Park · Sun Gate ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Central Market",
+      -13.154851,
+      -72.52558,
+      "Pazar · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Mercado Artesanal",
+      -13.155431,
+      -72.524571,
+      "Pazar · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Puno",
+  "about": "Titicaca Gölü’nün Uros adalarına açılan liman kenti.",
+  "tour": [
+   "Puno Cathedral",
+   "Museo Marina de Guerra"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Puno Cathedral",
+      -15.841111,
+      -70.029167,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Marina de Guerra",
+      -15.838277,
+      -70.022253,
+      "Müze · Puno Cathedral ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Carlos Dreyer Museum",
+      -15.840518,
+      -70.029018,
+      "Müze · Puno Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Plaza Mayor de Puno",
+      -15.840606,
+      -70.027975,
+      "Gezi noktası · Puno Cathedral ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Casa Oquendo de Amat",
+      -15.840487,
+      -70.02601,
+      "Gezi noktası · Puno Cathedral ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Arco Deustua, conjunto y glorieta de Puno",
+      -15.834585,
+      -70.028996,
+      "Gezi noktası · Puno Cathedral ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Prueba",
+      -15.840027,
+      -70.021963,
+      "Akvaryum · Puno Cathedral ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sabores Peruanos",
+      -15.845265,
+      -70.024216,
+      "Restoran · Puno Cathedral ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "local restaurant",
+      -15.838179,
+      -70.020499,
+      "Restoran · Puno Cathedral ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Cevicheria Rico Norte",
+      -15.831104,
+      -70.021062,
+      "Restoran · Puno Cathedral ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Local de Eventos Killay",
+      -15.84606,
+      -70.024699,
+      "Restoran · Puno Cathedral ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chepis Helados",
+      -15.840806,
+      -70.027483,
+      "Şekerleme dükkânı · Puno Cathedral ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Dulce de leche",
+      -15.84092,
+      -70.027977,
+      "Kafe · Puno Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Cafe de los Reyes",
+      -15.840527,
+      -70.027081,
+      "Kafe · Puno Cathedral ile kuş uçuşu yaklaşık 230 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Puno Lighthouse",
+      -15.8353,
+      -70.0155,
+      "Deniz feneri · Puno Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Inner Puno Bay",
+      -15.842778,
+      -69.995278,
+      "Seyir noktası · Puno Cathedral ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Cerro Potopone",
+      -15.838333,
+      -70.056667,
+      "Tepe · Puno Cathedral ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Pino",
+      -15.837821,
+      -70.028059,
+      "Park · Puno Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Parque de la Aguas",
+      -15.838721,
+      -70.024243,
+      "Park · Puno Cathedral ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Parque Mariátegui",
+      -15.83932,
+      -70.024511,
+      "Park · Puno Cathedral ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Central de Puno",
+      -15.837514,
+      -70.026568,
+      "Pazar · Puno Cathedral ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Mercado Laykakota",
+      -15.846379,
+      -70.020711,
+      "Pazar · Puno Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mercado Unión y Dignidad",
+      -15.840089,
+      -70.019367,
+      "Pazar · Puno Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trujillo",
+  "about": "Kerpiç Chan Chan kentine ve Huanchaco kıyısına yakın şehir.",
+  "tour": [
+   "Trujillo Cathedral",
+   "Plazuela El Recreo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Trujillo Cathedral",
+      -8.110722,
+      -79.028167,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chan Chan",
+      -8.110556,
+      -79.075,
+      "Tarihî kalıntılar · Trujillo Cathedral ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Museo de Juguete",
+      -8.108283,
+      -79.026707,
+      "Müze · Trujillo Cathedral ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Museo de Zoología Juan Ormea Rodríguez",
+      -8.111443,
+      -79.030591,
+      "Müze · Trujillo Cathedral ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Statua antropofica",
+      -8.111825,
+      -79.02866,
+      "Anıt · Trujillo Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Museo Arqueologico",
+      -8.110885,
+      -79.024283,
+      "Müze · Trujillo Cathedral ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Plazuela El Recreo",
+      -8.107196,
+      -79.023851,
+      "Gezi noktası · Trujillo Cathedral ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Llave Café",
+      -8.111326,
+      -79.028091,
+      "Restoran · Trujillo Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Plaza Chicken Grill",
+      -8.111624,
+      -79.027786,
+      "Restoran · Trujillo Cathedral ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Olé",
+      -8.111353,
+      -79.029915,
+      "Restoran · Trujillo Cathedral ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Palacio Royal",
+      -8.112893,
+      -79.028639,
+      "Restoran · Trujillo Cathedral ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Damasco Café",
+      -8.112022,
+      -79.027952,
+      "Kafe · Trujillo Cathedral ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Van Gogh Café",
+      -8.110519,
+      -79.028537,
+      "Kafe · Trujillo Cathedral ile kuş uçuşu yaklaşık 50 m mesafede."
+     ],
+     [
+      "Bajo Cero Ice Cream",
+      -8.111411,
+      -79.027437,
+      "Kafe · Trujillo Cathedral ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro Blanco",
+      -8.13705,
+      -78.98432,
+      "Tepe · Trujillo Cathedral ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alameda de Los Héroes",
+      -8.118028,
+      -79.032758,
+      "Park · Trujillo Cathedral ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Paseo Las Letras",
+      -8.107651,
+      -79.02961,
+      "Park · Trujillo Cathedral ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Plazuela Pinillos",
+      -8.116802,
+      -79.025023,
+      "Park · Trujillo Cathedral ile kuş uçuşu yaklaşık 760 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Central de Trujillo",
+      -8.112286,
+      -79.02575,
+      "Pazar · Trujillo Cathedral ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Los conquistadores",
+      -8.114603,
+      -79.027045,
+      "Mağaza · Trujillo Cathedral ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Mercado Bufalo Barreto",
+      -8.105458,
+      -79.021987,
+      "Pazar · Trujillo Cathedral ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

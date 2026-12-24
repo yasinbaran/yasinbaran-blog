@@ -57,7 +57,7 @@ def guides():
             check(file.is_file(), where + 'harita dosyası yok')
             groups = json.loads(file.read_text(encoding='utf-8')) if file.is_file() else []
         else:
-            groups = [group for city in guide.get('maps', []) for group in city['groups']]
+            groups = [group for city in guide.get('maps', []) for group in city.get('groups', [])]
         check(groups, where + 'haritada durak yok')
         for _, color, places in groups:
             check(re.fullmatch(r'#[0-9A-Fa-f]{6}', color), where + 'renk hatalı ' + color)
@@ -65,7 +65,29 @@ def guides():
                 check(name.strip() and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'konum hatalı ' + name)
         if guide.get('routes'):
             routes(code, where)
+        cities(code, guide, where)
     return data
+
+
+def cities(code, guide, where):
+    names = [city['city'] for city in guide['maps']]
+    check(len(names) == len(set(names)), where + 'aynı şehir iki kez var')
+    # Vatikan tek şehirlik bir devlet.
+    check(len(names) >= 5 or code == 'VAT', where + '5 şehirden az')
+    file = ROOT / 'sehirler' / (code + '.json')
+    extra = json.loads(file.read_text(encoding='utf-8')) if file.is_file() else []
+    waiting = [city for city in guide['maps'][1 if guide.get('atlasFile') else 0:] if 'groups' not in city]
+    check([city['city'] for city in waiting] == [city['city'] for city in extra], where + 'sehirler dosyası guides.json ile uyuşmuyor')
+    for listed, city in zip(waiting, extra):
+        at = where + city['city'] + ': '
+        places = [place for group in city['groups'] for place in group[2]]
+        check(listed['count'] == len(places) >= 3, at + 'durak sayısı hatalı')
+        check(city['about'].endswith('.'), at + 'tanıtım eksik')
+        check(len({place[0] for place in places}) == len(places), at + 'aynı durak iki kez var')
+        check(len(set(city['tour'])) == 2 and set(city['tour']) <= {place[0] for place in places}, at + 'günlük öneri haritada yok')
+        for name, lat, lng, text in places:
+            km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
+            check(name.strip() and text.strip() and km < 30, at + 'konum hatalı ' + name)
 
 
 def routes(code, where):

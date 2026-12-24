@@ -1,0 +1,898 @@
+[
+ {
+  "city": "İstanbul",
+  "about": "Boğaz’ın iki yakasında, Ayasofya’dan Kadıköy çarşısına uzanan şehir.",
+  "tour": [
+   "Sultanahmet Camii",
+   "İstanbul Arkeoloji Müzeleri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sultanahmet Camii",
+      41.005385,
+      28.976825,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Topkapı Sarayı",
+      41.013,
+      28.984,
+      "Müze · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Süleymaniye Camii",
+      41.016111,
+      28.963889,
+      "Tarihî yapı · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Yerebatan Sarnıcı",
+      41.008404,
+      28.977921,
+      "Tarihî yapı · Sultanahmet Camii ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Galata Kulesi",
+      41.025632,
+      28.974153,
+      "Müze · Sultanahmet Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "İstanbul Arkeoloji Müzeleri",
+      41.011669,
+      28.981389,
+      "Müze · Sultanahmet Camii ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Yeni Cami",
+      41.016875,
+      28.972141,
+      "Tarihî yapı · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Karisma Sen Fish",
+      41.003735,
+      28.981982,
+      "Restoran · Sultanahmet Camii ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Cankurtaran Öğretmenevi",
+      41.004148,
+      28.982154,
+      "Restoran · Sultanahmet Camii ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Fatih Belediyesi Cankurtaran Sosyal Tesisleri",
+      41.004816,
+      28.982808,
+      "Restoran · Sultanahmet Camii ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Cansın Restaurant",
+      41.018348,
+      28.972208,
+      "Restoran · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cennet",
+      41.00465,
+      28.966956,
+      "Şekerleme dükkânı · Sultanahmet Camii ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Pashazade",
+      41.009342,
+      28.967316,
+      "Şekerleme dükkânı · Sultanahmet Camii ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Sarayburnu Family Tea Garden",
+      41.01749,
+      28.985603,
+      "Kafe · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kız Kulesi",
+      41.021111,
+      29.004167,
+      "Deniz feneri · Sultanahmet Camii ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Terrace",
+      41.009989,
+      28.976532,
+      "Seyir noktası · Sultanahmet Camii ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Eyüp B Fotoğraf Noktası",
+      41.02724,
+      28.975781,
+      "Seyir noktası · Sultanahmet Camii ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alfred Heilbronn Botanik Bahçesi",
+      41.018311,
+      28.963872,
+      "Bahçe · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Galatasaray Lisesi Botanik Bahçesi",
+      41.032197,
+      28.979192,
+      "Bahçe · Sultanahmet Camii ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Hoca Ahmet Yesevi Parkı",
+      41.002865,
+      28.971393,
+      "Park · Sultanahmet Camii ile kuş uçuşu yaklaşık 540 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kapalıçarşı",
+      41.010581,
+      28.967933,
+      "Pazar · Sultanahmet Camii ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Mısır Çarşısı",
+      41.016389,
+      28.970556,
+      "Pazar · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Rabia Hanı, Kapalıçarşı",
+      41.009965,
+      28.969397,
+      "Pazar · Sultanahmet Camii ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "İzmir",
+  "about": "Kordon’da gün batımı, Kemeraltı’nda çarşı gezmesiyle Ege’nin merkezi.",
+  "tour": [
+   "Kadifekale",
+   "Smyrna"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kadifekale",
+      38.4138,
+      27.1451,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "İzmir Arkeoloji Müzesi",
+      38.4139,
+      27.1286,
+      "Müze · Kadifekale ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Smyrna",
+      38.423889,
+      27.142778,
+      "Tarihî kalıntılar · Kadifekale ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Tarihî Asansör",
+      38.4088,
+      27.1175,
+      "Gezi noktası · Kadifekale ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Hisar Mosque",
+      38.4215,
+      27.1336,
+      "İbadethane · Kadifekale ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "İzmir Saat Kulesi",
+      38.418861,
+      27.128667,
+      "Anıt · Kadifekale ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "İzmir Memleket Sağlık Müzesi",
+      38.415064,
+      27.129305,
+      "Müze · Kadifekale ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Köfteci Murat",
+      38.4206,
+      27.1365,
+      "Restoran · Kadifekale ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Ayşa",
+      38.4187,
+      27.1343,
+      "Restoran · Kadifekale ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Topçu",
+      38.4262,
+      27.133,
+      "Restoran · Kadifekale ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Soirée",
+      38.4233,
+      27.1292,
+      "Restoran · Kadifekale ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mumcu Kahvehanesi",
+      38.414198,
+      27.136981,
+      "Kafe · Kadifekale ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Tarihi Kemeraltı Baklavacısı",
+      38.420654,
+      27.130367,
+      "Şekerleme dükkânı · Kadifekale ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Lozan Pastanesi",
+      38.430249,
+      27.14174,
+      "Kafe · Kadifekale ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Göl",
+      38.427895,
+      27.145742,
+      "Su kıyısı · Kadifekale ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kültürpark",
+      38.427778,
+      27.144722,
+      "Park · Kadifekale ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kent Tarihi Parkı",
+      38.417279,
+      27.127524,
+      "Park · Kadifekale ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Montrö",
+      38.428425,
+      27.141461,
+      "Park · Kadifekale ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kemeraltı",
+      38.418333,
+      27.132222,
+      "Pazar · Kadifekale ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Antikacılar Çarşısı",
+      38.419393,
+      27.133886,
+      "Pazar · Kadifekale ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mimar Kemalettin Moda Merkezi",
+      38.423176,
+      27.134954,
+      "Pazar · Kadifekale ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Antalya",
+  "about": "Kaleiçi’nin dar sokakları ve falezlerden dökülen Düden Şelalesi’yle Akdeniz kenti.",
+  "tour": [
+   "Yivli Minare",
+   "Hıdırlık Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Yivli Minare",
+      36.8864,
+      30.7044,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hıdırlık Kulesi",
+      36.8813,
+      30.7036,
+      "Gezi noktası · Yivli Minare ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Antalya Müzesi",
+      36.8856,
+      30.6797,
+      "Müze · Yivli Minare ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Kaleiçi Müzesi",
+      36.8842,
+      30.7073,
+      "Müze · Yivli Minare ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Atatürk House Museum",
+      36.8808,
+      30.7081,
+      "Müze · Yivli Minare ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Hadrian Kapısı",
+      36.88531,
+      30.70835,
+      "Anıt · Yivli Minare ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Murat Paşa Mosque",
+      36.8915,
+      30.7025,
+      "İbadethane · Yivli Minare ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hasanağa",
+      36.8858,
+      30.7068,
+      "Restoran · Yivli Minare ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Özkan Kebap",
+      36.8867,
+      30.709,
+      "Restoran · Yivli Minare ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Piyazcı Sami",
+      36.8877,
+      30.702,
+      "Restoran · Yivli Minare ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Ayar Meyhanesi",
+      36.8818,
+      30.705,
+      "Restoran · Yivli Minare ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gizem Cafe Fast Food",
+      36.8894,
+      30.6961,
+      "Kafe · Yivli Minare ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Reymood Coffee",
+      36.879192,
+      30.706422,
+      "Kafe · Yivli Minare ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Just a Candy",
+      36.883367,
+      30.706519,
+      "Şekerleme dükkânı · Yivli Minare ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Harbour piers",
+      36.8836,
+      30.7018,
+      "Seyir noktası · Yivli Minare ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Konyaaltı Plajı",
+      36.865,
+      30.644444,
+      "Plaj · Yivli Minare ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Antalya Limanı",
+      36.884362,
+      30.702152,
+      "Liman · Yivli Minare ile kuş uçuşu yaklaşık 300 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Karaalioğlu Parkı",
+      36.880667,
+      30.703972,
+      "Park · Yivli Minare ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Sucu Parkı",
+      36.877428,
+      30.714662,
+      "Park · Yivli Minare ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "EFS Park",
+      36.876763,
+      30.712779,
+      "Park · Yivli Minare ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Old Bazaar",
+      36.887666,
+      30.706117,
+      "Pazar · Yivli Minare ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Friday market",
+      36.886898,
+      30.715258,
+      "Pazar · Yivli Minare ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Çarşamba Pazarı",
+      36.900026,
+      30.69535,
+      "Pazar · Yivli Minare ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Göreme (Kapadokya)",
+  "about": "Peribacaları, kaya kiliseleri ve sabah balonlarıyla Kapadokya’nın kalbi.",
+  "tour": [
+   "Kapadokya",
+   "Göreme Millî Parkı ve Kapadokya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kapadokya",
+      38.670556,
+      34.839167,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Göreme Tarihî Millî Parkı",
+      38.652778,
+      34.863056,
+      "Tarihî kalıntılar · Kapadokya ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Zelve Ören Yeri",
+      38.669167,
+      34.864167,
+      "Tarihî kalıntılar · Kapadokya ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Göreme Open Air Museum",
+      38.6408,
+      34.8448,
+      "Müze · Kapadokya ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Roman Castle",
+      38.642459,
+      34.829621,
+      "Tarihî yapı · Kapadokya ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Karanlık Kilise",
+      38.6387,
+      34.846267,
+      "İbadethane · Kapadokya ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Aynalı Church",
+      38.6348,
+      34.854,
+      "İbadethane · Kapadokya ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Derviş Evi",
+      38.632276,
+      34.856744,
+      "Restoran · Kapadokya ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Panda's Asian Kitchen",
+      38.644177,
+      34.83247,
+      "Restoran · Kapadokya ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Hansaray",
+      38.644558,
+      34.83357,
+      "Restoran · Kapadokya ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Aydede",
+      38.646766,
+      34.832904,
+      "Restoran · Kapadokya ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Volcanic Cave Cafe",
+      38.642844,
+      34.840806,
+      "Kafe · Kapadokya ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Cafe Natural",
+      38.644847,
+      34.853445,
+      "Kafe · Kapadokya ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Valley Café",
+      38.641797,
+      34.854249,
+      "Kafe · Kapadokya ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lovers' Hill",
+      38.6426,
+      34.8335,
+      "Seyir noktası · Kapadokya ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "mirador globos",
+      38.644583,
+      34.835506,
+      "Seyir noktası · Kapadokya ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Sillón",
+      38.648835,
+      34.846031,
+      "Seyir noktası · Kapadokya ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Göreme Millî Parkı ve Kapadokya",
+      38.66667,
+      34.85,
+      "Doğa alanı · Kapadokya ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Faruks Garden",
+      38.643862,
+      34.822143,
+      "Bahçe · Kapadokya ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Göreme Tarihî Parkı",
+      38.649979,
+      34.854544,
+      "Milli park · Kapadokya ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "YASTIKS - Handmade Cushions & Authentic Souvenir",
+      38.643251,
+      34.831209,
+      "Hediyelik eşya · Kapadokya ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "ART By Emre",
+      38.641897,
+      34.829257,
+      "Hediyelik eşya · Kapadokya ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "La Casa de Cuero",
+      38.630785,
+      34.862908,
+      "Mağaza · Kapadokya ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Safranbolu",
+  "about": "Ahşap konakları ve bakırcılar çarşısıyla iyi korunmuş Osmanlı kenti.",
+  "tour": [
+   "İzzet Mehmet Paşa Camii",
+   "Kazdağlı Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "İzzet Mehmet Paşa Camii",
+      41.24833,
+      32.68594,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cinci Han",
+      41.2448,
+      32.6933,
+      "Gezi noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Kazdağlı Camii",
+      41.245536,
+      32.692773,
+      "İbadethane · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Safranbolu Saat Kulesi",
+      41.245917,
+      32.690417,
+      "Anıt · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Kaymakamlar Gezi Evi",
+      41.2441,
+      32.6943,
+      "Gezi noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "İncekaya Aqueduct",
+      41.2814,
+      32.6847,
+      "Gezi noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Lütfiye Camii",
+      41.247447,
+      32.699301,
+      "İbadethane · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Safranbolu Sofrasi",
+      41.24451,
+      32.693918,
+      "Restoran · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Zencefil",
+      41.244228,
+      32.693569,
+      "Restoran · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Satir Kebap Salonu",
+      41.248705,
+      32.685796,
+      "Restoran · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 40 m mesafede."
+     ],
+     [
+      "Kadıoğlu Şehzade Sofrası",
+      41.245164,
+      32.69241,
+      "Restoran · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Asmali Bahce",
+      41.248031,
+      32.683382,
+      "Kafe · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Sağlık büfe kafeterya",
+      41.252657,
+      32.68372,
+      "Kafe · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Henry Jones",
+      41.255993,
+      32.676086,
+      "Kafe · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Saklı Değirmen",
+      41.239008,
+      32.687116,
+      "Seyir noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Karabük Üniversitesi Meydanı",
+      41.215586,
+      32.651939,
+      "Park · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "Mehmet Akif Ersoy Parkı",
+      41.246938,
+      32.679595,
+      "Park · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "özlem elgün parkı",
+      41.254287,
+      32.672492,
+      "Park · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eski Çarşı",
+      41.2439,
+      32.6934,
+      "Pazar · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Old Basar",
+      41.244861,
+      32.692384,
+      "Pazar · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Safranbolu köy pazarı",
+      41.255109,
+      32.678871,
+      "Pazar · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 960 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

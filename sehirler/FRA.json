@@ -1,0 +1,886 @@
+[
+ {
+  "city": "Strazburg",
+  "about": "Alsace’ın merkezi. Petite France’ın ahşap evlerinden pembe kumtaşı katedrale yürünür.",
+  "tour": [
+   "Strazburg Notre Dame Katedrali",
+   "Place de la République"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Strazburg Notre Dame Katedrali",
+      48.581667,
+      7.750833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Palais des Rohan",
+      48.581,
+      7.752,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Alsas Müzesi",
+      48.579167,
+      7.750556,
+      "Müze · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Council of Europe's seat",
+      48.59516,
+      7.77189,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Historical Museum",
+      48.58002,
+      7.75092,
+      "Müze · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Maison Kammerzell",
+      48.581944,
+      7.749722,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Place de la République",
+      48.5873,
+      7.75397,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Yvonne",
+      48.582759,
+      7.749504,
+      "Restoran · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Au Crocodile",
+      48.583689,
+      7.747485,
+      "Restoran · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Flam's",
+      48.583089,
+      7.7536,
+      "Restoran · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "L'Épicerie",
+      48.58186,
+      7.746933,
+      "Restoran · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Bar de l'Odyssée",
+      48.582621,
+      7.745925,
+      "Kafe · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Erithaj",
+      48.584379,
+      7.750956,
+      "Çikolata dükkânı · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Big apple Strasbourg",
+      48.583645,
+      7.754572,
+      "Şekerleme dükkânı · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 350 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cathedral view",
+      48.581338,
+      7.749567,
+      "Seyir noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Vue sur St. Paul",
+      48.584418,
+      7.75852,
+      "Seyir noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Evae (Port de Plaisance)",
+      48.57178,
+      7.778138,
+      "Liman · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc de l'Orangerie",
+      48.59291,
+      7.77377,
+      "Park · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Parc de la Citadelle",
+      48.575738,
+      7.774892,
+      "Park · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Les Herbes Folles",
+      48.601513,
+      7.750704,
+      "Bahçe · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Place des Halles",
+      48.5861,
+      7.7425,
+      "Alışveriş · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Galeries Lafayette",
+      48.58258,
+      7.745442,
+      "Mağaza · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "La Maison Rouge",
+      48.58324,
+      7.744895,
+      "Mağaza · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Colmar",
+  "about": "Küçük Venedik kıyısı ve yarı ahşap evleriyle Alsace’ın en renkli kasabalarından.",
+  "tour": [
+   "Unterlinden Museum",
+   "Little Venice"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Unterlinden Museum",
+      48.079841,
+      7.355535,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Maison des Tetes",
+      48.0786,
+      7.3556,
+      "Gezi noktası · Unterlinden Museum ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Bartholdi Museum",
+      48.07657,
+      7.35758,
+      "Müze · Unterlinden Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "St. Martin Church",
+      48.07726,
+      7.3584,
+      "İbadethane · Unterlinden Museum ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Dominican Church",
+      48.07828,
+      7.35656,
+      "İbadethane · Unterlinden Museum ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Little Venice",
+      48.074,
+      7.35732,
+      "Gezi noktası · Unterlinden Museum ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "The Toy Museum of Colmar",
+      48.0796,
+      7.36231,
+      "Müze · Unterlinden Museum ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ile aux Saveurs",
+      48.08488,
+      7.35703,
+      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
+      "Virevol'Thés & Gourmandises",
+      48.079113,
+      7.358996,
+      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Restaurant Marmaris",
+      48.079784,
+      7.360311,
+      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "La Cocotte de Grand-Mère",
+      48.077514,
+      7.356213,
+      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Choco en Tetes",
+      48.078946,
+      7.356339,
+      "Şekerleme dükkânı · Unterlinden Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Boulangerie Feuillette",
+      48.082677,
+      7.363833,
+      "Fırın · Unterlinden Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Alain Robert",
+      48.088332,
+      7.360041,
+      "Fırın · Unterlinden Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Port de plaisance de Colmar",
+      48.080115,
+      7.376429,
+      "Liman · Unterlinden Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc de la Montagne Verte",
+      48.075355,
+      7.360454,
+      "Park · Unterlinden Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Square Pfeffel",
+      48.075527,
+      7.357755,
+      "Park · Unterlinden Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Parc de Lattre de Tassigny",
+      48.077247,
+      7.35142,
+      "Park · Unterlinden Museum ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Le Marché Couvert de Colmar",
+      48.07448,
+      7.35954,
+      "Pazar · Unterlinden Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "La Belle Alsace",
+      48.077971,
+      7.357466,
+      "Hediyelik eşya · Unterlinden Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Caffard-Guy",
+      48.075986,
+      7.358367,
+      "Antikacı · Unterlinden Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lyon",
+  "about": "Fourvière tepesinden iki nehrin arasına inen, gizli geçitleri ve lokantalarıyla ünlü şehir.",
+  "tour": [
+   "Lyon Katedrali",
+   "Notre-Dame de Fourvière Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lyon Katedrali",
+      45.7606,
+      4.8275,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre-Dame de Fourvière Bazilikası",
+      45.762292,
+      4.822556,
+      "İbadethane · Lyon Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Place des Terreaux",
+      45.767481,
+      4.833486,
+      "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Lyon Amfitiyatrosu",
+      45.770556,
+      4.830556,
+      "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "City Hall",
+      45.767778,
+      4.835,
+      "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Hôtel-Dieu",
+      45.758333,
+      4.836389,
+      "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Musée de l'Imprimerie",
+      45.7643,
+      4.8347,
+      "Müze · Lyon Katedrali ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Mounier",
+      45.757409,
+      4.834881,
+      "Restoran · Lyon Katedrali ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Pitaya Thaï Street Food",
+      45.756951,
+      4.834741,
+      "Restoran · Lyon Katedrali ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Le Layon",
+      45.7627,
+      4.8326,
+      "Restoran · Lyon Katedrali ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "L'Art et la Manière",
+      45.75125,
+      4.8477,
+      "Restoran · Lyon Katedrali ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Voisin Liberté",
+      45.757362,
+      4.842487,
+      "Çikolata dükkânı · Lyon Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Grand Café de la Préfecture",
+      45.75984,
+      4.842111,
+      "Kafe · Lyon Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Boulangerie de la Liberté",
+      45.759451,
+      4.842192,
+      "Fırın · Lyon Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Place Rouville",
+      45.769263,
+      4.825396,
+      "Seyir noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "belvedere cardinal henri de Lubac",
+      45.758698,
+      4.823411,
+      "Seyir noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Pont des Quatre Vents du parc de la Sarra",
+      45.763171,
+      4.819329,
+      "Seyir noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc de la Tête d'or",
+      45.7806,
+      4.8542,
+      "Park · Lyon Katedrali ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Jardin des Curiosités",
+      45.755129,
+      4.822083,
+      "Bahçe · Lyon Katedrali ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Parc des Hauteurs",
+      45.76278,
+      4.82,
+      "Park · Lyon Katedrali ile kuş uçuşu yaklaşık 630 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Rue de la République",
+      45.763056,
+      4.835833,
+      "Alışveriş · Lyon Katedrali ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "La Part-Dieu",
+      45.761111,
+      4.857222,
+      "Alışveriş · Lyon Katedrali ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Rue Auguste Comte",
+      45.754237,
+      4.830829,
+      "Alışveriş · Lyon Katedrali ile kuş uçuşu yaklaşık 750 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bordeaux",
+  "about": "Garonne kıyısında, Su Aynası’nın yansıttığı 18. yüzyıl cepheleriyle bilinir.",
+  "tour": [
+   "Musée des Beaux-Arts",
+   "Musée D'Aquitaine"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Musée des Beaux-Arts",
+      44.8373,
+      -0.5809,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Musée D'Aquitaine",
+      44.8357,
+      -0.5747,
+      "Müze · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Place des Quinconces",
+      44.8456,
+      -0.5736,
+      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Place de la Bourse",
+      44.8416,
+      -0.5699,
+      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Bordeaux Katedrali",
+      44.837642,
+      -0.5778,
+      "İbadethane · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Porte Cailhau",
+      44.8388,
+      -0.5685,
+      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Musée d'Art Contemporain",
+      44.8485,
+      -0.572,
+      "Müze · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "L'entrecôte",
+      44.8432,
+      -0.5744,
+      "Restoran · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Restaurant Soléna",
+      44.8405,
+      -0.5903,
+      "Restoran · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "L'Estacade",
+      44.8435,
+      -0.5645,
+      "Restoran · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "La Tupina",
+      44.833,
+      -0.5621,
+      "Restoran · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Couleur Cafe",
+      44.8387,
+      -0.5765,
+      "Kafe · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Le Café du Port",
+      44.8381,
+      -0.5587,
+      "Kafe · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "La maison Darricau",
+      44.841706,
+      -0.584663,
+      "Çikolata dükkânı · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Botanique du Jardin Publique",
+      44.8496,
+      -0.58,
+      "Bahçe · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Place Gambetta",
+      44.841188,
+      -0.580532,
+      "Bahçe · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Jardin Botanique de la Bastide",
+      44.8454,
+      -0.5611,
+      "Bahçe · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché Pey Berland",
+      44.837776,
+      -0.57675,
+      "Pazar · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Galeries Lafayette",
+      44.841299,
+      -0.574894,
+      "Mağaza · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Marché des Capucins",
+      44.830442,
+      -0.567786,
+      "Pazar · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nice",
+  "about": "Promenade des Anglais boyunca uzanan deniz ile eski kent pazarı arasında bir Riviera kenti.",
+  "tour": [
+   "Marc Chagall Müzesi",
+   "Notre-Dame de Nice"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Marc Chagall Müzesi",
+      43.70914,
+      7.26986,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nice Güzel Sanatlar Müzesi",
+      43.694537,
+      7.248861,
+      "Müze · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Musée Matisse",
+      43.71939,
+      7.2763,
+      "Müze · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Musée de la photographie Charles Nègre",
+      43.695916,
+      7.274601,
+      "Müze · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Notre-Dame de Nice",
+      43.703188,
+      7.265793,
+      "İbadethane · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Nice Katedrali",
+      43.697222,
+      7.275833,
+      "İbadethane · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Russian Orthodox Katedrali, Nice",
+      43.703889,
+      7.253889,
+      "İbadethane · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pékin",
+      43.702626,
+      7.265563,
+      "Restoran · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Mad'In Viet",
+      43.70387,
+      7.26464,
+      "Restoran · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 720 m mesafede."
+     ],
+     [
+      "Restaurant Festin d'Asie",
+      43.702317,
+      7.264712,
+      "Restoran · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "La Riviere Des Parfums",
+      43.702585,
+      7.263944,
+      "Restoran · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dragées Choc",
+      43.707101,
+      7.25832,
+      "Şekerleme dükkânı · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Jeannot",
+      43.69566,
+      7.27215,
+      "Kafe · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "deNeuville",
+      43.708195,
+      7.263401,
+      "Çikolata dükkânı · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baie des Anges",
+      43.685998,
+      7.257843,
+      "Seyir noktası · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Cliff Walk",
+      43.6901,
+      7.29391,
+      "Seyir noktası · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Avenue Jean Médecin",
+      43.700993,
+      7.267907,
+      "Seyir noktası · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin Henri Betti",
+      43.697324,
+      7.278142,
+      "Bahçe · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Parc Phœnix",
+      43.668111,
+      7.215611,
+      "Bahçe · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Square François Suarez",
+      43.705325,
+      7.284037,
+      "Bahçe · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Confisserie Florian",
+      43.69677,
+      7.283355,
+      "Alışveriş · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Galeries Lafayette",
+      43.698542,
+      7.269763,
+      "Mağaza · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Marché aux Poissons Saint-François",
+      43.698713,
+      7.278045,
+      "Pazar · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,820 @@
+[
+ {
+  "city": "Boquete",
+  "about": "Barú Yanardağı eteğinde, kahve çiftlikleri ve çiçekleriyle bilinir.",
+  "tour": [
+   "Los Ladrillos",
+   "San Ramón Waterfall"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Los Ladrillos",
+      8.803074,
+      -82.45233,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Paz Y Bien",
+      8.779336,
+      -82.432673,
+      "İbadethane · Los Ladrillos ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Ministerio del Espíritu",
+      8.775875,
+      -82.433344,
+      "İbadethane · Los Ladrillos ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Comienza de Sendero Piedra de Lino",
+      8.800394,
+      -82.436471,
+      "Gezi noktası · Los Ladrillos ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "BCP Theatre & Event Center",
+      8.776118,
+      -82.43013,
+      "Tiyatro · Los Ladrillos ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Capilla Nsra. Sra. de Guadalupe",
+      8.791519,
+      -82.442565,
+      "İbadethane · Los Ladrillos ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Meye Bounore",
+      8.77844,
+      -82.43235,
+      "Restoran · Los Ladrillos ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Sugar and Spice Restaurant",
+      8.77333,
+      -82.43261,
+      "Restoran · Los Ladrillos ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Restaurante Valle del Cuzco",
+      8.77479,
+      -82.43433,
+      "Restoran · Los Ladrillos ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Lounge 23",
+      8.782963,
+      -82.433864,
+      "Restoran · Los Ladrillos ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Malu Cafe & Bakery",
+      8.76899,
+      -82.43197,
+      "Kafe · Los Ladrillos ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Cafe Ruiz",
+      8.786955,
+      -82.43623,
+      "Kafe · Los Ladrillos ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Café Central",
+      8.783323,
+      -82.433987,
+      "Kafe · Los Ladrillos ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boquete Viewpoint",
+      8.773788,
+      -82.425307,
+      "Seyir noktası · Los Ladrillos ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "San Ramón Waterfall",
+      8.8176,
+      -82.4654,
+      "Seyir noktası · Los Ladrillos ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Filo Pianista",
+      8.816667,
+      -82.433333,
+      "Tepe · Los Ladrillos ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Central Domingo Médica",
+      8.776458,
+      -82.432276,
+      "Park · Los Ladrillos ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "El Tropezon Park",
+      8.774523,
+      -82.430801,
+      "Park · Los Ladrillos ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Feria de las Flores y el Café",
+      8.778626,
+      -82.430162,
+      "Park · Los Ladrillos ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Market stalls",
+      8.77708,
+      -82.43185,
+      "Pazar · Los Ladrillos ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Plaza Los Establos",
+      8.77532,
+      -82.43294,
+      "Alışveriş merkezi · Los Ladrillos ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Novedades La Reina",
+      8.777226,
+      -82.432753,
+      "Mağaza · Los Ladrillos ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bocas del Toro",
+  "about": "Renkli ahşap evleri ve mercanlarıyla Karayip adaları.",
+  "tour": [
+   "Cathedral of Our Lady of Carmel",
+   "Almirante Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Our Lady of Carmel",
+      9.34119,
+      -82.24081,
+      "İbadethane · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Coquitos Beach Bar & Restaurant",
+      9.340138,
+      -82.232012,
+      "Restoran · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Bibi's on the Beach",
+      9.340662,
+      -82.23132,
+      "Restoran · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "La Fonda El Fruta de pan",
+      9.342652,
+      -82.245997,
+      "Restoran · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "streetfood",
+      9.345632,
+      -82.252471,
+      "Restoran · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Leaf Eaters Cafe",
+      9.338671,
+      -82.236389,
+      "Kafe · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Mukunda",
+      9.338253,
+      -82.233734,
+      "Kafe · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Om Cafe",
+      9.35883,
+      -82.25388,
+      "Kafe · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Almirante Bay",
+      9.333333,
+      -82.25,
+      "Seyir noktası · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bocas Marina",
+      9.335617,
+      -82.246554,
+      "Liman · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Simón Bolivar",
+      9.339873,
+      -82.240493,
+      "Park · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Finca Los Monos Botanical Gardens",
+      9.356779,
+      -82.256296,
+      "Bahçe · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Parque Artesanías",
+      9.341879,
+      -82.2406,
+      "Park · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "celulares chen",
+      9.337877,
+      -82.240906,
+      "Mağaza · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "almacén casa dorado",
+      9.338131,
+      -82.242156,
+      "Mağaza · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Toto",
+      9.336707,
+      -82.241807,
+      "Mağaza · Cathedral of Our Lady of Carmel ile kuş uçuşu yaklaşık 510 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Colón",
+  "about": "Kanalın Karayip girişindeki liman kenti.",
+  "tour": [
+   "Immaculate Conception Cathedral, Colón",
+   "Antigua iglesia Unión"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Immaculate Conception Cathedral, Colón",
+      9.36092,
+      -79.90396,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Casco Antiguo de Colón",
+      9.363453,
+      -79.901419,
+      "Anıt · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Atlantic Bridge",
+      9.308056,
+      -79.918889,
+      "Gezi noktası · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 6,1 km mesafede."
+     ],
+     [
+      "Antigua iglesia Unión",
+      9.36437,
+      -79.90118,
+      "İbadethane · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Escuela Porfirio Meléndez",
+      9.355432,
+      -79.897097,
+      "Gezi noktası · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Cuartel de Bomberos de Colón",
+      9.356362,
+      -79.898307,
+      "Gezi noktası · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Iglesia de la Medalla Milagrosa",
+      9.36304,
+      -79.90074,
+      "İbadethane · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 420 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Grand Cafe",
+      9.358171,
+      -79.892036,
+      "Restoran · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Las Tecas",
+      9.358076,
+      -79.892385,
+      "Restoran · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Restaurante Allison",
+      9.357023,
+      -79.897261,
+      "Restoran · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Bar Restaurante Texas",
+      9.3576,
+      -79.897304,
+      "Restoran · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 820 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Lebanese",
+      9.357933,
+      -79.891891,
+      "Kafe · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Sweet Coffee Shop",
+      9.357086,
+      -79.891961,
+      "Kafe · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Café Maritanos",
+      9.3576,
+      -79.892326,
+      "Kafe · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Toro Point Lighthouse",
+      9.372222,
+      -79.949167,
+      "Deniz feneri · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 5,1 km mesafede."
+     ],
+     [
+      "Loma Borracho",
+      9.301111,
+      -79.9275,
+      "Tepe · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ],
+     [
+      "Club Náutico Caribe",
+      9.363464,
+      -79.894965,
+      "Liman · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Sucre",
+      9.361283,
+      -79.896721,
+      "Park · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 800 m mesafede."
+     ],
+     [
+      "Parque 5 de noviembre",
+      9.359603,
+      -79.903711,
+      "Park · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Paisaje Protegido Isla Galeta",
+      9.381184,
+      -79.873411,
+      "Doğa alanı · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal de Colón",
+      9.355652,
+      -79.900657,
+      "Pazar · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Importadora La Américas",
+      9.353191,
+      -79.895486,
+      "Mağaza · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Nevada",
+      9.353,
+      -79.89688,
+      "Mağaza · Immaculate Conception Cathedral, Colón ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "David",
+  "about": "Batının merkezi, dağlara ve Pasifik kıyısına açılan kent.",
+  "tour": [
+   "Catedral de San José de David",
+   "Museo del Barrio y Antigüedades La Casona"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catedral de San José de David",
+      8.42461,
+      -82.42172,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo del Barrio y Antigüedades La Casona",
+      8.425136,
+      -82.424138,
+      "Müze · Catedral de San José de David ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Residencia de José de Obaldía",
+      8.42524,
+      -82.4231,
+      "Gezi noktası · Catedral de San José de David ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Museo al Ferrocarril",
+      8.421501,
+      -82.437919,
+      "Müze · Catedral de San José de David ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Antigua Panaderia Jiménez",
+      8.431319,
+      -82.395267,
+      "Tarihî kalıntılar · Catedral de San José de David ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Iglesia Universal del Reino de Dios",
+      8.426654,
+      -82.425495,
+      "İbadethane · Catedral de San José de David ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Iglesia Cuadrangular de David",
+      8.42494,
+      -82.427373,
+      "İbadethane · Catedral de San José de David ile kuş uçuşu yaklaşık 620 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Las Totumas",
+      8.442679,
+      -82.432094,
+      "Restoran · Catedral de San José de David ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Beef Panama",
+      8.442865,
+      -82.42527,
+      "Restoran · Catedral de San José de David ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "\"Steak House\"",
+      8.444919,
+      -82.424954,
+      "Restoran · Catedral de San José de David ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Restaurante y Marisqueria Sol",
+      8.444606,
+      -82.425651,
+      "Restoran · Catedral de San José de David ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Panadería Don Jan",
+      8.431223,
+      -82.43447,
+      "Fırın · Catedral de San José de David ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Dulces Vivi",
+      8.436466,
+      -82.424417,
+      "Fırın · Catedral de San José de David ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "La Familia",
+      8.448049,
+      -82.424986,
+      "Fırın · Catedral de San José de David ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cerro San Cristóbal",
+      8.40963,
+      -82.443702,
+      "Tepe · Catedral de San José de David ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque 25 de Julio",
+      8.434285,
+      -82.423108,
+      "Park · Catedral de San José de David ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "José Lorenzo De Obaldia Gallegos",
+      8.432979,
+      -82.420367,
+      "Park · Catedral de San José de David ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Parque María Olimpia De Obaldia",
+      8.438318,
+      -82.422212,
+      "Park · Catedral de San José de David ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "almacén la suerte",
+      8.433383,
+      -82.422947,
+      "Mağaza · Catedral de San José de David ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Almacén y Ferretería el Económico",
+      8.433935,
+      -82.422073,
+      "Mağaza · Catedral de San José de David ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "almacén 98 2",
+      8.431276,
+      -82.424363,
+      "Mağaza · Catedral de San José de David ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Portobelo",
+  "about": "İspanyol kaleleri ve Kara İsa heykeliyle eski hazine limanı.",
+  "tour": [
+   "Portobelo-San Lorenzo",
+   "San Jeronimo Castle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Portobelo-San Lorenzo",
+      9.553889,
+      -79.655833,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Iglesia de San Felipe",
+      9.5541,
+      -79.6546,
+      "İbadethane · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "San Jeronimo Castle",
+      9.55,
+      -79.65,
+      "Tarihî yapı · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Castillo San Jerónimo",
+      9.554436,
+      -79.655571,
+      "Gezi noktası · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Patio de Mulas",
+      9.55435,
+      -79.65274,
+      "Gezi noktası · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Fuerte de San Fernando",
+      9.56107,
+      -79.66494,
+      "Gezi noktası · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Ruins of Fortaleza Santiago de la Gloria",
+      9.553106,
+      -79.65825,
+      "Tarihî yapı · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bar Restaurante Casa Congo",
+      9.554079,
+      -79.657268,
+      "Restoran · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Fonda Arith",
+      9.553439,
+      -79.655176,
+      "Restoran · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Casa Vela",
+      9.554016,
+      -79.657681,
+      "Restoran · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "El Castillo",
+      9.548424,
+      -79.670877,
+      "Restoran · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café y Panadería Rico Rico",
+      9.553434,
+      -79.656844,
+      "Kafe · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Panderia Alejandro",
+      9.553683,
+      -79.656672,
+      "Fırın · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Loma Trinchera",
+      9.5462,
+      -79.651,
+      "Tepe · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Nacional Portobelo",
+      9.546187,
+      -79.637913,
+      "Milli park · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mini Super Casa Mock",
+      9.553497,
+      -79.654366,
+      "Market · Portobelo-San Lorenzo ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

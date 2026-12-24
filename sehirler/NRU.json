@@ -1,0 +1,466 @@
+[
+ {
+  "city": "Aiwo",
+  "about": "Fosfat iskelesi ve liman çevresiyle batı kıyısı bölgesi.",
+  "tour": [
+   "Monument to the Nauruans Exiled in WWII",
+   "Japanese WWII Gun"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monument to the Nauruans Exiled in WWII",
+      -0.529788,
+      166.911072,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Japanese WWII Gun",
+      -0.530941,
+      166.916775,
+      "Gezi noktası · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Cantilever Cranes",
+      -0.531735,
+      166.909334,
+      "Gezi noktası · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Broken Down Cantilever Cranes",
+      -0.536407,
+      166.909329,
+      "Gezi noktası · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Orro Congregational Church",
+      -0.537802,
+      166.911485,
+      "İbadethane · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aiwo Bridge Restaurant",
+      -0.535071,
+      166.911271,
+      "Restoran · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Kasuo Restaurant",
+      -0.535999,
+      166.910799,
+      "Restoran · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Star Kingdom",
+      -0.536713,
+      166.911212,
+      "Restoran · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "E4 Restaurant",
+      -0.52724,
+      166.913663,
+      "Restoran · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Buns In the Sun Bakery",
+      -0.503573,
+      166.93857,
+      "Fırın · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Aiwo Harbour",
+      -0.52887,
+      166.910005,
+      "Liman · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eigigu Supermarket",
+      -0.538649,
+      166.912091,
+      "Market · Monument to the Nauruans Exiled in WWII ile kuş uçuşu yaklaşık 990 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Anibare",
+  "about": "Doğudaki geniş koyu ve kumsalıyla bilinir.",
+  "tour": [
+   "Anibare Körfezi",
+   "Cape Meneng"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rock Pinnacles",
+      -0.525673,
+      166.954862,
+      "Gezi noktası · Anibare Körfezi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Anibare Boat Harbour Resturant",
+      -0.535527,
+      166.950029,
+      "Restoran · Anibare Körfezi ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "The Bay",
+      -0.535039,
+      166.950152,
+      "Restoran · Anibare Körfezi ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Crystal’s restaurant",
+      -0.540264,
+      166.949315,
+      "Restoran · Anibare Körfezi ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anibare Körfezi",
+      -0.533611,
+      166.955556,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cape Meneng",
+      -0.54312,
+      166.95075,
+      "Seyir noktası · Anibare Körfezi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Cape Ijuw",
+      -0.52096,
+      166.95846,
+      "Seyir noktası · Anibare Körfezi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Capelle & Partner's Supermarket",
+      -0.503718,
+      166.938586,
+      "Market · Anibare Körfezi ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Buada",
+  "about": "Adanın iç kesimindeki palmiyeli lagünün çevresi.",
+  "tour": [
+   "Buada Lagoon",
+   "Buada Chapel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Christ the King Church, Arubo",
+      -0.505878,
+      166.931729,
+      "İbadethane · Buada Lagoon ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Buada Chapel",
+      -0.532684,
+      166.922289,
+      "İbadethane · Buada Lagoon ile kuş uçuşu yaklaşık 260 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "June",
+      -0.551041,
+      166.925014,
+      "Restoran · Buada Lagoon ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "K-Love",
+      -0.551711,
+      166.925937,
+      "Restoran · Buada Lagoon ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Bondi Beach",
+      -0.553245,
+      166.927761,
+      "Restoran · Buada Lagoon ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Buada Lagoon",
+      -0.535064,
+      166.922289,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cape Anna",
+      -0.50296,
+      166.9352,
+      "Seyir noktası · Buada Lagoon ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Gun",
+      -0.548702,
+      166.921973,
+      "Seyir noktası · Buada Lagoon ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Capelle & Partner's Supermarket",
+      -0.503718,
+      166.938586,
+      "Market · Buada Lagoon ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Denigomodu",
+  "about": "Batı kıyısında, fosfat dönemi yerleşimleri olan bölge.",
+  "tour": [
+   "Christ the King Church, Arubo",
+   "Cape Anna"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Christ the King Church, Arubo",
+      -0.505878,
+      166.931729,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Japanese WWII Gun",
+      -0.530941,
+      166.916775,
+      "Gezi noktası · Christ the King Church, Arubo ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "E4 Restaurant",
+      -0.52724,
+      166.913663,
+      "Restoran · Christ the King Church, Arubo ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Somewhere else",
+      -0.52732,
+      166.914977,
+      "Restoran · Christ the King Church, Arubo ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cape Anna",
+      -0.50296,
+      166.9352,
+      "Seyir noktası · Christ the King Church, Arubo ile kuş uçuşu yaklaşık 500 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Capelle & Partner's Supermarket",
+      -0.503718,
+      166.938586,
+      "Market · Christ the King Church, Arubo ile kuş uçuşu yaklaşık 800 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Boe",
+  "about": "Güneybatıdaki küçük kıyı bölgesi.",
+  "tour": [
+   "Nauru Museum",
+   "Moqua Well"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nauru Museum",
+      -0.545113,
+      166.914786,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Broken Down Cantilever Cranes",
+      -0.536407,
+      166.909329,
+      "Gezi noktası · Nauru Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Orro Congregational Church",
+      -0.537802,
+      166.911485,
+      "İbadethane · Nauru Museum ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aiwo Bridge Restaurant",
+      -0.535071,
+      166.911271,
+      "Restoran · Nauru Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Kasuo Restaurant",
+      -0.535999,
+      166.910799,
+      "Restoran · Nauru Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Florowest",
+      -0.538676,
+      166.910858,
+      "Restoran · Nauru Museum ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Star Kingdom",
+      -0.536713,
+      166.911212,
+      "Restoran · Nauru Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Moqua Well",
+      -0.55,
+      166.916667,
+      "Seyir noktası · Nauru Museum ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Moqua Caves",
+      -0.546544,
+      166.921,
+      "Seyir noktası · Nauru Museum ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Gabab Channel",
+      -0.5408,
+      166.910589,
+      "Liman · Nauru Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ella Park",
+      -0.550461,
+      166.921216,
+      "Park · Nauru Museum ile kuş uçuşu yaklaşık 930 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eigigu Supermarket",
+      -0.538649,
+      166.912091,
+      "Market · Nauru Museum ile kuş uçuşu yaklaşık 780 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,548 @@
+[
+ {
+  "city": "Bath",
+  "about": "Roma hamamları ve hilal biçimli Royal Crescent’iyle bal rengi taştan bir kent.",
+  "tour": [
+   "Roman Baths",
+   "The Circus"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Roman Baths",
+      51.3809,
+      -2.3595,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Royal Crescent",
+      51.386944,
+      -2.368333,
+      "Gezi noktası · Roman Baths ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "The Circus",
+      51.386,
+      -2.364,
+      "Gezi noktası · Roman Baths ile kuş uçuşu yaklaşık 650 m mesafede."
+     ],
+     [
+      "Bath Abbey",
+      51.3815,
+      -2.3587,
+      "Gezi noktası · Roman Baths ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Jane Austen Centre",
+      51.38404,
+      -2.36316,
+      "Gezi noktası · Roman Baths ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Theatre Royal",
+      51.3821,
+      -2.3629,
+      "Tiyatro · Roman Baths ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Herschel Museum of Astronomy",
+      51.3825,
+      -2.3667,
+      "Müze · Roman Baths ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Baguette",
+      51.38138,
+      -2.36026,
+      "Restoran · Roman Baths ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Yak Yeti Yak",
+      51.380229,
+      -2.357226,
+      "Restoran · Roman Baths ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "The Mad Hatter's Tea Party",
+      51.381444,
+      -2.358002,
+      "Restoran · Roman Baths ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "The Green Rocket",
+      51.380588,
+      -2.357028,
+      "Restoran · Roman Baths ile kuş uçuşu yaklaşık 180 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rosarios Cafe",
+      51.38233,
+      -2.35954,
+      "Kafe · Roman Baths ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "House of Friends",
+      51.381022,
+      -2.356031,
+      "Kafe · Roman Baths ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "The Pump Shed",
+      51.379087,
+      -2.349213,
+      "Kafe · Roman Baths ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sion Hill",
+      51.3947,
+      -2.3725,
+      "Seyir noktası · Roman Baths ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Lower Lake",
+      51.369751,
+      -2.344916,
+      "Su kıyısı · Roman Baths ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sydney Gardens",
+      51.3862,
+      -2.3499,
+      "Bahçe · Roman Baths ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Georgian garden",
+      51.385283,
+      -2.364781,
+      "Bahçe · Roman Baths ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Prior Park Landscape Garden",
+      51.3672,
+      -2.34374,
+      "Bahçe · Roman Baths ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Waterstone's bookshop",
+      51.38355,
+      -2.36178,
+      "Alışveriş · Roman Baths ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Bath Farmers Market",
+      51.381538,
+      -2.366733,
+      "Pazar · Roman Baths ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Bear Flat Community Market",
+      51.373877,
+      -2.365816,
+      "Pazar · Roman Baths ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "York",
+  "about": "Surların üstünden yürünen, Minster’ın gölgesindeki dar Shambles sokağıyla ünlü şehir.",
+  "tour": [
+   "York Katedrali",
+   "York Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "York Katedrali",
+      53.961944,
+      -1.081944,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Yorkshire Museum",
+      53.9618,
+      -1.08744,
+      "Müze · York Katedrali ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Ulusal Demiryolları Müzesi",
+      53.9598,
+      -1.09771,
+      "Müze · York Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Holy Trinity, Goodramgate",
+      53.9612,
+      -1.0803,
+      "Gezi noktası · York Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Jorvik Viking Centre",
+      53.9578,
+      -1.08056,
+      "Gezi noktası · York Katedrali ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "York Castle Museum",
+      53.9556,
+      -1.07827,
+      "Müze · York Katedrali ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "King's Manor",
+      53.962385,
+      -1.086606,
+      "Gezi noktası · York Katedrali ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Viceroy",
+      53.9633,
+      -1.0773,
+      "Restoran · York Katedrali ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Arras",
+      53.9605,
+      -1.0754,
+      "Restoran · York Katedrali ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Double Dutch Pancake House",
+      53.96016,
+      -1.08088,
+      "Restoran · York Katedrali ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Phranakhon",
+      53.960664,
+      -1.082272,
+      "Restoran · York Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Spring Espresso",
+      53.9583,
+      -1.0787,
+      "Kafe · York Katedrali ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Ippuku Tea House",
+      53.9606,
+      -1.0845,
+      "Kafe · York Katedrali ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Bettys Tea Rooms",
+      53.9601,
+      -1.0842,
+      "Kafe · York Katedrali ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "York Kalesi",
+      53.955856,
+      -1.079992,
+      "Seyir noktası · York Katedrali ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Castle Mills Wharf",
+      53.953431,
+      -1.078543,
+      "Liman · York Katedrali ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Scullion's Lake",
+      53.945621,
+      -1.057831,
+      "Su kıyısı · York Katedrali ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rowntree Park",
+      53.9472,
+      -1.0825,
+      "Park · York Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Dean's Park",
+      53.963206,
+      -1.082479,
+      "Park · York Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Murton Park",
+      53.961,
+      -1.00875,
+      "Park · York Katedrali ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Shambles",
+      53.95932,
+      -1.08002,
+      "Alışveriş · York Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Browns",
+      53.95969,
+      -1.08252,
+      "Alışveriş · York Katedrali ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Stonegate",
+      53.961,
+      -1.0831,
+      "Alışveriş · York Katedrali ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Liverpool",
+  "about": "Albert Dock’tan Beatles’ın çaldığı Mathew Street’e uzanan liman kenti.",
+  "tour": [
+   "World Museum Liverpool",
+   "Liverpool Town Hall"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "World Museum Liverpool",
+      53.40992,
+      -2.98162,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Liverpool Katedrali",
+      53.3974,
+      -2.97311,
+      "İbadethane · World Museum Liverpool ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Liverpool Metropoliten Katedrali",
+      53.40496,
+      -2.96854,
+      "İbadethane · World Museum Liverpool ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Walker Sanat Galerisi",
+      53.41002,
+      -2.97959,
+      "Sanat galerisi · World Museum Liverpool ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Albert Dock",
+      53.40032,
+      -2.99264,
+      "Gezi noktası · World Museum Liverpool ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "International Slavery Museum",
+      53.401,
+      -2.993,
+      "Müze · World Museum Liverpool ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Liverpool Town Hall",
+      53.40713,
+      -2.99165,
+      "Gezi noktası · World Museum Liverpool ile kuş uçuşu yaklaşık 730 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Living Room",
+      53.406946,
+      -2.987631,
+      "Restoran · World Museum Liverpool ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Blakes",
+      53.406072,
+      -2.988112,
+      "Restoran · World Museum Liverpool ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Brown's",
+      53.404668,
+      -2.987269,
+      "Restoran · World Museum Liverpool ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Jamie's Italian Kitchen",
+      53.403737,
+      -2.985556,
+      "Restoran · World Museum Liverpool ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Espresso Bluecoat",
+      53.404542,
+      -2.984173,
+      "Kafe · World Museum Liverpool ile kuş uçuşu yaklaşık 620 m mesafede."
+     ],
+     [
+      "Bonbon Bakery",
+      53.40074,
+      -2.97627,
+      "Kafe · World Museum Liverpool ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "92 Degrees Coffee",
+      53.401482,
+      -2.97131,
+      "Kafe · World Museum Liverpool ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Salthouse Dock",
+      53.400747,
+      -2.990009,
+      "Liman · World Museum Liverpool ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Wapping Basin",
+      53.399116,
+      -2.98833,
+      "Liman · World Museum Liverpool ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Dukes Dock",
+      53.398764,
+      -2.991076,
+      "Liman · World Museum Liverpool ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Wavertree Botanic Gardens",
+      53.406,
+      -2.942,
+      "Bahçe · World Museum Liverpool ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "St Patrick's Cross Memorial Garden",
+      53.411575,
+      -2.985857,
+      "Park · World Museum Liverpool ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "St John's Gardens",
+      53.408684,
+      -2.981372,
+      "Park · World Museum Liverpool ile kuş uçuşu yaklaşık 140 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "MetQuarter",
+      53.40687,
+      -2.98587,
+      "Alışveriş · World Museum Liverpool ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Cavern Walks",
+      53.40608,
+      -2.98702,
+      "Alışveriş · World Museum Liverpool ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Liverpool One",
+      53.404,
+      -2.986,
+      "Alışveriş · World Museum Liverpool ile kuş uçuşu yaklaşık 720 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

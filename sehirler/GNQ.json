@@ -1,0 +1,420 @@
+[
+ {
+  "city": "Bata",
+  "about": "Kıyı yürüyüş yolu ve Özgürlük Kulesi’yle anakaranın büyük kenti.",
+  "tour": [
+   "Freedom Tower",
+   "St. James and Our Lady of the Pillar Cathedral, Bata"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Freedom Tower",
+      1.87039,
+      9.77067,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. James and Our Lady of the Pillar Cathedral, Bata",
+      1.86693,
+      9.76956,
+      "İbadethane · Freedom Tower ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Pueblo Bisio (Bingunli) Fug-Wundi Lia",
+      1.871431,
+      9.787676,
+      "Anıt · Freedom Tower ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Torre del Reloj",
+      1.863313,
+      9.764324,
+      "Gezi noktası · Freedom Tower ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Casa Vanessa",
+      1.858091,
+      9.774554,
+      "Gezi noktası · Freedom Tower ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Terreno Chuchu",
+      1.849293,
+      9.815565,
+      "Tarihî yapı · Freedom Tower ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Iglesia de Fran José Martín",
+      1.841239,
+      9.821123,
+      "Anıt · Freedom Tower ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Río Campo",
+      1.868332,
+      9.77052,
+      "Restoran · Freedom Tower ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Restaurante Piscina - Ramón Nsué - Paseo Marítimo",
+      1.868509,
+      9.766497,
+      "Restoran · Freedom Tower ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Express Zona",
+      1.861496,
+      9.770123,
+      "Restoran · Freedom Tower ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Bar Restaurante Bendjéngue",
+      1.856359,
+      9.76029,
+      "Restoran · Freedom Tower ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pastelería Central",
+      1.866321,
+      9.765408,
+      "Kafe · Freedom Tower ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Pastelería",
+      1.864739,
+      9.763294,
+      "Kafe · Freedom Tower ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Panadería Nbaye Bikuy Sabama",
+      1.857308,
+      9.816971,
+      "Fırın · Freedom Tower ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Promenade",
+      1.87058,
+      9.76937,
+      "Seyir noktası · Freedom Tower ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gran Mercado Central",
+      1.86303,
+      9.76758,
+      "Pazar · Freedom Tower ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Santé",
+      1.863013,
+      9.762297,
+      "Mağaza · Freedom Tower ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mercado de Mondoassi",
+      1.870042,
+      9.776486,
+      "Pazar · Freedom Tower ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Luba",
+  "about": "Bioko adasının güneybatısındaki sakin liman.",
+  "tour": [
+   "Faro de Punta Barceloneta",
+   "Luba bay"
+  ],
+  "groups": [
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Club Náutico",
+      3.461054,
+      8.553543,
+      "Restoran · Faro de Punta Barceloneta ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Bar de Pollo y Pescado",
+      3.460283,
+      8.554798,
+      "Restoran · Faro de Punta Barceloneta ile kuş uçuşu yaklaşık 890 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Faro de Punta Barceloneta",
+      3.466667,
+      8.55,
+      "Deniz feneri · Şehir turunun başlangıcı."
+     ],
+     [
+      "Luba bay",
+      3.486389,
+      8.564167,
+      "Seyir noktası · Faro de Punta Barceloneta ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Laguna Lombé",
+      3.405833,
+      8.558333,
+      "Seyir noktası · Faro de Punta Barceloneta ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rebola",
+  "about": "Malabo yakınlarında, tepeden körfeze bakan Bubi kasabası.",
+  "tour": [
+   "St. Elisabeth Cathedral",
+   "Saint Isabel Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Elisabeth Cathedral",
+      3.75698,
+      8.78276,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museum of Modern Art Equatorial Guinea",
+      3.752064,
+      8.7737,
+      "Müze · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Iglesia de Rebola",
+      3.724299,
+      8.836173,
+      "İbadethane · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Iglesia Bíblica Vida más Profunda",
+      3.752943,
+      8.798477,
+      "İbadethane · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tía Mari",
+      3.751133,
+      8.786176,
+      "Restoran · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Candy 2",
+      3.753478,
+      8.784406,
+      "Restoran · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Restaurant Sofitel",
+      3.757407,
+      8.783859,
+      "Restoran · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "La Bola",
+      3.758413,
+      8.902118,
+      "Restoran · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 13,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "EGTC Bakery",
+      3.75025,
+      8.796718,
+      "Fırın · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Saint Isabel Bay",
+      3.76071,
+      8.7808,
+      "Seyir noktası · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "bahía de Venus",
+      3.75854,
+      8.77455,
+      "Seyir noktası · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Carboneras beach",
+      3.75373,
+      8.75929,
+      "Plaj · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza de San Fernando",
+      3.757439,
+      8.799646,
+      "Park · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Parque de Alcaide",
+      3.744469,
+      8.788955,
+      "Park · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Parque Nacional del Pico Basilé",
+      3.67081,
+      8.801643,
+      "Milli park · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 9,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado FISHTOWN",
+      3.75215,
+      8.796026,
+      "Pazar · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "EGTC - tienda Semu",
+      3.732783,
+      8.78358,
+      "Alışveriş merkezi · St. Elisabeth Cathedral ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Baney",
+  "about": "Bioko’nun kuzeydoğusunda, eski kilisesi olan kasaba.",
+  "tour": [
+   "Monte Caleo",
+   "Parque Nacional del Pico Basilé"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Iglesia de Santiago de Baney",
+      3.702361,
+      8.909022,
+      "İbadethane · Monte Caleo ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Equatore Restaurant",
+      3.752482,
+      8.908812,
+      "Restoran · Monte Caleo ile kuş uçuşu yaklaşık 9,5 km mesafede."
+     ],
+     [
+      "Le Cacaoyer",
+      3.7526,
+      8.908035,
+      "Restoran · Monte Caleo ile kuş uçuşu yaklaşık 9,5 km mesafede."
+     ],
+     [
+      "La Bola",
+      3.758413,
+      8.902118,
+      "Restoran · Monte Caleo ile kuş uçuşu yaklaşık 10,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Monte Caleo",
+      3.670278,
+      8.886389,
+      "Tepe · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Nacional del Pico Basilé",
+      3.677717,
+      8.865125,
+      "Milli park · Monte Caleo ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

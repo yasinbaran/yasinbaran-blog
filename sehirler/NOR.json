@@ -1,0 +1,726 @@
+[
+ {
+  "city": "Bergen",
+  "about": "Bryggen’in eğik ahşap evleri ve Fløyen füniküleriyle fiyortlara açılan liman kenti.",
+  "tour": [
+   "Bryggen",
+   "The National Theatre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bryggen",
+      60.397411,
+      5.324045,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "The National Theatre",
+      60.392567,
+      5.319619,
+      "Tiyatro · Bryggen ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Gaahl",
+      60.39734,
+      5.32293,
+      "Gezi noktası · Bryggen ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Statsraad Lehmkuhl",
+      60.399508,
+      5.316458,
+      "Gezi noktası · Bryggen ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Sandviken",
+      60.407,
+      5.3236,
+      "Gezi noktası · Bryggen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "The Hanseatic Museum and Schøtstuene",
+      60.395858,
+      5.325831,
+      "Müze · Bryggen ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Bergen Museum – The Natural History Collections",
+      60.387839,
+      5.321758,
+      "Müze · Bryggen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kroathai",
+      60.387606,
+      5.328275,
+      "Restoran · Bryggen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Kafe Spesial",
+      60.389267,
+      5.322983,
+      "Restoran · Bryggen ile kuş uçuşu yaklaşık 910 m mesafede."
+     ],
+     [
+      "Hot Wok City",
+      60.390805,
+      5.321582,
+      "Restoran · Bryggen ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Zupperia",
+      60.391194,
+      5.32155,
+      "Restoran · Bryggen ile kuş uçuşu yaklaşık 700 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Zen Cafe Bar",
+      60.388248,
+      5.329155,
+      "Kafe · Bryggen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Pygmalion Økocafe",
+      60.394422,
+      5.3268,
+      "Kafe · Bryggen ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Café Opera",
+      60.391753,
+      5.319929,
+      "Kafe · Bryggen ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lille Lungegårdsvannet",
+      60.3904,
+      5.3284,
+      "Seyir noktası · Bryggen ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Store Lungegårdsvannet",
+      60.38201,
+      5.34352,
+      "Seyir noktası · Bryggen ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Fløyen",
+      60.398386,
+      5.345409,
+      "Tepe · Bryggen ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nordnes park",
+      60.4003,
+      5.3015,
+      "Park · Bryggen ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Bergenhus Fortress",
+      60.400111,
+      5.317855,
+      "Park · Bryggen ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Øvre Ole Bulls plass 1 AS",
+      60.392161,
+      5.321846,
+      "Park · Bryggen ile kuş uçuşu yaklaşık 600 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The fish market",
+      60.394706,
+      5.325467,
+      "Pazar · Bryggen ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Bergen Fish Market",
+      60.394631,
+      5.323707,
+      "Pazar · Bryggen ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Apollon",
+      60.389358,
+      5.323833,
+      "Alışveriş · Bryggen ile kuş uçuşu yaklaşık 900 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trondheim",
+  "about": "Nidaros Katedrali ve nehir üstündeki renkli ahşap depolarıyla eski başkent.",
+  "tour": [
+   "Nidaros Katedrali",
+   "Kristiansten Fortress"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nidaros Katedrali",
+      63.426928,
+      10.396932,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kristiansten Fortress",
+      63.4269,
+      10.4106,
+      "Tarihî yapı · Nidaros Katedrali ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Eski Norsça",
+      63.42,
+      10.38,
+      "Gezi noktası · Nidaros Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Rockheim",
+      63.438601,
+      10.402021,
+      "Gezi noktası · Nidaros Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Stiftsgaarden",
+      63.43169,
+      10.39498,
+      "Gezi noktası · Nidaros Katedrali ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Vår Frue Church",
+      63.43016,
+      10.39819,
+      "İbadethane · Nidaros Katedrali ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Munkholmen",
+      63.451,
+      10.3832,
+      "Gezi noktası · Nidaros Katedrali ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Grafen",
+      63.43059,
+      10.39814,
+      "Restoran · Nidaros Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "To Rom og Kjøkken",
+      63.4338,
+      10.39865,
+      "Restoran · Nidaros Katedrali ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Studentersamfundet",
+      63.4225,
+      10.39522,
+      "Restoran · Nidaros Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Bakklandet Skydsstation",
+      63.42738,
+      10.40333,
+      "Restoran · Nidaros Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe 3b",
+      63.43389,
+      10.4016,
+      "Kafe · Nidaros Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Café Magasinet",
+      63.428295,
+      10.386613,
+      "Kafe · Nidaros Katedrali ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Tantes hage",
+      63.427623,
+      10.386044,
+      "Kafe · Nidaros Katedrali ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Skansen Marina",
+      63.431974,
+      10.376093,
+      "Liman · Nidaros Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Utsikten",
+      63.421165,
+      10.371196,
+      "Seyir noktası · Nidaros Katedrali ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Stiftsgårdsparken",
+      63.431602,
+      10.396307,
+      "Park · Nidaros Katedrali ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Museumsplass",
+      63.429509,
+      10.386189,
+      "Park · Nidaros Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Eddaparken",
+      63.422332,
+      10.394021,
+      "Park · Nidaros Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Trondheim Torg",
+      63.43,
+      10.3937,
+      "Alışveriş · Nidaros Katedrali ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Nordre gate",
+      63.4322,
+      10.3976,
+      "Alışveriş · Nidaros Katedrali ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Byhaven",
+      63.4336,
+      10.3966,
+      "Alışveriş · Nidaros Katedrali ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tromsø",
+  "about": "Kutup Dairesi’nin kuzeyinde, Arktik Katedrali ve kışın kuzey ışıklarıyla bilinir.",
+  "tour": [
+   "Cathedral of Our Lady",
+   "Mack Brewery"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathedral of Our Lady",
+      69.6517,
+      18.9569,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "The Northern Norwegian Art Museum",
+      69.64832,
+      18.95956,
+      "Müze · Cathedral of Our Lady ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Mack Brewery",
+      69.6457,
+      18.9519,
+      "Gezi noktası · Cathedral of Our Lady ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Arktik Katedral",
+      69.64807,
+      18.9874,
+      "İbadethane · Cathedral of Our Lady ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Polar Museum",
+      69.65227,
+      18.96337,
+      "Müze · Cathedral of Our Lady ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Tromsø Cathedral",
+      69.64877,
+      18.95682,
+      "İbadethane · Cathedral of Our Lady ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Perspektivet Museum",
+      69.65233,
+      18.95922,
+      "Müze · Cathedral of Our Lady ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Compagniet",
+      69.650064,
+      18.957741,
+      "Restoran · Cathedral of Our Lady ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Emmas Drømmekjøkken",
+      69.648423,
+      18.956185,
+      "Restoran · Cathedral of Our Lady ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Fiskekompaniet Sjøsiden",
+      69.650004,
+      18.960075,
+      "Restoran · Cathedral of Our Lady ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Peppes Pizza",
+      69.65096,
+      18.958913,
+      "Restoran · Cathedral of Our Lady ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kafe Kringla",
+      69.651386,
+      18.953176,
+      "Kafe · Cathedral of Our Lady ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Vervetbakeri",
+      69.65317,
+      18.965728,
+      "Fırın · Cathedral of Our Lady ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Sweetheart",
+      69.650023,
+      18.956636,
+      "Şekerleme dükkânı · Cathedral of Our Lady ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Svarthammaren",
+      69.60628,
+      19.06837,
+      "Seyir noktası · Cathedral of Our Lady ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Storsteinen",
+      69.63461,
+      18.98984,
+      "Tepe · Cathedral of Our Lady ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "The Arctic Alpine Botanic Garden",
+      69.67682,
+      18.97556,
+      "Bahçe · Cathedral of Our Lady ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Steenparken",
+      69.652045,
+      18.952768,
+      "Park · Cathedral of Our Lady ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Skriverplassen",
+      69.657558,
+      18.96053,
+      "Park · Cathedral of Our Lady ile kuş uçuşu yaklaşık 670 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Torgcenteret",
+      69.650758,
+      18.957971,
+      "Alışveriş merkezi · Cathedral of Our Lady ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Edel Vintage",
+      69.648243,
+      18.954656,
+      "Antikacı · Cathedral of Our Lady ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Nerstranda senter",
+      69.646612,
+      18.954999,
+      "Alışveriş merkezi · Cathedral of Our Lady ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Stavanger",
+  "about": "Beyaz ahşap evli eski kenti ve Preikestolen’e yakınlığıyla batı kıyısı şehri.",
+  "tour": [
+   "Stavanger Cathedral",
+   "Norwegian Oil Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Stavanger Cathedral",
+      58.9697,
+      5.7329,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Norwegian Oil Museum",
+      58.97356,
+      5.73494,
+      "Müze · Stavanger Cathedral ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Valbergtårnet",
+      58.97195,
+      5.73129,
+      "Gezi noktası · Stavanger Cathedral ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "St. Petri Church",
+      58.97056,
+      5.73671,
+      "İbadethane · Stavanger Cathedral ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Stavanger museum",
+      58.96472,
+      5.73309,
+      "Müze · Stavanger Cathedral ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Stavanger Maritime Museum",
+      58.97055,
+      5.72871,
+      "Müze · Stavanger Cathedral ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Rogaland Teater",
+      58.965556,
+      5.732778,
+      "Tiyatro · Stavanger Cathedral ile kuş uçuşu yaklaşık 460 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jakob's Brød og Kafé",
+      58.969822,
+      5.743344,
+      "Restoran · Stavanger Cathedral ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Casa Gio",
+      58.96991,
+      5.744404,
+      "Restoran · Stavanger Cathedral ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Bravo",
+      58.969829,
+      5.746519,
+      "Restoran · Stavanger Cathedral ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Söl",
+      58.969406,
+      5.735671,
+      "Restoran · Stavanger Cathedral ile kuş uçuşu yaklaşık 160 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jakobs Brød",
+      58.970101,
+      5.758333,
+      "Fırın · Stavanger Cathedral ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Dropsen",
+      58.970452,
+      5.735003,
+      "Şekerleme dükkânı · Stavanger Cathedral ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Ostehuset",
+      58.968447,
+      5.755956,
+      "Kafe · Stavanger Cathedral ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Breiavatnet",
+      58.968056,
+      5.732778,
+      "Seyir noktası · Stavanger Cathedral ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Mosvatnet",
+      58.957,
+      5.712,
+      "Seyir noktası · Stavanger Cathedral ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Stora Stokkavatnet",
+      58.964349,
+      5.669289,
+      "Seyir noktası · Stavanger Cathedral ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tivolifjellet",
+      58.967485,
+      5.730609,
+      "Park · Stavanger Cathedral ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Parkveien",
+      58.968931,
+      5.73238,
+      "Park · Stavanger Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Byparken",
+      58.968987,
+      5.73423,
+      "Park · Stavanger Cathedral ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Arkaden Torgterrassen",
+      58.970223,
+      5.734187,
+      "Alışveriş merkezi · Stavanger Cathedral ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Torgterrassen",
+      58.97038,
+      5.732685,
+      "Alışveriş merkezi · Stavanger Cathedral ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Things With A Story",
+      58.971658,
+      5.732219,
+      "Hediyelik eşya · Stavanger Cathedral ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

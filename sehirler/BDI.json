@@ -1,0 +1,432 @@
+[
+ {
+  "city": "Bujumbura",
+  "about": "Tanganyika Gölü kıyısındaki en büyük şehir ve eski başkent.",
+  "tour": [
+   "Cathédrale Regina Mundi de Bujumbura",
+   "Musée Vivant"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cathédrale Regina Mundi de Bujumbura",
+      -3.3919,
+      29.3637,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Musée Vivant",
+      -3.387,
+      29.3536,
+      "Müze · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Living Museum of Bujumbura",
+      -3.387607,
+      29.354045,
+      "Müze · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "St. Trinity Cathedral",
+      -3.382536,
+      29.371428,
+      "İbadethane · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Monument de l’Unité National",
+      -3.3928,
+      29.3884,
+      "Anıt · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Livingstone–Stanley Monument",
+      -3.4819,
+      29.3524,
+      "Anıt · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 10,1 km mesafede."
+     ],
+     [
+      "Mausolée du Prince Louis Rwagasore",
+      -3.3925,
+      29.3866,
+      "Gezi noktası · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tropicana",
+      -3.38243,
+      29.3633,
+      "Restoran · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Oasis",
+      -3.3807,
+      29.364,
+      "Restoran · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Botanika",
+      -3.3802,
+      29.3646,
+      "Restoran · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Fleur de Sel",
+      -3.3811,
+      29.3583,
+      "Restoran · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Baguette Magique",
+      -3.389192,
+      29.363725,
+      "Fırın · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Cyber HOPE Internet",
+      -3.376319,
+      29.369497,
+      "Kafe · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Boulangerie & Patisserie",
+      -3.372511,
+      29.364476,
+      "Fırın · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Plage Bujumbura",
+      -3.38056,
+      29.34611,
+      "Plaj · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Plage Kibenga",
+      -3.42139,
+      29.33889,
+      "Plaj · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Tanganika Gölü",
+      -3.370624,
+      29.329741,
+      "Su kıyısı · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Place de l'Indépendance",
+      -3.382199,
+      29.361429,
+      "Park · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Place de la Révolution",
+      -3.388148,
+      29.361573,
+      "Park · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Jardin Public",
+      -3.392121,
+      29.375473,
+      "Park · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bujumbura Central Market",
+      -3.3849,
+      29.36576,
+      "Pazar · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Ruvumera Market",
+      -3.37307,
+      29.354961,
+      "Pazar · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Jabe Market",
+      -3.37113,
+      29.3713,
+      "Pazar · Cathédrale Regina Mundi de Bujumbura ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rumonge",
+  "about": "Tanganyika Gölü kıyısında, balıkçılığıyla bilinen kent.",
+  "tour": [
+   "Réserve de Nkayamba",
+   "Église anglicane"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Église anglicane",
+      -3.97613,
+      29.447098,
+      "İbadethane · Réserve de Nkayamba ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "RUMONGE RESTAURANT",
+      -3.981498,
+      29.440784,
+      "Restoran · Réserve de Nkayamba ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Cafétéria Tanganyika",
+      -3.970736,
+      29.435441,
+      "Restoran · Réserve de Nkayamba ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Cafétéria Spéciale",
+      -3.969847,
+      29.434749,
+      "Restoran · Réserve de Nkayamba ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Uwiteka Cafeteria",
+      -3.969853,
+      29.435028,
+      "Restoran · Réserve de Nkayamba ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Réserve de Nkayamba",
+      -3.959,
+      29.427,
+      "Doğa alanı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Réserve naturelle forestière de Kigwena",
+      -4.011224,
+      29.487235,
+      "Milli park · Réserve de Nkayamba ile kuş uçuşu yaklaşık 8,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marché Central de Rumonge",
+      -3.97781,
+      29.441053,
+      "Pazar · Réserve de Nkayamba ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bururi",
+  "about": "Yayla ormanıyla bilinen, serin güney kasabası.",
+  "tour": [
+   "Marie-Reine de Bururi Cathedral",
+   "Église Anglicane"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Marie-Reine de Bururi Cathedral",
+      -3.94711,
+      29.6336,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Église Anglicane",
+      -3.942688,
+      29.620289,
+      "İbadethane · Marie-Reine de Bururi Cathedral ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rumonyi",
+      -3.930833,
+      29.611667,
+      "Tepe · Marie-Reine de Bururi Cathedral ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bururi Forest Nature Reserve",
+      -3.938889,
+      29.597222,
+      "Doğa alanı · Marie-Reine de Bururi Cathedral ile kuş uçuşu yaklaşık 4,1 km mesafede."
+     ],
+     [
+      "Rumonge Nature Reserve",
+      -4.01667,
+      29.58333,
+      "Doğa alanı · Marie-Reine de Bururi Cathedral ile kuş uçuşu yaklaşık 9,5 km mesafede."
+     ],
+     [
+      "Réserve Naturelle Forestière de Bururi",
+      -3.93641,
+      29.601985,
+      "Milli park · Marie-Reine de Bururi Cathedral ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bururi Central Market",
+      -3.9497,
+      29.6252,
+      "Pazar · Marie-Reine de Bururi Cathedral ile kuş uçuşu yaklaşık 980 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kirundo",
+  "about": "Kuş gölleriyle bilinen kuzey bölgesinin merkezi.",
+  "tour": [
+   "Lake Rwihinda",
+   "Rwihinda Lake Natural Reserve"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catedral catolique",
+      -2.589499,
+      30.08076,
+      "İbadethane · Lake Rwihinda ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ],
+     [
+      "monument de l' independance",
+      -2.588363,
+      30.087122,
+      "Anıt · Lake Rwihinda ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Lac des oiseaux boat",
+      -2.560882,
+      30.064162,
+      "Gezi noktası · Lake Rwihinda ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Eglise Vivante de Jésus Christ",
+      -2.593604,
+      30.090292,
+      "İbadethane · Lake Rwihinda ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lake Rwihinda",
+      -2.548611,
+      30.078056,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lake Narungazi",
+      -2.5411,
+      29.9985,
+      "Seyir noktası · Lake Rwihinda ile kuş uçuşu yaklaşık 8,9 km mesafede."
+     ],
+     [
+      "Busenza",
+      -2.631944,
+      30.120556,
+      "Tepe · Lake Rwihinda ile kuş uçuşu yaklaşık 10,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rwihinda Lake Natural Reserve",
+      -2.55,
+      30.066667,
+      "Doğa alanı · Lake Rwihinda ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kirundo Market",
+      -2.587377,
+      30.089289,
+      "Pazar · Lake Rwihinda ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

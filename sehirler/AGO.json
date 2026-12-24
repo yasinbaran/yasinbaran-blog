@@ -1,0 +1,856 @@
+[
+ {
+  "city": "Benguela",
+  "about": "Atlantik kıyısında, sömürge dönemi meydanları ve kumsalıyla bilinen liman kenti.",
+  "tour": [
+   "Our Lady of Fatima Cathedral, Benguela",
+   "Fort of Saint Philip of  Benguela"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Our Lady of Fatima Cathedral, Benguela",
+      -12.58576,
+      13.40253,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "National Archaeology Museum",
+      -12.577656,
+      13.396534,
+      "Müze · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Fort of Saint Philip of  Benguela",
+      -12.586389,
+      13.396389,
+      "Tarihî yapı · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Cine-Teatro Monumental",
+      -12.581535,
+      13.402349,
+      "Tiyatro · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Largo da Peça",
+      -12.580513,
+      13.413786,
+      "Anıt · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Manuel Cerveira Pereira",
+      -12.577073,
+      13.396143,
+      "Anıt · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Palácio do Governador",
+      -12.577177,
+      13.397216,
+      "Gezi noktası · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Espaço Gourmet",
+      -12.582847,
+      13.403136,
+      "Restoran · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Restaurante Cassanga",
+      -12.575349,
+      13.406718,
+      "Restoran · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Benamor Café",
+      -12.581471,
+      13.403095,
+      "Restoran · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Restaurante 1º de Dezembro",
+      -12.57812,
+      13.409538,
+      "Restoran · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "El Flamingo",
+      -12.581753,
+      13.407488,
+      "Kafe · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Padaria e Pastelaria Panibom",
+      -12.581905,
+      13.410235,
+      "Fırın · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Padaria Vanan",
+      -12.577041,
+      13.405606,
+      "Fırın · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Playa Morena",
+      -12.585278,
+      13.390278,
+      "Plaj · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Praia Morena",
+      -12.5785,
+      13.3947,
+      "Plaj · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Benguela Bay",
+      -12.573854,
+      13.383612,
+      "Su kıyısı · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim do Mercado Municipal",
+      -12.58157,
+      13.406936,
+      "Park · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Parque Cassequel",
+      -12.582267,
+      13.399619,
+      "Park · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Parque Alda Lara",
+      -12.586942,
+      13.40515,
+      "Park · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal",
+      -12.576366,
+      13.407419,
+      "Pazar · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Mercado Municipal Herois de Moncada",
+      -12.580727,
+      13.407365,
+      "Pazar · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Casa Branca",
+      -12.578816,
+      13.41288,
+      "Mağaza · Our Lady of Fatima Cathedral, Benguela ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lobito",
+  "about": "Uzun kum burnu Restinga boyunca kafeleri ve plajları olan kent.",
+  "tour": [
+   "Municipal Market",
+   "Parque do BNA"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Municipal Market",
+      -12.350359,
+      13.546248,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Portas do Mar",
+      -12.340395,
+      13.553883,
+      "Gezi noktası · Municipal Market ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Cine-Teatro Empérium",
+      -12.341763,
+      13.551212,
+      "Tiyatro · Municipal Market ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Zaire Barco",
+      -12.318552,
+      13.579423,
+      "Gezi noktası · Municipal Market ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Igreja Arrabida",
+      -12.336218,
+      13.556142,
+      "İbadethane · Municipal Market ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Igreja do Liro",
+      -12.361843,
+      13.566463,
+      "İbadethane · Municipal Market ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Igreja da Senhora da Luz",
+      -12.380356,
+      13.546529,
+      "İbadethane · Municipal Market ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Criola",
+      -12.351169,
+      13.546121,
+      "Restoran · Municipal Market ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "d.bina",
+      -12.345185,
+      13.545815,
+      "Restoran · Municipal Market ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "Nectar Snack Bar",
+      -12.349141,
+      13.546389,
+      "Restoran · Municipal Market ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "O Caldas",
+      -12.348418,
+      13.546164,
+      "Restoran · Municipal Market ile kuş uçuşu yaklaşık 220 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Padaria Aurea",
+      -12.358196,
+      13.549554,
+      "Fırın · Municipal Market ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Shalom",
+      -12.350545,
+      13.54603,
+      "Kafe · Municipal Market ile kuş uçuşu yaklaşık 30 m mesafede."
+     ],
+     [
+      "Flamingos",
+      -12.350938,
+      13.546818,
+      "Kafe · Municipal Market ile kuş uçuşu yaklaşık 90 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baía do Lobito",
+      -12.339167,
+      13.569167,
+      "Seyir noktası · Municipal Market ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Restinga de Lobito",
+      -12.316667,
+      13.583333,
+      "Seyir noktası · Municipal Market ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Lobito Lighthouse",
+      -12.320769,
+      13.595717,
+      "Deniz feneri · Municipal Market ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque do BNA",
+      -12.354827,
+      13.548498,
+      "Park · Municipal Market ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Retail Park",
+      -12.363992,
+      13.551437,
+      "Mağaza · Municipal Market ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Anglocarnes",
+      -12.387906,
+      13.54787,
+      "Mağaza · Municipal Market ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lubango",
+  "about": "Serra da Leba yolu ve tepedeki İsa heykeliyle yayla şehri.",
+  "tour": [
+   "Cristo Rei",
+   "Lubango Viewpoint"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cristo Rei",
+      -14.94003,
+      13.51185,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sé Catedral de São José",
+      -14.91619,
+      13.49832,
+      "Gezi noktası · Cristo Rei ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Museu de Ciência e Tecnologia da Huíla",
+      -14.915437,
+      13.48869,
+      "Müze · Cristo Rei ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Monumento à Paz",
+      -14.924612,
+      13.491742,
+      "Anıt · Cristo Rei ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Centro Cultural da Huíla",
+      -14.91567,
+      13.497879,
+      "Sanat galerisi · Cristo Rei ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Mini-Zoo",
+      -14.914981,
+      13.501178,
+      "Hayvanat bahçesi · Cristo Rei ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Universidade Mandume ya Ndemufayo (UMN) Auditório n.º 2",
+      -14.919952,
+      13.488266,
+      "Tiyatro · Cristo Rei ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Katedral",
+      -14.91518,
+      13.49934,
+      "Restoran · Cristo Rei ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Restaurante Lana",
+      -14.92126,
+      13.49265,
+      "Restoran · Cristo Rei ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Laranjoca",
+      -14.923808,
+      13.49834,
+      "Restoran · Cristo Rei ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Champs-Élysées",
+      -14.923523,
+      13.502702,
+      "Restoran · Cristo Rei ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Depósito de Pão da Minhota",
+      -14.910865,
+      13.497439,
+      "Fırın · Cristo Rei ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Huíla Pão",
+      -14.923596,
+      13.498549,
+      "Fırın · Cristo Rei ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Que Delicia",
+      -14.91511,
+      13.505706,
+      "Fırın · Cristo Rei ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Miradouro da Cidade (Zulu)",
+      -14.911948,
+      13.467988,
+      "Seyir noktası · Cristo Rei ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Lubango Viewpoint",
+      -14.940022,
+      13.510308,
+      "Seyir noktası · Cristo Rei ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Miradouro da Boca da Humpata / Boca da Humpata Viewpoint",
+      -14.944598,
+      13.481593,
+      "Seyir noktası · Cristo Rei ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim do Beiral",
+      -14.921186,
+      13.498061,
+      "Bahçe · Cristo Rei ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Marginal do Rio Mucufi",
+      -14.920589,
+      13.494987,
+      "Park · Cristo Rei ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Parque 11 de Novembro",
+      -14.927712,
+      13.507905,
+      "Bahçe · Cristo Rei ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Municipal",
+      -14.91614,
+      13.49425,
+      "Pazar · Cristo Rei ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Minimercado - Frescos da Nossa Terra",
+      -14.915027,
+      13.498673,
+      "Pazar · Cristo Rei ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Millennium",
+      -14.924466,
+      13.492693,
+      "Alışveriş · Cristo Rei ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Namibe",
+  "about": "Çölle okyanusun buluştuğu, art deco sinemasıyla bilinen kent.",
+  "tour": [
+   "Saint Ferdinand Fort",
+   "Cine Estúdio"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint Ferdinand Fort",
+      -15.195043,
+      12.144611,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cine Estúdio",
+      -15.199633,
+      12.140348,
+      "Tiyatro · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Cathedral of St. Peter, Namibe",
+      -15.19806,
+      12.15519,
+      "İbadethane · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Palácio de Moçâmedes",
+      -15.196648,
+      12.143127,
+      "Tarihî yapı · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Cine Teatro do Namibe",
+      -15.194794,
+      12.146995,
+      "Tiyatro · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Dr. António Agostinho Neto",
+      -15.209724,
+      12.145697,
+      "Sanat eseri · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Liopa Mar",
+      -15.193371,
+      12.146888,
+      "Restoran · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Tubiacanga",
+      -15.198294,
+      12.1453,
+      "Restoran · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Restaurante Clube Naútico Moçamedes",
+      -15.192811,
+      12.147553,
+      "Restoran · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Django Mbazo",
+      -15.197704,
+      12.147038,
+      "Restoran · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 390 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "girasol",
+      -15.19877,
+      12.142349,
+      "Kafe · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Mona",
+      -15.194132,
+      12.146453,
+      "Kafe · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Padaria do Bairro Espírito Santo",
+      -15.205463,
+      12.147982,
+      "Fırın · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Atlantic Basin",
+      -15.19042,
+      12.132908,
+      "Liman · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Baía do Namibe",
+      -15.183885,
+      12.136797,
+      "Su kıyısı · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim N'gola Kiluange",
+      -15.19906,
+      12.146625,
+      "Park · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Praça da Estação",
+      -15.191336,
+      12.150477,
+      "Park · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Jardim Maternidade",
+      -15.209977,
+      12.143353,
+      "Bahçe · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Jomofi",
+      -15.199096,
+      12.136835,
+      "Mağaza · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Mercado Municipal dos Eucaliptos",
+      -15.181634,
+      12.164488,
+      "Pazar · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Mercado Cazenga do Valódia",
+      -15.209662,
+      12.127034,
+      "Pazar · Saint Ferdinand Fort ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Huambo",
+  "about": "Yüksek platoda, bahçeleri ve geniş bulvarlarıyla bilinen şehir.",
+  "tour": [
+   "Sé Catedral do Huambo",
+   "Jardim da Cultura"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sé Catedral do Huambo",
+      -12.7703,
+      15.7396,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jonas Savimbi house",
+      -12.78563,
+      15.7436,
+      "Gezi noktası · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Paroquia de Fátima",
+      -12.78231,
+      15.74378,
+      "Gezi noktası · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Praça de Agostinho Neto",
+      -12.77664,
+      15.73463,
+      "Gezi noktası · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Museu Municipal",
+      -12.779713,
+      15.739036,
+      "Müze · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Igreja Adeventista",
+      -12.775177,
+      15.732974,
+      "İbadethane · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Angolissar",
+      -12.781769,
+      15.739202,
+      "İbadethane · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "ProFood",
+      -12.776365,
+      15.73144,
+      "Restoran · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Doces Encantos da Shelcia",
+      -12.775015,
+      15.730399,
+      "Restoran · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Residencial Twapandula",
+      -12.776878,
+      15.729536,
+      "Restoran · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Restaurante tudo na Brasa",
+      -12.778097,
+      15.735088,
+      "Restoran · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Novo Imperio",
+      -12.77885,
+      15.74014,
+      "Kafe · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 950 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardim da Cultura",
+      -12.77865,
+      15.73891,
+      "Bahçe · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Largo Kussi",
+      -12.784563,
+      15.742512,
+      "Park · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Wasanjuca",
+      -12.779802,
+      15.747684,
+      "Park · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado do Himalaya",
+      -12.77981,
+      15.74103,
+      "Pazar · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Mercado Municipal Owilu",
+      -12.769192,
+      15.74365,
+      "Pazar · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Mercado Popular/Praça do Kapango",
+      -12.794089,
+      15.739068,
+      "Pazar · Sé Catedral do Huambo ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

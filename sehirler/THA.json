@@ -1,0 +1,726 @@
+[
+ {
+  "city": "Chiang Mai",
+  "about": "Surlu eski kentindeki tapınakları ve Doi Suthep manzarasıyla kuzeyin merkezi.",
+  "tour": [
+   "Wat Chedi Luang",
+   "Wat Phra Singh"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wat Chedi Luang",
+      18.786915,
+      98.986632,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wat Phra Singh",
+      18.788506,
+      98.981967,
+      "İbadethane · Wat Chedi Luang ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Wat Chiang Man",
+      18.793859,
+      98.989793,
+      "İbadethane · Wat Chedi Luang ile kuş uçuşu yaklaşık 840 m mesafede."
+     ],
+     [
+      "Chiang Mai National Museum",
+      18.8116,
+      98.9766,
+      "Müze · Wat Chedi Luang ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Chiang Mai Philatelic Museum",
+      18.78915,
+      99.00204,
+      "Müze · Wat Chedi Luang ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Chiang Mai Zoo & Aquarium",
+      18.8088,
+      98.9467,
+      "Gezi noktası · Wat Chedi Luang ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Chiang Mai Historical Centre",
+      18.7902,
+      98.9869,
+      "Gezi noktası · Wat Chedi Luang ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Fourchette",
+      18.787388,
+      98.988091,
+      "Restoran · Wat Chedi Luang ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Lim Lao Ngow Fishball Noodle",
+      18.789658,
+      98.985806,
+      "Restoran · Wat Chedi Luang ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Archers Bar and Restaurant",
+      18.78996,
+      98.99003,
+      "Restoran · Wat Chedi Luang ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Ming Kwan Vegetarian Buffet",
+      18.78852,
+      98.9836,
+      "Restoran · Wat Chedi Luang ile kuş uçuşu yaklaşık 370 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "J. Ju Coffee",
+      18.785499,
+      98.98994,
+      "Kafe · Wat Chedi Luang ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Cafe de Siam",
+      18.78398,
+      98.998555,
+      "Kafe · Wat Chedi Luang ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Number 1 Bistro/Cafe",
+      18.78435,
+      98.99484,
+      "Kafe · Wat Chedi Luang ile kuş uçuşu yaklaşık 910 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ang Kaew Reservoir",
+      18.806611,
+      98.951806,
+      "Seyir noktası · Wat Chedi Luang ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Huay Kaew Waterfall and Natural Pools",
+      18.81213,
+      98.94494,
+      "Seyir noktası · Wat Chedi Luang ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Chiang Mai see View tower",
+      18.79758,
+      98.981071,
+      "Seyir noktası · Wat Chedi Luang ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nong Buak Haad Park",
+      18.782288,
+      98.979272,
+      "Park · Wat Chedi Luang ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "CMRU Sport Park",
+      18.808848,
+      98.98518,
+      "Park · Wat Chedi Luang ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Sukkhaphap Ban Den Park",
+      18.772395,
+      99.005865,
+      "Park · Wat Chedi Luang ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Warorot Market",
+      18.78983,
+      99.00099,
+      "Pazar · Wat Chedi Luang ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Chiang Mai Night Bazaar",
+      18.7859,
+      99.0007,
+      "Pazar · Wat Chedi Luang ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Sompet Market",
+      18.79168,
+      98.99315,
+      "Pazar · Wat Chedi Luang ile kuş uçuşu yaklaşık 870 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Phuket",
+  "about": "Çin-Portekiz üslubundaki dükkân evleriyle adanın kumsallardan uzak yüzü.",
+  "tour": [
+   "Jui Tui Shrine",
+   "Sang Tham Shrine"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jui Tui Shrine",
+      7.88304,
+      98.38329,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Thavorn Phuket Museum",
+      7.882921,
+      98.39025,
+      "Müze · Jui Tui Shrine ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Peranakannitat Museum",
+      7.883726,
+      98.390729,
+      "Müze · Jui Tui Shrine ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Sang Tham Shrine",
+      7.8839,
+      98.387886,
+      "İbadethane · Jui Tui Shrine ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Phuket Trickeye Museum",
+      7.883383,
+      98.392605,
+      "Müze · Jui Tui Shrine ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Philatelic museum",
+      7.884031,
+      98.392546,
+      "Müze · Jui Tui Shrine ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Chinpracha House",
+      7.885827,
+      98.383995,
+      "Müze · Jui Tui Shrine ile kuş uçuşu yaklaşık 320 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Blue Elephant Restaurant",
+      7.885986,
+      98.384791,
+      "Restoran · Jui Tui Shrine ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Ruamjai Vegan Restaurant",
+      7.883645,
+      98.38401,
+      "Restoran · Jui Tui Shrine ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Raya",
+      7.885929,
+      98.390934,
+      "Restoran · Jui Tui Shrine ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Natural Restaurant",
+      7.881121,
+      98.384326,
+      "Restoran · Jui Tui Shrine ile kuş uçuşu yaklaşık 240 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Siam Bakery",
+      7.883806,
+      98.387322,
+      "Kafe · Jui Tui Shrine ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "China Inn Cafe & Restaurant",
+      7.884794,
+      98.388016,
+      "Kafe · Jui Tui Shrine ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Namu",
+      7.883697,
+      98.38185,
+      "Kafe · Jui Tui Shrine ile kuş uçuşu yaklaşık 170 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sire beach",
+      7.87443,
+      98.42566,
+      "Plaj · Jui Tui Shrine ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Ao Tipa",
+      7.866667,
+      98.433333,
+      "Seyir noktası · Jui Tui Shrine ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ],
+     [
+      "Khao Rang",
+      7.896162,
+      98.377519,
+      "Tepe · Jui Tui Shrine ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Chaloem Phrakiat Park",
+      7.875343,
+      98.377086,
+      "Park · Jui Tui Shrine ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Her Majesty the Queen's 72nd Anniversary Park",
+      7.885264,
+      98.391468,
+      "Park · Jui Tui Shrine ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Sapan Hin Park",
+      7.864859,
+      98.400142,
+      "Park · Jui Tui Shrine ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "LatYai Sunday Night Market",
+      7.884717,
+      98.389816,
+      "Pazar · Jui Tui Shrine ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Midtown Phuket Night Market Walking Street (หลาดมิดทาวน์)",
+      7.882958,
+      98.389145,
+      "Pazar · Jui Tui Shrine ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Lard Yai Sunday Night Market",
+      7.88477,
+      98.38922,
+      "Pazar · Jui Tui Shrine ile kuş uçuşu yaklaşık 680 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ayutthaya",
+  "about": "Ağaç köklerinin sardığı Buda başı ve tapınak kalıntılarıyla eski başkent.",
+  "tour": [
+   "Wat Phra Mahathat",
+   "Chao Sam Phraya National Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wat Phra Mahathat",
+      14.35697,
+      100.56743,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chao Sam Phraya National Museum",
+      14.35097,
+      100.56186,
+      "Müze · Wat Phra Mahathat ile kuş uçuşu yaklaşık 900 m mesafede."
+     ],
+     [
+      "Wat Chaiwatthanaram",
+      14.34299,
+      100.54189,
+      "İbadethane · Wat Phra Mahathat ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Wat Lokaya Sutha",
+      14.3555,
+      100.5527,
+      "İbadethane · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Phet Fortress",
+      14.34631,
+      100.57628,
+      "Tarihî yapı · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Japanese Settlement",
+      14.3329,
+      100.5774,
+      "Gezi noktası · Wat Phra Mahathat ile kuş uçuşu yaklaşık 2,9 km mesafede."
+     ],
+     [
+      "Old Royal Palace",
+      14.359035,
+      100.558162,
+      "Tarihî yapı · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hua Raw Market",
+      14.36664,
+      100.57264,
+      "Restoran · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Night Market in front of Chankasem",
+      14.365882,
+      100.574783,
+      "Restoran · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Sweet Home by Puk",
+      14.360404,
+      100.562786,
+      "Restoran · Wat Phra Mahathat ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Ayudhayarome",
+      14.3534,
+      100.5455,
+      "Restoran · Wat Phra Mahathat ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Baan Kao Nhom",
+      14.348779,
+      100.573611,
+      "Kafe · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Coffee House",
+      14.36081,
+      100.566042,
+      "Kafe · Wat Phra Mahathat ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Kru Keng Coffee",
+      14.344372,
+      100.556402,
+      "Kafe · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bueng Phra Ram",
+      14.354956,
+      100.565792,
+      "Seyir noktası · Wat Phra Mahathat ile kuş uçuşu yaklaşık 290 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ayutthaya Tarihi Parkı",
+      14.351626,
+      100.557509,
+      "Park · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Million Toy Museum Krirk Yoonpun",
+      14.360456,
+      100.552889,
+      "Bahçe · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Toyota Green Town Ayutthaya",
+      14.365429,
+      100.573348,
+      "Park · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ayothaya Floating Market",
+      14.358955,
+      100.593423,
+      "Pazar · Wat Phra Mahathat ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Chao Phrom Market",
+      14.35905,
+      100.57931,
+      "Pazar · Wat Phra Mahathat ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Ayutthaya Floating Market",
+      14.3595,
+      100.5933,
+      "Pazar · Wat Phra Mahathat ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Chiang Rai",
+  "about": "Beyaz Tapınak ve Mavi Tapınak’ıyla bilinen kuzey kenti.",
+  "tour": [
+   "Darunaman Mosque",
+   "Hilltribe Museum and Education Centre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Darunaman Mosque",
+      19.907847,
+      99.829261,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Clock Tower",
+      19.90714,
+      99.83098,
+      "Gezi noktası · Darunaman Mosque ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Hilltribe Museum and Education Centre",
+      19.90919,
+      99.83571,
+      "Müze · Darunaman Mosque ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Lanna Scripture Museum",
+      19.911311,
+      99.837678,
+      "Müze · Darunaman Mosque ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Munniti Chiang Rai",
+      19.907149,
+      99.82761,
+      "Gezi noktası · Darunaman Mosque ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "The Nativity of Our Lady Church",
+      19.913249,
+      99.844449,
+      "İbadethane · Darunaman Mosque ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Wat Ming Meuang",
+      19.907242,
+      99.828372,
+      "İbadethane · Darunaman Mosque ile kuş uçuşu yaklaşık 110 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Khao Soi Phor Jai",
+      19.904941,
+      99.831108,
+      "Restoran · Darunaman Mosque ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "FIN: friends.family",
+      19.907781,
+      99.838404,
+      "Restoran · Darunaman Mosque ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Nakhon Pathom",
+      19.9057,
+      99.833023,
+      "Restoran · Darunaman Mosque ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Nam Ngiao Pa Suk",
+      19.901602,
+      99.820823,
+      "Restoran · Darunaman Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "What Cat Café",
+      19.908557,
+      99.83064,
+      "Kafe · Darunaman Mosque ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Ban Chivit Mai Bakery",
+      19.90418,
+      99.832143,
+      "Kafe · Darunaman Mosque ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Cat 'n' A Cup Cat Cafe",
+      19.904456,
+      99.830862,
+      "Kafe · Darunaman Mosque ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Crouching Lion Hill",
+      19.91992,
+      99.79162,
+      "Seyir noktası · Darunaman Mosque ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Tham Phra",
+      19.918333,
+      99.789444,
+      "Seyir noktası · Darunaman Mosque ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Chiang Rai Beach",
+      19.91782,
+      99.79341,
+      "Plaj · Darunaman Mosque ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Samakkhi Botanical Garden",
+      19.905144,
+      99.82549,
+      "Bahçe · Darunaman Mosque ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Mae Fah Luang Art & Cultural Park",
+      19.902952,
+      99.793847,
+      "Park · Darunaman Mosque ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Teak Garden",
+      19.906279,
+      99.827222,
+      "Bahçe · Darunaman Mosque ile kuş uçuşu yaklaşık 280 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Morning Market",
+      19.909513,
+      99.829841,
+      "Pazar · Darunaman Mosque ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Sunday Walking Street",
+      19.901073,
+      99.82156,
+      "Alışveriş · Darunaman Mosque ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Fai Mai Market",
+      19.910284,
+      99.828821,
+      "Pazar · Darunaman Mosque ile kuş uçuşu yaklaşık 270 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,420 @@
+[
+ {
+  "city": "Salelologa",
+  "about": "Savaiʻi feribotunun yanaştığı pazar kasabası.",
+  "tour": [
+   "Prince Edward Park",
+   "Mount Valusia"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Apita o Pisaga Hall",
+      -13.740625,
+      -172.219915,
+      "İbadethane · Prince Edward Park ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Catholic Church",
+      -13.728984,
+      -172.209631,
+      "İbadethane · Prince Edward Park ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Eva Eva Bar and Restaurant",
+      -13.746899,
+      -172.220886,
+      "Restoran · Prince Edward Park ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Lusia's Lagoon Chalets",
+      -13.751542,
+      -172.223439,
+      "Restoran · Prince Edward Park ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "DMC Salelologa",
+      -13.744627,
+      -172.217045,
+      "Hızlı yemek · Prince Edward Park ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Aganoa Beach",
+      -13.767033,
+      -172.285919,
+      "Plaj · Prince Edward Park ile kuş uçuşu yaklaşık 10,4 km mesafede."
+     ],
+     [
+      "Afu Aau Falls",
+      -13.744167,
+      -172.313889,
+      "Seyir noktası · Prince Edward Park ile kuş uçuşu yaklaşık 11,9 km mesafede."
+     ],
+     [
+      "Mount Valusia",
+      -13.7194,
+      -172.2234,
+      "Tepe · Prince Edward Park ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Prince Edward Park",
+      -13.709722,
+      -172.209722,
+      "Park · Şehir turunun başlangıcı."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Salelologa Fou Market",
+      -13.748415,
+      -172.229077,
+      "Pazar · Prince Edward Park ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Wesley's Bookshop",
+      -13.736342,
+      -172.220966,
+      "Kitapçı · Prince Edward Park ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lalomanu",
+  "about": "Güneydoğu ucundaki beyaz kumsalıyla bilinen köy.",
+  "tour": [
+   "Tafaga Bay",
+   "Tiavea Bay"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ulutogia Congregational Christian Church",
+      -14.032643,
+      -171.439735,
+      "İbadethane · Tafaga Bay ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Prehistoric Settlement",
+      -14.039257,
+      -171.47388,
+      "Tarihî yapı · Tafaga Bay ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Lalomanu Congregational Christian Church",
+      -14.045492,
+      -171.439215,
+      "İbadethane · Tafaga Bay ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "Satitoa Catholic Church",
+      -14.028807,
+      -171.43112,
+      "İbadethane · Tafaga Bay ile kuş uçuşu yaklaşık 4,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lululosa Bar & Restaurant",
+      -14.045554,
+      -171.451752,
+      "Restoran · Tafaga Bay ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "Tualupetu Restaurant and Bar",
+      -14.042931,
+      -171.475602,
+      "Restoran · Tafaga Bay ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tafaga Bay",
+      -13.9875,
+      -171.436667,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tiavea Bay",
+      -13.973056,
+      -171.463056,
+      "Seyir noktası · Tafaga Bay ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Mount Fagaga",
+      -14.039167,
+      -171.467222,
+      "Tepe · Tafaga Bay ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lua o Fafine Conservation Area",
+      -14.038914,
+      -171.466354,
+      "Doğa alanı · Tafaga Bay ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Manase",
+  "about": "Savaiʻi’nin kuzeyinde, plaj kulübeleriyle bilinen köy.",
+  "tour": [
+   "Matautu Bay",
+   "Safune Bay"
+  ],
+  "groups": [
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Leilinas's Pizzeria",
+      -13.442452,
+      -172.357501,
+      "Restoran · Matautu Bay ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Barefoot Bar & Restaurant",
+      -13.44133,
+      -172.357796,
+      "Restoran · Matautu Bay ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Sekia pizza",
+      -13.4418,
+      -172.357314,
+      "Hızlı yemek · Matautu Bay ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Matautu Bay",
+      -13.443056,
+      -172.366944,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Safune Bay",
+      -13.465278,
+      -172.423611,
+      "Seyir noktası · Matautu Bay ile kuş uçuşu yaklaşık 6,6 km mesafede."
+     ],
+     [
+      "Dwarf Cave",
+      -13.484167,
+      -172.4175,
+      "Seyir noktası · Matautu Bay ile kuş uçuşu yaklaşık 7,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Vailima",
+  "about": "Robert Louis Stevenson’ın ev müzesinin bulunduğu yamaç köyü.",
+  "tour": [
+   "Robert Louis Stevenson Museum",
+   "Vailima Botanical Garden"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Robert Louis Stevenson Museum",
+      -13.865,
+      -171.7618,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Robert Louis Stevenson's grave",
+      -13.861,
+      -171.782,
+      "Gezi noktası · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Baha'i House of Worship Samoa",
+      -13.896389,
+      -171.778333,
+      "İbadethane · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 3,9 km mesafede."
+     ],
+     [
+      "Falemauga Mağaraları",
+      -13.916111,
+      -171.822222,
+      "Tarihî kalıntılar · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 8,7 km mesafede."
+     ],
+     [
+      "Fa'atoia Methodist Church",
+      -13.843466,
+      -171.751837,
+      "İbadethane · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Nafanua Methodist Church",
+      -13.857737,
+      -171.761423,
+      "İbadethane · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 810 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Curry House Restaurant",
+      -13.86045,
+      -171.76166,
+      "Restoran · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "Apaula Heights Lounge",
+      -13.8645,
+      -171.7705,
+      "Restoran · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Giordano's",
+      -13.84759,
+      -171.76006,
+      "Restoran · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Fast Food",
+      -13.851596,
+      -171.759857,
+      "Restoran · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Myna's Bakery (Pizzas)",
+      -13.874772,
+      -171.763794,
+      "Fırın · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fagali‘i Bay",
+      -13.837778,
+      -171.737778,
+      "Seyir noktası · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Lake Lanoto'o",
+      -13.9102,
+      -171.827703,
+      "Seyir noktası · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 8,7 km mesafede."
+     ],
+     [
+      "Vailele Bay",
+      -13.840833,
+      -171.723611,
+      "Seyir noktası · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Vailima Botanical Garden",
+      -13.8648,
+      -171.7654,
+      "Bahçe · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Vailima Botanic Garden Reserve",
+      -13.865325,
+      -171.764835,
+      "Bahçe · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Lake Lanoto'o National Park",
+      -13.9,
+      -171.833333,
+      "Milli park · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 8,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Lynn's Bakery & Supermarket",
+      -13.847127,
+      -171.761917,
+      "Market · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "The Pickled Lam",
+      -13.846273,
+      -171.759814,
+      "Şarküteri · Robert Louis Stevenson Museum ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

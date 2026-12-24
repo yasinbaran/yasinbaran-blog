@@ -1,0 +1,898 @@
+[
+ {
+  "city": "Prizren",
+  "about": "Bistriça kıyısındaki Sinan Paşa Camii ve kale manzarasıyla ülkenin en sevilen kenti.",
+  "tour": [
+   "Cuma Camii, Prizren",
+   "Sinan Paşa Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cuma Camii, Prizren",
+      42.211389,
+      20.735833,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sinan Paşa Camii",
+      42.208889,
+      20.741389,
+      "İbadethane · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Prizren Kalesi",
+      42.209577,
+      20.745537,
+      "Tarihî yapı · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Meryem Ana Ebedi Yardım Katedrali",
+      42.20775,
+      20.73831,
+      "İbadethane · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Gazi Mehmet Paşa Hamamı",
+      42.210858,
+      20.741596,
+      "Gezi noktası · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Marash Maple",
+      42.212188,
+      20.745571,
+      "Gezi noktası · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Halveti Teqe",
+      42.210349,
+      20.741001,
+      "Gezi noktası · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 440 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Qebaptore \"Ura e gurit\"",
+      42.209897,
+      20.740663,
+      "Restoran · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Te Syla",
+      42.209373,
+      20.739584,
+      "Restoran · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Restaurant Ambienti",
+      42.20973,
+      20.74311,
+      "Restoran · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 630 m mesafede."
+     ],
+     [
+      "Çigköfte Evi",
+      42.207904,
+      20.739121,
+      "Restoran · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 470 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Prince coffee shop",
+      42.209273,
+      20.740181,
+      "Şekerleme dükkânı · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Sorelle",
+      42.210131,
+      20.736646,
+      "Şekerleme dükkânı · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "RR Cakes",
+      42.213024,
+      20.747042,
+      "Şekerleme dükkânı · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 940 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Čuka",
+      42.221005,
+      20.766923,
+      "Tepe · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mishtore \"Çono\"",
+      42.206202,
+      20.733529,
+      "Park · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 610 m mesafede."
+     ],
+     [
+      "Namazxhah",
+      42.214005,
+      20.730895,
+      "Park · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Parku i Xhamisë",
+      42.213823,
+      20.742048,
+      "Park · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 580 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Market Moni",
+      42.210541,
+      20.739945,
+      "Pazar · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 350 m mesafede."
+     ],
+     [
+      "Optimum Shpk",
+      42.211383,
+      20.73796,
+      "Mağaza · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
+      "Bingo market",
+      42.206269,
+      20.734865,
+      "Pazar · Cuma Camii, Prizren ile kuş uçuşu yaklaşık 570 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Peja (İpek)",
+  "about": "Rugova Kanyonu’nun ağzında, patrikhanesi ve çarşısıyla dağlara açılan şehir.",
+  "tour": [
+   "Hamam of Haxhi Beu",
+   "Bajrakli Xhamia Mosque"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hamam of Haxhi Beu",
+      42.65858,
+      20.296876,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bajrakli Xhamia Mosque",
+      42.6531,
+      20.2938,
+      "İbadethane · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "İpek Patrikhanesi",
+      42.661161,
+      20.265619,
+      "İbadethane · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Goskaj Towerhouse",
+      42.661444,
+      20.287247,
+      "Gezi noktası · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "Windmill of Haxhi Zeka",
+      42.66296,
+      20.29968,
+      "Gezi noktası · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "The Great Mosque",
+      42.661405,
+      20.292537,
+      "İbadethane · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "İpek Çarşısı",
+      42.659885,
+      20.293241,
+      "Anıt · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant Horizont",
+      42.668687,
+      20.2948,
+      "Restoran · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Oma' Cake",
+      42.662703,
+      20.303448,
+      "Restoran · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Fisi",
+      42.665918,
+      20.300857,
+      "Restoran · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Restaurant Univers",
+      42.653251,
+      20.310202,
+      "Restoran · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Dio Coffee Shop",
+      42.65944,
+      20.2856,
+      "Kafe · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
+      "Agusholli - familly sweets",
+      42.663046,
+      20.297874,
+      "Şekerleme dükkânı · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "V. Qollaku-2",
+      42.668951,
+      20.306817,
+      "Fırın · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Leqinati frozen lake",
+      42.655,
+      20.303,
+      "Seyir noktası · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Prokleta Jerina",
+      42.66278,
+      20.2425,
+      "Seyir noktası · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "Kopranik",
+      42.653889,
+      20.233056,
+      "Tepe · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dr.Ibrahim Rugova Park",
+      42.6583,
+      20.288,
+      "Park · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Big park",
+      42.65397,
+      20.29131,
+      "Park · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Parku Diaspora Shqiptare",
+      42.65834,
+      20.288937,
+      "Park · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 650 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Old Bazaar of Peja",
+      42.660478,
+      20.2948,
+      "Pazar · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Qendra Zejtare",
+      42.661385,
+      20.299081,
+      "Pazar · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 360 m mesafede."
+     ],
+     [
+      "Tregu I Gjelbert",
+      42.654501,
+      20.301415,
+      "Pazar · Hamam of Haxhi Beu ile kuş uçuşu yaklaşık 590 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gjakova (Yakova)",
+  "about": "Uzun ahşap dükkânlı Büyük Çarşı’sı ve Hadum Camii’yle bilinir.",
+  "tour": [
+   "Hadım Camisi",
+   "Tabak Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hadım Camisi",
+      42.3754,
+      20.4208,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tabak Köprüsü",
+      42.370394,
+      20.420681,
+      "Gezi noktası · Hadım Camisi ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Saint Paul and Saint Peter Church",
+      42.37353,
+      20.42381,
+      "İbadethane · Hadım Camisi ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Yeni Haraçi Han",
+      42.37864,
+      20.42751,
+      "Gezi noktası · Hadım Camisi ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Terzi Köprüsü",
+      42.3594,
+      20.5092,
+      "Gezi noktası · Hadım Camisi ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ],
+     [
+      "The Grand Autocephalous Balcanic Tekke",
+      42.38067,
+      20.4289,
+      "Gezi noktası · Hadım Camisi ile kuş uçuşu yaklaşık 890 m mesafede."
+     ],
+     [
+      "Church of Saint Anthony",
+      42.372744,
+      20.424056,
+      "İbadethane · Hadım Camisi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dea Food",
+      42.383584,
+      20.431234,
+      "Restoran · Hadım Camisi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Restaurant Kulla",
+      42.381692,
+      20.426939,
+      "Restoran · Hadım Camisi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Old Town",
+      42.38119,
+      20.426875,
+      "Restoran · Hadım Camisi ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Grill House",
+      42.372728,
+      20.440739,
+      "Restoran · Hadım Camisi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Amsterdam",
+      42.389428,
+      20.437231,
+      "Kafe · Hadım Camisi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Era's Coffe",
+      42.385089,
+      20.436426,
+      "Kafe · Hadım Camisi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Agusholli",
+      42.387574,
+      20.42779,
+      "Şekerleme dükkânı · Hadım Camisi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Çabrati Hill",
+      42.38374,
+      20.41731,
+      "Seyir noktası · Hadım Camisi ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Kodra e Kikes",
+      42.406389,
+      20.389722,
+      "Tepe · Hadım Camisi ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gjakova Park",
+      42.393766,
+      20.425462,
+      "Park · Hadım Camisi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Shkugëza Park",
+      42.35952,
+      20.42331,
+      "Park · Hadım Camisi ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Parku i Qytetit",
+      42.38398,
+      20.428391,
+      "Park · Hadım Camisi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eski Çarşı, Yakova",
+      42.38071,
+      20.42691,
+      "Pazar · Hadım Camisi ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Una",
+      42.381929,
+      20.427597,
+      "Alışveriş · Hadım Camisi ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Autentika",
+      42.379729,
+      20.426778,
+      "Alışveriş · Hadım Camisi ile kuş uçuşu yaklaşık 690 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mitrovica",
+  "about": "İbar Nehri üstündeki köprünün ayırdığı, sanayi geçmişi olan kuzey kenti.",
+  "tour": [
+   "The Mitrovica Bridge",
+   "City Museum of Mitrovica"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Mitrovica Bridge",
+      42.891256,
+      20.866002,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "City Museum of Mitrovica",
+      42.88747,
+      20.86863,
+      "Müze · The Mitrovica Bridge ile kuş uçuşu yaklaşık 470 m mesafede."
+     ],
+     [
+      "Shrine to the Revolution",
+      42.895972,
+      20.860083,
+      "Anıt · The Mitrovica Bridge ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Isa Beg Mosque",
+      42.88671,
+      20.86745,
+      "İbadethane · The Mitrovica Bridge ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Zvečan Kalesi",
+      42.8998,
+      20.8415,
+      "Tarihî yapı · The Mitrovica Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Orthodox Church",
+      42.8885,
+      20.8739,
+      "İbadethane · The Mitrovica Bridge ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Eski Hamam",
+      42.888056,
+      20.870694,
+      "Gezi noktası · The Mitrovica Bridge ile kuş uçuşu yaklaşık 520 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "One Bistro",
+      42.888569,
+      20.867822,
+      "Restoran · The Mitrovica Bridge ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Bell Ami",
+      42.888438,
+      20.869183,
+      "Restoran · The Mitrovica Bridge ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Restaurant Koha",
+      42.889883,
+      20.866284,
+      "Restoran · The Mitrovica Bridge ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Potto",
+      42.89035,
+      20.866042,
+      "Restoran · The Mitrovica Bridge ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "FIBELLO",
+      42.880009,
+      20.865757,
+      "Şekerleme dükkânı · The Mitrovica Bridge ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "MISSINI Sweets",
+      42.891691,
+      20.874356,
+      "Şekerleme dükkânı · The Mitrovica Bridge ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Pick Up",
+      42.889962,
+      20.867693,
+      "Şekerleme dükkânı · The Mitrovica Bridge ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mitrovica Lake",
+      42.880574,
+      20.846146,
+      "Seyir noktası · The Mitrovica Bridge ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Kelmendi Lake",
+      42.90959,
+      20.876691,
+      "Seyir noktası · The Mitrovica Bridge ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Cërrnushë",
+      42.885556,
+      20.918056,
+      "Tepe · The Mitrovica Bridge ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Aqua Park Mitrovica",
+      42.88394,
+      20.85373,
+      "Park · The Mitrovica Bridge ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Rrethi te BVI",
+      42.886287,
+      20.8689,
+      "Bahçe · The Mitrovica Bridge ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Rrethi",
+      42.882281,
+      20.866095,
+      "Bahçe · The Mitrovica Bridge ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marketi Florenti",
+      42.88668,
+      20.866433,
+      "Pazar · The Mitrovica Bridge ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
+      "NUKA",
+      42.884844,
+      20.869603,
+      "Mağaza · The Mitrovica Bridge ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Gradska pijaca",
+      42.891396,
+      20.864169,
+      "Pazar · The Mitrovica Bridge ile kuş uçuşu yaklaşık 150 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gjilan",
+  "about": "Doğu Kosova’da, çarşı ve kafe sokaklarının toplandığı günlük hayatı canlı kent.",
+  "tour": [
+   "Saint Nicholas Church",
+   "Gjilan Clock Tower"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saint Nicholas Church",
+      42.464028,
+      21.466611,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Balec Camii",
+      42.465667,
+      21.464556,
+      "İbadethane · Saint Nicholas Church ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Gjilan Clock Tower",
+      42.460153,
+      21.466137,
+      "Anıt · Saint Nicholas Church ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Qarshisë Mosque",
+      42.464722,
+      21.469972,
+      "İbadethane · Saint Nicholas Church ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Permendorja e Avdullah Tahirit",
+      42.465952,
+      21.474463,
+      "Anıt · Saint Nicholas Church ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Gilan Şehir Tiyatrosu",
+      42.462584,
+      21.469308,
+      "Tiyatro · Saint Nicholas Church ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Metro Reklama",
+      42.466078,
+      21.47059,
+      "Sanat eseri · Saint Nicholas Church ile kuş uçuşu yaklaşık 400 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Egnatia",
+      42.458583,
+      21.461674,
+      "Restoran · Saint Nicholas Church ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Basilico Ristorante",
+      42.459264,
+      21.472977,
+      "Restoran · Saint Nicholas Church ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Restaurant Pllumbi",
+      42.474479,
+      21.473846,
+      "Restoran · Saint Nicholas Church ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Piceria Caffeplus",
+      42.460328,
+      21.467097,
+      "Restoran · Saint Nicholas Church ile kuş uçuşu yaklaşık 410 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gusto Cafe",
+      42.463324,
+      21.468685,
+      "Şekerleme dükkânı · Saint Nicholas Church ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Ëmbëltore GOGI",
+      42.466672,
+      21.460558,
+      "Şekerleme dükkânı · Saint Nicholas Church ile kuş uçuşu yaklaşık 580 m mesafede."
+     ],
+     [
+      "La casa de Cafe",
+      42.467016,
+      21.467173,
+      "Kafe · Saint Nicholas Church ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Livoç Lake",
+      42.463889,
+      21.415278,
+      "Seyir noktası · Saint Nicholas Church ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Grljak",
+      42.424722,
+      21.433333,
+      "Tepe · Saint Nicholas Church ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Oborret e shtepive",
+      42.470225,
+      21.458117,
+      "Bahçe · Saint Nicholas Church ile kuş uçuşu yaklaşık 980 m mesafede."
+     ],
+     [
+      "Qerdha e Qytetit \"Integj\"",
+      42.458543,
+      21.47184,
+      "Park · Saint Nicholas Church ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Arlind Halili",
+      42.459695,
+      21.452892,
+      "Bahçe · Saint Nicholas Church ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kosova NET",
+      42.463043,
+      21.467795,
+      "Mağaza · Saint Nicholas Church ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Fatoni",
+      42.469375,
+      21.459813,
+      "Pazar · Saint Nicholas Church ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
+      "Bumi",
+      42.461318,
+      21.455435,
+      "Pazar · Saint Nicholas Church ile kuş uçuşu yaklaşık 970 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

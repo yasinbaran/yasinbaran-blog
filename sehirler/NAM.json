@@ -1,0 +1,784 @@
+[
+ {
+  "city": "Swakopmund",
+  "about": "Alman dönemi cepheleri ve çöl turlarıyla okyanus kenti.",
+  "tour": [
+   "The Marine Monument",
+   "Old German Fortress"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Marine Monument",
+      -22.67666,
+      14.52358,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Altes Gefängnis",
+      -22.671,
+      14.5322,
+      "Gezi noktası · The Marine Monument ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Our Lady of the Rosary, Swakopmund",
+      -22.67664,
+      14.527257,
+      "İbadethane · The Marine Monument ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Old German Fortress",
+      -22.681797,
+      14.525251,
+      "Tarihî yapı · The Marine Monument ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Woermannhaus",
+      -22.6795,
+      14.52424,
+      "Gezi noktası · The Marine Monument ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "The National Marine Aquarium of Namibia",
+      -22.68494,
+      14.52282,
+      "Gezi noktası · The Marine Monument ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "Swakopmund Jetty",
+      -22.6808,
+      14.5204,
+      "Gezi noktası · The Marine Monument ile kuş uçuşu yaklaşık 560 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Napolitana",
+      -22.6818,
+      14.5281,
+      "Restoran · The Marine Monument ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Namib Restaurant",
+      -22.6773,
+      14.5304,
+      "Restoran · The Marine Monument ile kuş uçuşu yaklaşık 700 m mesafede."
+     ],
+     [
+      "Kücki's Pub",
+      -22.67997,
+      14.52549,
+      "Restoran · The Marine Monument ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "De Kelder",
+      -22.6781,
+      14.5249,
+      "Restoran · The Marine Monument ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Treffpunkt",
+      -22.67869,
+      14.52523,
+      "Kafe · The Marine Monument ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "BOJOs Cafe",
+      -22.67694,
+      14.52547,
+      "Kafe · The Marine Monument ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "Café Anton",
+      -22.67728,
+      14.52403,
+      "Kafe · The Marine Monument ile kuş uçuşu yaklaşık 80 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Swakopmund lighthouse",
+      -22.676046,
+      14.524041,
+      "Deniz feneri · The Marine Monument ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "North Beach",
+      -22.666667,
+      14.516667,
+      "Plaj · The Marine Monument ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Sunset Viewpoint",
+      -22.684425,
+      14.545898,
+      "Seyir noktası · The Marine Monument ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jorg Henrichson Park",
+      -22.682475,
+      14.522456,
+      "Park · The Marine Monument ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Municipality Garden",
+      -22.668115,
+      14.533077,
+      "Park · The Marine Monument ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Mole Park",
+      -22.675511,
+      14.52355,
+      "Park · The Marine Monument ile kuş uçuşu yaklaşık 130 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Brauhaus Arcade",
+      -22.67789,
+      14.52574,
+      "Alışveriş · The Marine Monument ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Leder Chic",
+      -22.67794,
+      14.52638,
+      "Alışveriş · The Marine Monument ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Woolworths",
+      -22.677357,
+      14.526705,
+      "Mağaza · The Marine Monument ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Walvis Bay",
+  "about": "Flamingolu lagünüyle bilinen liman kenti.",
+  "tour": [
+   "Walvis Bay Museum",
+   "Walvis Bay Reformed Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Walvis Bay Museum",
+      -22.95775,
+      14.50712,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Walvis Bay Reformed Church",
+      -22.95812,
+      14.50127,
+      "İbadethane · Walvis Bay Museum ile kuş uçuşu yaklaşık 600 m mesafede."
+     ],
+     [
+      "Rhenish Mission Church",
+      -22.964479,
+      14.492972,
+      "İbadethane · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "St. Matthew's Anglican Church",
+      -22.96151,
+      14.495056,
+      "İbadethane · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Moth Center",
+      -22.954733,
+      14.5064,
+      "Müze · Walvis Bay Museum ile kuş uçuşu yaklaşık 340 m mesafede."
+     ],
+     [
+      "Hope Locomotive",
+      -22.954323,
+      14.50125,
+      "Gezi noktası · Walvis Bay Museum ile kuş uçuşu yaklaşık 710 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Crazy Mama's",
+      -22.9565,
+      14.5005,
+      "Restoran · Walvis Bay Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Chez Cui",
+      -22.951088,
+      14.508069,
+      "Restoran · Walvis Bay Museum ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Seafood Restaurant & Take-Away",
+      -22.952589,
+      14.504426,
+      "Restoran · Walvis Bay Museum ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Tumaini",
+      -22.957267,
+      14.508916,
+      "Restoran · Walvis Bay Museum ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Harbor Cafe",
+      -22.947383,
+      14.504614,
+      "Kafe · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Sonador",
+      -22.95543,
+      14.505494,
+      "Çikolata dükkânı · Walvis Bay Museum ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Namibian Pie Company",
+      -22.945441,
+      14.516255,
+      "Fırın · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Vambo Beach",
+      -22.9198,
+      14.5266,
+      "Plaj · Walvis Bay Museum ile kuş uçuşu yaklaşık 4,7 km mesafede."
+     ],
+     [
+      "Namdock 3",
+      -22.947151,
+      14.498992,
+      "Liman · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Flamingo Lagoon",
+      -22.970677,
+      14.47777,
+      "Seyir noktası · Walvis Bay Museum ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "JC Harries Park",
+      -22.959253,
+      14.500172,
+      "Park · Walvis Bay Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Lagoon Park",
+      -22.963031,
+      14.489465,
+      "Park · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Meersig Park",
+      -22.974085,
+      14.490328,
+      "Park · Walvis Bay Museum ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "CML",
+      -22.957361,
+      14.50323,
+      "Kitapçı · Walvis Bay Museum ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Ekutu Latika Open Market",
+      -22.938772,
+      14.522703,
+      "Pazar · Walvis Bay Museum ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Dunes Mall",
+      -22.95906,
+      14.5206,
+      "Alışveriş merkezi · Walvis Bay Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lüderitz",
+  "about": "Kolmanskop hayalet kasabasına yakın, rüzgârlı koy kenti.",
+  "tour": [
+   "Shark Island",
+   "Namibia Maritime Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Shark Island",
+      -26.636558,
+      15.152208,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Namibia Maritime Museum",
+      -26.647,
+      15.152,
+      "Müze · Shark Island ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Lüderitz Museum",
+      -26.648,
+      15.152,
+      "Müze · Shark Island ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Haus Grünewald",
+      -26.648573,
+      15.15295,
+      "Tarihî yapı · Shark Island ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Lüderitz Memorial",
+      -26.617778,
+      15.168889,
+      "Anıt · Shark Island ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Haus Hartmann",
+      -26.647075,
+      15.153762,
+      "Gezi noktası · Shark Island ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Turnhalle",
+      -26.647487,
+      15.156273,
+      "Gezi noktası · Shark Island ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Essenzeit",
+      -26.644917,
+      15.154639,
+      "Restoran · Shark Island ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "Penguin Restaurant",
+      -26.652608,
+      15.149342,
+      "Restoran · Shark Island ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Ritzi’s Restaurant",
+      -26.649424,
+      15.154883,
+      "Restoran · Shark Island ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Yacht Club",
+      -26.643772,
+      15.155731,
+      "Restoran · Shark Island ile kuş uçuşu yaklaşık 880 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Garden Cafe",
+      -26.645445,
+      15.156611,
+      "Kafe · Shark Island ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "The Desert Deli",
+      -26.645675,
+      15.154272,
+      "Kafe · Shark Island ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lüderitz Körfezi",
+      -26.626389,
+      15.142222,
+      "Seyir noktası · Shark Island ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Griffith Bay",
+      -26.654722,
+      15.133889,
+      "Seyir noktası · Shark Island ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Diaz Point lighthouse",
+      -26.636389,
+      15.093611,
+      "Deniz feneri · Shark Island ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Willy-Timm-Garten",
+      -26.648686,
+      15.154867,
+      "Park · Shark Island ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Tsau ǁKhaeb (Sperrgebiet) National Park",
+      -26.64432,
+      15.181314,
+      "Milli park · Shark Island ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "OK Grocer",
+      -26.644999,
+      15.155543,
+      "Market · Shark Island ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tsumeb",
+  "about": "Mineral müzesiyle bilinen, Etosha’ya giden yolun kenti.",
+  "tour": [
+   "Tsumeb Museum",
+   "United Nations Park"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tsumeb Museum",
+      -19.24572,
+      17.72098,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jeremia-Kirche Tsumeb",
+      -19.245357,
+      17.718394,
+      "İbadethane · Tsumeb Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Cultural Village",
+      -19.263097,
+      17.706807,
+      "Gezi noktası · Tsumeb Museum ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "AGS",
+      -19.244167,
+      17.709832,
+      "İbadethane · Tsumeb Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "St. Barbara Catholic Church",
+      -19.244582,
+      17.716892,
+      "İbadethane · Tsumeb Museum ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sonja's Kitchen",
+      -19.24964,
+      17.71372,
+      "Restoran · Tsumeb Museum ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Size N Nyama",
+      -19.25166,
+      17.72097,
+      "Restoran · Tsumeb Museum ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Cosmos Coffee Shop",
+      -19.2456,
+      17.715679,
+      "Restoran · Tsumeb Museum ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Hungry Lion",
+      -19.247727,
+      17.70788,
+      "Hızlı yemek · Tsumeb Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wells Spring",
+      -19.244379,
+      17.714151,
+      "Kafe · Tsumeb Museum ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Lilly's Café",
+      -19.259669,
+      17.710674,
+      "Kafe · Tsumeb Museum ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Etosha Cafe & Beergarden",
+      -19.242642,
+      17.713426,
+      "Kafe · Tsumeb Museum ile kuş uçuşu yaklaşık 860 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "United Nations Park",
+      -19.244602,
+      17.719123,
+      "Park · Tsumeb Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+     ],
+     [
+      "Moth Park",
+      -19.255547,
+      17.722004,
+      "Park · Tsumeb Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tsumeb Arts and Crafts Centre",
+      -19.24195,
+      17.71313,
+      "Alışveriş · Tsumeb Museum ile kuş uçuşu yaklaşık 920 m mesafede."
+     ],
+     [
+      "OK Furniture",
+      -19.24755,
+      17.707509,
+      "Mağaza · Tsumeb Museum ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Tsumeb Open Market",
+      -19.243994,
+      17.70458,
+      "Pazar · Tsumeb Museum ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Keetmanshoop",
+  "about": "Sadak ağacı ormanına yakın güney kavşağı.",
+  "tour": [
+   "Eagle Monument",
+   "Keetmanshoop Museum"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eagle Monument",
+      -26.578757,
+      18.134688,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Keetmanshoop Museum",
+      -26.5797,
+      18.1322,
+      "Müze · Eagle Monument ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Keetmanshoop Dutch Reformed Church",
+      -26.5782,
+      18.1328,
+      "İbadethane · Eagle Monument ile kuş uçuşu yaklaşık 200 m mesafede."
+     ],
+     [
+      "St. Stanislaus Cathedral Church",
+      -26.577253,
+      18.130451,
+      "İbadethane · Eagle Monument ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Karakul Monument",
+      -26.579484,
+      18.13434,
+      "Anıt · Eagle Monument ile kuş uçuşu yaklaşık 90 m mesafede."
+     ],
+     [
+      "Steam locomotive",
+      -26.574648,
+      18.136523,
+      "Gezi noktası · Eagle Monument ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Lutherkirche",
+      -26.579249,
+      18.137124,
+      "İbadethane · Eagle Monument ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mar Cella's Foods",
+      -26.579,
+      18.135,
+      "Restoran · Eagle Monument ile kuş uçuşu yaklaşık 40 m mesafede."
+     ],
+     [
+      "Schützenhaus",
+      -26.582962,
+      18.131808,
+      "Restoran · Eagle Monument ile kuş uçuşu yaklaşık 550 m mesafede."
+     ],
+     [
+      "Steers",
+      -26.581696,
+      18.134624,
+      "Restoran · Eagle Monument ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Sushi Bar",
+      -26.577431,
+      18.133412,
+      "Restoran · Eagle Monument ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Central Park",
+      -26.578573,
+      18.13404,
+      "Park · Eagle Monument ile kuş uçuşu yaklaşık 70 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mutual Mall",
+      -26.584656,
+      18.138712,
+      "Alışveriş merkezi · Eagle Monument ile kuş uçuşu yaklaşık 770 m mesafede."
+     ],
+     [
+      "Keetmanshoop Craft Market",
+      -26.564717,
+      18.149049,
+      "Hediyelik eşya · Eagle Monument ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]

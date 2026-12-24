@@ -1,0 +1,922 @@
+[
+ {
+  "city": "Guayaquil",
+  "about": "Malecón yürüyüş yolu ve Las Peñas tepesiyle liman kenti.",
+  "tour": [
+   "Catedral Metropolitana De Guayaquil",
+   "Parque Centenario"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catedral Metropolitana De Guayaquil",
+      -2.19455,
+      -79.88413,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo Municipal de Guayaquil",
+      -2.195859,
+      -79.882606,
+      "Müze · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Museo Nacional del Cacao - Guayaquil",
+      -2.188056,
+      -79.878611,
+      "Müze · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Museo Nahim Isaias",
+      -2.19445,
+      -79.8813,
+      "Müze · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Museo en Miniatura",
+      -2.186049,
+      -79.876834,
+      "Müze · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Museo Antropologico y de Arte Contemporaneo",
+      -2.185586,
+      -79.876053,
+      "Müze · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Torre Morisca, Guayaquil",
+      -2.194061,
+      -79.879872,
+      "Anıt · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Porteña",
+      -2.179429,
+      -79.87524,
+      "Restoran · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "La Casa del Cangrejo",
+      -2.179842,
+      -79.874715,
+      "Restoran · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Ganchos",
+      -2.179756,
+      -79.87509,
+      "Restoran · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Chifa Ming Zhu",
+      -2.176127,
+      -79.884725,
+      "Restoran · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cuchara de Palo",
+      -2.185347,
+      -79.886468,
+      "Kafe · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Cafe Del Rio",
+      -2.183771,
+      -79.875836,
+      "Kafe · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Ballas El Sabrosón",
+      -2.185401,
+      -79.880868,
+      "Kafe · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Malecon Simón Bolivar",
+      -2.19036,
+      -79.87854,
+      "Seyir noktası · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Malecon del Salado",
+      -2.18691,
+      -79.89819,
+      "Seyir noktası · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Cerro del Carmen",
+      -2.1815,
+      -79.883778,
+      "Tepe · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Seminario",
+      -2.19475,
+      -79.88321,
+      "Park · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Parque Centenario",
+      -2.18989,
+      -79.88775,
+      "Park · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Parque La Victoria",
+      -2.193416,
+      -79.889985,
+      "Park · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 660 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Artesanal",
+      -2.18481,
+      -79.8802,
+      "Pazar · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "América yang",
+      -2.195258,
+      -79.88363,
+      "Mağaza · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Mercado Municipal Del Norte",
+      -2.18599,
+      -79.880669,
+      "Pazar · Catedral Metropolitana De Guayaquil ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cuenca",
+  "about": "Mavi kubbeli katedrali ve nehir kıyısıyla sömürge kenti.",
+  "tour": [
+   "Old Cathedral of Cuenca",
+   "Casa Museo la Condamine"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Old Cathedral of Cuenca",
+      -2.897837,
+      -79.00385,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museo de la Ciudad / Antigua Escuela Central",
+      -2.896099,
+      -79.004563,
+      "Müze · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Museo de las Culturas Aborígenes",
+      -2.902654,
+      -79.002309,
+      "Müze · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 560 m mesafede."
+     ],
+     [
+      "Museo del Sombrero de Paja Toquilla (Panama Hat Museum)",
+      -2.900315,
+      -79.006875,
+      "Müze · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Casa Museo la Condamine",
+      -2.898938,
+      -79.009037,
+      "Müze · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "New Cathedral of Cuenca",
+      -2.8975,
+      -79.005,
+      "İbadethane · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "Museo Universitario",
+      -2.902571,
+      -79.005234,
+      "Müze · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 550 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mujeres con Éxito",
+      -2.89465,
+      -79.01188,
+      "Restoran · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 960 m mesafede."
+     ],
+     [
+      "El Mercado",
+      -2.90127,
+      -79.02315,
+      "Restoran · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Moritas",
+      -2.902128,
+      -79.002765,
+      "Restoran · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 490 m mesafede."
+     ],
+     [
+      "Mangiare Bene",
+      -2.89745,
+      -79.00685,
+      "Restoran · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 340 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "San Sebas Café",
+      -2.89605,
+      -79.01402,
+      "Kafe · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Goza Espresso Bar",
+      -2.90192,
+      -79.00409,
+      "Kafe · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
+      "Café Eucalyptus",
+      -2.89586,
+      -79.005,
+      "Kafe · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Turi viewpoint",
+      -2.922319,
+      -79.010071,
+      "Seyir noktası · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Laguna de Pólvora",
+      -2.883333,
+      -78.983333,
+      "Seyir noktası · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Viewpoint Tower",
+      -2.886712,
+      -79.007192,
+      "Seyir noktası · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de la Madre",
+      -2.90395,
+      -79.00336,
+      "Park · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Conservatorio de musica",
+      -2.889375,
+      -79.004606,
+      "Bahçe · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 940 m mesafede."
+     ],
+     [
+      "Miraflores Park",
+      -2.88423,
+      -78.9944,
+      "Park · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Plazoleta Santa Ana",
+      -2.894588,
+      -79.004493,
+      "Pazar · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Importadora Humberto Valverde Pesantes e Hijos",
+      -2.898322,
+      -79.007277,
+      "Mağaza · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Electrofertas",
+      -2.896035,
+      -79.003501,
+      "Mağaza · Old Cathedral of Cuenca ile kuş uçuşu yaklaşık 200 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Baños",
+  "about": "Tungurahua eteğinde, şelaleleri ve macera sporlarıyla bilinir.",
+  "tour": [
+   "Church of the Virgin of the Holy Water",
+   "Puente San Fransisco"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Church of the Virgin of the Holy Water",
+      -1.39713,
+      -78.42101,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eco Zoo San Martin",
+      -1.3969,
+      -78.4363,
+      "Gezi noktası · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Statue of the Virgin Mary",
+      -1.402295,
+      -78.42877,
+      "Anıt · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 1,0 km mesafede."
+     ],
+     [
+      "Puente San Fransisco",
+      -1.393833,
+      -78.424585,
+      "Gezi noktası · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Cascada de La Virgen",
+      -1.3985,
+      -78.4175,
+      "Gezi noktası · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 420 m mesafede."
+     ],
+     [
+      "Centro cultural",
+      -1.396472,
+      -78.423688,
+      "Sanat galerisi · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
+     [
+      "Museum de mi Pueblo",
+      -1.399732,
+      -78.419992,
+      "Müze · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 310 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mercado Central",
+      -1.39786,
+      -78.42218,
+      "Restoran · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 150 m mesafede."
+     ],
+     [
+      "Casa Hood",
+      -1.39852,
+      -78.42238,
+      "Restoran · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Pappardelle Ristorante",
+      -1.39808,
+      -78.4215,
+      "Restoran · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 120 m mesafede."
+     ],
+     [
+      "Swiss Bistro",
+      -1.39867,
+      -78.42181,
+      "Restoran · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bar Cafe Jack Rock",
+      -1.39746,
+      -78.42224,
+      "Kafe · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Café del Cielo",
+      -1.4043,
+      -78.4181,
+      "Kafe · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Cruz Coffee Lounge",
+      -1.399883,
+      -78.414504,
+      "Kafe · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 790 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mirador de Bellavista",
+      -1.3996,
+      -78.4149,
+      "Seyir noktası · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Cascada Chamana",
+      -1.401425,
+      -78.400348,
+      "Seyir noktası · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Cruz blanco",
+      -1.400489,
+      -78.434148,
+      "Seyir noktası · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Central Palomino Flores",
+      -1.39791,
+      -78.42344,
+      "Park · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Parque de la Basilica",
+      -1.3977,
+      -78.42103,
+      "Park · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Parque Montavalo",
+      -1.40006,
+      -78.42066,
+      "Park · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 330 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Coee",
+      -1.398397,
+      -78.423066,
+      "Hediyelik eşya · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Librería Y Papelería Central",
+      -1.397485,
+      -78.425683,
+      "Kitapçı · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Cosas del mundo (yerba mate)",
+      -1.397485,
+      -78.4218,
+      "Hediyelik eşya · Church of the Virgin of the Holy Water ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Otavalo",
+  "about": "Cumartesi dokuma pazarıyla tanınan And kasabası.",
+  "tour": [
+   "Laguna de San Pablo",
+   "Parque Cóndor"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Los Danzantes",
+      0.232402,
+      -78.258619,
+      "Anıt · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "La cruz del socavón",
+      0.225235,
+      -78.258759,
+      "Anıt · Laguna de San Pablo ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Museo del Pueblo Kichwa Otavalo",
+      0.241849,
+      -78.267514,
+      "Müze · Laguna de San Pablo ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "molino de las Almas",
+      0.224103,
+      -78.266467,
+      "Tarihî kalıntılar · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Pintura mural Abuelita",
+      0.226206,
+      -78.265244,
+      "Sanat eseri · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Museo y cueva Inca",
+      0.239113,
+      -78.239833,
+      "Müze · Laguna de San Pablo ile kuş uçuşu yaklaşık 4,3 km mesafede."
+     ],
+     [
+      "Gallera municipal de Otavalo",
+      0.227612,
+      -78.265448,
+      "Gezi noktası · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Auténtico Yamor",
+      0.222119,
+      -78.26694,
+      "Restoran · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Fritadas Lupita",
+      0.233191,
+      -78.268168,
+      "Restoran · Laguna de San Pablo ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "herradura",
+      0.236136,
+      -78.26893,
+      "Restoran · Laguna de San Pablo ile kuş uçuşu yaklaşık 6,5 km mesafede."
+     ],
+     [
+      "La Casa de Rosita",
+      0.221813,
+      -78.269289,
+      "Restoran · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "OSCAR HARO",
+      0.241725,
+      -78.256211,
+      "Dondurmacı · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Ice cream",
+      0.226319,
+      -78.263184,
+      "Şekerleme dükkânı · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "Angel Rueda",
+      0.226753,
+      -78.264917,
+      "Şekerleme dükkânı · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Laguna de San Pablo",
+      0.205967,
+      -78.219132,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cascada de Peguche",
+      0.238709,
+      -78.238744,
+      "Seyir noktası · Laguna de San Pablo ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Cascadas de Taxopamba",
+      0.193797,
+      -78.294236,
+      "Seyir noktası · Laguna de San Pablo ile kuş uçuşu yaklaşık 8,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Cóndor",
+      0.231956,
+      -78.239958,
+      "Park · Laguna de San Pablo ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Gonzales Suárez",
+      0.226088,
+      -78.262557,
+      "Park · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Atahualpa",
+      0.233142,
+      -78.258823,
+      "Park · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Plaza de Ponchos",
+      0.229977,
+      -78.262154,
+      "Pazar · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Casa Blanca",
+      0.228491,
+      -78.263528,
+      "Mağaza · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,5 km mesafede."
+     ],
+     [
+      "Wholesalers",
+      0.227553,
+      -78.261189,
+      "Mağaza · Laguna de San Pablo ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Puerto Ayora",
+  "about": "Galápagos’ta, Darwin Araştırma İstasyonu’nun kasabası.",
+  "tour": [
+   "Museo del Mar",
+   "Charles Darwin Research Station"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Museo del Mar",
+      -0.742667,
+      -90.310412,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Laguna Las Ninfas",
+      -0.747556,
+      -90.316314,
+      "Gezi noktası · Museo del Mar ile kuş uçuşu yaklaşık 850 m mesafede."
+     ],
+     [
+      "MAPRAE",
+      -0.744646,
+      -90.312043,
+      "Müze · Museo del Mar ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Las Grietas",
+      -0.757094,
+      -90.315515,
+      "Gezi noktası · Museo del Mar ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Charles Darwin Research Station",
+      -0.742353,
+      -90.303748,
+      "Gezi noktası · Museo del Mar ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Galapagos Conservation Center",
+      -0.741991,
+      -90.308304,
+      "Müze · Museo del Mar ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Monumento al Pescador",
+      -0.743514,
+      -90.31215,
+      "Anıt · Museo del Mar ile kuş uçuşu yaklaşık 210 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Descanso del Guía",
+      -0.747392,
+      -90.313658,
+      "Restoran · Museo del Mar ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Angermeyer Point",
+      -0.750525,
+      -90.309189,
+      "Restoran · Museo del Mar ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Angermeyer.Waterfront.Inn",
+      -0.750525,
+      -90.309741,
+      "Restoran · Museo del Mar ile kuş uçuşu yaklaşık 880 m mesafede."
+     ],
+     [
+      "Red Tuna",
+      -0.748277,
+      -90.313985,
+      "Restoran · Museo del Mar ile kuş uçuşu yaklaşık 740 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Monica",
+      -0.735028,
+      -90.311378,
+      "Şekerleme dükkânı · Museo del Mar ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Boné Coffee & Cake",
+      -0.746818,
+      -90.313695,
+      "Kafe · Museo del Mar ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
+      "Choco Coffee",
+      -0.746116,
+      -90.312939,
+      "Kafe · Museo del Mar ile kuş uçuşu yaklaşık 480 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Academy Bay",
+      -0.75,
+      -90.283333,
+      "Seyir noktası · Museo del Mar ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Punta Estrada beach/German beach",
+      -0.753015,
+      -90.311429,
+      "Plaj · Museo del Mar ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Tortuga Bay",
+      -0.76081,
+      -90.332973,
+      "Seyir noktası · Museo del Mar ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "CANCHA DEL INGALA",
+      -0.742173,
+      -90.313759,
+      "Park · Museo del Mar ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Zona Reforestación 1",
+      -0.73778,
+      -90.314736,
+      "Park · Museo del Mar ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Zona Reforestación 5",
+      -0.740473,
+      -90.310863,
+      "Park · Museo del Mar ile kuş uçuşu yaklaşık 250 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Artesanal",
+      -0.744812,
+      -90.311485,
+      "Pazar · Museo del Mar ile kuş uçuşu yaklaşık 270 m mesafede."
+     ],
+     [
+      "Mercado Municipal",
+      -0.742511,
+      -90.316597,
+      "Pazar · Museo del Mar ile kuş uçuşu yaklaşık 690 m mesafede."
+     ],
+     [
+      "Distribuidor de bebidas",
+      -0.745794,
+      -90.313035,
+      "Mağaza · Museo del Mar ile kuş uçuşu yaklaşık 450 m mesafede."
+     ]
+    ]
+   ]
+  ]
+ }
+]
