@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Gyeongju tarih bisiklet yolu</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Gyeongju tarih bisiklet yolu</name><src>https://www.openstreetmap.org/way/1175050929</src><type>cycling</type><trkseg>
+<trkpt lat="35.77793" lon="129.29585"/>
+<trkpt lat="35.77792" lon="129.29543"/>
+<trkpt lat="35.77875" lon="129.29339"/>
+<trkpt lat="35.78004" lon="129.29142"/>
+<trkpt lat="35.78075" lon="129.29044"/>
+<trkpt lat="35.78200" lon="129.28899"/>
+<trkpt lat="35.78234" lon="129.28836"/>
+<trkpt lat="35.78245" lon="129.28769"/>
+<trkpt lat="35.78232" lon="129.28620"/>
+<trkpt lat="35.78234" lon="129.28587"/>
+<trkpt lat="35.78287" lon="129.28420"/>
+<trkpt lat="35.78345" lon="129.28276"/>
+<trkpt lat="35.78525" lon="129.27975"/>
+<trkpt lat="35.78762" lon="129.27678"/>
+<trkpt lat="35.78877" lon="129.27564"/>
+<trkpt lat="35.79467" lon="129.27060"/>
+<trkpt lat="35.79883" lon="129.26691"/>
+<trkpt lat="35.80313" lon="129.26358"/>
+<trkpt lat="35.80384" lon="129.26289"/>
+<trkpt lat="35.80511" lon="129.26151"/>
+<trkpt lat="35.80614" lon="129.26053"/>
+<trkpt lat="35.80881" lon="129.25880"/>
+<trkpt lat="35.81153" lon="129.25591"/>
+<trkpt lat="35.81373" lon="129.25326"/>
+<trkpt lat="35.81458" lon="129.25244"/>
+</trkseg></trk>
+</gpx>

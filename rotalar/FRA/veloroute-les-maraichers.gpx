@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Véloroute les Maraîchers</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Véloroute les Maraîchers</name><src>https://www.openstreetmap.org/relation/7150875</src><type>cycling</type><trkseg>
+<trkpt lat="48.06940" lon="7.35882"/>
+<trkpt lat="48.06865" lon="7.35878"/>
+<trkpt lat="48.06768" lon="7.35892"/>
+<trkpt lat="48.06693" lon="7.35867"/>
+<trkpt lat="48.06606" lon="7.35735"/>
+<trkpt lat="48.06597" lon="7.35736"/>
+<trkpt lat="48.06584" lon="7.35712"/>
+<trkpt lat="48.06550" lon="7.35615"/>
+<trkpt lat="48.06548" lon="7.35520"/>
+<trkpt lat="48.06523" lon="7.35469"/>
+<trkpt lat="48.06436" lon="7.35407"/>
+<trkpt lat="48.06327" lon="7.35353"/>
+<trkpt lat="48.06293" lon="7.35311"/>
+<trkpt lat="48.06265" lon="7.35291"/>
+<trkpt lat="48.06127" lon="7.35217"/>
+<trkpt lat="48.06097" lon="7.35209"/>
+<trkpt lat="48.06049" lon="7.35217"/>
+<trkpt lat="48.06014" lon="7.35243"/>
+<trkpt lat="48.05965" lon="7.35245"/>
+<trkpt lat="48.05950" lon="7.35242"/>
+<trkpt lat="48.05901" lon="7.35210"/>
+<trkpt lat="48.05760" lon="7.35259"/>
+<trkpt lat="48.05727" lon="7.35302"/>
+<trkpt lat="48.05697" lon="7.35316"/>
+<trkpt lat="48.05618" lon="7.35305"/>
+<trkpt lat="48.05581" lon="7.35284"/>
+<trkpt lat="48.05569" lon="7.35262"/>
+<trkpt lat="48.05553" lon="7.35249"/>
+<trkpt lat="48.05508" lon="7.35244"/>
+<trkpt lat="48.05492" lon="7.35253"/>
+<trkpt lat="48.05479" lon="7.35274"/>
+<trkpt lat="48.05424" lon="7.35390"/>
+<trkpt lat="48.05377" lon="7.35528"/>
+<trkpt lat="48.05332" lon="7.35575"/>
+<trkpt lat="48.05296" lon="7.35546"/>
+<trkpt lat="48.05262" lon="7.35541"/>
+<trkpt lat="48.05081" lon="7.35668"/>
+<trkpt lat="48.05020" lon="7.35685"/>
+<trkpt lat="48.04999" lon="7.35665"/>
+<trkpt lat="48.04966" lon="7.35667"/>
+<trkpt lat="48.04876" lon="7.35694"/>
+<trkpt lat="48.04821" lon="7.35654"/>
+<trkpt lat="48.04811" lon="7.35655"/>
+<trkpt lat="48.04785" lon="7.35701"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Selanik M2 rotası</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Selanik M2 rotası</name><src>https://www.openstreetmap.org/relation/11021295</src><type>hiking</type><trkseg>
+<trkpt lat="40.64170" lon="22.98049"/>
+<trkpt lat="40.64160" lon="22.98048"/>
+<trkpt lat="40.64153" lon="22.98059"/>
+<trkpt lat="40.64133" lon="22.98065"/>
+<trkpt lat="40.64138" lon="22.98083"/>
+<trkpt lat="40.64130" lon="22.98096"/>
+<trkpt lat="40.64119" lon="22.98092"/>
+<trkpt lat="40.64088" lon="22.98102"/>
+<trkpt lat="40.64053" lon="22.98103"/>
+<trkpt lat="40.64037" lon="22.98127"/>
+<trkpt lat="40.63985" lon="22.98112"/>
+<trkpt lat="40.63942" lon="22.98083"/>
+<trkpt lat="40.63925" lon="22.98083"/>
+<trkpt lat="40.63899" lon="22.98097"/>
+<trkpt lat="40.63866" lon="22.98077"/>
+<trkpt lat="40.63832" lon="22.98072"/>
+<trkpt lat="40.63762" lon="22.98079"/>
+<trkpt lat="40.63757" lon="22.98056"/>
+<trkpt lat="40.63740" lon="22.98075"/>
+<trkpt lat="40.63728" lon="22.98074"/>
+<trkpt lat="40.63690" lon="22.98095"/>
+<trkpt lat="40.63680" lon="22.98090"/>
+<trkpt lat="40.63663" lon="22.98095"/>
+<trkpt lat="40.63647" lon="22.98137"/>
+<trkpt lat="40.63626" lon="22.98166"/>
+<trkpt lat="40.63579" lon="22.98178"/>
+<trkpt lat="40.63546" lon="22.98224"/>
+<trkpt lat="40.63516" lon="22.98235"/>
+<trkpt lat="40.63502" lon="22.98286"/>
+<trkpt lat="40.63481" lon="22.98302"/>
+<trkpt lat="40.63470" lon="22.98380"/>
+<trkpt lat="40.63483" lon="22.98423"/>
+<trkpt lat="40.63479" lon="22.98431"/>
+<trkpt lat="40.63451" lon="22.98404"/>
+<trkpt lat="40.63414" lon="22.98398"/>
+<trkpt lat="40.63360" lon="22.98333"/>
+<trkpt lat="40.63332" lon="22.98356"/>
+<trkpt lat="40.63312" lon="22.98357"/>
+<trkpt lat="40.63295" lon="22.98369"/>
+<trkpt lat="40.63277" lon="22.98367"/>
+<trkpt lat="40.63264" lon="22.98352"/>
+<trkpt lat="40.63219" lon="22.98346"/>
+<trkpt lat="40.63191" lon="22.98332"/>
+<trkpt lat="40.63169" lon="22.98312"/>
+<trkpt lat="40.63101" lon="22.98194"/>
+<trkpt lat="40.63052" lon="22.98171"/>
+<trkpt lat="40.63002" lon="22.98117"/>
+</trkseg></trk>
+</gpx>

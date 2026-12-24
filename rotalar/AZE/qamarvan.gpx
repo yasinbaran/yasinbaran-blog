@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Qamarvan</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Qamarvan</name><src>https://www.openstreetmap.org/relation/20622058</src><type>hiking</type><trkseg>
+<trkpt lat="41.05485" lon="47.79094"/>
+<trkpt lat="41.05673" lon="47.79105"/>
+<trkpt lat="41.05775" lon="47.79122"/>
+<trkpt lat="41.05991" lon="47.79223"/>
+<trkpt lat="41.06139" lon="47.79270"/>
+<trkpt lat="41.06246" lon="47.79263"/>
+<trkpt lat="41.06405" lon="47.79334"/>
+<trkpt lat="41.06517" lon="47.79406"/>
+<trkpt lat="41.07011" lon="47.79772"/>
+<trkpt lat="41.07235" lon="47.79905"/>
+<trkpt lat="41.07453" lon="47.79938"/>
+<trkpt lat="41.07683" lon="47.80033"/>
+<trkpt lat="41.07741" lon="47.80038"/>
+<trkpt lat="41.07959" lon="47.80023"/>
+<trkpt lat="41.08008" lon="47.80045"/>
+<trkpt lat="41.08156" lon="47.80072"/>
+<trkpt lat="41.08189" lon="47.80085"/>
+<trkpt lat="41.08268" lon="47.80088"/>
+<trkpt lat="41.08636" lon="47.80162"/>
+<trkpt lat="41.08706" lon="47.80164"/>
+<trkpt lat="41.08807" lon="47.80215"/>
+<trkpt lat="41.08857" lon="47.80251"/>
+<trkpt lat="41.08869" lon="47.80267"/>
+<trkpt lat="41.08889" lon="47.80320"/>
+<trkpt lat="41.08999" lon="47.80443"/>
+<trkpt lat="41.09063" lon="47.80552"/>
+<trkpt lat="41.09084" lon="47.80574"/>
+<trkpt lat="41.09149" lon="47.80599"/>
+<trkpt lat="41.09209" lon="47.80708"/>
+<trkpt lat="41.09250" lon="47.80746"/>
+<trkpt lat="41.09309" lon="47.80775"/>
+<trkpt lat="41.09352" lon="47.80821"/>
+</trkseg></trk>
+</gpx>

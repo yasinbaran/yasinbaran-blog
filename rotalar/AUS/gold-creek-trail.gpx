@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Gold Creek Trail</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Gold Creek Trail</name><src>https://www.openstreetmap.org/relation/12664921</src><type>hiking</type><trkseg>
+<trkpt lat="-27.46711" lon="152.91641"/>
+<trkpt lat="-27.46757" lon="152.91476"/>
+<trkpt lat="-27.46757" lon="152.91418"/>
+<trkpt lat="-27.46699" lon="152.91227"/>
+<trkpt lat="-27.46603" lon="152.91038"/>
+<trkpt lat="-27.46579" lon="152.90975"/>
+<trkpt lat="-27.46568" lon="152.90890"/>
+<trkpt lat="-27.46551" lon="152.90878"/>
+<trkpt lat="-27.46536" lon="152.90898"/>
+<trkpt lat="-27.46515" lon="152.90952"/>
+<trkpt lat="-27.46498" lon="152.90961"/>
+<trkpt lat="-27.46498" lon="152.91018"/>
+<trkpt lat="-27.46469" lon="152.91055"/>
+<trkpt lat="-27.46412" lon="152.91104"/>
+<trkpt lat="-27.46360" lon="152.91113"/>
+<trkpt lat="-27.46321" lon="152.91110"/>
+<trkpt lat="-27.46218" lon="152.91176"/>
+<trkpt lat="-27.46197" lon="152.91176"/>
+<trkpt lat="-27.46144" lon="152.91212"/>
+<trkpt lat="-27.46092" lon="152.91227"/>
+<trkpt lat="-27.46050" lon="152.91253"/>
+<trkpt lat="-27.45979" lon="152.91257"/>
+<trkpt lat="-27.45911" lon="152.91321"/>
+<trkpt lat="-27.45803" lon="152.91390"/>
+<trkpt lat="-27.45769" lon="152.91426"/>
+<trkpt lat="-27.45685" lon="152.91439"/>
+</trkseg></trk>
+</gpx>

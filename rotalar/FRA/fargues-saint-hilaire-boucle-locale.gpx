@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Fargues-Saint-Hilaire : boucle locale</name><desc>Bordeaux merkezine yaklaşık 11 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Fargues-Saint-Hilaire : boucle locale</name><src>https://www.openstreetmap.org/relation/10745278</src><type>hiking</type><trkseg>
+<trkpt lat="44.81918" lon="-0.44125"/>
+<trkpt lat="44.81821" lon="-0.44156"/>
+<trkpt lat="44.81641" lon="-0.44174"/>
+<trkpt lat="44.81579" lon="-0.44205"/>
+<trkpt lat="44.81511" lon="-0.44197"/>
+<trkpt lat="44.81476" lon="-0.44222"/>
+<trkpt lat="44.81430" lon="-0.44277"/>
+<trkpt lat="44.81384" lon="-0.44286"/>
+<trkpt lat="44.81322" lon="-0.44312"/>
+<trkpt lat="44.81317" lon="-0.44309"/>
+<trkpt lat="44.81319" lon="-0.44258"/>
+<trkpt lat="44.81329" lon="-0.44224"/>
+<trkpt lat="44.81346" lon="-0.44193"/>
+<trkpt lat="44.81347" lon="-0.44162"/>
+<trkpt lat="44.81310" lon="-0.44037"/>
+<trkpt lat="44.81286" lon="-0.43875"/>
+<trkpt lat="44.81255" lon="-0.43792"/>
+<trkpt lat="44.81215" lon="-0.43715"/>
+<trkpt lat="44.81231" lon="-0.43669"/>
+<trkpt lat="44.81259" lon="-0.43617"/>
+<trkpt lat="44.81342" lon="-0.43554"/>
+<trkpt lat="44.81381" lon="-0.43583"/>
+<trkpt lat="44.81414" lon="-0.43658"/>
+<trkpt lat="44.81429" lon="-0.43676"/>
+<trkpt lat="44.81471" lon="-0.43686"/>
+<trkpt lat="44.81473" lon="-0.43731"/>
+<trkpt lat="44.81508" lon="-0.43796"/>
+<trkpt lat="44.81522" lon="-0.43806"/>
+<trkpt lat="44.81509" lon="-0.43774"/>
+<trkpt lat="44.81497" lon="-0.43607"/>
+<trkpt lat="44.81474" lon="-0.43521"/>
+<trkpt lat="44.81467" lon="-0.43441"/>
+<trkpt lat="44.81564" lon="-0.43382"/>
+<trkpt lat="44.81640" lon="-0.43297"/>
+<trkpt lat="44.81664" lon="-0.43279"/>
+<trkpt lat="44.81726" lon="-0.43277"/>
+<trkpt lat="44.81768" lon="-0.43263"/>
+<trkpt lat="44.81824" lon="-0.43211"/>
+<trkpt lat="44.81924" lon="-0.43203"/>
+<trkpt lat="44.81936" lon="-0.43210"/>
+<trkpt lat="44.81977" lon="-0.43283"/>
+<trkpt lat="44.82032" lon="-0.43316"/>
+<trkpt lat="44.81988" lon="-0.43405"/>
+<trkpt lat="44.81991" lon="-0.43455"/>
+<trkpt lat="44.82002" lon="-0.43505"/>
+<trkpt lat="44.81956" lon="-0.43559"/>
+<trkpt lat="44.81953" lon="-0.43633"/>
+<trkpt lat="44.81925" lon="-0.43804"/>
+<trkpt lat="44.81909" lon="-0.43842"/>
+<trkpt lat="44.81861" lon="-0.43915"/>
+<trkpt lat="44.81889" lon="-0.44018"/>
+<trkpt lat="44.81894" lon="-0.44069"/>
+<trkpt lat="44.81918" lon="-0.44125"/>
+</trkseg></trk>
+</gpx>

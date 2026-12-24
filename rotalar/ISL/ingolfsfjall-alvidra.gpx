@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ingólfsfjall - Alviðra</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ingólfsfjall - Alviðra</name><src>https://www.openstreetmap.org/way/466348775</src><type>hiking</type><trkseg>
+<trkpt lat="64.00054" lon="-20.98441"/>
+<trkpt lat="64.00074" lon="-20.98624"/>
+<trkpt lat="64.00073" lon="-20.98751"/>
+<trkpt lat="64.00087" lon="-20.98813"/>
+<trkpt lat="64.00091" lon="-20.98887"/>
+<trkpt lat="64.00092" lon="-20.99266"/>
+<trkpt lat="64.00073" lon="-20.99430"/>
+<trkpt lat="64.00068" lon="-20.99573"/>
+<trkpt lat="64.00036" lon="-20.99750"/>
+<trkpt lat="64.00015" lon="-20.99814"/>
+<trkpt lat="63.99996" lon="-20.99846"/>
+<trkpt lat="63.99983" lon="-20.99917"/>
+<trkpt lat="63.99980" lon="-20.99971"/>
+<trkpt lat="63.99987" lon="-21.00103"/>
+<trkpt lat="63.99980" lon="-21.00166"/>
+<trkpt lat="63.99985" lon="-21.00302"/>
+<trkpt lat="63.99979" lon="-21.00503"/>
+<trkpt lat="63.99965" lon="-21.00582"/>
+<trkpt lat="63.99932" lon="-21.00650"/>
+<trkpt lat="63.99800" lon="-21.00822"/>
+<trkpt lat="63.99741" lon="-21.00936"/>
+<trkpt lat="63.99768" lon="-21.01044"/>
+<trkpt lat="63.99792" lon="-21.01184"/>
+<trkpt lat="63.99788" lon="-21.01251"/>
+<trkpt lat="63.99767" lon="-21.01396"/>
+<trkpt lat="63.99769" lon="-21.01526"/>
+<trkpt lat="63.99791" lon="-21.01662"/>
+<trkpt lat="63.99779" lon="-21.01813"/>
+<trkpt lat="63.99783" lon="-21.01943"/>
+<trkpt lat="63.99775" lon="-21.02054"/>
+<trkpt lat="63.99774" lon="-21.02165"/>
+<trkpt lat="63.99743" lon="-21.02440"/>
+<trkpt lat="63.99696" lon="-21.02661"/>
+<trkpt lat="63.99592" lon="-21.02758"/>
+</trkseg></trk>
+</gpx>

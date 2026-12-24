@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Põduste jõe laudtee</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Põduste jõe laudtee</name><src>https://www.openstreetmap.org/way/232575726</src><type>hiking</type><trkseg>
+<trkpt lat="58.24648" lon="22.46242"/>
+<trkpt lat="58.24706" lon="22.46285"/>
+<trkpt lat="58.24796" lon="22.46409"/>
+<trkpt lat="58.24826" lon="22.46438"/>
+<trkpt lat="58.24953" lon="22.46520"/>
+<trkpt lat="58.25093" lon="22.46645"/>
+<trkpt lat="58.25121" lon="22.46642"/>
+<trkpt lat="58.25125" lon="22.46669"/>
+<trkpt lat="58.25137" lon="22.46686"/>
+<trkpt lat="58.25361" lon="22.46864"/>
+<trkpt lat="58.25438" lon="22.46940"/>
+<trkpt lat="58.25669" lon="22.47048"/>
+<trkpt lat="58.25832" lon="22.47177"/>
+<trkpt lat="58.25859" lon="22.46910"/>
+</trkseg></trk>
+</gpx>

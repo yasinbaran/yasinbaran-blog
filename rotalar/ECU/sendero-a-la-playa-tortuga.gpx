@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sendero a la playa tortuga</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sendero a la playa tortuga</name><src>https://www.openstreetmap.org/way/32938505</src><type>hiking</type><trkseg>
+<trkpt lat="-0.76033" lon="-90.33202"/>
+<trkpt lat="-0.76017" lon="-90.33203"/>
+<trkpt lat="-0.76000" lon="-90.33189"/>
+<trkpt lat="-0.75669" lon="-90.32884"/>
+<trkpt lat="-0.75469" lon="-90.32712"/>
+<trkpt lat="-0.75402" lon="-90.32645"/>
+<trkpt lat="-0.75357" lon="-90.32612"/>
+<trkpt lat="-0.75281" lon="-90.32532"/>
+<trkpt lat="-0.75119" lon="-90.32390"/>
+<trkpt lat="-0.75111" lon="-90.32366"/>
+<trkpt lat="-0.75084" lon="-90.32343"/>
+<trkpt lat="-0.75040" lon="-90.32322"/>
+<trkpt lat="-0.75023" lon="-90.32297"/>
+<trkpt lat="-0.74956" lon="-90.32251"/>
+<trkpt lat="-0.74635" lon="-90.31956"/>
+</trkseg></trk>
+</gpx>

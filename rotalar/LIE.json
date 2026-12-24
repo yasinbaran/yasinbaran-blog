@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Sücka’dan Vaduz’a",
-    "kind": "Yürüyüş",
-    "place": "Via Alpina",
-    "km": 11.4,
-    "loop": false,
-    "note": "Via Alpina’nın Sücka’dan Gaflei üzerinden Vaduz’a inen etabı. Uzun iniş için sağlam ayakkabı seç.",
-    "file": "sucka-dan-vaduz-a.gpx",
-    "osm": [
-      3989387
-    ]
-  }
-]
+[{"name":"Sücka’dan Vaduz’a","kind":"Yürüyüş","place":"Via Alpina","km":11.4,"loop":false,"note":"Via Alpina’nın Sücka’dan Gaflei üzerinden Vaduz’a inen etabı. Uzun iniş için sağlam ayakkabı seç.","file":"sucka-dan-vaduz-a.gpx","osm":[3989387],"near":{"Vaduz":0.2,"Triesenberg":1.5,"Schaan":2.4,"Malbun":3.6,"Balzers":7.2}},{"name":"Fürstin-Gina-Weg","kind":"Yürüyüş","place":"Malbun","km":11.8,"loop":true,"note":"Büyük bölümü toprak veya taşlı zemin. Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"furstin-gina-weg.gpx","osm":[21716963],"near":{"Malbun":0.0,"Triesenberg":5.2,"Balzers":7.6,"Vaduz":7.8,"Schaan":10.3}}]

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ruta Eco Trek</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ruta Eco Trek</name><src>https://www.openstreetmap.org/way/1113314315</src><type>hiking</type><trkseg>
+<trkpt lat="13.69735" lon="-89.25217"/>
+<trkpt lat="13.69867" lon="-89.25206"/>
+<trkpt lat="13.69878" lon="-89.25213"/>
+<trkpt lat="13.69879" lon="-89.25341"/>
+<trkpt lat="13.69857" lon="-89.25362"/>
+<trkpt lat="13.69855" lon="-89.25376"/>
+<trkpt lat="13.69862" lon="-89.25441"/>
+<trkpt lat="13.69879" lon="-89.25486"/>
+<trkpt lat="13.69888" lon="-89.25554"/>
+<trkpt lat="13.69883" lon="-89.25573"/>
+<trkpt lat="13.69829" lon="-89.25583"/>
+<trkpt lat="13.69766" lon="-89.25580"/>
+<trkpt lat="13.69730" lon="-89.25593"/>
+<trkpt lat="13.69691" lon="-89.25574"/>
+<trkpt lat="13.69549" lon="-89.25558"/>
+<trkpt lat="13.69478" lon="-89.25536"/>
+<trkpt lat="13.69459" lon="-89.25536"/>
+<trkpt lat="13.69430" lon="-89.25512"/>
+<trkpt lat="13.69414" lon="-89.25537"/>
+<trkpt lat="13.69399" lon="-89.25548"/>
+<trkpt lat="13.69355" lon="-89.25552"/>
+<trkpt lat="13.69307" lon="-89.25544"/>
+<trkpt lat="13.69258" lon="-89.25514"/>
+<trkpt lat="13.69231" lon="-89.25509"/>
+<trkpt lat="13.69218" lon="-89.25473"/>
+<trkpt lat="13.69216" lon="-89.25434"/>
+<trkpt lat="13.69202" lon="-89.25413"/>
+<trkpt lat="13.69076" lon="-89.25419"/>
+<trkpt lat="13.69080" lon="-89.25514"/>
+<trkpt lat="13.69117" lon="-89.25525"/>
+<trkpt lat="13.69122" lon="-89.25626"/>
+<trkpt lat="13.69113" lon="-89.25643"/>
+<trkpt lat="13.69099" lon="-89.25646"/>
+<trkpt lat="13.68933" lon="-89.25527"/>
+<trkpt lat="13.68820" lon="-89.25530"/>
+<trkpt lat="13.68799" lon="-89.25429"/>
+<trkpt lat="13.68682" lon="-89.25294"/>
+<trkpt lat="13.68671" lon="-89.25259"/>
+<trkpt lat="13.68660" lon="-89.25244"/>
+<trkpt lat="13.68647" lon="-89.25236"/>
+</trkseg></trk>
+</gpx>

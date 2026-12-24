@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Aurajoenrannan ulkoilupolku</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Aurajoenrannan ulkoilupolku</name><src>https://www.openstreetmap.org/relation/10257559</src><type>hiking</type><trkseg>
+<trkpt lat="60.46164" lon="22.27870"/>
+<trkpt lat="60.46220" lon="22.27979"/>
+<trkpt lat="60.46281" lon="22.28016"/>
+<trkpt lat="60.46298" lon="22.28078"/>
+<trkpt lat="60.46392" lon="22.28257"/>
+<trkpt lat="60.46449" lon="22.28326"/>
+<trkpt lat="60.46479" lon="22.28403"/>
+<trkpt lat="60.46562" lon="22.28521"/>
+<trkpt lat="60.46652" lon="22.28576"/>
+<trkpt lat="60.46712" lon="22.28584"/>
+<trkpt lat="60.46732" lon="22.28597"/>
+<trkpt lat="60.46717" lon="22.28675"/>
+<trkpt lat="60.46670" lon="22.28753"/>
+<trkpt lat="60.46686" lon="22.28874"/>
+<trkpt lat="60.46675" lon="22.28909"/>
+<trkpt lat="60.46668" lon="22.28972"/>
+<trkpt lat="60.46665" lon="22.29103"/>
+<trkpt lat="60.46673" lon="22.29157"/>
+<trkpt lat="60.46667" lon="22.29310"/>
+<trkpt lat="60.46675" lon="22.29424"/>
+<trkpt lat="60.46706" lon="22.29611"/>
+<trkpt lat="60.46708" lon="22.29844"/>
+<trkpt lat="60.46724" lon="22.29874"/>
+<trkpt lat="60.46791" lon="22.29888"/>
+<trkpt lat="60.46800" lon="22.29904"/>
+<trkpt lat="60.46800" lon="22.29927"/>
+<trkpt lat="60.46783" lon="22.30025"/>
+<trkpt lat="60.46727" lon="22.30029"/>
+<trkpt lat="60.46706" lon="22.30048"/>
+<trkpt lat="60.46699" lon="22.30093"/>
+<trkpt lat="60.46712" lon="22.30185"/>
+<trkpt lat="60.46708" lon="22.30220"/>
+<trkpt lat="60.46671" lon="22.30327"/>
+<trkpt lat="60.46610" lon="22.30444"/>
+<trkpt lat="60.46539" lon="22.30389"/>
+<trkpt lat="60.46527" lon="22.30412"/>
+<trkpt lat="60.46522" lon="22.30479"/>
+<trkpt lat="60.46502" lon="22.30472"/>
+<trkpt lat="60.46437" lon="22.30501"/>
+<trkpt lat="60.46421" lon="22.30450"/>
+<trkpt lat="60.46421" lon="22.30356"/>
+<trkpt lat="60.46388" lon="22.30277"/>
+<trkpt lat="60.46430" lon="22.30148"/>
+<trkpt lat="60.46559" lon="22.29870"/>
+<trkpt lat="60.46564" lon="22.29823"/>
+<trkpt lat="60.46560" lon="22.29671"/>
+<trkpt lat="60.46551" lon="22.29614"/>
+<trkpt lat="60.46534" lon="22.29531"/>
+<trkpt lat="60.46499" lon="22.29417"/>
+<trkpt lat="60.46469" lon="22.29265"/>
+<trkpt lat="60.46484" lon="22.29029"/>
+<trkpt lat="60.46465" lon="22.28888"/>
+<trkpt lat="60.46476" lon="22.28797"/>
+<trkpt lat="60.46473" lon="22.28744"/>
+<trkpt lat="60.46421" lon="22.28620"/>
+<trkpt lat="60.46208" lon="22.28355"/>
+<trkpt lat="60.46180" lon="22.28286"/>
+<trkpt lat="60.46160" lon="22.28213"/>
+<trkpt lat="60.46105" lon="22.28099"/>
+<trkpt lat="60.46045" lon="22.28011"/>
+</trkseg></trk>
+</gpx>

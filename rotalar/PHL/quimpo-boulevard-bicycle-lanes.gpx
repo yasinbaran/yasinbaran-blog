@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Quimpo Boulevard Bicycle Lanes</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Quimpo Boulevard Bicycle Lanes</name><src>https://www.openstreetmap.org/relation/11158096</src><type>cycling</type><trkseg>
+<trkpt lat="7.05560" lon="125.57792"/>
+<trkpt lat="7.05029" lon="125.58282"/>
+<trkpt lat="7.05002" lon="125.58322"/>
+<trkpt lat="7.04988" lon="125.58356"/>
+<trkpt lat="7.04977" lon="125.58401"/>
+<trkpt lat="7.04975" lon="125.58445"/>
+<trkpt lat="7.04989" lon="125.58506"/>
+<trkpt lat="7.05096" lon="125.58822"/>
+<trkpt lat="7.05171" lon="125.58986"/>
+<trkpt lat="7.05378" lon="125.59846"/>
+<trkpt lat="7.05393" lon="125.59873"/>
+<trkpt lat="7.05421" lon="125.59902"/>
+<trkpt lat="7.05647" lon="125.60028"/>
+<trkpt lat="7.05709" lon="125.60075"/>
+<trkpt lat="7.05731" lon="125.60110"/>
+<trkpt lat="7.05744" lon="125.60148"/>
+<trkpt lat="7.05773" lon="125.60335"/>
+</trkseg></trk>
+</gpx>

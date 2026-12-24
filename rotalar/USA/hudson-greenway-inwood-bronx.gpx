@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Hudson Greenway: Inwood – Bronx</name><desc>Inwood ile The Bronx (Van Cortlandt Park) arasında. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Hudson Greenway: Inwood – Bronx</name><src>https://www.openstreetmap.org/relation/14533869</src><type>hiking</type><trkseg>
+<trkpt lat="40.86864" lon="-73.93133"/>
+<trkpt lat="40.86854" lon="-73.93106"/>
+<trkpt lat="40.86775" lon="-73.93008"/>
+<trkpt lat="40.86781" lon="-73.93001"/>
+<trkpt lat="40.86618" lon="-73.92805"/>
+<trkpt lat="40.86784" lon="-73.92580"/>
+<trkpt lat="40.86915" lon="-73.92215"/>
+<trkpt lat="40.86943" lon="-73.92154"/>
+<trkpt lat="40.87097" lon="-73.91926"/>
+<trkpt lat="40.87250" lon="-73.91718"/>
+<trkpt lat="40.87128" lon="-73.91426"/>
+<trkpt lat="40.87131" lon="-73.91418"/>
+<trkpt lat="40.87425" lon="-73.91055"/>
+<trkpt lat="40.87434" lon="-73.91043"/>
+<trkpt lat="40.87429" lon="-73.91036"/>
+<trkpt lat="40.87467" lon="-73.90979"/>
+<trkpt lat="40.87579" lon="-73.90839"/>
+<trkpt lat="40.87678" lon="-73.90854"/>
+<trkpt lat="40.87692" lon="-73.90863"/>
+<trkpt lat="40.87722" lon="-73.90906"/>
+<trkpt lat="40.87830" lon="-73.90802"/>
+<trkpt lat="40.87898" lon="-73.90903"/>
+<trkpt lat="40.87951" lon="-73.90968"/>
+<trkpt lat="40.88198" lon="-73.90725"/>
+<trkpt lat="40.88699" lon="-73.90145"/>
+<trkpt lat="40.88727" lon="-73.90238"/>
+<trkpt lat="40.88748" lon="-73.90249"/>
+<trkpt lat="40.88748" lon="-73.90256"/>
+<trkpt lat="40.88879" lon="-73.90279"/>
+<trkpt lat="40.88913" lon="-73.90275"/>
+<trkpt lat="40.88915" lon="-73.90186"/>
+<trkpt lat="40.88893" lon="-73.90125"/>
+<trkpt lat="40.88890" lon="-73.90101"/>
+<trkpt lat="40.88898" lon="-73.90073"/>
+<trkpt lat="40.88941" lon="-73.90017"/>
+<trkpt lat="40.88960" lon="-73.89971"/>
+<trkpt lat="40.88961" lon="-73.89944"/>
+<trkpt lat="40.88946" lon="-73.89820"/>
+</trkseg></trk>
+</gpx>

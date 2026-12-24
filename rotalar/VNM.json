@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Tô Lịch Nehri bisiklet yolu",
-    "kind": "Bisiklet",
-    "place": "Hanoi",
-    "km": 2.9,
-    "loop": false,
-    "note": "Tô Lịch Nehri kıyısındaki kısa bisiklet yolu.",
-    "file": "to-lich-nehri-bisiklet-yolu.gpx",
-    "osm": [
-      18360577
-    ]
-  }
-]
+[{"name":"Tô Lịch Nehri bisiklet yolu","kind":"Bisiklet","place":"Hanoi","km":2.9,"loop":false,"note":"Tô Lịch Nehri kıyısındaki kısa bisiklet yolu.","file":"to-lich-nehri-bisiklet-yolu.gpx","osm":[18360577],"near":{"Hanoi":4.5}}]

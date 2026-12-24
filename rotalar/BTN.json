@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Dochu La’dan Punakha’ya",
-    "kind": "Yürüyüş",
-    "place": "Trans Bhutan Yolu",
-    "km": 23.8,
-    "loop": false,
-    "note": "Dochu La Geçidi’nden Punakha vadisine inen uzun etap. Yerel rehberinle birlikte planla.",
-    "file": "dochu-la-dan-punakha-ya.gpx",
-    "osm": [
-      13381291
-    ]
-  }
-]
+[{"name":"Dochu La’dan Punakha’ya","kind":"Yürüyüş","place":"Trans Bhutan Yolu","km":23.8,"loop":false,"note":"Dochu La Geçidi’nden Punakha vadisine inen uzun etap. Yerel rehberinle birlikte planla.","file":"dochu-la-dan-punakha-ya.gpx","osm":[13381291],"near":{"Punakha":0.0,"Thimphu":11.2}},{"name":"Jungshina-Dodeydra lam","kind":"Yürüyüş","place":"Thimphu","km":7.5,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"jungshina-dodeydra-lam.gpx","osm":[],"near":{"Thimphu":3.8},"ways":[1308306248]},{"name":"Lhayul - Kyichu","kind":"Yürüyüş","place":"Paro","km":14.6,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"lhayul-kyichu.gpx","osm":[13387245],"near":{"Paro":3.7}},{"name":"Taktshang-Bumdra path","kind":"Yürüyüş","place":"Paro çevresi","km":4.0,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"taktshang-bumdra-path.gpx","osm":[],"near":{"Paro":8.4},"ways":[421163146]},{"name":"Punakha - Chebakha","kind":"Yürüyüş","place":"Punakha","km":24.2,"loop":false,"note":"Uzun bir rota, tam gün ayır.","file":"punakha-chebakha.gpx","osm":[13388288],"near":{"Punakha":0.0}},{"name":"Yotong La - Chamkhar","kind":"Yürüyüş","place":"Bumthang","km":24.2,"loop":false,"note":"Uzun bir rota, tam gün ayır.","file":"yotong-la-chamkhar.gpx","osm":[13379458],"near":{"Bumthang":0.1,"Trongsa":8.1}},{"name":"Bushman trail","kind":"Yürüyüş","place":"Bumthang","km":7.2,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"bushman-trail.gpx","osm":[],"near":{"Bumthang":1.2},"ways":[906109170,997049885]}]

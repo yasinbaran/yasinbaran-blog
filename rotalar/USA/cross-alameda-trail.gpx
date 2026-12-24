@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Cross-Alameda Trail</name><desc>Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Cross-Alameda Trail</name><src>https://www.openstreetmap.org/relation/11630010</src><type>cycling</type><trkseg>
+<trkpt lat="37.76792" lon="-122.23453"/>
+<trkpt lat="37.76982" lon="-122.23813"/>
+<trkpt lat="37.77700" lon="-122.25470"/>
+<trkpt lat="37.77712" lon="-122.25518"/>
+<trkpt lat="37.77709" lon="-122.25595"/>
+<trkpt lat="37.77744" lon="-122.25694"/>
+<trkpt lat="37.77735" lon="-122.25793"/>
+<trkpt lat="37.77767" lon="-122.25908"/>
+<trkpt lat="37.77803" lon="-122.26154"/>
+<trkpt lat="37.77831" lon="-122.26208"/>
+<trkpt lat="37.77884" lon="-122.26271"/>
+<trkpt lat="37.77873" lon="-122.26286"/>
+<trkpt lat="37.77907" lon="-122.26341"/>
+<trkpt lat="37.77919" lon="-122.26409"/>
+<trkpt lat="37.77956" lon="-122.26456"/>
+<trkpt lat="37.77965" lon="-122.26487"/>
+<trkpt lat="37.77972" lon="-122.26758"/>
+<trkpt lat="37.77982" lon="-122.26890"/>
+<trkpt lat="37.77981" lon="-122.27009"/>
+<trkpt lat="37.77990" lon="-122.27094"/>
+<trkpt lat="37.77986" lon="-122.27131"/>
+<trkpt lat="37.77940" lon="-122.27326"/>
+<trkpt lat="37.77944" lon="-122.27394"/>
+<trkpt lat="37.77973" lon="-122.27440"/>
+<trkpt lat="37.77961" lon="-122.27623"/>
+<trkpt lat="37.77946" lon="-122.27685"/>
+<trkpt lat="37.77944" lon="-122.27722"/>
+<trkpt lat="37.77982" lon="-122.28442"/>
+<trkpt lat="37.77975" lon="-122.28756"/>
+<trkpt lat="37.77981" lon="-122.28806"/>
+<trkpt lat="37.77988" lon="-122.29146"/>
+<trkpt lat="37.78029" lon="-122.29746"/>
+<trkpt lat="37.77989" lon="-122.29753"/>
+<trkpt lat="37.77987" lon="-122.29807"/>
+<trkpt lat="37.77757" lon="-122.29832"/>
+<trkpt lat="37.77738" lon="-122.29828"/>
+<trkpt lat="37.77666" lon="-122.29838"/>
+<trkpt lat="37.77649" lon="-122.29831"/>
+</trkseg></trk>
+</gpx>

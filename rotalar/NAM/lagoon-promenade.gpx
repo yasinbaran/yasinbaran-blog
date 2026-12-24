@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lagoon Promenade</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lagoon Promenade</name><src>https://www.openstreetmap.org/way/282228362</src><type>hiking</type><trkseg>
+<trkpt lat="-22.96058" lon="14.48243"/>
+<trkpt lat="-22.96106" lon="14.48219"/>
+<trkpt lat="-22.96127" lon="14.48222"/>
+<trkpt lat="-22.96140" lon="14.48234"/>
+<trkpt lat="-22.96229" lon="14.48461"/>
+<trkpt lat="-22.96350" lon="14.48718"/>
+<trkpt lat="-22.96383" lon="14.48733"/>
+<trkpt lat="-22.96689" lon="14.48798"/>
+<trkpt lat="-22.96809" lon="14.48842"/>
+<trkpt lat="-22.97160" lon="14.48737"/>
+<trkpt lat="-22.97218" lon="14.48677"/>
+<trkpt lat="-22.97227" lon="14.48645"/>
+<trkpt lat="-22.97808" lon="14.48053"/>
+<trkpt lat="-22.97842" lon="14.48007"/>
+<trkpt lat="-22.97861" lon="14.47977"/>
+<trkpt lat="-22.97905" lon="14.47874"/>
+<trkpt lat="-22.97969" lon="14.47763"/>
+<trkpt lat="-22.97991" lon="14.47686"/>
+<trkpt lat="-22.97997" lon="14.47603"/>
+<trkpt lat="-22.98177" lon="14.47525"/>
+<trkpt lat="-22.98202" lon="14.47521"/>
+<trkpt lat="-22.98236" lon="14.47539"/>
+<trkpt lat="-22.98272" lon="14.47586"/>
+</trkseg></trk>
+</gpx>

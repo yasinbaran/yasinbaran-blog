@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ciclovia Vasco da Gama</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ciclovia Vasco da Gama</name><src>https://www.openstreetmap.org/way/1356983638</src><type>cycling</type><trkseg>
+<trkpt lat="-13.00709" lon="-38.49277"/>
+<trkpt lat="-13.00710" lon="-38.49269"/>
+<trkpt lat="-13.00508" lon="-38.49235"/>
+<trkpt lat="-13.00510" lon="-38.49214"/>
+<trkpt lat="-13.00484" lon="-38.49210"/>
+<trkpt lat="-13.00348" lon="-38.49203"/>
+<trkpt lat="-13.00323" lon="-38.49210"/>
+<trkpt lat="-13.00114" lon="-38.49208"/>
+<trkpt lat="-12.99974" lon="-38.49185"/>
+<trkpt lat="-12.99929" lon="-38.49188"/>
+<trkpt lat="-12.99874" lon="-38.49203"/>
+<trkpt lat="-12.99762" lon="-38.49243"/>
+<trkpt lat="-12.99736" lon="-38.49262"/>
+<trkpt lat="-12.99710" lon="-38.49298"/>
+<trkpt lat="-12.99580" lon="-38.49582"/>
+<trkpt lat="-12.99559" lon="-38.49615"/>
+<trkpt lat="-12.99380" lon="-38.49801"/>
+<trkpt lat="-12.99336" lon="-38.49855"/>
+<trkpt lat="-12.99301" lon="-38.49913"/>
+<trkpt lat="-12.99273" lon="-38.49973"/>
+<trkpt lat="-12.99273" lon="-38.50073"/>
+<trkpt lat="-12.99256" lon="-38.50121"/>
+<trkpt lat="-12.99212" lon="-38.50164"/>
+<trkpt lat="-12.99144" lon="-38.50190"/>
+<trkpt lat="-12.99107" lon="-38.50214"/>
+<trkpt lat="-12.99057" lon="-38.50281"/>
+<trkpt lat="-12.99042" lon="-38.50332"/>
+<trkpt lat="-12.99010" lon="-38.50522"/>
+<trkpt lat="-12.98987" lon="-38.50609"/>
+<trkpt lat="-12.98971" lon="-38.50639"/>
+<trkpt lat="-12.98947" lon="-38.50667"/>
+<trkpt lat="-12.98880" lon="-38.50723"/>
+<trkpt lat="-12.98868" lon="-38.50743"/>
+</trkseg></trk>
+</gpx>

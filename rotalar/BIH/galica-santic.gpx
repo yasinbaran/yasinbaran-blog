@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Galica-Šantić</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Galica-Šantić</name><src>https://www.openstreetmap.org/relation/13079664</src><type>hiking</type><trkseg>
+<trkpt lat="44.27781" lon="17.60644"/>
+<trkpt lat="44.27929" lon="17.60615"/>
+<trkpt lat="44.27999" lon="17.60587"/>
+<trkpt lat="44.28071" lon="17.60593"/>
+<trkpt lat="44.28128" lon="17.60533"/>
+<trkpt lat="44.28178" lon="17.60538"/>
+<trkpt lat="44.28233" lon="17.60495"/>
+<trkpt lat="44.28324" lon="17.60464"/>
+<trkpt lat="44.28382" lon="17.60491"/>
+<trkpt lat="44.28408" lon="17.60475"/>
+<trkpt lat="44.28519" lon="17.60515"/>
+<trkpt lat="44.28557" lon="17.60545"/>
+<trkpt lat="44.28635" lon="17.60521"/>
+<trkpt lat="44.28711" lon="17.60540"/>
+<trkpt lat="44.28792" lon="17.60540"/>
+<trkpt lat="44.29000" lon="17.60673"/>
+<trkpt lat="44.29091" lon="17.60657"/>
+<trkpt lat="44.29174" lon="17.60673"/>
+<trkpt lat="44.29230" lon="17.60673"/>
+<trkpt lat="44.29254" lon="17.60684"/>
+<trkpt lat="44.29314" lon="17.60653"/>
+<trkpt lat="44.29352" lon="17.60661"/>
+</trkseg></trk>
+</gpx>

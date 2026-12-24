@@ -5323,7 +5323,8 @@
         "city": "Sarandë",
         "count": 21
       }
-    ]
+    ],
+    "routes": true
   },
   "MNE": {
     "name": "Karadağ",
@@ -5605,7 +5606,8 @@
         "city": "Herceg Novi",
         "count": 21
       }
-    ]
+    ],
+    "routes": true
   },
   "BIH": {
     "name": "Bosna-Hersek",
@@ -6067,7 +6069,8 @@
         "city": "Travnik",
         "count": 19
       }
-    ]
+    ],
+    "routes": true
   },
   "SRB": {
     "name": "Sırbistan",
@@ -11918,7 +11921,8 @@
       }
     ],
     "region": "Asya",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "AFG": {
     "name": "Afganistan",
@@ -12190,7 +12194,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dubai",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "ARG": {
     "name": "Arjantin",
@@ -12325,7 +12330,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Yerevan",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "ATG": {
     "name": "Antigua ve Barbuda",
@@ -12519,7 +12525,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Baku",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "BDI": {
     "name": "Burundi",
@@ -12778,7 +12785,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dhaka",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "BHR": {
     "name": "Bahreyn",
@@ -13050,7 +13058,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Belmopan",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "BOL": {
     "name": "Bolivya",
@@ -13185,7 +13194,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "BRB": {
     "name": "Barbados",
@@ -13252,7 +13262,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bridgetown",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "BRN": {
     "name": "Brunei",
@@ -13319,7 +13330,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bandar_Seri_Begawan",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "BTN": {
     "name": "Bhutan",
@@ -13694,7 +13706,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Beijing",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "CIV": {
     "name": "Fildişi Sahili",
@@ -14070,7 +14083,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Moroni",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "CPV": {
     "name": "Yeşil Burun Adaları",
@@ -14209,7 +14223,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/San_Jos%C3%A9_%28Costa_Rica%29",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "CUB": {
     "name": "Küba",
@@ -14463,7 +14478,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Roseau",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "DOM": {
     "name": "Dominik Cumhuriyeti",
@@ -14530,7 +14546,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Santo_Domingo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "DZA": {
     "name": "Cezayir",
@@ -14597,7 +14614,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Algiers",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "ECU": {
     "name": "Ekvador",
@@ -14664,7 +14682,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Quito",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "EGY": {
     "name": "Mısır",
@@ -14731,7 +14750,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Cairo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "ERI": {
     "name": "Eritre",
@@ -14929,7 +14949,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Addis_Ababa",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "FJI": {
     "name": "Fiji",
@@ -14990,7 +15011,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Suva",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "FSM": {
     "name": "Mikronezya",
@@ -15047,7 +15069,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kolonia",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "GAB": {
     "name": "Gabon",
@@ -15301,7 +15324,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Banjul",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "GNB": {
     "name": "Gine-Bissau",
@@ -15559,7 +15583,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Antigua_Guatemala",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "GUY": {
     "name": "Guyana",
@@ -15626,7 +15651,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Georgetown_%28Guyana%29",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "HND": {
     "name": "Honduras",
@@ -15693,7 +15719,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Tegucigalpa",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "HRV": {
     "name": "Hırvatistan",
@@ -15892,7 +15919,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Jakarta",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "IND": {
     "name": "Hindistan",
@@ -15959,7 +15987,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Delhi",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "IRL": {
     "name": "İrlanda",
@@ -16362,7 +16391,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kingston_%28Jamaica%29",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "JOR": {
     "name": "Ürdün",
@@ -16429,7 +16459,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Amman",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "JPN": {
     "name": "Japonya",
@@ -16495,7 +16526,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Tokyo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KAZ": {
     "name": "Kazakistan",
@@ -16562,7 +16594,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Astana",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KEN": {
     "name": "Kenya",
@@ -16629,7 +16662,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Nairobi",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KGZ": {
     "name": "Kırgızistan",
@@ -16696,7 +16730,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bishkek",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KHM": {
     "name": "Kamboçya",
@@ -16763,7 +16798,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Phnom_Penh",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KIR": {
     "name": "Kiribati",
@@ -16889,7 +16925,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Basseterre",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KOR": {
     "name": "Güney Kore",
@@ -17021,7 +17058,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Pristina",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "KWT": {
     "name": "Kuveyt",
@@ -17084,7 +17122,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kuwait_City",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "LAO": {
     "name": "Laos",
@@ -17543,7 +17582,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Colombo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "LSO": {
     "name": "Lesotho",
@@ -17807,7 +17847,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Marrakech",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MCO": {
     "name": "Monako",
@@ -17942,7 +17983,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Chi%C8%99in%C4%83u",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MDG": {
     "name": "Madagaskar",
@@ -18009,7 +18051,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Antananarivo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MDV": {
     "name": "Maldivler",
@@ -18138,7 +18181,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Mexico_City",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MHL": {
     "name": "Marshall Adaları",
@@ -18384,7 +18428,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ulaanbaatar",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MOZ": {
     "name": "Mozambik",
@@ -18508,7 +18553,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Nouakchott",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MUS": {
     "name": "Mauritius",
@@ -18575,7 +18621,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Port_Louis",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MWI": {
     "name": "Malavi",
@@ -18636,7 +18683,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lilongwe",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "MYS": {
     "name": "Malezya",
@@ -18771,7 +18819,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Windhoek",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "NER": {
     "name": "Nijer",
@@ -18967,7 +19016,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Managua",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "NOR": {
     "name": "Norveç",
@@ -19422,7 +19472,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Panama_City",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "PER": {
     "name": "Peru",
@@ -19489,7 +19540,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lima",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "PHL": {
     "name": "Filipinler",
@@ -19875,7 +19927,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Asunci%C3%B3n",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "PSX": {
     "name": "Filistin",
@@ -20008,7 +20061,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Doha",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "RUS": {
     "name": "Rusya",
@@ -20139,7 +20193,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kigali",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SAU": {
     "name": "Suudi Arabistan",
@@ -20200,7 +20255,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Riyadh",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SDN": {
     "name": "Sudan",
@@ -20388,7 +20444,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Singapore",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SLB": {
     "name": "Solomon Adaları",
@@ -20575,7 +20632,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/San_Salvador",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SMR": {
     "name": "San Marino",
@@ -20632,7 +20690,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/San_Marino",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SOM": {
     "name": "Somali",
@@ -20809,7 +20868,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/S%C3%A3o_Tom%C3%A9",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SUR": {
     "name": "Surinam",
@@ -20993,7 +21053,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lobamba",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SYC": {
     "name": "Seyşeller",
@@ -21256,7 +21317,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lom%C3%A9",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "THA": {
     "name": "Tayland",
@@ -21320,7 +21382,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bangkok",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "TJK": {
     "name": "Tacikistan",
@@ -21383,7 +21446,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dushanbe",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "TKM": {
     "name": "Türkmenistan",
@@ -21450,7 +21514,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ashgabat",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "TLS": {
     "name": "Doğu Timor",
@@ -21649,7 +21714,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Port_of_Spain",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "TUN": {
     "name": "Tunus",
@@ -21786,7 +21852,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ankara",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "TUV": {
     "name": "Tuvalu",
@@ -21968,7 +22035,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dodoma",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "UGA": {
     "name": "Uganda",
@@ -22035,7 +22103,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kampala",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "URY": {
     "name": "Uruguay",
@@ -22102,7 +22171,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Montevideo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "USA": {
     "name": "Amerika Birleşik Devletleri",
@@ -22297,7 +22367,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kingstown",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "VEN": {
     "name": "Venezuela",
@@ -22549,7 +22620,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Apia",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "YEM": {
     "name": "Yemen",

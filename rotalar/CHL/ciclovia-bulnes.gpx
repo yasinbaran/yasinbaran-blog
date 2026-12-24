@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ciclovía Bulnes</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ciclovía Bulnes</name><src>https://www.openstreetmap.org/way/1186363004</src><type>cycling</type><trkseg>
+<trkpt lat="-53.12464" lon="-70.86976"/>
+<trkpt lat="-53.12461" lon="-70.86972"/>
+<trkpt lat="-53.12556" lon="-70.87051"/>
+<trkpt lat="-53.12575" lon="-70.87081"/>
+<trkpt lat="-53.12716" lon="-70.87196"/>
+<trkpt lat="-53.12752" lon="-70.87239"/>
+<trkpt lat="-53.12776" lon="-70.87237"/>
+<trkpt lat="-53.12799" lon="-70.87256"/>
+<trkpt lat="-53.12841" lon="-70.87320"/>
+<trkpt lat="-53.12874" lon="-70.87345"/>
+<trkpt lat="-53.12940" lon="-70.87452"/>
+<trkpt lat="-53.13000" lon="-70.87588"/>
+<trkpt lat="-53.13057" lon="-70.87664"/>
+<trkpt lat="-53.13072" lon="-70.87728"/>
+<trkpt lat="-53.13251" lon="-70.88003"/>
+<trkpt lat="-53.13257" lon="-70.88016"/>
+<trkpt lat="-53.13251" lon="-70.88023"/>
+<trkpt lat="-53.13373" lon="-70.88222"/>
+<trkpt lat="-53.13482" lon="-70.88382"/>
+<trkpt lat="-53.13526" lon="-70.88432"/>
+<trkpt lat="-53.13625" lon="-70.88526"/>
+<trkpt lat="-53.13740" lon="-70.88623"/>
+<trkpt lat="-53.13758" lon="-70.88629"/>
+<trkpt lat="-53.14102" lon="-70.88937"/>
+<trkpt lat="-53.15592" lon="-70.90211"/>
+<trkpt lat="-53.15617" lon="-70.90227"/>
+<trkpt lat="-53.15629" lon="-70.90195"/>
+<trkpt lat="-53.15635" lon="-70.90197"/>
+</trkseg></trk>
+</gpx>

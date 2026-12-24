@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Vardar kıyısı bisiklet yolu</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Vardar kıyısı bisiklet yolu</name><src>https://www.openstreetmap.org/way/1326470094</src><type>cycling</type><trkseg>
+<trkpt lat="42.00751" lon="21.38113"/>
+<trkpt lat="42.00824" lon="21.38157"/>
+<trkpt lat="42.01095" lon="21.38265"/>
+<trkpt lat="42.01137" lon="21.38294"/>
+<trkpt lat="42.01199" lon="21.38370"/>
+<trkpt lat="42.01218" lon="21.38380"/>
+<trkpt lat="42.01215" lon="21.38408"/>
+<trkpt lat="42.01236" lon="21.38496"/>
+<trkpt lat="42.01239" lon="21.38569"/>
+<trkpt lat="42.01222" lon="21.38662"/>
+<trkpt lat="42.01201" lon="21.38715"/>
+<trkpt lat="42.01084" lon="21.38917"/>
+<trkpt lat="42.01054" lon="21.38985"/>
+<trkpt lat="42.00956" lon="21.39323"/>
+<trkpt lat="42.00945" lon="21.39396"/>
+<trkpt lat="42.00942" lon="21.39462"/>
+<trkpt lat="42.00956" lon="21.39528"/>
+<trkpt lat="42.00954" lon="21.39560"/>
+<trkpt lat="42.00960" lon="21.39602"/>
+<trkpt lat="42.00993" lon="21.39703"/>
+<trkpt lat="42.01036" lon="21.39782"/>
+<trkpt lat="42.01160" lon="21.39950"/>
+<trkpt lat="42.01191" lon="21.40004"/>
+<trkpt lat="42.01234" lon="21.40108"/>
+<trkpt lat="42.01257" lon="21.40212"/>
+<trkpt lat="42.01262" lon="21.40341"/>
+<trkpt lat="42.01239" lon="21.40487"/>
+<trkpt lat="42.01229" lon="21.40506"/>
+<trkpt lat="42.01110" lon="21.40899"/>
+<trkpt lat="42.01097" lon="21.40963"/>
+<trkpt lat="42.01092" lon="21.41048"/>
+<trkpt lat="42.01103" lon="21.41144"/>
+<trkpt lat="42.01130" lon="21.41234"/>
+<trkpt lat="42.01170" lon="21.41310"/>
+<trkpt lat="42.01230" lon="21.41399"/>
+<trkpt lat="42.01260" lon="21.41476"/>
+<trkpt lat="42.01280" lon="21.41593"/>
+<trkpt lat="42.01278" lon="21.41678"/>
+<trkpt lat="42.01270" lon="21.41730"/>
+<trkpt lat="42.01241" lon="21.41823"/>
+<trkpt lat="42.01190" lon="21.41910"/>
+<trkpt lat="42.00896" lon="21.42238"/>
+<trkpt lat="42.00847" lon="21.42304"/>
+<trkpt lat="42.00787" lon="21.42426"/>
+<trkpt lat="42.00745" lon="21.42580"/>
+<trkpt lat="42.00727" lon="21.42626"/>
+<trkpt lat="42.00683" lon="21.42705"/>
+<trkpt lat="42.00644" lon="21.42750"/>
+<trkpt lat="42.00594" lon="21.42792"/>
+<trkpt lat="42.00516" lon="21.42829"/>
+<trkpt lat="42.00447" lon="21.42838"/>
+<trkpt lat="42.00311" lon="21.42836"/>
+<trkpt lat="42.00221" lon="21.42859"/>
+<trkpt lat="42.00175" lon="21.42900"/>
+<trkpt lat="41.99938" lon="21.43036"/>
+<trkpt lat="41.99817" lon="21.43115"/>
+</trkseg></trk>
+</gpx>

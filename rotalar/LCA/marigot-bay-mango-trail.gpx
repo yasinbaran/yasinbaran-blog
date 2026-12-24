@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Marigot Bay: Mango Trail</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Marigot Bay: Mango Trail</name><src>https://www.openstreetmap.org/relation/9393135</src><type>hiking</type><trkseg>
+<trkpt lat="13.96716" lon="-61.02601"/>
+<trkpt lat="13.96760" lon="-61.02614"/>
+<trkpt lat="13.96767" lon="-61.02634"/>
+<trkpt lat="13.96787" lon="-61.02651"/>
+<trkpt lat="13.96793" lon="-61.02628"/>
+<trkpt lat="13.96813" lon="-61.02609"/>
+<trkpt lat="13.96800" lon="-61.02557"/>
+<trkpt lat="13.96819" lon="-61.02556"/>
+<trkpt lat="13.96826" lon="-61.02540"/>
+<trkpt lat="13.96841" lon="-61.02550"/>
+<trkpt lat="13.96868" lon="-61.02553"/>
+<trkpt lat="13.96900" lon="-61.02570"/>
+<trkpt lat="13.96937" lon="-61.02576"/>
+<trkpt lat="13.97008" lon="-61.02601"/>
+<trkpt lat="13.97036" lon="-61.02632"/>
+<trkpt lat="13.97056" lon="-61.02617"/>
+<trkpt lat="13.97077" lon="-61.02676"/>
+<trkpt lat="13.97163" lon="-61.02576"/>
+<trkpt lat="13.97163" lon="-61.02552"/>
+<trkpt lat="13.97177" lon="-61.02516"/>
+<trkpt lat="13.97171" lon="-61.02463"/>
+<trkpt lat="13.97095" lon="-61.02460"/>
+<trkpt lat="13.96763" lon="-61.02427"/>
+<trkpt lat="13.96745" lon="-61.02430"/>
+<trkpt lat="13.96729" lon="-61.02441"/>
+<trkpt lat="13.96711" lon="-61.02496"/>
+<trkpt lat="13.96674" lon="-61.02522"/>
+<trkpt lat="13.96634" lon="-61.02508"/>
+<trkpt lat="13.96620" lon="-61.02489"/>
+</trkseg></trk>
+</gpx>

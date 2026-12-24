@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>W rytmie Dolnego Śląska</name><desc>Büyük bölümü sert zeminli. Birkaç tur atarak uzatabilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>W rytmie Dolnego Śląska</name><src>https://www.openstreetmap.org/relation/20825645</src><type>running</type><trkseg>
+<trkpt lat="51.11093" lon="16.94343"/>
+<trkpt lat="51.11075" lon="16.94318"/>
+<trkpt lat="51.11082" lon="16.94186"/>
+<trkpt lat="51.11075" lon="16.94114"/>
+<trkpt lat="51.11091" lon="16.94109"/>
+<trkpt lat="51.11107" lon="16.94184"/>
+<trkpt lat="51.11144" lon="16.94259"/>
+<trkpt lat="51.11227" lon="16.94237"/>
+<trkpt lat="51.11348" lon="16.94138"/>
+<trkpt lat="51.11428" lon="16.94038"/>
+<trkpt lat="51.11467" lon="16.93841"/>
+<trkpt lat="51.11491" lon="16.93794"/>
+<trkpt lat="51.11669" lon="16.93641"/>
+<trkpt lat="51.11731" lon="16.93536"/>
+<trkpt lat="51.11769" lon="16.93500"/>
+<trkpt lat="51.11796" lon="16.93492"/>
+<trkpt lat="51.11884" lon="16.93492"/>
+<trkpt lat="51.11946" lon="16.93475"/>
+<trkpt lat="51.11991" lon="16.93482"/>
+<trkpt lat="51.12025" lon="16.93510"/>
+<trkpt lat="51.12046" lon="16.93542"/>
+<trkpt lat="51.12087" lon="16.93700"/>
+<trkpt lat="51.12157" lon="16.93744"/>
+<trkpt lat="51.12087" lon="16.93700"/>
+<trkpt lat="51.12046" lon="16.93542"/>
+<trkpt lat="51.12025" lon="16.93510"/>
+<trkpt lat="51.11991" lon="16.93482"/>
+<trkpt lat="51.11946" lon="16.93475"/>
+<trkpt lat="51.11884" lon="16.93492"/>
+<trkpt lat="51.11796" lon="16.93492"/>
+<trkpt lat="51.11769" lon="16.93500"/>
+<trkpt lat="51.11731" lon="16.93536"/>
+<trkpt lat="51.11669" lon="16.93641"/>
+<trkpt lat="51.11491" lon="16.93794"/>
+<trkpt lat="51.11467" lon="16.93841"/>
+<trkpt lat="51.11428" lon="16.94038"/>
+<trkpt lat="51.11348" lon="16.94138"/>
+<trkpt lat="51.11227" lon="16.94237"/>
+<trkpt lat="51.11144" lon="16.94259"/>
+<trkpt lat="51.11107" lon="16.94184"/>
+<trkpt lat="51.11091" lon="16.94109"/>
+<trkpt lat="51.11075" lon="16.94114"/>
+<trkpt lat="51.11075" lon="16.94148"/>
+<trkpt lat="51.11102" lon="16.94274"/>
+<trkpt lat="51.11102" lon="16.94309"/>
+<trkpt lat="51.11093" lon="16.94343"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>İskele Sahil Yürüyüş Yolu</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>İskele Sahil Yürüyüş Yolu</name><src>https://www.openstreetmap.org/way/498649425</src><type>hiking</type><trkseg>
+<trkpt lat="35.26836" lon="33.91462"/>
+<trkpt lat="35.26851" lon="33.91455"/>
+<trkpt lat="35.26864" lon="33.91457"/>
+<trkpt lat="35.27026" lon="33.91542"/>
+<trkpt lat="35.27350" lon="33.91688"/>
+<trkpt lat="35.27413" lon="33.91725"/>
+<trkpt lat="35.27833" lon="33.92020"/>
+<trkpt lat="35.27854" lon="33.92049"/>
+<trkpt lat="35.27899" lon="33.92077"/>
+<trkpt lat="35.28096" lon="33.92239"/>
+<trkpt lat="35.28210" lon="33.92346"/>
+</trkseg></trk>
+</gpx>

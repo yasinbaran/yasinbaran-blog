@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Colombo: Jogging Track</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Colombo: Jogging Track</name><src>https://www.openstreetmap.org/way/302727673</src><type>running</type><trkseg>
+<trkpt lat="6.84576" lon="79.89158"/>
+<trkpt lat="6.84602" lon="79.89191"/>
+<trkpt lat="6.84623" lon="79.89231"/>
+<trkpt lat="6.84650" lon="79.89296"/>
+<trkpt lat="6.84622" lon="79.89353"/>
+<trkpt lat="6.84610" lon="79.89409"/>
+<trkpt lat="6.84622" lon="79.89484"/>
+<trkpt lat="6.84612" lon="79.89518"/>
+<trkpt lat="6.84577" lon="79.89577"/>
+<trkpt lat="6.84552" lon="79.89592"/>
+<trkpt lat="6.84557" lon="79.89626"/>
+<trkpt lat="6.84531" lon="79.89646"/>
+<trkpt lat="6.84536" lon="79.89682"/>
+<trkpt lat="6.84569" lon="79.89698"/>
+<trkpt lat="6.84573" lon="79.89749"/>
+<trkpt lat="6.84600" lon="79.89760"/>
+<trkpt lat="6.84607" lon="79.89770"/>
+<trkpt lat="6.84608" lon="79.89801"/>
+<trkpt lat="6.84600" lon="79.89832"/>
+<trkpt lat="6.84574" lon="79.89872"/>
+<trkpt lat="6.84560" lon="79.89907"/>
+<trkpt lat="6.84573" lon="79.89951"/>
+<trkpt lat="6.84565" lon="79.89960"/>
+<trkpt lat="6.84402" lon="79.89992"/>
+<trkpt lat="6.84265" lon="79.90028"/>
+<trkpt lat="6.84255" lon="79.90019"/>
+<trkpt lat="6.84223" lon="79.89896"/>
+<trkpt lat="6.84184" lon="79.89849"/>
+<trkpt lat="6.84144" lon="79.89829"/>
+<trkpt lat="6.84114" lon="79.89745"/>
+<trkpt lat="6.84120" lon="79.89731"/>
+<trkpt lat="6.84147" lon="79.89712"/>
+<trkpt lat="6.84190" lon="79.89663"/>
+<trkpt lat="6.84217" lon="79.89588"/>
+<trkpt lat="6.84212" lon="79.89525"/>
+<trkpt lat="6.84168" lon="79.89444"/>
+<trkpt lat="6.84178" lon="79.89386"/>
+<trkpt lat="6.84137" lon="79.89350"/>
+<trkpt lat="6.84138" lon="79.89344"/>
+<trkpt lat="6.84223" lon="79.89273"/>
+<trkpt lat="6.84381" lon="79.89181"/>
+</trkseg></trk>
+</gpx>

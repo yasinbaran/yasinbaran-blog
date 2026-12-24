@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Emekliler Patikası</name><desc>Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Emekliler Patikası</name><src>https://www.openstreetmap.org/way/1152629889</src><type>hiking</type><trkseg>
+<trkpt lat="41.96630" lon="21.40223"/>
+<trkpt lat="41.96623" lon="21.40267"/>
+<trkpt lat="41.96622" lon="21.40323"/>
+<trkpt lat="41.96609" lon="21.40363"/>
+<trkpt lat="41.96615" lon="21.40410"/>
+<trkpt lat="41.96596" lon="21.40472"/>
+<trkpt lat="41.96467" lon="21.40684"/>
+<trkpt lat="41.96451" lon="21.40726"/>
+<trkpt lat="41.96445" lon="21.40768"/>
+<trkpt lat="41.96419" lon="21.40850"/>
+<trkpt lat="41.96378" lon="21.40937"/>
+<trkpt lat="41.96344" lon="21.40968"/>
+<trkpt lat="41.96313" lon="21.41051"/>
+<trkpt lat="41.96325" lon="21.41135"/>
+<trkpt lat="41.96364" lon="21.41249"/>
+<trkpt lat="41.96363" lon="21.41450"/>
+<trkpt lat="41.96324" lon="21.41568"/>
+<trkpt lat="41.96320" lon="21.41675"/>
+<trkpt lat="41.96338" lon="21.41760"/>
+<trkpt lat="41.96370" lon="21.41777"/>
+<trkpt lat="41.96407" lon="21.41767"/>
+<trkpt lat="41.96455" lon="21.41734"/>
+<trkpt lat="41.96494" lon="21.41722"/>
+<trkpt lat="41.96521" lon="21.41735"/>
+<trkpt lat="41.96542" lon="21.41798"/>
+<trkpt lat="41.96538" lon="21.41850"/>
+<trkpt lat="41.96495" lon="21.42015"/>
+<trkpt lat="41.96585" lon="21.42061"/>
+<trkpt lat="41.96603" lon="21.42061"/>
+<trkpt lat="41.96649" lon="21.42136"/>
+<trkpt lat="41.96668" lon="21.42133"/>
+<trkpt lat="41.96685" lon="21.42120"/>
+<trkpt lat="41.96732" lon="21.42046"/>
+<trkpt lat="41.96775" lon="21.42000"/>
+<trkpt lat="41.96826" lon="21.41959"/>
+<trkpt lat="41.96854" lon="21.41926"/>
+<trkpt lat="41.96900" lon="21.41904"/>
+<trkpt lat="41.96949" lon="21.41849"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Via Egnatia</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Via Egnatia</name><src>https://www.openstreetmap.org/way/1253779744</src><type>hiking</type><trkseg>
+<trkpt lat="41.08856" lon="20.62551"/>
+<trkpt lat="41.09039" lon="20.62676"/>
+<trkpt lat="41.09069" lon="20.62657"/>
+<trkpt lat="41.09101" lon="20.62672"/>
+<trkpt lat="41.09177" lon="20.62639"/>
+<trkpt lat="41.09220" lon="20.62656"/>
+<trkpt lat="41.09337" lon="20.62643"/>
+<trkpt lat="41.09397" lon="20.62801"/>
+<trkpt lat="41.09388" lon="20.62851"/>
+<trkpt lat="41.09432" lon="20.62908"/>
+<trkpt lat="41.09422" lon="20.62920"/>
+<trkpt lat="41.09458" lon="20.63012"/>
+<trkpt lat="41.09520" lon="20.63027"/>
+<trkpt lat="41.09580" lon="20.62998"/>
+<trkpt lat="41.09644" lon="20.62981"/>
+<trkpt lat="41.09750" lon="20.63046"/>
+<trkpt lat="41.09776" lon="20.63080"/>
+<trkpt lat="41.09899" lon="20.63131"/>
+<trkpt lat="41.09926" lon="20.63098"/>
+<trkpt lat="41.09962" lon="20.63081"/>
+<trkpt lat="41.10004" lon="20.63129"/>
+<trkpt lat="41.10045" lon="20.63227"/>
+<trkpt lat="41.10068" lon="20.63266"/>
+<trkpt lat="41.10085" lon="20.63284"/>
+<trkpt lat="41.10123" lon="20.63290"/>
+</trkseg></trk>
+</gpx>

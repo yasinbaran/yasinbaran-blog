@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sćah</name><desc>Büyük bölümü toprak veya taşlı zemin. Zorlu dağ patikası bölümleri var. Deneyimin yoksa yerel rehberle çık.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sćah</name><src>https://www.openstreetmap.org/relation/9125638</src><type>hiking</type><trkseg>
+<trkpt lat="44.09454" lon="15.15404"/>
+<trkpt lat="44.09436" lon="15.15398"/>
+<trkpt lat="44.09396" lon="15.15358"/>
+<trkpt lat="44.09368" lon="15.15348"/>
+<trkpt lat="44.09291" lon="15.15226"/>
+<trkpt lat="44.09268" lon="15.15208"/>
+<trkpt lat="44.09239" lon="15.15251"/>
+<trkpt lat="44.09218" lon="15.15252"/>
+<trkpt lat="44.09203" lon="15.15263"/>
+<trkpt lat="44.09120" lon="15.15365"/>
+<trkpt lat="44.09093" lon="15.15346"/>
+<trkpt lat="44.09075" lon="15.15368"/>
+<trkpt lat="44.09052" lon="15.15329"/>
+<trkpt lat="44.09029" lon="15.15320"/>
+<trkpt lat="44.09007" lon="15.15295"/>
+<trkpt lat="44.08987" lon="15.15293"/>
+<trkpt lat="44.08950" lon="15.15270"/>
+<trkpt lat="44.08917" lon="15.15231"/>
+<trkpt lat="44.08914" lon="15.15200"/>
+<trkpt lat="44.08886" lon="15.15164"/>
+<trkpt lat="44.08836" lon="15.15152"/>
+<trkpt lat="44.08732" lon="15.15054"/>
+<trkpt lat="44.08711" lon="15.15024"/>
+<trkpt lat="44.08687" lon="15.15013"/>
+<trkpt lat="44.08617" lon="15.15015"/>
+<trkpt lat="44.08574" lon="15.15000"/>
+<trkpt lat="44.08504" lon="15.14941"/>
+<trkpt lat="44.08413" lon="15.14908"/>
+<trkpt lat="44.08240" lon="15.14818"/>
+<trkpt lat="44.08244" lon="15.14782"/>
+<trkpt lat="44.08286" lon="15.14749"/>
+<trkpt lat="44.08303" lon="15.14727"/>
+<trkpt lat="44.08295" lon="15.14691"/>
+<trkpt lat="44.08298" lon="15.14683"/>
+<trkpt lat="44.08304" lon="15.14682"/>
+<trkpt lat="44.08313" lon="15.14701"/>
+<trkpt lat="44.08342" lon="15.14676"/>
+<trkpt lat="44.08368" lon="15.14633"/>
+<trkpt lat="44.08379" lon="15.14627"/>
+<trkpt lat="44.08392" lon="15.14589"/>
+<trkpt lat="44.08390" lon="15.14570"/>
+<trkpt lat="44.08403" lon="15.14544"/>
+<trkpt lat="44.08414" lon="15.14531"/>
+<trkpt lat="44.08452" lon="15.14519"/>
+<trkpt lat="44.08461" lon="15.14526"/>
+<trkpt lat="44.08473" lon="15.14521"/>
+<trkpt lat="44.08496" lon="15.14464"/>
+<trkpt lat="44.08509" lon="15.14459"/>
+<trkpt lat="44.08508" lon="15.14446"/>
+<trkpt lat="44.08535" lon="15.14403"/>
+</trkseg></trk>
+</gpx>

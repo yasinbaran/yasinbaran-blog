@@ -98,6 +98,10 @@ try{
   await open('rehber/yunanistan.html?sehir=Selanik',true);
   await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
 
+  await until('rotalar şehre göre süzülmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Selanik çevresi')&&document.querySelectorAll('#rotalar .atlas-list button').length>0`);
+  await run(`[...document.querySelectorAll('#haritalar>.map-picks button')].find(b=>b.textContent==='Atina').click()`);
+  await until('şehir değişince rotalar değişmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Atina çevresi')&&document.querySelectorAll('#rotalar path').length>1`);
+
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
   await open('index.html');
   const questions=JSON.parse(readFileSync(new URL('sorular.json',import.meta.url),'utf8'));

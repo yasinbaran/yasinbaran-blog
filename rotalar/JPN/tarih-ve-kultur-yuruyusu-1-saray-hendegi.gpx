@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Tarih ve kültür yürüyüşü 1: Saray hendeği</name><desc>Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Tarih ve kültür yürüyüşü 1: Saray hendeği</name><src>https://www.openstreetmap.org/relation/7215522</src><type>hiking</type><trkseg>
+<trkpt lat="35.68645" lon="139.76601"/>
+<trkpt lat="35.68595" lon="139.76594"/>
+<trkpt lat="35.68496" lon="139.76562"/>
+<trkpt lat="35.68202" lon="139.76461"/>
+<trkpt lat="35.68246" lon="139.76261"/>
+<trkpt lat="35.68254" lon="139.76253"/>
+<trkpt lat="35.68259" lon="139.76227"/>
+<trkpt lat="35.68257" lon="139.76206"/>
+<trkpt lat="35.68299" lon="139.76016"/>
+<trkpt lat="35.68312" lon="139.76014"/>
+<trkpt lat="35.68321" lon="139.75984"/>
+<trkpt lat="35.67810" lon="139.75656"/>
+<trkpt lat="35.67704" lon="139.75585"/>
+<trkpt lat="35.67699" lon="139.75575"/>
+<trkpt lat="35.67796" lon="139.75343"/>
+<trkpt lat="35.67796" lon="139.75320"/>
+<trkpt lat="35.67754" lon="139.75188"/>
+<trkpt lat="35.67738" lon="139.75103"/>
+<trkpt lat="35.67742" lon="139.74993"/>
+<trkpt lat="35.67756" lon="139.74935"/>
+<trkpt lat="35.67800" lon="139.74879"/>
+<trkpt lat="35.67861" lon="139.74829"/>
+<trkpt lat="35.67935" lon="139.74751"/>
+<trkpt lat="35.67956" lon="139.74716"/>
+<trkpt lat="35.67986" lon="139.74618"/>
+<trkpt lat="35.67997" lon="139.74599"/>
+<trkpt lat="35.68213" lon="139.74465"/>
+<trkpt lat="35.68264" lon="139.74444"/>
+<trkpt lat="35.68353" lon="139.74428"/>
+<trkpt lat="35.68461" lon="139.74440"/>
+<trkpt lat="35.68790" lon="139.74525"/>
+<trkpt lat="35.68803" lon="139.74537"/>
+<trkpt lat="35.68824" lon="139.74536"/>
+<trkpt lat="35.68914" lon="139.74556"/>
+<trkpt lat="35.68958" lon="139.74769"/>
+<trkpt lat="35.68963" lon="139.74779"/>
+<trkpt lat="35.68986" lon="139.74791"/>
+<trkpt lat="35.69039" lon="139.74759"/>
+<trkpt lat="35.69042" lon="139.74750"/>
+<trkpt lat="35.69143" lon="139.74710"/>
+<trkpt lat="35.69166" lon="139.74715"/>
+<trkpt lat="35.69230" lon="139.74771"/>
+<trkpt lat="35.69357" lon="139.74771"/>
+<trkpt lat="35.69453" lon="139.74757"/>
+<trkpt lat="35.69503" lon="139.74938"/>
+<trkpt lat="35.69529" lon="139.75157"/>
+<trkpt lat="35.69570" lon="139.75410"/>
+<trkpt lat="35.69583" lon="139.75787"/>
+<trkpt lat="35.69577" lon="139.75800"/>
+<trkpt lat="35.69584" lon="139.75837"/>
+<trkpt lat="35.69588" lon="139.76052"/>
+<trkpt lat="35.69585" lon="139.76063"/>
+<trkpt lat="35.69527" lon="139.76138"/>
+</trkseg></trk>
+</gpx>

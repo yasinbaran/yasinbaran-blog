@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Barre de l’Isle yağmur ormanı",
-    "kind": "Yürüyüş",
-    "place": "Saint Lucia’nın iç kesimi",
-    "km": 1.5,
-    "loop": false,
-    "note": "Adanın orta sırtındaki yağmur ormanında kısa bir yürüyüş. Aynı yoldan dönülür.",
-    "file": "barre-de-l-isle-yagmur-ormani.gpx",
-    "osm": [
-      9378778
-    ]
-  }
-]
+[{"name":"Barre de l’Isle yağmur ormanı","kind":"Yürüyüş","place":"Saint Lucia’nın iç kesimi","km":1.5,"loop":false,"note":"Adanın orta sırtındaki yağmur ormanında kısa bir yürüyüş. Aynı yoldan dönülür.","file":"barre-de-l-isle-yagmur-ormani.gpx","osm":[9378778],"near":{"Dennery":7.1,"Marigot Bay":8.0,"Anse La Raye":9.2,"Castries":9.9,"Soufrière":12.5}},{"name":"Millet Bird Sanctuary Trail","kind":"Yürüyüş","place":"Anse La Raye çevresi","km":1.8,"loop":true,"note":"Anse La Raye merkezine yaklaşık 7 km uzaklıkta.","file":"millet-bird-sanctuary-trail.gpx","osm":[],"near":{"Anse La Raye":6.7,"Marigot Bay":7.7,"Soufrière":7.8,"Dennery":11.1,"Castries":12.1},"ways":[801337279]},{"name":"Mount Gimie Trail","kind":"Yürüyüş","place":"Soufrière çevresi","km":2.3,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"mount-gimie-trail.gpx","osm":[9378600],"near":{"Soufrière":4.1,"Anse La Raye":8.9,"Marigot Bay":11.2,"Dennery":14.1}},{"name":"Jacquot Trail","kind":"Yürüyüş","place":"Dennery çevresi","km":1.6,"loop":false,"note":"Zorlu dağ patikası bölümleri var. Deneyimin yoksa yerel rehberle çık.","file":"jacquot-trail.gpx","osm":[],"near":{"Dennery":7.3,"Castries":7.8,"Gros Islet":10.5,"Marigot Bay":10.8,"Anse La Raye":13.8},"ways":[143976515]},{"name":"Marigot Bay: Mango Trail","kind":"Yürüyüş","place":"Marigot Bay","km":1.6,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"marigot-bay-mango-trail.gpx","osm":[9393135],"near":{"Marigot Bay":0.5,"Anse La Raye":3.5,"Castries":5.7,"Soufrière":12.8,"Gros Islet":13.9}},{"name":"Gros Piton Nature Trail","kind":"Yürüyüş","place":"Soufrière çevresi","km":2.6,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"gros-piton-nature-trail.gpx","osm":[9378794],"near":{"Soufrière":5.2,"Vieux Fort":14.6,"Anse La Raye":14.7}},{"name":"Des Cartiers Trail","kind":"Yürüyüş","place":"Soufrière çevresi","km":2.5,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"des-cartiers-trail.gpx","osm":[],"near":{"Soufrière":8.0,"Anse La Raye":12.1,"Vieux Fort":12.4,"Dennery":12.4,"Marigot Bay":13.8},"ways":[675198410]}]

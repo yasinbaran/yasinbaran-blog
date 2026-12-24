@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Al Jaddaf Walk</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Al Jaddaf Walk</name><src>https://www.openstreetmap.org/way/238470070</src><type>hiking</type><trkseg>
+<trkpt lat="25.20624" lon="55.31709"/>
+<trkpt lat="25.20585" lon="55.31729"/>
+<trkpt lat="25.20575" lon="55.31740"/>
+<trkpt lat="25.20577" lon="55.31857"/>
+<trkpt lat="25.20557" lon="55.32064"/>
+<trkpt lat="25.20556" lon="55.32198"/>
+<trkpt lat="25.20565" lon="55.32361"/>
+<trkpt lat="25.20558" lon="55.32572"/>
+<trkpt lat="25.20568" lon="55.32761"/>
+<trkpt lat="25.20555" lon="55.33116"/>
+<trkpt lat="25.20544" lon="55.33169"/>
+<trkpt lat="25.20526" lon="55.33216"/>
+<trkpt lat="25.20493" lon="55.33265"/>
+<trkpt lat="25.20465" lon="55.33291"/>
+</trkseg></trk>
+</gpx>

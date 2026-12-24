@@ -1,14 +1,1 @@
-[
-  {
-    "name": "El Tejar bisiklet yolu",
-    "kind": "Bisiklet",
-    "place": "Sucre",
-    "km": 2.1,
-    "loop": false,
-    "note": "El Tejar’dan Hospital Cristo de las Américas’a giden kısa kent bisiklet yolu.",
-    "file": "el-tejar-bisiklet-yolu.gpx",
-    "osm": [
-      10617223
-    ]
-  }
-]
+[{"name":"El Tejar bisiklet yolu","kind":"Bisiklet","place":"Sucre","km":2.1,"loop":false,"note":"El Tejar’dan Hospital Cristo de las Américas’a giden kısa kent bisiklet yolu.","file":"el-tejar-bisiklet-yolu.gpx","osm":[10617223],"near":{"Sucre":1.4}},{"name":"Senda a los Chulpares de Uypaca","kind":"Yürüyüş","place":"La Paz çevresi","km":2.1,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"senda-a-los-chulpares-de-uypaca.gpx","osm":[],"near":{"La Paz":13.4},"ways":[460866611]},{"name":"Senda Cordón Ecológico Río Piraí","kind":"Bisiklet","place":"Santa Cruz","km":4.0,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"senda-cordon-ecologico-rio-pirai.gpx","osm":[],"near":{"Santa Cruz":3.2},"ways":[394449493,916433883,916433884]}]

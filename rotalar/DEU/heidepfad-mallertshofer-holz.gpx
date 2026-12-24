@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Heidepfad - Mallertshofer Holz</name><desc>Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Heidepfad - Mallertshofer Holz</name><src>https://www.openstreetmap.org/relation/3107695</src><type>hiking</type><trkseg>
+<trkpt lat="48.27158" lon="11.60088"/>
+<trkpt lat="48.27102" lon="11.60100"/>
+<trkpt lat="48.26783" lon="11.60210"/>
+<trkpt lat="48.26799" lon="11.60256"/>
+<trkpt lat="48.26989" lon="11.61122"/>
+<trkpt lat="48.26994" lon="11.61258"/>
+<trkpt lat="48.26990" lon="11.61533"/>
+<trkpt lat="48.27049" lon="11.62610"/>
+<trkpt lat="48.27043" lon="11.63246"/>
+<trkpt lat="48.27056" lon="11.63335"/>
+<trkpt lat="48.27049" lon="11.63543"/>
+<trkpt lat="48.27054" lon="11.63632"/>
+<trkpt lat="48.27389" lon="11.63587"/>
+<trkpt lat="48.27256" lon="11.62965"/>
+<trkpt lat="48.27668" lon="11.62831"/>
+<trkpt lat="48.27839" lon="11.62682"/>
+<trkpt lat="48.27956" lon="11.62611"/>
+<trkpt lat="48.28113" lon="11.62528"/>
+<trkpt lat="48.28164" lon="11.62517"/>
+<trkpt lat="48.28311" lon="11.62453"/>
+<trkpt lat="48.28328" lon="11.62005"/>
+<trkpt lat="48.28124" lon="11.61964"/>
+<trkpt lat="48.28110" lon="11.61638"/>
+<trkpt lat="48.28101" lon="11.61607"/>
+<trkpt lat="48.28090" lon="11.61592"/>
+<trkpt lat="48.28071" lon="11.61576"/>
+<trkpt lat="48.27815" lon="11.61490"/>
+<trkpt lat="48.27784" lon="11.61431"/>
+<trkpt lat="48.27760" lon="11.61329"/>
+<trkpt lat="48.27747" lon="11.61303"/>
+<trkpt lat="48.27717" lon="11.61290"/>
+<trkpt lat="48.27677" lon="11.61300"/>
+<trkpt lat="48.27571" lon="11.61359"/>
+<trkpt lat="48.27526" lon="11.61356"/>
+<trkpt lat="48.27444" lon="11.61314"/>
+<trkpt lat="48.27403" lon="11.61251"/>
+<trkpt lat="48.27353" lon="11.61206"/>
+<trkpt lat="48.27304" lon="11.61137"/>
+<trkpt lat="48.27260" lon="11.61047"/>
+<trkpt lat="48.27245" lon="11.61029"/>
+<trkpt lat="48.27155" lon="11.61005"/>
+<trkpt lat="48.27131" lon="11.60977"/>
+<trkpt lat="48.27118" lon="11.60923"/>
+<trkpt lat="48.27098" lon="11.60871"/>
+<trkpt lat="48.27050" lon="11.60798"/>
+<trkpt lat="48.26944" lon="11.60788"/>
+<trkpt lat="48.26912" lon="11.60767"/>
+<trkpt lat="48.26796" lon="11.60243"/>
+<trkpt lat="48.26610" lon="11.59691"/>
+<trkpt lat="48.26572" lon="11.59651"/>
+</trkseg></trk>
+</gpx>

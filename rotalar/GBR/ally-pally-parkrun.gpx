@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ally Pally Parkrun</name><desc>Haftalık parkrun koşusunun parkuru.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ally Pally Parkrun</name><src>https://www.openstreetmap.org/relation/16312441</src><type>running</type><trkseg>
+<trkpt lat="51.59208" lon="-0.12675"/>
+<trkpt lat="51.59155" lon="-0.12871"/>
+<trkpt lat="51.59171" lon="-0.12910"/>
+<trkpt lat="51.59206" lon="-0.12956"/>
+<trkpt lat="51.59230" lon="-0.12846"/>
+<trkpt lat="51.59272" lon="-0.12745"/>
+<trkpt lat="51.59484" lon="-0.12486"/>
+<trkpt lat="51.59599" lon="-0.12307"/>
+<trkpt lat="51.59579" lon="-0.12247"/>
+<trkpt lat="51.59604" lon="-0.12220"/>
+<trkpt lat="51.59619" lon="-0.12138"/>
+<trkpt lat="51.59643" lon="-0.12111"/>
+<trkpt lat="51.59624" lon="-0.12084"/>
+<trkpt lat="51.59571" lon="-0.12112"/>
+<trkpt lat="51.59534" lon="-0.12148"/>
+<trkpt lat="51.59523" lon="-0.12150"/>
+<trkpt lat="51.59514" lon="-0.12097"/>
+<trkpt lat="51.59494" lon="-0.12064"/>
+<trkpt lat="51.59460" lon="-0.12034"/>
+<trkpt lat="51.59429" lon="-0.12025"/>
+<trkpt lat="51.59367" lon="-0.12036"/>
+<trkpt lat="51.59329" lon="-0.12056"/>
+<trkpt lat="51.59306" lon="-0.12080"/>
+<trkpt lat="51.59291" lon="-0.12080"/>
+<trkpt lat="51.59269" lon="-0.12060"/>
+<trkpt lat="51.59240" lon="-0.11990"/>
+<trkpt lat="51.59218" lon="-0.11972"/>
+<trkpt lat="51.59197" lon="-0.11968"/>
+<trkpt lat="51.59184" lon="-0.12164"/>
+<trkpt lat="51.59190" lon="-0.12240"/>
+<trkpt lat="51.59189" lon="-0.12375"/>
+<trkpt lat="51.59169" lon="-0.12520"/>
+<trkpt lat="51.59144" lon="-0.12595"/>
+<trkpt lat="51.59183" lon="-0.12632"/>
+<trkpt lat="51.59208" lon="-0.12675"/>
+<trkpt lat="51.59237" lon="-0.12615"/>
+<trkpt lat="51.59285" lon="-0.12550"/>
+<trkpt lat="51.59463" lon="-0.12382"/>
+<trkpt lat="51.59502" lon="-0.12335"/>
+</trkseg></trk>
+</gpx>

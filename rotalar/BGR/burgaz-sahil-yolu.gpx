@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Burgaz sahil yolu</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Burgaz sahil yolu</name><src>https://www.openstreetmap.org/way/366405534</src><type>hiking</type><trkseg>
+<trkpt lat="42.49567" lon="27.48327"/>
+<trkpt lat="42.49656" lon="27.48342"/>
+<trkpt lat="42.50313" lon="27.48353"/>
+<trkpt lat="42.50352" lon="27.48344"/>
+<trkpt lat="42.50402" lon="27.48343"/>
+<trkpt lat="42.50675" lon="27.48369"/>
+<trkpt lat="42.50946" lon="27.48406"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>El Sitio</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>El Sitio</name><src>https://www.openstreetmap.org/way/1391611969</src><type>hiking</type><trkseg>
+<trkpt lat="10.74642" lon="-85.37701"/>
+<trkpt lat="10.74594" lon="-85.37692"/>
+<trkpt lat="10.74535" lon="-85.37662"/>
+<trkpt lat="10.74503" lon="-85.37637"/>
+<trkpt lat="10.74471" lon="-85.37628"/>
+<trkpt lat="10.74430" lon="-85.37606"/>
+<trkpt lat="10.74414" lon="-85.37617"/>
+<trkpt lat="10.74412" lon="-85.37676"/>
+<trkpt lat="10.74397" lon="-85.37688"/>
+<trkpt lat="10.74345" lon="-85.37690"/>
+<trkpt lat="10.74315" lon="-85.37638"/>
+<trkpt lat="10.74297" lon="-85.37619"/>
+<trkpt lat="10.74295" lon="-85.37598"/>
+<trkpt lat="10.74355" lon="-85.37548"/>
+<trkpt lat="10.74382" lon="-85.37515"/>
+<trkpt lat="10.74400" lon="-85.37511"/>
+<trkpt lat="10.74427" lon="-85.37526"/>
+<trkpt lat="10.74444" lon="-85.37522"/>
+<trkpt lat="10.74442" lon="-85.37506"/>
+<trkpt lat="10.74326" lon="-85.37385"/>
+<trkpt lat="10.74282" lon="-85.37385"/>
+<trkpt lat="10.74248" lon="-85.37424"/>
+<trkpt lat="10.74231" lon="-85.37459"/>
+<trkpt lat="10.74198" lon="-85.37456"/>
+<trkpt lat="10.74175" lon="-85.37440"/>
+<trkpt lat="10.74115" lon="-85.37441"/>
+<trkpt lat="10.74085" lon="-85.37437"/>
+<trkpt lat="10.74078" lon="-85.37445"/>
+<trkpt lat="10.74085" lon="-85.37472"/>
+<trkpt lat="10.74081" lon="-85.37503"/>
+<trkpt lat="10.74088" lon="-85.37552"/>
+<trkpt lat="10.74068" lon="-85.37595"/>
+<trkpt lat="10.74051" lon="-85.37598"/>
+<trkpt lat="10.73994" lon="-85.37594"/>
+<trkpt lat="10.73892" lon="-85.37639"/>
+<trkpt lat="10.73897" lon="-85.37660"/>
+<trkpt lat="10.73893" lon="-85.37680"/>
+<trkpt lat="10.73859" lon="-85.37749"/>
+<trkpt lat="10.73859" lon="-85.37810"/>
+<trkpt lat="10.73848" lon="-85.37842"/>
+<trkpt lat="10.73813" lon="-85.37869"/>
+<trkpt lat="10.73783" lon="-85.37901"/>
+<trkpt lat="10.73762" lon="-85.37950"/>
+<trkpt lat="10.73713" lon="-85.37986"/>
+<trkpt lat="10.73678" lon="-85.38057"/>
+</trkseg></trk>
+</gpx>

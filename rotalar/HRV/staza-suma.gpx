@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Staza Šuma</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Staza Šuma</name><src>https://www.openstreetmap.org/relation/14527866</src><type>hiking</type><trkseg>
+<trkpt lat="45.14048" lon="13.67136"/>
+<trkpt lat="45.14023" lon="13.67161"/>
+<trkpt lat="45.13974" lon="13.67278"/>
+<trkpt lat="45.13947" lon="13.67301"/>
+<trkpt lat="45.13868" lon="13.67340"/>
+<trkpt lat="45.13770" lon="13.67332"/>
+<trkpt lat="45.13710" lon="13.67358"/>
+<trkpt lat="45.13679" lon="13.67404"/>
+<trkpt lat="45.13566" lon="13.67503"/>
+<trkpt lat="45.13487" lon="13.67615"/>
+<trkpt lat="45.13481" lon="13.67649"/>
+<trkpt lat="45.13468" lon="13.67677"/>
+<trkpt lat="45.13450" lon="13.67696"/>
+<trkpt lat="45.13474" lon="13.67944"/>
+<trkpt lat="45.13461" lon="13.68137"/>
+<trkpt lat="45.13510" lon="13.68508"/>
+<trkpt lat="45.13512" lon="13.68646"/>
+<trkpt lat="45.13590" lon="13.68760"/>
+<trkpt lat="45.13595" lon="13.68818"/>
+<trkpt lat="45.13603" lon="13.68844"/>
+<trkpt lat="45.13615" lon="13.68861"/>
+<trkpt lat="45.13676" lon="13.68907"/>
+<trkpt lat="45.13884" lon="13.69379"/>
+</trkseg></trk>
+</gpx>

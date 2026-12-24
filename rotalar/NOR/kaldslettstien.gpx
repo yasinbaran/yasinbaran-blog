@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Kaldslettstien</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Kaldslettstien</name><src>https://www.openstreetmap.org/way/1543175767</src><type>hiking</type><trkseg>
+<trkpt lat="69.60160" lon="18.94240"/>
+<trkpt lat="69.60230" lon="18.94340"/>
+<trkpt lat="69.60275" lon="18.94459"/>
+<trkpt lat="69.60314" lon="18.94714"/>
+<trkpt lat="69.60286" lon="18.94781"/>
+<trkpt lat="69.60241" lon="18.94846"/>
+<trkpt lat="69.60288" lon="18.94924"/>
+<trkpt lat="69.60312" lon="18.94934"/>
+<trkpt lat="69.60338" lon="18.94989"/>
+<trkpt lat="69.60321" lon="18.95074"/>
+<trkpt lat="69.60295" lon="18.95106"/>
+<trkpt lat="69.60254" lon="18.95214"/>
+<trkpt lat="69.60192" lon="18.95321"/>
+<trkpt lat="69.60175" lon="18.95391"/>
+<trkpt lat="69.60201" lon="18.95479"/>
+<trkpt lat="69.60256" lon="18.95618"/>
+<trkpt lat="69.60275" lon="18.95715"/>
+<trkpt lat="69.60274" lon="18.95888"/>
+<trkpt lat="69.60248" lon="18.95917"/>
+<trkpt lat="69.60148" lon="18.96115"/>
+<trkpt lat="69.60111" lon="18.96131"/>
+<trkpt lat="69.60102" lon="18.96156"/>
+<trkpt lat="69.60094" lon="18.96206"/>
+<trkpt lat="69.60111" lon="18.96302"/>
+<trkpt lat="69.60111" lon="18.96341"/>
+<trkpt lat="69.60098" lon="18.96348"/>
+<trkpt lat="69.60080" lon="18.96406"/>
+<trkpt lat="69.60050" lon="18.96637"/>
+<trkpt lat="69.59970" lon="18.96769"/>
+<trkpt lat="69.59945" lon="18.96901"/>
+<trkpt lat="69.59933" lon="18.96932"/>
+<trkpt lat="69.59913" lon="18.97053"/>
+<trkpt lat="69.59881" lon="18.97171"/>
+<trkpt lat="69.59875" lon="18.97239"/>
+<trkpt lat="69.59878" lon="18.97321"/>
+<trkpt lat="69.59858" lon="18.97442"/>
+</trkseg></trk>
+</gpx>

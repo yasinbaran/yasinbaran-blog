@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Vaughan Shared Path</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Vaughan Shared Path</name><src>https://www.openstreetmap.org/relation/17637751</src><type>cycling</type><trkseg>
+<trkpt lat="-38.14882" lon="176.27304"/>
+<trkpt lat="-38.14054" lon="176.27978"/>
+<trkpt lat="-38.13960" lon="176.28238"/>
+<trkpt lat="-38.13819" lon="176.28352"/>
+<trkpt lat="-38.13813" lon="176.28364"/>
+<trkpt lat="-38.13791" lon="176.28380"/>
+<trkpt lat="-38.13795" lon="176.28397"/>
+<trkpt lat="-38.13701" lon="176.28478"/>
+<trkpt lat="-38.13693" lon="176.28479"/>
+<trkpt lat="-38.13642" lon="176.28520"/>
+<trkpt lat="-38.13626" lon="176.28539"/>
+<trkpt lat="-38.13265" lon="176.29251"/>
+<trkpt lat="-38.13272" lon="176.29512"/>
+<trkpt lat="-38.13279" lon="176.29565"/>
+<trkpt lat="-38.13367" lon="176.29621"/>
+</trkseg></trk>
+</gpx>

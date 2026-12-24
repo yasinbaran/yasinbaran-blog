@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Labsajūtas dabas taka</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Labsajūtas dabas taka</name><src>https://www.openstreetmap.org/relation/15350624</src><type>hiking</type><trkseg>
+<trkpt lat="56.96775" lon="23.74425"/>
+<trkpt lat="56.96812" lon="23.74392"/>
+<trkpt lat="56.96816" lon="23.74458"/>
+<trkpt lat="56.96807" lon="23.74633"/>
+<trkpt lat="56.96836" lon="23.74799"/>
+<trkpt lat="56.96851" lon="23.75028"/>
+<trkpt lat="56.96871" lon="23.75192"/>
+<trkpt lat="56.96903" lon="23.75312"/>
+<trkpt lat="56.96923" lon="23.75450"/>
+<trkpt lat="56.96931" lon="23.75594"/>
+<trkpt lat="56.96945" lon="23.75657"/>
+<trkpt lat="56.96951" lon="23.75731"/>
+<trkpt lat="56.96961" lon="23.75748"/>
+<trkpt lat="56.96968" lon="23.75785"/>
+<trkpt lat="56.97023" lon="23.76148"/>
+<trkpt lat="56.97026" lon="23.76242"/>
+<trkpt lat="56.97041" lon="23.76363"/>
+<trkpt lat="56.97055" lon="23.76387"/>
+<trkpt lat="56.97064" lon="23.76437"/>
+<trkpt lat="56.97059" lon="23.76619"/>
+<trkpt lat="56.97080" lon="23.76717"/>
+<trkpt lat="56.97088" lon="23.76813"/>
+<trkpt lat="56.97135" lon="23.77027"/>
+<trkpt lat="56.97130" lon="23.77067"/>
+<trkpt lat="56.97137" lon="23.77150"/>
+</trkseg></trk>
+</gpx>

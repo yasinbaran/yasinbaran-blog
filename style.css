@@ -616,3 +616,5 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .atlas-map .leaflet-control-attribution a { color:var(--sage-dark) }
 .atlas-list button:focus-visible { outline-offset:-3px }
 .atlas-map .leaflet-bar a { background:var(--surface); color:var(--ink); border-color:var(--line) }
+.route-scope {margin:0 0 14px}
+.route-scope button {padding:6px 0;border:0;background:none;color:var(--sage-dark);font:inherit;text-decoration:underline;cursor:pointer}

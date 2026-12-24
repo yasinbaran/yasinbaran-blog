@@ -120,7 +120,7 @@ def article(code, guide):
         for route in routes:
             out.append('<h3>%s</h3><p>%s · %s · %s km. %s <a href="../rotalar/%s/%s" download>GPX indir</a></p>' % (
                 escape(route['name']), route['kind'], escape(route['place']), str(route['km']).replace('.', ','), escape(route['note']), code, route['file']))
-        out.append('<p>Rota verileri © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
+        out.append('<p>Rotalar yerinde denenmedi, gitmeden önce güncel durumu kontrol et. Rota verileri © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
     out.append('<section class="flavours"><div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p>%s</p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p>%s</p></div></section>' % (
         escape(guide['food']), escape(guide['drink'])))
     return '\n'.join(out)

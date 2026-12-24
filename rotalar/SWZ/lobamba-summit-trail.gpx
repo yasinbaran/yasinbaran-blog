@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lobamba: Summit Trail</name><desc>Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lobamba: Summit Trail</name><src>https://www.openstreetmap.org/way/495405536</src><type>hiking</type><trkseg>
+<trkpt lat="-26.47586" lon="31.17746"/>
+<trkpt lat="-26.47510" lon="31.17712"/>
+<trkpt lat="-26.47482" lon="31.17738"/>
+<trkpt lat="-26.47472" lon="31.17741"/>
+<trkpt lat="-26.47425" lon="31.17730"/>
+<trkpt lat="-26.47277" lon="31.17653"/>
+<trkpt lat="-26.47165" lon="31.17639"/>
+<trkpt lat="-26.47084" lon="31.17569"/>
+<trkpt lat="-26.47006" lon="31.17540"/>
+<trkpt lat="-26.46909" lon="31.17485"/>
+<trkpt lat="-26.46856" lon="31.17472"/>
+<trkpt lat="-26.46829" lon="31.17449"/>
+<trkpt lat="-26.46803" lon="31.17440"/>
+<trkpt lat="-26.46739" lon="31.17446"/>
+<trkpt lat="-26.46699" lon="31.17462"/>
+<trkpt lat="-26.46663" lon="31.17539"/>
+<trkpt lat="-26.46584" lon="31.17451"/>
+<trkpt lat="-26.46472" lon="31.17373"/>
+<trkpt lat="-26.46276" lon="31.17186"/>
+<trkpt lat="-26.46215" lon="31.17165"/>
+<trkpt lat="-26.46109" lon="31.17082"/>
+<trkpt lat="-26.46040" lon="31.17049"/>
+<trkpt lat="-26.45985" lon="31.17035"/>
+<trkpt lat="-26.45951" lon="31.17007"/>
+<trkpt lat="-26.45905" lon="31.17000"/>
+<trkpt lat="-26.45942" lon="31.17080"/>
+<trkpt lat="-26.45934" lon="31.17093"/>
+<trkpt lat="-26.45891" lon="31.17045"/>
+<trkpt lat="-26.45880" lon="31.17064"/>
+<trkpt lat="-26.45851" lon="31.17048"/>
+<trkpt lat="-26.45810" lon="31.16961"/>
+<trkpt lat="-26.45755" lon="31.16935"/>
+<trkpt lat="-26.45732" lon="31.16906"/>
+<trkpt lat="-26.45688" lon="31.16875"/>
+<trkpt lat="-26.45641" lon="31.16959"/>
+<trkpt lat="-26.45595" lon="31.16999"/>
+</trkseg></trk>
+</gpx>

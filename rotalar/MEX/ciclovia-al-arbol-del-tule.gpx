@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ciclovía al Árbol del Tule</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ciclovía al Árbol del Tule</name><src>https://www.openstreetmap.org/way/1423863977</src><type>cycling</type><trkseg>
+<trkpt lat="17.04649" lon="-96.63898"/>
+<trkpt lat="17.05397" lon="-96.65435"/>
+<trkpt lat="17.05784" lon="-96.66589"/>
+<trkpt lat="17.05830" lon="-96.66739"/>
+<trkpt lat="17.05835" lon="-96.66780"/>
+<trkpt lat="17.05830" lon="-96.66871"/>
+<trkpt lat="17.05737" lon="-96.67209"/>
+<trkpt lat="17.05720" lon="-96.67297"/>
+<trkpt lat="17.05715" lon="-96.67355"/>
+<trkpt lat="17.05717" lon="-96.68307"/>
+<trkpt lat="17.05726" lon="-96.68434"/>
+<trkpt lat="17.05750" lon="-96.68539"/>
+<trkpt lat="17.06182" lon="-96.69707"/>
+<trkpt lat="17.06198" lon="-96.69771"/>
+<trkpt lat="17.06203" lon="-96.69834"/>
+<trkpt lat="17.06201" lon="-96.69864"/>
+<trkpt lat="17.06175" lon="-96.69979"/>
+<trkpt lat="17.05995" lon="-96.70655"/>
+<trkpt lat="17.05974" lon="-96.70712"/>
+<trkpt lat="17.05953" lon="-96.70755"/>
+<trkpt lat="17.05867" lon="-96.70868"/>
+<trkpt lat="17.05604" lon="-96.71095"/>
+</trkseg></trk>
+</gpx>

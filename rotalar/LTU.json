@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Park patikası L11",
-    "kind": "Yürüyüş",
-    "place": "Vilnius",
-    "km": 7.7,
-    "loop": false,
-    "note": "Vilnius merkezindeki parkları birbirine bağlayan L11 işaretli yürüyüş.",
-    "file": "park-patikasi-l11.gpx",
-    "osm": [
-      19126285
-    ]
-  }
-]
+[{"name":"Park patikası L11","kind":"Yürüyüş","place":"Vilnius","km":7.7,"loop":false,"note":"Vilnius merkezindeki parkları birbirine bağlayan L11 işaretli yürüyüş.","file":"park-patikasi-l11.gpx","osm":[19126285],"near":{"Vilnius":0.4}},{"name":"Senųjų kaimų takas","kind":"Yürüyüş","place":"Vilnius çevresi","km":9.6,"loop":true,"note":"Vilnius merkezine yaklaşık 8 km uzaklıkta.","file":"senuju-kaimu-takas.gpx","osm":[11758515],"near":{"Vilnius":7.9}},{"name":"Camino Lituano 13 etapas: Kaunas–Pažaislis","kind":"Yürüyüş","place":"Kaunas","km":13.6,"loop":false,"note":"Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.","file":"camino-lituano-13-etapas-kaunaspazaislis.gpx","osm":[12424332],"near":{"Kaunas":0.1}},{"name":"Kulautuvos pėsčiųjų-sveikatingumo takas II","kind":"Yürüyüş","place":"Kaunas çevresi","km":4.2,"loop":true,"note":"Kaunas merkezine yaklaşık 15 km uzaklıkta.","file":"kulautuvos-pesciuju-sveikatingumo-takas-ii.gpx","osm":[9527600],"near":{"Kaunas":14.6}},{"name":"Kleboniškio miško pėsčiųjų-dviračių takas","kind":"Bisiklet","place":"Kaunas çevresi","km":3.0,"loop":false,"note":"Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.","file":"kleboniskio-misko-pesciuju-dviraciu-takas.gpx","osm":[7476636],"near":{"Kaunas":5.3}},{"name":"Ekologinis pažintinis takas „Litorina“","kind":"Yürüyüş","place":"Klaipėda çevresi","km":2.5,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"ekologinis-pazintinis-takas-litorina.gpx","osm":[7417403],"near":{"Klaipėda":9.1}},{"name":"Varnikų pažintinis takas","kind":"Yürüyüş","place":"Trakai","km":3.7,"loop":true,"note":"Trakai merkezine yaklaşık 2 km uzaklıkta.","file":"varniku-pazintinis-takas.gpx","osm":[2742239],"near":{"Trakai":2.0}},{"name":"Protėvių takas","kind":"Yürüyüş","place":"Trakai çevresi","km":8.9,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"proteviu-takas.gpx","osm":[12896820],"near":{"Trakai":14.9}},{"name":"Preila","kind":"Yürüyüş","place":"Nida çevresi","km":5.7,"loop":true,"note":"Nida merkezine yaklaşık 9 km uzaklıkta.","file":"preila.gpx","osm":[4552557],"near":{"Nida":9.0}},{"name":"Nuo Nidos iki Preilos marių pakrante","kind":"Yürüyüş","place":"Nida","km":8.5,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"nuo-nidos-iki-preilos-mariu-pakrante.gpx","osm":[4580135],"near":{"Nida":2.0}}]

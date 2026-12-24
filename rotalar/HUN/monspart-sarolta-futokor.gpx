@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Monspart Sarolta futókör</name><desc>Büyük bölümü toprak veya taşlı zemin. Tek turu bir antrenmana yeter.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Monspart Sarolta futókör</name><src>https://www.openstreetmap.org/relation/3887553</src><type>running</type><trkseg>
+<trkpt lat="47.53704" lon="19.05362"/>
+<trkpt lat="47.53713" lon="19.05323"/>
+<trkpt lat="47.53528" lon="19.05167"/>
+<trkpt lat="47.53372" lon="19.04998"/>
+<trkpt lat="47.53067" lon="19.04715"/>
+<trkpt lat="47.52901" lon="19.04585"/>
+<trkpt lat="47.52714" lon="19.04459"/>
+<trkpt lat="47.52515" lon="19.04346"/>
+<trkpt lat="47.52363" lon="19.04273"/>
+<trkpt lat="47.52365" lon="19.04264"/>
+<trkpt lat="47.52142" lon="19.04205"/>
+<trkpt lat="47.52084" lon="19.04206"/>
+<trkpt lat="47.51781" lon="19.04256"/>
+<trkpt lat="47.51558" lon="19.04327"/>
+<trkpt lat="47.51541" lon="19.04359"/>
+<trkpt lat="47.51539" lon="19.04380"/>
+<trkpt lat="47.51551" lon="19.04403"/>
+<trkpt lat="47.51683" lon="19.04467"/>
+<trkpt lat="47.52218" lon="19.04847"/>
+<trkpt lat="47.52530" lon="19.05035"/>
+<trkpt lat="47.52813" lon="19.05178"/>
+<trkpt lat="47.53086" lon="19.05292"/>
+<trkpt lat="47.53376" lon="19.05377"/>
+<trkpt lat="47.53684" lon="19.05433"/>
+<trkpt lat="47.53690" lon="19.05431"/>
+<trkpt lat="47.53704" lon="19.05362"/>
+</trkseg></trk>
+</gpx>

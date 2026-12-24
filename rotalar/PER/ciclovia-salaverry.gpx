@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ciclovía Salaverry</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ciclovía Salaverry</name><src>https://www.openstreetmap.org/way/1103029740</src><type>cycling</type><trkseg>
+<trkpt lat="-12.10272" lon="-77.05813"/>
+<trkpt lat="-12.10272" lon="-77.05824"/>
+<trkpt lat="-12.08799" lon="-77.05069"/>
+<trkpt lat="-12.08695" lon="-77.05014"/>
+<trkpt lat="-12.08601" lon="-77.04955"/>
+<trkpt lat="-12.08561" lon="-77.04924"/>
+<trkpt lat="-12.08521" lon="-77.04882"/>
+<trkpt lat="-12.08261" lon="-77.04588"/>
+<trkpt lat="-12.08237" lon="-77.04542"/>
+<trkpt lat="-12.08195" lon="-77.04396"/>
+<trkpt lat="-12.08183" lon="-77.04370"/>
+<trkpt lat="-12.08141" lon="-77.04310"/>
+<trkpt lat="-12.08079" lon="-77.04266"/>
+<trkpt lat="-12.08026" lon="-77.04240"/>
+<trkpt lat="-12.08005" lon="-77.04241"/>
+<trkpt lat="-12.07968" lon="-77.04229"/>
+<trkpt lat="-12.07545" lon="-77.04214"/>
+<trkpt lat="-12.07356" lon="-77.04185"/>
+<trkpt lat="-12.07113" lon="-77.04073"/>
+<trkpt lat="-12.07108" lon="-77.04064"/>
+<trkpt lat="-12.07057" lon="-77.04041"/>
+<trkpt lat="-12.07041" lon="-77.04042"/>
+<trkpt lat="-12.06868" lon="-77.03965"/>
+<trkpt lat="-12.06839" lon="-77.03955"/>
+<trkpt lat="-12.06511" lon="-77.03898"/>
+<trkpt lat="-12.06478" lon="-77.03867"/>
+</trkseg></trk>
+</gpx>

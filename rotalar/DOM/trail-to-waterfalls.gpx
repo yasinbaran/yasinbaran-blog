@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Trail to Waterfalls</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Trail to Waterfalls</name><src>https://www.openstreetmap.org/way/320449988</src><type>hiking</type><trkseg>
+<trkpt lat="19.73367" lon="-70.82274"/>
+<trkpt lat="19.73308" lon="-70.82251"/>
+<trkpt lat="19.73296" lon="-70.82225"/>
+<trkpt lat="19.73284" lon="-70.82152"/>
+<trkpt lat="19.73295" lon="-70.82084"/>
+<trkpt lat="19.73342" lon="-70.81943"/>
+<trkpt lat="19.73388" lon="-70.81856"/>
+<trkpt lat="19.73409" lon="-70.81803"/>
+<trkpt lat="19.73420" lon="-70.81741"/>
+<trkpt lat="19.73461" lon="-70.81644"/>
+<trkpt lat="19.73503" lon="-70.81623"/>
+<trkpt lat="19.73505" lon="-70.81605"/>
+<trkpt lat="19.73572" lon="-70.81594"/>
+<trkpt lat="19.73615" lon="-70.81572"/>
+<trkpt lat="19.73636" lon="-70.81528"/>
+<trkpt lat="19.73656" lon="-70.81400"/>
+<trkpt lat="19.73623" lon="-70.81346"/>
+<trkpt lat="19.73591" lon="-70.81333"/>
+<trkpt lat="19.73572" lon="-70.81313"/>
+<trkpt lat="19.73568" lon="-70.81257"/>
+<trkpt lat="19.73550" lon="-70.81233"/>
+<trkpt lat="19.73548" lon="-70.81220"/>
+<trkpt lat="19.73551" lon="-70.81199"/>
+<trkpt lat="19.73572" lon="-70.81156"/>
+<trkpt lat="19.73575" lon="-70.81107"/>
+<trkpt lat="19.73584" lon="-70.81085"/>
+<trkpt lat="19.73575" lon="-70.81052"/>
+<trkpt lat="19.73574" lon="-70.81015"/>
+<trkpt lat="19.73564" lon="-70.80994"/>
+<trkpt lat="19.73585" lon="-70.80933"/>
+<trkpt lat="19.73618" lon="-70.80876"/>
+<trkpt lat="19.73619" lon="-70.80838"/>
+<trkpt lat="19.73602" lon="-70.80768"/>
+<trkpt lat="19.73618" lon="-70.80736"/>
+<trkpt lat="19.73619" lon="-70.80710"/>
+<trkpt lat="19.73609" lon="-70.80647"/>
+<trkpt lat="19.73628" lon="-70.80613"/>
+<trkpt lat="19.73637" lon="-70.80580"/>
+</trkseg></trk>
+</gpx>

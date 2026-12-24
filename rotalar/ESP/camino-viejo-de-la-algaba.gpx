@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Camino Viejo de la Algaba</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Camino Viejo de la Algaba</name><src>https://www.openstreetmap.org/way/1474690410</src><type>hiking</type><trkseg>
+<trkpt lat="37.41350" lon="-5.98960"/>
+<trkpt lat="37.41389" lon="-5.98938"/>
+<trkpt lat="37.41423" lon="-5.98892"/>
+<trkpt lat="37.41763" lon="-5.98786"/>
+<trkpt lat="37.41967" lon="-5.98761"/>
+<trkpt lat="37.42194" lon="-5.98802"/>
+<trkpt lat="37.42447" lon="-5.98948"/>
+<trkpt lat="37.42501" lon="-5.98984"/>
+<trkpt lat="37.42495" lon="-5.98999"/>
+<trkpt lat="37.42497" lon="-5.99017"/>
+<trkpt lat="37.42525" lon="-5.99048"/>
+<trkpt lat="37.42571" lon="-5.99126"/>
+<trkpt lat="37.42727" lon="-5.99436"/>
+<trkpt lat="37.42742" lon="-5.99458"/>
+<trkpt lat="37.42722" lon="-5.99523"/>
+<trkpt lat="37.42684" lon="-5.99613"/>
+<trkpt lat="37.42602" lon="-5.99634"/>
+<trkpt lat="37.42574" lon="-5.99602"/>
+<trkpt lat="37.42561" lon="-5.99612"/>
+<trkpt lat="37.42569" lon="-5.99639"/>
+<trkpt lat="37.42564" lon="-5.99670"/>
+<trkpt lat="37.42541" lon="-5.99687"/>
+<trkpt lat="37.42542" lon="-5.99697"/>
+</trkseg></trk>
+</gpx>

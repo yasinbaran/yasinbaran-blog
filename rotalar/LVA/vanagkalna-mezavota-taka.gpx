@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Vanagkalna-Mežavota taka</name><desc>Cēsis merkezine yaklaşık 6 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Vanagkalna-Mežavota taka</name><src>https://www.openstreetmap.org/relation/15353139</src><type>hiking</type><trkseg>
+<trkpt lat="57.30638" lon="25.37874"/>
+<trkpt lat="57.30611" lon="25.37807"/>
+<trkpt lat="57.30614" lon="25.37791"/>
+<trkpt lat="57.30541" lon="25.37616"/>
+<trkpt lat="57.30608" lon="25.37483"/>
+<trkpt lat="57.30661" lon="25.37430"/>
+<trkpt lat="57.30702" lon="25.37416"/>
+<trkpt lat="57.30830" lon="25.37419"/>
+<trkpt lat="57.30892" lon="25.37437"/>
+<trkpt lat="57.30937" lon="25.37366"/>
+<trkpt lat="57.31004" lon="25.37313"/>
+<trkpt lat="57.31017" lon="25.37242"/>
+<trkpt lat="57.31066" lon="25.37188"/>
+<trkpt lat="57.31122" lon="25.37267"/>
+<trkpt lat="57.31118" lon="25.37280"/>
+<trkpt lat="57.31121" lon="25.37358"/>
+<trkpt lat="57.31131" lon="25.37421"/>
+<trkpt lat="57.31181" lon="25.37535"/>
+<trkpt lat="57.31192" lon="25.37592"/>
+<trkpt lat="57.31198" lon="25.37674"/>
+<trkpt lat="57.31184" lon="25.37776"/>
+<trkpt lat="57.31160" lon="25.37878"/>
+<trkpt lat="57.31107" lon="25.37995"/>
+<trkpt lat="57.31086" lon="25.38072"/>
+<trkpt lat="57.31059" lon="25.38052"/>
+<trkpt lat="57.31038" lon="25.38050"/>
+<trkpt lat="57.31015" lon="25.38067"/>
+<trkpt lat="57.31009" lon="25.38058"/>
+<trkpt lat="57.31009" lon="25.38018"/>
+<trkpt lat="57.31004" lon="25.38010"/>
+<trkpt lat="57.30990" lon="25.38017"/>
+<trkpt lat="57.30969" lon="25.37970"/>
+<trkpt lat="57.30941" lon="25.37951"/>
+<trkpt lat="57.30920" lon="25.37879"/>
+<trkpt lat="57.30901" lon="25.37847"/>
+<trkpt lat="57.30898" lon="25.37819"/>
+<trkpt lat="57.30909" lon="25.37748"/>
+<trkpt lat="57.30930" lon="25.37700"/>
+<trkpt lat="57.30970" lon="25.37678"/>
+<trkpt lat="57.30980" lon="25.37615"/>
+<trkpt lat="57.30974" lon="25.37602"/>
+<trkpt lat="57.30922" lon="25.37629"/>
+<trkpt lat="57.30868" lon="25.37676"/>
+<trkpt lat="57.30847" lon="25.37746"/>
+<trkpt lat="57.30817" lon="25.37787"/>
+<trkpt lat="57.30769" lon="25.37812"/>
+<trkpt lat="57.30749" lon="25.37807"/>
+<trkpt lat="57.30696" lon="25.37819"/>
+<trkpt lat="57.30638" lon="25.37874"/>
+</trkseg></trk>
+</gpx>

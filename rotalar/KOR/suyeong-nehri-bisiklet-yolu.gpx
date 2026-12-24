@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Suyeong Nehri bisiklet yolu</name><desc>Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Suyeong Nehri bisiklet yolu</name><src>https://www.openstreetmap.org/way/548310723</src><type>cycling</type><trkseg>
+<trkpt lat="35.16354" lon="129.13232"/>
+<trkpt lat="35.16466" lon="129.13059"/>
+<trkpt lat="35.16625" lon="129.12919"/>
+<trkpt lat="35.16644" lon="129.12865"/>
+<trkpt lat="35.16646" lon="129.12842"/>
+<trkpt lat="35.16620" lon="129.12766"/>
+<trkpt lat="35.16667" lon="129.12731"/>
+<trkpt lat="35.17401" lon="129.12283"/>
+<trkpt lat="35.17528" lon="129.12125"/>
+<trkpt lat="35.17589" lon="129.12070"/>
+<trkpt lat="35.17711" lon="129.12023"/>
+<trkpt lat="35.18016" lon="129.11955"/>
+<trkpt lat="35.18038" lon="129.11942"/>
+<trkpt lat="35.18186" lon="129.11899"/>
+<trkpt lat="35.18841" lon="129.11627"/>
+<trkpt lat="35.19019" lon="129.11565"/>
+<trkpt lat="35.19035" lon="129.11568"/>
+<trkpt lat="35.19352" lon="129.11470"/>
+<trkpt lat="35.19553" lon="129.11472"/>
+<trkpt lat="35.19575" lon="129.11481"/>
+<trkpt lat="35.19700" lon="129.11485"/>
+<trkpt lat="35.19739" lon="129.11498"/>
+<trkpt lat="35.20095" lon="129.11674"/>
+<trkpt lat="35.20555" lon="129.12008"/>
+<trkpt lat="35.20590" lon="129.12029"/>
+<trkpt lat="35.20963" lon="129.12154"/>
+<trkpt lat="35.21019" lon="129.12156"/>
+<trkpt lat="35.21423" lon="129.12023"/>
+<trkpt lat="35.21451" lon="129.12002"/>
+<trkpt lat="35.21496" lon="129.11983"/>
+<trkpt lat="35.21517" lon="129.11988"/>
+<trkpt lat="35.21700" lon="129.11924"/>
+<trkpt lat="35.21728" lon="129.11884"/>
+<trkpt lat="35.21775" lon="129.11844"/>
+<trkpt lat="35.21831" lon="129.11853"/>
+<trkpt lat="35.21856" lon="129.11868"/>
+</trkseg></trk>
+</gpx>

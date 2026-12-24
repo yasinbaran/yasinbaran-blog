@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Başkent Millet Bahçesi</name><desc>Büyük bölümü sert zeminli. Ankara merkezine yaklaşık 2 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Başkent Millet Bahçesi</name><src>https://www.openstreetmap.org/relation/16790339</src><type>cycling</type><trkseg>
+<trkpt lat="39.94616" lon="32.83922"/>
+<trkpt lat="39.94747" lon="32.83831"/>
+<trkpt lat="39.94849" lon="32.83710"/>
+<trkpt lat="39.94890" lon="32.83635"/>
+<trkpt lat="39.94906" lon="32.83554"/>
+<trkpt lat="39.94893" lon="32.83490"/>
+<trkpt lat="39.94879" lon="32.83451"/>
+<trkpt lat="39.94842" lon="32.83386"/>
+<trkpt lat="39.94821" lon="32.83362"/>
+<trkpt lat="39.94764" lon="32.83327"/>
+<trkpt lat="39.94625" lon="32.83279"/>
+<trkpt lat="39.94588" lon="32.83273"/>
+<trkpt lat="39.94548" lon="32.83293"/>
+<trkpt lat="39.94401" lon="32.83465"/>
+<trkpt lat="39.94141" lon="32.83818"/>
+<trkpt lat="39.94039" lon="32.83962"/>
+<trkpt lat="39.94022" lon="32.84013"/>
+<trkpt lat="39.94022" lon="32.84059"/>
+<trkpt lat="39.94029" lon="32.84093"/>
+<trkpt lat="39.94046" lon="32.84126"/>
+<trkpt lat="39.94203" lon="32.84302"/>
+<trkpt lat="39.94219" lon="32.84313"/>
+<trkpt lat="39.94242" lon="32.84315"/>
+<trkpt lat="39.94267" lon="32.84304"/>
+<trkpt lat="39.94350" lon="32.84219"/>
+<trkpt lat="39.94444" lon="32.84155"/>
+<trkpt lat="39.94616" lon="32.83922"/>
+</trkseg></trk>
+</gpx>

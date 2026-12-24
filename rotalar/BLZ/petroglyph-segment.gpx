@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Petroglyph Segment</name><desc>Büyük bölümü toprak veya taşlı zemin. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Petroglyph Segment</name><src>https://www.openstreetmap.org/way/1157285048</src><type>hiking</type><trkseg>
+<trkpt lat="17.10864" lon="-88.72065"/>
+<trkpt lat="17.10965" lon="-88.71931"/>
+<trkpt lat="17.11055" lon="-88.71836"/>
+<trkpt lat="17.11155" lon="-88.71766"/>
+<trkpt lat="17.11341" lon="-88.71756"/>
+<trkpt lat="17.11584" lon="-88.71771"/>
+<trkpt lat="17.11751" lon="-88.71701"/>
+<trkpt lat="17.12061" lon="-88.71621"/>
+<trkpt lat="17.12299" lon="-88.71601"/>
+<trkpt lat="17.12509" lon="-88.71591"/>
+<trkpt lat="17.12724" lon="-88.71507"/>
+<trkpt lat="17.12843" lon="-88.71417"/>
+<trkpt lat="17.12929" lon="-88.71237"/>
+<trkpt lat="17.12961" lon="-88.71075"/>
+<trkpt lat="17.12976" lon="-88.70798"/>
+<trkpt lat="17.12976" lon="-88.70594"/>
+<trkpt lat="17.13000" lon="-88.70474"/>
+<trkpt lat="17.13086" lon="-88.70394"/>
+<trkpt lat="17.13243" lon="-88.70314"/>
+<trkpt lat="17.13372" lon="-88.70314"/>
+<trkpt lat="17.13505" lon="-88.70348"/>
+<trkpt lat="17.13596" lon="-88.70294"/>
+<trkpt lat="17.13744" lon="-88.70135"/>
+<trkpt lat="17.14044" lon="-88.69756"/>
+<trkpt lat="17.14070" lon="-88.69727"/>
+<trkpt lat="17.14163" lon="-88.69672"/>
+<trkpt lat="17.14205" lon="-88.69602"/>
+<trkpt lat="17.14238" lon="-88.69459"/>
+<trkpt lat="17.14237" lon="-88.69431"/>
+<trkpt lat="17.14250" lon="-88.69372"/>
+<trkpt lat="17.14274" lon="-88.69325"/>
+<trkpt lat="17.14320" lon="-88.69274"/>
+<trkpt lat="17.14473" lon="-88.69060"/>
+<trkpt lat="17.14561" lon="-88.68923"/>
+<trkpt lat="17.14652" lon="-88.68693"/>
+<trkpt lat="17.14716" lon="-88.68608"/>
+<trkpt lat="17.14895" lon="-88.68516"/>
+<trkpt lat="17.15093" lon="-88.68526"/>
+<trkpt lat="17.15267" lon="-88.68504"/>
+<trkpt lat="17.15403" lon="-88.68459"/>
+<trkpt lat="17.15503" lon="-88.68389"/>
+<trkpt lat="17.15572" lon="-88.68312"/>
+<trkpt lat="17.15882" lon="-88.68169"/>
+<trkpt lat="17.15951" lon="-88.68092"/>
+<trkpt lat="17.15994" lon="-88.67985"/>
+<trkpt lat="17.16005" lon="-88.67845"/>
+</trkseg></trk>
+</gpx>

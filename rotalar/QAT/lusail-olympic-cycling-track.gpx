@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lusail: Olympic Cycling Track</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lusail: Olympic Cycling Track</name><src>https://www.openstreetmap.org/way/773619382</src><type>cycling</type><trkseg>
+<trkpt lat="25.43015" lon="51.48298"/>
+<trkpt lat="25.43421" lon="51.48214"/>
+<trkpt lat="25.45211" lon="51.47795"/>
+<trkpt lat="25.45324" lon="51.47773"/>
+<trkpt lat="25.45608" lon="51.47685"/>
+<trkpt lat="25.45803" lon="51.47643"/>
+<trkpt lat="25.45937" lon="51.47625"/>
+<trkpt lat="25.46070" lon="51.47621"/>
+<trkpt lat="25.46168" lon="51.47601"/>
+<trkpt lat="25.46624" lon="51.47467"/>
+<trkpt lat="25.47096" lon="51.47299"/>
+<trkpt lat="25.47554" lon="51.47112"/>
+<trkpt lat="25.47720" lon="51.47037"/>
+<trkpt lat="25.47910" lon="51.46939"/>
+<trkpt lat="25.48577" lon="51.46540"/>
+<trkpt lat="25.50617" lon="51.45296"/>
+<trkpt lat="25.50966" lon="51.45093"/>
+<trkpt lat="25.51215" lon="51.44967"/>
+<trkpt lat="25.51455" lon="51.44863"/>
+<trkpt lat="25.51674" lon="51.44778"/>
+<trkpt lat="25.51993" lon="51.44677"/>
+<trkpt lat="25.52274" lon="51.44607"/>
+<trkpt lat="25.52614" lon="51.44544"/>
+<trkpt lat="25.52754" lon="51.44530"/>
+<trkpt lat="25.52863" lon="51.44540"/>
+<trkpt lat="25.52977" lon="51.44566"/>
+<trkpt lat="25.53037" lon="51.44571"/>
+</trkseg></trk>
+</gpx>

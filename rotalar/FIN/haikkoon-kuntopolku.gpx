@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Haikkoon kuntopolku</name><desc>Büyük bölümü sert zeminli. Birkaç tur atarak uzatabilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Haikkoon kuntopolku</name><src>https://www.openstreetmap.org/way/1347156127</src><type>running</type><trkseg>
+<trkpt lat="60.34963" lon="25.61469"/>
+<trkpt lat="60.35111" lon="25.61544"/>
+<trkpt lat="60.35113" lon="25.61596"/>
+<trkpt lat="60.35122" lon="25.61628"/>
+<trkpt lat="60.35176" lon="25.61654"/>
+<trkpt lat="60.35189" lon="25.61673"/>
+<trkpt lat="60.35198" lon="25.61605"/>
+<trkpt lat="60.35179" lon="25.61418"/>
+<trkpt lat="60.35185" lon="25.61323"/>
+<trkpt lat="60.35141" lon="25.61104"/>
+<trkpt lat="60.35133" lon="25.61024"/>
+<trkpt lat="60.35076" lon="25.60809"/>
+<trkpt lat="60.35086" lon="25.60761"/>
+<trkpt lat="60.35112" lon="25.60730"/>
+<trkpt lat="60.35118" lon="25.60701"/>
+<trkpt lat="60.35138" lon="25.60520"/>
+<trkpt lat="60.35132" lon="25.60491"/>
+<trkpt lat="60.35119" lon="25.60468"/>
+<trkpt lat="60.35073" lon="25.60413"/>
+<trkpt lat="60.34998" lon="25.60420"/>
+<trkpt lat="60.34962" lon="25.60368"/>
+<trkpt lat="60.34902" lon="25.60369"/>
+<trkpt lat="60.34865" lon="25.60355"/>
+<trkpt lat="60.34827" lon="25.60367"/>
+<trkpt lat="60.34802" lon="25.60424"/>
+<trkpt lat="60.34789" lon="25.60520"/>
+<trkpt lat="60.34760" lon="25.60648"/>
+<trkpt lat="60.34761" lon="25.60672"/>
+<trkpt lat="60.34771" lon="25.60716"/>
+<trkpt lat="60.34797" lon="25.60759"/>
+<trkpt lat="60.34895" lon="25.61073"/>
+<trkpt lat="60.34917" lon="25.61117"/>
+<trkpt lat="60.34928" lon="25.61193"/>
+<trkpt lat="60.34926" lon="25.61247"/>
+<trkpt lat="60.34939" lon="25.61322"/>
+<trkpt lat="60.34926" lon="25.61399"/>
+<trkpt lat="60.34928" lon="25.61446"/>
+<trkpt lat="60.34963" lon="25.61469"/>
+</trkseg></trk>
+</gpx>

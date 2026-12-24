@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Waitukubuli Trail (branch)</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Waitukubuli Trail (branch)</name><src>https://www.openstreetmap.org/way/294748158</src><type>hiking</type><trkseg>
+<trkpt lat="15.31054" lon="-61.30977"/>
+<trkpt lat="15.30993" lon="-61.31020"/>
+<trkpt lat="15.30949" lon="-61.31060"/>
+<trkpt lat="15.30843" lon="-61.31112"/>
+<trkpt lat="15.30795" lon="-61.31216"/>
+<trkpt lat="15.30794" lon="-61.31284"/>
+<trkpt lat="15.30831" lon="-61.31313"/>
+<trkpt lat="15.30822" lon="-61.31339"/>
+<trkpt lat="15.30748" lon="-61.31363"/>
+<trkpt lat="15.30697" lon="-61.31387"/>
+<trkpt lat="15.30675" lon="-61.31411"/>
+<trkpt lat="15.30671" lon="-61.31439"/>
+<trkpt lat="15.30646" lon="-61.31476"/>
+<trkpt lat="15.30557" lon="-61.31556"/>
+<trkpt lat="15.30452" lon="-61.31621"/>
+<trkpt lat="15.30406" lon="-61.31637"/>
+<trkpt lat="15.30383" lon="-61.31631"/>
+<trkpt lat="15.30361" lon="-61.31640"/>
+<trkpt lat="15.30372" lon="-61.31808"/>
+<trkpt lat="15.30357" lon="-61.31871"/>
+<trkpt lat="15.30329" lon="-61.31895"/>
+<trkpt lat="15.30318" lon="-61.31919"/>
+<trkpt lat="15.30315" lon="-61.31959"/>
+<trkpt lat="15.30333" lon="-61.31998"/>
+<trkpt lat="15.30293" lon="-61.32119"/>
+<trkpt lat="15.30312" lon="-61.32166"/>
+<trkpt lat="15.30337" lon="-61.32188"/>
+<trkpt lat="15.30377" lon="-61.32301"/>
+<trkpt lat="15.30354" lon="-61.32411"/>
+<trkpt lat="15.30375" lon="-61.32440"/>
+<trkpt lat="15.30404" lon="-61.32456"/>
+</trkseg></trk>
+</gpx>

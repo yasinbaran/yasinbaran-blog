@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ciclovía del Estadio</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ciclovía del Estadio</name><src>https://www.openstreetmap.org/relation/15765334</src><type>cycling</type><trkseg>
+<trkpt lat="6.25158" lon="-75.57922"/>
+<trkpt lat="6.25154" lon="-75.57943"/>
+<trkpt lat="6.25157" lon="-75.57954"/>
+<trkpt lat="6.25220" lon="-75.58043"/>
+<trkpt lat="6.25268" lon="-75.58097"/>
+<trkpt lat="6.25297" lon="-75.58139"/>
+<trkpt lat="6.25345" lon="-75.58316"/>
+<trkpt lat="6.25348" lon="-75.58336"/>
+<trkpt lat="6.25335" lon="-75.58472"/>
+<trkpt lat="6.25337" lon="-75.58527"/>
+<trkpt lat="6.25406" lon="-75.58671"/>
+<trkpt lat="6.25417" lon="-75.58717"/>
+<trkpt lat="6.25417" lon="-75.58791"/>
+<trkpt lat="6.25387" lon="-75.58908"/>
+<trkpt lat="6.25379" lon="-75.58973"/>
+<trkpt lat="6.25394" lon="-75.59067"/>
+<trkpt lat="6.25422" lon="-75.59130"/>
+<trkpt lat="6.25464" lon="-75.59169"/>
+<trkpt lat="6.25490" lon="-75.59183"/>
+<trkpt lat="6.25562" lon="-75.59212"/>
+<trkpt lat="6.25609" lon="-75.59216"/>
+<trkpt lat="6.26032" lon="-75.59008"/>
+<trkpt lat="6.25873" lon="-75.58670"/>
+<trkpt lat="6.25829" lon="-75.58643"/>
+<trkpt lat="6.25803" lon="-75.58637"/>
+<trkpt lat="6.25791" lon="-75.58642"/>
+<trkpt lat="6.25493" lon="-75.58792"/>
+<trkpt lat="6.25425" lon="-75.58828"/>
+<trkpt lat="6.25405" lon="-75.58847"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Millet Bird Sanctuary Trail</name><desc>Anse La Raye merkezine yaklaşık 7 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Millet Bird Sanctuary Trail</name><src>https://www.openstreetmap.org/way/801337279</src><type>hiking</type><trkseg>
+<trkpt lat="13.90089" lon="-60.99424"/>
+<trkpt lat="13.90043" lon="-60.99412"/>
+<trkpt lat="13.90036" lon="-60.99441"/>
+<trkpt lat="13.89926" lon="-60.99464"/>
+<trkpt lat="13.89793" lon="-60.99460"/>
+<trkpt lat="13.89738" lon="-60.99479"/>
+<trkpt lat="13.89690" lon="-60.99507"/>
+<trkpt lat="13.89667" lon="-60.99507"/>
+<trkpt lat="13.89625" lon="-60.99461"/>
+<trkpt lat="13.89633" lon="-60.99441"/>
+<trkpt lat="13.89571" lon="-60.99408"/>
+<trkpt lat="13.89525" lon="-60.99494"/>
+<trkpt lat="13.89536" lon="-60.99575"/>
+<trkpt lat="13.89542" lon="-60.99683"/>
+<trkpt lat="13.89556" lon="-60.99735"/>
+<trkpt lat="13.89545" lon="-60.99780"/>
+<trkpt lat="13.89608" lon="-60.99815"/>
+<trkpt lat="13.89665" lon="-60.99735"/>
+<trkpt lat="13.89738" lon="-60.99724"/>
+<trkpt lat="13.89779" lon="-60.99732"/>
+<trkpt lat="13.89792" lon="-60.99717"/>
+<trkpt lat="13.89864" lon="-60.99709"/>
+<trkpt lat="13.89873" lon="-60.99688"/>
+<trkpt lat="13.89919" lon="-60.99674"/>
+<trkpt lat="13.90043" lon="-60.99566"/>
+<trkpt lat="13.90055" lon="-60.99535"/>
+<trkpt lat="13.90072" lon="-60.99533"/>
+</trkseg></trk>
+</gpx>

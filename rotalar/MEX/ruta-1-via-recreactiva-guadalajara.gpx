@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ruta 1 Vía RecreActiva Guadalajara</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ruta 1 Vía RecreActiva Guadalajara</name><src>https://www.openstreetmap.org/relation/16439879</src><type>cycling</type><trkseg>
+<trkpt lat="20.66005" lon="-103.27761"/>
+<trkpt lat="20.66012" lon="-103.27794"/>
+<trkpt lat="20.66029" lon="-103.27827"/>
+<trkpt lat="20.66155" lon="-103.28005"/>
+<trkpt lat="20.66167" lon="-103.28035"/>
+<trkpt lat="20.66262" lon="-103.28678"/>
+<trkpt lat="20.66266" lon="-103.28880"/>
+<trkpt lat="20.66435" lon="-103.30061"/>
+<trkpt lat="20.66468" lon="-103.30403"/>
+<trkpt lat="20.67056" lon="-103.32349"/>
+<trkpt lat="20.67464" lon="-103.33843"/>
+<trkpt lat="20.67527" lon="-103.34126"/>
+<trkpt lat="20.67527" lon="-103.34336"/>
+<trkpt lat="20.67491" lon="-103.35460"/>
+<trkpt lat="20.67442" lon="-103.37377"/>
+<trkpt lat="20.67446" lon="-103.38544"/>
+<trkpt lat="20.67441" lon="-103.38534"/>
+<trkpt lat="20.67444" lon="-103.38391"/>
+</trkseg></trk>
+</gpx>

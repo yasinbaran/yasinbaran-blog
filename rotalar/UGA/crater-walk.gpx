@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Crater Walk</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Crater Walk</name><src>https://www.openstreetmap.org/way/450508527</src><type>hiking</type><trkseg>
+<trkpt lat="0.70578" lon="30.29527"/>
+<trkpt lat="0.70557" lon="30.29514"/>
+<trkpt lat="0.70518" lon="30.29461"/>
+<trkpt lat="0.70504" lon="30.29457"/>
+<trkpt lat="0.70481" lon="30.29438"/>
+<trkpt lat="0.70433" lon="30.29441"/>
+<trkpt lat="0.70358" lon="30.29428"/>
+<trkpt lat="0.70304" lon="30.29407"/>
+<trkpt lat="0.70301" lon="30.29389"/>
+<trkpt lat="0.70264" lon="30.29367"/>
+<trkpt lat="0.70241" lon="30.29365"/>
+<trkpt lat="0.70217" lon="30.29353"/>
+<trkpt lat="0.70198" lon="30.29354"/>
+<trkpt lat="0.70179" lon="30.29342"/>
+<trkpt lat="0.70156" lon="30.29338"/>
+<trkpt lat="0.70147" lon="30.29352"/>
+<trkpt lat="0.70147" lon="30.29380"/>
+<trkpt lat="0.70136" lon="30.29429"/>
+<trkpt lat="0.70118" lon="30.29471"/>
+<trkpt lat="0.70104" lon="30.29489"/>
+<trkpt lat="0.70034" lon="30.29528"/>
+<trkpt lat="0.70019" lon="30.29568"/>
+<trkpt lat="0.70004" lon="30.29575"/>
+<trkpt lat="0.69969" lon="30.29579"/>
+<trkpt lat="0.69892" lon="30.29611"/>
+<trkpt lat="0.69793" lon="30.29665"/>
+<trkpt lat="0.69759" lon="30.29705"/>
+<trkpt lat="0.69719" lon="30.29736"/>
+<trkpt lat="0.69707" lon="30.29754"/>
+<trkpt lat="0.69661" lon="30.29838"/>
+<trkpt lat="0.69660" lon="30.29908"/>
+<trkpt lat="0.69652" lon="30.29933"/>
+<trkpt lat="0.69662" lon="30.30003"/>
+<trkpt lat="0.69677" lon="30.30053"/>
+<trkpt lat="0.69694" lon="30.30085"/>
+<trkpt lat="0.69709" lon="30.30100"/>
+<trkpt lat="0.69743" lon="30.30166"/>
+<trkpt lat="0.69798" lon="30.30235"/>
+<trkpt lat="0.69835" lon="30.30263"/>
+<trkpt lat="0.69891" lon="30.30276"/>
+<trkpt lat="0.69961" lon="30.30270"/>
+<trkpt lat="0.70093" lon="30.30205"/>
+<trkpt lat="0.70122" lon="30.30233"/>
+</trkseg></trk>
+</gpx>

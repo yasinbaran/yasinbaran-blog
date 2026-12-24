@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Cork Marina to Passage West Greenway</name><desc>Cork Marina ile Passage West arasında. Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Cork Marina to Passage West Greenway</name><src>https://www.openstreetmap.org/relation/15860148</src><type>cycling</type><trkseg>
+<trkpt lat="51.90133" lon="-8.43814"/>
+<trkpt lat="51.90073" lon="-8.43245"/>
+<trkpt lat="51.90018" lon="-8.42856"/>
+<trkpt lat="51.90008" lon="-8.42815"/>
+<trkpt lat="51.89996" lon="-8.42816"/>
+<trkpt lat="51.89918" lon="-8.42522"/>
+<trkpt lat="51.89842" lon="-8.42299"/>
+<trkpt lat="51.89727" lon="-8.42048"/>
+<trkpt lat="51.89601" lon="-8.41833"/>
+<trkpt lat="51.89479" lon="-8.41671"/>
+<trkpt lat="51.88247" lon="-8.40318"/>
+<trkpt lat="51.88093" lon="-8.40123"/>
+<trkpt lat="51.87951" lon="-8.39899"/>
+<trkpt lat="51.87911" lon="-8.39815"/>
+<trkpt lat="51.87817" lon="-8.39538"/>
+<trkpt lat="51.87777" lon="-8.39362"/>
+<trkpt lat="51.87743" lon="-8.39140"/>
+<trkpt lat="51.87722" lon="-8.39061"/>
+<trkpt lat="51.87712" lon="-8.39054"/>
+<trkpt lat="51.87719" lon="-8.38524"/>
+<trkpt lat="51.87727" lon="-8.38383"/>
+<trkpt lat="51.87741" lon="-8.38281"/>
+<trkpt lat="51.87755" lon="-8.38074"/>
+<trkpt lat="51.87893" lon="-8.35423"/>
+<trkpt lat="51.87910" lon="-8.35054"/>
+<trkpt lat="51.87910" lon="-8.34936"/>
+<trkpt lat="51.87887" lon="-8.34773"/>
+<trkpt lat="51.87859" lon="-8.34668"/>
+<trkpt lat="51.87818" lon="-8.34562"/>
+<trkpt lat="51.87256" lon="-8.33642"/>
+<trkpt lat="51.87254" lon="-8.33609"/>
+<trkpt lat="51.87171" lon="-8.33494"/>
+</trkseg></trk>
+</gpx>

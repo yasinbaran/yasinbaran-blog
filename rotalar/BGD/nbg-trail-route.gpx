@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>NBG Trail Route</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>NBG Trail Route</name><src>https://www.openstreetmap.org/way/1061463641</src><type>hiking</type><trkseg>
+<trkpt lat="23.81882" lon="90.34914"/>
+<trkpt lat="23.81907" lon="90.34931"/>
+<trkpt lat="23.81929" lon="90.34932"/>
+<trkpt lat="23.81877" lon="90.35037"/>
+<trkpt lat="23.81844" lon="90.35090"/>
+<trkpt lat="23.81836" lon="90.35119"/>
+<trkpt lat="23.81840" lon="90.35143"/>
+<trkpt lat="23.81854" lon="90.35166"/>
+<trkpt lat="23.81875" lon="90.35161"/>
+<trkpt lat="23.81907" lon="90.35139"/>
+<trkpt lat="23.81914" lon="90.35142"/>
+<trkpt lat="23.81926" lon="90.35185"/>
+<trkpt lat="23.81925" lon="90.35230"/>
+<trkpt lat="23.81934" lon="90.35236"/>
+<trkpt lat="23.81987" lon="90.35229"/>
+<trkpt lat="23.82011" lon="90.35181"/>
+<trkpt lat="23.82040" lon="90.35142"/>
+<trkpt lat="23.82047" lon="90.35113"/>
+<trkpt lat="23.82118" lon="90.35042"/>
+<trkpt lat="23.82169" lon="90.35048"/>
+<trkpt lat="23.82239" lon="90.35033"/>
+<trkpt lat="23.82253" lon="90.35040"/>
+<trkpt lat="23.82254" lon="90.35084"/>
+<trkpt lat="23.82246" lon="90.35117"/>
+<trkpt lat="23.82249" lon="90.35147"/>
+<trkpt lat="23.82264" lon="90.35157"/>
+<trkpt lat="23.82295" lon="90.35155"/>
+<trkpt lat="23.82360" lon="90.35135"/>
+<trkpt lat="23.82414" lon="90.35082"/>
+<trkpt lat="23.82403" lon="90.34980"/>
+<trkpt lat="23.82407" lon="90.34950"/>
+<trkpt lat="23.82427" lon="90.34963"/>
+<trkpt lat="23.82457" lon="90.34966"/>
+<trkpt lat="23.82485" lon="90.34905"/>
+<trkpt lat="23.82514" lon="90.34879"/>
+<trkpt lat="23.82511" lon="90.34827"/>
+<trkpt lat="23.82505" lon="90.34814"/>
+<trkpt lat="23.82484" lon="90.34809"/>
+<trkpt lat="23.82454" lon="90.34787"/>
+<trkpt lat="23.82408" lon="90.34778"/>
+<trkpt lat="23.82390" lon="90.34783"/>
+<trkpt lat="23.82390" lon="90.34772"/>
+<trkpt lat="23.82366" lon="90.34714"/>
+<trkpt lat="23.82335" lon="90.34672"/>
+<trkpt lat="23.82333" lon="90.34662"/>
+<trkpt lat="23.82351" lon="90.34608"/>
+<trkpt lat="23.82351" lon="90.34586"/>
+<trkpt lat="23.82302" lon="90.34588"/>
+<trkpt lat="23.82255" lon="90.34606"/>
+</trkseg></trk>
+</gpx>

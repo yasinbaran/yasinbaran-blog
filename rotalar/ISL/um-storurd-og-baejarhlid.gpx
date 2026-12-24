@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Um stórurð og bæjarhlíð</name><desc>Rotanın kesintisiz ana bölümü. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Um stórurð og bæjarhlíð</name><src>https://www.openstreetmap.org/relation/2236919</src><type>hiking</type><trkseg>
+<trkpt lat="66.07503" lon="-23.12528"/>
+<trkpt lat="66.07550" lon="-23.12590"/>
+<trkpt lat="66.07617" lon="-23.12946"/>
+<trkpt lat="66.07593" lon="-23.13299"/>
+<trkpt lat="66.07593" lon="-23.13383"/>
+<trkpt lat="66.07610" lon="-23.13436"/>
+<trkpt lat="66.07657" lon="-23.13376"/>
+<trkpt lat="66.07674" lon="-23.13395"/>
+<trkpt lat="66.07634" lon="-23.13556"/>
+<trkpt lat="66.07619" lon="-23.13666"/>
+<trkpt lat="66.07622" lon="-23.13755"/>
+<trkpt lat="66.07637" lon="-23.13820"/>
+<trkpt lat="66.07622" lon="-23.13808"/>
+<trkpt lat="66.07617" lon="-23.13865"/>
+<trkpt lat="66.07601" lon="-23.13914"/>
+<trkpt lat="66.07512" lon="-23.14135"/>
+<trkpt lat="66.07484" lon="-23.14234"/>
+<trkpt lat="66.07467" lon="-23.14257"/>
+<trkpt lat="66.07443" lon="-23.14332"/>
+<trkpt lat="66.07436" lon="-23.14371"/>
+<trkpt lat="66.07438" lon="-23.14404"/>
+<trkpt lat="66.07424" lon="-23.14426"/>
+<trkpt lat="66.07418" lon="-23.14482"/>
+<trkpt lat="66.07377" lon="-23.14591"/>
+<trkpt lat="66.07370" lon="-23.14641"/>
+<trkpt lat="66.07346" lon="-23.14647"/>
+<trkpt lat="66.07343" lon="-23.14680"/>
+<trkpt lat="66.07318" lon="-23.14633"/>
+<trkpt lat="66.07294" lon="-23.14625"/>
+<trkpt lat="66.07252" lon="-23.14639"/>
+<trkpt lat="66.07226" lon="-23.14601"/>
+<trkpt lat="66.07166" lon="-23.14850"/>
+<trkpt lat="66.07148" lon="-23.14897"/>
+<trkpt lat="66.07147" lon="-23.14856"/>
+<trkpt lat="66.07156" lon="-23.14834"/>
+<trkpt lat="66.07185" lon="-23.14669"/>
+<trkpt lat="66.07207" lon="-23.14581"/>
+<trkpt lat="66.07205" lon="-23.14561"/>
+<trkpt lat="66.07227" lon="-23.14464"/>
+<trkpt lat="66.07201" lon="-23.14495"/>
+<trkpt lat="66.07171" lon="-23.14506"/>
+<trkpt lat="66.07128" lon="-23.14620"/>
+<trkpt lat="66.07118" lon="-23.14618"/>
+<trkpt lat="66.07099" lon="-23.14540"/>
+</trkseg></trk>
+</gpx>

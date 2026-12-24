@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>UCR - Sabana</name><desc>UCR ile La Sabana arasında. Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>UCR - Sabana</name><src>https://www.openstreetmap.org/relation/13909760</src><type>cycling</type><trkseg>
+<trkpt lat="9.92717" lon="-84.07214"/>
+<trkpt lat="9.92786" lon="-84.07145"/>
+<trkpt lat="9.92916" lon="-84.07032"/>
+<trkpt lat="9.93220" lon="-84.07006"/>
+<trkpt lat="9.93197" lon="-84.06806"/>
+<trkpt lat="9.93311" lon="-84.06763"/>
+<trkpt lat="9.93357" lon="-84.06730"/>
+<trkpt lat="9.93413" lon="-84.06700"/>
+<trkpt lat="9.93556" lon="-84.06643"/>
+<trkpt lat="9.93521" lon="-84.06550"/>
+<trkpt lat="9.93521" lon="-84.06447"/>
+<trkpt lat="9.93482" lon="-84.06129"/>
+<trkpt lat="9.93509" lon="-84.06126"/>
+<trkpt lat="9.93585" lon="-84.05870"/>
+<trkpt lat="9.93593" lon="-84.05764"/>
+<trkpt lat="9.93428" lon="-84.05830"/>
+<trkpt lat="9.93402" lon="-84.05845"/>
+<trkpt lat="9.93390" lon="-84.05862"/>
+<trkpt lat="9.93342" lon="-84.05987"/>
+<trkpt lat="9.93310" lon="-84.06019"/>
+<trkpt lat="9.93271" lon="-84.06031"/>
+<trkpt lat="9.93246" lon="-84.06033"/>
+<trkpt lat="9.93083" lon="-84.06000"/>
+<trkpt lat="9.93048" lon="-84.06186"/>
+<trkpt lat="9.93037" lon="-84.06211"/>
+<trkpt lat="9.93008" lon="-84.06232"/>
+<trkpt lat="9.92995" lon="-84.06285"/>
+<trkpt lat="9.93004" lon="-84.06533"/>
+<trkpt lat="9.92997" lon="-84.06606"/>
+<trkpt lat="9.93018" lon="-84.06633"/>
+<trkpt lat="9.93022" lon="-84.06650"/>
+<trkpt lat="9.93019" lon="-84.06679"/>
+<trkpt lat="9.92994" lon="-84.06738"/>
+<trkpt lat="9.93015" lon="-84.07241"/>
+<trkpt lat="9.92826" lon="-84.07249"/>
+<trkpt lat="9.92913" lon="-84.08202"/>
+<trkpt lat="9.92905" lon="-84.08433"/>
+<trkpt lat="9.92879" lon="-84.08469"/>
+<trkpt lat="9.92853" lon="-84.08529"/>
+<trkpt lat="9.92862" lon="-84.08619"/>
+<trkpt lat="9.92971" lon="-84.08613"/>
+<trkpt lat="9.92969" lon="-84.08858"/>
+<trkpt lat="9.93289" lon="-84.08821"/>
+<trkpt lat="9.93352" lon="-84.09383"/>
+<trkpt lat="9.93393" lon="-84.09812"/>
+<trkpt lat="9.93320" lon="-84.09810"/>
+<trkpt lat="9.93298" lon="-84.09766"/>
+<trkpt lat="9.93243" lon="-84.09211"/>
+<trkpt lat="9.93098" lon="-84.09224"/>
+<trkpt lat="9.92969" lon="-84.08858"/>
+</trkseg></trk>
+</gpx>

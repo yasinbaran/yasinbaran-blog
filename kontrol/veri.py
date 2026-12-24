@@ -64,7 +64,7 @@ def guides():
             for name, lat, lng, _ in places:
                 check(name.strip() and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'konum hatalı ' + name)
         if guide.get('routes'):
-            routes(code, where)
+            routes(code, where, {city['city'] for city in guide['maps']})
         cities(code, guide, where)
     return data
 
@@ -90,7 +90,7 @@ def cities(code, guide, where):
             check(name.strip() and text.strip() and km < 30, at + 'konum hatalı ' + name)
 
 
-def routes(code, where):
+def routes(code, where, cities):
     folder = ROOT / 'rotalar'
     for route in json.loads((folder / (code + '.json')).read_text(encoding='utf-8')):
         text = (folder / code / route['file']).read_text(encoding='utf-8')
@@ -98,6 +98,7 @@ def routes(code, where):
         km = sum(111.2 * hypot(a[0] - b[0], (a[1] - b[1]) * cos(radians(a[0]))) for a, b in zip(points, points[1:]))
         check(abs(km - route['km']) < max(0.2, km * .02), where + 'rota uzunluğu dosyayla uyuşmuyor ' + route['name'])
         check(route['kind'] in ('Yürüyüş', 'Bisiklet', 'Koşu') and route['note'], where + 'rota bilgisi eksik ' + route['name'])
+        check(set(route['near']) <= cities and all(0 <= away <= 15 for away in route['near'].values()), where + 'rota şehirleri hatalı ' + route['name'])
         check('opendatacommons.org/licenses/odbl' in text, where + 'GPX içinde lisans yok ' + route['file'])
 
 

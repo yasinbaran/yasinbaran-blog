@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Akasya Yolu</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Akasya Yolu</name><src>https://www.openstreetmap.org/relation/15070218</src><type>hiking</type><trkseg>
+<trkpt lat="34.72356" lon="135.79121"/>
+<trkpt lat="34.72648" lon="135.79123"/>
+<trkpt lat="34.72648" lon="135.78789"/>
+<trkpt lat="34.72628" lon="135.78741"/>
+<trkpt lat="34.72626" lon="135.78559"/>
+<trkpt lat="34.72617" lon="135.78520"/>
+<trkpt lat="34.72618" lon="135.77831"/>
+</trkseg></trk>
+</gpx>

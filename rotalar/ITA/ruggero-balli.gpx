@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ruggero Balli</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ruggero Balli</name><src>https://www.openstreetmap.org/relation/194777</src><type>cycling</type><trkseg>
+<trkpt lat="43.89860" lon="11.10910"/>
+<trkpt lat="43.89870" lon="11.10913"/>
+<trkpt lat="43.89872" lon="11.10893"/>
+<trkpt lat="43.90248" lon="11.10913"/>
+<trkpt lat="43.90288" lon="11.10913"/>
+<trkpt lat="43.90310" lon="11.10901"/>
+<trkpt lat="43.90336" lon="11.10915"/>
+<trkpt lat="43.90449" lon="11.10920"/>
+<trkpt lat="43.90475" lon="11.10891"/>
+<trkpt lat="43.90474" lon="11.10860"/>
+<trkpt lat="43.90467" lon="11.10845"/>
+<trkpt lat="43.90481" lon="11.10835"/>
+<trkpt lat="43.90495" lon="11.10838"/>
+<trkpt lat="43.90535" lon="11.10751"/>
+<trkpt lat="43.90539" lon="11.10695"/>
+<trkpt lat="43.90516" lon="11.10628"/>
+<trkpt lat="43.90333" lon="11.10451"/>
+<trkpt lat="43.90293" lon="11.10402"/>
+<trkpt lat="43.90252" lon="11.10333"/>
+<trkpt lat="43.90209" lon="11.10221"/>
+<trkpt lat="43.90177" lon="11.10063"/>
+<trkpt lat="43.90151" lon="11.10043"/>
+<trkpt lat="43.90153" lon="11.10008"/>
+<trkpt lat="43.90177" lon="11.09980"/>
+<trkpt lat="43.90178" lon="11.09946"/>
+<trkpt lat="43.90161" lon="11.09688"/>
+<trkpt lat="43.90161" lon="11.09574"/>
+<trkpt lat="43.90176" lon="11.09410"/>
+<trkpt lat="43.90208" lon="11.09253"/>
+<trkpt lat="43.90189" lon="11.09217"/>
+<trkpt lat="43.90191" lon="11.09193"/>
+<trkpt lat="43.90213" lon="11.09190"/>
+<trkpt lat="43.90227" lon="11.09145"/>
+<trkpt lat="43.90266" lon="11.09124"/>
+<trkpt lat="43.90264" lon="11.09075"/>
+<trkpt lat="43.90252" lon="11.09019"/>
+<trkpt lat="43.90246" lon="11.09019"/>
+<trkpt lat="43.90235" lon="11.08990"/>
+<trkpt lat="43.90238" lon="11.08979"/>
+<trkpt lat="43.90310" lon="11.08870"/>
+<trkpt lat="43.90318" lon="11.08871"/>
+<trkpt lat="43.90372" lon="11.08939"/>
+<trkpt lat="43.90384" lon="11.08928"/>
+<trkpt lat="43.90392" lon="11.08930"/>
+<trkpt lat="43.90603" lon="11.08612"/>
+<trkpt lat="43.90602" lon="11.08594"/>
+<trkpt lat="43.90530" lon="11.08515"/>
+<trkpt lat="43.90620" lon="11.08386"/>
+<trkpt lat="43.90677" lon="11.08333"/>
+<trkpt lat="43.90657" lon="11.08299"/>
+</trkseg></trk>
+</gpx>

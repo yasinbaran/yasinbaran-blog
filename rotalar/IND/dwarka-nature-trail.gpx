@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Dwarka Nature Trail</name><desc>Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Dwarka Nature Trail</name><src>https://www.openstreetmap.org/relation/19366339</src><type>cycling</type><trkseg>
+<trkpt lat="28.56674" lon="77.03329"/>
+<trkpt lat="28.56695" lon="77.03308"/>
+<trkpt lat="28.56731" lon="77.03317"/>
+<trkpt lat="28.56763" lon="77.03363"/>
+<trkpt lat="28.56755" lon="77.03418"/>
+<trkpt lat="28.56741" lon="77.03441"/>
+<trkpt lat="28.56691" lon="77.03957"/>
+<trkpt lat="28.56684" lon="77.03960"/>
+<trkpt lat="28.56679" lon="77.04007"/>
+<trkpt lat="28.56686" lon="77.04032"/>
+<trkpt lat="28.56724" lon="77.04076"/>
+<trkpt lat="28.56703" lon="77.04301"/>
+<trkpt lat="28.56709" lon="77.04430"/>
+<trkpt lat="28.56722" lon="77.04501"/>
+<trkpt lat="28.56800" lon="77.04810"/>
+<trkpt lat="28.56809" lon="77.04870"/>
+<trkpt lat="28.56928" lon="77.05015"/>
+<trkpt lat="28.56927" lon="77.05059"/>
+<trkpt lat="28.56901" lon="77.05104"/>
+<trkpt lat="28.56923" lon="77.05151"/>
+<trkpt lat="28.56975" lon="77.05195"/>
+<trkpt lat="28.56981" lon="77.05224"/>
+<trkpt lat="28.56923" lon="77.05332"/>
+<trkpt lat="28.56960" lon="77.05412"/>
+<trkpt lat="28.56663" lon="77.05861"/>
+<trkpt lat="28.56654" lon="77.05894"/>
+<trkpt lat="28.56628" lon="77.05953"/>
+<trkpt lat="28.56723" lon="77.06061"/>
+<trkpt lat="28.57200" lon="77.06475"/>
+<trkpt lat="28.57222" lon="77.06476"/>
+<trkpt lat="28.57249" lon="77.06494"/>
+<trkpt lat="28.57238" lon="77.06519"/>
+<trkpt lat="28.57241" lon="77.06559"/>
+<trkpt lat="28.57263" lon="77.06567"/>
+<trkpt lat="28.57281" lon="77.06558"/>
+<trkpt lat="28.57295" lon="77.06589"/>
+<trkpt lat="28.57294" lon="77.06615"/>
+<trkpt lat="28.57279" lon="77.06650"/>
+<trkpt lat="28.57368" lon="77.06732"/>
+<trkpt lat="28.57396" lon="77.06776"/>
+<trkpt lat="28.57402" lon="77.06809"/>
+<trkpt lat="28.57379" lon="77.06859"/>
+<trkpt lat="28.57387" lon="77.06928"/>
+<trkpt lat="28.57700" lon="77.07196"/>
+<trkpt lat="28.57685" lon="77.07223"/>
+<trkpt lat="28.57879" lon="77.07386"/>
+<trkpt lat="28.57888" lon="77.07421"/>
+<trkpt lat="28.57870" lon="77.07510"/>
+<trkpt lat="28.57861" lon="77.07700"/>
+</trkseg></trk>
+</gpx>

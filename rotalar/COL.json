@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Ciclovía Boyacá Norte",
-    "kind": "Bisiklet",
-    "place": "Bogotá",
-    "km": 10.3,
-    "loop": false,
-    "note": "Bogotá’nın Ciclovía ağının kuzey bölümü. Yol pazar ve resmî tatil günleri belirli saatlerde bisiklete ayrılıyor, saatleri önceden kontrol et.",
-    "file": "ciclovia-boyaca-norte.gpx",
-    "osm": [
-      13772026
-    ]
-  }
-]
+[{"name":"Ciclovía Boyacá Norte","kind":"Bisiklet","place":"Bogotá","km":10.3,"loop":false,"note":"Bogotá’nın Ciclovía ağının kuzey bölümü. Yol pazar ve resmî tatil günleri belirli saatlerde bisiklete ayrılıyor, saatleri önceden kontrol et.","file":"ciclovia-boyaca-norte.gpx","osm":[13772026],"near":{"Bogotá":9.7}},{"name":"Ascenso al Cerro Tunjaque","kind":"Yürüyüş","place":"Bogotá çevresi","km":3.9,"loop":false,"note":"Zorlu dağ patikası bölümleri var. Deneyimin yoksa yerel rehberle çık.","file":"ascenso-al-cerro-tunjaque.gpx","osm":[18938213],"near":{"Bogotá":13.6}},{"name":"Camino Real a Tres Esquinas (T2)","kind":"Yürüyüş","place":"Bogotá çevresi","km":5.9,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"camino-real-a-tres-esquinas-t2.gpx","osm":[6283082],"near":{"Bogotá":11.0}},{"name":"Niquía eski patikası (Güneş Yolu)","kind":"Yürüyüş","place":"Medellín çevresi","km":4.3,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Zorlu dağ patikası bölümleri var. Deneyimin yoksa yerel rehberle çık.","file":"niquia-eski-patikasi-gunes-yolu.gpx","osm":[],"near":{"Medellín":12.8},"ways":[633715681]},{"name":"Camino del Morrón","kind":"Yürüyüş","place":"Medellín çevresi","km":3.5,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"camino-del-morron.gpx","osm":[],"near":{"Medellín":12.9},"ways":[558314979,668739802]},{"name":"Ciclovía del Estadio","kind":"Bisiklet","place":"Medellín","km":3.2,"loop":false,"note":"Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.","file":"ciclovia-del-estadio.gpx","osm":[15765334],"near":{"Medellín":0.8}},{"name":"El Otoño - San Francisco","kind":"Yürüyüş","place":"Cali çevresi","km":4.3,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"el-otono-san-francisco.gpx","osm":[],"near":{"Cali":13.4},"ways":[358729477,358729478,701137929]},{"name":"Sendero Peatonal","kind":"Yürüyüş","place":"Santa Marta","km":1.6,"loop":false,"note":"Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.","file":"sendero-peatonal.gpx","osm":[],"near":{"Santa Marta":1.8},"ways":[1104129678,1104129679,669797199]}]

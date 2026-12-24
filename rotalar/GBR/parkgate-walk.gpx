@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Parkgate Walk</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Parkgate Walk</name><src>https://www.openstreetmap.org/relation/2201133</src><type>hiking</type><trkseg>
+<trkpt lat="53.31182" lon="-3.09122"/>
+<trkpt lat="53.30924" lon="-3.09452"/>
+<trkpt lat="53.30860" lon="-3.09544"/>
+<trkpt lat="53.30847" lon="-3.09580"/>
+<trkpt lat="53.30784" lon="-3.09644"/>
+<trkpt lat="53.30706" lon="-3.09774"/>
+<trkpt lat="53.30578" lon="-3.09624"/>
+<trkpt lat="53.30405" lon="-3.09342"/>
+<trkpt lat="53.30378" lon="-3.09295"/>
+<trkpt lat="53.30371" lon="-3.09248"/>
+<trkpt lat="53.30374" lon="-3.09223"/>
+<trkpt lat="53.30356" lon="-3.09190"/>
+<trkpt lat="53.30345" lon="-3.09187"/>
+<trkpt lat="53.30290" lon="-3.09105"/>
+<trkpt lat="53.30201" lon="-3.09006"/>
+<trkpt lat="53.30147" lon="-3.08933"/>
+<trkpt lat="53.30023" lon="-3.08844"/>
+<trkpt lat="53.29980" lon="-3.08789"/>
+<trkpt lat="53.29901" lon="-3.08663"/>
+<trkpt lat="53.29844" lon="-3.08603"/>
+<trkpt lat="53.29707" lon="-3.08498"/>
+<trkpt lat="53.29426" lon="-3.08225"/>
+<trkpt lat="53.29299" lon="-3.08128"/>
+<trkpt lat="53.29283" lon="-3.08079"/>
+<trkpt lat="53.29321" lon="-3.07884"/>
+<trkpt lat="53.29325" lon="-3.07851"/>
+<trkpt lat="53.29324" lon="-3.07763"/>
+<trkpt lat="53.29353" lon="-3.07566"/>
+<trkpt lat="53.29422" lon="-3.07638"/>
+<trkpt lat="53.29432" lon="-3.07662"/>
+<trkpt lat="53.29923" lon="-3.07891"/>
+<trkpt lat="53.30042" lon="-3.07971"/>
+<trkpt lat="53.30142" lon="-3.08074"/>
+<trkpt lat="53.30227" lon="-3.08195"/>
+<trkpt lat="53.30298" lon="-3.08329"/>
+<trkpt lat="53.30518" lon="-3.08874"/>
+<trkpt lat="53.30594" lon="-3.09023"/>
+<trkpt lat="53.30632" lon="-3.09087"/>
+<trkpt lat="53.30716" lon="-3.09203"/>
+<trkpt lat="53.30933" lon="-3.09446"/>
+</trkseg></trk>
+</gpx>

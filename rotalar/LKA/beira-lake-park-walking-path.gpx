@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Beira Lake Park Walking Path</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Beira Lake Park Walking Path</name><src>https://www.openstreetmap.org/way/1348697287</src><type>hiking</type><trkseg>
+<trkpt lat="6.93210" lon="79.84860"/>
+<trkpt lat="6.93197" lon="79.84988"/>
+<trkpt lat="6.93159" lon="79.85232"/>
+<trkpt lat="6.93118" lon="79.85387"/>
+<trkpt lat="6.93088" lon="79.85463"/>
+<trkpt lat="6.92736" lon="79.85734"/>
+<trkpt lat="6.92710" lon="79.85766"/>
+<trkpt lat="6.92631" lon="79.85813"/>
+<trkpt lat="6.92633" lon="79.85851"/>
+<trkpt lat="6.92451" lon="79.85923"/>
+<trkpt lat="6.92379" lon="79.85994"/>
+<trkpt lat="6.92258" lon="79.85996"/>
+<trkpt lat="6.92233" lon="79.86010"/>
+<trkpt lat="6.92141" lon="79.86085"/>
+<trkpt lat="6.92092" lon="79.86115"/>
+<trkpt lat="6.92078" lon="79.86118"/>
+<trkpt lat="6.92069" lon="79.86111"/>
+<trkpt lat="6.92067" lon="79.86093"/>
+<trkpt lat="6.92075" lon="79.86083"/>
+<trkpt lat="6.92108" lon="79.86068"/>
+<trkpt lat="6.92113" lon="79.86054"/>
+<trkpt lat="6.92109" lon="79.86015"/>
+<trkpt lat="6.92124" lon="79.85989"/>
+<trkpt lat="6.92108" lon="79.85960"/>
+<trkpt lat="6.92114" lon="79.85956"/>
+<trkpt lat="6.92112" lon="79.85952"/>
+</trkseg></trk>
+</gpx>

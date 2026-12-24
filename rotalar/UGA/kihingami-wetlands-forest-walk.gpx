@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Kihingami Wetlands Forest Walk</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Kihingami Wetlands Forest Walk</name><src>https://www.openstreetmap.org/way/207081542</src><type>hiking</type><trkseg>
+<trkpt lat="0.64381" lon="30.37755"/>
+<trkpt lat="0.64365" lon="30.37747"/>
+<trkpt lat="0.64349" lon="30.37728"/>
+<trkpt lat="0.64329" lon="30.37750"/>
+<trkpt lat="0.64268" lon="30.37757"/>
+<trkpt lat="0.64270" lon="30.37777"/>
+<trkpt lat="0.64185" lon="30.37786"/>
+<trkpt lat="0.64170" lon="30.37753"/>
+<trkpt lat="0.64145" lon="30.37727"/>
+<trkpt lat="0.64092" lon="30.37653"/>
+<trkpt lat="0.64059" lon="30.37660"/>
+<trkpt lat="0.63960" lon="30.37662"/>
+<trkpt lat="0.63927" lon="30.37704"/>
+<trkpt lat="0.63829" lon="30.37799"/>
+<trkpt lat="0.63806" lon="30.37811"/>
+<trkpt lat="0.63747" lon="30.37798"/>
+<trkpt lat="0.63718" lon="30.37798"/>
+<trkpt lat="0.63714" lon="30.37815"/>
+<trkpt lat="0.63720" lon="30.37845"/>
+<trkpt lat="0.63772" lon="30.37901"/>
+<trkpt lat="0.63765" lon="30.37920"/>
+<trkpt lat="0.63781" lon="30.37945"/>
+<trkpt lat="0.63805" lon="30.37960"/>
+<trkpt lat="0.63792" lon="30.37968"/>
+<trkpt lat="0.63771" lon="30.37961"/>
+<trkpt lat="0.63747" lon="30.37965"/>
+<trkpt lat="0.63732" lon="30.37991"/>
+<trkpt lat="0.63689" lon="30.38034"/>
+<trkpt lat="0.63653" lon="30.38063"/>
+<trkpt lat="0.63535" lon="30.38184"/>
+<trkpt lat="0.63492" lon="30.38217"/>
+<trkpt lat="0.63469" lon="30.38220"/>
+<trkpt lat="0.63443" lon="30.38202"/>
+<trkpt lat="0.63422" lon="30.38177"/>
+<trkpt lat="0.63396" lon="30.38123"/>
+<trkpt lat="0.63389" lon="30.38096"/>
+<trkpt lat="0.63488" lon="30.38004"/>
+<trkpt lat="0.63585" lon="30.37971"/>
+<trkpt lat="0.63615" lon="30.37972"/>
+<trkpt lat="0.63652" lon="30.37943"/>
+<trkpt lat="0.63665" lon="30.37939"/>
+<trkpt lat="0.63709" lon="30.37961"/>
+<trkpt lat="0.63747" lon="30.37965"/>
+</trkseg></trk>
+</gpx>

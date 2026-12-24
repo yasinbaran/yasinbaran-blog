@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Bisiklet yolu 1: Meriç – Güney</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Bisiklet yolu 1: Meriç – Güney</name><src>https://www.openstreetmap.org/relation/12923636</src><type>cycling</type><trkseg>
+<trkpt lat="42.15978" lon="24.78101"/>
+<trkpt lat="42.15983" lon="24.78088"/>
+<trkpt lat="42.15984" lon="24.77972"/>
+<trkpt lat="42.15968" lon="24.77914"/>
+<trkpt lat="42.15660" lon="24.77423"/>
+<trkpt lat="42.15590" lon="24.77279"/>
+<trkpt lat="42.15521" lon="24.77105"/>
+<trkpt lat="42.15461" lon="24.76854"/>
+<trkpt lat="42.15433" lon="24.76660"/>
+<trkpt lat="42.15424" lon="24.76439"/>
+<trkpt lat="42.15426" lon="24.76342"/>
+<trkpt lat="42.15460" lon="24.75916"/>
+<trkpt lat="42.15463" lon="24.75511"/>
+<trkpt lat="42.15444" lon="24.75291"/>
+<trkpt lat="42.15400" lon="24.75030"/>
+<trkpt lat="42.15366" lon="24.75034"/>
+<trkpt lat="42.15365" lon="24.75028"/>
+<trkpt lat="42.15379" lon="24.75024"/>
+<trkpt lat="42.15373" lon="24.74985"/>
+<trkpt lat="42.15360" lon="24.74989"/>
+<trkpt lat="42.15361" lon="24.74983"/>
+<trkpt lat="42.15395" lon="24.74967"/>
+<trkpt lat="42.15397" lon="24.74958"/>
+<trkpt lat="42.15344" lon="24.74630"/>
+<trkpt lat="42.15334" lon="24.74617"/>
+<trkpt lat="42.15322" lon="24.74569"/>
+<trkpt lat="42.15312" lon="24.74502"/>
+<trkpt lat="42.15321" lon="24.74483"/>
+<trkpt lat="42.15300" lon="24.74411"/>
+<trkpt lat="42.15276" lon="24.74197"/>
+<trkpt lat="42.15274" lon="24.73920"/>
+<trkpt lat="42.15266" lon="24.73839"/>
+<trkpt lat="42.15273" lon="24.73809"/>
+<trkpt lat="42.15275" lon="24.73652"/>
+<trkpt lat="42.15279" lon="24.72469"/>
+<trkpt lat="42.15265" lon="24.72022"/>
+<trkpt lat="42.15241" lon="24.71928"/>
+<trkpt lat="42.15160" lon="24.71704"/>
+</trkseg></trk>
+</gpx>

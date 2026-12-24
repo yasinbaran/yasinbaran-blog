@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Bicisenda Sur",
-    "kind": "Bisiklet",
-    "place": "Buenos Aires",
-    "km": 6.6,
-    "loop": false,
-    "note": "Buenos Aires’in güneybatısındaki mahallelerden geçen bisiklet yolu.",
-    "file": "bicisenda-sur.gpx",
-    "osm": [
-      1404210
-    ]
-  }
-]
+[{"name":"Bicisenda Sur","kind":"Bisiklet","place":"Buenos Aires","km":6.6,"loop":false,"note":"Buenos Aires’in güneybatısındaki mahallelerden geçen bisiklet yolu.","file":"bicisenda-sur.gpx","osm":[1404210],"near":{"Buenos Aires":6.8}},{"name":"Sendero Peatonal Paseo del Ferrocarril","kind":"Yürüyüş","place":"Buenos Aires çevresi","km":1.9,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"sendero-peatonal-paseo-del-ferrocarril.gpx","osm":[],"near":{"Buenos Aires":6.4},"ways":[1216633832]},{"name":"Ciclovia Metropolitano","kind":"Bisiklet","place":"Mendoza çevresi","km":2.8,"loop":true,"note":"Büyük bölümü sert zeminli. Mendoza merkezine yaklaşık 10 km uzaklıkta.","file":"ciclovia-metropolitano.gpx","osm":[],"near":{"Mendoza":9.6},"ways":[1247346825,1247346826,1247346828,444625515]},{"name":"Ciclovía Costanera Norte","kind":"Bisiklet","place":"Córdoba","km":15.2,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"ciclovia-costanera-norte.gpx","osm":[21158916],"near":{"Córdoba":1.1}},{"name":"Paseo del Este","kind":"Yürüyüş","place":"Bariloche","km":4.5,"loop":false,"note":"Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.","file":"paseo-del-este.gpx","osm":[],"near":{"Bariloche":3.1},"ways":[1135480250,454769867,739542579,818116464,998895070]},{"name":"Paseo del Oeste","kind":"Yürüyüş","place":"Bariloche çevresi","km":5.0,"loop":false,"note":"Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.","file":"paseo-del-oeste.gpx","osm":[],"near":{"Bariloche":8.1},"ways":[922121775,922121776]},{"name":"Camino a la Virgen del Cerro","kind":"Yürüyüş","place":"Salta","km":1.5,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"camino-a-la-virgen-del-cerro.gpx","osm":[],"near":{"Salta":3.4},"ways":[485163849,722091190]},{"name":"Senda cola del elefante","kind":"Yürüyüş","place":"Salta çevresi","km":4.2,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"senda-cola-del-elefante.gpx","osm":[],"near":{"Salta":11.3},"ways":[1231698988]},{"name":"Ciclovia Ciudad Del Milagro","kind":"Bisiklet","place":"Salta","km":6.7,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"ciclovia-ciudad-del-milagro.gpx","osm":[],"near":{"Salta":2.1},"ways":[101374599,1324189326,498970567,498970568,498970569]},{"name":"Senda Costera","kind":"Yürüyüş","place":"Ushuaia çevresi","km":11.1,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Dönüş ulaşımını önceden planla.","file":"senda-costera.gpx","osm":[8894314],"near":{"Ushuaia":12.2}},{"name":"Laguna de los 5 hermanos sandero","kind":"Yürüyüş","place":"Ushuaia çevresi","km":5.0,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"laguna-de-los-5-hermanos-sandero.gpx","osm":[15098402],"near":{"Ushuaia":7.8}}]

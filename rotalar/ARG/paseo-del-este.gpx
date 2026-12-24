@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Paseo del Este</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Paseo del Este</name><src>https://www.openstreetmap.org/way/1135480250</src><type>hiking</type><trkseg>
+<trkpt lat="-41.13081" lon="-71.27261"/>
+<trkpt lat="-41.13059" lon="-71.26938"/>
+<trkpt lat="-41.13058" lon="-71.26846"/>
+<trkpt lat="-41.13032" lon="-71.26727"/>
+<trkpt lat="-41.13012" lon="-71.26569"/>
+<trkpt lat="-41.13006" lon="-71.26342"/>
+<trkpt lat="-41.13009" lon="-71.25952"/>
+<trkpt lat="-41.12996" lon="-71.25852"/>
+<trkpt lat="-41.12905" lon="-71.25532"/>
+<trkpt lat="-41.12853" lon="-71.25422"/>
+<trkpt lat="-41.12837" lon="-71.25347"/>
+<trkpt lat="-41.12818" lon="-71.25321"/>
+<trkpt lat="-41.12726" lon="-71.25058"/>
+<trkpt lat="-41.12708" lon="-71.24991"/>
+<trkpt lat="-41.12700" lon="-71.24918"/>
+<trkpt lat="-41.12679" lon="-71.24842"/>
+<trkpt lat="-41.12680" lon="-71.24800"/>
+<trkpt lat="-41.12669" lon="-71.24762"/>
+<trkpt lat="-41.12649" lon="-71.24601"/>
+<trkpt lat="-41.12625" lon="-71.24497"/>
+<trkpt lat="-41.12612" lon="-71.24411"/>
+<trkpt lat="-41.12597" lon="-71.24373"/>
+<trkpt lat="-41.12576" lon="-71.24249"/>
+<trkpt lat="-41.12531" lon="-71.24047"/>
+<trkpt lat="-41.12518" lon="-71.24018"/>
+<trkpt lat="-41.12507" lon="-71.24008"/>
+<trkpt lat="-41.12446" lon="-71.23868"/>
+<trkpt lat="-41.12419" lon="-71.23838"/>
+<trkpt lat="-41.12401" lon="-71.23796"/>
+<trkpt lat="-41.12249" lon="-71.23552"/>
+<trkpt lat="-41.12164" lon="-71.23393"/>
+<trkpt lat="-41.12046" lon="-71.23195"/>
+<trkpt lat="-41.12039" lon="-71.23174"/>
+<trkpt lat="-41.11992" lon="-71.22223"/>
+</trkseg></trk>
+</gpx>

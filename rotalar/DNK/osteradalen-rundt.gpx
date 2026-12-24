@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Østerådalen rundt</name><desc>Büyük bölümü sert zeminli. Aalborg merkezine yaklaşık 3 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Østerådalen rundt</name><src>https://www.openstreetmap.org/relation/2238420</src><type>hiking</type><trkseg>
+<trkpt lat="57.01200" lon="9.91502"/>
+<trkpt lat="57.01190" lon="9.91595"/>
+<trkpt lat="57.01162" lon="9.91669"/>
+<trkpt lat="57.01198" lon="9.91729"/>
+<trkpt lat="57.01209" lon="9.91790"/>
+<trkpt lat="57.01247" lon="9.91826"/>
+<trkpt lat="57.01333" lon="9.91829"/>
+<trkpt lat="57.01388" lon="9.91866"/>
+<trkpt lat="57.01446" lon="9.91968"/>
+<trkpt lat="57.01504" lon="9.92035"/>
+<trkpt lat="57.01571" lon="9.92070"/>
+<trkpt lat="57.01685" lon="9.92157"/>
+<trkpt lat="57.01705" lon="9.92093"/>
+<trkpt lat="57.01749" lon="9.92010"/>
+<trkpt lat="57.01801" lon="9.91835"/>
+<trkpt lat="57.01832" lon="9.91794"/>
+<trkpt lat="57.01890" lon="9.91767"/>
+<trkpt lat="57.01917" lon="9.91744"/>
+<trkpt lat="57.01943" lon="9.91656"/>
+<trkpt lat="57.02105" lon="9.91640"/>
+<trkpt lat="57.02361" lon="9.91853"/>
+<trkpt lat="57.02426" lon="9.91868"/>
+<trkpt lat="57.02419" lon="9.91722"/>
+<trkpt lat="57.02428" lon="9.91644"/>
+<trkpt lat="57.02351" lon="9.91503"/>
+<trkpt lat="57.02316" lon="9.91488"/>
+<trkpt lat="57.02288" lon="9.91503"/>
+<trkpt lat="57.02259" lon="9.91504"/>
+<trkpt lat="57.02203" lon="9.91476"/>
+<trkpt lat="57.02113" lon="9.91501"/>
+<trkpt lat="57.01926" lon="9.91333"/>
+<trkpt lat="57.01888" lon="9.91274"/>
+<trkpt lat="57.01835" lon="9.91320"/>
+<trkpt lat="57.01774" lon="9.91582"/>
+<trkpt lat="57.01686" lon="9.91514"/>
+<trkpt lat="57.01622" lon="9.91417"/>
+<trkpt lat="57.01418" lon="9.91305"/>
+<trkpt lat="57.01136" lon="9.90967"/>
+<trkpt lat="57.01098" lon="9.90911"/>
+<trkpt lat="57.01087" lon="9.90942"/>
+<trkpt lat="57.01106" lon="9.90994"/>
+<trkpt lat="57.01111" lon="9.91077"/>
+<trkpt lat="57.01134" lon="9.91114"/>
+<trkpt lat="57.01194" lon="9.91138"/>
+<trkpt lat="57.01203" lon="9.91167"/>
+<trkpt lat="57.01213" lon="9.91246"/>
+<trkpt lat="57.01226" lon="9.91281"/>
+<trkpt lat="57.01250" lon="9.91316"/>
+<trkpt lat="57.01253" lon="9.91383"/>
+<trkpt lat="57.01220" lon="9.91441"/>
+<trkpt lat="57.01200" lon="9.91502"/>
+</trkseg></trk>
+</gpx>

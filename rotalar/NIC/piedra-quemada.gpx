@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Piedra Quemada</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Piedra Quemada</name><src>https://www.openstreetmap.org/way/195242902</src><type>hiking</type><trkseg>
+<trkpt lat="12.05538" lon="-86.14303"/>
+<trkpt lat="12.05445" lon="-86.14473"/>
+<trkpt lat="12.05445" lon="-86.14558"/>
+<trkpt lat="12.05401" lon="-86.14632"/>
+<trkpt lat="12.05383" lon="-86.14649"/>
+<trkpt lat="12.05376" lon="-86.14679"/>
+<trkpt lat="12.05301" lon="-86.14821"/>
+<trkpt lat="12.05264" lon="-86.14865"/>
+<trkpt lat="12.05263" lon="-86.14882"/>
+<trkpt lat="12.05268" lon="-86.14899"/>
+<trkpt lat="12.05174" lon="-86.15110"/>
+<trkpt lat="12.05191" lon="-86.15134"/>
+<trkpt lat="12.05196" lon="-86.15171"/>
+<trkpt lat="12.05182" lon="-86.15193"/>
+<trkpt lat="12.05151" lon="-86.15210"/>
+<trkpt lat="12.05034" lon="-86.15251"/>
+<trkpt lat="12.05023" lon="-86.15282"/>
+<trkpt lat="12.04992" lon="-86.15298"/>
+<trkpt lat="12.04812" lon="-86.15321"/>
+<trkpt lat="12.04789" lon="-86.15347"/>
+<trkpt lat="12.04784" lon="-86.15458"/>
+<trkpt lat="12.04795" lon="-86.15518"/>
+<trkpt lat="12.04812" lon="-86.15559"/>
+<trkpt lat="12.04823" lon="-86.15768"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Poznań: Trasa długa</name><desc>Büyük bölümü toprak veya taşlı zemin. Tek turu bir antrenmana yeter.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Poznań: Trasa długa</name><src>https://www.openstreetmap.org/relation/11497089</src><type>running</type><trkseg>
+<trkpt lat="52.40378" lon="16.85334"/>
+<trkpt lat="52.40129" lon="16.85177"/>
+<trkpt lat="52.40090" lon="16.85140"/>
+<trkpt lat="52.40016" lon="16.85040"/>
+<trkpt lat="52.39764" lon="16.84282"/>
+<trkpt lat="52.39733" lon="16.84201"/>
+<trkpt lat="52.39605" lon="16.83795"/>
+<trkpt lat="52.39764" lon="16.83607"/>
+<trkpt lat="52.39835" lon="16.83511"/>
+<trkpt lat="52.39888" lon="16.83570"/>
+<trkpt lat="52.40131" lon="16.83304"/>
+<trkpt lat="52.40232" lon="16.83602"/>
+<trkpt lat="52.40082" lon="16.83782"/>
+<trkpt lat="52.40129" lon="16.83830"/>
+<trkpt lat="52.40035" lon="16.84384"/>
+<trkpt lat="52.40032" lon="16.84428"/>
+<trkpt lat="52.40037" lon="16.84451"/>
+<trkpt lat="52.40266" lon="16.84746"/>
+<trkpt lat="52.40330" lon="16.84380"/>
+<trkpt lat="52.40398" lon="16.84446"/>
+<trkpt lat="52.40607" lon="16.84602"/>
+<trkpt lat="52.40591" lon="16.84677"/>
+<trkpt lat="52.40588" lon="16.84878"/>
+<trkpt lat="52.40594" lon="16.84943"/>
+<trkpt lat="52.40499" lon="16.84884"/>
+<trkpt lat="52.40479" lon="16.85002"/>
+<trkpt lat="52.40453" lon="16.85078"/>
+<trkpt lat="52.40418" lon="16.85256"/>
+<trkpt lat="52.40385" lon="16.85336"/>
+<trkpt lat="52.40378" lon="16.85334"/>
+</trkseg></trk>
+</gpx>

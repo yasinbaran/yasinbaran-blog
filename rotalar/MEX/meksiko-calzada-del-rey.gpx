@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Meksiko: Calzada del Rey</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Meksiko: Calzada del Rey</name><src>https://www.openstreetmap.org/way/1265723764</src><type>hiking</type><trkseg>
+<trkpt lat="19.41735" lon="-99.19262"/>
+<trkpt lat="19.41789" lon="-99.18324"/>
+<trkpt lat="19.41814" lon="-99.18270"/>
+<trkpt lat="19.41878" lon="-99.18168"/>
+<trkpt lat="19.41907" lon="-99.18097"/>
+<trkpt lat="19.41977" lon="-99.18026"/>
+<trkpt lat="19.42004" lon="-99.18026"/>
+<trkpt lat="19.42053" lon="-99.18050"/>
+<trkpt lat="19.42090" lon="-99.18060"/>
+<trkpt lat="19.42130" lon="-99.18083"/>
+</trkseg></trk>
+</gpx>

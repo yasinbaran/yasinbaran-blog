@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Bişkek: Kuzey Sırtı</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Bişkek: Kuzey Sırtı</name><src>https://www.openstreetmap.org/way/1218017339</src><type>hiking</type><trkseg>
+<trkpt lat="42.79297" lon="74.56154"/>
+<trkpt lat="42.79309" lon="74.56154"/>
+<trkpt lat="42.79353" lon="74.56193"/>
+<trkpt lat="42.79370" lon="74.56201"/>
+<trkpt lat="42.79407" lon="74.56206"/>
+<trkpt lat="42.79434" lon="74.56196"/>
+<trkpt lat="42.79659" lon="74.56030"/>
+<trkpt lat="42.79683" lon="74.55975"/>
+<trkpt lat="42.79718" lon="74.55947"/>
+<trkpt lat="42.79732" lon="74.55922"/>
+<trkpt lat="42.79749" lon="74.55813"/>
+<trkpt lat="42.79812" lon="74.55760"/>
+<trkpt lat="42.79842" lon="74.55724"/>
+<trkpt lat="42.79877" lon="74.55714"/>
+<trkpt lat="42.79930" lon="74.55724"/>
+<trkpt lat="42.79970" lon="74.55713"/>
+<trkpt lat="42.79981" lon="74.55701"/>
+<trkpt lat="42.80021" lon="74.55562"/>
+<trkpt lat="42.80089" lon="74.55605"/>
+<trkpt lat="42.80143" lon="74.55622"/>
+<trkpt lat="42.80224" lon="74.55556"/>
+<trkpt lat="42.80249" lon="74.55517"/>
+<trkpt lat="42.80259" lon="74.55485"/>
+<trkpt lat="42.80275" lon="74.55469"/>
+<trkpt lat="42.80292" lon="74.55415"/>
+<trkpt lat="42.80282" lon="74.55295"/>
+<trkpt lat="42.80327" lon="74.55105"/>
+<trkpt lat="42.80350" lon="74.55077"/>
+<trkpt lat="42.80375" lon="74.55077"/>
+<trkpt lat="42.80402" lon="74.55089"/>
+<trkpt lat="42.80401" lon="74.55052"/>
+<trkpt lat="42.80391" lon="74.55035"/>
+</trkseg></trk>
+</gpx>

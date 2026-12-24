@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Safjällets röd</name><desc>Büyük bölümü sert zeminli. Birkaç tur atarak uzatabilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Safjällets röd</name><src>https://www.openstreetmap.org/relation/6804183</src><type>running</type><trkseg>
+<trkpt lat="57.66819" lon="11.99476"/>
+<trkpt lat="57.66893" lon="11.99390"/>
+<trkpt lat="57.66962" lon="11.99263"/>
+<trkpt lat="57.67022" lon="11.99173"/>
+<trkpt lat="57.67081" lon="11.99105"/>
+<trkpt lat="57.67121" lon="11.99017"/>
+<trkpt lat="57.67139" lon="11.99011"/>
+<trkpt lat="57.67152" lon="11.99028"/>
+<trkpt lat="57.67150" lon="11.99062"/>
+<trkpt lat="57.67123" lon="11.99124"/>
+<trkpt lat="57.67049" lon="11.99254"/>
+<trkpt lat="57.67041" lon="11.99344"/>
+<trkpt lat="57.67025" lon="11.99396"/>
+<trkpt lat="57.67029" lon="11.99499"/>
+<trkpt lat="57.67010" lon="11.99555"/>
+<trkpt lat="57.67008" lon="11.99643"/>
+<trkpt lat="57.66988" lon="11.99745"/>
+<trkpt lat="57.66996" lon="11.99802"/>
+<trkpt lat="57.66993" lon="11.99843"/>
+<trkpt lat="57.66970" lon="11.99903"/>
+<trkpt lat="57.66939" lon="11.99955"/>
+<trkpt lat="57.66874" lon="11.99996"/>
+<trkpt lat="57.66843" lon="12.00035"/>
+<trkpt lat="57.66815" lon="12.00106"/>
+<trkpt lat="57.66787" lon="12.00145"/>
+<trkpt lat="57.66741" lon="12.00167"/>
+<trkpt lat="57.66737" lon="12.00194"/>
+<trkpt lat="57.66753" lon="12.00255"/>
+<trkpt lat="57.66752" lon="12.00277"/>
+<trkpt lat="57.66678" lon="12.00408"/>
+<trkpt lat="57.66636" lon="12.00440"/>
+<trkpt lat="57.66607" lon="12.00406"/>
+<trkpt lat="57.66575" lon="12.00418"/>
+<trkpt lat="57.66539" lon="12.00413"/>
+<trkpt lat="57.66526" lon="12.00387"/>
+<trkpt lat="57.66518" lon="12.00328"/>
+<trkpt lat="57.66520" lon="12.00282"/>
+<trkpt lat="57.66532" lon="12.00233"/>
+<trkpt lat="57.66550" lon="12.00190"/>
+<trkpt lat="57.66597" lon="12.00143"/>
+<trkpt lat="57.66627" lon="12.00083"/>
+<trkpt lat="57.66685" lon="11.99906"/>
+<trkpt lat="57.66741" lon="11.99666"/>
+<trkpt lat="57.66768" lon="11.99585"/>
+<trkpt lat="57.66809" lon="11.99515"/>
+<trkpt lat="57.66819" lon="11.99476"/>
+</trkseg></trk>
+</gpx>

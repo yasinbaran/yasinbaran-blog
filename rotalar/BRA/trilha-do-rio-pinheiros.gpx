@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Trilha do Rio Pinheiros</name><desc>Nossa Praça ile Estação Santo Amaro arasında. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Trilha do Rio Pinheiros</name><src>https://www.openstreetmap.org/relation/14050736</src><type>hiking</type><trkseg>
+<trkpt lat="-23.65570" lon="-46.72193"/>
+<trkpt lat="-23.65562" lon="-46.72177"/>
+<trkpt lat="-23.65553" lon="-46.72177"/>
+<trkpt lat="-23.65526" lon="-46.72209"/>
+<trkpt lat="-23.65506" lon="-46.72217"/>
+<trkpt lat="-23.65492" lon="-46.72200"/>
+<trkpt lat="-23.65253" lon="-46.72406"/>
+<trkpt lat="-23.65054" lon="-46.72567"/>
+<trkpt lat="-23.64912" lon="-46.72644"/>
+<trkpt lat="-23.64818" lon="-46.72671"/>
+<trkpt lat="-23.64724" lon="-46.72685"/>
+<trkpt lat="-23.64645" lon="-46.72689"/>
+<trkpt lat="-23.64453" lon="-46.72666"/>
+<trkpt lat="-23.64436" lon="-46.72673"/>
+<trkpt lat="-23.64431" lon="-46.72707"/>
+<trkpt lat="-23.64425" lon="-46.72713"/>
+<trkpt lat="-23.64207" lon="-46.72680"/>
+<trkpt lat="-23.64167" lon="-46.72663"/>
+<trkpt lat="-23.64147" lon="-46.72606"/>
+<trkpt lat="-23.64138" lon="-46.72595"/>
+<trkpt lat="-23.63942" lon="-46.72477"/>
+<trkpt lat="-23.63904" lon="-46.72427"/>
+<trkpt lat="-23.63706" lon="-46.72247"/>
+<trkpt lat="-23.63346" lon="-46.71904"/>
+<trkpt lat="-23.63299" lon="-46.71877"/>
+<trkpt lat="-23.63306" lon="-46.71869"/>
+<trkpt lat="-23.63319" lon="-46.71880"/>
+<trkpt lat="-23.63339" lon="-46.71848"/>
+<trkpt lat="-23.63363" lon="-46.71827"/>
+<trkpt lat="-23.63598" lon="-46.71691"/>
+</trkseg></trk>
+</gpx>

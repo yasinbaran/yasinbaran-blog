@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sendero Peatonal</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sendero Peatonal</name><src>https://www.openstreetmap.org/way/1104129678</src><type>hiking</type><trkseg>
+<trkpt lat="11.21642" lon="-74.21430"/>
+<trkpt lat="11.21696" lon="-74.21402"/>
+<trkpt lat="11.21774" lon="-74.21394"/>
+<trkpt lat="11.21832" lon="-74.21381"/>
+<trkpt lat="11.21849" lon="-74.21392"/>
+<trkpt lat="11.21876" lon="-74.21429"/>
+<trkpt lat="11.21893" lon="-74.21444"/>
+<trkpt lat="11.21922" lon="-74.21443"/>
+<trkpt lat="11.21944" lon="-74.21452"/>
+<trkpt lat="11.21953" lon="-74.21477"/>
+<trkpt lat="11.21955" lon="-74.21517"/>
+<trkpt lat="11.21992" lon="-74.21540"/>
+<trkpt lat="11.22041" lon="-74.21536"/>
+<trkpt lat="11.22068" lon="-74.21543"/>
+<trkpt lat="11.22081" lon="-74.21562"/>
+<trkpt lat="11.22092" lon="-74.21608"/>
+<trkpt lat="11.22100" lon="-74.21620"/>
+<trkpt lat="11.22126" lon="-74.21638"/>
+<trkpt lat="11.22255" lon="-74.21688"/>
+<trkpt lat="11.22271" lon="-74.21689"/>
+<trkpt lat="11.22303" lon="-74.21674"/>
+<trkpt lat="11.22342" lon="-74.21640"/>
+<trkpt lat="11.22359" lon="-74.21624"/>
+<trkpt lat="11.22401" lon="-74.21549"/>
+<trkpt lat="11.22423" lon="-74.21532"/>
+<trkpt lat="11.22450" lon="-74.21529"/>
+<trkpt lat="11.22521" lon="-74.21547"/>
+<trkpt lat="11.22596" lon="-74.21614"/>
+<trkpt lat="11.22682" lon="-74.21620"/>
+<trkpt lat="11.22745" lon="-74.21643"/>
+<trkpt lat="11.22768" lon="-74.21639"/>
+<trkpt lat="11.22828" lon="-74.21577"/>
+</trkseg></trk>
+</gpx>

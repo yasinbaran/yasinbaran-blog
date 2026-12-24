@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ventas kreisā krasta dabas taka</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ventas kreisā krasta dabas taka</name><src>https://www.openstreetmap.org/relation/11095697</src><type>hiking</type><trkseg>
+<trkpt lat="56.96752" lon="21.97662"/>
+<trkpt lat="56.96733" lon="21.97683"/>
+<trkpt lat="56.96735" lon="21.97788"/>
+<trkpt lat="56.96688" lon="21.97867"/>
+<trkpt lat="56.96653" lon="21.97877"/>
+<trkpt lat="56.96636" lon="21.97952"/>
+<trkpt lat="56.96648" lon="21.98064"/>
+<trkpt lat="56.96621" lon="21.98254"/>
+<trkpt lat="56.96607" lon="21.98282"/>
+<trkpt lat="56.96620" lon="21.98339"/>
+<trkpt lat="56.96619" lon="21.98504"/>
+<trkpt lat="56.96610" lon="21.98529"/>
+<trkpt lat="56.96635" lon="21.98605"/>
+<trkpt lat="56.96633" lon="21.98718"/>
+<trkpt lat="56.96652" lon="21.98762"/>
+<trkpt lat="56.96676" lon="21.98914"/>
+<trkpt lat="56.96668" lon="21.98951"/>
+<trkpt lat="56.96621" lon="21.98995"/>
+<trkpt lat="56.96619" lon="21.99012"/>
+<trkpt lat="56.96624" lon="21.99025"/>
+<trkpt lat="56.96644" lon="21.99037"/>
+<trkpt lat="56.96664" lon="21.99075"/>
+<trkpt lat="56.96682" lon="21.99133"/>
+<trkpt lat="56.96696" lon="21.99139"/>
+<trkpt lat="56.96706" lon="21.99158"/>
+<trkpt lat="56.96748" lon="21.99309"/>
+<trkpt lat="56.96751" lon="21.99453"/>
+<trkpt lat="56.96739" lon="21.99567"/>
+<trkpt lat="56.96709" lon="21.99723"/>
+<trkpt lat="56.96672" lon="21.99826"/>
+<trkpt lat="56.96639" lon="21.99892"/>
+<trkpt lat="56.96602" lon="21.99939"/>
+<trkpt lat="56.96523" lon="22.00014"/>
+<trkpt lat="56.96310" lon="22.00104"/>
+<trkpt lat="56.96243" lon="22.00049"/>
+<trkpt lat="56.96201" lon="22.00038"/>
+<trkpt lat="56.96185" lon="22.00055"/>
+<trkpt lat="56.96182" lon="22.00088"/>
+</trkseg></trk>
+</gpx>

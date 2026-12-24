@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Hendek Yolu</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Hendek Yolu</name><src>https://www.openstreetmap.org/way/1349762224</src><type>hiking</type><trkseg>
+<trkpt lat="35.12886" lon="33.93943"/>
+<trkpt lat="35.12881" lon="33.93919"/>
+<trkpt lat="35.12921" lon="33.93771"/>
+<trkpt lat="35.12922" lon="33.93745"/>
+<trkpt lat="35.12892" lon="33.93678"/>
+<trkpt lat="35.12874" lon="33.93654"/>
+<trkpt lat="35.12845" lon="33.93481"/>
+<trkpt lat="35.12839" lon="33.93468"/>
+<trkpt lat="35.12828" lon="33.93466"/>
+<trkpt lat="35.12696" lon="33.93578"/>
+<trkpt lat="35.12625" lon="33.93605"/>
+<trkpt lat="35.12507" lon="33.93684"/>
+<trkpt lat="35.12442" lon="33.93712"/>
+<trkpt lat="35.12329" lon="33.93789"/>
+<trkpt lat="35.12267" lon="33.93821"/>
+<trkpt lat="35.12196" lon="33.93843"/>
+<trkpt lat="35.12135" lon="33.93839"/>
+<trkpt lat="35.12119" lon="33.93840"/>
+<trkpt lat="35.12108" lon="33.93850"/>
+<trkpt lat="35.12097" lon="33.93866"/>
+<trkpt lat="35.12094" lon="33.93887"/>
+<trkpt lat="35.12097" lon="33.93904"/>
+<trkpt lat="35.12116" lon="33.93939"/>
+<trkpt lat="35.12121" lon="33.93965"/>
+<trkpt lat="35.12122" lon="33.94035"/>
+<trkpt lat="35.12105" lon="33.94217"/>
+<trkpt lat="35.12117" lon="33.94274"/>
+<trkpt lat="35.12115" lon="33.94376"/>
+<trkpt lat="35.12161" lon="33.94478"/>
+<trkpt lat="35.12184" lon="33.94592"/>
+<trkpt lat="35.12282" lon="33.94775"/>
+<trkpt lat="35.12304" lon="33.94792"/>
+</trkseg></trk>
+</gpx>

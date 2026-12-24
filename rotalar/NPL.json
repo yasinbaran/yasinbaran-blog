@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Nagi Gumba’dan Shivapuri sırtına",
-    "kind": "Yürüyüş",
-    "place": "Shivapuri",
-    "km": 4.2,
-    "loop": false,
-    "note": "Katmandu’nun kuzeyindeki Nagi Gumba Manastırı’ndan Shivapuri zirvesinin yakınındaki sırta dik çıkış. Milli park giriş koşullarını önceden sor.",
-    "file": "nagi-gumba-dan-shivapuri-sirtina.gpx",
-    "osm": [
-      14284596
-    ]
-  }
-]
+[{"name":"Nagi Gumba’dan Shivapuri sırtına","kind":"Yürüyüş","place":"Shivapuri","km":4.2,"loop":false,"note":"Katmandu’nun kuzeyindeki Nagi Gumba Manastırı’ndan Shivapuri zirvesinin yakınındaki sırta dik çıkış. Milli park giriş koşullarını önceden sor.","file":"nagi-gumba-dan-shivapuri-sirtina.gpx","osm":[14284596],"near":{"Kathmandu":10.7,"Bhaktapur":13.2,"Patan":13.8}},{"name":"Shivapuri Peak - Chisapani","kind":"Yürüyüş","place":"Kathmandu çevresi","km":9.5,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"shivapuri-peak-chisapani.gpx","osm":[14280706],"near":{"Kathmandu":10.7,"Bhaktapur":13.2,"Patan":13.8}},{"name":"Anadu Simle Eco Trail","kind":"Yürüyüş","place":"Pokhara","km":3.3,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"anadu-simle-eco-trail.gpx","osm":[],"near":{"Pokhara":1.2},"ways":[117349378,1526458140]},{"name":"Raniban Anadu Eco Trail","kind":"Yürüyüş","place":"Pokhara","km":2.9,"loop":false,"note":"Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.","file":"raniban-anadu-eco-trail.gpx","osm":[],"near":{"Pokhara":0.8},"ways":[1388752347]}]

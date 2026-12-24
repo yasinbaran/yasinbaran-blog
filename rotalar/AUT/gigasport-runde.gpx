@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Gigasport Runde</name><desc>Viyana merkezine yaklaşık 10 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Gigasport Runde</name><src>https://www.openstreetmap.org/relation/7149147</src><type>hiking</type><trkseg>
+<trkpt lat="48.11863" lon="16.33029"/>
+<trkpt lat="48.11864" lon="16.32989"/>
+<trkpt lat="48.11845" lon="16.32904"/>
+<trkpt lat="48.11613" lon="16.32789"/>
+<trkpt lat="48.11281" lon="16.32603"/>
+<trkpt lat="48.10927" lon="16.32485"/>
+<trkpt lat="48.10812" lon="16.33246"/>
+<trkpt lat="48.11279" lon="16.33500"/>
+<trkpt lat="48.11289" lon="16.33522"/>
+<trkpt lat="48.11280" lon="16.33534"/>
+<trkpt lat="48.10783" lon="16.33817"/>
+<trkpt lat="48.11317" lon="16.34094"/>
+<trkpt lat="48.11187" lon="16.34741"/>
+<trkpt lat="48.11191" lon="16.34751"/>
+<trkpt lat="48.11212" lon="16.34763"/>
+<trkpt lat="48.11219" lon="16.34787"/>
+<trkpt lat="48.11384" lon="16.34868"/>
+<trkpt lat="48.11398" lon="16.34854"/>
+<trkpt lat="48.11655" lon="16.34994"/>
+<trkpt lat="48.11807" lon="16.34643"/>
+<trkpt lat="48.11802" lon="16.34634"/>
+<trkpt lat="48.11795" lon="16.34552"/>
+<trkpt lat="48.11808" lon="16.34449"/>
+<trkpt lat="48.11812" lon="16.34309"/>
+<trkpt lat="48.11820" lon="16.34260"/>
+<trkpt lat="48.11835" lon="16.34195"/>
+<trkpt lat="48.11877" lon="16.34063"/>
+<trkpt lat="48.11956" lon="16.33889"/>
+<trkpt lat="48.11883" lon="16.33850"/>
+<trkpt lat="48.11946" lon="16.33637"/>
+<trkpt lat="48.11955" lon="16.33632"/>
+<trkpt lat="48.12001" lon="16.33655"/>
+<trkpt lat="48.11982" lon="16.33554"/>
+<trkpt lat="48.11973" lon="16.33389"/>
+<trkpt lat="48.11966" lon="16.33342"/>
+<trkpt lat="48.11914" lon="16.33166"/>
+<trkpt lat="48.11856" lon="16.33200"/>
+<trkpt lat="48.11851" lon="16.33182"/>
+<trkpt lat="48.11838" lon="16.33184"/>
+<trkpt lat="48.11863" lon="16.33029"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Szlak Saren</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Szlak Saren</name><src>https://www.openstreetmap.org/relation/5610700</src><type>hiking</type><trkseg>
+<trkpt lat="54.43093" lon="18.56153"/>
+<trkpt lat="54.43100" lon="18.56147"/>
+<trkpt lat="54.43128" lon="18.56046"/>
+<trkpt lat="54.43137" lon="18.56029"/>
+<trkpt lat="54.43116" lon="18.55925"/>
+<trkpt lat="54.43061" lon="18.55733"/>
+<trkpt lat="54.43066" lon="18.55365"/>
+<trkpt lat="54.43124" lon="18.54905"/>
+<trkpt lat="54.43170" lon="18.54738"/>
+<trkpt lat="54.43107" lon="18.54554"/>
+<trkpt lat="54.43043" lon="18.54480"/>
+<trkpt lat="54.43027" lon="18.54359"/>
+<trkpt lat="54.43200" lon="18.54083"/>
+<trkpt lat="54.43214" lon="18.54071"/>
+<trkpt lat="54.43253" lon="18.54067"/>
+<trkpt lat="54.43312" lon="18.54024"/>
+<trkpt lat="54.43325" lon="18.53998"/>
+<trkpt lat="54.43451" lon="18.53638"/>
+<trkpt lat="54.43465" lon="18.53567"/>
+<trkpt lat="54.43477" lon="18.53429"/>
+<trkpt lat="54.43513" lon="18.53342"/>
+<trkpt lat="54.43520" lon="18.53338"/>
+<trkpt lat="54.43529" lon="18.53748"/>
+<trkpt lat="54.43622" lon="18.53683"/>
+<trkpt lat="54.43742" lon="18.53627"/>
+<trkpt lat="54.43833" lon="18.53512"/>
+<trkpt lat="54.43859" lon="18.53510"/>
+<trkpt lat="54.43876" lon="18.53523"/>
+<trkpt lat="54.43900" lon="18.53523"/>
+<trkpt lat="54.43968" lon="18.53446"/>
+<trkpt lat="54.44018" lon="18.53447"/>
+<trkpt lat="54.44037" lon="18.53418"/>
+<trkpt lat="54.44043" lon="18.53354"/>
+<trkpt lat="54.44050" lon="18.53341"/>
+<trkpt lat="54.44045" lon="18.53422"/>
+<trkpt lat="54.44018" lon="18.53481"/>
+<trkpt lat="54.44019" lon="18.53568"/>
+<trkpt lat="54.44072" lon="18.53726"/>
+<trkpt lat="54.44085" lon="18.53743"/>
+<trkpt lat="54.44118" lon="18.53743"/>
+<trkpt lat="54.44134" lon="18.53787"/>
+<trkpt lat="54.44131" lon="18.53843"/>
+<trkpt lat="54.44109" lon="18.53973"/>
+<trkpt lat="54.44095" lon="18.54153"/>
+<trkpt lat="54.44084" lon="18.54199"/>
+<trkpt lat="54.44077" lon="18.54214"/>
+<trkpt lat="54.43814" lon="18.54299"/>
+<trkpt lat="54.43784" lon="18.54341"/>
+<trkpt lat="54.43766" lon="18.54354"/>
+<trkpt lat="54.43798" lon="18.54509"/>
+<trkpt lat="54.43838" lon="18.54764"/>
+<trkpt lat="54.43844" lon="18.54720"/>
+<trkpt lat="54.43849" lon="18.54715"/>
+<trkpt lat="54.43927" lon="18.54737"/>
+</trkseg></trk>
+</gpx>

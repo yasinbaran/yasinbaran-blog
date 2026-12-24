@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Piste Dogbadji - Bagnabagnamé</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Piste Dogbadji - Bagnabagnamé</name><src>https://www.openstreetmap.org/way/1503328137</src><type>hiking</type><trkseg>
+<trkpt lat="6.87104" lon="0.73418"/>
+<trkpt lat="6.87348" lon="0.73317"/>
+<trkpt lat="6.87764" lon="0.73333"/>
+<trkpt lat="6.88033" lon="0.73289"/>
+<trkpt lat="6.88607" lon="0.73225"/>
+<trkpt lat="6.88747" lon="0.73333"/>
+<trkpt lat="6.88959" lon="0.73482"/>
+<trkpt lat="6.89045" lon="0.73662"/>
+<trkpt lat="6.89039" lon="0.73856"/>
+<trkpt lat="6.88865" lon="0.74075"/>
+<trkpt lat="6.88564" lon="0.74236"/>
+</trkseg></trk>
+</gpx>

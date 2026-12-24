@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Novi Sad: Mavi parkur</name><desc>Büyük bölümü toprak veya taşlı zemin. Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Novi Sad: Mavi parkur</name><src>https://www.openstreetmap.org/relation/20618044</src><type>running</type><trkseg>
+<trkpt lat="45.15539" lon="19.84288"/>
+<trkpt lat="45.15579" lon="19.84389"/>
+<trkpt lat="45.15599" lon="19.84411"/>
+<trkpt lat="45.15639" lon="19.84409"/>
+<trkpt lat="45.15748" lon="19.84360"/>
+<trkpt lat="45.15789" lon="19.84356"/>
+<trkpt lat="45.15802" lon="19.84406"/>
+<trkpt lat="45.15796" lon="19.84486"/>
+<trkpt lat="45.15809" lon="19.84513"/>
+<trkpt lat="45.15847" lon="19.84553"/>
+<trkpt lat="45.15886" lon="19.84569"/>
+<trkpt lat="45.15975" lon="19.84559"/>
+<trkpt lat="45.16032" lon="19.84573"/>
+<trkpt lat="45.16095" lon="19.84566"/>
+<trkpt lat="45.16182" lon="19.84544"/>
+<trkpt lat="45.16230" lon="19.84545"/>
+<trkpt lat="45.16298" lon="19.84601"/>
+<trkpt lat="45.16364" lon="19.84635"/>
+<trkpt lat="45.16491" lon="19.84736"/>
+<trkpt lat="45.16521" lon="19.84746"/>
+<trkpt lat="45.16594" lon="19.84746"/>
+<trkpt lat="45.16607" lon="19.84739"/>
+<trkpt lat="45.16650" lon="19.84689"/>
+<trkpt lat="45.16678" lon="19.84634"/>
+<trkpt lat="45.16686" lon="19.84591"/>
+<trkpt lat="45.16706" lon="19.84532"/>
+<trkpt lat="45.16697" lon="19.84502"/>
+<trkpt lat="45.16697" lon="19.84416"/>
+<trkpt lat="45.16733" lon="19.84373"/>
+<trkpt lat="45.16797" lon="19.84319"/>
+<trkpt lat="45.16834" lon="19.84303"/>
+<trkpt lat="45.16892" lon="19.84124"/>
+<trkpt lat="45.16957" lon="19.84082"/>
+<trkpt lat="45.16975" lon="19.84065"/>
+<trkpt lat="45.16983" lon="19.84040"/>
+<trkpt lat="45.17008" lon="19.84047"/>
+<trkpt lat="45.17047" lon="19.84042"/>
+<trkpt lat="45.17125" lon="19.83964"/>
+<trkpt lat="45.17160" lon="19.83947"/>
+<trkpt lat="45.17208" lon="19.83883"/>
+<trkpt lat="45.17222" lon="19.83876"/>
+<trkpt lat="45.17262" lon="19.83828"/>
+<trkpt lat="45.17285" lon="19.83792"/>
+<trkpt lat="45.17355" lon="19.83729"/>
+<trkpt lat="45.17386" lon="19.83678"/>
+<trkpt lat="45.17444" lon="19.83649"/>
+<trkpt lat="45.17478" lon="19.83641"/>
+<trkpt lat="45.17514" lon="19.83599"/>
+<trkpt lat="45.17517" lon="19.83586"/>
+<trkpt lat="45.17557" lon="19.83563"/>
+<trkpt lat="45.17584" lon="19.83572"/>
+<trkpt lat="45.17607" lon="19.83596"/>
+<trkpt lat="45.17625" lon="19.83603"/>
+<trkpt lat="45.17666" lon="19.83569"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Darhan park yolu</name><desc>Şehir merkezinin hemen yakınında.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Darhan park yolu</name><src>https://www.openstreetmap.org/way/226265675</src><type>hiking</type><trkseg>
+<trkpt lat="49.47345" lon="105.94638"/>
+<trkpt lat="49.47363" lon="105.94625"/>
+<trkpt lat="49.47157" lon="105.94740"/>
+<trkpt lat="49.46465" lon="105.95160"/>
+<trkpt lat="49.46371" lon="105.95152"/>
+<trkpt lat="49.46368" lon="105.95159"/>
+<trkpt lat="49.46466" lon="105.95168"/>
+<trkpt lat="49.47345" lon="105.94638"/>
+</trkseg></trk>
+</gpx>

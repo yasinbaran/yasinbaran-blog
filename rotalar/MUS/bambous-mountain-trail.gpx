@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Bambous mountain trail</name><desc>Büyük bölümü toprak veya taşlı zemin. Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Bambous mountain trail</name><src>https://www.openstreetmap.org/way/178638712</src><type>hiking</type><trkseg>
+<trkpt lat="-20.31700" lon="57.74077"/>
+<trkpt lat="-20.31729" lon="57.74094"/>
+<trkpt lat="-20.31752" lon="57.74079"/>
+<trkpt lat="-20.31775" lon="57.74102"/>
+<trkpt lat="-20.31783" lon="57.74122"/>
+<trkpt lat="-20.31810" lon="57.74146"/>
+<trkpt lat="-20.31810" lon="57.74155"/>
+<trkpt lat="-20.31862" lon="57.74150"/>
+<trkpt lat="-20.31868" lon="57.74169"/>
+<trkpt lat="-20.31866" lon="57.74196"/>
+<trkpt lat="-20.31900" lon="57.74213"/>
+<trkpt lat="-20.31941" lon="57.74219"/>
+<trkpt lat="-20.31971" lon="57.74241"/>
+<trkpt lat="-20.32013" lon="57.74236"/>
+<trkpt lat="-20.32020" lon="57.74227"/>
+<trkpt lat="-20.32030" lon="57.74228"/>
+<trkpt lat="-20.32034" lon="57.74217"/>
+<trkpt lat="-20.32048" lon="57.74217"/>
+<trkpt lat="-20.32080" lon="57.74200"/>
+<trkpt lat="-20.32105" lon="57.74204"/>
+<trkpt lat="-20.32096" lon="57.74235"/>
+<trkpt lat="-20.32081" lon="57.74403"/>
+<trkpt lat="-20.32086" lon="57.74464"/>
+<trkpt lat="-20.32092" lon="57.74487"/>
+<trkpt lat="-20.32103" lon="57.74500"/>
+<trkpt lat="-20.32106" lon="57.74528"/>
+<trkpt lat="-20.32082" lon="57.74556"/>
+<trkpt lat="-20.32077" lon="57.74585"/>
+<trkpt lat="-20.32054" lon="57.74632"/>
+<trkpt lat="-20.32036" lon="57.74643"/>
+<trkpt lat="-20.32018" lon="57.74669"/>
+<trkpt lat="-20.31987" lon="57.74763"/>
+<trkpt lat="-20.31973" lon="57.74790"/>
+<trkpt lat="-20.31975" lon="57.74797"/>
+<trkpt lat="-20.31949" lon="57.74821"/>
+<trkpt lat="-20.31945" lon="57.74881"/>
+<trkpt lat="-20.31935" lon="57.74927"/>
+<trkpt lat="-20.31929" lon="57.74931"/>
+<trkpt lat="-20.31933" lon="57.74992"/>
+</trkseg></trk>
+</gpx>

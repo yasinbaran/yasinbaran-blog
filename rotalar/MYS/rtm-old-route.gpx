@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>RTM Old Route</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>RTM Old Route</name><src>https://www.openstreetmap.org/way/1122921710</src><type>hiking</type><trkseg>
+<trkpt lat="4.58487" lon="101.02469"/>
+<trkpt lat="4.58504" lon="101.02481"/>
+<trkpt lat="4.58542" lon="101.02497"/>
+<trkpt lat="4.58610" lon="101.02484"/>
+<trkpt lat="4.58631" lon="101.02492"/>
+<trkpt lat="4.58663" lon="101.02491"/>
+<trkpt lat="4.58675" lon="101.02496"/>
+<trkpt lat="4.58706" lon="101.02526"/>
+<trkpt lat="4.58731" lon="101.02529"/>
+<trkpt lat="4.58755" lon="101.02543"/>
+<trkpt lat="4.58805" lon="101.02528"/>
+<trkpt lat="4.58859" lon="101.02538"/>
+<trkpt lat="4.58886" lon="101.02552"/>
+<trkpt lat="4.58898" lon="101.02566"/>
+<trkpt lat="4.58973" lon="101.02568"/>
+<trkpt lat="4.58987" lon="101.02560"/>
+<trkpt lat="4.59001" lon="101.02561"/>
+<trkpt lat="4.59029" lon="101.02530"/>
+<trkpt lat="4.59069" lon="101.02505"/>
+<trkpt lat="4.59089" lon="101.02476"/>
+<trkpt lat="4.59146" lon="101.02422"/>
+<trkpt lat="4.59169" lon="101.02407"/>
+<trkpt lat="4.59176" lon="101.02384"/>
+<trkpt lat="4.59166" lon="101.02365"/>
+<trkpt lat="4.59164" lon="101.02344"/>
+<trkpt lat="4.59178" lon="101.02303"/>
+<trkpt lat="4.59193" lon="101.02279"/>
+<trkpt lat="4.59190" lon="101.02260"/>
+<trkpt lat="4.59201" lon="101.02199"/>
+<trkpt lat="4.59256" lon="101.02077"/>
+<trkpt lat="4.59263" lon="101.02030"/>
+<trkpt lat="4.59310" lon="101.01966"/>
+<trkpt lat="4.59328" lon="101.01900"/>
+<trkpt lat="4.59362" lon="101.01865"/>
+<trkpt lat="4.59358" lon="101.01824"/>
+<trkpt lat="4.59346" lon="101.01791"/>
+<trkpt lat="4.59358" lon="101.01752"/>
+<trkpt lat="4.59378" lon="101.01728"/>
+<trkpt lat="4.59374" lon="101.01703"/>
+<trkpt lat="4.59380" lon="101.01683"/>
+<trkpt lat="4.59372" lon="101.01671"/>
+<trkpt lat="4.59368" lon="101.01635"/>
+<trkpt lat="4.59345" lon="101.01555"/>
+<trkpt lat="4.59351" lon="101.01504"/>
+</trkseg></trk>
+</gpx>

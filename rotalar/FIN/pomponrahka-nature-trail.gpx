@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Pomponrahka nature trail</name><desc>Turku merkezine yaklaşık 6 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Pomponrahka nature trail</name><src>https://www.openstreetmap.org/relation/7446670</src><type>hiking</type><trkseg>
+<trkpt lat="60.50365" lon="22.24925"/>
+<trkpt lat="60.50375" lon="22.24918"/>
+<trkpt lat="60.50388" lon="22.24861"/>
+<trkpt lat="60.50432" lon="22.24830"/>
+<trkpt lat="60.50458" lon="22.24848"/>
+<trkpt lat="60.50537" lon="22.24834"/>
+<trkpt lat="60.50554" lon="22.24872"/>
+<trkpt lat="60.50613" lon="22.24939"/>
+<trkpt lat="60.50631" lon="22.25005"/>
+<trkpt lat="60.50686" lon="22.25054"/>
+<trkpt lat="60.50738" lon="22.25175"/>
+<trkpt lat="60.50741" lon="22.25257"/>
+<trkpt lat="60.50710" lon="22.25326"/>
+<trkpt lat="60.50701" lon="22.25381"/>
+<trkpt lat="60.50664" lon="22.25462"/>
+<trkpt lat="60.50648" lon="22.25565"/>
+<trkpt lat="60.50577" lon="22.25695"/>
+<trkpt lat="60.50563" lon="22.25694"/>
+<trkpt lat="60.50540" lon="22.25711"/>
+<trkpt lat="60.50500" lon="22.25701"/>
+<trkpt lat="60.50482" lon="22.25715"/>
+<trkpt lat="60.50437" lon="22.25782"/>
+<trkpt lat="60.50404" lon="22.25788"/>
+<trkpt lat="60.50378" lon="22.25761"/>
+<trkpt lat="60.50305" lon="22.25624"/>
+<trkpt lat="60.50248" lon="22.25535"/>
+<trkpt lat="60.50199" lon="22.25498"/>
+<trkpt lat="60.50142" lon="22.25479"/>
+<trkpt lat="60.50099" lon="22.25425"/>
+<trkpt lat="60.50118" lon="22.25414"/>
+<trkpt lat="60.50155" lon="22.25332"/>
+<trkpt lat="60.50180" lon="22.25256"/>
+<trkpt lat="60.50267" lon="22.25100"/>
+<trkpt lat="60.50310" lon="22.24999"/>
+<trkpt lat="60.50365" lon="22.24925"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Green Wheels Along Blue Lines</name><desc>Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Green Wheels Along Blue Lines</name><src>https://www.openstreetmap.org/way/1122459469</src><type>cycling</type><trkseg>
+<trkpt lat="19.13427" lon="72.89915"/>
+<trkpt lat="19.13472" lon="72.90006"/>
+<trkpt lat="19.13488" lon="72.90050"/>
+<trkpt lat="19.13812" lon="72.91215"/>
+<trkpt lat="19.13857" lon="72.91313"/>
+<trkpt lat="19.13940" lon="72.91419"/>
+<trkpt lat="19.13981" lon="72.91459"/>
+<trkpt lat="19.14045" lon="72.91504"/>
+<trkpt lat="19.14232" lon="72.91596"/>
+<trkpt lat="19.14535" lon="72.91793"/>
+<trkpt lat="19.14602" lon="72.91855"/>
+<trkpt lat="19.14647" lon="72.91922"/>
+<trkpt lat="19.14733" lon="72.92070"/>
+<trkpt lat="19.14722" lon="72.92105"/>
+<trkpt lat="19.14744" lon="72.92159"/>
+<trkpt lat="19.14794" lon="72.92171"/>
+<trkpt lat="19.14850" lon="72.92247"/>
+<trkpt lat="19.14933" lon="72.92329"/>
+<trkpt lat="19.14990" lon="72.92379"/>
+<trkpt lat="19.15006" lon="72.92385"/>
+<trkpt lat="19.15165" lon="72.92508"/>
+<trkpt lat="19.15173" lon="72.92526"/>
+<trkpt lat="19.15178" lon="72.92585"/>
+<trkpt lat="19.15198" lon="72.92628"/>
+<trkpt lat="19.15292" lon="72.92756"/>
+<trkpt lat="19.15404" lon="72.92859"/>
+<trkpt lat="19.15497" lon="72.92905"/>
+<trkpt lat="19.15655" lon="72.92958"/>
+<trkpt lat="19.15737" lon="72.92978"/>
+<trkpt lat="19.15900" lon="72.92981"/>
+<trkpt lat="19.15989" lon="72.93004"/>
+<trkpt lat="19.16054" lon="72.93035"/>
+<trkpt lat="19.16098" lon="72.93064"/>
+<trkpt lat="19.16148" lon="72.93105"/>
+<trkpt lat="19.16197" lon="72.93158"/>
+<trkpt lat="19.16256" lon="72.93199"/>
+<trkpt lat="19.16311" lon="72.93226"/>
+<trkpt lat="19.16437" lon="72.93262"/>
+<trkpt lat="19.16575" lon="72.93326"/>
+</trkseg></trk>
+</gpx>

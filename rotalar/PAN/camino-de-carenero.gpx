@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Camino de Carenero</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Camino de Carenero</name><src>https://www.openstreetmap.org/way/221256415</src><type>hiking</type><trkseg>
+<trkpt lat="9.34006" lon="-82.23587"/>
+<trkpt lat="9.34013" lon="-82.23596"/>
+<trkpt lat="9.34005" lon="-82.23637"/>
+<trkpt lat="9.34008" lon="-82.23664"/>
+<trkpt lat="9.34003" lon="-82.23685"/>
+<trkpt lat="9.34008" lon="-82.23691"/>
+<trkpt lat="9.34009" lon="-82.23718"/>
+<trkpt lat="9.33981" lon="-82.23735"/>
+<trkpt lat="9.33934" lon="-82.23712"/>
+<trkpt lat="9.33899" lon="-82.23646"/>
+<trkpt lat="9.33860" lon="-82.23606"/>
+<trkpt lat="9.33816" lon="-82.23526"/>
+<trkpt lat="9.33834" lon="-82.23453"/>
+<trkpt lat="9.33879" lon="-82.23389"/>
+<trkpt lat="9.33891" lon="-82.23352"/>
+<trkpt lat="9.33882" lon="-82.23330"/>
+<trkpt lat="9.33890" lon="-82.23287"/>
+<trkpt lat="9.33920" lon="-82.23248"/>
+<trkpt lat="9.33938" lon="-82.23235"/>
+<trkpt lat="9.34022" lon="-82.23185"/>
+<trkpt lat="9.34074" lon="-82.23146"/>
+<trkpt lat="9.34126" lon="-82.23129"/>
+<trkpt lat="9.34184" lon="-82.23083"/>
+<trkpt lat="9.34215" lon="-82.23047"/>
+<trkpt lat="9.34293" lon="-82.23000"/>
+<trkpt lat="9.34300" lon="-82.22999"/>
+<trkpt lat="9.34366" lon="-82.23039"/>
+<trkpt lat="9.34514" lon="-82.23060"/>
+<trkpt lat="9.34571" lon="-82.23039"/>
+<trkpt lat="9.34699" lon="-82.23009"/>
+<trkpt lat="9.34725" lon="-82.22991"/>
+<trkpt lat="9.34736" lon="-82.22966"/>
+<trkpt lat="9.34800" lon="-82.22916"/>
+<trkpt lat="9.34791" lon="-82.22874"/>
+<trkpt lat="9.34802" lon="-82.22869"/>
+<trkpt lat="9.34819" lon="-82.22883"/>
+<trkpt lat="9.34956" lon="-82.22899"/>
+<trkpt lat="9.35000" lon="-82.22883"/>
+</trkseg></trk>
+</gpx>

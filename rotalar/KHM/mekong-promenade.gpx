@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Mekong Promenade</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Mekong Promenade</name><src>https://www.openstreetmap.org/way/1251801909</src><type>hiking</type><trkseg>
+<trkpt lat="11.54440" lon="104.96644"/>
+<trkpt lat="11.54527" lon="104.96319"/>
+<trkpt lat="11.54542" lon="104.96298"/>
+<trkpt lat="11.54571" lon="104.96208"/>
+<trkpt lat="11.54573" lon="104.96181"/>
+<trkpt lat="11.54655" lon="104.95948"/>
+<trkpt lat="11.54680" lon="104.95901"/>
+<trkpt lat="11.54699" lon="104.95879"/>
+<trkpt lat="11.54738" lon="104.95792"/>
+<trkpt lat="11.55035" lon="104.95216"/>
+<trkpt lat="11.55049" lon="104.95198"/>
+<trkpt lat="11.55087" lon="104.95113"/>
+</trkseg></trk>
+</gpx>

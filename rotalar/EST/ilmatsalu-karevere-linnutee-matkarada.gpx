@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ilmatsalu-Kärevere linnutee matkarada</name><desc>Büyük bölümü toprak veya taşlı zemin. Tartu merkezine yaklaşık 10 km uzaklıkta.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ilmatsalu-Kärevere linnutee matkarada</name><src>https://www.openstreetmap.org/relation/8825758</src><type>hiking</type><trkseg>
+<trkpt lat="58.39336" lon="26.55533"/>
+<trkpt lat="58.39388" lon="26.55404"/>
+<trkpt lat="58.39441" lon="26.55363"/>
+<trkpt lat="58.39625" lon="26.55415"/>
+<trkpt lat="58.39811" lon="26.55392"/>
+<trkpt lat="58.39820" lon="26.55399"/>
+<trkpt lat="58.39828" lon="26.55425"/>
+<trkpt lat="58.39835" lon="26.55617"/>
+<trkpt lat="58.39851" lon="26.55636"/>
+<trkpt lat="58.40003" lon="26.55596"/>
+<trkpt lat="58.40036" lon="26.55601"/>
+<trkpt lat="58.40254" lon="26.55578"/>
+<trkpt lat="58.40276" lon="26.55581"/>
+<trkpt lat="58.40419" lon="26.55673"/>
+<trkpt lat="58.40541" lon="26.55685"/>
+<trkpt lat="58.40589" lon="26.55666"/>
+<trkpt lat="58.40706" lon="26.55660"/>
+<trkpt lat="58.40802" lon="26.55633"/>
+<trkpt lat="58.40870" lon="26.55655"/>
+<trkpt lat="58.40989" lon="26.55716"/>
+<trkpt lat="58.41004" lon="26.55567"/>
+<trkpt lat="58.40985" lon="26.55455"/>
+<trkpt lat="58.40987" lon="26.55402"/>
+<trkpt lat="58.41033" lon="26.55281"/>
+<trkpt lat="58.41300" lon="26.52839"/>
+<trkpt lat="58.40495" lon="26.52530"/>
+<trkpt lat="58.40358" lon="26.52876"/>
+<trkpt lat="58.40262" lon="26.53017"/>
+<trkpt lat="58.39762" lon="26.53560"/>
+<trkpt lat="58.39735" lon="26.53572"/>
+<trkpt lat="58.39692" lon="26.53646"/>
+<trkpt lat="58.39658" lon="26.53674"/>
+<trkpt lat="58.39642" lon="26.53705"/>
+<trkpt lat="58.39578" lon="26.53772"/>
+<trkpt lat="58.39555" lon="26.53808"/>
+<trkpt lat="58.39531" lon="26.53882"/>
+<trkpt lat="58.39520" lon="26.54025"/>
+<trkpt lat="58.39510" lon="26.54089"/>
+<trkpt lat="58.39428" lon="26.54323"/>
+<trkpt lat="58.39339" lon="26.54614"/>
+<trkpt lat="58.39341" lon="26.54640"/>
+<trkpt lat="58.39353" lon="26.54669"/>
+<trkpt lat="58.39351" lon="26.54698"/>
+<trkpt lat="58.39261" lon="26.54940"/>
+<trkpt lat="58.39283" lon="26.55121"/>
+<trkpt lat="58.39220" lon="26.55518"/>
+<trkpt lat="58.39336" lon="26.55533"/>
+</trkseg></trk>
+</gpx>

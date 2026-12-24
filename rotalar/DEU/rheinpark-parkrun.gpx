@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Rheinpark Parkrun</name><desc>Büyük bölümü sert zeminli. Haftalık parkrun koşusunun parkuru.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Rheinpark Parkrun</name><src>https://www.openstreetmap.org/relation/19411956</src><type>running</type><trkseg>
+<trkpt lat="50.95074" lon="6.97448"/>
+<trkpt lat="50.94878" lon="6.97224"/>
+<trkpt lat="50.94764" lon="6.97111"/>
+<trkpt lat="50.94750" lon="6.97263"/>
+<trkpt lat="50.94718" lon="6.97388"/>
+<trkpt lat="50.94725" lon="6.97418"/>
+<trkpt lat="50.94717" lon="6.97424"/>
+<trkpt lat="50.94713" lon="6.97443"/>
+<trkpt lat="50.94685" lon="6.97463"/>
+<trkpt lat="50.94659" lon="6.97468"/>
+<trkpt lat="50.94633" lon="6.97445"/>
+<trkpt lat="50.94615" lon="6.97454"/>
+<trkpt lat="50.94600" lon="6.97484"/>
+<trkpt lat="50.94637" lon="6.97517"/>
+<trkpt lat="50.94662" lon="6.97522"/>
+<trkpt lat="50.94722" lon="6.97554"/>
+<trkpt lat="50.94752" lon="6.97582"/>
+<trkpt lat="50.94789" lon="6.97647"/>
+<trkpt lat="50.94790" lon="6.97682"/>
+<trkpt lat="50.94796" lon="6.97699"/>
+<trkpt lat="50.94843" lon="6.97750"/>
+<trkpt lat="50.94901" lon="6.97864"/>
+<trkpt lat="50.94913" lon="6.97874"/>
+<trkpt lat="50.94948" lon="6.97858"/>
+<trkpt lat="50.94966" lon="6.97886"/>
+<trkpt lat="50.94978" lon="6.97887"/>
+<trkpt lat="50.94987" lon="6.97876"/>
+<trkpt lat="50.94989" lon="6.97842"/>
+<trkpt lat="50.95026" lon="6.97916"/>
+<trkpt lat="50.95089" lon="6.97901"/>
+<trkpt lat="50.95124" lon="6.97847"/>
+<trkpt lat="50.95225" lon="6.97818"/>
+<trkpt lat="50.95260" lon="6.97746"/>
+<trkpt lat="50.95265" lon="6.97748"/>
+<trkpt lat="50.95305" lon="6.97832"/>
+<trkpt lat="50.95319" lon="6.97882"/>
+<trkpt lat="50.95270" lon="6.97978"/>
+<trkpt lat="50.95333" lon="6.98047"/>
+<trkpt lat="50.95353" lon="6.98086"/>
+<trkpt lat="50.95429" lon="6.98188"/>
+<trkpt lat="50.95812" lon="6.99059"/>
+<trkpt lat="50.95913" lon="6.99221"/>
+<trkpt lat="50.95812" lon="6.99059"/>
+<trkpt lat="50.95429" lon="6.98188"/>
+<trkpt lat="50.95353" lon="6.98086"/>
+<trkpt lat="50.95333" lon="6.98047"/>
+<trkpt lat="50.95270" lon="6.97978"/>
+<trkpt lat="50.95319" lon="6.97882"/>
+<trkpt lat="50.95318" lon="6.97867"/>
+<trkpt lat="50.95288" lon="6.97790"/>
+<trkpt lat="50.95260" lon="6.97746"/>
+<trkpt lat="50.95234" lon="6.97676"/>
+<trkpt lat="50.95194" lon="6.97604"/>
+<trkpt lat="50.95150" lon="6.97533"/>
+<trkpt lat="50.94878" lon="6.97224"/>
+<trkpt lat="50.94815" lon="6.97158"/>
+<trkpt lat="50.94783" lon="6.97166"/>
+</trkseg></trk>
+</gpx>

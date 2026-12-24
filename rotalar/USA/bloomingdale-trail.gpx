@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Bloomingdale Trail</name><desc>Ridgeway Avenue ile Ashland Avenue arasında. Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Bloomingdale Trail</name><src>https://www.openstreetmap.org/relation/3419375</src><type>cycling</type><trkseg>
+<trkpt lat="41.91468" lon="-87.66845"/>
+<trkpt lat="41.91455" lon="-87.66814"/>
+<trkpt lat="41.91442" lon="-87.66813"/>
+<trkpt lat="41.91433" lon="-87.66821"/>
+<trkpt lat="41.91424" lon="-87.66919"/>
+<trkpt lat="41.91410" lon="-87.67711"/>
+<trkpt lat="41.91427" lon="-87.67813"/>
+<trkpt lat="41.91429" lon="-87.67931"/>
+<trkpt lat="41.91399" lon="-87.68336"/>
+<trkpt lat="41.91390" lon="-87.68803"/>
+<trkpt lat="41.91382" lon="-87.69650"/>
+<trkpt lat="41.91388" lon="-87.69932"/>
+<trkpt lat="41.91381" lon="-87.70668"/>
+<trkpt lat="41.91371" lon="-87.71030"/>
+<trkpt lat="41.91382" lon="-87.71141"/>
+<trkpt lat="41.91368" lon="-87.71247"/>
+<trkpt lat="41.91375" lon="-87.71364"/>
+<trkpt lat="41.91365" lon="-87.71493"/>
+<trkpt lat="41.91365" lon="-87.71984"/>
+<trkpt lat="41.91352" lon="-87.72021"/>
+<trkpt lat="41.91362" lon="-87.72039"/>
+<trkpt lat="41.91383" lon="-87.72030"/>
+<trkpt lat="41.91405" lon="-87.72034"/>
+</trkseg></trk>
+</gpx>

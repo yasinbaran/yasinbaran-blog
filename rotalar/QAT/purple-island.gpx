@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Purple Island</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Purple Island</name><src>https://www.openstreetmap.org/way/225022020</src><type>hiking</type><trkseg>
+<trkpt lat="25.68679" lon="51.55470"/>
+<trkpt lat="25.68867" lon="51.55364"/>
+<trkpt lat="25.68893" lon="51.55327"/>
+<trkpt lat="25.68937" lon="51.55293"/>
+<trkpt lat="25.69017" lon="51.55206"/>
+<trkpt lat="25.69061" lon="51.55148"/>
+<trkpt lat="25.69075" lon="51.55138"/>
+<trkpt lat="25.69118" lon="51.55077"/>
+<trkpt lat="25.69127" lon="51.55010"/>
+<trkpt lat="25.69127" lon="51.54948"/>
+<trkpt lat="25.69147" lon="51.54869"/>
+<trkpt lat="25.69178" lon="51.54817"/>
+<trkpt lat="25.69257" lon="51.54787"/>
+<trkpt lat="25.69307" lon="51.54757"/>
+<trkpt lat="25.69348" lon="51.54701"/>
+<trkpt lat="25.69404" lon="51.54716"/>
+<trkpt lat="25.69456" lon="51.54766"/>
+<trkpt lat="25.69487" lon="51.54830"/>
+<trkpt lat="25.69410" lon="51.54888"/>
+<trkpt lat="25.69388" lon="51.54955"/>
+<trkpt lat="25.69369" lon="51.55073"/>
+<trkpt lat="25.69346" lon="51.55131"/>
+<trkpt lat="25.69296" lon="51.55176"/>
+<trkpt lat="25.69252" lon="51.55185"/>
+<trkpt lat="25.69200" lon="51.55187"/>
+<trkpt lat="25.69153" lon="51.55187"/>
+<trkpt lat="25.69075" lon="51.55138"/>
+</trkseg></trk>
+</gpx>

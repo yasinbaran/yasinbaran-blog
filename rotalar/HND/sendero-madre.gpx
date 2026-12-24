@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sendero Madre</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sendero Madre</name><src>https://www.openstreetmap.org/way/1115214656</src><type>hiking</type><trkseg>
+<trkpt lat="15.53427" lon="-87.98758"/>
+<trkpt lat="15.53557" lon="-87.98792"/>
+<trkpt lat="15.53638" lon="-87.98773"/>
+<trkpt lat="15.53667" lon="-87.98781"/>
+<trkpt lat="15.53686" lon="-87.98789"/>
+<trkpt lat="15.53716" lon="-87.98816"/>
+<trkpt lat="15.53747" lon="-87.98828"/>
+<trkpt lat="15.53803" lon="-87.98837"/>
+<trkpt lat="15.53949" lon="-87.98879"/>
+<trkpt lat="15.53982" lon="-87.98874"/>
+<trkpt lat="15.53990" lon="-87.98882"/>
+<trkpt lat="15.53999" lon="-87.98916"/>
+<trkpt lat="15.54007" lon="-87.98921"/>
+<trkpt lat="15.54024" lon="-87.98902"/>
+<trkpt lat="15.54040" lon="-87.98825"/>
+<trkpt lat="15.54067" lon="-87.98759"/>
+<trkpt lat="15.54115" lon="-87.98691"/>
+<trkpt lat="15.54192" lon="-87.98626"/>
+<trkpt lat="15.54289" lon="-87.98608"/>
+<trkpt lat="15.54306" lon="-87.98559"/>
+<trkpt lat="15.54382" lon="-87.98550"/>
+<trkpt lat="15.54404" lon="-87.98532"/>
+<trkpt lat="15.54419" lon="-87.98495"/>
+<trkpt lat="15.54430" lon="-87.98481"/>
+<trkpt lat="15.54443" lon="-87.98486"/>
+<trkpt lat="15.54470" lon="-87.98531"/>
+<trkpt lat="15.54483" lon="-87.98543"/>
+<trkpt lat="15.54508" lon="-87.98553"/>
+<trkpt lat="15.54544" lon="-87.98546"/>
+<trkpt lat="15.54549" lon="-87.98602"/>
+<trkpt lat="15.54558" lon="-87.98613"/>
+<trkpt lat="15.54653" lon="-87.98564"/>
+<trkpt lat="15.54655" lon="-87.98571"/>
+<trkpt lat="15.54634" lon="-87.98623"/>
+<trkpt lat="15.54608" lon="-87.98645"/>
+</trkseg></trk>
+</gpx>

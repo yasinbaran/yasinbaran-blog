@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Amsterdamse Bos parkrun</name><desc>Büyük bölümü sert zeminli. Haftalık parkrun koşusunun parkuru.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Amsterdamse Bos parkrun</name><src>https://www.openstreetmap.org/relation/16901667</src><type>running</type><trkseg>
+<trkpt lat="52.32380" lon="4.84747"/>
+<trkpt lat="52.32366" lon="4.84462"/>
+<trkpt lat="52.32360" lon="4.84090"/>
+<trkpt lat="52.32346" lon="4.83998"/>
+<trkpt lat="52.32332" lon="4.83951"/>
+<trkpt lat="52.32291" lon="4.83850"/>
+<trkpt lat="52.32075" lon="4.83479"/>
+<trkpt lat="52.32039" lon="4.83422"/>
+<trkpt lat="52.32028" lon="4.83431"/>
+<trkpt lat="52.32018" lon="4.83424"/>
+<trkpt lat="52.31899" lon="4.83104"/>
+<trkpt lat="52.31831" lon="4.83136"/>
+<trkpt lat="52.31723" lon="4.83142"/>
+<trkpt lat="52.31633" lon="4.83178"/>
+<trkpt lat="52.31560" lon="4.83227"/>
+<trkpt lat="52.31520" lon="4.83275"/>
+<trkpt lat="52.31497" lon="4.83318"/>
+<trkpt lat="52.31436" lon="4.83507"/>
+<trkpt lat="52.31381" lon="4.83628"/>
+<trkpt lat="52.31376" lon="4.83781"/>
+<trkpt lat="52.31437" lon="4.83828"/>
+<trkpt lat="52.31568" lon="4.83839"/>
+<trkpt lat="52.31590" lon="4.83833"/>
+<trkpt lat="52.31641" lon="4.83789"/>
+<trkpt lat="52.31696" lon="4.83834"/>
+<trkpt lat="52.31902" lon="4.83899"/>
+<trkpt lat="52.31937" lon="4.83891"/>
+<trkpt lat="52.31977" lon="4.83935"/>
+<trkpt lat="52.32003" lon="4.83988"/>
+<trkpt lat="52.32020" lon="4.84049"/>
+<trkpt lat="52.32039" lon="4.84155"/>
+<trkpt lat="52.32060" lon="4.84209"/>
+<trkpt lat="52.32088" lon="4.84255"/>
+<trkpt lat="52.32140" lon="4.84298"/>
+<trkpt lat="52.32173" lon="4.84349"/>
+<trkpt lat="52.32267" lon="4.84273"/>
+<trkpt lat="52.32301" lon="4.84224"/>
+<trkpt lat="52.32319" lon="4.84215"/>
+<trkpt lat="52.32363" lon="4.84216"/>
+<trkpt lat="52.32366" lon="4.84462"/>
+<trkpt lat="52.32380" lon="4.84747"/>
+</trkseg></trk>
+</gpx>

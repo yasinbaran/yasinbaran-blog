@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Olympic Cycling Track</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Olympic Cycling Track</name><src>https://www.openstreetmap.org/way/774744696</src><type>cycling</type><trkseg>
+<trkpt lat="25.56589" lon="51.45603"/>
+<trkpt lat="25.56689" lon="51.45662"/>
+<trkpt lat="25.56804" lon="51.45751"/>
+<trkpt lat="25.56909" lon="51.45812"/>
+<trkpt lat="25.57129" lon="51.45896"/>
+<trkpt lat="25.58804" lon="51.46837"/>
+<trkpt lat="25.59326" lon="51.47095"/>
+<trkpt lat="25.60035" lon="51.47403"/>
+<trkpt lat="25.60119" lon="51.47421"/>
+<trkpt lat="25.60260" lon="51.47411"/>
+<trkpt lat="25.60308" lon="51.47418"/>
+<trkpt lat="25.60353" lon="51.47432"/>
+<trkpt lat="25.60408" lon="51.47460"/>
+<trkpt lat="25.60443" lon="51.47487"/>
+<trkpt lat="25.60547" lon="51.47596"/>
+<trkpt lat="25.60607" lon="51.47647"/>
+<trkpt lat="25.60726" lon="51.47718"/>
+<trkpt lat="25.60879" lon="51.47769"/>
+<trkpt lat="25.61810" lon="51.48163"/>
+<trkpt lat="25.61976" lon="51.48222"/>
+<trkpt lat="25.63134" lon="51.48725"/>
+<trkpt lat="25.63445" lon="51.48851"/>
+<trkpt lat="25.63531" lon="51.48870"/>
+<trkpt lat="25.63611" lon="51.48874"/>
+<trkpt lat="25.63701" lon="51.48862"/>
+<trkpt lat="25.63841" lon="51.48828"/>
+<trkpt lat="25.63896" lon="51.48827"/>
+<trkpt lat="25.63953" lon="51.48835"/>
+<trkpt lat="25.64039" lon="51.48865"/>
+<trkpt lat="25.64412" lon="51.49030"/>
+<trkpt lat="25.64440" lon="51.49053"/>
+<trkpt lat="25.64551" lon="51.49295"/>
+<trkpt lat="25.64603" lon="51.49364"/>
+<trkpt lat="25.64665" lon="51.49415"/>
+<trkpt lat="25.65392" lon="51.49724"/>
+<trkpt lat="25.65403" lon="51.49733"/>
+<trkpt lat="25.65415" lon="51.49763"/>
+</trkseg></trk>
+</gpx>

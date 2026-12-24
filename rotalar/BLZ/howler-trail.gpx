@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Howler Trail</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Howler Trail</name><src>https://www.openstreetmap.org/way/1290399712</src><type>hiking</type><trkseg>
+<trkpt lat="17.10799" lon="-89.08234"/>
+<trkpt lat="17.10839" lon="-89.08276"/>
+<trkpt lat="17.10900" lon="-89.08308"/>
+<trkpt lat="17.10957" lon="-89.08326"/>
+<trkpt lat="17.11060" lon="-89.08338"/>
+<trkpt lat="17.11089" lon="-89.08332"/>
+<trkpt lat="17.11109" lon="-89.08309"/>
+<trkpt lat="17.11106" lon="-89.08269"/>
+<trkpt lat="17.11085" lon="-89.08233"/>
+<trkpt lat="17.11082" lon="-89.08212"/>
+<trkpt lat="17.11090" lon="-89.08191"/>
+<trkpt lat="17.11114" lon="-89.08171"/>
+<trkpt lat="17.11150" lon="-89.08030"/>
+<trkpt lat="17.11159" lon="-89.07970"/>
+<trkpt lat="17.11152" lon="-89.07928"/>
+<trkpt lat="17.11165" lon="-89.07914"/>
+<trkpt lat="17.11212" lon="-89.07910"/>
+<trkpt lat="17.11241" lon="-89.07894"/>
+<trkpt lat="17.11258" lon="-89.07875"/>
+<trkpt lat="17.11310" lon="-89.07771"/>
+<trkpt lat="17.11338" lon="-89.07694"/>
+<trkpt lat="17.11343" lon="-89.07622"/>
+<trkpt lat="17.11324" lon="-89.07407"/>
+<trkpt lat="17.11306" lon="-89.07334"/>
+<trkpt lat="17.11286" lon="-89.07210"/>
+</trkseg></trk>
+</gpx>

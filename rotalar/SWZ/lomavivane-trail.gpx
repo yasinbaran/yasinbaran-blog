@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lomavivane Trail</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lomavivane Trail</name><src>https://www.openstreetmap.org/way/175576008</src><type>hiking</type><trkseg>
+<trkpt lat="-26.26441" lon="31.20101"/>
+<trkpt lat="-26.26450" lon="31.20067"/>
+<trkpt lat="-26.26433" lon="31.20010"/>
+<trkpt lat="-26.26389" lon="31.19983"/>
+<trkpt lat="-26.26258" lon="31.19953"/>
+<trkpt lat="-26.26226" lon="31.19955"/>
+<trkpt lat="-26.26195" lon="31.19942"/>
+<trkpt lat="-26.26183" lon="31.19927"/>
+<trkpt lat="-26.26151" lon="31.19926"/>
+<trkpt lat="-26.26126" lon="31.19879"/>
+<trkpt lat="-26.26127" lon="31.19839"/>
+<trkpt lat="-26.26101" lon="31.19807"/>
+<trkpt lat="-26.26101" lon="31.19777"/>
+<trkpt lat="-26.26087" lon="31.19729"/>
+<trkpt lat="-26.26012" lon="31.19675"/>
+<trkpt lat="-26.25990" lon="31.19629"/>
+<trkpt lat="-26.25950" lon="31.19612"/>
+<trkpt lat="-26.25890" lon="31.19606"/>
+<trkpt lat="-26.25866" lon="31.19569"/>
+<trkpt lat="-26.25861" lon="31.19551"/>
+<trkpt lat="-26.25862" lon="31.19526"/>
+<trkpt lat="-26.25854" lon="31.19493"/>
+<trkpt lat="-26.25865" lon="31.19476"/>
+<trkpt lat="-26.25839" lon="31.19447"/>
+<trkpt lat="-26.25848" lon="31.19381"/>
+<trkpt lat="-26.25816" lon="31.19339"/>
+<trkpt lat="-26.25773" lon="31.19193"/>
+<trkpt lat="-26.25721" lon="31.19104"/>
+<trkpt lat="-26.25688" lon="31.19102"/>
+<trkpt lat="-26.25676" lon="31.19113"/>
+<trkpt lat="-26.25642" lon="31.19102"/>
+<trkpt lat="-26.25588" lon="31.19102"/>
+<trkpt lat="-26.25483" lon="31.19114"/>
+<trkpt lat="-26.25458" lon="31.19136"/>
+<trkpt lat="-26.25415" lon="31.19144"/>
+<trkpt lat="-26.25351" lon="31.19208"/>
+<trkpt lat="-26.25280" lon="31.19247"/>
+</trkseg></trk>
+</gpx>

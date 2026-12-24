@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Strandpromenaden</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Strandpromenaden</name><src>https://www.openstreetmap.org/way/35821959</src><type>hiking</type><trkseg>
+<trkpt lat="57.64539" lon="18.29428"/>
+<trkpt lat="57.64571" lon="18.29445"/>
+<trkpt lat="57.64627" lon="18.29513"/>
+<trkpt lat="57.64725" lon="18.29604"/>
+<trkpt lat="57.64802" lon="18.29731"/>
+<trkpt lat="57.64890" lon="18.29837"/>
+<trkpt lat="57.65055" lon="18.30110"/>
+<trkpt lat="57.65185" lon="18.30223"/>
+<trkpt lat="57.65319" lon="18.30428"/>
+<trkpt lat="57.65381" lon="18.30481"/>
+<trkpt lat="57.65415" lon="18.30528"/>
+<trkpt lat="57.65438" lon="18.30546"/>
+<trkpt lat="57.65464" lon="18.30626"/>
+<trkpt lat="57.65499" lon="18.30688"/>
+<trkpt lat="57.65759" lon="18.30952"/>
+<trkpt lat="57.65981" lon="18.31276"/>
+<trkpt lat="57.66018" lon="18.31309"/>
+<trkpt lat="57.66081" lon="18.31343"/>
+<trkpt lat="57.66132" lon="18.31399"/>
+<trkpt lat="57.66178" lon="18.31498"/>
+<trkpt lat="57.66232" lon="18.31677"/>
+<trkpt lat="57.66239" lon="18.31745"/>
+<trkpt lat="57.66234" lon="18.31867"/>
+<trkpt lat="57.66271" lon="18.31978"/>
+<trkpt lat="57.66317" lon="18.32055"/>
+<trkpt lat="57.66372" lon="18.32099"/>
+<trkpt lat="57.66418" lon="18.32115"/>
+<trkpt lat="57.66508" lon="18.32097"/>
+<trkpt lat="57.66542" lon="18.32113"/>
+<trkpt lat="57.66566" lon="18.32143"/>
+<trkpt lat="57.66635" lon="18.32296"/>
+<trkpt lat="57.66641" lon="18.32342"/>
+<trkpt lat="57.66638" lon="18.32454"/>
+<trkpt lat="57.66657" lon="18.32590"/>
+<trkpt lat="57.66678" lon="18.32650"/>
+<trkpt lat="57.66706" lon="18.32703"/>
+<trkpt lat="57.66718" lon="18.32756"/>
+<trkpt lat="57.66768" lon="18.32886"/>
+<trkpt lat="57.66784" lon="18.32916"/>
+<trkpt lat="57.66809" lon="18.32938"/>
+</trkseg></trk>
+</gpx>

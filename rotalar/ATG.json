@@ -1,14 +1,1 @@
-[
-  {
-    "name": "Mount Obama Patikası",
-    "kind": "Yürüyüş",
-    "place": "Mount Obama",
-    "km": 2.5,
-    "loop": false,
-    "note": "Antigua’nın en yüksek noktası Mount Obama çevresindeki kısa ve dik patika.",
-    "file": "mount-obama-patikasi.gpx",
-    "osm": [
-      7167893
-    ]
-  }
-]
+[{"name":"Mount Obama Patikası","kind":"Yürüyüş","place":"Mount Obama","km":2.5,"loop":false,"note":"Antigua’nın en yüksek noktası Mount Obama çevresindeki kısa ve dik patika.","file":"mount-obama-patikasi.gpx","osm":[7167893],"near":{"Jolly Harbour":3.0,"Saint John's":7.3,"Falmouth":9.2,"English Harbour":10.1,"Dickenson Bay":11.2}},{"name":"Ridge to Valley Trail","kind":"Yürüyüş","place":"Jolly Harbour","km":1.9,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"ridge-to-valley-trail.gpx","osm":[7173043],"near":{"Jolly Harbour":3.1,"Saint John's":7.6,"Falmouth":8.6,"English Harbour":9.5,"Dickenson Bay":11.5}}]

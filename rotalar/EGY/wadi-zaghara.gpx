@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Wadi Zaghara</name><desc>Büyük bölümü toprak veya taşlı zemin. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Wadi Zaghara</name><src>https://www.openstreetmap.org/way/256063889</src><type>hiking</type><trkseg>
+<trkpt lat="28.61028" lon="34.42068"/>
+<trkpt lat="28.60334" lon="34.41998"/>
+<trkpt lat="28.60105" lon="34.42027"/>
+<trkpt lat="28.59795" lon="34.42279"/>
+<trkpt lat="28.59596" lon="34.42891"/>
+<trkpt lat="28.59515" lon="34.43032"/>
+<trkpt lat="28.59325" lon="34.43246"/>
+<trkpt lat="28.59104" lon="34.44137"/>
+<trkpt lat="28.59020" lon="34.44543"/>
+<trkpt lat="28.59031" lon="34.44779"/>
+<trkpt lat="28.58947" lon="34.45306"/>
+<trkpt lat="28.58727" lon="34.45474"/>
+<trkpt lat="28.58559" lon="34.45476"/>
+<trkpt lat="28.58378" lon="34.45429"/>
+<trkpt lat="28.58229" lon="34.45623"/>
+<trkpt lat="28.58145" lon="34.45913"/>
+<trkpt lat="28.57833" lon="34.46520"/>
+</trkseg></trk>
+</gpx>

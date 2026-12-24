@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Arvanitia – Karathona</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Arvanitia – Karathona</name><src>https://www.openstreetmap.org/way/1452406135</src><type>hiking</type><trkseg>
+<trkpt lat="37.56211" lon="22.80057"/>
+<trkpt lat="37.56030" lon="22.80162"/>
+<trkpt lat="37.55979" lon="22.80197"/>
+<trkpt lat="37.55885" lon="22.80280"/>
+<trkpt lat="37.55878" lon="22.80294"/>
+<trkpt lat="37.55866" lon="22.80294"/>
+<trkpt lat="37.55683" lon="22.80408"/>
+<trkpt lat="37.55586" lon="22.80480"/>
+<trkpt lat="37.55429" lon="22.80571"/>
+<trkpt lat="37.55350" lon="22.80594"/>
+<trkpt lat="37.55293" lon="22.80627"/>
+<trkpt lat="37.55272" lon="22.80659"/>
+<trkpt lat="37.55255" lon="22.80779"/>
+<trkpt lat="37.55257" lon="22.80833"/>
+<trkpt lat="37.55235" lon="22.80870"/>
+<trkpt lat="37.55203" lon="22.80900"/>
+<trkpt lat="37.55171" lon="22.80916"/>
+<trkpt lat="37.55090" lon="22.80925"/>
+<trkpt lat="37.54979" lon="22.80955"/>
+<trkpt lat="37.54911" lon="22.81013"/>
+<trkpt lat="37.54896" lon="22.81067"/>
+<trkpt lat="37.54901" lon="22.81107"/>
+<trkpt lat="37.54886" lon="22.81127"/>
+<trkpt lat="37.54859" lon="22.81125"/>
+<trkpt lat="37.54841" lon="22.81110"/>
+<trkpt lat="37.54804" lon="22.81095"/>
+<trkpt lat="37.54769" lon="22.81100"/>
+<trkpt lat="37.54726" lon="22.81134"/>
+<trkpt lat="37.54618" lon="22.81260"/>
+<trkpt lat="37.54595" lon="22.81294"/>
+<trkpt lat="37.54559" lon="22.81379"/>
+<trkpt lat="37.54557" lon="22.81448"/>
+<trkpt lat="37.54577" lon="22.81513"/>
+<trkpt lat="37.54606" lon="22.81555"/>
+<trkpt lat="37.54622" lon="22.81601"/>
+<trkpt lat="37.54635" lon="22.81617"/>
+</trkseg></trk>
+</gpx>

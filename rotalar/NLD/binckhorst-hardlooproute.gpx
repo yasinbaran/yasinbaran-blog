@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Binckhorst hardlooproute</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Binckhorst hardlooproute</name><src>https://www.openstreetmap.org/relation/21206052</src><type>running</type><trkseg>
+<trkpt lat="52.06684" lon="4.34020"/>
+<trkpt lat="52.06952" lon="4.33732"/>
+<trkpt lat="52.07021" lon="4.33647"/>
+<trkpt lat="52.07246" lon="4.33427"/>
+<trkpt lat="52.07248" lon="4.33420"/>
+<trkpt lat="52.07225" lon="4.33361"/>
+<trkpt lat="52.07282" lon="4.33301"/>
+<trkpt lat="52.07300" lon="4.33271"/>
+<trkpt lat="52.07308" lon="4.33245"/>
+<trkpt lat="52.07300" lon="4.33220"/>
+<trkpt lat="52.07135" lon="4.32791"/>
+<trkpt lat="52.07133" lon="4.32748"/>
+<trkpt lat="52.07108" lon="4.32714"/>
+<trkpt lat="52.06942" lon="4.33048"/>
+<trkpt lat="52.06936" lon="4.33043"/>
+<trkpt lat="52.06905" lon="4.33083"/>
+<trkpt lat="52.06895" lon="4.33079"/>
+<trkpt lat="52.06791" lon="4.32827"/>
+<trkpt lat="52.06704" lon="4.32924"/>
+<trkpt lat="52.06652" lon="4.32951"/>
+<trkpt lat="52.06760" lon="4.33227"/>
+<trkpt lat="52.06756" lon="4.33256"/>
+<trkpt lat="52.06777" lon="4.33295"/>
+<trkpt lat="52.06624" lon="4.33499"/>
+<trkpt lat="52.06201" lon="4.34017"/>
+<trkpt lat="52.06103" lon="4.34176"/>
+<trkpt lat="52.05941" lon="4.34395"/>
+<trkpt lat="52.05940" lon="4.34415"/>
+<trkpt lat="52.05963" lon="4.34452"/>
+<trkpt lat="52.06006" lon="4.34393"/>
+<trkpt lat="52.06013" lon="4.34363"/>
+<trkpt lat="52.06114" lon="4.34225"/>
+<trkpt lat="52.06156" lon="4.34326"/>
+<trkpt lat="52.06162" lon="4.34356"/>
+<trkpt lat="52.06217" lon="4.34470"/>
+<trkpt lat="52.06247" lon="4.34437"/>
+<trkpt lat="52.06263" lon="4.34499"/>
+<trkpt lat="52.06346" lon="4.34657"/>
+<trkpt lat="52.06356" lon="4.34688"/>
+<trkpt lat="52.06492" lon="4.34903"/>
+<trkpt lat="52.06583" lon="4.35071"/>
+<trkpt lat="52.06627" lon="4.35181"/>
+<trkpt lat="52.06662" lon="4.35217"/>
+<trkpt lat="52.06733" lon="4.35351"/>
+</trkseg></trk>
+</gpx>

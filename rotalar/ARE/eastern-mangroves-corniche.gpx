@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Eastern Mangroves Corniche</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Eastern Mangroves Corniche</name><src>https://www.openstreetmap.org/way/169979806</src><type>hiking</type><trkseg>
+<trkpt lat="24.45494" lon="54.40506"/>
+<trkpt lat="24.45390" lon="54.40575"/>
+<trkpt lat="24.45016" lon="54.40795"/>
+<trkpt lat="24.44940" lon="54.40855"/>
+<trkpt lat="24.44869" lon="54.40940"/>
+<trkpt lat="24.44840" lon="54.40987"/>
+<trkpt lat="24.44803" lon="54.41074"/>
+<trkpt lat="24.44414" lon="54.42118"/>
+<trkpt lat="24.44388" lon="54.42225"/>
+<trkpt lat="24.44376" lon="54.42328"/>
+<trkpt lat="24.44378" lon="54.42462"/>
+<trkpt lat="24.44394" lon="54.42580"/>
+<trkpt lat="24.44484" lon="54.43075"/>
+<trkpt lat="24.44607" lon="54.43192"/>
+<trkpt lat="24.44620" lon="54.43285"/>
+</trkseg></trk>
+</gpx>

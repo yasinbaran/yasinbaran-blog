@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Chengdu: Nehir kıyısı yürüyüş yolu</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Chengdu: Nehir kıyısı yürüyüş yolu</name><src>https://www.openstreetmap.org/way/1319878414</src><type>hiking</type><trkseg>
+<trkpt lat="30.59155" lon="104.07600"/>
+<trkpt lat="30.58974" lon="104.07532"/>
+<trkpt lat="30.58885" lon="104.07519"/>
+<trkpt lat="30.58769" lon="104.07528"/>
+<trkpt lat="30.58676" lon="104.07551"/>
+<trkpt lat="30.58525" lon="104.07630"/>
+<trkpt lat="30.58473" lon="104.07649"/>
+<trkpt lat="30.58365" lon="104.07663"/>
+<trkpt lat="30.58324" lon="104.07663"/>
+<trkpt lat="30.58216" lon="104.07637"/>
+<trkpt lat="30.58137" lon="104.07594"/>
+<trkpt lat="30.58095" lon="104.07563"/>
+<trkpt lat="30.57681" lon="104.07156"/>
+<trkpt lat="30.57612" lon="104.07097"/>
+<trkpt lat="30.57544" lon="104.07064"/>
+<trkpt lat="30.57469" lon="104.07052"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ciclovía Daymán</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ciclovía Daymán</name><src>https://www.openstreetmap.org/way/519743375</src><type>cycling</type><trkseg>
+<trkpt lat="-31.41307" lon="-57.94305"/>
+<trkpt lat="-31.41323" lon="-57.94300"/>
+<trkpt lat="-31.41513" lon="-57.94170"/>
+<trkpt lat="-31.41756" lon="-57.93978"/>
+<trkpt lat="-31.41828" lon="-57.93914"/>
+<trkpt lat="-31.41883" lon="-57.93879"/>
+<trkpt lat="-31.42018" lon="-57.93774"/>
+<trkpt lat="-31.42068" lon="-57.93721"/>
+<trkpt lat="-31.42125" lon="-57.93691"/>
+<trkpt lat="-31.42186" lon="-57.93643"/>
+<trkpt lat="-31.42223" lon="-57.93597"/>
+<trkpt lat="-31.42304" lon="-57.93535"/>
+<trkpt lat="-31.42373" lon="-57.93496"/>
+<trkpt lat="-31.42504" lon="-57.93395"/>
+<trkpt lat="-31.42518" lon="-57.93365"/>
+<trkpt lat="-31.42582" lon="-57.93323"/>
+<trkpt lat="-31.42618" lon="-57.93283"/>
+<trkpt lat="-31.42643" lon="-57.93272"/>
+<trkpt lat="-31.42812" lon="-57.93155"/>
+<trkpt lat="-31.43810" lon="-57.92230"/>
+<trkpt lat="-31.44351" lon="-57.91827"/>
+</trkseg></trk>
+</gpx>

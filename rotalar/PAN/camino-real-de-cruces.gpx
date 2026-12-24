@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Camino Real de Cruces</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Camino Real de Cruces</name><src>https://www.openstreetmap.org/way/795344711</src><type>hiking</type><trkseg>
+<trkpt lat="9.02820" lon="-79.57668"/>
+<trkpt lat="9.02757" lon="-79.57626"/>
+<trkpt lat="9.02647" lon="-79.57639"/>
+<trkpt lat="9.02574" lon="-79.57631"/>
+<trkpt lat="9.02562" lon="-79.57609"/>
+<trkpt lat="9.02340" lon="-79.57512"/>
+<trkpt lat="9.02155" lon="-79.57553"/>
+<trkpt lat="9.02083" lon="-79.57597"/>
+<trkpt lat="9.02069" lon="-79.57632"/>
+<trkpt lat="9.02002" lon="-79.57690"/>
+<trkpt lat="9.01950" lon="-79.57703"/>
+<trkpt lat="9.01876" lon="-79.57694"/>
+<trkpt lat="9.01820" lon="-79.57709"/>
+<trkpt lat="9.01671" lon="-79.57616"/>
+<trkpt lat="9.01514" lon="-79.57582"/>
+<trkpt lat="9.01409" lon="-79.57536"/>
+<trkpt lat="9.01328" lon="-79.57442"/>
+<trkpt lat="9.01237" lon="-79.57410"/>
+</trkseg></trk>
+</gpx>
