@@ -12,6 +12,8 @@
     return link;
   };
   const standalone=new URLSearchParams(location.search).get('mod')==='harita';
+  // Açık renkli iğnede beyaz sayı okunmuyor.
+  const pinText=color=>color==='#F57C00'?'#1d241f':'white';
   const slug=label=>fold(label).replaceAll(' ','-');
   function cityMap(body,{city,groups,mid,categoryMids},initial,country){
     const fileTitle=label=>[country,city,label].join(" - ");
@@ -38,7 +40,12 @@
     actions.append(open,copy,google,subset,download);
     filters.after(actions);
     const list=body.querySelector('.atlas-list');
-    const map=L.map(body.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25});
+    const map=L.map(body.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
+    L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
+    const canvas=map.getContainer();
+    canvas.setAttribute('role','region');
+    canvas.setAttribute('aria-label',city+' haritası. Mekânlar yanındaki listede.');
+    canvas.addEventListener('keydown',event=>{if(event.key==='Escape')map.closePopup()});
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       maxZoom:19, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
@@ -96,7 +103,7 @@
         list.scrollTop=0;
         places.forEach(({name,category,color,lat,lng,detail},index)=>{
           const number=index+1;
-          const icon=L.divIcon({className:'atlas-pin',html:'<span style="background:'+color+'">'+number+'</span>',iconSize:[26,26]});
+          const icon=L.divIcon({className:'atlas-pin',html:'<span style="background:'+color+';color:'+pinText(color)+'">'+number+'</span>',iconSize:[26,26]});
           const popup=document.createElement('div');
           const title=document.createElement('strong');
           title.textContent=name;
@@ -105,13 +112,13 @@
           const tag=document.createElement('span');
           tag.className='atlas-tag';
           tag.textContent=category;
-          tag.style.color=color;
           popup.append(tag);
           popup.append(title,document.createElement('br'),detail,document.createElement('br'),external(search(coords),'Google Maps’te aç'),document.createElement('br'),external('https://www.google.com/maps/dir/?'+params,'Yol tarifi al'));
-          const marker=L.marker([lat,lng],{icon,title:name+' · '+category,alt:name,riseOnHover:true}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
+          const marker=L.marker([lat,lng],{icon,title:name+' · '+category,alt:name,riseOnHover:true,keyboard:false}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
           const row=document.createElement('button');
           const badge=document.createElement('span');
           badge.style.background=color;
+          badge.style.color=pinText(color);
           badge.textContent=number;
           const text=document.createElement('span');
           text.className='atlas-label';
@@ -121,9 +128,17 @@
           text.append(kind);
           row.append(badge,text);
           row.title=category;
-          row.onclick=()=>{map.setView([lat,lng],Math.max(17,map.getZoom()),{animate:false});marker.openPopup()};
-          marker.on('popupopen',()=>{row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
-          marker.on('popupclose',()=>row.removeAttribute('aria-current'));
+          row.onclick=event=>{
+            map.setView([lat,lng],Math.max(17,map.getZoom()),{animate:false});
+            marker.openPopup();
+            // Klavyeyle açıldıysa odak penceredeki bağlantılara geçer, kapanınca listeye döner.
+            if(!event.detail)popup.querySelector('a').focus({preventScroll:true});
+          };
+          marker.on('popupopen',event=>{event.popup.getElement().querySelector('.leaflet-popup-close-button')?.setAttribute('aria-label','Kapat');row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
+          marker.on('popupclose',event=>{
+            row.removeAttribute('aria-current');
+            if(event.popup.getElement()?.contains(document.activeElement))row.focus();
+          });
           list.append(row);
         });
         map.fitBounds(layer.getBounds(),{padding:[16,16],maxZoom:15,animate:false});

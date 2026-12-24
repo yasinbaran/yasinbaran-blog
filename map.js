@@ -1,67 +1,100 @@
 async function initMap() {
   const get = id => document.getElementById(id);
-  const [data,guides]=await Promise.all(['countries.json','guides.json'].map(file=>fetch(file).then(r=>r.json())));
-  for(const row of data) if(guides[row[0]])row[1]=guides[row[0]].name;
-  data.sort((a,b) => a[1].localeCompare(b[1], "tr"));
-  const initial=Object.keys(guides).filter(code=>!guides[code].planned);
-  const additions = ["CZE","SVK","AUT","HUN"];
-  const planned=new Set(Object.keys(guides).filter(code=>guides[code].planned));
-  const key = "yasin-travel-v3";
-  const previous = localStorage.getItem("yasin-travel-v2");
-  const saved = localStorage.getItem(key);
-  const selected = new Set(saved ? JSON.parse(saved) : previous ? [...JSON.parse(previous), ...additions] :
-    [...initial, ...JSON.parse(localStorage.getItem("yasin-travel-v1") || "[]")]);
-  let editing = false;
-  const rows = data.map(([code,name,d]) => {
-    const path = document.createElementNS("http://www.w3.org/2000/svg","path");
-    path.setAttribute("d", d);
-    path.dataset.code = code;
-    const hasGuide = initial.includes(code);
-    path.classList.toggle("guide-country",hasGuide);
-    path.classList.toggle("future-country",planned.has(code));
-    const button = document.createElement("button");
-    button.textContent = name;
-    path.onpointerenter = () => get("place").textContent = name;
-    path.onclick = button.onclick = () => {
-      get("place").textContent = name;
-      if (!editing) {
-        if (hasGuide || planned.has(code)) location.href = guideUrl(guides[code].name);
-        return;
-      }
-      if (selected.has(code)) selected.delete(code);
-      else selected.add(code);
-      render();
-      try { localStorage.setItem(key, JSON.stringify([...selected])); }
-      catch { alert("Harita kaydedilemedi."); }
-    };
-    get("world").append(path);
-    get("choices").append(button);
-    return {code,name,path,button};
-  });
-  function render() {
-    const names = [];
-    for (const {code,name,path,button} of rows) {
-      const active = selected.has(code);
-      path.classList.toggle("seen",active);
-      button.setAttribute("aria-pressed",String(active));
-      if (active) names.push(name);
+  const [data,guides] = await Promise.all(['countries.json','guides.json'].map(file=>fetch(file).then(r=>r.json())));
+  const world = get("world");
+  const legend = [...get("place").childNodes];
+  const svg = name => document.createElementNS("http://www.w3.org/2000/svg",name);
+  const label = guide => guide.name + (guide.planned ? " · Gezeceğim" : " · Gezdim");
+  // Ülkenin en büyük parçasının ortası: uzak adalar ve tarih çizgisi merkezi kaydırmaz.
+  const center = path => {
+    const probe = svg("path");
+    world.append(probe);
+    const boxes = path.getAttribute("d").split(/(?=M)/).map(part => {
+      probe.setAttribute("d",part);
+      return probe.getBBox();
+    });
+    probe.remove();
+    const {x,y,width,height} = boxes.reduce((a,b) => b.width*b.height > a.width*a.height ? b : a);
+    return {x:x+width/2,y:y+height/2};
+  };
+  const rows = [];
+  for (const [code,,d] of data) {
+    const path = svg("path");
+    path.setAttribute("d",d);
+    const guide = guides[code];
+    if (!guide) {
+      path.setAttribute("aria-hidden","true");
+      world.append(path);
+      continue;
     }
-    get("total").textContent = names.length ? names.length + " ülke" : "Seyahat haritam";
-    get("visited").textContent = names.join(" · ") || "Henüz işaretlenmiş bir ülke yok.";
+    path.classList.add(guide.planned ? "planned" : "seen");
+    const link = svg("a");
+    link.setAttribute("href",guideUrl(guide.name));
+    link.setAttribute("aria-label",label(guide));
+    link.setAttribute("tabindex","-1");
+    link.append(path);
+    world.append(link);
+    const row = {guide,link,d,...center(path)};
+    link.onpointerenter = () => get("place").textContent = label(guide);
+    link.onfocus = () => focusOn(row);
+    link.onblur = reset;
+    rows.push(row);
   }
-  get("edit").onclick = () => {
-    editing = !editing;
-    get("picker").hidden = !editing;
-    get("world").classList.toggle("editing",editing);
-    get("place").textContent = editing ? "Ülke ekle veya kaldır" : "Yeşil · Gezdim　 Turuncu · Gezeceğim";
-    get("edit").textContent = editing ? "Bitti" : "Haritayı düzenle";
-    get("edit").setAttribute("aria-pressed", String(editing));
-    if (editing) get("search").focus();
+  rows.sort((a,b) => a.guide.name.localeCompare(b.guide.name,"tr"));
+
+  // Klavye: harita tek sekme durağıdır, ülkeler arasında ok tuşlarıyla gezilir.
+  const outline = svg("path"), ring = svg("circle");
+  for (const el of [outline,ring]) {
+    el.setAttribute("class","marker");
+    el.setAttribute("aria-hidden","true");
+    world.append(el);
+  }
+  ring.setAttribute("r","11");
+  let current = rows.find(row => row.guide.name === "Türkiye") || rows[0];
+  current.link.setAttribute("tabindex","0");
+  function reset() { get("place").replaceChildren(...legend); }
+  function focusOn(row) {
+    current.link.setAttribute("tabindex","-1");
+    current = row;
+    row.link.setAttribute("tabindex","0");
+    outline.setAttribute("d",row.d);
+    ring.setAttribute("cx",row.x);
+    ring.setAttribute("cy",row.y);
+    get("place").textContent = label(row.guide);
+  }
+  const arrows = {ArrowRight:[1,0],ArrowLeft:[-1,0],ArrowDown:[0,1],ArrowUp:[0,-1]};
+  world.onpointerleave = reset;
+  world.onkeydown = event => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    let target;
+    if (arrows[event.key]) {
+      const [h,v] = arrows[event.key];
+      let best = Infinity;
+      for (const row of rows) {
+        const x = row.x-current.x, y = row.y-current.y;
+        const ahead = x*h+y*v, aside = Math.abs(x*v)+Math.abs(y*h);
+        if (row !== current && ahead > 0 && ahead >= aside/2 && ahead+aside*2 < best) {
+          best = ahead+aside*2;
+          target = row;
+        }
+      }
+    } else if (event.key === "Home") target = rows[0];
+    else if (event.key === "End") target = rows.at(-1);
+    else if (/^\p{L}$/u.test(event.key)) {
+      const letter = event.key.toLocaleLowerCase("tr"), start = rows.indexOf(current)+1;
+      target = [...rows.slice(start),...rows.slice(0,start)].find(row => row.guide.name.toLocaleLowerCase("tr").startsWith(letter));
+    } else return;
+    event.preventDefault();
+    target?.link.focus({preventScroll:true});
   };
-  get("search").oninput = e => {
-    const query = e.target.value.trim().toLocaleLowerCase("tr");
-    for (const {name,button} of rows) button.hidden = !name.toLocaleLowerCase("tr").includes(query);
-  };
-  render();
+
+  const visited = rows.filter(row => !row.guide.planned);
+  get("total").textContent = visited.length + " ülke";
+  get("visited").replaceChildren(...visited.flatMap(({guide},i) => {
+    const link = document.createElement("a");
+    link.href = guideUrl(guide.name);
+    link.textContent = guide.name;
+    return i ? [" · ",link] : [link];
+  }));
 }
 initMap().catch(() => document.getElementById("total").textContent = "Harita yüklenemedi.");

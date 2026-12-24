@@ -8,8 +8,8 @@
   <link rel="icon" href="simge.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="simge.png">
   <title>Keşifler — Yasin Baran</title>
-  <link rel="stylesheet" href="style.css?v=sayfa1">
-  <script src="app.js?v=sayfa1" defer></script>
+  <link rel="stylesheet" href="style.css?v=okunur1">
+  <script src="app.js?v=okunur1" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -41,12 +41,11 @@
 <a href="#planlar" data-list="planned">Gezeceğim ülkeler <b>173</b></a>
 </div>
 <section class="atlas">
-<div class="tools"><strong id="total" aria-live="polite">Harita yükleniyor…</strong><button id="edit" class="pill" aria-pressed="false">Haritayı düzenle</button></div>
-<div id="picker" hidden><label>Ülke veya bölge ara <input type="search" id="search" placeholder="Örn. Türkiye"></label><div id="choices"></div></div>
-<svg id="world" viewBox="0 0 1080 450" aria-label="Seyahat haritası"></svg>
-<div class="tools"><span id="place">Yeşil · Gezdim　 Turuncu · Gezeceğim</span><small><a href="https://www.naturalearthdata.com/">Natural Earth</a></small></div>
+<strong id="total">Harita yükleniyor…</strong>
+<svg id="world" viewBox="0 0 1080 450" role="group" aria-label="Seyahat haritası" aria-describedby="map-help"></svg>
+<div class="tools"><span id="place"><span class="legend">Gezdim</span><span class="legend planned">Gezeceğim</span></span><small><a href="https://www.naturalearthdata.com/">Natural Earth</a></small></div>
+<p id="map-help" class="map-help">Klavyeyle: ok tuşlarıyla ülkeler arasında gez, bir harfe basarak o harfle başlayan ülkeye atla, Enter ile rehberi aç.</p>
 <div id="visited"></div>
-<p class="week-note">Düzenleme modunda haritaya veya listedeki ülkeye dokunarak ekle ya da kaldır. Seçimler yalnızca bu tarayıcıda saklanır.</p>
 </section>
 <section id="rehberler">
 <div class="tools"><div><small>SEYAHAT REHBERLERİ</small><h2>Gezdiğim ülkeler</h2></div>
@@ -57,7 +56,7 @@
 <div id="plan-count" role="status"></div>
 <div id="cards"></div>
 </section>
-<script src="travel.js?v=sayfa1" defer></script><script src="map.js?v=sayfa1" defer></script></main>
+<script src="travel.js?v=okunur1" defer></script><script src="map.js?v=okunur1" defer></script></main>
   <footer class="site-footer">
     <div class="footer-inner"><span>© <span data-current-year></span> Yasin Baran</span><a href="gizlilik.html">Gizlilik</a><span>Yavaşla · fark et · devam et</span></div>
   </footer>
