@@ -135,7 +135,7 @@ def article(code, guide):
             near = sorted((camp for camp in camps if city in camp['near']), key=lambda camp: camp['near'][city])
             if near:
                 out.append('<h3>%s çevresi</h3><p>%s.</p>' % (escape(city), escape(', '.join(camp['name'] for camp in near))))
-        out.append('<p>Yerler yerinde denenmedi, gitmeden önce açık olduklarını ve karavan kabul ettiklerini işletmeye sor. Veriler © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
+        out.append('<p>Yerler yerinde denenmedi, gitmeden önce açık olduklarını ve karavan kabul ettiklerini işletmeye sorunuz. Veriler © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
     out.append('<section class="flavours"><div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p>%s</p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p>%s</p></div></section>' % (
         escape(guide['food']), escape(guide['drink'])))
     return '\n'.join(out)

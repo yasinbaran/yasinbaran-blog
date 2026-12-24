@@ -225,7 +225,7 @@
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     const layer=L.featureGroup().addTo(map);
     const filters=box.querySelector('.map-picks'),list=box.querySelector('.atlas-list'),scope=box.querySelector('.route-scope'),atlas=box.querySelector('.atlas');
-    box.querySelector('.atlas-source').append('Yerler açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sor. Veriler © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+    box.querySelector('.atlas-source').append('Yerler açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sorunuz. Veriler © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
     let city;
     function place(camp,number,all){
       const color=CAMPS[camp.kind],kind=camp.kind+' alanı',at=camp.at.join(',');
