@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Gocław gezintisi",
+    "kind": "Yürüyüş",
+    "place": "Varşova",
+    "km": 7.4,
+    "loop": true,
+    "note": "Varşova’nın Gocław semtinde başladığı yere dönen yürüyüş.",
+    "file": "goclaw-gezintisi.gpx",
+    "osm": [
+      13662563
+    ]
+  },
+  {
+    "name": "Międzylesie parkuru",
+    "kind": "Koşu",
+    "place": "Varşova",
+    "km": 5.0,
+    "loop": true,
+    "note": "Kentin doğusundaki Międzylesie’de beş kilometrelik koşu halkası.",
+    "file": "miedzylesie-parkuru.gpx",
+    "osm": [
+      5710689
+    ]
+  }
+]

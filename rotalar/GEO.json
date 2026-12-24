@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Mtatsminda’dan Narikala’ya",
+    "kind": "Yürüyüş",
+    "place": "Tiflis",
+    "km": 3.7,
+    "loop": false,
+    "note": "Mtatsminda Parkı’ndan Narikala Kalesi’ne sırt boyunca uzanan kısa kent yürüyüşü.",
+    "file": "mtatsminda-dan-narikala-ya.gpx",
+    "osm": [
+      15081599
+    ]
+  },
+  {
+    "name": "Mtatsminda’dan Kojori’ye",
+    "kind": "Yürüyüş",
+    "place": "Tiflis",
+    "km": 10.0,
+    "loop": false,
+    "note": "Tiflis’in kent ormanı patikalarını kullanarak Kojori’ye gider. Dönüş ulaşımını önceden ayarla.",
+    "file": "mtatsminda-dan-kojori-ye.gpx",
+    "osm": [
+      15658326
+    ]
+  }
+]

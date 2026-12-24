@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Csillaghegy’den Budapeşte’ye",
+    "kind": "Yürüyüş",
+    "place": "Budapeşte",
+    "km": 13.4,
+    "loop": false,
+    "note": "Rómaifürdő, Aquincum ve Óbuda üzerinden merkeze inen Sultanlar Yolu etabı.",
+    "file": "csillaghegy-den-budapeste-ye.gpx",
+    "osm": [
+      16122509
+    ]
+  },
+  {
+    "name": "Szilas deresi yolu",
+    "kind": "Bisiklet",
+    "place": "Budapeşte’nin doğusu",
+    "km": 9.3,
+    "loop": false,
+    "note": "Szilas deresini izleyen bisiklet yolu.",
+    "file": "szilas-deresi-yolu.gpx",
+    "osm": [
+      7200741
+    ]
+  },
+  {
+    "name": "Vadaskert arazi koşusu",
+    "kind": "Koşu",
+    "place": "Buda tepeleri",
+    "km": 5.6,
+    "loop": true,
+    "note": "Yeşil işaretli, yaklaşık 160 metre tırmanışlı arazi koşusu halkası.",
+    "file": "vadaskert-arazi-kosusu.gpx",
+    "osm": [
+      21858979
+    ]
+  }
+]

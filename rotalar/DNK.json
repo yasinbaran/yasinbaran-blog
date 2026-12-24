@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Rudersdal turu",
+    "kind": "Yürüyüş",
+    "place": "Kopenhag’ın kuzeyi",
+    "km": 42.2,
+    "loop": true,
+    "note": "Rudersdal’ı dolaşan uzun halka. Tamamı bir maraton boyunda, bir bölümünü seçmek daha rahat.",
+    "file": "rudersdal-turu.gpx",
+    "osm": [
+      3148175
+    ]
+  },
+  {
+    "name": "Gentofte Gölü çevresi",
+    "kind": "Koşu",
+    "place": "Gentofte",
+    "km": 3.3,
+    "loop": true,
+    "note": "Gentofte Gölü’nün çevresini dolaşan kısa parkur. Birkaç tur atarak uzatabilirsin.",
+    "file": "gentofte-golu-cevresi.gpx",
+    "osm": [
+      1863793
+    ]
+  }
+]

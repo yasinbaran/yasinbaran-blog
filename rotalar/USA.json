@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Shore Trail",
+    "kind": "Yürüyüş",
+    "place": "Palisades, New Jersey",
+    "km": 19.6,
+    "loop": false,
+    "note": "Hudson Nehri’nin New Jersey kıyısında, Palisades kayalıklarının altından kuzeye gider. Taşlı bölümler için sağlam ayakkabı seç.",
+    "file": "shore-trail.gpx",
+    "osm": [
+      3889867
+    ]
+  },
+  {
+    "name": "Battery Park’tan Inwood’a",
+    "kind": "Koşu",
+    "place": "Manhattan",
+    "km": 21.8,
+    "loop": false,
+    "note": "Hudson kıyısını izleyen asfalt yol. Battery Park, Hudson River Park ve Riverside Park’tan geçer, istediğin yerde metroya çıkabilirsin.",
+    "file": "battery-park-tan-inwood-a.gpx",
+    "osm": [
+      14533868
+    ]
+  }
+]

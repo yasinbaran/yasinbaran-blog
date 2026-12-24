@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Büyük Saray turu",
+    "kind": "Yürüyüş",
+    "place": "Bogesund, Vaxholm çevresi",
+    "km": 8.5,
+    "loop": true,
+    "note": "Stockholm’ün kuzeydoğusundaki Bogesund’da başladığı yere dönen yürüyüş.",
+    "file": "buyuk-saray-turu.gpx",
+    "osm": [
+      13350472
+    ]
+  },
+  {
+    "name": "Fornstigen",
+    "kind": "Yürüyüş",
+    "place": "Ekerö çevresi",
+    "km": 19.2,
+    "loop": true,
+    "note": "Stockholm’ün batısında başladığı yere dönen uzun yürüyüş. Tam bir gün ayır.",
+    "file": "fornstigen.gpx",
+    "osm": [
+      3403612
+    ]
+  },
+  {
+    "name": "Granholm parkuru",
+    "kind": "Koşu",
+    "place": "Stockholm’ün kuzeyi",
+    "km": 3.1,
+    "loop": true,
+    "note": "Kısa bir antrenmana uygun, başladığı yere dönen koşu parkuru.",
+    "file": "granholm-parkuru.gpx",
+    "osm": [
+      2378492
+    ]
+  }
+]

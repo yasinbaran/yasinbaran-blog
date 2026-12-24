@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Papagou’dan Prosilio’ya",
+    "kind": "Yürüyüş",
+    "place": "Hymettos Dağı",
+    "km": 4.4,
+    "loop": false,
+    "note": "Atina’nın doğusundaki Hymettos Dağı’nı aşan 5 numaralı patika. Yaz sıcağında öğle saatlerinden kaçın.",
+    "file": "papagou-dan-prosilio-ya.gpx",
+    "osm": [
+      6926508
+    ]
+  },
+  {
+    "name": "Kareas’tan Koropi yönüne",
+    "kind": "Yürüyüş",
+    "place": "Hymettos Dağı",
+    "km": 8.2,
+    "loop": false,
+    "note": "Hymettos’un güneyinde, Kareas’tan dağın öbür yakasına geçen 18 numaralı patika.",
+    "file": "kareas-tan-koropi-yonune.gpx",
+    "osm": [
+      19739081
+    ]
+  },
+  {
+    "name": "Atina Klasik Maratonu yolu",
+    "kind": "Koşu",
+    "place": "Marathon–Atina",
+    "km": 42.2,
+    "loop": false,
+    "note": "Marathon’dan Panathenaic Stadyumu’na uzanan maraton parkuru. Yarış günü dışında yollar trafiğe açık, bu yüzden bölüm bölüm düşün.",
+    "file": "atina-klasik-maratonu-yolu.gpx",
+    "osm": [
+      9705303
+    ]
+  }
+]

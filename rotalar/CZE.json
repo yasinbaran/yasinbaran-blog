@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Baba ve Šárka turu",
+    "kind": "Yürüyüş",
+    "place": "Prag",
+    "km": 18.3,
+    "loop": true,
+    "note": "Prag’ın kuzeybatısındaki Baba ve Šárka çevresini dolaşan kırmızı işaretli halka.",
+    "file": "baba-ve-sarka-turu.gpx",
+    "osm": [
+      67324
+    ]
+  },
+  {
+    "name": "Loreta’dan Hájek’e",
+    "kind": "Yürüyüş",
+    "place": "Prag",
+    "km": 16.3,
+    "loop": false,
+    "note": "Hradčany’deki Loreta’dan batıdaki Hájek’e giden eski hac yolu. Dönüş ulaşımını önceden planla.",
+    "file": "loreta-dan-hajek-e.gpx",
+    "osm": [
+      1571254
+    ]
+  },
+  {
+    "name": "Kunratice deresi yolu",
+    "kind": "Bisiklet",
+    "place": "Prag’ın güneyi",
+    "km": 11.5,
+    "loop": false,
+    "note": "A22 numaralı bisiklet rotasının Kunratice deresi yönündeki işaretli bölümü.",
+    "file": "kunratice-deresi-yolu.gpx",
+    "osm": [
+      14950
+    ]
+  }
+]

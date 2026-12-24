@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Bratislava’dan Čunovo’ya",
+    "kind": "Yürüyüş",
+    "place": "Bratislava",
+    "km": 20.6,
+    "loop": false,
+    "note": "Sultanlar Yolu’nun Petržalka ve Rusovce üzerinden Čunovo’ya inen etabı.",
+    "file": "bratislava-dan-cunovo-ya.gpx",
+    "osm": [
+      16119913
+    ]
+  },
+  {
+    "name": "Tuna kıyısı turu",
+    "kind": "Koşu",
+    "place": "Bratislava",
+    "km": 10.1,
+    "loop": true,
+    "note": "Tuna kıyısındaki gezinti yollarını kullanıp başladığı yere dönen koşu.",
+    "file": "tuna-kiyisi-turu.gpx",
+    "osm": [
+      11922931
+    ]
+  },
+  {
+    "name": "Draždiak gölleri",
+    "kind": "Koşu",
+    "place": "Petržalka",
+    "km": 4.3,
+    "loop": true,
+    "note": "Petržalka’daki Büyük ve Küçük Draždiak göllerinin çevresinde kısa koşu halkası.",
+    "file": "drazdiak-golleri.gpx",
+    "osm": [
+      3398507
+    ]
+  }
+]

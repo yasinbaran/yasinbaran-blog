@@ -155,7 +155,8 @@
   async function routeMap(box,code,country){
     const get=async path=>{const r=await fetch(root+'rotalar/'+path);if(!r.ok)throw new Error(path);return r};
     const routes=await (await get(code+'.json')).json();
-    box.innerHTML='<h2>Yürüyüş, bisiklet ve koşu rotaları</h2><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="route-info" aria-live="polite"></div><div class="atlas-source"></div></div>';
+    const kinds=Object.keys(KINDS).filter(k=>routes.some(r=>r.kind===k)),title=kinds.join(', ').replace(/, ([^,]*)$/,' ve $1').toLocaleLowerCase('tr');
+    box.innerHTML='<h2>'+title[0].toLocaleUpperCase('tr')+title.slice(1)+' rotaları</h2><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="route-info" aria-live="polite"></div><div class="atlas-source"></div></div>';
     const map=L.map(box.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
     L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
     map.getContainer().setAttribute('role','region');
@@ -213,6 +214,7 @@
       };
       filters.append(button);
     }
+    filters.hidden=kinds.length<2;
     filters.firstElementChild.click();
   }
   try {

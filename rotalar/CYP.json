@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Oroklini doğa yolu",
+    "kind": "Yürüyüş",
+    "place": "Oroklini",
+    "km": 7.3,
+    "loop": false,
+    "note": "Larnaka’nın kuzeydoğusundaki Oroklini köyünün tepelerini dolaşıp başlangıcın yakınına döner.",
+    "file": "oroklini-doga-yolu.gpx",
+    "osm": [
+      15089179
+    ]
+  }
+]

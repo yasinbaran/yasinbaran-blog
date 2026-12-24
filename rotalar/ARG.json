@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Bicisenda Sur",
+    "kind": "Bisiklet",
+    "place": "Buenos Aires",
+    "km": 6.6,
+    "loop": false,
+    "note": "Buenos Aires’in güneybatısındaki mahallelerden geçen bisiklet yolu.",
+    "file": "bicisenda-sur.gpx",
+    "osm": [
+      1404210
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Dachsrunde</name><desc>Aynı bölgede üç kilometreye yaklaşan kısa koşu halkası.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Dachsrunde</name><src>https://www.openstreetmap.org/relation/3966618</src><type>running</type><trkseg>
+<trkpt lat="52.603670" lon="13.496283"/>
+<trkpt lat="52.602473" lon="13.495076"/>
+<trkpt lat="52.601983" lon="13.494577"/>
+<trkpt lat="52.601498" lon="13.494088"/>
+<trkpt lat="52.601033" lon="13.495195"/>
+<trkpt lat="52.600383" lon="13.496719"/>
+<trkpt lat="52.600355" lon="13.496748"/>
+<trkpt lat="52.600303" lon="13.496800"/>
+<trkpt lat="52.600102" lon="13.496852"/>
+<trkpt lat="52.600077" lon="13.496856"/>
+<trkpt lat="52.599221" lon="13.496989"/>
+<trkpt lat="52.599124" lon="13.497004"/>
+<trkpt lat="52.599045" lon="13.497017"/>
+<trkpt lat="52.598711" lon="13.497069"/>
+<trkpt lat="52.595156" lon="13.497647"/>
+<trkpt lat="52.595152" lon="13.497837"/>
+<trkpt lat="52.595116" lon="13.499076"/>
+<trkpt lat="52.595069" lon="13.499969"/>
+<trkpt lat="52.595030" lon="13.500328"/>
+<trkpt lat="52.595041" lon="13.500597"/>
+<trkpt lat="52.595662" lon="13.502255"/>
+<trkpt lat="52.596152" lon="13.503419"/>
+<trkpt lat="52.596576" lon="13.504586"/>
+<trkpt lat="52.596620" lon="13.504708"/>
+<trkpt lat="52.597463" lon="13.504113"/>
+<trkpt lat="52.599707" lon="13.502505"/>
+<trkpt lat="52.600198" lon="13.502152"/>
+<trkpt lat="52.600404" lon="13.502017"/>
+<trkpt lat="52.600486" lon="13.501990"/>
+<trkpt lat="52.600697" lon="13.501829"/>
+<trkpt lat="52.600736" lon="13.501782"/>
+<trkpt lat="52.600783" lon="13.501731"/>
+<trkpt lat="52.601956" lon="13.500891"/>
+<trkpt lat="52.603367" lon="13.499901"/>
+<trkpt lat="52.603655" lon="13.499601"/>
+<trkpt lat="52.603778" lon="13.499422"/>
+<trkpt lat="52.603819" lon="13.499339"/>
+<trkpt lat="52.603941" lon="13.499059"/>
+<trkpt lat="52.604182" lon="13.498178"/>
+<trkpt lat="52.604192" lon="13.498103"/>
+<trkpt lat="52.604213" lon="13.498005"/>
+<trkpt lat="52.604228" lon="13.497946"/>
+<trkpt lat="52.604296" lon="13.497660"/>
+<trkpt lat="52.604381" lon="13.497416"/>
+<trkpt lat="52.604481" lon="13.497200"/>
+<trkpt lat="52.604493" lon="13.497165"/>
+<trkpt lat="52.604503" lon="13.497137"/>
+<trkpt lat="52.604485" lon="13.497119"/>
+<trkpt lat="52.603670" lon="13.496283"/>
+</trkseg></trk>
+</gpx>

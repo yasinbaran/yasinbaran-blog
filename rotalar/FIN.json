@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Rovaniemi’den Kutup Dairesi’ne",
+    "kind": "Bisiklet",
+    "place": "Rovaniemi",
+    "km": 7.8,
+    "loop": false,
+    "note": "Kent merkezinden Kutup Dairesi yönüne giden 1 numaralı ana bisiklet rotası.",
+    "file": "rovaniemi-den-kutup-dairesi-ne.gpx",
+    "osm": [
+      15756351
+    ]
+  },
+  {
+    "name": "Rovaniemi’den Alakorkalo’ya",
+    "kind": "Bisiklet",
+    "place": "Rovaniemi",
+    "km": 3.1,
+    "loop": false,
+    "note": "Merkezden Alakorkalo yönüne giden kısa bisiklet rotası.",
+    "file": "rovaniemi-den-alakorkalo-ya.gpx",
+    "osm": [
+      15755762
+    ]
+  }
+]

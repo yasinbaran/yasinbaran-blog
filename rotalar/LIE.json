@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Sücka’dan Vaduz’a",
+    "kind": "Yürüyüş",
+    "place": "Via Alpina",
+    "km": 11.4,
+    "loop": false,
+    "note": "Via Alpina’nın Sücka’dan Gaflei üzerinden Vaduz’a inen etabı. Uzun iniş için sağlam ayakkabı seç.",
+    "file": "sucka-dan-vaduz-a.gpx",
+    "osm": [
+      3989387
+    ]
+  }
+]

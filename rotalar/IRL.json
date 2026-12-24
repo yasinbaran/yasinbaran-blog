@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Howth kayalık yolu",
+    "kind": "Yürüyüş",
+    "place": "Howth",
+    "km": 7.8,
+    "loop": true,
+    "note": "Howth tren istasyonundan başlayıp kıyı kayalıkları üzerinden dönen yürüyüş. Rüzgârlı günlerde kenardan uzak dur.",
+    "file": "howth-kayalik-yolu.gpx",
+    "osm": [
+      10813065
+    ]
+  },
+  {
+    "name": "Bog of the Frogs turu",
+    "kind": "Yürüyüş",
+    "place": "Howth",
+    "km": 12.2,
+    "loop": true,
+    "note": "Howth yarımadasını dolaşan işaretli rotaların en uzunu.",
+    "file": "bog-of-the-frogs-turu.gpx",
+    "osm": [
+      6744693
+    ]
+  },
+  {
+    "name": "Dodder Yeşil Yolu",
+    "kind": "Bisiklet",
+    "place": "Dublin",
+    "km": 7.9,
+    "loop": false,
+    "note": "Dodder Nehri boyunca Dublin’in güneybatısına giden yol.",
+    "file": "dodder-yesil-yolu.gpx",
+    "osm": [
+      17191205
+    ]
+  }
+]

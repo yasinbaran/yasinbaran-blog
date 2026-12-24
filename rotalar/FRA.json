@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Georges-Valbon Parkı",
+    "kind": "Yürüyüş",
+    "place": "Paris’in kuzeyi",
+    "km": 12.9,
+    "loop": true,
+    "note": "Paris’in kuzeyindeki geniş Georges-Valbon Parkı’nı dolaşıp başladığı yere döner.",
+    "file": "georges-valbon-parki.gpx",
+    "osm": [
+      14965224
+    ]
+  },
+  {
+    "name": "Nogent’te Art Nouveau",
+    "kind": "Yürüyüş",
+    "place": "Nogent-sur-Marne",
+    "km": 9.0,
+    "loop": true,
+    "note": "Marne yamaçlarındaki Art Nouveau yapıları gezdiren kent yürüyüşü.",
+    "file": "nogent-te-art-nouveau.gpx",
+    "osm": [
+      20398561
+    ]
+  },
+  {
+    "name": "Raymond Poulidor bisiklet halkası",
+    "kind": "Bisiklet",
+    "place": "Vincennes Ormanı",
+    "km": 3.1,
+    "loop": true,
+    "note": "Paris’in doğusunda turlanarak kullanılan kısa bisiklet halkası.",
+    "file": "raymond-poulidor-bisiklet-halkasi.gpx",
+    "osm": [
+      163266
+    ]
+  }
+]

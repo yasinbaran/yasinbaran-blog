@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Qixing Dağı çevresi",
+    "kind": "Yürüyüş",
+    "place": "Yangmingshan",
+    "km": 12.9,
+    "loop": true,
+    "note": "Taipei’nin kuzeyindeki Qixing Dağı’nın çevresini dolaşan, araç yolundan ayrılmış yürüyüş halkası.",
+    "file": "qixing-dagi-cevresi.gpx",
+    "osm": [
+      9579127
+    ]
+  },
+  {
+    "name": "Taipei çevre turu",
+    "kind": "Bisiklet",
+    "place": "Taipei",
+    "km": 66.7,
+    "loop": true,
+    "note": "Kenti bisikletle çevreleyen uzun halka. Tamamını tek günde bitirmek yerine bölebilirsin.",
+    "file": "taipei-cevre-turu.gpx",
+    "osm": [
+      19140471
+    ]
+  }
+]

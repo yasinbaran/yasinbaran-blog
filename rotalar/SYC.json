@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Le Niol’den Mare aux Cochons’a",
+    "kind": "Yürüyüş",
+    "place": "Mahé",
+    "km": 4.7,
+    "loop": false,
+    "note": "Mahé’nin dağlık iç kesiminde orman yürüyüşü. Yağmur sonrası zemin kayganlaşır.",
+    "file": "le-niol-den-mare-aux-cochons-a.gpx",
+    "osm": [
+      13810484
+    ]
+  },
+  {
+    "name": "Casse Dent Patikası",
+    "kind": "Yürüyüş",
+    "place": "Mahé",
+    "km": 2.8,
+    "loop": false,
+    "note": "Morne Seychellois Milli Parkı çevresinde kısa orman patikası.",
+    "file": "casse-dent-patikasi.gpx",
+    "osm": [
+      13810485
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Pääsküla bataklığı",
+    "kind": "Yürüyüş",
+    "place": "Tallinn",
+    "km": 4.8,
+    "loop": true,
+    "note": "Tallinn’in güney ucundaki Pääsküla bataklığında başladığı yere dönen doğa yolu.",
+    "file": "paaskula-batakligi.gpx",
+    "osm": [
+      7337977
+    ]
+  },
+  {
+    "name": "Tabasalu doğa yolu",
+    "kind": "Yürüyüş",
+    "place": "Tabasalu",
+    "km": 3.3,
+    "loop": true,
+    "note": "Tallinn’in batısında, Tabasalu’da kısa doğa halkası.",
+    "file": "tabasalu-doga-yolu.gpx",
+    "osm": [
+      6677886
+    ]
+  },
+  {
+    "name": "Laagri’den Saue’ye",
+    "kind": "Bisiklet",
+    "place": "Tallinn’in güneybatısı",
+    "km": 9.7,
+    "loop": false,
+    "note": "Laagri ile Saue arasındaki bisiklet yolu.",
+    "file": "laagri-den-saue-ye.gpx",
+    "osm": [
+      6679089
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Santiago STC1 turu",
+    "kind": "Yürüyüş",
+    "place": "Santiago Adası",
+    "km": 8.2,
+    "loop": true,
+    "note": "Praia’nın batısında başladığı yere dönen işaretli ada yürüyüşü. Gölge az olabilir, suyunu yanında taşı.",
+    "file": "santiago-stc1-turu.gpx",
+    "osm": [
+      14327959
+    ]
+  },
+  {
+    "name": "Santiago STL5 rotası",
+    "kind": "Yürüyüş",
+    "place": "Santiago Adası",
+    "km": 13.3,
+    "loop": false,
+    "note": "Adanın iç kesiminden güneye inen uzun yürüyüş. Dönüş ulaşımını önceden ayarla.",
+    "file": "santiago-stl5-rotasi.gpx",
+    "osm": [
+      14321001
+    ]
+  }
+]

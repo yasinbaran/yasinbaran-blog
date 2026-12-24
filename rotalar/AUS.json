@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Manly’den Spit Köprüsü’ne",
+    "kind": "Yürüyüş",
+    "place": "Sidney",
+    "km": 7.9,
+    "loop": false,
+    "note": "Manly’den liman kıyısını izleyerek Spit Köprüsü’ne uzanan sahil yürüyüşü.",
+    "file": "manly-den-spit-koprusu-ne.gpx",
+    "osm": [
+      12317119
+    ]
+  },
+  {
+    "name": "Cooks to Cove GreenWay",
+    "kind": "Bisiklet",
+    "place": "Sidney’in iç batısı",
+    "km": 5.8,
+    "loop": false,
+    "note": "Cooks Nehri ile Iron Cove’u bağlayan yeşil koridor. Bazı bölümleri yayalarla ortak.",
+    "file": "cooks-to-cove-greenway.gpx",
+    "osm": [
+      942425
+    ]
+  },
+  {
+    "name": "Bay Run",
+    "kind": "Koşu",
+    "place": "Iron Cove",
+    "km": 6.8,
+    "loop": false,
+    "note": "Iron Cove koyunun çevresini dolaşan, koşucuların çok kullandığı halka.",
+    "file": "bay-run.gpx",
+    "osm": [
+      2140521
+    ]
+  }
+]

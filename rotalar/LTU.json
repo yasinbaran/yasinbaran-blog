@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Park patikası L11",
+    "kind": "Yürüyüş",
+    "place": "Vilnius",
+    "km": 7.7,
+    "loop": false,
+    "note": "Vilnius merkezindeki parkları birbirine bağlayan L11 işaretli yürüyüş.",
+    "file": "park-patikasi-l11.gpx",
+    "osm": [
+      19126285
+    ]
+  }
+]

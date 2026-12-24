@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Bukit Kiara ana turu",
+    "kind": "Yürüyüş",
+    "place": "Kuala Lumpur",
+    "km": 4.0,
+    "loop": true,
+    "note": "Büyük bölümü asfalt, yaklaşık 135 metre tırmanışlı ve yeni başlayanlara uygun orman halkası.",
+    "file": "bukit-kiara-ana-turu.gpx",
+    "osm": [
+      19353291
+    ]
+  },
+  {
+    "name": "Perdana Botanik Bahçesi",
+    "kind": "Yürüyüş",
+    "place": "Kuala Lumpur",
+    "km": 3.9,
+    "loop": true,
+    "note": "Kent merkezine yakın Perdana Botanik Bahçesi’ni dolaşan gezinti.",
+    "file": "perdana-botanik-bahcesi.gpx",
+    "osm": [
+      20387133
+    ]
+  }
+]

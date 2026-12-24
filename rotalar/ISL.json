@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Vatnahringur",
+    "kind": "Yürüyüş",
+    "place": "Heiðmörk",
+    "km": 7.8,
+    "loop": true,
+    "note": "Reykjavík yakınındaki Heiðmörk’te mavi işaretli, başladığı yere dönen yürüyüş.",
+    "file": "vatnahringur.gpx",
+    "osm": [
+      17878243
+    ]
+  },
+  {
+    "name": "Strípshringur",
+    "kind": "Yürüyüş",
+    "place": "Heiðmörk",
+    "km": 4.0,
+    "loop": true,
+    "note": "Heiðmörk’teki turuncu işaretli kısa halka.",
+    "file": "stripshringur.gpx",
+    "osm": [
+      17872155
+    ]
+  },
+  {
+    "name": "Hafnarfjörður mavi yolu",
+    "kind": "Bisiklet",
+    "place": "Hafnarfjörður",
+    "km": 5.4,
+    "loop": false,
+    "note": "Ásvallabraut’tan Hafnarfjörður merkezinden geçerek Hrafnista’ya giden bisiklet rotası.",
+    "file": "hafnarfjordur-mavi-yolu.gpx",
+    "osm": [
+      16029441
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Vallvidrera’dan Sant Vicenç dels Horts’a",
+    "kind": "Yürüyüş",
+    "place": "Barselona çevresi",
+    "km": 13.5,
+    "loop": false,
+    "note": "Baixador de Vallvidrera’dan başlayıp Collserola tepelerini geçen Catalunya E19 etabı.",
+    "file": "vallvidrera-dan-sant-vicenc-dels-horts-a.gpx",
+    "osm": [
+      18727851
+    ]
+  },
+  {
+    "name": "Casa de Campo turu",
+    "kind": "Bisiklet",
+    "place": "Madrid",
+    "km": 12.0,
+    "loop": true,
+    "note": "Kentin batısındaki Casa de Campo parkında Puerta de Rodajos’tan başlayan bisiklet halkası.",
+    "file": "casa-de-campo-turu.gpx",
+    "osm": [
+      9518642
+    ]
+  },
+  {
+    "name": "Juan Carlos I Parkı turu",
+    "kind": "Bisiklet",
+    "place": "Madrid",
+    "km": 9.2,
+    "loop": true,
+    "note": "Madrid’in kuzeydoğusundaki Juan Carlos I Parkı’nda kısa ve başladığı yere dönen tur.",
+    "file": "juan-carlos-i-parki-turu.gpx",
+    "osm": [
+      5195695
+    ]
+  }
+]

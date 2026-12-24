@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Vrapče turu",
+    "kind": "Yürüyüş",
+    "place": "Medvednica",
+    "km": 21.8,
+    "loop": true,
+    "note": "Zagreb’in Vrapče semtinden Medvednica yamaçlarına çıkıp başladığı yere dönen uzun yürüyüş.",
+    "file": "vrapce-turu.gpx",
+    "osm": [
+      2806897
+    ]
+  },
+  {
+    "name": "Medvednica 14 numaralı patika",
+    "kind": "Yürüyüş",
+    "place": "Medvednica",
+    "km": 6.2,
+    "loop": false,
+    "note": "Zagreb’in kuzeyinden Medvednica Dağı’na tırmanan işaretli patika.",
+    "file": "medvednica-14-numarali-patika.gpx",
+    "osm": [
+      910963
+    ]
+  },
+  {
+    "name": "Sveta Nedelja turu",
+    "kind": "Bisiklet",
+    "place": "Zagreb’in batısı",
+    "km": 8.8,
+    "loop": true,
+    "note": "Sveta Nedelja’da tepe ve ovadan geçip başladığı yere dönen kısa bisiklet turu.",
+    "file": "sveta-nedelja-turu.gpx",
+    "osm": [
+      2173273
+    ]
+  }
+]

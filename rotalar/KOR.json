@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Seul Yolu 21. etap",
+    "kind": "Yürüyüş",
+    "place": "Bukhansan",
+    "km": 7.3,
+    "loop": false,
+    "note": "Seul’ü çevreleyen uzun yürüyüş yolunun Bukhansan eteklerindeki Dobong etabı.",
+    "file": "seul-yolu-21-etap.gpx",
+    "osm": [
+      17500297
+    ]
+  },
+  {
+    "name": "Mukdong deresi yolu",
+    "kind": "Bisiklet",
+    "place": "Seul",
+    "km": 2.4,
+    "loop": false,
+    "note": "Mukdong deresini izleyip Jungnang deresine bağlanan kısa bisiklet yolu.",
+    "file": "mukdong-deresi-yolu.gpx",
+    "osm": [
+      16289697
+    ]
+  },
+  {
+    "name": "Euljiro koşusu",
+    "kind": "Koşu",
+    "place": "Seul",
+    "km": 4.5,
+    "loop": true,
+    "note": "Seul’ün eski merkezindeki Euljiro’da başladığı yere dönen kent koşusu.",
+    "file": "euljiro-kosusu.gpx",
+    "osm": [
+      17601291
+    ]
+  }
+]

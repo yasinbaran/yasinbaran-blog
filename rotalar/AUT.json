@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Kahlenberg’den Stephansplatz’a",
+    "kind": "Yürüyüş",
+    "place": "Viyana",
+    "km": 17.5,
+    "loop": false,
+    "note": "Sultanlar Yolu’nun Kahlenberg’den Nussdorf ve Heiligenstadt üzerinden şehir merkezine inen etabı.",
+    "file": "kahlenberg-den-stephansplatz-a.gpx",
+    "osm": [
+      16051091
+    ]
+  },
+  {
+    "name": "Bisamberg çevresi",
+    "kind": "Bisiklet",
+    "place": "Viyana’nın kuzeyi",
+    "km": 17.9,
+    "loop": true,
+    "note": "Bisamberg Tepesi’nin çevresini dolaşıp başladığı yere dönen bisiklet turu.",
+    "file": "bisamberg-cevresi.gpx",
+    "osm": [
+      8524
+    ]
+  },
+  {
+    "name": "ecoplus turu",
+    "kind": "Koşu",
+    "place": "Viyana’nın güneyi",
+    "km": 5.4,
+    "loop": true,
+    "note": "Viyana’nın hemen güneyinde başladığı yere dönen beş kilometrelik koşu.",
+    "file": "ecoplus-turu.gpx",
+    "osm": [
+      7066052
+    ]
+  }
+]

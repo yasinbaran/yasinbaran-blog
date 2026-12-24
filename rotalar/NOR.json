@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Hvervenbukta turu",
+    "kind": "Yürüyüş",
+    "place": "Oslo’nun güneyi",
+    "km": 2.5,
+    "loop": true,
+    "note": "Oslofjord kıyısındaki Hvervenbukta’da kısa ve başladığı yere dönen gezinti.",
+    "file": "hvervenbukta-turu.gpx",
+    "osm": [
+      4495625
+    ]
+  },
+  {
+    "name": "Lysaker Nehri arazi koşusu",
+    "kind": "Koşu",
+    "place": "Oslo’nun batısı",
+    "km": 12.3,
+    "loop": true,
+    "note": "Lysaker Nehri’ni izleyip başlangıcın yakınına dönen arazi koşusu. Islak havada zemin kayabilir.",
+    "file": "lysaker-nehri-arazi-kosusu.gpx",
+    "osm": [
+      6293067
+    ]
+  }
+]

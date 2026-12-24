@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Dworp yürüyüşü",
+    "kind": "Yürüyüş",
+    "place": "Brüksel’in güneyi",
+    "km": 9.6,
+    "loop": true,
+    "note": "Dworp köyü çevresinde başladığı yere dönen işaretli yürüyüş.",
+    "file": "dworp-yuruyusu.gpx",
+    "osm": [
+      12688389
+    ]
+  },
+  {
+    "name": "Brüksel Yeşil Gezinti",
+    "kind": "Bisiklet",
+    "place": "Brüksel",
+    "km": 57.6,
+    "loop": true,
+    "note": "Kenti parklar ve yeşil alanlar üzerinden çevreleyen halka. Yürüyüşçülerle paylaşılıyor, istediğin bölümü seçebilirsin.",
+    "file": "bruksel-yesil-gezinti.gpx",
+    "osm": [
+      1165479
+    ]
+  },
+  {
+    "name": "Jette koşusu",
+    "kind": "Koşu",
+    "place": "Brüksel",
+    "km": 6.8,
+    "loop": false,
+    "note": "Jette ilçesindeki kırmızı işaretli koşu rotası.",
+    "file": "jette-kosusu.gpx",
+    "osm": [
+      11380631
+    ]
+  }
+]

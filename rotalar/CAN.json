@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Uptown Keşif Yürüyüşü",
+    "kind": "Yürüyüş",
+    "place": "Toronto",
+    "km": 7.4,
+    "loop": true,
+    "note": "Toronto’nun merkezinin kuzeyindeki mahalleleri gezdiren ve başladığı yere dönen yürüyüş.",
+    "file": "uptown-kesif-yuruyusu.gpx",
+    "osm": [
+      11870951
+    ]
+  },
+  {
+    "name": "Martin Goodman Yolu",
+    "kind": "Bisiklet",
+    "place": "Toronto",
+    "km": 21.1,
+    "loop": false,
+    "note": "Ontario Gölü kıyısını doğudan batıya izleyen, yürüyüşçülerle paylaşılan yol.",
+    "file": "martin-goodman-yolu.gpx",
+    "osm": [
+      139042
+    ]
+  }
+]

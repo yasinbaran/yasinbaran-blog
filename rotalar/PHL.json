@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Bitukang Manok turu",
+    "kind": "Bisiklet",
+    "place": "Pasig",
+    "km": 7.2,
+    "loop": true,
+    "note": "Pasig’de Parian deresini izleyen yollarla başladığı yere dönen kent turu.",
+    "file": "bitukang-manok-turu.gpx",
+    "osm": [
+      12301245
+    ]
+  }
+]

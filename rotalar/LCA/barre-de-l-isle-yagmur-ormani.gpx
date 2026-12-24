@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Barre de l’Isle yağmur ormanı</name><desc>Adanın orta sırtındaki yağmur ormanında kısa bir yürüyüş. Aynı yoldan dönülür.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Barre de l’Isle yağmur ormanı</name><src>https://www.openstreetmap.org/relation/9378778</src><type>hiking</type><trkseg>
+<trkpt lat="13.927000" lon="-60.957638"/>
+<trkpt lat="13.926689" lon="-60.957695"/>
+<trkpt lat="13.925716" lon="-60.957576"/>
+<trkpt lat="13.924639" lon="-60.957756"/>
+<trkpt lat="13.923447" lon="-60.958549"/>
+<trkpt lat="13.922268" lon="-60.958971"/>
+<trkpt lat="13.921022" lon="-60.959357"/>
+<trkpt lat="13.919200" lon="-60.959127"/>
+<trkpt lat="13.917762" lon="-60.959022"/>
+<trkpt lat="13.916567" lon="-60.959035"/>
+<trkpt lat="13.913991" lon="-60.958749"/>
+</trkseg></trk>
+</gpx>

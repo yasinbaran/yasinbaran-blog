@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Avala 1 numaralı patika",
+    "kind": "Yürüyüş",
+    "place": "Avala Dağı",
+    "km": 9.1,
+    "loop": true,
+    "note": "Belgrad’ın güneyindeki Avala Dağı’nda başladığı yere dönen orman yürüyüşü.",
+    "file": "avala-1-numarali-patika.gpx",
+    "osm": [
+      12091435
+    ]
+  },
+  {
+    "name": "Kalemegdan’dan Avala’ya",
+    "kind": "Yürüyüş",
+    "place": "Belgrad",
+    "km": 19.1,
+    "loop": false,
+    "note": "Sultanlar Yolu’nun Belgrad Kalesi’nden Avala’ya giden etabı. Kumodraž ve Beli Potok üzerinden geçer.",
+    "file": "kalemegdan-dan-avala-ya.gpx",
+    "osm": [
+      19873445
+    ]
+  }
+]

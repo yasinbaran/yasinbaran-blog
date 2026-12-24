@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Mount Obama Patikası",
+    "kind": "Yürüyüş",
+    "place": "Mount Obama",
+    "km": 2.5,
+    "loop": false,
+    "note": "Antigua’nın en yüksek noktası Mount Obama çevresindeki kısa ve dik patika.",
+    "file": "mount-obama-patikasi.gpx",
+    "osm": [
+      7167893
+    ]
+  }
+]

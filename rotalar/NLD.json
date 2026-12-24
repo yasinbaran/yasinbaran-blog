@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Aetsveld turu",
+    "kind": "Yürüyüş",
+    "place": "Weesp çevresi",
+    "km": 11.6,
+    "loop": true,
+    "note": "Fort Ossenmarkt ve Fort Uitermeer kalelerinin yakınından geçip başladığı yere dönen yürüyüş.",
+    "file": "aetsveld-turu.gpx",
+    "osm": [
+      1720970
+    ]
+  },
+  {
+    "name": "Ruigoord turu",
+    "kind": "Bisiklet",
+    "place": "Amsterdam",
+    "km": 23.7,
+    "loop": true,
+    "note": "Kentin batısındaki Ruigoord köyü yönüne gidip başladığı yere dönen bisiklet halkası.",
+    "file": "ruigoord-turu.gpx",
+    "osm": [
+      2258464
+    ]
+  },
+  {
+    "name": "Zuidas koşusu",
+    "kind": "Koşu",
+    "place": "Amsterdam",
+    "km": 10.1,
+    "loop": true,
+    "note": "İş kuleleriyle bilinen Zuidas çevresinde koşu için hazırlanmış kent halkası. Kaldırımdaki kırmızı noktalar yolu gösterir.",
+    "file": "zuidas-kosusu.gpx",
+    "osm": [
+      5650650
+    ]
+  }
+]

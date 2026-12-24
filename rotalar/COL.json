@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Ciclovía Boyacá Norte",
+    "kind": "Bisiklet",
+    "place": "Bogotá",
+    "km": 10.3,
+    "loop": false,
+    "note": "Bogotá’nın Ciclovía ağının kuzey bölümü. Yol pazar ve resmî tatil günleri belirli saatlerde bisiklete ayrılıyor, saatleri önceden kontrol et.",
+    "file": "ciclovia-boyaca-norte.gpx",
+    "osm": [
+      13772026
+    ]
+  }
+]

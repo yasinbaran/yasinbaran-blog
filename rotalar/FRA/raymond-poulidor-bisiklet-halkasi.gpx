@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Raymond Poulidor bisiklet halkası</name><desc>Paris’in doğusunda turlanarak kullanılan kısa bisiklet halkası.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Raymond Poulidor bisiklet halkası</name><src>https://www.openstreetmap.org/relation/163266</src><type>cycling</type><trkseg>
+<trkpt lat="48.833804" lon="2.444863"/>
+<trkpt lat="48.833716" lon="2.444952"/>
+<trkpt lat="48.833642" lon="2.445018"/>
+<trkpt lat="48.833604" lon="2.445047"/>
+<trkpt lat="48.833536" lon="2.445089"/>
+<trkpt lat="48.833440" lon="2.445088"/>
+<trkpt lat="48.831177" lon="2.444578"/>
+<trkpt lat="48.830881" lon="2.444512"/>
+<trkpt lat="48.829635" lon="2.444229"/>
+<trkpt lat="48.827985" lon="2.443831"/>
+<trkpt lat="48.827782" lon="2.443792"/>
+<trkpt lat="48.827664" lon="2.443770"/>
+<trkpt lat="48.827452" lon="2.443729"/>
+<trkpt lat="48.827435" lon="2.443725"/>
+<trkpt lat="48.824802" lon="2.443149"/>
+<trkpt lat="48.823846" lon="2.442918"/>
+<trkpt lat="48.823019" lon="2.442741"/>
+<trkpt lat="48.822986" lon="2.442701"/>
+<trkpt lat="48.822956" lon="2.442657"/>
+<trkpt lat="48.822931" lon="2.442620"/>
+<trkpt lat="48.822885" lon="2.442509"/>
+<trkpt lat="48.822869" lon="2.442409"/>
+<trkpt lat="48.822879" lon="2.442282"/>
+<trkpt lat="48.822917" lon="2.442181"/>
+<trkpt lat="48.822954" lon="2.442119"/>
+<trkpt lat="48.823000" lon="2.442064"/>
+<trkpt lat="48.824896" lon="2.441375"/>
+<trkpt lat="48.826515" lon="2.440798"/>
+<trkpt lat="48.826565" lon="2.440781"/>
+<trkpt lat="48.826650" lon="2.440753"/>
+<trkpt lat="48.827869" lon="2.440308"/>
+<trkpt lat="48.830884" lon="2.439228"/>
+<trkpt lat="48.831319" lon="2.439073"/>
+<trkpt lat="48.832035" lon="2.438824"/>
+<trkpt lat="48.832619" lon="2.438608"/>
+<trkpt lat="48.834471" lon="2.437928"/>
+<trkpt lat="48.834570" lon="2.437893"/>
+<trkpt lat="48.834651" lon="2.437891"/>
+<trkpt lat="48.834690" lon="2.437918"/>
+<trkpt lat="48.834721" lon="2.437963"/>
+<trkpt lat="48.834739" lon="2.438011"/>
+<trkpt lat="48.834753" lon="2.438062"/>
+<trkpt lat="48.834756" lon="2.438127"/>
+<trkpt lat="48.834751" lon="2.438200"/>
+<trkpt lat="48.834729" lon="2.438385"/>
+<trkpt lat="48.834309" lon="2.441805"/>
+<trkpt lat="48.834114" lon="2.443427"/>
+<trkpt lat="48.834012" lon="2.444226"/>
+<trkpt lat="48.833984" lon="2.444430"/>
+<trkpt lat="48.833965" lon="2.444545"/>
+<trkpt lat="48.833941" lon="2.444649"/>
+<trkpt lat="48.833889" lon="2.444750"/>
+<trkpt lat="48.833846" lon="2.444812"/>
+<trkpt lat="48.833804" lon="2.444863"/>
+</trkseg></trk>
+</gpx>

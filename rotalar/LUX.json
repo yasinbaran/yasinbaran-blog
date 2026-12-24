@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Strassen turu",
+    "kind": "Yürüyüş",
+    "place": "Strassen",
+    "km": 8.2,
+    "loop": true,
+    "note": "Lüksemburg şehrinin hemen batısındaki Strassen’den başlayıp aynı yere dönen yürüyüş.",
+    "file": "strassen-turu.gpx",
+    "osm": [
+      2251560
+    ]
+  },
+  {
+    "name": "Mamer Thillsmillen turu",
+    "kind": "Yürüyüş",
+    "place": "Mamer çevresi",
+    "km": 7.7,
+    "loop": true,
+    "note": "Mamer yakınında başladığı yere dönen işaretli yürüyüş.",
+    "file": "mamer-thillsmillen-turu.gpx",
+    "osm": [
+      2298889
+    ]
+  },
+  {
+    "name": "Leudelange turu",
+    "kind": "Yürüyüş",
+    "place": "Leudelange",
+    "km": 5.1,
+    "loop": true,
+    "note": "Başkentin güneybatısında kısa ve başladığı yere dönen yürüyüş.",
+    "file": "leudelange-turu.gpx",
+    "osm": [
+      1899955
+    ]
+  }
+]

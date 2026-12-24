@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Waimapihi turu",
+    "kind": "Yürüyüş",
+    "place": "Wellington",
+    "km": 7.3,
+    "loop": true,
+    "note": "Aro Street’ten Polhill’e çıkar, Zealandia çiti boyunca inip başladığı yere döner.",
+    "file": "waimapihi-turu.gpx",
+    "osm": [
+      9421443
+    ]
+  },
+  {
+    "name": "Skyline Walkway",
+    "kind": "Yürüyüş",
+    "place": "Wellington",
+    "km": 19.5,
+    "loop": false,
+    "note": "Johnsonville tarafından Makara Saddle’a sırt boyunca uzanan yürüyüş. Rüzgâra açık, yanına katman al.",
+    "file": "skyline-walkway.gpx",
+    "osm": [
+      9286961
+    ]
+  },
+  {
+    "name": "Ara Tawa",
+    "kind": "Bisiklet",
+    "place": "Tawa",
+    "km": 4.5,
+    "loop": false,
+    "note": "Takapu Road’dan Porirua yönüne giden, yürüyüşçü ve koşucularla paylaşılan yol.",
+    "file": "ara-tawa.gpx",
+    "osm": [
+      13116916
+    ]
+  }
+]

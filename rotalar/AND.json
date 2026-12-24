@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Perafita ve Monturull turu",
+    "kind": "Yürüyüş",
+    "place": "Andorra’nın güneyi",
+    "km": 10.2,
+    "loop": true,
+    "note": "Pollineres, Perafita ve Monturull çevresinde dağ halkası. Hava ve kar durumunu yola çıkmadan kontrol et.",
+    "file": "perafita-ve-monturull-turu.gpx",
+    "osm": [
+      14274665
+    ]
+  },
+  {
+    "name": "Ordino’dan Arcalís’e tırmanış",
+    "kind": "Bisiklet",
+    "place": "Ordino",
+    "km": 18.0,
+    "loop": false,
+    "note": "Ordino’dan Arcalís’e uzanan uzun yol tırmanışı. Kışın yol durumunu kontrol et.",
+    "file": "ordino-dan-arcalis-e-tirmanis.gpx",
+    "osm": [
+      16749270
+    ]
+  },
+  {
+    "name": "Arinsal tırmanışı",
+    "kind": "Bisiklet",
+    "place": "Arinsal",
+    "km": 14.3,
+    "loop": false,
+    "note": "Arinsal yönüne giden yol bisikleti tırmanışı.",
+    "file": "arinsal-tirmanisi.gpx",
+    "osm": [
+      16749900
+    ]
+  }
+]

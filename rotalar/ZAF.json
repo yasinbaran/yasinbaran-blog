@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Deer Park turu",
+    "kind": "Yürüyüş",
+    "place": "Cape Town",
+    "km": 4.7,
+    "loop": true,
+    "note": "Masa Dağı’nın kente bakan eteklerinde başladığı yere dönen yürüyüş. Yalnız gitme ve güncel güvenlik uyarılarına bak.",
+    "file": "deer-park-turu.gpx",
+    "osm": [
+      14156729
+    ]
+  },
+  {
+    "name": "Sea Point sahil yolu",
+    "kind": "Koşu",
+    "place": "Cape Town",
+    "km": 6.0,
+    "loop": true,
+    "note": "Sea Point’in deniz kenarındaki gezinti yolunda gidip başladığı yere dönen düz parkur.",
+    "file": "sea-point-sahil-yolu.gpx",
+    "osm": [
+      17649153
+    ]
+  }
+]

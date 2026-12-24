@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Tiergarten halkası",
+    "kind": "Yürüyüş",
+    "place": "Berlin",
+    "km": 22.9,
+    "loop": true,
+    "note": "Berlin’in merkezini dolaşan işaretli halka. Uzun geliyorsa toplu taşımayla bölebilirsin.",
+    "file": "tiergarten-halkasi.gpx",
+    "osm": [
+      1922512
+    ]
+  },
+  {
+    "name": "Fredi Ziebur turu",
+    "kind": "Koşu",
+    "place": "Berlin’in kuzeydoğusu",
+    "km": 5.2,
+    "loop": true,
+    "note": "Kentin kuzeydoğu ucunda başladığı yere dönen koşu parkuru.",
+    "file": "fredi-ziebur-turu.gpx",
+    "osm": [
+      3966635
+    ]
+  },
+  {
+    "name": "Dachsrunde",
+    "kind": "Koşu",
+    "place": "Berlin’in kuzeydoğusu",
+    "km": 2.8,
+    "loop": true,
+    "note": "Aynı bölgede üç kilometreye yaklaşan kısa koşu halkası.",
+    "file": "dachsrunde.gpx",
+    "osm": [
+      3966618
+    ]
+  }
+]

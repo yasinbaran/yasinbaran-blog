@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Quebrada Guayacán",
+    "kind": "Yürüyüş",
+    "place": "Santiago’nun doğusu",
+    "km": 4.4,
+    "loop": false,
+    "note": "Plaza de los Senderos’tan başlayıp yakınına dönen vadi yürüyüşü.",
+    "file": "quebrada-guayacan.gpx",
+    "osm": [
+      16812173
+    ]
+  },
+  {
+    "name": "Mapuche Patikası",
+    "kind": "Yürüyüş",
+    "place": "Cerro San Cristóbal",
+    "km": 2.1,
+    "loop": false,
+    "note": "Santiago’nun içindeki San Cristóbal Tepesi’nde kısa bir patika.",
+    "file": "mapuche-patikasi.gpx",
+    "osm": [
+      17934038
+    ]
+  },
+  {
+    "name": "Mapocho 42K",
+    "kind": "Bisiklet",
+    "place": "Santiago",
+    "km": 23.6,
+    "loop": false,
+    "note": "Mapocho Nehri boyunca kenti batıdan doğuya geçen bisiklet yolu.",
+    "file": "mapocho-42k.gpx",
+    "osm": [
+      4565440
+    ]
+  }
+]

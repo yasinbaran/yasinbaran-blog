@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Sofya’dan Aleko’ya",
+    "kind": "Yürüyüş",
+    "place": "Sofya ve Vitoşa",
+    "km": 16.3,
+    "loop": false,
+    "note": "Şehir merkezinden Güney Parkı ve Dragalevtsi üzerinden Vitoşa’daki Aleko dağ evine çıkar. Dağ havası için hazırlıklı git.",
+    "file": "sofya-dan-aleko-ya.gpx",
+    "osm": [
+      19900841
+    ]
+  },
+  {
+    "name": "Sofya’dan Mladost 3’e",
+    "kind": "Yürüyüş",
+    "place": "Sofya",
+    "km": 11.9,
+    "loop": false,
+    "note": "Kartallar Köprüsü ve Borisova Parkı üzerinden kentin güneydoğusuna giden yürüyüş.",
+    "file": "sofya-dan-mladost-3-e.gpx",
+    "osm": [
+      19900488
+    ]
+  },
+  {
+    "name": "Kutina Piramitleri",
+    "kind": "Bisiklet",
+    "place": "Sofya’nın kuzeyi",
+    "km": 35.8,
+    "loop": false,
+    "note": "Ilientsi mahallesinden Kutina çevresindeki toprak piramitlere gidip başlangıcın yakınına döner.",
+    "file": "kutina-piramitleri.gpx",
+    "osm": [
+      10340262
+    ]
+  }
+]

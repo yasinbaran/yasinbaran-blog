@@ -1,0 +1,14 @@
+[
+  {
+    "name": "El Tejar bisiklet yolu",
+    "kind": "Bisiklet",
+    "place": "Sucre",
+    "km": 2.1,
+    "loop": false,
+    "note": "El Tejar’dan Hospital Cristo de las Américas’a giden kısa kent bisiklet yolu.",
+    "file": "el-tejar-bisiklet-yolu.gpx",
+    "osm": [
+      10617223
+    ]
+  }
+]

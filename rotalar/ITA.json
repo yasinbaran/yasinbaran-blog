@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Valera ve Parco Mauri",
+    "kind": "Yürüyüş",
+    "place": "Desio, Milano çevresi",
+    "km": 6.3,
+    "loop": true,
+    "note": "Valera Vecchia ile Desio’daki Parco Mauri arasında gidip başladığı yere dönen rota.",
+    "file": "valera-ve-parco-mauri.gpx",
+    "osm": [
+      18748610
+    ]
+  },
+  {
+    "name": "Parco Nord 5 km",
+    "kind": "Koşu",
+    "place": "Milano",
+    "km": 5.4,
+    "loop": true,
+    "note": "Milano’nun kuzeyindeki Parco Nord içinde başladığı yere dönen koşu parkuru.",
+    "file": "parco-nord-5-km.gpx",
+    "osm": [
+      8636559
+    ]
+  },
+  {
+    "name": "Parco Nord 10 km",
+    "kind": "Koşu",
+    "place": "Milano",
+    "km": 10.3,
+    "loop": true,
+    "note": "Aynı parkta daha uzun bir antrenman isteyenler için on kilometrelik koşu halkası.",
+    "file": "parco-nord-10-km.gpx",
+    "osm": [
+      8636499
+    ]
+  }
+]

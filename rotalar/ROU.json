@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Braşov merkezden Tâmpa’ya",
+    "kind": "Yürüyüş",
+    "place": "Braşov",
+    "km": 4.6,
+    "loop": false,
+    "note": "Kent merkezinden Gabony Basamakları’yla Tâmpa Tepesi’ne çıkar, Valea Cetății’ye iner.",
+    "file": "brasov-merkezden-tampa-ya.gpx",
+    "osm": [
+      1110961
+    ]
+  },
+  {
+    "name": "Yedi Merdiven Kanyonu",
+    "kind": "Yürüyüş",
+    "place": "Piatra Mare",
+    "km": 6.0,
+    "loop": false,
+    "note": "Dâmbul Morii’den kanyonu geçerek Piatra Mare dağ evine çıkar. Kanyonda dik merdivenler var, açık olup olmadığını önceden kontrol et.",
+    "file": "yedi-merdiven-kanyonu.gpx",
+    "osm": [
+      1112799
+    ]
+  }
+]

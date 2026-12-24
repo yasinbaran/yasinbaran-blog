@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Capital Ring 1. etap",
+    "kind": "Yürüyüş",
+    "place": "Londra",
+    "km": 9.9,
+    "loop": false,
+    "note": "Woolwich yaya tünelinden Falconwood’a giden etap. Yol üzerinde Thames Barrier ve Maryon Park var.",
+    "file": "capital-ring-1-etap.gpx",
+    "osm": [
+      6080321
+    ]
+  },
+  {
+    "name": "Capital Ring 2. etap",
+    "kind": "Yürüyüş",
+    "place": "Londra",
+    "km": 5.8,
+    "loop": false,
+    "note": "Falconwood’dan Grove Park’a uzanan daha kısa etap. İlk etabın devamı olarak yürünebilir.",
+    "file": "capital-ring-2-etap.gpx",
+    "osm": [
+      6080322
+    ]
+  }
+]

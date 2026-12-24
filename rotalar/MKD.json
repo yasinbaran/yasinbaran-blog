@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Galičica H-6 patikası",
+    "kind": "Yürüyüş",
+    "place": "Galičica",
+    "km": 5.7,
+    "loop": false,
+    "note": "Ohri Gölü’nün doğusundaki Galičica Dağı’nda işaretli bir patika. Hava durumunu önceden kontrol et.",
+    "file": "galicica-h-6-patikasi.gpx",
+    "osm": [
+      3443573
+    ]
+  },
+  {
+    "name": "Galičica G5 patikası",
+    "kind": "Yürüyüş",
+    "place": "Galičica",
+    "km": 9.0,
+    "loop": false,
+    "note": "Aynı dağda daha uzun bir gün yürüyüşü. Suyunu yanında taşı.",
+    "file": "galicica-g5-patikasi.gpx",
+    "osm": [
+      21430426
+    ]
+  }
+]

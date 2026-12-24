@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Dole Adası turu",
+    "kind": "Bisiklet",
+    "place": "Salaspils",
+    "km": 9.7,
+    "loop": false,
+    "note": "Riga’nın güneydoğusunda, Daugava Nehri’ndeki Dole çevresini gezdiren bisiklet rotası.",
+    "file": "dole-adasi-turu.gpx",
+    "osm": [
+      10995691
+    ]
+  }
+]

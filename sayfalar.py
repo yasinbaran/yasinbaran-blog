@@ -106,8 +106,11 @@ def article(code, guide):
         out.append('<p>Bu rota henüz gezilmedi. Haritalar ve açık kaynaklar taranarak hazırlandı.</p>')
     out.append('</div>')
     if guide.get('routes'):
-        out.append('<section id="rotalar"><h2>Yürüyüş, bisiklet ve koşu rotaları</h2>')
-        for route in json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8')):
+        routes = json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8'))
+        kinds = [kind for kind in ('Yürüyüş', 'Bisiklet', 'Koşu') if any(route['kind'] == kind for route in routes)]
+        kinds = kinds[:1] + [kind.lower() for kind in kinds[1:]]
+        out.append('<section id="rotalar"><h2>%s rotaları</h2>' % ' ve '.join(filter(None, [', '.join(kinds[:-1]), kinds[-1]])))
+        for route in routes:
             out.append('<h3>%s</h3><p>%s · %s · %s km. %s <a href="../rotalar/%s/%s" download>GPX indir</a></p>' % (
                 escape(route['name']), route['kind'], escape(route['place']), str(route['km']).replace('.', ','), escape(route['note']), code, route['file']))
         out.append('<p>Rota verileri © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
