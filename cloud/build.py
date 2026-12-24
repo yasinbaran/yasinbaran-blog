@@ -11,7 +11,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from sayfalar import SITE, add_tags, generate_guides, share_images, shared, sitemap, visited_cards
+from sayfalar import DOMAIN, SITE, add_tags, generate_guides, share_images, shared, sitemap, visited_cards
 from yazilar import generate
 
 PAGES = '--pages' in sys.argv
@@ -71,6 +71,8 @@ def blog():
     sitemap(OUT, guides, paths, posts)
     put('404.html', '<!doctype html><html lang="tr"><meta charset="utf-8"><title>Sayfa bulunamadı</title><a href="/">Ana sayfa</a></html>')
     (OUT / '.nojekyll').touch()
+    # GitHub Pages özel alan adını bu dosyadan okur, eksik olursa site kapanır.
+    put('CNAME', DOMAIN + '\n')
 
 
 def journal():

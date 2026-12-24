@@ -10,7 +10,8 @@ import re
 import unicodedata
 
 ROOT = Path(__file__).resolve().parent
-SITE = 'https://yasinbaran.github.io/'
+DOMAIN = 'baranlarinyasin.com'
+SITE = 'https://' + DOMAIN + '/'
 SHARE = 'paylasim.jpg'
 PAGES = ('index', 'kesifler', 'projeler', 'about', 'gizlilik', 'gunluk', 'rehber')
 

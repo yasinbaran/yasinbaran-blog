@@ -16,7 +16,7 @@ Herkes kullanıcı adı ve parola ile kaydolabilir. İlk sürümdeki baranlariny
 
 ## GitHub Pages
 
-`main` dalına yapılan gönderimler `.github/workflows/publish.yml` ile `python3 cloud/build.py --pages` çalıştırır. Statik çıktı yasinbaran.github.io deposunun gh-pages dalına gönderilir. Bu dalı elle düzenleme. BLOG_PAGES_DEPLOY_KEY yalnızca hedef depoya yazabilen dağıtım anahtarıdır. Eski formasyon sitesi backup/formasyon-6c4374d dalındadır.
+`main` dalına yapılan gönderimler `.github/workflows/publish.yml` ile `python3 cloud/build.py --pages` çalıştırır. Statik çıktı yasinbaran.github.io deposunun gh-pages dalına gönderilir. Bu dalı elle düzenleme, her yayın üzerine yazar. Alan adı `sayfalar.py` içindeki `DOMAIN` değeridir. Yayındaki `CNAME` dosyası, sayfa adresleri, site haritası ve RSS ondan üretilir. Kökteki `CNAME` dosyası bu deponun kendi Pages ayarına aittir, yayına girmez. Alan adı değişirse `cloud/worker.mjs` içindeki `BLOG` değerini de değiştir. BLOG_PAGES_DEPLOY_KEY yalnızca hedef depoya yazabilen dağıtım anahtarıdır. Eski formasyon sitesi backup/formasyon-6c4374d dalındadır.
 
 Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üzerinden yalnızca herkese açık profil sorguları Worker'a ulaşabilir. 
 
@@ -40,7 +40,7 @@ Yasin AI yanıtları `profile.js` içindedir, örnek sorular `kontrol/sorular.js
 
 Üst menü ve alt bilgi yalnızca `index.html` içinde düzenlenir. `python3 sayfalar.py` onları ve ülke sayılarını diğer sayfalara taşır. Stil ve betik adreslerindeki sürüm numarasını derleme ekler.
 
-Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri yasinbaran.github.io'ya yönlenir.
+Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri baranlarinyasin.com'a yönlenir.
 
 ## Ülke sayfaları
 

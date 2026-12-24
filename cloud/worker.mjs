@@ -26,6 +26,7 @@ async function question(env,instruction,input){
   if(typeof text!=='string'||!text.trim())throw Error('format:'+Object.keys(out).join(','));
   return text.trim();
 }
+const BLOG='https://baranlarinyasin.com';
 export default {async fetch(request,env) {
   const url=new URL(request.url);
   if(url.pathname==='/')return Response.redirect(url.origin+'/gunluk.html',302);
@@ -36,11 +37,11 @@ export default {async fetch(request,env) {
   if(!url.pathname.startsWith('/api/')){
     // Blog sayfalarının eski kopyaları burada dururdu, eski bağlantılar asıl siteye gider.
     if(/^\/(?:(?:index|about|kesifler|projeler|rehber|yazilar)\.html|(?:rehber|yazi)\/[a-z0-9-]+\.html|feed\.xml)$/.test(url.pathname))
-      return Response.redirect('https://yasinbaran.github.io'+url.pathname+url.search,301);
+      return Response.redirect(BLOG+url.pathname+url.search,301);
     return new Response('Sayfa bulunamadı.',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8'}});
   }
   const origin=request.headers.get('origin');
-  const publicProfile=route==='profile' && origin==='https://yasinbaran.github.io';
+  const publicProfile=route==='profile' && [BLOG,'https://yasinbaran.github.io'].includes(origin);
   if(publicProfile){
     headers['Access-Control-Allow-Origin']=origin;
     headers['Access-Control-Allow-Methods']='POST';

@@ -32,9 +32,13 @@ for(let i=0;;i++){
   if(await fetch(base+'/gunluk.html').then(r=>r.ok,()=>false))break;
   await new Promise(done=>setTimeout(done,200));
 }
-for(const [path,status,to] of [['/',302,base+'/gunluk.html'],['/kesifler.html?a=1',301,'https://yasinbaran.github.io/kesifler.html?a=1'],['/rehber/italya.html',301,'https://yasinbaran.github.io/rehber/italya.html'],['/yok.html',404,null],['/gizlilik.html',200,null]]){
+for(const [path,status,to] of [['/',302,base+'/gunluk.html'],['/kesifler.html?a=1',301,'https://baranlarinyasin.com/kesifler.html?a=1'],['/rehber/italya.html',301,'https://baranlarinyasin.com/rehber/italya.html'],['/yok.html',404,null],['/gizlilik.html',200,null]]){
   const r=await fetch(base+path,{redirect:'manual'});
   ok('adres '+path,r.status===status&&(!to||r.headers.get('location')===to),[r.status,r.headers.get('location')]);
+}
+for(const [origin,allowed] of [['https://baranlarinyasin.com',true],['https://yasinbaran.github.io',true],['https://baska.example',false]]){
+  const r=await fetch(base+'/api/profile',{method:'OPTIONS',headers:{origin}});
+  ok('Yasin AI izni '+origin,(r.headers.get('access-control-allow-origin')===origin)===allowed,r.status);
 }
 const client=()=>{let c='';let ip='10.0.0.'+ipn++;return async(route,body={})=>{
   const r=await fetch(base+'/api/'+route,{method:'POST',headers:{'content-type':'application/json',origin:base,cookie:c,'CF-Connecting-IP':ip},body:JSON.stringify(body)});

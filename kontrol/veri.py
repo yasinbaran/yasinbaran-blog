@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from sayfalar import PAGES, SITE, shared, slug
+from sayfalar import DOMAIN, PAGES, SITE, shared, slug
 
 SITE_DIR = ROOT / 'cloud' / 'pages-dist'
 errors = []
@@ -66,6 +66,8 @@ def guides():
 
 def site(data):
     files = {path.relative_to(SITE_DIR).as_posix(): path for path in SITE_DIR.rglob('*') if path.is_file()}
+    check('CNAME' in files and files['CNAME'].read_text(encoding='utf-8').strip() == DOMAIN, 'Yayında CNAME yok, alan adı kapanır')
+    check("BLOG='https://" + DOMAIN + "'" in (ROOT / 'cloud' / 'worker.mjs').read_text(encoding='utf-8'), 'worker.mjs içindeki BLOG adresi DOMAIN ile aynı değil')
     pages = {name: Page(path.read_text(encoding='utf-8')) for name, path in files.items() if name.endswith('.html')}
     count = 0
     for name, page in pages.items():
