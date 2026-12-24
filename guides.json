@@ -11965,13 +11965,13 @@
         "Gitega",
         "National Museum",
         "Christ the King Cathedral",
-        "1955’te kurulan müzede kraliyet eşyalarını, sepetleri ve davulları gör. Ardından araçla şehrin ana katedraline geç."
+        "1955’te açılan müzede kraliyet ailesine ait eşyaları, takıları, çömlekleri ve mızrakları gör. Ardından araçla şehrin ana katedraline geç."
       ],
       [
         "Gitega",
         "Marché Centrale de Gitega",
-        "Cultural Centre Gitega",
-        "Sabahı kahve, meyve ve kumaş satılan merkez pazarında geçir. Kültür merkezinde o gün etkinlik olup olmadığını sor."
+        "Gishora Drum Sanctuary",
+        "Sabah merkez pazarında tezgâhları dolaş. Araçla kentin kuzeyindeki Gishora’ya gidip kraliyet davullarını gör. Gösteri olup olmadığını önceden sor."
       ]
     ],
     "food": "Ibiharage, baharatlı fasulye yemeği.",
@@ -11980,12 +11980,13 @@
     "maps": [
       {
         "city": "Gitega",
-        "count": 10
+        "count": 11
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Gitega"
+    "voyage": "https://en.wikivoyage.org/wiki/Gitega",
+    "reviewed": "2026-12-24"
   },
   "BEN": {
     "name": "Benin",
@@ -12275,7 +12276,8 @@
     "sources": [],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Minsk",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "caution": true
   },
   "BLZ": {
     "name": "Belize",
@@ -12295,14 +12297,14 @@
       [
         "Belmopan",
         "Belmopan Market Plaza",
-        "Belize Monument",
-        "Sabah pazarında meyve tezgâhlarına ve sıcak kahvaltılıklara bak. Planlı başkentin yeşil merkezinden geçerek anıta yürü."
+        "National Assembly Building of Belize",
+        "Salı ve cuma kurulan pazarda meyve tezgâhlarına bak, çevre köylerden gelenler de burada buluşur. Planlı başkentin yeşil merkezinden meclis binasına yürü."
       ],
       [
         "Belmopan",
         "Guanacaste National Park",
-        "Parque Las Americas",
-        "Şehrin kuzeyindeki küçük parkta dev ağaçların altından nehre inen patikayı izle. Araçla merkeze dönünce kent parkında dinlen."
+        "Our Lady of Guadalupe Co-Cathedral",
+        "Şehrin kuzeyindeki 20 hektarlık parkta, adını veren dev guanacaste ağacını ve nehre inen kısa patikayı gör. Araçla merkeze dönüp katedrale uğra."
       ]
     ],
     "food": "Rice and beans, Hindistan cevizli fasulyeli pilav.",
@@ -12311,12 +12313,13 @@
     "maps": [
       {
         "city": "Belmopan",
-        "count": 20
+        "count": 21
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Belmopan"
+    "voyage": "https://en.wikivoyage.org/wiki/Belmopan",
+    "reviewed": "2026-12-24"
   },
   "BOL": {
     "name": "Bolivya",
@@ -12541,7 +12544,7 @@
         "Thimphu",
         "Changangkha Lhakhang",
         "Statue of Dordenna Buddha",
-        "Ailelerin çocukları için dua etmeye geldiği yamaç tapınağına çık. Sonra araçla vadinin üstündeki 51 metrelik Buda heykeline git."
+        "Ailelerin çocukları için dua etmeye geldiği yamaç tapınağına çık. Sonra araçla vadinin üstündeki 54 metrelik Buda heykeline git."
       ]
     ],
     "food": "Ema datshi, biber ve peynir yemeği.",
@@ -12619,13 +12622,13 @@
         "Bangui",
         "Boganda National Museum",
         "Cathédrale Notre-Dame-de-l'Immaculée-Conception of Bangui",
-        "Müzede müzik aletleri ve ormanda yaşayan toplulukların eşyaları var. Ardından kızıl tuğlalı katedrali gör."
+        "Ulusal müzenin açık olup olmadığını önceden sor. Ardından 1937 tarihli kızıl tuğlalı katedrali gör."
       ],
       [
         "Bangui",
-        "Marché d'Artisanat",
+        "Renaissance Palace",
         "Central Market",
-        "Ahşap oyma ve kelebek kanadından yapılan resimlerin satıldığı el sanatları pazarına uğra. Merkez pazarı çevresini gündüz, yerel rehberle gör."
+        "Başkanlık sarayına yalnızca dışarıdan bak ve fotoğraf çekme. Merkez pazarı çevresini gündüz, yerel rehberle gör."
       ]
     ],
     "food": "Kanda, kabak çekirdekli köfte.",
@@ -12640,7 +12643,8 @@
     "sources": [],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bangui",
-    "caution": true
+    "caution": true,
+    "reviewed": "2026-12-24"
   },
   "CAN": {
     "name": "Kanada",
@@ -13167,7 +13171,7 @@
         "Havana",
         "Plaza de Armas",
         "Havana Cathedral",
-        "Eski kentin en yaşlı meydanından başla. Taş sokaklardan geçip asimetrik çan kuleli barok katedralin meydanına çık."
+        "2026’da yakıt sıkıntısı ve uzun elektrik kesintileri yaşandı, gitmeden durumu öğren. Eski kentin en yaşlı meydanından başla. Taş sokaklardan geçip asimetrik çan kuleli barok katedralin meydanına çık."
       ],
       [
         "Havana",
@@ -13194,7 +13198,8 @@
     "sources": [],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Havana",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "caution": true
   },
   "CYP": {
     "name": "Kıbrıs Cumhuriyeti",
@@ -13635,7 +13640,7 @@
         "Addis Ababa",
         "National Museum of Ethiopia",
         "Holy Trinity Cathedral",
-        "3,2 milyon yıllık Lucy fosilinin sergisini gör. Ardından İmparator Haile Selassie’nin mezarının bulunduğu katedrale geç."
+        "3,2 milyon yıllık Lucy’nin bulunduğu müzeyi gez. Fosil 2026’da yurt dışında sergilendi, salonda çoğu zaman kopyası duruyor. Ardından İmparator Haile Selassie’nin mezarının bulunduğu katedrale geç."
       ],
       [
         "Addis Ababa",
@@ -13953,7 +13958,7 @@
         "Bissau",
         "Feira de Artesanato e Ateliers / Mercado dos Coqueiros",
         "Mercado de Bandim",
-        "Zanaatkârların çalıştığı pazarda ahşap oyma ve dokumalara bak. Sonra şehrin en kalabalık çarşısına araçla geç."
+        "El işi pazarının açık olduğu günü önceden sor. Sonra şehrin en kalabalık çarşısına araçla geç."
       ]
     ],
     "food": "Caldo de mancarra, yer fıstıklı tavuk.",
@@ -13988,14 +13993,14 @@
       [
         "Malabo",
         "Plaza de la Independencia",
-        "Mercado Central",
-        "Eski merkezin meydanından başla ve İspanyol dönemi binalarına bak. Pazarda balık, muz ve yerel yeşillik tezgâhlarını dolaş."
+        "St. Elizabeth's Cathedral, Malabo",
+        "Eski merkezin meydanından başla. Karşısındaki 1916 tarihli neogotik katedral 2020’de yangın geçirdi, içeri girilip girilemediğini sor."
       ],
       [
         "Malabo",
         "Plaza de la Mujer",
-        "La Casa Tomada (librería-café)",
-        "Sakin bir gün için kentin meydanlarından birinde otur. Kitapçı kafede yerel yazarlara göz at. Devlet binalarını fotoğraflama."
+        "Mercado Central",
+        "Heykelleriyle tanınan meydandan merkezin en canlı pazarına yürü. Devlet binalarını fotoğraflama."
       ]
     ],
     "food": "Sopa de pescado, balık çorbası.",
@@ -14004,12 +14009,13 @@
     "maps": [
       {
         "city": "Malabo",
-        "count": 21
+        "count": 22
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Malabo"
+    "voyage": "https://en.wikivoyage.org/wiki/Malabo",
+    "reviewed": "2026-12-24"
   },
   "GRD": {
     "name": "Grenada",
@@ -14132,7 +14138,7 @@
         "Georgetown",
         "Georgetown Lighthouse",
         "Georgetown City Hall",
-        "Kırmızı beyaz çizgili fenerin açık olup olmadığını sor. Merkeze dönüp 1889’dan kalma ahşap belediye binasına bak."
+        "Kırmızı beyaz çizgili fenerin açık olup olmadığını sor. Merkeze dönüp 1889’dan kalma ahşap belediye binasını dışarıdan gör, restorasyonun bitip bitmediğini öğren."
       ],
       [
         "Georgetown",
@@ -14270,14 +14276,14 @@
       [
         "Port-au-Prince",
         "Musée du Panthéon National Haïtien",
-        "National Museum of Art, Port-au-Prince",
-        "Yarı yer altındaki müzede Haiti Devrimi’nin kahramanlarını tanı. Yakındaki koleksiyonda Haiti resmine bak."
+        "Place des Héros de l'Indépendance",
+        "Yarı yer altındaki müzede Haiti Devrimi’nin kahramanlarını tanı. Çevresindeki Champ de Mars’ta kurucuların anıtlarının bulunduğu alana geç."
       ],
       [
         "Port-au-Prince",
         "Marche de Fer",
-        "Musée d’Ethnologie",
-        "2010 depreminden sonra onarılan 19. yüzyıl demir pazarını gör. Champ de Mars yönünde Vodou nesneleri ve Taíno eserlerinin bulunduğu müzenin durumunu sor."
+        "Cathedral of Our Lady of the Assumption",
+        "2010 depreminden sonra onarılan demir pazarın bir bölümü 2018’de yeniden yandı, güncel durumunu sor. Depremde yıkılan katedralin kalıntılarını dışarıdan gör."
       ]
     ],
     "food": "Griot, turunçla marine edilmiş domuz eti.",
@@ -14292,7 +14298,8 @@
     "sources": [],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Port-au-Prince",
-    "caution": true
+    "caution": true,
+    "reviewed": "2026-12-24"
   },
   "IDN": {
     "name": "Endonezya",
@@ -14458,19 +14465,19 @@
         "Tahran",
         "Takht Marmar",
         "Grand Bazaar of Tehran",
-        "Gülistan Sarayı’nda mermer tahtın bulunduğu eyvanı ve aynalı salonları gör. Güneyde başlayan kapalı çarşıya geç."
+        "Gülistan Sarayı Mart 2026’daki savaşta hasar gördü. Mermer tahtın bulunduğu bölümün açılıp açılmadığını öğren. Güneydeki kapalı çarşı da bu planın durağı."
       ],
       [
         "Tahran",
         "National Museum of Iran",
         "Malek National Museum and Library",
-        "Persepolis’ten gelen kabartmaları ve tarihöncesi eserleri incele. Yakındaki kütüphane müzesinde yazma ve minyatürlere bak."
+        "Persepolis kabartmaları ve minyatürler için planlandı. Savaş nedeniyle büyük müzelerin çoğu kapatılmış, koleksiyonlar depoya alınmıştı. Yeniden açılmalarını bekle."
       ],
       [
         "Tahran",
         "Treasury of the National Jewels",
         "Masoudieh Palace",
-        "Mücevher müzesi haftanın yalnızca belirli günlerinde açılır, önce saatini öğren. 19. yüzyıl konağının avlusunda günü bitir."
+        "Mücevher müzesi normal dönemde de haftanın yalnızca belirli günlerinde açılırdı, durumunu önceden sor. 19. yüzyıl konağının avlusu günün son durağı."
       ]
     ],
     "food": "Dizi, nohutlu kuzu yemeği.",
@@ -14513,7 +14520,7 @@
         "Bağdat",
         "National Museum of Iraq",
         "Freedom Monument",
-        "Sümer, Asur ve Babil eserlerine uzun zaman ayır. Araçla Tahrir Meydanı’na geçip Cevad Selim’in kabartma anıtını gör."
+        "Aralık 2026’da yeniden açılan müzede Asur ve Babil eserlerine uzun zaman ayır. Sümer salonu açılışta kapalıydı. Araçla Tahrir Meydanı’na geçip Cevad Selim’in kabartma anıtını gör."
       ],
       [
         "Bağdat",
@@ -14604,7 +14611,7 @@
         "Tel Aviv",
         "Independence Hall",
         "Nahalat Binyamin",
-        "1948’de bağımsızlık bildirgesinin okunduğu binanın ziyarete açık olup olmadığını kontrol et. Rothschild Bulvarı’ndan el sanatları pazarı kurulan sokağa yürü."
+        "1948’de bağımsızlık bildirgesinin okunduğu binayı dışarıdan gör, uzayan yenileme çalışması 2026’da sürüyordu. Rothschild Bulvarı’ndan el sanatları pazarı kurulan sokağa yürü."
       ],
       [
         "Tel Aviv",
@@ -14990,15 +14997,15 @@
     "days": [
       [
         "South Tarawa",
-        "Bairiki Square",
-        "Bairiki Market",
-        "Tarawa’nın yönetim merkezi Bairiki’de günlük yaşamı izle. Pazarda balık ve hindistan cevizi tezgâhlarına bak. Lagün ile okyanus arası birkaç yüz metredir."
+        "Te Umanibong",
+        "Bairiki merkezi",
+        "Bikenibeu’daki kültür müzesi hafta içi mesai saatlerinde açılır, gitmeden ara. Yerel eşyaları gördükten sonra araçla yönetim merkezi Bairiki’ye geç."
       ],
       [
         "South Tarawa",
-        "Bairiki Wharf",
-        "Kiribati Handicraft Shop",
-        "Sabah iskelede tekneleri ve lagünü gör. Pandanus yaprağından örülen hasır ve sepetler için el işi dükkânına uğra."
+        "Beach Red #2",
+        "NZ Coastwatchers Memorial",
+        "Betio’da Kasım 1943’teki Tarava Muharebesi’nin çıkarma kıyısını gör. Araçla Japon kıyı toplarının yakınındaki anıta geç, 1942’de öldürülen 22 kişiyi anar."
       ]
     ],
     "food": "Izgara ton balığı ve ekmek ağacı meyvesi.",
@@ -15007,12 +15014,13 @@
     "maps": [
       {
         "city": "South Tarawa",
-        "count": 11
+        "count": 14
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Tarawa"
+    "voyage": "https://en.wikivoyage.org/wiki/Tarawa",
+    "reviewed": "2026-12-24"
   },
   "KNA": {
     "name": "Saint Kitts ve Nevis",
@@ -15323,7 +15331,7 @@
         "Monrovia",
         "Waterside Market",
         "Cotton Tree",
-        "Mesurado Nehri kıyısındaki kalabalık pazarda kumaş tezgâhlarına bak. Eşyalarını yakınında tut, sonra yukarı mahalleye dön."
+        "Mesurado Nehri kıyısındaki kalabalık pazarda kumaş tezgâhlarına bak, eşyalarını yakınında tut. Köprüden Providence Adası’na geçip ülkenin kuruluşuna tanıklık eden yaşlı ağacı gör."
       ]
     ],
     "food": "Palm butter, palm meyvesi soslu yahni.",
@@ -15359,7 +15367,7 @@
         "Trablus",
         "Red Castle Museum",
         "Karamanli Mosque",
-        "Leptis Magna’dan gelen eserlerin sergilendiği kalenin ziyaret durumunu önceden öğren. Eski şehrin girişinde 18. yüzyıl camisinin çinilerini gör."
+        "14 yıl kapalı kaldıktan sonra Aralık 2025’te açılan müzede Leptis Magna’dan gelen eserleri gör. Eski şehrin girişinde 18. yüzyıl camisinin çinilerini gör."
       ],
       [
         "Trablus",
@@ -15539,14 +15547,14 @@
       [
         "Maseru",
         "Our Lady of Victories Cathedral",
-        "Maseru Market",
-        "Şehrin girişindeki kumtaşı katedralle başla. Pazarda battaniye ve hasır Basotho şapkalarına bak."
+        "Basotho Hat",
+        "Papa II. Jean Paul’ün 1988’de ziyaret ettiği katedralle başla. Kingsway boyunca yürüyüp hasır Basotho şapkası biçimindeki el sanatları mağazasına uğra."
       ],
       [
         "Maseru",
         "Sefika sa Moshoeshoe",
-        "Maseru Central Park",
-        "Ulusun kurucusu Kral I. Moshoeshoe’ye adanan alanı gör. Merkezdeki parkta dinlen. Thaba Bosiu için ayrı bir yarım gün ayır."
+        "Makoanyane Square",
+        "Basotho ulusunun kurucusu Kral I. Moshoeshoe’ye adanan anıtı gör. Yakındaki timsah heykelli meydana yürü. Thaba Bosiu için ayrı bir yarım gün ayır."
       ]
     ],
     "food": "Papa, sebze eşliğinde mısır lapası.",
@@ -15555,12 +15563,13 @@
     "maps": [
       {
         "city": "Maseru",
-        "count": 24
+        "count": 25
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Maseru"
+    "voyage": "https://en.wikivoyage.org/wiki/Maseru",
+    "reviewed": "2026-12-24"
   },
   "LTU": {
     "name": "Litvanya",
@@ -15875,7 +15884,7 @@
         "Malé",
         "Sultan Park and National Museum",
         "Republic Square",
-        "Eski saray bahçesindeki müzede sultanlık dönemi eşyalarına bak. Liman kıyısındaki meydana inip balık pazarının çevresini gör."
+        "Eski saray bahçesindeki müzede sultanlık dönemi eşyalarına bak. Park ve meydanda 2026’da yenileme vardı, açık bölümleri sor. Kıyıda balık pazarının çevresini gör."
       ]
     ],
     "food": "Mas huni, ton balığı ve rendelenmiş Hindistan cevizi.",
@@ -16039,19 +16048,13 @@
         "Naypyidaw",
         "Uppatasanti Pagoda",
         "Tha Pyay Gone Market",
-        "Şvedagon’u örnek alan altın pagodayı ayakkabısız ve örtülü kıyafetle gez. Öğle yemeği için pazardaki lokantalara araçla geç."
+        "Şvedagon’u örnek alan altın pagodanın platformu 2025 depreminde hasar gördü. Üst bölüme girilip girilemediğini sor, kapalıysa aşağıdan izle. Öğle yemeği için pazara araçla geç."
       ],
       [
         "Naypyidaw",
         "National Museum",
-        "National Herbal Park",
-        "Kraliyet dönemi eserlerini ve tarihöncesi salonlarını gör. Araçla şifalı bitkilerin yetiştirildiği parka geç."
-      ],
-      [
-        "Naypyidaw",
-        "Gems Museum",
         "Nay Pyi Taw Water Fountain Park",
-        "Yakut, yeşim ve inci örneklerine bak. Mesafeler uzun olduğundan günlük araç ayarla ve akşam havuzlu parkta yürü."
+        "Mart 2026’da yeniden açılan müzede kraliyet dönemi eserlerini gör. Mesafeler uzun olduğundan günlük araç ayarla ve akşam havuzlu parkta yürü."
       ]
     ],
     "food": "Mohinga, pirinç erişteli balık çorbası.",
@@ -16184,13 +16187,13 @@
         "Nouakchott",
         "National Museum of Mauritania",
         "Grande Mosquée المسجد الكبير",
-        "Müzede kervan şehirlerine ve göçebe yaşama ait eşyaları gör. Yakındaki büyük camiyi dışarıdan izle."
+        "1972 tarihli binadaki müzede tarihöncesi araçları ve kervan şehirlerinden gelen eşyaları gör. Yakındaki büyük camiyi dışarıdan izle."
       ],
       [
         "Nouakchott",
         "Galerie Zeinart",
-        "Marché de Sebkha سوق السبخة",
-        "Yerel sanatçıların işleri ve el dokumalarıyla başla. Araçla pazara geçip melhfa kumaşlarına bak. Balıkçı limanı için akşamüstünü ayır."
+        "Port de Pêche",
+        "Yerel sanatçıların işleri, dokumalar ve sepetlerle başla. İkindi vakti araçla balıkçı limanına geçip renkli teknelerin dönüşünü izle. Akıntı güçlü olduğu için burada yüzme."
       ]
     ],
     "food": "Thieboudienne, sebzeli balık pilavı.",
@@ -16199,12 +16202,13 @@
     "maps": [
       {
         "city": "Nouakchott",
-        "count": 22
+        "count": 23
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Nouakchott"
+    "voyage": "https://en.wikivoyage.org/wiki/Nouakchott",
+    "reviewed": "2026-12-24"
   },
   "MUS": {
     "name": "Mauritius",
@@ -16845,7 +16849,7 @@
         "Panama City",
         "Mirador Cerro Ancón",
         "Mi Pueblito",
-        "Sabah serinliğinde tepeye çıkıp kanal, eski kent ve gökdelenleri birlikte gör. Aşağıda geleneksel evlerin canlandırıldığı alana uğra."
+        "Sabah serinliğinde tepeye çıkıp kanal, eski kent ve gökdelenleri birlikte gör. Aşağıda geleneksel evlerin canlandırıldığı alana uğra, açılış saatleri değişebildiği için önceden sor."
       ]
     ],
     "food": "Sancocho, kişniş otlu tavuk çorbası.",
@@ -17672,7 +17676,7 @@
         "San Salvador",
         "National Palace",
         "Mercado Central",
-        "20. yüzyıl başı sarayında farklı renkte döşenen salonları gez. Çevredeki pazar sokaklarında yerel yemek tezgâhlarına bak."
+        "20. yüzyıl başı sarayında farklı renkte döşenen salonları gez. 2026’da çevresi yeniden düzenlenen pazarda yerel yemek tezgâhlarına bak."
       ],
       [
         "San Salvador",
@@ -17799,13 +17803,13 @@
         "Juba",
         "John Garang Mausoleum",
         "All Saints' Cathedral",
-        "2011’de bağımsızlığın ilan edildiği alandaki anıt mezarı gör. Fotoğraf çekmeden önce izin iste, sonra araçla katedrale geç."
+        "Bağımsızlık önderi John Garang’ın mezarı askerlerce korunur ve ziyarete kapalı olabilir, önceden izin iste. Sonra araçla Anglikan katedraline geç."
       ],
       [
         "Juba",
         "St. Theresa Cathedral",
         "Juba Market",
-        "Kator semtindeki Katolik katedralini ziyaret et. Araçla merkeze dön, pazar alışverişini gündüz ve yerel biriyle yap."
+        "Kator semtinde yapımı 1952’de başlayan Katolik katedralini gör. Araçla merkeze dön, pazarı gündüz ve yerel biriyle gez."
       ]
     ],
     "food": "Kisra, yahni yanında ince fermente ekmek.",
@@ -17820,7 +17824,8 @@
     "sources": [],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Juba",
-    "caution": true
+    "caution": true,
+    "reviewed": "2026-12-24"
   },
   "STP": {
     "name": "São Tomé ve Príncipe",
@@ -18450,7 +18455,7 @@
         "Port of Spain",
         "Woodford Square",
         "The Museum of the City of Port of Spain",
-        "Bağımsızlık konuşmalarının yapıldığı meydandan başla. Kıyıya doğru yürüyüp Fort San Andres’teki şehir müzesine geç."
+        "Bağımsızlık konuşmalarının yapıldığı meydandan başla. Kıyıya doğru yürüyüp Fort San Andres’teki şehir müzesinin açık olup olmadığını sor."
       ]
     ],
     "food": "Doubles, iki kızarmış ekmek arasında nohut.",
@@ -18585,13 +18590,13 @@
         "Funafuti",
         "David's Drill (Royal Society Scientific Expedition 1896)",
         "Funafuti Chapel",
-        "Mercan adalarının oluşumunu araştırmak için açılan sondaj yerini gör. Adanın dar yolunda yürüyüp kiliseye uğra."
+        "1890’larda Darwin’in mercan adası kuramını sınamak için açılan sondajın yerini gör. Adanın ana yolunda yürüyüp kiliseye uğra."
       ],
       [
         "Funafuti",
-        "Tuvalu Port",
-        "Blue Ocean Restaurant",
-        "Limandan lagüne bak ve koruma alanı için tekne koşullarını sor. Uçuş olmayan saatlerde halkın toplandığı havaalanı pisti çevresinde akşamı geçir."
+        "Funafuti Conservation Area",
+        "Funafuti International Airport",
+        "Lagünün batısındaki koruma alanına tekneyle git, hava ve deniz koşullarını önceden sor. Akşam uçuş yokken halkın toplandığı havaalanı pistine uğra."
       ]
     ],
     "food": "Pulaka, yerel yumru bitkisi ve balık.",
@@ -18600,12 +18605,13 @@
     "maps": [
       {
         "city": "Funafuti",
-        "count": 15
+        "count": 17
       }
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Funafuti"
+    "voyage": "https://en.wikivoyage.org/wiki/Funafuti",
+    "reviewed": "2026-12-24"
   },
   "TWN": {
     "name": "Tayvan",
@@ -18674,13 +18680,13 @@
         "Dodoma",
         "Museum for Geoscience",
         "Bunge la Tanzania",
-        "Tanzanya’nın mineral ve fosillerini tanıtan küçük müzeyle başla. Ulusal meclisin geleneksel toplantı yerini andıran binasını dışarıdan gör, araç kullan."
+        "Tanzanya’nın kayaç ve minerallerini tanıtan küçük müzenin açık olup olmadığını sor. Araçla meclise geçip yalnızca dışarıdan gör, fotoğraf çekme."
       ],
       [
         "Dodoma",
         "Gaddafi Mosque",
         "Majengo Market",
-        "Doğu Afrika’nın büyük camilerinden birini ibadet saatleri dışında ziyaret et. Merkezdeki pazarda Dodoma üzümü ve kuruyemişlere bak."
+        "2010’da açılan, ülkenin en büyük camisi sayılan yapıyı ibadet saatleri dışında ziyaret et. Merkezdeki pazarda meyve ve kuruyemiş tezgâhlarına bak."
       ]
     ],
     "food": "Chipsi mayai, patatesli omlet.",
@@ -18694,7 +18700,8 @@
     ],
     "sources": [],
     "atlasFile": true,
-    "voyage": "https://en.wikivoyage.org/wiki/Dodoma"
+    "voyage": "https://en.wikivoyage.org/wiki/Dodoma",
+    "reviewed": "2026-12-24"
   },
   "UGA": {
     "name": "Uganda",
@@ -18719,9 +18726,9 @@
       ],
       [
         "Kampala",
-        "Uganda Museum",
+        "Kasubi Tombs",
         "Uganda Crafts 2000 Ltd.",
-        "Geleneksel müzik aletlerini ve bahçedeki örnek evleri gör. Merkeze araçla dönüp ağaç kabuğu kumaşı ve sepetlere bak."
+        "2010 yangınından sonra yeniden yapılan Buganda krallarının mezarlarını gör. 2026’da ziyarete açıldı, saatini önceden sor. Araçla merkeze dönüp ağaç kabuğu kumaşı ve sepetlere bak."
       ],
       [
         "Kampala",
@@ -18736,7 +18743,7 @@
     "maps": [
       {
         "city": "Kampala",
-        "count": 32
+        "count": 33
       }
     ],
     "sources": [],
@@ -18866,9 +18873,9 @@
       ],
       [
         "Taşkent",
-        "State Museum of Arts",
+        "State Museum of Applied Arts",
         "Mustakillik Maydoni",
-        "Çini, işleme ve resim koleksiyonuna bak. Metroya binip süslü istasyonlardan birkaçını gör, bağımsızlık meydanında in."
+        "Eski bir diplomat konağındaki müzede çini, işleme ve ahşap oymalara bak. Metroya binip süslü istasyonlardan birkaçını gör, bağımsızlık meydanında in."
       ],
       [
         "Taşkent",
@@ -18883,7 +18890,7 @@
     "maps": [
       {
         "city": "Taşkent",
-        "count": 31
+        "count": 32
       }
     ],
     "sources": [],
@@ -18952,7 +18959,7 @@
         "Caracas",
         "Simón Bolívar Birthplace House",
         "Casa Amarilla Antonio José de Sucre",
-        "Bolívar’ın 1783’te doğduğu evi gez. Bolívar Meydanı’na yürüyüp bugün dışişleri tarafından kullanılan sarı binayı dışarıdan gör."
+        "24 Haziran 2026 depremleri Caracas’ta da hasar bıraktı, her durağın açık olup olmadığını sor. Bolívar’ın 1783’te doğduğu evden meydandaki sarı dışişleri binasına yürü."
       ],
       [
         "Caracas",
@@ -18964,7 +18971,7 @@
         "Caracas",
         "Universidad Central de Venezuela",
         "Caracas Botanical Garden",
-        "Carlos Raúl Villanueva’nın UNESCO listesindeki kampüsünde Calder’in akustik bulutlarını sor. Hemen yanındaki botanik bahçesinde dinlen."
+        "Carlos Raúl Villanueva’nın UNESCO listesindeki kampüsü 2026 depremlerinde hasar gördü. Calder’in akustik bulutlarının bulunduğu salonun ve yanındaki botanik bahçesinin açık olup olmadığını sor."
       ]
     ],
     "food": "Arepa, dolgulu mısır ekmeği.",
@@ -19013,7 +19020,7 @@
         "Hanoi",
         "National Museum of Vietnamese History",
         "Hoàn Kiếm Gölü",
-        "Bronz Đông Sơn davullarını incele. Opera binasının önünden geçip hafta sonu araç trafiğine kapanan göl çevresinde yürü."
+        "Müzenin Đông Sơn davullarının bulunduğu ana binası yenileniyor. Karşısındaki Trần Quang Khải 216 numaralı binada 19. yüzyıl ortasından sonrasını gez. Opera binasının önünden göl çevresine yürü."
       ]
     ],
     "food": "Bún chả, ızgara et ve pirinç eriştesi.",
@@ -19103,7 +19110,7 @@
         "Apia",
         "Falemata'aga - Museum of Samoa",
         "Mulinu'u peninsula",
-        "Alman döneminden kalan okul binasındaki müzeyi gör. Araçla yarımadaya geçip geleneksel ev biçimli eski meclisin çevresini gez."
+        "Alman döneminden kalan okul binasındaki müzeyi gör. Araçla yarımadaya geçip geleneksel evlerden esinlenen meclis binasını dışarıdan gör."
       ]
     ],
     "food": "Palusami, taro yaprağında Hindistan cevizi kreması.",
