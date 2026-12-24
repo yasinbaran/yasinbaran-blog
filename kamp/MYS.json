@@ -1,0 +1,15 @@
+[
+{"name": "Perah Camp Site", "kind": "Kamp", "at": [3.23166, 101.62646], "near": {"Kuala Lumpur": 12.2}},
+{"name": "Lata Beringin Sungai Resam Semungkis Campsite", "kind": "Kamp", "at": [3.17424, 101.82474], "near": {"Kuala Lumpur": 14.5}},
+{"name": "Jeram Tinggi Campsite", "kind": "Kamp", "at": [3.16895, 101.8264], "near": {"Kuala Lumpur": 14.6}},
+{"name": "Taman Eko Rimba Gunung Nuang", "kind": "Kamp", "at": [3.21697, 101.88331], "near": {"Kuala Lumpur": 22.1}},
+{"name": "Taman Eko-Rimba Komanwel", "kind": "Kamp", "at": [3.28175, 101.62232], "near": {"Kuala Lumpur": 17.1}},
+{"name": "KGB Camp", "kind": "Kamp", "at": [3.21665, 101.79037], "near": {"Kuala Lumpur": 12.9}},
+{"name": "Lazyboys - Rent Tent", "kind": "Kamp", "at": [5.47021, 100.19101], "near": {"George Town": 16.9}},
+{"name": "Teluk Kampi", "kind": "Kamp", "at": [5.44156, 100.18071], "near": {"George Town": 17.2}},
+{"name": "Riverside Camp", "kind": "Kamp", "at": [4.44819, 101.18895], "near": {"Ipoh": 20.2}},
+{"name": "Riverside Camp Gopeng", "kind": "Kamp", "at": [4.4477, 101.19819], "near": {"Ipoh": 20.9}},
+{"name": "XCamp", "kind": "Kamp", "at": [4.61804, 101.15783], "near": {"Ipoh": 8.9}},
+{"name": "Disan Baang Campsite", "kind": "Kamp", "at": [6.05724, 116.28694], "near": {"Kota Kinabalu": 24.7}},
+{"name": "Sumiran Eco Camp", "kind": "Kamp", "at": [1.48114, 110.28095], "near": {"Kuching": 11.1}}
+]

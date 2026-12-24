@@ -1,0 +1,21 @@
+[
+{"name": "Tjaldsvæði í Laugardal", "kind": "Kamp ve karavan", "at": [64.14527, -21.87494], "near": {"Reykjavík": 3.1}},
+{"name": "Tjaldsvæðið á Akranesi", "kind": "Kamp ve karavan", "at": [64.3263, -22.06704], "near": {"Reykjavík": 20.9}},
+{"name": "Vaglaskógur Campsite", "kind": "Kamp ve karavan", "at": [65.71511, -17.90093], "near": {"Akureyri": 9.5}},
+{"name": "Systragil", "kind": "Kamp ve karavan", "at": [65.70697, -17.89807], "near": {"Akureyri": 9.3}},
+{"name": "Hamrar", "kind": "Kamp", "at": [65.64752, -18.10314], "near": {"Akureyri": 3.8}},
+{"name": "Vaglaskógur", "kind": "Kamp", "at": [65.70033, -17.88552], "near": {"Akureyri": 9.7}},
+{"name": "Tjaldsvæði Eyjafjarðarsveitar", "kind": "Kamp", "at": [65.57385, -18.08976], "near": {"Akureyri": 12.0}},
+{"name": "Tjaldsvæðið á Húsavík", "kind": "Kamp ve karavan", "at": [66.05177, -17.34381], "near": {"Húsavík": 0.6}},
+{"name": "Camping 66.12° North", "kind": "Kamp ve karavan", "at": [66.20004, -17.10299], "near": {"Húsavík": 20.2}},
+{"name": "Heiðarbær", "kind": "Kamp", "at": [65.88897, -17.32002], "near": {"Húsavík": 17.5}},
+{"name": "Þakgil", "kind": "Kamp", "at": [63.53016, -18.88797], "near": {"Vík": 13.8}},
+{"name": "Korpudalur", "kind": "Kamp ve karavan", "at": [65.98391, -23.3393], "near": {"Ísafjörður": 14.0}},
+{"name": "Tungudalur", "kind": "Kamp ve karavan", "at": [66.0599, -23.20493], "near": {"Ísafjörður": 4.1}},
+{"name": "Tjaldsvæðið Bolungarvíkur", "kind": "Kamp", "at": [66.15504, -23.25375], "near": {"Ísafjörður": 10.9}},
+{"name": "Tjaldsvæði Flateyrar", "kind": "Kamp", "at": [66.05222, -23.50973], "near": {"Ísafjörður": 17.7}},
+{"name": "Tjaldsvæðið á Eyrarbakka", "kind": "Karavan", "at": [63.86729, -21.16655], "near": {"Selfoss": 11.2}},
+{"name": "Gesthús Selfoss", "kind": "Kamp", "at": [63.93299, -20.98842], "near": {"Selfoss": 0.8}},
+{"name": "Borg í Grimsnesi", "kind": "Kamp", "at": [64.07669, -20.77079], "near": {"Selfoss": 19.2}},
+{"name": "Tjaldsvæði Þorlákshafnar", "kind": "Kamp", "at": [63.85254, -21.3801], "near": {"Selfoss": 20.8}}
+]

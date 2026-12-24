@@ -1,0 +1,8 @@
+[
+{"name": "Ceiba Jungle Camp", "kind": "Kamp", "at": [17.1457, -88.96248], "near": {"Belmopan": 24.0, "San Ignacio": 11.5}},
+{"name": "Mana Kai Camping", "kind": "Kamp", "at": [17.16111, -89.06913], "near": {"San Ignacio": 0.3}},
+{"name": "Macal River Camp", "kind": "Kamp", "at": [17.11299, -89.07199], "near": {"San Ignacio": 5.1}},
+{"name": "San Miguel Campgrounds", "kind": "Kamp", "at": [17.03206, -88.97514], "near": {"San Ignacio": 17.3}},
+{"name": "Camping C&V", "kind": "Kamp", "at": [17.9068, -87.97801], "near": {"San Pedro": 2.2, "Caye Caulker": 18.9}},
+{"name": "Legacy Camp", "kind": "Kamp", "at": [17.0827, -88.34034], "near": {"Dangriga": 18.0}}
+]

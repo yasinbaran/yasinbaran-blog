@@ -1,0 +1,21 @@
+[
+{"name": "Camping Churrasqueras del Parque", "kind": "Kamp", "at": [-32.88995, -68.8835], "near": {"Mendoza": 3.4}},
+{"name": "Camping El Mangrullo", "kind": "Kamp", "at": [-32.85587, -68.89418], "near": {"Mendoza": 5.7}},
+{"name": "Camping Manantiales De Vida", "kind": "Kamp", "at": [-32.9745, -68.81691], "near": {"Mendoza": 10.0}},
+{"name": "Camping Irrigacion", "kind": "Kamp", "at": [-33.05003, -68.93678], "near": {"Mendoza": 19.8}},
+{"name": "Camping AOMA", "kind": "Kamp", "at": [-32.71658, -68.84994], "near": {"Mendoza": 19.1}},
+{"name": "camping Ceferino", "kind": "Kamp", "at": [-33.04736, -68.92766], "near": {"Mendoza": 19.2}},
+{"name": "Camping Lago Gutiérrez", "kind": "Kamp ve karavan", "at": [-41.18045, -71.41382], "near": {"Bariloche": 10.1}},
+{"name": "Camping Selva Negra", "kind": "Kamp", "at": [-41.13347, -71.34308], "near": {"Bariloche": 2.8}},
+{"name": "Camping Amec", "kind": "Kamp", "at": [-41.10134, -71.18359], "near": {"Bariloche": 11.2}},
+{"name": "Camping Hueney Ruca", "kind": "Kamp", "at": [-41.09599, -71.50643], "near": {"Bariloche": 17.0}},
+{"name": "Establecimiento El Tonito", "kind": "Kamp", "at": [-41.268, -71.2112], "near": {"Bariloche": 17.0}},
+{"name": "Camping Petunia", "kind": "Kamp", "at": [-41.09618, -71.44714], "near": {"Bariloche": 12.3}},
+{"name": "Camping Carlos Xamena", "kind": "Kamp ve karavan", "at": [-24.81338, -65.41787], "near": {"Salta": 2.9}},
+{"name": "Camping San Nicolas", "kind": "Kamp", "at": [-24.6928, -65.39776], "near": {"Salta": 10.7}},
+{"name": "Camping Los Teros", "kind": "Kamp", "at": [-24.66726, -65.38517], "near": {"Salta": 13.7}},
+{"name": "Camping Papi Lalo", "kind": "Kamp", "at": [-24.66231, -65.38385], "near": {"Salta": 14.2}},
+{"name": "Camping Kelenkeskes", "kind": "Kamp", "at": [-54.76975, -68.27834], "near": {"Ushuaia": 4.3}},
+{"name": "Campamento Agreste", "kind": "Kamp", "at": [-54.75872, -68.44532], "near": {"Ushuaia": 10.5}},
+{"name": "Campanento Salvaje", "kind": "Kamp", "at": [-54.68619, -68.10637], "near": {"Ushuaia": 18.4}}
+]

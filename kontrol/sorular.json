@@ -70,7 +70,9 @@
 ["Kara yoluyla mı geziyorsun?","","Togo"],
 ["Eğer bir gün gelirsem ne yapayım?","","Eger"],
 ["Selanik'te müze var mı?","Selanik haritası"],
-["Selanik'te kamp alanı var mı?","“Kamp ve karavan” durakları"],
-["Roma'da karavanla nerede kalınır?","“Kamp ve karavan” durakları"],
+["Selanik'te kamp alanı var mı?","Selanik çevresindeki kamp ve karavan alanları"],
+["Roma'da karavanla nerede kalınır?","Roma çevresindeki kamp ve karavan alanları"],
+["Yunanistan'da kamp yapılacak yerler","Yunanistan rehberindeki kamp"],
+["Kampala'da ne yenir?","Uganda mutfağından"],
 ["Köpeğin var mı?","yanıtını bilmiyorum"]
 ]

@@ -1,0 +1,9 @@
+[
+{"name": "Parque de Motorhome y descanso", "kind": "Karavan", "at": [-34.44078, -57.86565], "near": {"Colonia del Sacramento": 3.6}},
+{"name": "Camping Los Nogales", "kind": "Kamp", "at": [-34.46314, -57.82598], "near": {"Colonia del Sacramento": 2.3}},
+{"name": "Camping San Rafael", "kind": "Kamp", "at": [-34.91508, -54.88401], "near": {"Punta del Este": 8.0}},
+{"name": "Camping Punta Ballena", "kind": "Kamp", "at": [-34.88544, -55.02209], "near": {"Punta del Este": 11.0, "Piriápolis": 23.2}},
+{"name": "Camping San Dicanor", "kind": "Kamp", "at": [-31.53555, -57.8001], "near": {"Salto": 22.5}},
+{"name": "Camping Piriápolis", "kind": "Kamp", "at": [-34.86117, -55.27369], "near": {"Piriápolis": 0.3}},
+{"name": "Camping AEBU", "kind": "Kamp", "at": [-34.85473, -55.28473], "near": {"Piriápolis": 1.3}}
+]

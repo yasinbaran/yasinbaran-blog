@@ -1,0 +1,19 @@
+[
+{"name": "Downtown Forest Camping", "kind": "Kamp ve karavan", "at": [54.67815, 25.3023], "near": {"Vilnius": 1.0, "Trakai": 23.9}},
+{"name": "Vilnius City Camping", "kind": "Kamp ve karavan", "at": [54.67443, 25.22793], "near": {"Vilnius": 3.9, "Trakai": 19.1}},
+{"name": "Slėnis", "kind": "Kamp ve karavan", "at": [54.6681, 24.92896], "near": {"Vilnius": 23.1, "Trakai": 2.3}},
+{"name": "Bražuolės stovyklavietė", "kind": "Kamp", "at": [54.75585, 24.95517], "near": {"Vilnius": 22.9, "Trakai": 12.1}},
+{"name": "Riterio Krantas", "kind": "Kamp", "at": [54.70268, 24.9001], "near": {"Vilnius": 25.0, "Trakai": 6.5}},
+{"name": "Elniakampio stovyklavietė", "kind": "Kamp", "at": [54.78649, 24.97133], "near": {"Vilnius": 23.4, "Trakai": 15.6}},
+{"name": "Kaunas Lake", "kind": "Kamp ve karavan", "at": [54.91602, 23.83352], "near": {"Kaunas": 5.4}},
+{"name": "Kaunas City", "kind": "Kamp ve karavan", "at": [54.93476, 23.91678], "near": {"Kaunas": 4.1}},
+{"name": "Panerio poilsiavietė", "kind": "Kamp ve karavan", "at": [54.9589, 23.99594], "near": {"Kaunas": 8.6}},
+{"name": "Olando kepurė", "kind": "Kamp ve karavan", "at": [55.79898, 21.07876], "near": {"Klaipėda": 10.5}},
+{"name": "Karkelbeck", "kind": "Kamp ve karavan", "at": [55.80139, 21.071], "near": {"Klaipėda": 11.0}},
+{"name": "Karklės kopos", "kind": "Kamp ve karavan", "at": [55.80989, 21.07331], "near": {"Klaipėda": 11.8}},
+{"name": "Kempingas Pajūrio", "kind": "Kamp", "at": [55.76602, 21.09365], "near": {"Klaipėda": 6.8}},
+{"name": "Palangos kempingas", "kind": "Kamp ve karavan", "at": [55.87779, 21.0635], "near": {"Klaipėda": 19.2}},
+{"name": "Drevernos stovyklavietė", "kind": "Kamp", "at": [55.51678, 21.23424], "near": {"Klaipėda": 22.3}},
+{"name": "Nidos Kempingas", "kind": "Kamp ve karavan", "at": [55.29861, 20.98169], "near": {"Nida": 1.6}},
+{"name": "Ventainė", "kind": "Kamp ve karavan", "at": [55.35603, 21.20447], "near": {"Nida": 13.9}}
+]

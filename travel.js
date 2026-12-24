@@ -15,7 +15,6 @@
   // Açık renkli iğnede beyaz sayı okunmuyor.
   const pinText=color=>color==='#F57C00'?'#1d241f':'white';
   const slug=label=>fold(label).replaceAll(' ','-');
-  const CAMP='Kamp ve karavan';
   function cityMap(body,{city,groups,mid,categoryMids},initial){
     body.innerHTML='<div class="atlas"><strong>Yasin Baran Maps</strong><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div></div>';
     const filters=body.querySelector('.map-picks');
@@ -39,17 +38,10 @@
     const layer=L.featureGroup().addTo(map);
     const all=groups.flatMap(([category,color,places])=>places.map(([name,lat,lng,detail])=>({category,color,name,lat,lng,detail})));
     body.querySelector('.atlas>strong').textContent='Yasin Baran Maps · '+city;
-    const camps=groups.some(([label])=>label===CAMP);
-    if(city!=='Londra'||camps){
+    if(city!=='Londra'){
       const note=document.createElement('div');
       note.className='atlas-source';
       note.append('Mekân verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://openfreemap.org/','OpenFreeMap'),' · ',external('https://en.wikivoyage.org/','Wikivoyage'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
-      body.firstElementChild.append(note);
-    }
-    if(camps){
-      const note=document.createElement('p');
-      note.className='atlas-source';
-      note.textContent='Kamp ve karavan alanları şehrin 25 km çevresinden, açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sor.';
       body.firstElementChild.append(note);
     }
     for(const [label,tint] of [['Tümü','#303630'],...groups]){
@@ -108,7 +100,7 @@
           text.className='atlas-label';
           text.append(name);
           const kind=document.createElement('span');
-          kind.textContent=category===CAMP?detail:category;
+          kind.textContent=category;
           text.append(kind);
           row.append(badge,text);
           row.title=category;
@@ -125,9 +117,7 @@
           });
           list.append(row);
         });
-        // Kamp alanları şehrin dışında kalır, tüm noktalar açıkken harita merkezden uzaklaşmaz.
-        const near=full?places.filter(p=>p.category!==CAMP):places;
-        map.fitBounds(L.latLngBounds((near.length?near:places).map(p=>[p.lat,p.lng])),{padding:[16,16],maxZoom:15,animate:false});
+        map.fitBounds(layer.getBounds(),{padding:[16,16],maxZoom:15,animate:false});
       };
       filters.append(button);
     }
@@ -211,6 +201,82 @@
             return row;
           }));
           list.firstElementChild.click();
+        };
+        filters.append(button);
+      }
+      filters.hidden=filters.children.length<3;
+      filters.firstElementChild.click();
+    }
+    const setCity=name=>{if(name!==city){city=name;draw(false)}};
+    setCity(firstCity());
+    return setCity;
+  }
+  const CAMPS={'Kamp':'#2E7D32','Kamp ve karavan':'#5D4037','Karavan':'#1565C0'};
+  async function campMap(box,code,country,firstCity){
+    const response=await fetch(root+'kamp/'+code+'.json');
+    if(!response.ok)throw new Error('Kamp verisi bulunamadı');
+    const camps=await response.json();
+    box.innerHTML='<h2>Kamp ve karavan alanları</h2><p class="route-scope" aria-live="polite"></p><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="atlas-source"></div></div>';
+    const map=L.map(box.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
+    L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
+    map.getContainer().setAttribute('role','region');
+    map.getContainer().setAttribute('aria-label',country+' kamp ve karavan alanları haritası. Yerler yanındaki listede.');
+    map.getContainer().addEventListener('keydown',event=>{if(event.key==='Escape')map.closePopup()});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+    const layer=L.featureGroup().addTo(map);
+    const filters=box.querySelector('.map-picks'),list=box.querySelector('.atlas-list'),scope=box.querySelector('.route-scope'),atlas=box.querySelector('.atlas');
+    box.querySelector('.atlas-source').append('Yerler açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sor. Veriler © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+    let city;
+    function place(camp,number,all){
+      const color=CAMPS[camp.kind],kind=camp.kind+' alanı',at=camp.at.join(',');
+      const [town,away]=all?Object.entries(camp.near).sort((a,b)=>a[1]-b[1])[0]:[city,camp.near[city]];
+      const facts=kind+' · '+(all?town:'şehir')+' merkezi'+(away<1?'nde':'ne '+Math.round(away)+' km');
+      const popup=document.createElement('div'),title=document.createElement('strong');
+      title.textContent=camp.name;
+      popup.append(title,document.createElement('br'),facts,document.createElement('br'),external('https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query:at}),'Google Maps’te aç'),document.createElement('br'),external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:at}),'Yol tarifi al'));
+      const marker=L.marker(camp.at,{icon:L.divIcon({className:'atlas-pin',html:'<span style="background:'+color+';color:white">'+number+'</span>',iconSize:[26,26]}),title:camp.name+' · '+kind,alt:camp.name,riseOnHover:true,keyboard:false}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
+      const row=document.createElement('button'),badge=document.createElement('span'),text=document.createElement('span'),sub=document.createElement('span');
+      badge.style.background=color;badge.style.color='white';badge.textContent=number;
+      text.className='atlas-label';
+      sub.textContent=facts;
+      text.append(camp.name,sub);
+      row.append(badge,text);
+      row.onclick=event=>{
+        map.setView(camp.at,Math.max(14,map.getZoom()),{animate:false});
+        marker.openPopup();
+        if(!event.detail)popup.querySelector('a').focus({preventScroll:true});
+      };
+      marker.on('popupopen',event=>{event.popup.getElement().querySelector('.leaflet-popup-close-button')?.setAttribute('aria-label','Kapat');row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
+      marker.on('popupclose',event=>{
+        row.removeAttribute('aria-current');
+        if(event.popup.getElement()?.contains(document.activeElement))row.focus();
+      });
+      return row;
+    }
+    // Rotalar gibi seçilen şehri izler, 25 km çevresindeki yerler yakından uzağa listelenir.
+    function draw(all){
+      const pool=all?camps:camps.filter(c=>c.near[city]!==undefined).sort((a,b)=>a.near[city]-b.near[city]);
+      const other=document.createElement('button');
+      other.textContent=all?city+' çevresini göster':'Ülkedeki tüm yerler · '+camps.length;
+      other.onclick=()=>draw(!all);
+      scope.replaceChildren((all?country+' · '+camps.length+' yer':pool.length?city+' çevresi · '+pool.length+' yer':city+' çevresinde kayıtlı bir yer bulunamadı.')+' ');
+      if(all||pool.length<camps.length)scope.append(other);
+      atlas.hidden=!pool.length;
+      if(!pool.length)return;
+      map.invalidateSize();
+      filters.replaceChildren();
+      for(const kind of ['Tümü',...Object.keys(CAMPS)]){
+        const some=pool.filter(c=>kind==='Tümü'||c.kind===kind);
+        if(!some.length)continue;
+        const button=document.createElement('button');
+        button.style.setProperty('--pin',CAMPS[kind]||'#303630');
+        button.textContent=kind+' · '+some.length;
+        button.onclick=()=>{
+          for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
+          layer.clearLayers();
+          list.replaceChildren(...some.map(camp=>place(camp,pool.indexOf(camp)+1,all)));
+          list.scrollTop=0;
+          map.fitBounds(layer.getBounds(),{padding:[24,24],maxZoom:13,animate:false});
         };
         filters.append(button);
       }
@@ -339,7 +405,7 @@
       warning.append('Savaş nedeniyle bu plan yalnızca geleceğe yönelik bir taslaktır. Seyahat kararı öncesinde ',external('https://www.gov.uk/foreign-travel-advice/ukraine','güncel güvenlik uyarılarını incele'));
       guide.querySelector('figure').before(warning);
     }
-    let routeCity=g.maps[0].city,setRouteCity;
+    let routeCity=g.maps[0].city,setRouteCity,setCampCity;
     const tastes=document.createElement('section');
     tastes.className='flavours';
     tastes.id='tatlar';
@@ -387,6 +453,7 @@
         chosen=map;
         routeCity=map.city;
         setRouteCity?.(routeCity);
+        setCampCity?.(routeCity);
         for(const btn of picks.children)btn.setAttribute('aria-pressed',String(btn.textContent===map.city));
         if(!map.groups){
           // Diğer şehirlerin durakları ancak bir şehir seçilince iner.
@@ -428,6 +495,15 @@
       jump.href='#rotalar';jump.textContent='Rotalar ↓';
       jumps.querySelector('[href="#tatlar"]').before(jump);
       routeMap(box,code,g.name,()=>routeCity).then(f=>{setRouteCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
+    }
+    if(g.camps){
+      const box=document.createElement('section');
+      box.id='kamp';
+      tastes.before(box);
+      const jump=document.createElement('a');
+      jump.href='#kamp';jump.textContent='Kamp ve karavan ↓';
+      jumps.querySelector('[href="#tatlar"]').before(jump);
+      campMap(box,code,g.name,()=>routeCity).then(f=>{setCampCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
     }
     const nav=guide.querySelector('nav');
     nav.append(g.planned?'Bu ülkeyi henüz gezmedim, duraklar haritalar ve açık kaynaklar taranarak derlendi. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');

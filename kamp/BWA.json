@@ -1,0 +1,12 @@
+[
+{"name": "Mokolokodi Campsite", "kind": "Kamp", "at": [-24.74935, 25.80411], "near": {"Gaborone": 15.3}},
+{"name": "Audi Camp", "kind": "Kamp", "at": [-19.93369, 23.50929], "near": {"Maun": 10.6}},
+{"name": "Douglas Camp & Outdoors", "kind": "Kamp", "at": [-20.11681, 23.31173], "near": {"Maun": 18.9}},
+{"name": "Maun Restcamp", "kind": "Kamp", "at": [-19.94327, 23.48636], "near": {"Maun": 8.0}},
+{"name": "Sitatunga Camp", "kind": "Kamp", "at": [-20.07507, 23.35533], "near": {"Maun": 12.4}},
+{"name": "Delta Campsite", "kind": "Kamp", "at": [-19.81557, 23.3636], "near": {"Maun": 19.6}},
+{"name": "Thebe River Camp", "kind": "Kamp ve karavan", "at": [-17.78555, 25.18295], "near": {"Kasane": 3.2}},
+{"name": "The Big 5 Campsite", "kind": "Kamp", "at": [-17.79584, 25.24016], "near": {"Kasane": 9.0}},
+{"name": "Camp Madambuza", "kind": "Kamp", "at": [-17.92606, 25.15608], "near": {"Kasane": 14.4}},
+{"name": "Khama Rhino Sanctuary Mokongwa campsite #10", "kind": "Kamp", "at": [-22.25068, 26.72552], "near": {"Serowe": 14.6}}
+]

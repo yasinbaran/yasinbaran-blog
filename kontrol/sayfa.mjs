@@ -95,14 +95,16 @@ try{
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
   }
 
-  await open('rehber/yunanistan.html?sehir=Selanik&kategori=kamp-ve-karavan',true);
-  await until('kamp ve karavan kategorisi açılmadı',`document.querySelector('#haritalar .atlas .map-picks [aria-pressed="true"]')?.textContent.startsWith('Kamp ve karavan')&&document.querySelectorAll('#haritalar .atlas-list button').length>0`);
   await open('rehber/yunanistan.html?sehir=Selanik',true);
   await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
 
   await until('rotalar şehre göre süzülmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Selanik çevresi')&&document.querySelectorAll('#rotalar .atlas-list button').length>0`);
+  const camp=city=>`document.querySelector('#kamp .route-scope')?.textContent.startsWith('${city} çevresi')&&document.querySelectorAll('#kamp .atlas-list button').length>0&&document.querySelectorAll('#kamp .leaflet-marker-icon').length>0`;
+  await until('kamp alanları şehre göre süzülmedi',camp('Selanik'));
+  await until('kamp bağlantısı yok',`!!document.querySelector('.quicklinks a[href="#kamp"]')`);
   await run(`[...document.querySelectorAll('#haritalar>.map-picks button')].find(b=>b.textContent==='Atina').click()`);
   await until('şehir değişince rotalar değişmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Atina çevresi')&&document.querySelectorAll('#rotalar path').length>1`);
+  await until('şehir değişince kamp alanları değişmedi',camp('Atina'));
 
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
   await open('index.html');

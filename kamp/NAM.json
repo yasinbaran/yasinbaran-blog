@@ -1,0 +1,18 @@
+[
+{"name": "Urban Camp", "kind": "Kamp ve karavan", "at": [-22.55402, 17.09305], "near": {"Windhoek": 1.7}},
+{"name": "Monteiro Camping", "kind": "Kamp ve karavan", "at": [-22.7007, 17.08062], "near": {"Windhoek": 14.8}},
+{"name": "Elisenheim Camping", "kind": "Kamp ve karavan", "at": [-22.43632, 17.10059], "near": {"Windhoek": 14.7}},
+{"name": "Penduka Camp Site", "kind": "Kamp", "at": [-22.52638, 17.01604], "near": {"Windhoek": 8.5}},
+{"name": "Sun Karros Camp Site", "kind": "Kamp", "at": [-22.53762, 16.94572], "near": {"Windhoek": 14.8}},
+{"name": "Barbara’s Camp site", "kind": "Kamp", "at": [-22.381, 17.0769], "near": {"Windhoek": 20.8}},
+{"name": "Mile 4 Caravan Park", "kind": "Karavan", "at": [-22.62406, 14.52408], "near": {"Swakopmund": 6.0}},
+{"name": "Tiger Reef Camping", "kind": "Kamp ve karavan", "at": [-22.68693, 14.52411], "near": {"Swakopmund": 1.0}},
+{"name": "Camp Langstrand", "kind": "Kamp ve karavan", "at": [-22.80934, 14.54524], "near": {"Swakopmund": 14.8, "Walvis Bay": 16.9}},
+{"name": "Windpomp 14", "kind": "Kamp", "at": [-22.48056, 14.46957], "near": {"Swakopmund": 22.7}},
+{"name": "Camping Diaz Point", "kind": "Kamp", "at": [-26.63487, 15.09193], "near": {"Lüderitz": 6.3}},
+{"name": "Tent Kiama", "kind": "Kamp", "at": [-19.26577, 17.79556], "near": {"Tsumeb": 8.8}},
+{"name": "Keetmanshoop Municipal Rest Camp", "kind": "Karavan", "at": [-26.5799, 18.13036], "near": {"Keetmanshoop": 0.4}},
+{"name": "Quivertree Forest Campsite", "kind": "Kamp ve karavan", "at": [-26.48175, 18.23847], "near": {"Keetmanshoop": 14.9}},
+{"name": "Maritz Campsite", "kind": "Kamp", "at": [-26.61327, 18.16625], "near": {"Keetmanshoop": 5.0}},
+{"name": "Garas Rest Camp", "kind": "Kamp", "at": [-26.4187, 18.19047], "near": {"Keetmanshoop": 18.6}}
+]

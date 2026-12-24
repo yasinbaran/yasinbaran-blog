@@ -1,0 +1,12 @@
+[
+{"name": "Casa Campestre Lopez Vera", "kind": "Kamp", "at": [-2.19801, -80.08385], "near": {"Guayaquil": 22.6}},
+{"name": "Cabañas Yanuncay Camping", "kind": "Kamp ve karavan", "at": [-2.90576, -79.02788], "near": {"Cuenca": 2.7}},
+{"name": "Camping Guagualzhumi", "kind": "Kamp", "at": [-2.88884, -78.92216], "near": {"Cuenca": 9.3}},
+{"name": "Illuchi Camping", "kind": "Kamp", "at": [-1.39269, -78.425], "near": {"Baños": 0.7}},
+{"name": "Camping Lo De Fausto Alojamiento", "kind": "Kamp", "at": [-1.39649, -78.43159], "near": {"Baños": 1.1}},
+{"name": "Ojos del Volcán Camping", "kind": "Kamp", "at": [-1.3835, -78.43702], "near": {"Baños": 2.3}},
+{"name": "Campamento laguna santo domingo", "kind": "Kamp", "at": [-1.23961, -78.3283], "near": {"Baños": 20.5}},
+{"name": "Campamento del árbol", "kind": "Kamp", "at": [-1.22849, -78.31265], "near": {"Baños": 22.4}},
+{"name": "Campamento Cerro Hermoso", "kind": "Kamp", "at": [-1.22408, -78.30043], "near": {"Baños": 23.6}},
+{"name": "camping talanquera", "kind": "Kamp", "at": [0.24144, -78.24062], "near": {"Otavalo": 2.8}}
+]

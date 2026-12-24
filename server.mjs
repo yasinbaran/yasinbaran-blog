@@ -70,7 +70,7 @@ async function handle(req,res){
   const route=req.url;
   if(req.method==='GET'){
     const file=route==='/'?'index.html':route.slice(1).split('?')[0];
-    if(!/^(?:(?:index|about|kesifler|projeler|gunluk|rehber|yazilar|gizlilik)\.html|yazi\/[a-z0-9-]+\.html|yazi\/gorsel\/[a-z0-9-]+\.(?:webp|jpg|png)|rehber\/[a-z0-9-]+\.html|simge\.(?:svg|png)|paylasim\.jpg|feed\.xml|style\.css|(?:app|account|profile|map|travel)\.js|(?:countries|guides)\.json|leaflet\/leaflet\.(?:js|css)|(?:maps|sehirler|rotalar)\/[A-Z]{3}\.json|rotalar\/[A-Z]{3}\/[a-z0-9-]+\.gpx|covers\/[A-Z]{3}\.webp)$/.test(file)||!existsSync(file))return send(404,{});
+    if(!/^(?:(?:index|about|kesifler|projeler|gunluk|rehber|yazilar|gizlilik)\.html|yazi\/[a-z0-9-]+\.html|yazi\/gorsel\/[a-z0-9-]+\.(?:webp|jpg|png)|rehber\/[a-z0-9-]+\.html|simge\.(?:svg|png)|paylasim\.jpg|feed\.xml|style\.css|(?:app|account|profile|map|travel)\.js|(?:countries|guides)\.json|leaflet\/leaflet\.(?:js|css)|(?:maps|sehirler|rotalar|kamp)\/[A-Z]{3}\.json|rotalar\/[A-Z]{3}\/[a-z0-9-]+\.gpx|covers\/[A-Z]{3}\.webp)$/.test(file)||!existsSync(file))return send(404,{});
     const mime={webp:'image/webp',svg:'image/svg+xml',jpg:'image/jpeg',png:'image/png',xml:'application/rss+xml',gpx:'application/gpx+xml',html:'text/html',js:'text/javascript',css:'text/css',json:'application/json'};
     res.setHeader('Content-Type',mime[file.split('.')[1]]+'; charset=utf-8');
     return res.end(readFileSync(file));

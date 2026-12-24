@@ -1,0 +1,6 @@
+[
+{"name": "Camping Sukuta", "kind": "Kamp", "at": [13.4193, -16.71582], "near": {"Banjul": 15.5, "Serekunda": 5.0, "Bakau": 7.5, "Brikama": 16.9, "Kololi": 2.8, "Tanji": 11.1}},
+{"name": "Mr. B's Hippie Camping", "kind": "Kamp", "at": [13.4811, -16.47293], "near": {"Banjul": 11.6, "Serekunda": 22.3, "Bakau": 21.9}},
+{"name": "Camping Sitaba", "kind": "Kamp", "at": [13.52653, -14.77004], "near": {"Janjanbureh": 2.1}},
+{"name": "Camping Bird Safari", "kind": "Kamp", "at": [13.54435, -14.79435], "near": {"Janjanbureh": 3.4}}
+]

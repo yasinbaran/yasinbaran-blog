@@ -1,0 +1,20 @@
+[
+{"name": "Karavan tsentar", "kind": "Karavan", "at": [42.69465, 23.21586], "near": {"Sofya": 9.0}},
+{"name": "Sunset Garden Camping", "kind": "Kamp ve karavan", "at": [42.63252, 23.57471], "near": {"Sofya": 21.5}},
+{"name": "Kamping Vrana", "kind": "Kamp", "at": [42.63751, 23.41939], "near": {"Sofya": 10.0}},
+{"name": "Camping Borsh", "kind": "Kamp", "at": [42.18264, 24.55962], "near": {"Filibe": 16.0}},
+{"name": "Kamping Strinava", "kind": "Kamp ve karavan", "at": [42.95398, 25.4306], "near": {"Veliko Tırnovo": 22.0}},
+{"name": "Trinity Rocks Farm", "kind": "Kamp", "at": [43.14582, 25.62326], "near": {"Veliko Tırnovo": 7.1}},
+{"name": "Camping Veliko Tarnovo", "kind": "Kamp", "at": [43.06694, 25.75356], "near": {"Veliko Tırnovo": 9.7}},
+{"name": "Kamping \"Kapinovski manastir\"", "kind": "Kamp", "at": [42.976, 25.74696], "near": {"Veliko Tırnovo": 14.9}},
+{"name": "Camping Caribbean", "kind": "Karavan", "at": [43.3596, 28.07862], "near": {"Varna": 21.6}},
+{"name": "Kamping Ray", "kind": "Kamp", "at": [43.03648, 27.88664], "near": {"Varna": 18.8}},
+{"name": "Kamping Laguna", "kind": "Kamp", "at": [43.30668, 28.05298], "near": {"Varna": 15.7}},
+{"name": "Kamping Romantika", "kind": "Kamp", "at": [43.04079, 27.88841], "near": {"Varna": 18.3}},
+{"name": "kamping Stapkata", "kind": "Kamp", "at": [43.1355, 27.93807], "near": {"Varna": 7.8}},
+{"name": "Kamping gradina", "kind": "Kamp", "at": [42.41562, 27.65047], "near": {"Burgaz": 16.9}},
+{"name": "Zlatna ribka", "kind": "Kamp", "at": [42.40756, 27.67296], "near": {"Burgaz": 19.0}},
+{"name": "Ofşor kamp Sozopol", "kind": "Kamp", "at": [42.4078, 27.6639], "near": {"Burgaz": 18.3}},
+{"name": "Kamping \"Aheloy\"", "kind": "Kamp", "at": [42.63288, 27.63887], "near": {"Burgaz": 20.3}},
+{"name": "Nomad camp", "kind": "Kamp", "at": [42.64368, 27.6816], "near": {"Burgaz": 23.6}}
+]

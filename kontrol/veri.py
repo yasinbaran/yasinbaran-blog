@@ -66,6 +66,9 @@ def guides():
                 check(name.strip() and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'konum hatalı ' + name)
         if guide.get('routes'):
             routes(code, where, {city['city'] for city in guide['maps']})
+        check((ROOT / 'kamp' / (code + '.json')).is_file() == bool(guide.get('camps')), where + 'kamp dosyası ile camps alanı uyuşmuyor')
+        if guide.get('camps'):
+            camps(code, where, {city['city'] for city in guide['maps']})
         cities(code, guide, where)
     return data
 
@@ -89,6 +92,13 @@ def cities(code, guide, where):
         for name, lat, lng, text in places:
             km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
             check(name.strip() and text.strip() and km < 30, at + 'konum hatalı ' + name)
+
+
+def camps(code, where, cities):
+    for camp in json.loads((ROOT / 'kamp' / (code + '.json')).read_text(encoding='utf-8')):
+        lat, lng = camp['at']
+        check(camp['name'].strip() and camp['kind'] in ('Kamp', 'Kamp ve karavan', 'Karavan') and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'kamp bilgisi hatalı ' + camp['name'])
+        check(camp['near'] and set(camp['near']) <= cities and all(0 <= away <= 25 for away in camp['near'].values()), where + 'kamp şehirleri hatalı ' + camp['name'])
 
 
 def routes(code, where, cities):

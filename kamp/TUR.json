@@ -1,0 +1,16 @@
+[
+{"name": "Bakap Karavan Parkı", "kind": "Kamp ve karavan", "at": [39.73194, 32.80096], "near": {"Ankara": 22.9}},
+{"name": "Mavigöl Karavan Kamp Alanı", "kind": "Kamp ve karavan", "at": [39.91712, 32.99532], "near": {"Ankara": 11.8}},
+{"name": "Maltepe Karavan Park", "kind": "Karavan", "at": [40.93546, 29.11393], "near": {"İstanbul": 14.3}},
+{"name": "JOSITO Camping", "kind": "Kamp ve karavan", "at": [36.87381, 30.48451], "near": {"Antalya": 19.5}},
+{"name": "Camp Geyik", "kind": "Kamp", "at": [36.87618, 30.47746], "near": {"Antalya": 20.1}},
+{"name": "Flying Goat Camp", "kind": "Kamp", "at": [36.87726, 30.48188], "near": {"Antalya": 19.7}},
+{"name": "Peak Camping", "kind": "Kamp", "at": [36.8773, 30.49523], "near": {"Antalya": 18.5}},
+{"name": "Antalya Bühüksehir Camping", "kind": "Kamp", "at": [36.87724, 30.65666], "near": {"Antalya": 4.2}},
+{"name": "Panorama Camping", "kind": "Kamp ve karavan", "at": [38.64722, 34.82196], "near": {"Göreme (Kapadokya)": 1.7}},
+{"name": "Kaya Camping", "kind": "Karavan", "at": [38.63708, 34.85412], "near": {"Göreme (Kapadokya)": 1.4}},
+{"name": "Göreme Camping", "kind": "Kamp", "at": [38.64725, 34.83936], "near": {"Göreme (Kapadokya)": 0.3}},
+{"name": "Dilek Camping", "kind": "Kamp", "at": [38.64513, 34.83415], "near": {"Göreme (Kapadokya)": 0.6}},
+{"name": "Ada Camping", "kind": "Kamp", "at": [38.7158, 34.83444], "near": {"Göreme (Kapadokya)": 7.9}},
+{"name": "Sarıçiçek Yaylası ve Göleti Kamp Alanı", "kind": "Kamp", "at": [41.31248, 32.61875], "near": {"Safranbolu": 9.3}}
+]

@@ -1,0 +1,10 @@
+[
+{"name": "Overlander's campsite & workshop", "kind": "Kamp ve karavan", "at": [27.68642, 85.35952], "near": {"Kathmandu": 5.4, "Patan": 4.5, "Bhaktapur": 6.9}},
+{"name": "Typical Rest Camp", "kind": "Kamp", "at": [27.65917, 85.29608], "near": {"Kathmandu": 5.8, "Patan": 2.6, "Bhaktapur": 13.0}},
+{"name": "Overlander Camping", "kind": "Karavan", "at": [28.23593, 83.90677], "near": {"Pokhara": 5.7}},
+{"name": "Hallan Chok Camping Ground", "kind": "Kamp", "at": [28.21493, 83.95722], "near": {"Pokhara": 0.4}},
+{"name": "Sedi Camping side", "kind": "Kamp", "at": [28.22463, 83.9511], "near": {"Pokhara": 1.6}},
+{"name": "Bishauni Camp & Restaurant", "kind": "Kamp", "at": [28.25914, 83.936], "near": {"Pokhara": 5.7}},
+{"name": "Moonlight Homestay & Campground", "kind": "Kamp", "at": [28.27605, 83.893], "near": {"Pokhara": 9.6}},
+{"name": "Urban campsite", "kind": "Kamp", "at": [28.35987, 83.96018], "near": {"Pokhara": 16.5}}
+]

@@ -528,6 +528,7 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .atlas-label {min-width:0;overflow-wrap:anywhere}
 #rotalar .atlas-map {height:clamp(320px,50vh,440px)}
 #rotalar .atlas-list {height:auto}
+#rotalar,#kamp {scroll-margin-top:24px}
 .route-info {margin-top:18px}
 .route-info h3 {margin:0 0 6px}
 .route-info p {margin:8px 0}

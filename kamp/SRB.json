@@ -1,0 +1,12 @@
+[
+{"name": "Camping Center Belgrade", "kind": "Karavan", "at": [44.81796, 20.50324], "near": {"Belgrad": 3.6, "Zemun": 7.9}},
+{"name": "Kamp Dunav", "kind": "Kamp ve karavan", "at": [44.8781, 20.35587], "near": {"Belgrad": 10.4, "Zemun": 5.6}},
+{"name": "Camping Belgrade Avala", "kind": "Kamp", "at": [44.61855, 20.55517], "near": {"Belgrad": 23.5}},
+{"name": "Ekokamping Fruşka gora", "kind": "Kamp ve karavan", "at": [45.17471, 19.93014], "near": {"Novi Sad": 10.7}},
+{"name": "Campuccino", "kind": "Kamp", "at": [45.24148, 20.02603], "near": {"Novi Sad": 14.0}},
+{"name": "SunnySide Kamp", "kind": "Kamp", "at": [45.14412, 19.96264], "near": {"Novi Sad": 15.0}},
+{"name": "Farma 47", "kind": "Kamp", "at": [45.38881, 19.81966], "near": {"Novi Sad": 15.4}},
+{"name": "Kamp-us Fruška gora", "kind": "Kamp", "at": [45.13956, 19.80109], "near": {"Novi Sad": 13.1}},
+{"name": "Popoland Camp", "kind": "Kamp", "at": [43.41648, 21.83965], "near": {"Niş": 11.7}},
+{"name": "Camping Palić", "kind": "Kamp ve karavan", "at": [46.0898, 19.7816], "near": {"Subotica": 8.8}}
+]

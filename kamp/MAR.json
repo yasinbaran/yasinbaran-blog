@@ -1,0 +1,16 @@
+[
+{"name": "Camp Ourika-Camp", "kind": "Karavan", "at": [31.52668, -7.95943], "near": {"Marakeş": 11.5}},
+{"name": "Camping le Relais de Marrakech", "kind": "Kamp", "at": [31.7075, -7.98953], "near": {"Marakeş": 9.0}},
+{"name": "Camp Manzil la tortue", "kind": "Kamp", "at": [31.61438, -7.88974], "near": {"Marakeş": 9.3}},
+{"name": "Camping Ferdaous", "kind": "Kamp", "at": [31.71907, -7.98286], "near": {"Marakeş": 10.2}},
+{"name": "Camping International de Fes", "kind": "Kamp ve karavan", "at": [33.999, -4.96866], "near": {"Fes": 7.2}},
+{"name": "Camping international de Tamaris", "kind": "Karavan", "at": [33.50988, -7.87294], "near": {"Kazablanka": 23.9}},
+{"name": "Camp international L'oasis", "kind": "Kamp", "at": [33.50602, -7.84272], "near": {"Kazablanka": 21.5}},
+{"name": "Camping Azilan", "kind": "Kamp", "at": [35.17571, -5.26662], "near": {"Şafşavan": 0.8}},
+{"name": "Camping Jabali", "kind": "Kamp", "at": [35.37935, -5.17259], "near": {"Şafşavan": 24.7}},
+{"name": "Hôtel et Camping Le Calme", "kind": "Kamp", "at": [31.43262, -9.65822], "near": {"Essaouira": 13.9}},
+{"name": "Camp Aire Dar Ch'Tis", "kind": "Kamp", "at": [31.40023, -9.70876], "near": {"Essaouira": 13.8}},
+{"name": "Camping Esprit Nature - jakady", "kind": "Kamp", "at": [31.55363, -9.62405], "near": {"Essaouira": 14.7}},
+{"name": "Camp Sidi Kaouki Beach", "kind": "Kamp", "at": [31.35087, -9.79469], "near": {"Essaouira": 18.1}},
+{"name": "Camping Les Oliviers", "kind": "Kamp", "at": [31.53265, -9.54753], "near": {"Essaouira": 21.3}}
+]

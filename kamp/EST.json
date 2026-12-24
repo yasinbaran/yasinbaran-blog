@@ -1,0 +1,20 @@
+[
+{"name": "Pirita Harbour Caravan Camping", "kind": "Karavan", "at": [59.46748, 24.82447], "near": {"Tallinn": 5.6}},
+{"name": "Vanamõisa karavanipark", "kind": "Kamp ve karavan", "at": [59.33074, 24.54033], "near": {"Tallinn": 16.6}},
+{"name": "Kure Turismitalu", "kind": "Kamp", "at": [58.40597, 26.6122], "near": {"Tartu": 6.9}},
+{"name": "Koomasaare", "kind": "Kamp", "at": [58.31624, 26.35547], "near": {"Tartu": 22.5}},
+{"name": "Konse Caravans & Camping", "kind": "Kamp ve karavan", "at": [58.3851, 24.52602], "near": {"Pärnu": 1.6}},
+{"name": "Esplanaadi telkimiskoht", "kind": "Kamp ve karavan", "at": [58.38075, 24.49744], "near": {"Pärnu": 0.4}},
+{"name": "Jõekääru Camping", "kind": "Kamp", "at": [58.43065, 24.44081], "near": {"Pärnu": 6.2}},
+{"name": "Valgeranna Puhkekeskus", "kind": "Kamp", "at": [58.38777, 24.39506], "near": {"Pärnu": 6.1}},
+{"name": "Solar Caravan Park", "kind": "Kamp", "at": [58.42509, 24.36258], "near": {"Pärnu": 9.2}},
+{"name": "Orava Talu", "kind": "Kamp", "at": [59.37905, 27.74022], "near": {"Narva": 24.3}},
+{"name": "Piibelehe Camping", "kind": "Kamp ve karavan", "at": [58.25075, 22.5106], "near": {"Kuressaare": 1.6}},
+{"name": "Tehumardi puhkekeskus", "kind": "Kamp ve karavan", "at": [58.18009, 22.25339], "near": {"Kuressaare": 15.7}},
+{"name": "Mändjala kämping", "kind": "Kamp", "at": [58.21667, 22.3324], "near": {"Kuressaare": 9.7}},
+{"name": "Karujärve Kämping", "kind": "Kamp", "at": [58.37849, 22.22991], "near": {"Kuressaare": 20.4}},
+{"name": "Sammuli", "kind": "Karavan", "at": [58.33787, 25.58868], "near": {"Viljandi": 3.0}},
+{"name": "Aiku puhkeala", "kind": "Kamp", "at": [58.43775, 25.58671], "near": {"Viljandi": 8.2}},
+{"name": "Nuutsaku Puhkekeskus", "kind": "Kamp", "at": [58.19928, 25.62726], "near": {"Viljandi": 18.4}},
+{"name": "Kopra Talu", "kind": "Kamp", "at": [58.17674, 25.61713], "near": {"Viljandi": 20.9}}
+]

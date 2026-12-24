@@ -1,0 +1,22 @@
+[
+{"name": "Vampire Camping", "kind": "Kamp ve karavan", "at": [45.52921, 25.37035], "near": {"Braşov": 21.1, "Sinaia": 23.5}},
+{"name": "Camping Pensiunea Cheile Rasnoavei", "kind": "Kamp ve karavan", "at": [45.54709, 25.50837], "near": {"Braşov": 12.3, "Sinaia": 21.4}},
+{"name": "Camping La Gigi", "kind": "Kamp ve karavan", "at": [45.57235, 25.452], "near": {"Braşov": 13.2}},
+{"name": "Camping Honigberg", "kind": "Kamp", "at": [45.71449, 25.684], "near": {"Braşov": 10.9}},
+{"name": "Alpin Ranch", "kind": "Kamp", "at": [45.57893, 25.34429], "near": {"Braşov": 20.3}},
+{"name": "KOA lac sporturi nautice camping", "kind": "Kamp", "at": [45.72131, 25.6717], "near": {"Braşov": 10.9}},
+{"name": "Aviator", "kind": "Kamp ve karavan", "at": [45.39291, 25.53955], "near": {"Sinaia": 4.1}},
+{"name": "Camping Zănoaga", "kind": "Kamp", "at": [45.33165, 25.42808], "near": {"Sinaia": 9.6}},
+{"name": "Camping București Belvedere", "kind": "Kamp ve karavan", "at": [44.37636, 25.96738], "near": {"Bükreş": 12.1}},
+{"name": "Camping Ananas", "kind": "Kamp ve karavan", "at": [45.70647, 24.10516], "near": {"Sibiu": 10.4}},
+{"name": "Sibiu City Camping", "kind": "Kamp ve karavan", "at": [45.78907, 24.10807], "near": {"Sibiu": 3.3}},
+{"name": "Sălișteanca", "kind": "Kamp", "at": [45.79439, 23.89058], "near": {"Sibiu": 20.1}},
+{"name": "Camping Rotarii", "kind": "Kamp", "at": [45.65911, 24.26049], "near": {"Sibiu": 17.3}},
+{"name": "Moo Moo Retreat Camping", "kind": "Kamp", "at": [45.74246, 24.42449], "near": {"Sibiu": 22.1}},
+{"name": "Sibiel Camper", "kind": "Kamp", "at": [45.7649, 23.91375], "near": {"Sibiu": 18.6}},
+{"name": "Camping Zori", "kind": "Kamp ve karavan", "at": [46.14842, 24.99576], "near": {"Sighişoara": 17.5}},
+{"name": "Camping Aquaris", "kind": "Kamp", "at": [46.22354, 24.79708], "near": {"Sighişoara": 0.6}},
+{"name": "La Bubu în Transilvania", "kind": "Kamp", "at": [46.16118, 24.66223], "near": {"Sighişoara": 11.9}},
+{"name": "Camping Curtea Larga", "kind": "Kamp", "at": [46.13936, 24.78933], "near": {"Sighişoara": 8.9}},
+{"name": "Camping Transylvanian", "kind": "Kamp", "at": [46.21669, 24.66342], "near": {"Sighişoara": 9.9}}
+]

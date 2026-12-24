@@ -1,0 +1,20 @@
+[
+{"name": "Camac Valley Tourist Caravan & Camping Park", "kind": "Kamp ve karavan", "at": [53.30584, -6.41569], "near": {"Dublin": 11.1}},
+{"name": "Corballis Caravan Park", "kind": "Karavan", "at": [53.47647, -6.12467], "near": {"Dublin": 17.2}},
+{"name": "Lynder's Caravan Park", "kind": "Karavan", "at": [53.49115, -6.09836], "near": {"Dublin": 19.5}},
+{"name": "Doyle's Caravan Park", "kind": "Karavan", "at": [53.50094, -6.11719], "near": {"Dublin": 19.8}},
+{"name": "North Beach Caravan Park", "kind": "Karavan", "at": [53.52576, -6.08669], "near": {"Dublin": 23.2}},
+{"name": "Salthill Caravan Park", "kind": "Kamp ve karavan", "at": [53.25646, -9.10539], "near": {"Galway": 3.8}},
+{"name": "Fanore Caravan Park", "kind": "Karavan", "at": [53.12384, -9.28454], "near": {"Galway": 22.5}},
+{"name": "Kitty's Camping", "kind": "Kamp", "at": [53.0872, -8.94619], "near": {"Galway": 21.7}},
+{"name": "Blarney Caravan Camping Park", "kind": "Karavan", "at": [51.94791, -8.54536], "near": {"Cork": 7.4}},
+{"name": "Saleen Creek Motorhome Aire", "kind": "Karavan", "at": [51.86119, -8.17457], "near": {"Cork": 20.9}},
+{"name": "Roberts Cove Holiday Park", "kind": "Karavan", "at": [51.74378, -8.30934], "near": {"Cork": 20.5}},
+{"name": "Motofeirme", "kind": "Kamp", "at": [51.72855, -8.51752], "near": {"Cork": 19.1}},
+{"name": "Tree Grove Caravan and Camping Park", "kind": "Kamp ve karavan", "at": [52.64, -7.23064], "near": {"Kilkenny": 1.8}},
+{"name": "Malzard's Motorhome Parking", "kind": "Kamp ve karavan", "at": [52.53701, -7.22635], "near": {"Kilkenny": 12.8}},
+{"name": "Brandon Hill Camping", "kind": "Kamp", "at": [52.5362, -6.96719], "near": {"Kilkenny": 23.0}},
+{"name": "Adare Camping and Caravan Site", "kind": "Kamp ve karavan", "at": [52.53831, -8.79164], "near": {"Limerick": 17.9}},
+{"name": "Killaloe Camping", "kind": "Kamp", "at": [52.85197, -8.47884], "near": {"Limerick": 23.2}},
+{"name": "Curraghchase Caravan and Camping", "kind": "Kamp", "at": [52.59256, -8.87886], "near": {"Limerick": 18.8}}
+]

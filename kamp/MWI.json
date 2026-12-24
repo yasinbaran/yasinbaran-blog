@@ -1,0 +1,11 @@
+[
+{"name": "Mabuya Camp (formerly Kiboko)", "kind": "Kamp ve karavan", "at": [-13.99938, 33.75932], "near": {"Lilongwe": 1.7}},
+{"name": "Woodlands Lilongwe Camp Site", "kind": "Kamp ve karavan", "at": [-13.97017, 33.78511], "near": {"Lilongwe": 2.6}},
+{"name": "Barefoot Camp", "kind": "Kamp", "at": [-14.0021, 33.67214], "near": {"Lilongwe": 10.4}},
+{"name": "Chibowa Camp & Cottages", "kind": "Kamp", "at": [-15.82835, 35.02454], "near": {"Blantyre": 4.9}},
+{"name": "Cassa Rossa Camping Ground", "kind": "Kamp", "at": [-15.37687, 35.30939], "near": {"Zomba": 1.5}},
+{"name": "Fat Monkeys", "kind": "Kamp ve karavan", "at": [-14.02412, 34.84146], "near": {"Cape Maclear": 0.3}},
+{"name": "Domwe campsite", "kind": "Kamp", "at": [-13.99038, 34.83227], "near": {"Cape Maclear": 4.2}},
+{"name": "One Love campsite", "kind": "Kamp", "at": [-11.61244, 34.30085], "near": {"Nkhata Bay": 0.5}},
+{"name": "Butterfly Space Camping", "kind": "Kamp", "at": [-11.61226, 34.30486], "near": {"Nkhata Bay": 0.8}}
+]

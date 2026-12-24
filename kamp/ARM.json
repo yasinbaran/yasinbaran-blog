@@ -1,0 +1,10 @@
+[
+{"name": "3 gs Camping / B&B", "kind": "Kamp ve karavan", "at": [40.13768, 44.77732], "near": {"Erivan": 22.8}},
+{"name": "Camping Life", "kind": "Kamp", "at": [40.13031, 44.65212], "near": {"Erivan": 13.0}},
+{"name": "Kemping pod derevyami", "kind": "Kamp", "at": [40.10895, 44.72499], "near": {"Erivan": 19.6}},
+{"name": "Elves of Armenia", "kind": "Kamp", "at": [40.72693, 45.05043], "near": {"Dilican": 15.5, "Sevan": 21.4}},
+{"name": "Camp'in Goris", "kind": "Kamp", "at": [39.5018, 46.34432], "near": {"Goris": 0.5}},
+{"name": "Ttenut Eco Camp", "kind": "Kamp", "at": [39.48449, 46.35929], "near": {"Goris": 2.8}},
+{"name": "Tandzaver Eco Camp", "kind": "Kamp", "at": [39.34682, 46.32906], "near": {"Goris": 17.7}},
+{"name": "EcoHaleh campsite", "kind": "Kamp", "at": [39.39461, 46.28083], "near": {"Goris": 13.4}}
+]

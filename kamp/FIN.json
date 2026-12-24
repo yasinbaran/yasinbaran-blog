@@ -1,0 +1,18 @@
+[
+{"name": "Ounaskoski Camping", "kind": "Kamp ve karavan", "at": [66.49807, 25.74261], "near": {"Rovaniemi": 1.2}},
+{"name": "Napapiirin Saarituvat", "kind": "Kamp ve karavan", "at": [66.51672, 25.84622], "near": {"Rovaniemi": 5.2}},
+{"name": "BestPark Arctic Circle", "kind": "Karavan", "at": [66.54596, 25.84989], "near": {"Rovaniemi": 6.8}},
+{"name": "SonkaMökit", "kind": "Kamp ve karavan", "at": [66.63013, 25.26389], "near": {"Rovaniemi": 24.7}},
+{"name": "Camping | Joensuun tila", "kind": "Kamp ve karavan", "at": [60.28564, 25.31882], "near": {"Helsinki": 24.6, "Porvoo": 22.4}},
+{"name": "Rastila Camping Helsinki", "kind": "Kamp ve karavan", "at": [60.20826, 25.12016], "near": {"Helsinki": 10.8}},
+{"name": "Ankkalampi Caravan", "kind": "Karavan", "at": [60.36979, 24.87849], "near": {"Helsinki": 22.5}},
+{"name": "Väransbyn leirintäalue", "kind": "Kamp", "at": [60.06102, 24.57498], "near": {"Helsinki": 23.6}},
+{"name": "Naantali Camping", "kind": "Kamp ve karavan", "at": [60.4621, 22.02665], "near": {"Turku": 13.3}},
+{"name": "Raision matkaparkki", "kind": "Karavan", "at": [60.46114, 22.11607], "near": {"Turku": 8.4}},
+{"name": "Matkaparkki.com Turku Moisio", "kind": "Karavan", "at": [60.53297, 22.30605], "near": {"Turku": 9.5}},
+{"name": "Zoolandian leirintäalue", "kind": "Karavan", "at": [60.5684, 22.4343], "near": {"Turku": 16.0}},
+{"name": "SFC-Harvaluoto", "kind": "Karavan", "at": [60.37108, 22.51435], "near": {"Turku": 16.2}},
+{"name": "Tammiston Matkaparkki", "kind": "Karavan", "at": [60.47924, 22.0697], "near": {"Turku": 11.3}},
+{"name": "Tampere Camping Härmälä", "kind": "Karavan", "at": [61.47198, 23.73879], "near": {"Tampere": 3.1}},
+{"name": "BestPark", "kind": "Karavan", "at": [61.35757, 23.79444], "near": {"Tampere": 15.7}}
+]

@@ -1,0 +1,8 @@
+[
+{"name": "Pioneer Camp", "kind": "Kamp", "at": [-15.39611, 28.45097], "near": {"Lusaka": 17.7}},
+{"name": "No Name Camp", "kind": "Kamp", "at": [-17.8237, 25.73636], "near": {"Livingstone": 12.9}},
+{"name": "Jolly Boys Camp", "kind": "Kamp", "at": [-17.85504, 25.86159], "near": {"Livingstone": 0.8}},
+{"name": "Ele Ridge Camp", "kind": "Kamp", "at": [-17.82665, 25.75931], "near": {"Livingstone": 10.5}},
+{"name": "Chundu Campsite", "kind": "Kamp", "at": [-17.8144, 25.69368], "near": {"Livingstone": 17.6}},
+{"name": "Kigelia Campsite", "kind": "Kamp", "at": [-13.62562, 32.60601], "near": {"Chipata": 3.9}}
+]

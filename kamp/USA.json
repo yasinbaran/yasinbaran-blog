@@ -1,0 +1,18 @@
+[
+{"name": "Liberty Harbor RV", "kind": "Karavan", "at": [40.71245, -74.04439], "near": {"New York": 7.2}},
+{"name": "Tamarack Campground", "kind": "Kamp", "at": [40.59604, -73.88595], "near": {"New York": 19.5}},
+{"name": "Candlestick RV Park", "kind": "Karavan", "at": [37.71598, -122.38328], "near": {"San Francisco": 8.2}},
+{"name": "Treasure Island RV Park", "kind": "Karavan", "at": [37.66771, -122.45016], "near": {"San Francisco": 13.8}},
+{"name": "Haypress Campground", "kind": "Kamp", "at": [37.86084, -122.54568], "near": {"San Francisco": 14.7}},
+{"name": "Steep Ravine Environmental Campground", "kind": "Kamp", "at": [37.88252, -122.62642], "near": {"San Francisco": 22.0}},
+{"name": "Rob Hill Campground", "kind": "Kamp", "at": [37.79651, -122.47598], "near": {"San Francisco": 6.1}},
+{"name": "Bicentennial Campground", "kind": "Kamp", "at": [37.82463, -122.52658], "near": {"San Francisco": 11.3}},
+{"name": "Cherry Hill Park", "kind": "Kamp ve karavan", "at": [39.02598, -76.94406], "near": {"Washington": 16.4}},
+{"name": "Greenbelt Park Campground", "kind": "Kamp ve karavan", "at": [38.97919, -76.9026], "near": {"Washington": 14.6}},
+{"name": "Cosca Regional Park Campground", "kind": "Kamp ve karavan", "at": [38.73622, -76.90612], "near": {"Washington": 20.9}},
+{"name": "Watkins Regional Park", "kind": "Kamp", "at": [38.88737, -76.78619], "near": {"Washington": 21.4}},
+{"name": "Bayou Segnette State Park Campground", "kind": "Kamp ve karavan", "at": [29.88794, -90.16394], "near": {"New Orleans": 12.5}},
+{"name": "KOA Kampground", "kind": "Karavan", "at": [29.9714, -90.23449], "near": {"New Orleans": 16.5}},
+{"name": "St. Bernard State Park Campground", "kind": "Kamp", "at": [29.86153, -89.90094], "near": {"New Orleans": 19.2}},
+{"name": "Group Camping Area", "kind": "Kamp", "at": [29.8927, -90.1629], "near": {"New Orleans": 12.1}}
+]

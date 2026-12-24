@@ -1,0 +1,13 @@
+[
+{"name": "Camping Finca La Troja", "kind": "Kamp ve karavan", "at": [9.73434, -84.17314], "near": {"San José": 24.6}},
+{"name": "Campamento Entre Pinos", "kind": "Kamp", "at": [10.0758, -84.0758], "near": {"San José": 15.7, "Alajuela": 16.7}},
+{"name": "Área para Acampar Bosque de Cipreses", "kind": "Kamp", "at": [10.08472, -84.10094], "near": {"San José": 16.9, "Alajuela": 14.7}},
+{"name": "Ficus Camping", "kind": "Kamp", "at": [10.21703, -84.29562], "near": {"Alajuela": 23.9}},
+{"name": "Área de camping La Marta", "kind": "Kamp", "at": [9.78408, -83.68909], "near": {"Cartago": 19.9}},
+{"name": "Camping la fortuna, San Carlos", "kind": "Kamp", "at": [10.47544, -84.63765], "near": {"La Fortuna": 1.0}},
+{"name": "Camping Shalton", "kind": "Kamp", "at": [9.74007, -82.84756], "near": {"Puerto Viejo": 13.8}},
+{"name": "Reggae Camping", "kind": "Kamp", "at": [9.74194, -82.85119], "near": {"Puerto Viejo": 14.3}},
+{"name": "Camping María", "kind": "Kamp", "at": [9.74581, -82.85454], "near": {"Puerto Viejo": 14.8}},
+{"name": "Parque Nacional Rincón de la Vieja camping", "kind": "Kamp", "at": [10.76446, -85.3042], "near": {"Liberia": 20.8}},
+{"name": "Eco Camping Papgayo", "kind": "Kamp", "at": [10.58576, -85.65956], "near": {"Liberia": 24.7}}
+]

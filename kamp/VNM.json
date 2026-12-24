@@ -1,0 +1,6 @@
+[
+{"name": "Mix Campsite", "kind": "Kamp", "at": [21.07028, 105.85725], "near": {"Hanoi": 4.5}},
+{"name": "Red River Camping", "kind": "Kamp", "at": [21.00576, 105.88592], "near": {"Hanoi": 4.6}},
+{"name": "Camping Royal Wave Park", "kind": "Kamp", "at": [20.95098, 105.98225], "near": {"Hanoi": 16.3}},
+{"name": "Đi Outdoor", "kind": "Kamp", "at": [16.05169, 108.20893], "near": {"Hoi An": 23.1, "Da Nang": 2.0}}
+]

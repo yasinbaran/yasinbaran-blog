@@ -1,0 +1,21 @@
+[
+{"name": "Zlaté Piesky", "kind": "Kamp ve karavan", "at": [48.18866, 17.18792], "near": {"Bratislava": 7.7}},
+{"name": "Huntry camp Bratislava", "kind": "Kamp ve karavan", "at": [48.18659, 17.12638], "near": {"Bratislava": 4.9}},
+{"name": "Kemping Čunovo", "kind": "Kamp ve karavan", "at": [48.0307, 17.2314], "near": {"Bratislava": 15.5}},
+{"name": "Stellplatz Čilistov", "kind": "Karavan", "at": [48.01351, 17.30864], "near": {"Bratislava": 20.7}},
+{"name": "Karavanový kemp", "kind": "Karavan", "at": [48.21393, 17.40989], "near": {"Bratislava": 23.6}},
+{"name": "Táborisko Dronte", "kind": "Kamp", "at": [48.15719, 17.28238], "near": {"Bratislava": 12.9}},
+{"name": "Camp Košice - Route E58", "kind": "Kamp ve karavan", "at": [48.68744, 21.25605], "near": {"Košice": 3.6}},
+{"name": "Autokemping Jasov", "kind": "Kamp ve karavan", "at": [48.68035, 20.96682], "near": {"Košice": 21.8}},
+{"name": "Krupinkovo", "kind": "Kamp ve karavan", "at": [48.33399, 19.04464], "near": {"Banská Štiavnica": 17.7}},
+{"name": "Caravan kemp", "kind": "Kamp ve karavan", "at": [48.26823, 18.7399], "near": {"Banská Štiavnica": 24.0}},
+{"name": "MotoCamp Slovakia", "kind": "Karavan", "at": [48.45639, 18.63296], "near": {"Banská Štiavnica": 19.3}},
+{"name": "Hodruša Kemp - Konibar", "kind": "Kamp", "at": [48.46553, 18.84644], "near": {"Banská Štiavnica": 3.6}},
+{"name": "Camping Studenec", "kind": "Kamp", "at": [48.44681, 18.98332], "near": {"Banská Štiavnica": 6.7}},
+{"name": "Revište", "kind": "Kamp", "at": [48.52074, 18.72895], "near": {"Banská Štiavnica": 14.0}},
+{"name": "Autocamping na ostrove", "kind": "Kamp ve karavan", "at": [48.89993, 18.04122], "near": {"Trenčín": 0.6}},
+{"name": "Kemping Rybníky Opatovce", "kind": "Kamp ve karavan", "at": [48.85943, 17.9644], "near": {"Trenčín": 6.7}},
+{"name": "KIWI park", "kind": "Kamp ve karavan", "at": [48.97384, 18.0913], "near": {"Trenčín": 9.6}},
+{"name": "Trail Angels Kosovi", "kind": "Kamp", "at": [49.03458, 18.06282], "near": {"Trenčín": 15.7}},
+{"name": "Zelená voda", "kind": "Kamp", "at": [48.76565, 17.85697], "near": {"Trenčín": 19.6}}
+]

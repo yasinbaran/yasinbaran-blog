@@ -1,0 +1,17 @@
+[
+{"name": "Autocamp Verige", "kind": "Kamp ve karavan", "at": [42.46004, 18.68286], "near": {"Kotor": 8.2, "Perast": 3.1, "Budva": 23.6, "Cetinje": 21.2, "Herceg Novi": 12.0}},
+{"name": "Kuća Oleander", "kind": "Karavan", "at": [42.2873, 18.76826], "near": {"Kotor": 15.3, "Perast": 22.8, "Budva": 5.7, "Cetinje": 17.0}},
+{"name": "Autocamp Naluka", "kind": "Kamp ve karavan", "at": [42.48678, 18.65189], "near": {"Kotor": 11.9, "Perast": 3.8, "Herceg Novi": 10.2}},
+{"name": "Camping Zlokovic", "kind": "Kamp", "at": [42.45696, 18.6638], "near": {"Kotor": 9.4, "Perast": 4.3, "Herceg Novi": 10.4}},
+{"name": "Agape Farm Camp", "kind": "Kamp", "at": [42.37101, 18.72555], "near": {"Kotor": 7.0}},
+{"name": "Autokamp Mimoza", "kind": "Kamp ve karavan", "at": [42.47164, 18.70725], "near": {"Kotor": 7.3, "Perast": 1.8}},
+{"name": "Camp Full Monte", "kind": "Kamp", "at": [42.49502, 18.45069], "near": {"Perast": 20.3, "Herceg Novi": 8.5}},
+{"name": "Camping Seoce-Budva", "kind": "Kamp ve karavan", "at": [42.28631, 18.81656], "near": {"Budva": 1.8, "Cetinje": 14.4}},
+{"name": "Mrtvica", "kind": "Kamp", "at": [42.2924, 18.9123], "near": {"Budva": 6.3, "Cetinje": 10.8}},
+{"name": "Maslina", "kind": "Kamp", "at": [42.19746, 18.96567], "near": {"Budva": 14.1}},
+{"name": "Autokamp Buljarica", "kind": "Kamp ve karavan", "at": [42.19357, 18.96546], "near": {"Budva": 14.4}},
+{"name": "Camp Oaza", "kind": "Kamp ve karavan", "at": [42.37033, 18.95385], "near": {"Cetinje": 3.3}},
+{"name": "Auto camp Matica", "kind": "Kamp", "at": [42.46045, 19.15417], "near": {"Cetinje": 20.6}},
+{"name": "Camp Porto Verde", "kind": "Kamp ve karavan", "at": [42.46318, 18.57496], "near": {"Herceg Novi": 3.3}},
+{"name": "KAMP Zelenika", "kind": "Kamp", "at": [42.45444, 18.56909], "near": {"Herceg Novi": 2.6}}
+]

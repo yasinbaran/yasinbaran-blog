@@ -1,0 +1,5 @@
+[
+{"name": "Green Living Malta", "kind": "Kamp", "at": [35.90674, 14.41567], "near": {"Valletta": 8.8, "Birgu": 9.8, "Mdina": 2.7, "Victoria (Gozo)": 22.0, "Marsaxlokk": 13.7}},
+{"name": "Adventure Campsite", "kind": "Kamp", "at": [35.99494, 14.36689], "near": {"Valletta": 17.1, "Birgu": 18.3, "Mdina": 12.6, "Victoria (Gozo)": 12.7, "Marsaxlokk": 23.4}},
+{"name": "Ruby's Camping", "kind": "Kamp", "at": [36.06811, 14.24998], "near": {"Mdina": 24.5, "Victoria (Gozo)": 2.7}}
+]

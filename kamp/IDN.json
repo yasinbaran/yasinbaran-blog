@@ -1,0 +1,12 @@
+[
+{"name": "Watu Tapak Camp Hill", "kind": "Kamp", "at": [-7.77993, 110.50424], "near": {"Yogyakarta": 15.4}},
+{"name": "Potrobayan River Camp", "kind": "Kamp", "at": [-7.95622, 110.36192], "near": {"Yogyakarta": 17.3}},
+{"name": "Margarana Campground", "kind": "Kamp", "at": [-8.46697, 115.16231], "near": {"Ubud": 11.8, "Denpasar": 22.2}},
+{"name": "camp Area E", "kind": "Kamp", "at": [-8.39521, 115.21365], "near": {"Ubud": 13.5}},
+{"name": "Curug Layung Camp", "kind": "Kamp", "at": [-6.78241, 107.58004], "near": {"Bandung": 15.5}},
+{"name": "Bumi Perkemahan Kiara Payung - Camp Putri", "kind": "Kamp", "at": [-6.89332, 107.76124], "near": {"Bandung": 16.0}},
+{"name": "Camping Ground Pinus Pananjung", "kind": "Kamp", "at": [-6.97372, 107.48235], "near": {"Bandung": 16.3}},
+{"name": "Bumi Perkemahan Kiara Payung - Camp Putra", "kind": "Kamp", "at": [-6.89598, 107.76773], "near": {"Bandung": 16.7}},
+{"name": "Area Camp Puncak Burangrang", "kind": "Kamp", "at": [-6.7734, 107.55621], "near": {"Bandung": 17.3}},
+{"name": "Camp cibanteng", "kind": "Kamp", "at": [-6.83544, 107.76807], "near": {"Bandung": 18.8}}
+]

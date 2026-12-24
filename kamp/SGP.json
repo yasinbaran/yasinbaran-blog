@@ -1,0 +1,6 @@
+[
+{"name": "Campsite Area D", "kind": "Kamp", "at": [1.30278, 103.91997], "near": {"Singapur": 7.8, "Chinatown": 8.7, "Little India": 7.5, "Bugis ve Kampong Glam": 7.1, "Sentosa": 12.2}},
+{"name": "Campsite Area 3", "kind": "Kamp", "at": [1.29602, 103.76262], "near": {"Singapur": 9.9, "Chinatown": 9.2, "Little India": 10.1, "Bugis ve Kampong Glam": 10.4, "Sentosa": 7.7}},
+{"name": "Camping area G", "kind": "Kamp", "at": [1.31464, 103.96282], "near": {"Singapur": 12.7, "Chinatown": 13.7, "Little India": 12.3, "Bugis ve Kampong Glam": 12.0, "Sentosa": 17.1}},
+{"name": "Jelutong Camp Site", "kind": "Kamp", "at": [1.40254, 103.96799], "near": {"Singapur": 18.1, "Chinatown": 19.1, "Little India": 16.6, "Bugis ve Kampong Glam": 16.8, "Sentosa": 23.0}}
+]

@@ -1,0 +1,15 @@
+[
+{"name": "Wildebeest Eco Camp", "kind": "Kamp", "at": [-1.32763, 36.75566], "near": {"Nairobi": 8.6}},
+{"name": "Indaba Campsite", "kind": "Kamp", "at": [-1.33925, 36.76435], "near": {"Nairobi": 8.7}},
+{"name": "Paradise Lost Campsite", "kind": "Kamp", "at": [-1.18855, 36.82805], "near": {"Nairobi": 10.8}},
+{"name": "Nashal Leng'ot Camp", "kind": "Kamp", "at": [-1.39941, 36.85298], "near": {"Nairobi": 13.2}},
+{"name": "Oloolua Nature Trail Camping site", "kind": "Kamp", "at": [-1.36276, 36.71393], "near": {"Nairobi": 14.7}},
+{"name": "Red Hill Camp Site", "kind": "Kamp", "at": [-1.17449, 36.69368], "near": {"Nairobi": 18.7}},
+{"name": "Flamingo Hill Camp", "kind": "Kamp", "at": [-0.3151, 36.07216], "near": {"Nakuru": 2.9}},
+{"name": "Lemon Valley Farm", "kind": "Kamp", "at": [-0.37674, 36.25067], "near": {"Nakuru": 21.9}},
+{"name": "Punda Milias Nakuru Camp", "kind": "Kamp", "at": [-0.36549, 36.17308], "near": {"Nakuru": 13.9}},
+{"name": "Monkey Bridge Campsite", "kind": "Kamp", "at": [-0.39186, 36.21113], "near": {"Nakuru": 19.0}},
+{"name": "Kembu Campsite", "kind": "Kamp", "at": [-0.30039, 35.90063], "near": {"Nakuru": 19.3}},
+{"name": "Makalia Falls Public Campsite", "kind": "Kamp", "at": [-0.49093, 36.0823], "near": {"Nakuru": 22.4}},
+{"name": "Mida Eco Camp", "kind": "Kamp", "at": [-3.3188, 39.9686], "near": {"Malindi": 20.3}}
+]

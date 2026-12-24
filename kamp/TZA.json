@@ -1,0 +1,10 @@
+[
+{"name": "Silversands Campsite", "kind": "Kamp ve karavan", "at": [-6.65515, 39.21205], "near": {"Darüsselam": 19.7}},
+{"name": "Bamboo Campsite", "kind": "Kamp", "at": [-6.90936, 39.10062], "near": {"Darüsselam": 23.4}},
+{"name": "Rau Forest camp", "kind": "Kamp", "at": [-3.36735, 37.35728], "near": {"Moshi": 2.6}},
+{"name": "Shose Chalets Farmhouse & Campsite", "kind": "Kamp", "at": [-3.32502, 37.29929], "near": {"Moshi": 5.5}},
+{"name": "Ngumeni Campsite", "kind": "Kamp", "at": [-3.24474, 37.35216], "near": {"Moshi": 11.8}},
+{"name": "Marangu Camp", "kind": "Kamp", "at": [-3.29594, 37.52362], "near": {"Moshi": 21.1}},
+{"name": "Namalok forest campsite", "kind": "Kamp", "at": [-3.56822, 37.36556], "near": {"Moshi": 24.4}},
+{"name": "Bujora Museum Camping", "kind": "Kamp", "at": [-2.54171, 33.04037], "near": {"Mwanza": 15.8}}
+]

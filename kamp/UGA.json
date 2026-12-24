@@ -1,0 +1,15 @@
+[
+{"name": "Flametree Stables", "kind": "Kamp", "at": [0.48701, 32.67206], "near": {"Kampala": 21.7}},
+{"name": "Makula hill Campsite", "kind": "Kamp", "at": [0.18711, 32.42764], "near": {"Kampala": 22.1, "Entebbe": 15.0}},
+{"name": "Sam Kanabi Campsite", "kind": "Kamp", "at": [0.02913, 32.3343], "near": {"Entebbe": 15.7}},
+{"name": "Nalubale Rafting", "kind": "Kamp", "at": [0.43369, 33.19722], "near": {"Jinja": 0.2}},
+{"name": "Nile River Camp", "kind": "Kamp", "at": [0.48243, 33.16463], "near": {"Jinja": 6.6}},
+{"name": "Overland Camp", "kind": "Kamp", "at": [0.5944, 33.05243], "near": {"Jinja": 24.2}},
+{"name": "Speke Camp Site", "kind": "Kamp", "at": [0.48291, 33.15844], "near": {"Jinja": 7.1}},
+{"name": "Whispering Palms Campsite", "kind": "Kamp ve karavan", "at": [0.64376, 30.27163], "near": {"Fort Portal": 1.5}},
+{"name": "Gardens of Eden", "kind": "Kamp", "at": [0.65787, 30.27331], "near": {"Fort Portal": 0.2}},
+{"name": "Enfuzi Community Campsite", "kind": "Kamp", "at": [0.51773, 30.30134], "near": {"Fort Portal": 15.8}},
+{"name": "Edirisa Camping Site", "kind": "Kamp", "at": [-1.27623, 29.93427], "near": {"Kabale": 6.2}},
+{"name": "Echuya Eco-tourism Camp Site", "kind": "Kamp", "at": [-1.24953, 29.78702], "near": {"Kabale": 22.0}},
+{"name": "Heritage Camp Site Muko", "kind": "Kamp", "at": [-1.21259, 29.82989], "near": {"Kabale": 17.8}}
+]

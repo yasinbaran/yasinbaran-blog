@@ -1,0 +1,16 @@
+[
+{"name": "Camperstop Kj Divono", "kind": "Karavan", "at": [41.09117, 20.8], "near": {"Ohri": 2.4, "Struga": 14.2}},
+{"name": "Grebnos RV Park and Camping", "kind": "Kamp ve karavan", "at": [40.9578, 20.78079], "near": {"Ohri": 17.2}},
+{"name": "Camping Rino 2", "kind": "Kamp ve karavan", "at": [41.15612, 20.65065], "near": {"Ohri": 13.0, "Struga": 3.1}},
+{"name": "Camping Lakeside", "kind": "Kamp", "at": [41.15125, 20.65123], "near": {"Ohri": 12.7, "Struga": 3.5}},
+{"name": "Sunrise", "kind": "Kamp", "at": [41.16067, 20.6504], "near": {"Ohri": 13.2, "Struga": 2.8}},
+{"name": "Avtokamp „Eleşets“", "kind": "Kamp", "at": [41.03747, 20.80584], "near": {"Ohri": 8.4, "Struga": 19.0}},
+{"name": "Kamp prostor „Camper 4 Night“", "kind": "Karavan", "at": [41.99296, 21.43756], "near": {"Üsküp": 0.6}},
+{"name": "Priroden kamp MatkaFarm", "kind": "Kamp ve karavan", "at": [41.9616, 21.2774], "near": {"Üsküp": 13.4}},
+{"name": "Camping Skopje", "kind": "Kamp", "at": [42.00313, 21.32119], "near": {"Üsküp": 9.2}},
+{"name": "Camp Ambasador Bratin Dol", "kind": "Kamp", "at": [41.05873, 21.26482], "near": {"Bitola": 6.9}},
+{"name": "Kampuvalişte „Krani“", "kind": "Kamp", "at": [40.93486, 21.08354], "near": {"Bitola": 23.5}},
+{"name": "Tsotsa kamp", "kind": "Kamp", "at": [40.95365, 21.072], "near": {"Bitola": 23.6}},
+{"name": "Trnica", "kind": "Kamp", "at": [41.70935, 20.68789], "near": {"Mavrovo": 6.5}},
+{"name": "Korabi Mountain Camping", "kind": "Kamp", "at": [41.74041, 20.50316], "near": {"Mavrovo": 18.3}}
+]

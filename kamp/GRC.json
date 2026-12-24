@@ -1,0 +1,18 @@
+[
+{"name": "Athens Motorhome Park", "kind": "Karavan", "at": [37.99375, 23.89754], "near": {"Atina": 15.0}},
+{"name": "Camping Athens", "kind": "Kamp ve karavan", "at": [38.00908, 23.67255], "near": {"Atina": 6.3}},
+{"name": "Davis RV Park & RV Parking", "kind": "Kamp ve karavan", "at": [37.95569, 24.01007], "near": {"Atina": 24.7}},
+{"name": "Greececamperstop", "kind": "Karavan", "at": [37.89103, 23.88228], "near": {"Atina": 16.3}},
+{"name": "Dionissotis", "kind": "Kamp", "at": [38.10479, 23.81268], "near": {"Atina": 16.3}},
+{"name": "Camping Varkizas", "kind": "Kamp ve karavan", "at": [37.80589, 23.79951], "near": {"Atina": 19.7}},
+{"name": "Zampetas Camper Stop", "kind": "Karavan", "at": [40.50265, 22.9706], "near": {"Selanik": 14.8}},
+{"name": "A&A Camper Parking Thessaloniki", "kind": "Karavan", "at": [40.503, 23.00379], "near": {"Selanik": 15.5}},
+{"name": "A&A Camper Parking", "kind": "Karavan", "at": [40.49843, 23.00139], "near": {"Selanik": 15.9}},
+{"name": "Camping Assini Beach", "kind": "Kamp ve karavan", "at": [37.53067, 22.88391], "near": {"Nafplio": 8.5}},
+{"name": "Camping Scala", "kind": "Kamp ve karavan", "at": [37.51917, 22.97626], "near": {"Nafplio": 16.5}},
+{"name": "Camping Atreus", "kind": "Kamp ve karavan", "at": [37.71946, 22.7418], "near": {"Nafplio": 17.8}},
+{"name": "Iria Beach Camping", "kind": "Kamp ve karavan", "at": [37.49714, 22.99124], "near": {"Nafplio": 18.6}},
+{"name": "Camping Mycenae", "kind": "Kamp ve karavan", "at": [37.71923, 22.74671], "near": {"Nafplio": 17.6}},
+{"name": "Kampigk Poseidon", "kind": "Kamp ve karavan", "at": [37.50531, 22.98667], "near": {"Nafplio": 17.9}},
+{"name": "Camping Chania", "kind": "Kamp ve karavan", "at": [35.51154, 23.98481], "near": {"Hanya": 3.0}}
+]

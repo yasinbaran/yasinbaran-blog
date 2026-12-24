@@ -1,0 +1,15 @@
+[
+{"name": "Chapman's Peak Caravan Park", "kind": "Kamp ve karavan", "at": [-34.09975, 18.37894], "near": {"Cape Town": 19.8}},
+{"name": "Zandvlei Caravan Park", "kind": "Kamp ve karavan", "at": [-34.09657, 18.47253], "near": {"Cape Town": 19.7}},
+{"name": "Municipal Caravan Park", "kind": "Karavan", "at": [-34.1359, 18.4342], "near": {"Cape Town": 23.5}},
+{"name": "Imhoff Caravan Park", "kind": "Karavan", "at": [-34.1332, 18.33849], "near": {"Cape Town": 24.4}},
+{"name": "Pomona Caravan Park", "kind": "Kamp ve karavan", "at": [-26.094, 28.25923], "near": {"Johannesburg": 24.5}},
+{"name": "Lebo's Soweto Camping", "kind": "Kamp", "at": [-26.22353, 27.91382], "near": {"Johannesburg": 13.4}},
+{"name": "Durban Caravan Park", "kind": "Karavan", "at": [-29.92999, 31.00287], "near": {"Durban": 8.5}},
+{"name": "Fountains Valley Caravan Park", "kind": "Kamp ve karavan", "at": [-25.78701, 28.1965], "near": {"Pretoria": 4.2}},
+{"name": "African Overlanders", "kind": "Kamp ve karavan", "at": [-33.86537, 18.74516], "near": {"Stellenbosch": 13.2}},
+{"name": "Franschhoek Camping", "kind": "Kamp ve karavan", "at": [-33.88028, 19.08227], "near": {"Stellenbosch": 21.6}},
+{"name": "Kuils River Caravan Park", "kind": "Kamp ve karavan", "at": [-33.94283, 18.69111], "near": {"Stellenbosch": 15.5}},
+{"name": "Kays Caravan Park", "kind": "Karavan", "at": [-34.10038, 18.82364], "near": {"Stellenbosch": 18.4}},
+{"name": "Winelands Camping", "kind": "Kamp", "at": [-33.73706, 18.8939], "near": {"Stellenbosch": 22.5}}
+]

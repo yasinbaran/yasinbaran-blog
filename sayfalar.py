@@ -94,8 +94,7 @@ def city_groups(code, guide):
 def summary_of(code, guide):
     names = [city['city'] for city in guide['maps']]
     kind = 'gezi planı taslağı' if draft(guide) else 'gezi planı' if guide.get('planned') else 'gezi rehberi'
-    camps = any(group[0] == 'Kamp ve karavan' for _, _, groups in city_groups(code, guide) for group in groups)
-    parts = ['şehir haritaları' if len(names) > 1 else 'şehir haritası'] + ['kamp ve karavan alanları'] * camps + ['yürüyüş ve bisiklet rotaları'] * bool(guide.get('routes'))
+    parts = ['şehir haritaları' if len(names) > 1 else 'şehir haritası'] + ['yürüyüş ve bisiklet rotaları'] * bool(guide.get('routes')) + ['kamp ve karavan alanları'] * bool(guide.get('camps'))
     return '%s %s: %s için %s ve yerel tatlar. %s.' % (
         guide['name'], kind, ', '.join(names[:3]), ', '.join(parts), guide['title'].rstrip('.'))
 
@@ -117,9 +116,8 @@ def article(code, guide):
     for city, about, groups in cities:
         places = [place[0] for group in groups if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]
         about = about or next((day[3] for day in guide['days'] if day[0].split(',')[0] == city), '')
-        camps = [place[0] for group in groups if group[0] == 'Kamp ve karavan' for place in group[2]]
         out.append('<h3>%s</h3><p>%s</p>' % (escape(city), escape(' '.join(filter(None, [
-            about, 'Öne çıkan duraklar: %s.' % ', '.join(places) if places else '', 'Kamp ve karavan alanları: %s.' % ', '.join(camps) if camps else ''])))))
+            about, 'Öne çıkan duraklar: %s.' % ', '.join(places) if places else ''])))))
     out.append('<p>%sDuraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.</p></section>' % ('Bu ülkeyi henüz gezmedim. ' if planned else ''))
     if guide.get('routes'):
         routes = json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8'))
@@ -130,6 +128,14 @@ def article(code, guide):
             out.append('<h3>%s</h3><p>%s · %s · %s km. %s <a href="../rotalar/%s/%s" download>GPX indir</a></p>' % (
                 escape(route['name']), route['kind'], escape(route['place']), str(route['km']).replace('.', ','), escape(route['note']), code, route['file']))
         out.append('<p>Rotalar yerinde denenmedi, gitmeden önce güncel durumu kontrol et. Rota verileri © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
+    if guide.get('camps'):
+        camps = json.loads((ROOT / 'kamp' / (code + '.json')).read_text(encoding='utf-8'))
+        out.append('<section id="kamp"><h2>Kamp ve karavan alanları</h2>')
+        for city, _, _ in cities:
+            near = sorted((camp for camp in camps if city in camp['near']), key=lambda camp: camp['near'][city])
+            if near:
+                out.append('<h3>%s çevresi</h3><p>%s.</p>' % (escape(city), escape(', '.join(camp['name'] for camp in near))))
+        out.append('<p>Yerler yerinde denenmedi, gitmeden önce açık olduklarını ve karavan kabul ettiklerini işletmeye sor. Veriler © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
     out.append('<section class="flavours"><div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p>%s</p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p>%s</p></div></section>' % (
         escape(guide['food']), escape(guide['drink'])))
     return '\n'.join(out)

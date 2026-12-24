@@ -580,69 +580,28 @@
                 "Kitapçı · Westerkerk ile kuş uçuşu yaklaşık 300 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Vliegenbos",
-                52.39085,
-                4.92997,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Camping Zeeburg",
-                52.36462,
-                4.9615,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camperpark Amsterdam",
-                52.3123,
-                4.99206,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Aemestellehoeve",
-                52.27449,
-                4.88303,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Westeinder Vinkhoeve",
-                52.27616,
-                4.75779,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 14 km."
-              ],
-              [
-                "Het Groene Hart",
-                52.22544,
-                4.62024,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Rotterdam",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Utrecht",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Lahey",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Haarlem",
-        "count": 26
+        "count": 20
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MLT": {
     "name": "Malta",
@@ -842,24 +801,6 @@
                 "Hediyelik eşya dükkânı · St John's Co-Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Green Living Malta",
-                35.90674,
-                14.41567,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Adventure Campsite",
-                35.99494,
-                14.36689,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ]
-            ]
           ]
         ]
       },
@@ -989,24 +930,6 @@
                 35.892253,
                 14.524001,
                 "Hediyelik eşya dükkânı · Birgu Waterfront ile kuş uçuşu yaklaşık 450 m mesafede."
-              ]
-            ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Green Living Malta",
-                35.90674,
-                14.41567,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Adventure Campsite",
-                35.99494,
-                14.36689,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 18 km."
               ]
             ]
           ]
@@ -1152,43 +1075,20 @@
                 "Hediyelik eşya dükkânı · Mdina Gate ile kuş uçuşu yaklaşık 190 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Green Living Malta",
-                35.90674,
-                14.41567,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Adventure Campsite",
-                35.99494,
-                14.36689,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Ruby's Camping",
-                36.06811,
-                14.24998,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 25 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Victoria (Gozo)",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Marsaxlokk",
-        "count": 24
+        "count": 22
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "GRC": {
     "name": "Yunanistan",
@@ -1482,69 +1382,28 @@
                 "Hediyelik eşya dükkânı · Akropolis ile kuş uçuşu yaklaşık 320 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Athens",
-                38.00908,
-                23.67255,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Athens Motorhome Park",
-                37.99375,
-                23.89754,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Dionissotis",
-                38.10479,
-                23.81268,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 16 km."
-              ],
-              [
-                "Greececamperstop",
-                37.89103,
-                23.88228,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 16 km."
-              ],
-              [
-                "Camping Varkizas",
-                37.80589,
-                23.79951,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Davis RV Park & RV Parking",
-                37.95569,
-                24.01007,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 25 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Selanik",
-        "count": 24
+        "count": 21
       },
       {
         "city": "Nafplio",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Hanya",
-        "count": 23
+        "count": 22
       },
       {
         "city": "Rodos",
         "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ITA": {
     "name": "İtalya",
@@ -1868,48 +1727,6 @@
                 "Kitapçı · Pantheon ile kuş uçuşu yaklaşık 440 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Area sosta camper Park Colombo",
-                41.86328,
-                12.49668,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "hu Roma camping in town",
-                41.88668,
-                12.40604,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Village Flaminio",
-                41.9605,
-                12.48017,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "Seven Hills",
-                41.9935,
-                12.41605,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Area sosta Mira Lago Roma Est",
-                41.93216,
-                12.67551,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Camping International Castel Fusano",
-                41.70542,
-                12.34062,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
@@ -2167,48 +1984,6 @@
                 "Kitapçı · Santa Maria del Fiore ile kuş uçuşu yaklaşık 150 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Parcheggio Gelsomino",
-                43.75237,
-                11.24494,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Firenze Camping in Town",
-                43.76465,
-                11.31661,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camping Village Panoramico Fiesole",
-                43.80708,
-                11.30622,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "hu Firenze Certosa camping in town",
-                43.72389,
-                11.21765,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Antica Etruria",
-                43.84173,
-                11.17743,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Valle del Sole",
-                43.67408,
-                11.44663,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ]
-            ]
           ]
         ]
       },
@@ -2458,48 +2233,6 @@
                 45.444273,
                 12.329321,
                 "Kitapçı · Rialto Köprüsü ile kuş uçuşu yaklaşık 870 m mesafede."
-              ]
-            ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping San Nicolò",
-                45.43153,
-                12.38452,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Camping Fusina",
-                45.42045,
-                12.25771,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Camping Rialto",
-                45.48343,
-                12.28382,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "Marina di Venezia",
-                45.43567,
-                12.43973,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Agricampeggio da Scarpa",
-                45.44394,
-                12.43981,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Camping Ca' Savio",
-                45.44695,
-                12.46587,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
               ]
             ]
           ]
@@ -2753,63 +2486,28 @@
                 "Kitapçı · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 370 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Milano",
-                45.47354,
-                9.08528,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Area Camper Nova milanese",
-                45.58299,
-                9.19642,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Agricampeggio Cascina Riazzolo",
-                45.43953,
-                8.94701,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ],
-              [
-                "Saronno Camper",
-                45.62443,
-                9.02472,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 22 km."
-              ],
-              [
-                "Area Camping Sport Magenta",
-                45.47805,
-                8.88779,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Pisa",
-        "count": 26
+        "count": 20
       },
       {
         "city": "Como",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Prato",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Napoli",
-        "count": 29
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "PRT": {
     "name": "Portekiz",
@@ -3115,48 +2813,6 @@
                 "Hediyelik eşya dükkânı · Jardim de São Pedro de Alcântara ile kuş uçuşu yaklaşık 550 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Lisboa Camping",
-                38.72405,
-                -9.20572,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Area Serviço Autocaravana Corroios",
-                38.63253,
-                -9.15547,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Parque de Campismo INATEL da Caparica",
-                38.6547,
-                -9.24284,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Parque de Campismo Quinta do Pinheiro",
-                38.63564,
-                -9.22701,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Parque de Campismo Piedense",
-                38.62737,
-                -9.22279,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Valbom",
-                38.49133,
-                -9.09378,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 25 km."
-              ]
-            ]
           ]
         ]
       },
@@ -3306,65 +2962,24 @@
                 "Pazar · Castelo dos Mouros ile kuş uçuşu yaklaşık 840 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "quinta 7 nomes",
-                38.81327,
-                -9.4602,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Orbitur Guincho",
-                38.7225,
-                -9.46759,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Stellplatz Santa Susana",
-                38.91822,
-                -9.38316,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 14 km."
-              ],
-              [
-                "Lisboa Camping",
-                38.72405,
-                -9.20572,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ],
-              [
-                "Parque de Campismo INATEL da Caparica",
-                38.6547,
-                -9.24284,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Parque de Campismo Piedense",
-                38.62737,
-                -9.22279,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Porto",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Coimbra",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Aveiro",
-        "count": 27
+        "count": 21
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ESP": {
     "name": "İspanya",
@@ -3670,48 +3285,6 @@
                 "Çok katlı mağaza · La Boqueria ile kuş uçuşu yaklaşık 320 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Wheels Rest",
-                41.43731,
-                2.15523,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Càmping Tres Estrelles",
-                41.27166,
-                2.04354,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "El Vedado",
-                41.52149,
-                2.29217,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ],
-              [
-                "Camping Estrella de Mar",
-                41.27105,
-                1.99797,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Expocaravan",
-                41.55193,
-                2.06415,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Area Camper Barcelona Beach",
-                41.51295,
-                2.40032,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 23 km."
-              ]
-            ]
           ]
         ]
       },
@@ -3967,48 +3540,6 @@
                 40.40973,
                 -3.690317,
                 "Kitapçı · Prado Müzesi ile kuş uçuşu yaklaşık 480 m mesafede."
-              ]
-            ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Area de Autocaravanas Las Cigüeñas",
-                40.37053,
-                -3.6415,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "Cámping Osuna",
-                40.45441,
-                -3.60213,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Camping Alpha",
-                40.31957,
-                -3.68926,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Campamento Club Las Encinas de Boadilla",
-                40.41947,
-                -3.86176,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Área de Autocaravanas",
-                40.34282,
-                -3.53282,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Arco Iris",
-                40.38234,
-                -3.90888,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
               ]
             ]
           ]
@@ -4268,65 +3799,24 @@
                 "Hediyelik eşya dükkânı · Sevilla Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Parking Las Razas",
-                37.36151,
-                -5.98921,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Puerto Gelves",
-                37.34099,
-                -6.02341,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camping Villsom",
-                37.27783,
-                -5.93713,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Área Autocaravanas CarCaracol",
-                37.29041,
-                -5.87248,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Hidalgo parking",
-                37.32864,
-                -5.80501,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ],
-              [
-                "Multiparking La Jabega",
-                37.21172,
-                -5.96323,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Málaga",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Granada",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Valencia",
-        "count": 28
+        "count": 22
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "FRA": {
     "name": "Fransa",
@@ -4618,73 +4108,32 @@
                 "Kitapçı · Pont des Arts ile kuş uçuşu yaklaşık 460 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping de Paris",
-                48.86963,
-                2.23635,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Camping Paris-Est",
-                48.83025,
-                2.48039,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Huttopia Versailles",
-                48.79468,
-                2.16247,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Camping Les Rives de Paris - Neuilly-sur-Marne",
-                48.85416,
-                2.54191,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Camping Sandaya Paris Maisons-Laffitte",
-                48.93995,
-                2.14694,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Camping Le Beau Village De Paris",
-                48.65475,
-                2.30421,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 22 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Strazburg",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Colmar",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Lyon",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Bordeaux",
-        "count": 26
+        "count": 20
       },
       {
         "city": "Nice",
-        "count": 29
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BEL": {
     "name": "Belçika",
@@ -4970,48 +4419,6 @@
                 "Kitapçı · Galeries Royales Saint-Hubert ile kuş uçuşu yaklaşık 210 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Grimbergen",
-                50.93435,
-                4.38247,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Campeerplaatsen Polygoon",
-                50.81897,
-                4.53493,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Camping Oasis",
-                50.74007,
-                4.27151,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Camperterrein Lennik",
-                50.80734,
-                4.1636,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 14 km."
-              ],
-              [
-                "Camping Diepvennen",
-                51.02114,
-                4.31744,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Kampeerverblijfpark Veronique",
-                50.95642,
-                4.60481,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ]
-            ]
           ]
         ]
       },
@@ -5263,48 +4670,6 @@
                 "Antikacı · Rozenhoedkaai ile kuş uçuşu yaklaşık 370 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Memling",
-                51.20655,
-                3.26245,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Klein Strand",
-                51.18329,
-                3.10529,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "De Wielen",
-                51.31007,
-                3.15208,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "'t Minnepark",
-                51.24501,
-                2.98054,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Veld & Duin",
-                51.25057,
-                2.97921,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ],
-              [
-                "Ter Hoeve",
-                51.24059,
-                2.97295,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ]
-            ]
           ]
         ]
       },
@@ -5550,61 +4915,20 @@
                 "Kitapçı · Sint-Michielsbrug ile kuş uçuşu yaklaşık 300 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Urban Gardens",
-                51.04687,
-                3.68025,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Camping Groeneveld",
-                51.00436,
-                3.57271,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "'t Groen Beleven",
-                51.03545,
-                3.52952,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 14 km."
-              ],
-              [
-                "Camperplek Gavere",
-                50.93179,
-                3.65432,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Camping Bosrand",
-                51.18088,
-                3.64291,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "'t Houtland",
-                51.21481,
-                3.75597,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Anvers",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Leuven",
-        "count": 29
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MKD": {
     "name": "Kuzey Makedonya",
@@ -5780,58 +5104,16 @@
                 "Hediyelik eşya dükkânı · Ohrid City Park ile kuş uçuşu yaklaşık 940 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camperstop Kj Divono",
-                41.09117,
-                20.8,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Avtokamp „Eleşets“",
-                41.03747,
-                20.80584,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Camping Lakeside",
-                41.15125,
-                20.65123,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Camping Rino 2",
-                41.15612,
-                20.65065,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Sunrise",
-                41.16067,
-                20.6504,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Grebnos RV Park and Camping",
-                40.9578,
-                20.78079,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Üsküp",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Bitola",
-        "count": 23
+        "count": 20
       },
       {
         "city": "Tetovo",
@@ -5839,14 +5121,15 @@
       },
       {
         "city": "Mavrovo",
-        "count": 13
+        "count": 11
       },
       {
         "city": "Struga",
-        "count": 21
+        "count": 16
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ALB": {
     "name": "Arnavutluk",
@@ -6026,73 +5309,32 @@
                 "Pazar · Onufri Müzesi ile kuş uçuşu yaklaşık 800 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Veno",
-                40.70221,
-                19.94372,
-                "Kamp ve karavan alanı · şehir merkezinde."
-              ],
-              [
-                "Camping La Taverna Lazaro",
-                40.71191,
-                19.94641,
-                "Kamp alanı · şehir merkezinde."
-              ],
-              [
-                "River Side Camping",
-                40.70631,
-                19.93551,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 1 km."
-              ],
-              [
-                "Old town camping",
-                40.69989,
-                19.93268,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Camping Castle Berat",
-                40.7206,
-                19.94939,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Berat Caravan Camping",
-                40.77835,
-                19.85777,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Tiran",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Gjirokastër",
-        "count": 26
+        "count": 20
       },
       {
         "city": "İşkodra",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Dıraç",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Sarandë",
-        "count": 27
+        "count": 21
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MNE": {
     "name": "Karadağ",
@@ -6264,48 +5506,6 @@
                 "Pazar · Sea Gate ile kuş uçuşu yaklaşık 80 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Agape Farm Camp",
-                42.37101,
-                18.72555,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "Autokamp Mimoza",
-                42.47164,
-                18.70725,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "Autocamp Verige",
-                42.46004,
-                18.68286,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Camping Zlokovic",
-                42.45696,
-                18.6638,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Autocamp Naluka",
-                42.48678,
-                18.65189,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Kuća Oleander",
-                42.2873,
-                18.76826,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ]
-            ]
           ]
         ]
       },
@@ -6401,65 +5601,24 @@
                 "Seyir noktası · Perast Museum ile kuş uçuşu yaklaşık 80 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Autokamp Mimoza",
-                42.47164,
-                18.70725,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Autocamp Verige",
-                42.46004,
-                18.68286,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Autocamp Naluka",
-                42.48678,
-                18.65189,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Camping Zlokovic",
-                42.45696,
-                18.6638,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Camp Full Monte",
-                42.49502,
-                18.45069,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Kuća Oleander",
-                42.2873,
-                18.76826,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 23 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Budva",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Cetinje",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Herceg Novi",
-        "count": 27
+        "count": 21
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BIH": {
     "name": "Bosna-Hersek",
@@ -6655,48 +5814,6 @@
                 43.337141,
                 17.810946,
                 "Hediyelik eşya dükkânı · Stari Most ile kuş uçuşu yaklaşık 330 m mesafede."
-              ]
-            ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Neretva",
-                43.36464,
-                17.81516,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Autocamp Blagaj",
-                43.25698,
-                17.87945,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "River-Camp Aganovac",
-                43.25747,
-                17.88829,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "AutoCamp River Buna - Half Island",
-                43.24182,
-                17.8391,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "River camp Bara",
-                43.2555,
-                17.89369,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Camp Verite",
-                43.19367,
-                17.68437,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
               ]
             ]
           ]
@@ -6944,63 +6061,28 @@
                 "Pazar · At Mejdan ile kuş uçuşu yaklaşık 1,8 km mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Olywood",
-                43.84373,
-                18.41776,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Camping Rimski Most",
-                43.83268,
-                18.28789,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Camping Sarajevo",
-                43.83887,
-                18.26467,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Autokamp Trnovo",
-                43.69074,
-                18.44464,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ],
-              [
-                "Auto kamp iCamp Visoko",
-                43.97774,
-                18.1883,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 23 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Počitelj",
-        "count": 23
+        "count": 17
       },
       {
         "city": "Trebinje",
-        "count": 21
+        "count": 20
       },
       {
         "city": "Jajce",
-        "count": 25
+        "count": 21
       },
       {
         "city": "Travnik",
-        "count": 20
+        "count": 19
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SRB": {
     "name": "Sırbistan",
@@ -7298,30 +6380,6 @@
                 "Kitapçı · Cumhuriyet Meydanı ile kuş uçuşu yaklaşık 660 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Center Belgrade",
-                44.81796,
-                20.50324,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Kamp Dunav",
-                44.8781,
-                20.35587,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Camping Belgrade Avala",
-                44.61855,
-                20.55517,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 23 km."
-              ]
-            ]
           ]
         ]
       },
@@ -7453,41 +6511,24 @@
                 "Pazar · Zemunski Kej ile kuş uçuşu yaklaşık 160 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Kamp Dunav",
-                44.8781,
-                20.35587,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Camping Center Belgrade",
-                44.81796,
-                20.50324,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Novi Sad",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Niş",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Subotica",
-        "count": 22
+        "count": 21
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "CHE": {
     "name": "İsviçre",
@@ -7789,48 +6830,6 @@
                 "Hediyelik eşya dükkânı · Museggmauer ile kuş uçuşu yaklaşık 350 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping International Lido Luzern",
-                47.05012,
-                8.33898,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "TCS Camping Luzern-Horw",
-                47.01106,
-                8.31084,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camping Buochs-Vierwaldstättersee",
-                46.97856,
-                8.41887,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "TCS Camping Sempach",
-                47.12439,
-                8.18869,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Camping Seefeld",
-                46.88293,
-                8.24269,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ],
-              [
-                "Camping International Giswil",
-                46.85393,
-                8.18787,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
@@ -8082,65 +7081,24 @@
                 "Kitapçı · Zytglogge ile kuş uçuşu yaklaşık 850 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camping Eichholz",
-                46.93294,
-                7.45423,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "TCS Camping Bern-Eymatt",
-                46.96453,
-                7.38408,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camping Thörishaus",
-                46.89327,
-                7.33293,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Kürbishof Opplinger",
-                47.038,
-                7.62047,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Waldegg",
-                47.05396,
-                7.6327,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ],
-              [
-                "Erlebnisland Grizzlybär",
-                46.75422,
-                7.53609,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 23 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Interlaken",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Zürih",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Cenevre",
-        "count": 27
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SWE": {
     "name": "İsveç",
@@ -8434,69 +7392,28 @@
                 "Hediyelik eşya dükkânı · Stockholm Kraliyet Sarayı ile kuş uçuşu yaklaşık 120 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Långholmens husbilscamping",
-                59.32027,
-                18.03144,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 2 km."
-              ],
-              [
-                "Klubbensborgs camping",
-                59.30712,
-                17.96182,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "Bredäng Camping Stockholm",
-                59.29627,
-                17.92267,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Ängby camping",
-                59.3368,
-                17.90264,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "City – Stockholm",
-                59.2483,
-                18.16089,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Rösjöbadens Camping",
-                59.43961,
-                17.99043,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 14 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Göteborg",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Malmö",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Uppsala",
-        "count": 24
+        "count": 21
       },
       {
         "city": "Visby",
-        "count": 27
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "DNK": {
     "name": "Danimarka",
@@ -8784,69 +7701,28 @@
                 "Kitapçı · Torvehallerne ile kuş uçuşu yaklaşık 290 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Camperparking.dk",
-                55.65487,
-                12.53972,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Kastrup Lystbådehavn",
-                55.64192,
-                12.6494,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Charlottenlund Fort Camping",
-                55.74633,
-                12.58664,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "DCU-Copenhagen Camp \"Absalon\"",
-                55.67212,
-                12.43151,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Copenhagen Camping",
-                55.58095,
-                12.62897,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Tangloppen Camping",
-                55.6087,
-                12.38191,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Aarhus",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Odense",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Aalborg",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Roskilde",
-        "count": 29
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "LUX": {
     "name": "Lüksemburg",
@@ -9138,69 +8014,28 @@
                 "Kitapçı · Parc Municipal ile kuş uçuşu yaklaşık 790 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Kockelscheuer",
-                49.57189,
-                6.10733,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camping Bon Accueil Alzingen",
-                49.56975,
-                6.15893,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Camping Krounebierg",
-                49.74201,
-                6.09002,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Nommerlayen",
-                49.78403,
-                6.16566,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ],
-              [
-                "Camping Birkelt",
-                49.78279,
-                6.21278,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Auf Kengert",
-                49.79963,
-                6.19941,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Echternach",
-        "count": 19
-      },
-      {
-        "city": "Vianden",
         "count": 13
       },
       {
+        "city": "Vianden",
+        "count": 7
+      },
+      {
         "city": "Esch-sur-Alzette",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Clervaux",
-        "count": 20
+        "count": 14
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ROU": {
     "name": "Romanya",
@@ -9380,48 +8215,6 @@
                 "Kitapçı · Nicolae Titulescu Parkı ile kuş uçuşu yaklaşık 290 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "KOA lac sporturi nautice camping",
-                45.72131,
-                25.6717,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Camping Honigberg",
-                45.71449,
-                25.684,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Camping Pensiunea Cheile Rasnoavei",
-                45.54709,
-                25.50837,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Camping La Gigi",
-                45.57235,
-                25.452,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Alpin Ranch",
-                45.57893,
-                25.34429,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Vampire Camping",
-                45.52921,
-                25.37035,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ]
-            ]
           ]
         ]
       },
@@ -9565,53 +8358,24 @@
                 "Pazar · Dimitrie Ghica Parkı ile kuş uçuşu yaklaşık 630 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Aviator",
-                45.39291,
-                25.53955,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Camping Zănoaga",
-                45.33165,
-                25.42808,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Camping Pensiunea Cheile Rasnoavei",
-                45.54709,
-                25.50837,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ],
-              [
-                "Vampire Camping",
-                45.52921,
-                25.37035,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Bükreş",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Sibiu",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Sighişoara",
-        "count": 26
+        "count": 21
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "DEU": {
     "name": "Almanya",
@@ -9905,69 +8669,28 @@
                 "Kitapçı · Brandenburg Kapısı ile kuş uçuşu yaklaşık 850 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Reisemobil Zentrum Berlin",
-                52.59507,
-                13.28891,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Campingplatz Gatow",
-                52.4651,
-                13.16505,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 16 km."
-              ],
-              [
-                "Marina Wendenschloß",
-                52.42545,
-                13.58376,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Campingplatz am Mahlower See",
-                52.36421,
-                13.37478,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Historisches Fährhaus",
-                52.41888,
-                13.58769,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "CityCamp Süd",
-                52.39941,
-                13.17665,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Münih",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Hamburg",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Köln",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Dresden",
-        "count": 29
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "VAT": {
     "name": "Vatikan",
@@ -10435,69 +9158,28 @@
                 "Pazar · Eski Şehir Meydanı, Prag ile kuş uçuşu yaklaşık 210 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "River Camping Prague",
-                50.11376,
-                14.42597,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Praguecamp",
-                50.05542,
-                14.41332,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 3 km."
-              ],
-              [
-                "Autocamp Hajek",
-                50.1171,
-                14.42892,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Džbán",
-                50.09913,
-                14.33591,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "TRIOCAMP",
-                50.15228,
-                14.45002,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Camp Slivenec",
-                50.01914,
-                14.35643,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Brno",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Český Krumlov",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Olomouc",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Karlovy Vary",
-        "count": 29
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SVK": {
     "name": "Slovakya",
@@ -10767,58 +9449,16 @@
                 "Kitapçı · Michael’s Gate ile kuş uçuşu yaklaşık 260 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Huntry camp Bratislava",
-                48.18659,
-                17.12638,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Zlaté Piesky",
-                48.18866,
-                17.18792,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Táborisko Dronte",
-                48.15719,
-                17.28238,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Kemping Čunovo",
-                48.0307,
-                17.2314,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 15 km."
-              ],
-              [
-                "Stellplatz Čilistov",
-                48.01351,
-                17.30864,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ],
-              [
-                "Karavanový kemp",
-                48.21393,
-                17.40989,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Košice",
-        "count": 22
+        "count": 20
       },
       {
         "city": "Banská Štiavnica",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Bardejov",
@@ -10826,10 +9466,11 @@
       },
       {
         "city": "Trenčín",
-        "count": 28
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "AUT": {
     "name": "Avusturya",
@@ -11117,69 +9758,28 @@
                 "Kitapçı · Aziz Stefan Katedrali ile kuş uçuşu yaklaşık 220 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "MICAMPA Wien Donau",
-                48.21006,
-                16.44708,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "MICAMPA Wien Wienerwald",
-                48.21516,
-                16.24995,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Reisemobil-Stellplatz Wien",
-                48.13624,
-                16.31597,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Donaupark Camping Klosterneuburg",
-                48.31092,
-                16.32836,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 12 km."
-              ],
-              [
-                "Camping Wienerwald",
-                48.10509,
-                16.134,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ],
-              [
-                "Camping - Pillichsdorf-Tennis",
-                48.36162,
-                16.5374,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 21 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Salzburg",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Innsbruck",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Graz",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Hallstatt",
-        "count": 26
+        "count": 20
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "HUN": {
     "name": "Macaristan",
@@ -11468,69 +10068,28 @@
                 "Kitapçı · Zincir Köprü ile kuş uçuşu yaklaşık 1,1 km mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Haller Camping",
-                47.47596,
-                19.08349,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 4 km."
-              ],
-              [
-                "Arena Camping Budapest",
-                47.50303,
-                19.15828,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 8 km."
-              ],
-              [
-                "Fortuna camping",
-                47.4316,
-                18.90094,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ],
-              [
-                "Marcel Panzió- Pizzéria- Camping",
-                47.59995,
-                19.26032,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 19 km."
-              ],
-              [
-                "Pap-Sziget Camping",
-                47.68172,
-                19.08411,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Veresegyházi Termálfürdő és Kemping",
-                47.65319,
-                19.28094,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 24 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Eger",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Pécs",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Szentendre",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Szeged",
-        "count": 28
+        "count": 23
       }
     ],
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "GBR": {
     "name": "Birleşik Krallık",
@@ -11824,48 +10383,6 @@
                 "Knightsbridge’de vitrinlere ve süslü yiyecek salonlarına göz at."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Coombe view farm campsite",
-                51.36649,
-                -0.06657,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 16 km."
-              ],
-              [
-                "Abbey Wood Caravan Club Site",
-                51.48554,
-                0.11981,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 17 km."
-              ],
-              [
-                "Lee Valley Campsite, Sewardstone",
-                51.65524,
-                -0.00855,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ],
-              [
-                "Woollett Hall Farm",
-                51.43313,
-                0.14116,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 20 km."
-              ],
-              [
-                "Walton-on-Thames Camping and Caravanning Club Site",
-                51.3873,
-                -0.37455,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 22 km."
-              ],
-              [
-                "Alderstead Heath Club Campsite",
-                51.28469,
-                -0.13665,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 25 km."
-              ]
-            ]
           ]
         ]
       },
@@ -12093,67 +10610,26 @@
                 "Çok katlı mağaza · Calton Hill ile kuş uçuşu yaklaşık 610 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Mortonhall Caravan and Camping Park",
-                55.90473,
-                -3.1791,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "Edinburgh Caravan Club",
-                55.97718,
-                -3.26526,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 6 km."
-              ],
-              [
-                "Dalkeith Country Park Camping",
-                55.90392,
-                -3.05755,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Slatebarns Caravan Park",
-                55.85683,
-                -3.15675,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Lothian Bridge Caravan Park",
-                55.87136,
-                -3.07629,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 11 km."
-              ],
-              [
-                "Sandhills Caravan Park",
-                56.06398,
-                -3.18791,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 13 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Bath",
-        "count": 28
+        "count": 22
       },
       {
         "city": "York",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Liverpool",
-        "count": 29
+        "count": 23
       }
     ],
     "region": "Avrupa",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BGR": {
     "name": "Bulgaristan",
@@ -12419,53 +10895,30 @@
                 "Kitapçı · Ivan Vazov Ulusal Tiyatrosu ile kuş uçuşu yaklaşık 420 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Karavan tsentar",
-                42.69465,
-                23.21586,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 9 km."
-              ],
-              [
-                "Kamping Vrana",
-                42.63751,
-                23.41939,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 10 km."
-              ],
-              [
-                "Sunset Garden Camping",
-                42.63252,
-                23.57471,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 22 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Filibe",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Veliko Tırnovo",
-        "count": 22
+        "count": 18
       },
       {
         "city": "Varna",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Burgaz",
-        "count": 28
+        "count": 23
       }
     ],
     "region": "Avrupa",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "FIN": {
     "name": "Finlandiya",
@@ -12643,59 +11096,30 @@
                 "Kitapçı · Arktikum ile kuş uçuşu yaklaşık 620 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Ounaskoski Camping",
-                66.49807,
-                25.74261,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 1 km."
-              ],
-              [
-                "Napapiirin Saarituvat",
-                66.51672,
-                25.84622,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 5 km."
-              ],
-              [
-                "BestPark Arctic Circle",
-                66.54596,
-                25.84989,
-                "Karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ],
-              [
-                "SonkaMökit",
-                66.63013,
-                25.26389,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 25 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Helsinki",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Turku",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Tampere",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Porvoo",
-        "count": 24
+        "count": 23
       }
     ],
     "region": "Avrupa",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "GEO": {
     "name": "Gürcistan",
@@ -12973,18 +11397,6 @@
                 "Alışveriş · Gürcistan Ulusal Müzesi ile kuş uçuşu yaklaşık 640 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "Gremeli Wine & Camping",
-                41.72795,
-                44.73761,
-                "Kamp ve karavan alanı · merkeze kuş uçuşu yaklaşık 7 km."
-              ]
-            ]
           ]
         ]
       },
@@ -13206,24 +11618,12 @@
                 "Kitapçı · 6 Mayıs Parkı ile kuş uçuşu yaklaşık 200 m mesafede."
               ]
             ]
-          ],
-          [
-            "Kamp ve karavan",
-            "#5D4037",
-            [
-              [
-                "GeoCamp Black Sea",
-                41.78478,
-                41.76301,
-                "Kamp alanı · merkeze kuş uçuşu yaklaşık 18 km."
-              ]
-            ]
           ]
         ]
       },
       {
         "city": "Mtsheta",
-        "count": 24
+        "count": 22
       },
       {
         "city": "Kutaisi",
@@ -13231,7 +11631,7 @@
       },
       {
         "city": "Sighnaghi",
-        "count": 20
+        "count": 19
       },
       {
         "city": "Mestia",
@@ -13240,7 +11640,8 @@
     ],
     "region": "Asya",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "CYN": {
     "name": "Kuzey Kıbrıs",
@@ -13535,7 +11936,7 @@
       },
       {
         "city": "Güzelyurt",
-        "count": 20
+        "count": 19
       },
       {
         "city": "İskele",
@@ -13543,12 +11944,13 @@
       },
       {
         "city": "Dipkarpaz",
-        "count": 14
+        "count": 12
       }
     ],
     "region": "Asya",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "AFG": {
     "name": "Afganistan",
@@ -13725,33 +12127,34 @@
     "maps": [
       {
         "city": "Andorra la Vella",
-        "count": 42
+        "count": 36
       },
       {
         "city": "Ordino",
-        "count": 23
+        "count": 17
       },
       {
         "city": "Encamp",
-        "count": 24
+        "count": 18
       },
       {
         "city": "Canillo",
-        "count": 24
+        "count": 18
       },
       {
         "city": "La Massana",
-        "count": 26
+        "count": 20
       },
       {
         "city": "Sant Julià de Lòria",
-        "count": 24
+        "count": 18
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Andorra_la_Vella",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ARE": {
     "name": "Birleşik Arap Emirlikleri",
@@ -13867,7 +12270,7 @@
       },
       {
         "city": "Mendoza",
-        "count": 27
+        "count": 21
       },
       {
         "city": "Córdoba",
@@ -13875,21 +12278,22 @@
       },
       {
         "city": "Bariloche",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Salta",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Ushuaia",
-        "count": 26
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Buenos_Aires",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ARM": {
     "name": "Ermenistan",
@@ -13931,7 +12335,7 @@
     "maps": [
       {
         "city": "Erivan",
-        "count": 35
+        "count": 32
       },
       {
         "city": "Gümrü",
@@ -13939,7 +12343,7 @@
       },
       {
         "city": "Dilican",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Eçmiadzin",
@@ -13947,17 +12351,18 @@
       },
       {
         "city": "Goris",
-        "count": 24
+        "count": 20
       },
       {
         "city": "Sevan",
-        "count": 17
+        "count": 16
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Yerevan",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ATG": {
     "name": "Antigua ve Barbuda",
@@ -14062,29 +12467,30 @@
     "maps": [
       {
         "city": "Sidney",
-        "count": 41
+        "count": 35
       },
       {
         "city": "Melbourne",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Brisbane",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Perth",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Adelaide",
-        "count": 28
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Sydney",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "AZE": {
     "name": "Azerbaycan",
@@ -14271,7 +12677,7 @@
       },
       {
         "city": "Grand-Popo",
-        "count": 16
+        "count": 14
       },
       {
         "city": "Natitingou",
@@ -14280,7 +12686,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Porto-Novo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "BFA": {
     "name": "Burkina Faso",
@@ -14655,11 +13062,11 @@
     "maps": [
       {
         "city": "Belmopan",
-        "count": 22
+        "count": 21
       },
       {
         "city": "San Ignacio",
-        "count": 25
+        "count": 21
       },
       {
         "city": "Belize City",
@@ -14667,11 +13074,11 @@
       },
       {
         "city": "San Pedro",
-        "count": 23
+        "count": 22
       },
       {
         "city": "Caye Caulker",
-        "count": 19
+        "count": 18
       },
       {
         "city": "Placencia",
@@ -14679,13 +13086,14 @@
       },
       {
         "city": "Dangriga",
-        "count": 18
+        "count": 17
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Belmopan",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BOL": {
     "name": "Bolivya",
@@ -14727,11 +13135,11 @@
     "maps": [
       {
         "city": "Sucre",
-        "count": 34
+        "count": 33
       },
       {
         "city": "La Paz",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Potosí",
@@ -14747,13 +13155,14 @@
       },
       {
         "city": "Santa Cruz",
-        "count": 21
+        "count": 20
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Sucre",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BRA": {
     "name": "Brezilya",
@@ -14799,15 +13208,15 @@
       },
       {
         "city": "São Paulo",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Salvador",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Brasília",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Foz do Iguaçu",
@@ -14821,7 +13230,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Rio_de_Janeiro",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BRB": {
     "name": "Barbados",
@@ -14999,15 +13409,15 @@
     "maps": [
       {
         "city": "Thimphu",
-        "count": 36
+        "count": 35
       },
       {
         "city": "Paro",
-        "count": 18
+        "count": 17
       },
       {
         "city": "Punakha",
-        "count": 16
+        "count": 13
       },
       {
         "city": "Bumthang",
@@ -15025,7 +13435,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Thimphu",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "BWA": {
     "name": "Botsvana",
@@ -15061,15 +13472,15 @@
     "maps": [
       {
         "city": "Gaborone",
-        "count": 32
+        "count": 31
       },
       {
         "city": "Maun",
-        "count": 21
+        "count": 16
       },
       {
         "city": "Kasane",
-        "count": 20
+        "count": 17
       },
       {
         "city": "Francistown",
@@ -15077,12 +13488,13 @@
       },
       {
         "city": "Serowe",
-        "count": 8
+        "count": 7
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Gaborone",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "CAF": {
     "name": "Orta Afrika Cumhuriyeti",
@@ -15182,29 +13594,30 @@
     "maps": [
       {
         "city": "Toronto",
-        "count": 35
+        "count": 34
       },
       {
         "city": "Vancouver",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Montreal",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Quebec",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Ottawa",
-        "count": 29
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Toronto",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "CHL": {
     "name": "Şili",
@@ -15246,29 +13659,30 @@
     "maps": [
       {
         "city": "Santiago",
-        "count": 35
+        "count": 33
       },
       {
         "city": "Valparaíso",
-        "count": 26
+        "count": 23
       },
       {
         "city": "San Pedro de Atacama",
-        "count": 24
+        "count": 22
       },
       {
         "city": "Punta Arenas",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Puerto Varas",
-        "count": 29
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Santiago_de_Chile",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "CHN": {
     "name": "Çin",
@@ -15452,7 +13866,7 @@
       },
       {
         "city": "Limbe",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Bafoussam",
@@ -15465,7 +13879,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Yaound%C3%A9",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "COD": {
     "name": "Demokratik Kongo Cumhuriyeti",
@@ -15630,7 +14045,7 @@
       },
       {
         "city": "Medellín",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Cartagena",
@@ -15638,17 +14053,18 @@
       },
       {
         "city": "Cali",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Santa Marta",
-        "count": 25
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bogot%C3%A1",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "COM": {
     "name": "Komorlar",
@@ -15824,33 +14240,34 @@
     "maps": [
       {
         "city": "San José",
-        "count": 36
+        "count": 33
       },
       {
         "city": "Alajuela",
-        "count": 23
-      },
-      {
-        "city": "Cartago",
-        "count": 23
-      },
-      {
-        "city": "La Fortuna",
-        "count": 22
-      },
-      {
-        "city": "Puerto Viejo",
         "count": 20
       },
       {
+        "city": "Cartago",
+        "count": 22
+      },
+      {
+        "city": "La Fortuna",
+        "count": 21
+      },
+      {
+        "city": "Puerto Viejo",
+        "count": 17
+      },
+      {
         "city": "Liberia",
-        "count": 23
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/San_Jos%C3%A9_%28Costa_Rica%29",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "CUB": {
     "name": "Küba",
@@ -15964,11 +14381,11 @@
       },
       {
         "city": "Limasol",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Baf",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Ayia Napa",
@@ -15980,13 +14397,14 @@
       },
       {
         "city": "Omodos",
-        "count": 18
+        "count": 12
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Larnaca",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "DJI": {
     "name": "Cibuti",
@@ -16030,7 +14448,7 @@
       },
       {
         "city": "Ali Sabieh",
-        "count": 4
+        "count": 3
       },
       {
         "city": "Obock",
@@ -16038,12 +14456,13 @@
       },
       {
         "city": "Arta",
-        "count": 10
+        "count": 9
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Djibouti_%28city%29",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "DMA": {
     "name": "Dominika",
@@ -16167,13 +14586,14 @@
       },
       {
         "city": "La Romana",
-        "count": 21
+        "count": 20
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Santo_Domingo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "DZA": {
     "name": "Cezayir",
@@ -16287,19 +14707,19 @@
       },
       {
         "city": "Guayaquil",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Cuenca",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Baños",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Otavalo",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Puerto Ayora",
@@ -16309,7 +14729,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Quito",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "EGY": {
     "name": "Mısır",
@@ -16351,11 +14772,11 @@
     "maps": [
       {
         "city": "Kahire",
-        "count": 31
+        "count": 30
       },
       {
         "city": "Luksor",
-        "count": 20
+        "count": 19
       },
       {
         "city": "Asvan",
@@ -16377,7 +14798,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Cairo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ERI": {
     "name": "Eritre",
@@ -16482,33 +14904,34 @@
     "maps": [
       {
         "city": "Tallinn",
-        "count": 37
+        "count": 35
       },
       {
         "city": "Tartu",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Pärnu",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Narva",
-        "count": 16
+        "count": 15
       },
       {
         "city": "Kuressaare",
-        "count": 26
+        "count": 22
       },
       {
         "city": "Viljandi",
-        "count": 27
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Tallinn",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ETH": {
     "name": "Etiyopya",
@@ -16921,37 +15344,38 @@
     "maps": [
       {
         "city": "Banjul",
-        "count": 20
-      },
-      {
-        "city": "Serekunda",
-        "count": 19
-      },
-      {
-        "city": "Bakau",
-        "count": 20
-      },
-      {
-        "city": "Janjanbureh",
-        "count": 10
-      },
-      {
-        "city": "Brikama",
-        "count": 14
-      },
-      {
-        "city": "Kololi",
         "count": 18
       },
       {
+        "city": "Serekunda",
+        "count": 17
+      },
+      {
+        "city": "Bakau",
+        "count": 18
+      },
+      {
+        "city": "Janjanbureh",
+        "count": 8
+      },
+      {
+        "city": "Brikama",
+        "count": 13
+      },
+      {
+        "city": "Kololi",
+        "count": 17
+      },
+      {
         "city": "Tanji",
-        "count": 15
+        "count": 14
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Banjul",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "GNB": {
     "name": "Gine-Bissau",
@@ -17184,33 +15608,34 @@
     "maps": [
       {
         "city": "Antigua Guatemala",
-        "count": 35
+        "count": 33
       },
       {
         "city": "Guatemala",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Quetzaltenango",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Flores",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Panajachel",
-        "count": 23
+        "count": 21
       },
       {
         "city": "Chichicastenango",
-        "count": 23
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Antigua_Guatemala",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "GUY": {
     "name": "Guyana",
@@ -17320,7 +15745,7 @@
     "maps": [
       {
         "city": "Tegucigalpa",
-        "count": 34
+        "count": 33
       },
       {
         "city": "Copán",
@@ -17328,7 +15753,7 @@
       },
       {
         "city": "San Pedro Sula",
-        "count": 21
+        "count": 20
       },
       {
         "city": "La Ceiba",
@@ -17346,7 +15771,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Tegucigalpa",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "HRV": {
     "name": "Hırvatistan",
@@ -17389,29 +15815,30 @@
     "maps": [
       {
         "city": "Zagreb",
-        "count": 41
+        "count": 36
       },
       {
         "city": "Dubrovnik",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Split",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Zadar",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Rovinj",
-        "count": 29
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Zagreb",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "HTI": {
     "name": "Haiti",
@@ -17524,15 +15951,15 @@
       },
       {
         "city": "Yogyakarta",
-        "count": 23
+        "count": 21
       },
       {
         "city": "Ubud",
-        "count": 23
+        "count": 21
       },
       {
         "city": "Bandung",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Surabaya",
@@ -17540,13 +15967,14 @@
       },
       {
         "city": "Denpasar",
-        "count": 22
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Jakarta",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "IND": {
     "name": "Hindistan",
@@ -17604,7 +16032,7 @@
       },
       {
         "city": "Mumbai",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Kolkata",
@@ -17614,7 +16042,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Delhi",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "IRL": {
     "name": "İrlanda",
@@ -17656,29 +16085,30 @@
     "maps": [
       {
         "city": "Dublin",
-        "count": 38
+        "count": 33
       },
       {
         "city": "Galway",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Cork",
-        "count": 26
+        "count": 22
       },
       {
         "city": "Kilkenny",
-        "count": 23
+        "count": 20
       },
       {
         "city": "Limerick",
-        "count": 23
+        "count": 20
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dublin",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "IRN": {
     "name": "İran",
@@ -17856,33 +16286,34 @@
     "maps": [
       {
         "city": "Reykjavík",
-        "count": 37
+        "count": 35
       },
       {
         "city": "Akureyri",
-        "count": 27
+        "count": 22
       },
       {
         "city": "Húsavík",
-        "count": 21
+        "count": 18
       },
       {
         "city": "Vík",
-        "count": 20
+        "count": 19
       },
       {
         "city": "Ísafjörður",
-        "count": 23
+        "count": 19
       },
       {
         "city": "Selfoss",
-        "count": 20
+        "count": 16
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Reykjav%C3%ADk",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ISR": {
     "name": "İsrail",
@@ -18000,7 +16431,7 @@
       },
       {
         "city": "Ocho Rios",
-        "count": 21
+        "count": 20
       },
       {
         "city": "Negril",
@@ -18008,7 +16439,7 @@
       },
       {
         "city": "Port Antonio",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Falmouth",
@@ -18018,7 +16449,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kingston_%28Jamaica%29",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "JOR": {
     "name": "Ürdün",
@@ -18064,7 +16496,7 @@
       },
       {
         "city": "Petra (Vadi Musa)",
-        "count": 22
+        "count": 19
       },
       {
         "city": "Akabe",
@@ -18072,7 +16504,7 @@
       },
       {
         "city": "Ceraş",
-        "count": 15
+        "count": 14
       },
       {
         "city": "Madaba",
@@ -18086,7 +16518,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Amman",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "JPN": {
     "name": "Japonya",
@@ -18135,11 +16568,11 @@
       },
       {
         "city": "Kyoto",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Osaka",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Hiroşima",
@@ -18147,13 +16580,14 @@
       },
       {
         "city": "Nara",
-        "count": 26
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Tokyo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KAZ": {
     "name": "Kazakistan",
@@ -18211,7 +16645,7 @@
       },
       {
         "city": "Karaganda",
-        "count": 20
+        "count": 18
       },
       {
         "city": "Aktau",
@@ -18221,7 +16655,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Astana",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KEN": {
     "name": "Kenya",
@@ -18263,7 +16698,7 @@
     "maps": [
       {
         "city": "Nairobi",
-        "count": 39
+        "count": 33
       },
       {
         "city": "Mombasa",
@@ -18279,17 +16714,18 @@
       },
       {
         "city": "Nakuru",
-        "count": 25
+        "count": 19
       },
       {
         "city": "Malindi",
-        "count": 24
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Nairobi",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KGZ": {
     "name": "Kırgızistan",
@@ -18335,11 +16771,11 @@
       },
       {
         "city": "Oş",
-        "count": 21
+        "count": 20
       },
       {
         "city": "Karakol",
-        "count": 21
+        "count": 19
       },
       {
         "city": "Çolpon Ata",
@@ -18357,7 +16793,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bishkek",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KHM": {
     "name": "Kamboçya",
@@ -18411,7 +16848,7 @@
       },
       {
         "city": "Kampot",
-        "count": 19
+        "count": 18
       },
       {
         "city": "Sihanoukville",
@@ -18425,7 +16862,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Phnom_Penh",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KIR": {
     "name": "Kiribati",
@@ -18663,15 +17101,15 @@
       },
       {
         "city": "Prizren",
-        "count": 23
+        "count": 21
       },
       {
         "city": "Peja (İpek)",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Gjakova (Yakova)",
-        "count": 24
+        "count": 22
       },
       {
         "city": "Mitrovica",
@@ -18685,7 +17123,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Pristina",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KWT": {
     "name": "Kuveyt",
@@ -19119,29 +17558,30 @@
     "maps": [
       {
         "city": "Vaduz",
-        "count": 32
+        "count": 31
       },
       {
         "city": "Balzers",
-        "count": 17
+        "count": 16
       },
       {
         "city": "Triesenberg",
-        "count": 20
+        "count": 19
       },
       {
         "city": "Malbun",
-        "count": 11
+        "count": 10
       },
       {
         "city": "Schaan",
-        "count": 21
+        "count": 20
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Vaduz",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "LKA": {
     "name": "Sri Lanka",
@@ -19187,7 +17627,7 @@
       },
       {
         "city": "Kandy",
-        "count": 23
+        "count": 22
       },
       {
         "city": "Galle",
@@ -19209,7 +17649,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Colombo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "LSO": {
     "name": "Lesotho",
@@ -19253,7 +17694,7 @@
       },
       {
         "city": "Morija",
-        "count": 9
+        "count": 8
       },
       {
         "city": "Leribe",
@@ -19269,12 +17710,13 @@
       },
       {
         "city": "Roma",
-        "count": 8
+        "count": 6
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Maseru",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "LTU": {
     "name": "Litvanya",
@@ -19316,29 +17758,30 @@
     "maps": [
       {
         "city": "Vilnius",
-        "count": 42
+        "count": 36
       },
       {
         "city": "Kaunas",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Klaipėda",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Trakai",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Nida",
-        "count": 23
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Vilnius",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "LVA": {
     "name": "Letonya",
@@ -19380,33 +17823,34 @@
     "maps": [
       {
         "city": "Riga",
-        "count": 38
+        "count": 33
       },
       {
         "city": "Sigulda",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Jūrmala",
-        "count": 24
+        "count": 21
       },
       {
         "city": "Cēsis",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Liepāja",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Kuldīga",
-        "count": 23
+        "count": 20
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Riga",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MAR": {
     "name": "Fas",
@@ -19448,19 +17892,19 @@
     "maps": [
       {
         "city": "Marakeş",
-        "count": 34
+        "count": 30
       },
       {
         "city": "Fes",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Kazablanka",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Şafşavan",
-        "count": 24
+        "count": 22
       },
       {
         "city": "Rabat",
@@ -19468,13 +17912,14 @@
       },
       {
         "city": "Essaouira",
-        "count": 27
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Marrakech",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MCO": {
     "name": "Monako",
@@ -19580,19 +18025,19 @@
     "maps": [
       {
         "city": "Kişinev",
-        "count": 39
+        "count": 33
       },
       {
         "city": "Tiraspol",
-        "count": 24
+        "count": 22
       },
       {
         "city": "Bender",
-        "count": 21
+        "count": 19
       },
       {
         "city": "Orhei",
-        "count": 23
+        "count": 19
       },
       {
         "city": "Soroca",
@@ -19610,7 +18055,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Chi%C8%99in%C4%83u",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MDG": {
     "name": "Madagaskar",
@@ -19652,7 +18098,7 @@
     "maps": [
       {
         "city": "Antananarivo",
-        "count": 27
+        "count": 26
       },
       {
         "city": "Antsirabe",
@@ -19678,7 +18124,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Antananarivo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MDV": {
     "name": "Maldivler",
@@ -19786,7 +18233,7 @@
       },
       {
         "city": "Oaxaca",
-        "count": 25
+        "count": 21
       },
       {
         "city": "Guadalajara",
@@ -19794,7 +18241,7 @@
       },
       {
         "city": "Mérida",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Guanajuato",
@@ -19808,7 +18255,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Mexico_City",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MHL": {
     "name": "Marshall Adaları",
@@ -20025,11 +18473,11 @@
     "maps": [
       {
         "city": "Ulan Bator",
-        "count": 35
+        "count": 32
       },
       {
         "city": "Karakurum",
-        "count": 13
+        "count": 12
       },
       {
         "city": "Erdenet",
@@ -20037,7 +18485,7 @@
       },
       {
         "city": "Darhan",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Mörön",
@@ -20049,13 +18497,14 @@
       },
       {
         "city": "Dalanzadgad",
-        "count": 7
+        "count": 6
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ulaanbaatar",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MOZ": {
     "name": "Mozambik",
@@ -20109,7 +18558,7 @@
       },
       {
         "city": "Inhambane",
-        "count": 17
+        "count": 15
       },
       {
         "city": "Nampula",
@@ -20117,12 +18566,13 @@
       },
       {
         "city": "Pemba",
-        "count": 20
+        "count": 19
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Maputo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "MRT": {
     "name": "Moritanya",
@@ -20162,7 +18612,7 @@
       },
       {
         "city": "Atar",
-        "count": 7
+        "count": 6
       },
       {
         "city": "Şingetti",
@@ -20180,7 +18630,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Nouakchott",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MUS": {
     "name": "Mauritius",
@@ -20284,15 +18735,15 @@
     "maps": [
       {
         "city": "Lilongwe",
-        "count": 27
+        "count": 24
       },
       {
         "city": "Blantyre",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Zomba",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Mzuzu",
@@ -20300,17 +18751,18 @@
       },
       {
         "city": "Cape Maclear",
-        "count": 14
+        "count": 12
       },
       {
         "city": "Nkhata Bay",
-        "count": 14
+        "count": 12
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lilongwe",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "MYS": {
     "name": "Malezya",
@@ -20352,11 +18804,11 @@
     "maps": [
       {
         "city": "Kuala Lumpur",
-        "count": 40
+        "count": 34
       },
       {
         "city": "George Town",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Malakka",
@@ -20364,21 +18816,22 @@
       },
       {
         "city": "Ipoh",
-        "count": 25
+        "count": 22
       },
       {
         "city": "Kota Kinabalu",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Kuching",
-        "count": 24
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kuala_Lumpur",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "NAM": {
     "name": "Namibya",
@@ -20420,33 +18873,34 @@
     "maps": [
       {
         "city": "Windhoek",
-        "count": 39
+        "count": 33
       },
       {
         "city": "Swakopmund",
-        "count": 27
-      },
-      {
-        "city": "Walvis Bay",
         "count": 23
       },
       {
+        "city": "Walvis Bay",
+        "count": 22
+      },
+      {
         "city": "Lüderitz",
-        "count": 20
+        "count": 19
       },
       {
         "city": "Tsumeb",
-        "count": 18
+        "count": 17
       },
       {
         "city": "Keetmanshoop",
-        "count": 18
+        "count": 14
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Windhoek",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "NER": {
     "name": "Nijer",
@@ -20625,7 +19079,7 @@
       },
       {
         "city": "León",
-        "count": 23
+        "count": 22
       },
       {
         "city": "San Juan del Sur",
@@ -20643,7 +19097,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Managua",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "NOR": {
     "name": "Norveç",
@@ -20685,15 +19140,15 @@
     "maps": [
       {
         "city": "Oslo",
-        "count": 39
+        "count": 33
       },
       {
         "city": "Bergen",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Trondheim",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Tromsø",
@@ -20701,13 +19156,14 @@
       },
       {
         "city": "Stavanger",
-        "count": 29
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Oslo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "NPL": {
     "name": "Nepal",
@@ -20749,19 +19205,19 @@
     "maps": [
       {
         "city": "Kathmandu",
-        "count": 30
+        "count": 28
       },
       {
         "city": "Pokhara",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Patan",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Bhaktapur",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Lumbini",
@@ -20771,7 +19227,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kathmandu",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "NRU": {
     "name": "Nauru",
@@ -20874,29 +19331,30 @@
     "maps": [
       {
         "city": "Wellington",
-        "count": 38
+        "count": 32
       },
       {
         "city": "Auckland",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Queenstown",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Christchurch",
-        "count": 28
+        "count": 22
       },
       {
         "city": "Rotorua",
-        "count": 29
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Wellington",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "OMN": {
     "name": "Umman",
@@ -21077,7 +19535,7 @@
       },
       {
         "city": "Boquete",
-        "count": 25
+        "count": 22
       },
       {
         "city": "Bocas del Toro",
@@ -21099,7 +19557,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Panama_City",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "PER": {
     "name": "Peru",
@@ -21141,33 +19600,34 @@
     "maps": [
       {
         "city": "Lima",
-        "count": 36
+        "count": 35
       },
       {
         "city": "Cusco",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Arequipa",
-        "count": 23
+        "count": 22
       },
       {
         "city": "Machu Picchu (Aguas Calientes)",
-        "count": 25
+        "count": 19
       },
       {
         "city": "Puno",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Trujillo",
-        "count": 23
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lima",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "PHL": {
     "name": "Filipinler",
@@ -21209,11 +19669,11 @@
     "maps": [
       {
         "city": "Manila",
-        "count": 36
+        "count": 34
       },
       {
         "city": "Cebu",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Vigan",
@@ -21221,11 +19681,11 @@
       },
       {
         "city": "Davao",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Baguio",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Iloilo",
@@ -21235,7 +19695,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Manila",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "PLW": {
     "name": "Palau",
@@ -21287,12 +19748,13 @@
       },
       {
         "city": "Ngardmau",
-        "count": 7
+        "count": 6
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Koror",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "PNG": {
     "name": "Papua Yeni Gine",
@@ -21396,29 +19858,30 @@
     "maps": [
       {
         "city": "Varşova",
-        "count": 39
+        "count": 35
       },
       {
         "city": "Krakov",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Gdańsk",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Wrocław",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Poznań",
-        "count": 26
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Warsaw",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "PRK": {
     "name": "Kuzey Kore",
@@ -21536,15 +19999,15 @@
       },
       {
         "city": "Ciudad del Este",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Areguá",
-        "count": 21
+        "count": 20
       },
       {
         "city": "San Bernardino",
-        "count": 15
+        "count": 14
       },
       {
         "city": "Concepción",
@@ -21554,7 +20017,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Asunci%C3%B3n",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "PSX": {
     "name": "Filistin",
@@ -21798,11 +20262,11 @@
       },
       {
         "city": "Gisenyi",
-        "count": 14
+        "count": 13
       },
       {
         "city": "Musanze",
-        "count": 17
+        "count": 16
       },
       {
         "city": "Butare",
@@ -21820,7 +20284,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kigali",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SAU": {
     "name": "Suudi Arabistan",
@@ -21982,11 +20447,11 @@
     "maps": [
       {
         "city": "Dakar",
-        "count": 31
+        "count": 30
       },
       {
         "city": "Saint-Louis",
-        "count": 17
+        "count": 16
       },
       {
         "city": "Touba",
@@ -21994,7 +20459,7 @@
       },
       {
         "city": "Ziguinchor",
-        "count": 18
+        "count": 17
       },
       {
         "city": "Thiès",
@@ -22007,7 +20472,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dakar",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "SGP": {
     "name": "Singapur",
@@ -22049,29 +20515,30 @@
     "maps": [
       {
         "city": "Singapur",
-        "count": 38
+        "count": 34
       },
       {
         "city": "Chinatown",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Little India",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Bugis ve Kampong Glam",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Sentosa",
-        "count": 27
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Singapore",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SLB": {
     "name": "Solomon Adaları",
@@ -22237,7 +20704,7 @@
       },
       {
         "city": "Santa Ana",
-        "count": 24
+        "count": 23
       },
       {
         "city": "Suchitoto",
@@ -22253,13 +20720,14 @@
       },
       {
         "city": "Juayúa",
-        "count": 20
+        "count": 19
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/San_Salvador",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SMR": {
     "name": "San Marino",
@@ -22295,29 +20763,30 @@
     "maps": [
       {
         "city": "San Marino",
-        "count": 33
+        "count": 31
       },
       {
         "city": "Borgo Maggiore",
-        "count": 23
+        "count": 21
       },
       {
         "city": "Serravalle",
-        "count": 9
+        "count": 7
       },
       {
         "city": "Domagnano",
-        "count": 11
+        "count": 9
       },
       {
         "city": "Montegiardino",
-        "count": 24
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/San_Marino",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SOM": {
     "name": "Somali",
@@ -22545,11 +21014,11 @@
       },
       {
         "city": "Brownsweg",
-        "count": 5
+        "count": 4
       },
       {
         "city": "Groningen",
-        "count": 9
+        "count": 8
       },
       {
         "city": "Domburg",
@@ -22558,7 +21027,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Paramaribo",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "SVN": {
     "name": "Slovenya",
@@ -22600,29 +21070,30 @@
     "maps": [
       {
         "city": "Ljubljana",
-        "count": 41
+        "count": 35
       },
       {
         "city": "Bled",
-        "count": 26
+        "count": 20
       },
       {
         "city": "Piran",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Maribor",
-        "count": 24
+        "count": 21
       },
       {
         "city": "Ptuj",
-        "count": 28
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ljubljana",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SWZ": {
     "name": "Esvatini",
@@ -22662,7 +21133,7 @@
       },
       {
         "city": "Mbabane",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Manzini",
@@ -22680,7 +21151,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lobamba",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "SYC": {
     "name": "Seyşeller",
@@ -22995,7 +21467,7 @@
       },
       {
         "city": "Phuket",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Ayutthaya",
@@ -23003,13 +21475,14 @@
       },
       {
         "city": "Chiang Rai",
-        "count": 24
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Bangkok",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "TJK": {
     "name": "Tacikistan",
@@ -23403,12 +21876,13 @@
       },
       {
         "city": "Tozeur",
-        "count": 22
+        "count": 20
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Tunis",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "TUR": {
     "name": "Türkiye",
@@ -23453,11 +21927,11 @@
     "maps": [
       {
         "city": "Ankara",
-        "count": 36
+        "count": 34
       },
       {
         "city": "İstanbul",
-        "count": 24
+        "count": 23
       },
       {
         "city": "İzmir",
@@ -23465,21 +21939,22 @@
       },
       {
         "city": "Antalya",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Göreme (Kapadokya)",
-        "count": 28
+        "count": 23
       },
       {
         "city": "Safranbolu",
-        "count": 22
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ankara",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "TUV": {
     "name": "Tuvalu",
@@ -23640,7 +22115,7 @@
       },
       {
         "city": "Darüsselam",
-        "count": 24
+        "count": 22
       },
       {
         "city": "Zanzibar (Taş Şehir)",
@@ -23652,17 +22127,18 @@
       },
       {
         "city": "Moshi",
-        "count": 23
+        "count": 18
       },
       {
         "city": "Mwanza",
-        "count": 23
+        "count": 22
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Dodoma",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "UGA": {
     "name": "Uganda",
@@ -23704,19 +22180,19 @@
     "maps": [
       {
         "city": "Kampala",
-        "count": 35
+        "count": 33
       },
       {
         "city": "Entebbe",
-        "count": 25
+        "count": 23
       },
       {
         "city": "Jinja",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Fort Portal",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Mbale",
@@ -23724,13 +22200,14 @@
       },
       {
         "city": "Kabale",
-        "count": 17
+        "count": 14
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Kampala",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "URY": {
     "name": "Uruguay",
@@ -23776,19 +22253,19 @@
       },
       {
         "city": "Colonia del Sacramento",
-        "count": 25
-      },
-      {
-        "city": "Punta del Este",
         "count": 23
       },
       {
-        "city": "Salto",
+        "city": "Punta del Este",
         "count": 21
       },
       {
+        "city": "Salto",
+        "count": 20
+      },
+      {
         "city": "Piriápolis",
-        "count": 26
+        "count": 23
       },
       {
         "city": "Paysandú",
@@ -23798,7 +22275,8 @@
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Montevideo",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "USA": {
     "name": "Amerika Birleşik Devletleri",
@@ -23843,11 +22321,11 @@
     "maps": [
       {
         "city": "New York",
-        "count": 33
+        "count": 31
       },
       {
         "city": "San Francisco",
-        "count": 29
+        "count": 23
       },
       {
         "city": "Chicago",
@@ -23855,17 +22333,18 @@
       },
       {
         "city": "Washington",
-        "count": 27
+        "count": 23
       },
       {
         "city": "New Orleans",
-        "count": 25
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/New_York_City",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "UZB": {
     "name": "Özbekistan",
@@ -24104,7 +22583,7 @@
     "maps": [
       {
         "city": "Hanoi",
-        "count": 35
+        "count": 32
       },
       {
         "city": "Ho Chi Minh",
@@ -24112,7 +22591,7 @@
       },
       {
         "city": "Hoi An",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Hue",
@@ -24120,13 +22599,14 @@
       },
       {
         "city": "Da Nang",
-        "count": 24
+        "count": 23
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Hanoi",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "VUT": {
     "name": "Vanuatu",
@@ -24162,7 +22642,7 @@
     "maps": [
       {
         "city": "Port Vila",
-        "count": 29
+        "count": 28
       },
       {
         "city": "Luganville",
@@ -24170,7 +22650,7 @@
       },
       {
         "city": "Lenakel",
-        "count": 10
+        "count": 9
       },
       {
         "city": "Norsup",
@@ -24183,7 +22663,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Port_Vila",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "WSM": {
     "name": "Samoa",
@@ -24347,29 +22828,30 @@
     "maps": [
       {
         "city": "Cape Town",
-        "count": 31
+        "count": 27
       },
       {
         "city": "Johannesburg",
-        "count": 25
-      },
-      {
-        "city": "Durban",
-        "count": 24
-      },
-      {
-        "city": "Pretoria",
         "count": 23
       },
       {
+        "city": "Durban",
+        "count": 23
+      },
+      {
+        "city": "Pretoria",
+        "count": 22
+      },
+      {
         "city": "Stellenbosch",
-        "count": 26
+        "count": 21
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Cape_Town",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "ZMB": {
     "name": "Zambiya",
@@ -24411,11 +22893,11 @@
     "maps": [
       {
         "city": "Lusaka",
-        "count": 28
+        "count": 27
       },
       {
         "city": "Livingstone",
-        "count": 25
+        "count": 21
       },
       {
         "city": "Ndola",
@@ -24431,12 +22913,13 @@
       },
       {
         "city": "Chipata",
-        "count": 15
+        "count": 14
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Lusaka",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   },
   "ZWE": {
     "name": "Zimbabve",
@@ -24478,31 +22961,32 @@
     "maps": [
       {
         "city": "Harare",
-        "count": 31
+        "count": 30
       },
       {
         "city": "Victoria Şelalesi",
-        "count": 27
+        "count": 23
       },
       {
         "city": "Bulawayo",
-        "count": 22
+        "count": 21
       },
       {
         "city": "Masvingo",
-        "count": 13
+        "count": 10
       },
       {
         "city": "Mutare",
-        "count": 19
+        "count": 15
       },
       {
         "city": "Kariba",
-        "count": 11
+        "count": 8
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Harare",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "camps": true
   }
 }

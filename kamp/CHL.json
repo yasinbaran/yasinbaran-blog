@@ -1,0 +1,16 @@
+[
+{"name": "PatagonFox Camping Express", "kind": "Karavan", "at": [-33.38312, -70.85571], "near": {"Santiago": 20.1}},
+{"name": "Camping La Izuelina", "kind": "Kamp", "at": [-33.57354, -70.7795], "near": {"Santiago": 19.1}},
+{"name": "Camping Los Olivos", "kind": "Kamp", "at": [-33.10775, -71.66356], "near": {"Valparaíso": 8.2}},
+{"name": "Camping Refugio Laguna Verde", "kind": "Kamp", "at": [-33.12045, -71.68125], "near": {"Valparaíso": 10.3}},
+{"name": "Camping Parque La Victoria", "kind": "Kamp", "at": [-32.9311, -71.43447], "near": {"Valparaíso": 21.3}},
+{"name": "Quilarcay", "kind": "Kamp", "at": [-22.9159, -68.195], "near": {"San Pedro de Atacama": 0.8}},
+{"name": "Eco Camping Waira", "kind": "Kamp", "at": [-22.9199, -68.19107], "near": {"San Pedro de Atacama": 1.4}},
+{"name": "Hostal Independencia Camping", "kind": "Kamp", "at": [-53.16328, -70.91748], "near": {"Punta Arenas": 0.7}},
+{"name": "Camping Playa Hermosa", "kind": "Kamp ve karavan", "at": [-41.30892, -72.88699], "near": {"Puerto Varas": 8.1}},
+{"name": "Camping Playa Niklitschek", "kind": "Kamp", "at": [-41.30868, -72.88202], "near": {"Puerto Varas": 8.5}},
+{"name": "Camping Baumbach", "kind": "Kamp", "at": [-41.24846, -73.00611], "near": {"Puerto Varas": 7.8}},
+{"name": "Camping Playa Venado", "kind": "Kamp", "at": [-41.26252, -72.8124], "near": {"Puerto Varas": 15.5}},
+{"name": "Camping La Gruta", "kind": "Kamp", "at": [-41.14145, -73.03241], "near": {"Puerto Varas": 19.9}},
+{"name": "Camping Pelluhuin", "kind": "Kamp", "at": [-41.49539, -72.89004], "near": {"Puerto Varas": 21.4}}
+]

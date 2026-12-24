@@ -1,0 +1,9 @@
+[
+{"name": "Camp Prizren", "kind": "Kamp", "at": [42.20653, 20.75239], "near": {"Prizren": 1.1}},
+{"name": "Camping Silojca", "kind": "Kamp", "at": [42.04579, 20.70131], "near": {"Prizren": 18.5}},
+{"name": "Junik Camping", "kind": "Kamp", "at": [42.47326, 20.27226], "near": {"Peja (İpek)": 20.9, "Gjakova (Yakova)": 16.3}},
+{"name": "Camping “Perroi Shqiptar”", "kind": "Kamp", "at": [42.58848, 20.17711], "near": {"Peja (İpek)": 12.4}},
+{"name": "Gryka Campsite", "kind": "Kamp", "at": [42.6961, 20.16019], "near": {"Peja (İpek)": 11.6}},
+{"name": "Pushimore Tini Campsite", "kind": "Kamp", "at": [42.70809, 20.07654], "near": {"Peja (İpek)": 18.5}},
+{"name": "Perrallafest", "kind": "Kamp", "at": [42.3905, 20.40239], "near": {"Gjakova (Yakova)": 2.2}}
+]

@@ -1,0 +1,9 @@
+[
+{"name": "Vagacamping", "kind": "Karavan", "at": [14.54586, -90.72873], "near": {"Antigua Guatemala": 1.3, "Guatemala": 24.7}},
+{"name": "Camping 2pack", "kind": "Kamp", "at": [14.46519, -90.74319], "near": {"Antigua Guatemala": 10.2}},
+{"name": "Camping chicabal", "kind": "Kamp", "at": [14.78966, -91.65427], "near": {"Quetzaltenango": 15.7}},
+{"name": "Campamento reserva Bioitza", "kind": "Kamp", "at": [17.10153, -89.8312], "near": {"Flores": 20.2}},
+{"name": "Camping el paraiso", "kind": "Kamp", "at": [16.98536, -89.69097], "near": {"Flores": 22.1}},
+{"name": "Jardín Firefly", "kind": "Kamp", "at": [14.60661, -91.24819], "near": {"Panajachel": 17.6}},
+{"name": "MTB Guatemala Camping", "kind": "Kamp", "at": [14.78321, -90.99909], "near": {"Panajachel": 17.9, "Chichicastenango": 21.5}}
+]

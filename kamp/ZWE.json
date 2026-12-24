@@ -1,0 +1,18 @@
+[
+{"name": "Flame Lilly", "kind": "Kamp", "at": [-17.88401, 31.06304], "near": {"Harare": 6.3}},
+{"name": "Travellers Rest Camp", "kind": "Kamp", "at": [-17.92487, 25.83817], "near": {"Victoria Şelalesi": 0.2}},
+{"name": "Kandahar Camp", "kind": "Kamp", "at": [-17.86399, 25.78033], "near": {"Victoria Şelalesi": 9.3}},
+{"name": "Boulder Pass Canoe Camp", "kind": "Kamp", "at": [-17.84501, 25.72887], "near": {"Victoria Şelalesi": 14.7}},
+{"name": "Kubu Cabins Campsite", "kind": "Kamp", "at": [-17.83007, 25.6486], "near": {"Victoria Şelalesi": 22.8}},
+{"name": "City of Bulawayo Caravan Park", "kind": "Kamp ve karavan", "at": [-20.15854, 28.59378], "near": {"Bulawayo": 0.7}},
+{"name": "Bushmaid Campsite", "kind": "Kamp", "at": [-20.1964, 30.87645], "near": {"Masvingo": 14.4}},
+{"name": "Lake Mutirikwi Campsite", "kind": "Kamp", "at": [-20.21951, 31.00373], "near": {"Masvingo": 24.0}},
+{"name": "Campsite Great Zimbabwe Ruins", "kind": "Kamp", "at": [-20.27134, 30.93047], "near": {"Masvingo": 24.2}},
+{"name": "Botanic Garden Campsite & Caravan Park", "kind": "Kamp ve karavan", "at": [-19.11379, 32.78329], "near": {"Mutare": 19.7}},
+{"name": "Cuckoo Campground", "kind": "Kamp ve karavan", "at": [-18.94742, 32.44586], "near": {"Mutare": 23.6}},
+{"name": "Campsite Hillside Golf", "kind": "Kamp", "at": [-18.9565, 32.66993], "near": {"Mutare": 2.0}},
+{"name": "Hivu Campsite", "kind": "Kamp", "at": [-19.11858, 32.77298], "near": {"Mutare": 19.5}},
+{"name": "Linos Camp Site", "kind": "Kamp", "at": [-16.53292, 28.76723], "near": {"Kariba": 1.5}},
+{"name": "Mopani Camping & Caravan Park", "kind": "Kamp", "at": [-16.53133, 28.82627], "near": {"Kariba": 4.8}},
+{"name": "J10 Bush Camp", "kind": "Kamp", "at": [-16.52915, 28.85523], "near": {"Kariba": 7.9}}
+]

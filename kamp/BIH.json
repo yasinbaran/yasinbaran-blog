@@ -1,0 +1,20 @@
+[
+{"name": "River camp Bara", "kind": "Kamp ve karavan", "at": [43.2555, 17.89369], "near": {"Mostar": 11.1, "Počitelj": 18.8}},
+{"name": "Camping Neretva", "kind": "Kamp ve karavan", "at": [43.36464, 17.81516], "near": {"Mostar": 3.0}},
+{"name": "Autocamp Blagaj", "kind": "Kamp ve karavan", "at": [43.25698, 17.87945], "near": {"Mostar": 10.3, "Počitelj": 18.2}},
+{"name": "AutoCamp River Buna - Half Island", "kind": "Kamp", "at": [43.24182, 17.8391], "near": {"Mostar": 10.8, "Počitelj": 14.8}},
+{"name": "River-Camp Aganovac", "kind": "Kamp", "at": [43.25747, 17.88829], "near": {"Mostar": 10.7, "Počitelj": 18.7}},
+{"name": "Camp Verite", "kind": "Kamp ve karavan", "at": [43.19367, 17.68437], "near": {"Mostar": 19.2, "Počitelj": 7.6}},
+{"name": "Olywood", "kind": "Kamp ve karavan", "at": [43.84373, 18.41776], "near": {"Saraybosna": 1.8}},
+{"name": "Camping Sarajevo", "kind": "Kamp ve karavan", "at": [43.83887, 18.26467], "near": {"Saraybosna": 13.2}},
+{"name": "Auto kamp iCamp Visoko", "kind": "Karavan", "at": [43.97774, 18.1883], "near": {"Saraybosna": 23.3}},
+{"name": "Autokamp Trnovo", "kind": "Kamp ve karavan", "at": [43.69074, 18.44464], "near": {"Saraybosna": 18.7}},
+{"name": "Camping Rimski Most", "kind": "Kamp", "at": [43.83268, 18.28789], "near": {"Saraybosna": 11.6}},
+{"name": "Auto Camp Ante Kravica", "kind": "Kamp ve karavan", "at": [43.16027, 17.61441], "near": {"Počitelj": 9.9}},
+{"name": "Auto kamp", "kind": "Karavan", "at": [42.70874, 18.28644], "near": {"Trebinje": 4.9}},
+{"name": "Plivsko jezero", "kind": "Kamp ve karavan", "at": [44.35197, 17.22624], "near": {"Jajce": 3.6}},
+{"name": "Autocamp Pliva", "kind": "Kamp ve karavan", "at": [44.27801, 17.0743], "near": {"Jajce": 16.9}},
+{"name": "Auto Camp Vinac", "kind": "Kamp", "at": [44.28139, 17.26301], "near": {"Jajce": 6.5}},
+{"name": "Auto Camp Torlakovac", "kind": "Kamp", "at": [44.23531, 17.3043], "near": {"Jajce": 12.0}},
+{"name": "Auto Camp Bistrovo", "kind": "Kamp", "at": [44.11748, 17.76549], "near": {"Travnik": 14.5}}
+]
