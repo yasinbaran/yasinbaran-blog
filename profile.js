@@ -17,15 +17,21 @@
   const labels = {about:'Hakkımda',projeler:'Projeler',kesifler:'Keşifler',yazilar:'Yazılar',gizlilik:'Gizlilik',gunluk:'Günlük'};
   // Sık sorular. Kalıplar aksansız küçük harfle eşleşir ve sıra önemlidir: ilk uyan yanıt verilir.
   // Yalnızca sitede yazan bilgileri kullan. Bilinmeyeni açıkça söyle.
-  const missing = [
+  // Ülke aramasından önce bakılanlar: kişisel sorular ve sitede olmayan bilgiler.
+  const personal = [
     [/\b(telefon|ev adres\w*|adresin\w*|adresi ne|tc|kimlik no|maas|kazan[ci]|gelir)/,'Bu özel bir bilgi, burada paylaşılmıyor.','about'],
-    [/\bkaravan.*\b(model|marka|hangi|yil|tip|fiyat|kac|ne kadar|ozellik|nereden|satin|motor)|\b(model|marka)\w*.*\bkaravan/,'Karavanın modeli ve özellikleri sitede yazmıyor. Yasin’e Instagram’dan (@baranlarinyasin) sorabilirsin.','about'],
-    [/\b(yaris|maraton|ironman|madalya|derece|kupa|sampiyon)/,'Yasin’in katıldığı yarışlar ve dereceleri sitede yazmıyor. Türkiye Triatlon Federasyonu lisanslı sporcusu olduğunu, uzun mesafe ve patika koştuğunu, duatlon için antrenman yaptığını biliyorum.','about'],
-    [/\b(kac yasin|yasin kac$|yasi kac|yasiniz|dogum|dogdu|burc)/,'Yasin’in yaşı ve doğum tarihi sitede yazmıyor.','about'],
+    [/\bkaravan.*\b(model|marka|hangi|yil|tip)|\b(model|marka)\w*.*\bkaravan/,'Yasin’in karavanı 2012 model bir Fiat Ducato.','kesifler'],
+    [/\bkaravan.*\b(fiyat|kac|ne kadar|ozellik|nereden|satin|motor)/,'Yasin’in karavanı 2012 model bir Fiat Ducato. Diğer ayrıntıları sitede yazmıyor, Instagram’dan (@baranlarinyasin) sorabilirsin.','kesifler'],
+    [/\b(madalya|derece|kupa|sampiyon|kacinci|bitirme sure)/,'Yasin’in yarış dereceleri sitede yazmıyor. Katıldığı yarışları sorabilirsin.','about'],
+    [/\b(yaris|maraton|kosusu\b|utmb|kackar)/,'Yasin’in katıldığı yarışlar arasında İstanbul Maratonu, Kaçkar by UTMB, Malta Maratonu, Valletta Maratonu, Cadde 10K, İstanbul Yarı Maratonu, Uğur Mumcu Koşusu ve İstanbul’u Koşuyorum Üsküdar etabı var.','about'],
+    // Yaş zamanla eskidiği için tarihiyle yazılır.
+    [/\b(dogum|dogdu|burc)/,'Yasin’in doğum tarihi sitede yazmıyor.','about'],
+    [/\b(kac yasin|yasin kac$|yasi kac|yasiniz)/,'Yasin, Aralık 2026 itibarıyla 32 yaşında.','about'],
     [/\b(evli|bekar|sevgili|esi|cocug\w*|cocuk\w*|ailesi|kardes\w*)\b/,'Yasin özel hayatını burada paylaşmıyor.','about'],
-    [/\b(nereli|memleket|nerede (yasiyor|oturuyor|yasiyorsun|oturuyorsun)|hangi sehirde (yasi|otur))/,'Yasin’in nereli olduğu ve nerede yaşadığı sitede yazmıyor.','about'],
-    [/\b(yabanci dil|kac dil|hangi dilleri|ingilizce|almanca|fransizca|ispanyolca)/,'Yasin’in hangi yabancı dilleri konuştuğu sitede yazmıyor.','about'],
-    [/\b(en sevdigi\w*|en sevdigin|favori|en begendi\w*).*\b(ulke|sehir|yer|rota)/,'Yasin bir favori seçip yazmamış. Hayali dünyanın her köşesini görmek.','kesifler'],
+    [/\b(nereli|memleket|yozgat|nerede (yasi|otur)|hangi sehirde (yasi|otur)|istanbul\w* (da |de )?(mi )?(yasi|otur))/,'Yasin Yozgatlı, İstanbul’da yaşıyor.','about'],
+    [/\b(yabanci dil|kac dil|hangi dilleri|ingilizce|almanca|fransizca|ispanyolca)/,'Yasin yabancı dil olarak İngilizce konuşuyor.','about'],
+    [/\b(en sevdig\w*|favori|en begendi\w*|en guzel).*\brota/,'Yasin’e göre en güzel rota İtalya, İsviçre, Alsas-Loren, Portekiz ve İspanya rotası.','kesifler'],
+    [/\b(en sevdig\w*|favori|en begendi\w*).*\b(ulke|sehir|yer)/,'Yasin bütün şehirlerini düşününce en çok İspanya’yı ve İtalya’yı seviyor. Ona göre en güzel rota da İtalya, İsviçre, Alsas-Loren, Portekiz ve İspanya rotası.','kesifler'],
     [/\b(hangi (sirket|firma)|nerede calis|isveren)/,'Yasin’in bugün hangi şirkette çalıştığı sitede yazmıyor. Kıdemli yazılım mühendisi ve Green Digital Studio’nun kurucu ortağı.','about'],
     [/\b(fiyat|ucret|kac para|teklif).*\b(site|uygulama|proje|web|seo|studio|ajans)|\b(site|uygulama|proje|web|seo|studio|ajans)\w*.*\b(fiyat|ucret|kac para|teklif)/,'Fiyatlar burada yazmıyor. Green Digital Studio’ya greendigitalstudio.com üzerinden ulaşabilirsin.','projeler']
   ];
@@ -147,7 +153,7 @@
     const current = ++request;
     const query = words(input.value);
     const sentence = query.join(' ');
-    const unknown = missing.find(([pattern]) => pattern.test(sentence));
+    const unknown = personal.find(([pattern]) => pattern.test(sentence));
     if (unknown) return say(unknown[1],unknown[2]);
     if (query.length) {
       try {
