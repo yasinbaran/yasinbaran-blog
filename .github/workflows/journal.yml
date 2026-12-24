@@ -46,6 +46,9 @@ jobs:
           node --check worker.mjs
           node --check public/account.js
           test -s public/gunluk.html
+      - name: Check accounts
+        if: steps.access.outputs.ready
+        run: node kontrol/hesap.mjs
       - name: Deploy journal
         if: steps.access.outputs.ready
         working-directory: cloud

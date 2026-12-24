@@ -59,7 +59,7 @@ window.guideUrl = name => "rehber/" + name.toLowerCase().normalize("NFD").replac
 
   function initializeTheme() {
     const savedTheme = localStorage.getItem(THEME_KEY);
-    if (savedTheme === "dark") document.body.classList.add("dark-theme");
+    if (savedTheme ? savedTheme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) document.body.classList.add("dark-theme");
     updateThemeButtons();
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       button.addEventListener("click", () => {

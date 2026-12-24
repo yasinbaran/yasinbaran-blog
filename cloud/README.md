@@ -24,6 +24,24 @@ Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üz
 
 `main` dalına yapılan gönderimler `.github/workflows/journal.yml` ile Worker'ı da yayınlar. Üç GitHub sırrı gerekir: `CLOUDFLARE_API_TOKEN` (Edit Cloudflare Workers izinleri, yalnızca bu hesap), `CLOUDFLARE_ACCOUNT_ID` ve `CLOUDFLARE_D1_ID`. Token yoksa iş uyarı verip yayını atlar. `schema.sql` otomatik çalışmaz. Şema değişirse önce onu elle uygula.
 
+## Yayın öncesi kontroller
+
+Yayın, aşağıdaki kontrollerden biri başarısız olursa durur. Yerelde kök klasörde aynı sırayla çalıştırılabilir:
+
+```
+python3 cloud/build.py --pages   # blogu üret
+python3 kontrol/veri.py          # rehber verisi, iç bağlantılar, ortak menü
+node kontrol/sayfa.mjs           # sayfaları Chrome'da aç, Yasin AI'a örnek soruları sor
+python3 cloud/build.py           # Günlük dosyalarını üret
+node kontrol/hesap.mjs           # hesap işlemlerini geçici bir yerel veritabanında dene
+```
+
+Yasin AI yanıtları `profile.js` içindedir, örnek sorular `kontrol/sorular.json` dosyasındadır. `node kontrol/sayfa.mjs --yaz` bütün yanıtları yazdırır.
+
+Üst menü ve alt bilgi yalnızca `index.html` içinde düzenlenir. `python3 sayfalar.py` onları ve ülke sayılarını diğer sayfalara taşır. Stil ve betik adreslerindeki sürüm numarasını derleme ekler.
+
+Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri yasinbaran.github.io'ya yönlenir.
+
 ## Ülke sayfaları
 
 `sayfalar.py` her ülke için `rehber/<ad>.html` sayfası üretir. GitHub Pages çıktısına ayrıca paylaşım görselleri, `sitemap.xml` ve `robots.txt` eklenir (Pillow gerekir). `guides.json` içinde `planned` olup `reviewed` tarihi bulunmayan ülkeler `noindex` ile üretilir ve site haritasına girmez. Bir planın durakları doğrulanınca `reviewed` alanına tarih yaz. Yerel sunucudan önce kök klasörde `python3 sayfalar.py` çalıştır.

@@ -57,6 +57,7 @@ a { color: inherit; }
 .brand-mark { color: var(--sage); }
 .site-nav { display: flex; align-items: center; gap: 30px; }
 .nav-link {
+  padding: 5px 0;
   color: var(--ink-soft);
   font-size: 13px;
   text-decoration: none;

@@ -1,0 +1,100 @@
+"""Yayın öncesi veri ve bağlantı kontrolü. Kullanım: python3 kontrol/veri.py (önce cloud/build.py --pages)"""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+import json
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from sayfalar import PAGES, SITE, shared, slug
+
+SITE_DIR = ROOT / 'cloud' / 'pages-dist'
+errors = []
+
+
+def check(ok, message):
+    if not ok:
+        errors.append(message)
+
+
+class Page(HTMLParser):
+    def __init__(self, text):
+        super().__init__()
+        self.ids, self.links, self.titles = [], [], 0
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if attrs.get('id'):
+            self.ids.append(attrs['id'])
+        self.titles += tag == 'title'
+        for name in ('href', 'src'):
+            if attrs.get(name):
+                self.links.append(attrs[name])
+
+
+def guides():
+    data = json.loads((ROOT / 'guides.json').read_text(encoding='utf-8'))
+    shapes = {row[0] for row in json.loads((ROOT / 'countries.json').read_text(encoding='utf-8'))}
+    names = [slug(guide['name']) for guide in data.values()]
+    check(len(names) == len(set(names)), 'guides.json: aynı adrese düşen ülkeler var')
+    for code, guide in data.items():
+        where = 'guides.json ' + code + ': '
+        for key in ('name', 'city', 'title', 'photo', 'author', 'license', 'licenseUrl', 'food', 'drink', 'days', 'maps'):
+            check(guide.get(key), where + key + ' boş')
+        check(code in shapes, where + 'dünya haritasında yok')
+        check((ROOT / 'covers' / (code + '.webp')).is_file(), where + 'kapak görseli yok')
+        for day in guide.get('days', []):
+            check(len(day) == 4 and all(isinstance(v, str) and v.strip() for v in day), where + 'eksik gün bilgisi')
+            check(day[1] != day[2], where + 'bir günün iki durağı aynı: ' + day[1])
+        check(re.fullmatch(r'\d{4}-\d\d-\d\d', guide.get('reviewed', '2026-01-01')), where + 'reviewed tarihi hatalı')
+        if guide.get('atlasFile'):
+            file = ROOT / 'maps' / (code + '.json')
+            check(file.is_file(), where + 'harita dosyası yok')
+            groups = json.loads(file.read_text(encoding='utf-8')) if file.is_file() else []
+        else:
+            groups = [group for city in guide.get('maps', []) for group in city['groups']]
+        check(groups, where + 'haritada durak yok')
+        for _, color, places in groups:
+            check(re.fullmatch(r'#[0-9A-Fa-f]{6}', color), where + 'renk hatalı ' + color)
+            for name, lat, lng, _ in places:
+                check(name.strip() and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'konum hatalı ' + name)
+    return data
+
+
+def site(data):
+    files = {path.relative_to(SITE_DIR).as_posix(): path for path in SITE_DIR.rglob('*') if path.is_file()}
+    pages = {name: Page(path.read_text(encoding='utf-8')) for name, path in files.items() if name.endswith('.html')}
+    count = 0
+    for name, page in pages.items():
+        check(page.titles == 1, name + ': başlık yok veya birden fazla')
+        check(len(page.ids) == len(set(page.ids)), name + ': yinelenen id')
+        for link in page.links:
+            if link.startswith(SITE):
+                link = '/' + link[len(SITE):]
+            parts = urlsplit(link)
+            if parts.scheme or parts.netloc or not parts.path:
+                continue
+            count += 1
+            base = SITE_DIR if parts.path.startswith('/') else (SITE_DIR / name).parent
+            target = (base / unquote(parts.path).lstrip('/')).resolve()
+            target = target / 'index.html' if target.is_dir() else target
+            check(target.is_file(), '%s: kırık bağlantı %s' % (name, link))
+    for guide in data.values():
+        check('rehber/' + slug(guide['name']) + '.html' in pages, guide['name'] + ' sayfası üretilmemiş')
+    for name in re.findall(r'<loc>' + re.escape(SITE) + r'([^<]*)</loc>', files['sitemap.xml'].read_text(encoding='utf-8')):
+        check((name or 'index.html') in pages, 'sitemap.xml: olmayan sayfa ' + name)
+        check('noindex' not in files[name or 'index.html'].read_text(encoding='utf-8'), 'sitemap.xml: aramaya kapalı sayfa ' + name)
+    return len(pages), count
+
+
+for name in PAGES:
+    text = (ROOT / (name + '.html')).read_text(encoding='utf-8')
+    check(shared(text) == text, name + '.html: menü veya sayılar eski. "python3 sayfalar.py" çalıştır.')
+total = site(guides())
+if errors:
+    print('\n'.join(errors[:40]))
+    sys.exit('%d hata bulundu' % len(errors))
+print('Veri tamam: %d sayfa, %d iç bağlantı' % total)

@@ -1,52 +1,94 @@
-from pathlib import Path
-import sys
-root=Path(__file__).resolve().parent.parent
-pages='--pages' in sys.argv
-dst=root/'cloud'/('pages-dist' if pages else 'public')
-host='https://yasinbaran-journal.yasinbaran.workers.dev'
-dst.mkdir(exist_ok=True)
-from shutil import copytree
-copytree(root/'maps',dst/'maps',dirs_exist_ok=True)
-copytree(root/'covers',dst/'covers',dirs_exist_ok=True)
-copytree(root/'leaflet',dst/'leaflet',dirs_exist_ok=True)
-for name in ('simge.svg','simge.png','paylasim.jpg'):
- (dst/name).write_bytes((root/name).read_bytes())
-for name in 'rehber.html travel.js guides.json about.html account.js app.js countries.json gizlilik.html gunluk.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
- f=root/name
- s=f.read_text().replace('Mac’teki hesabında','Cloudflare üzerindeki özel hesabında').replace('Bu Mac’te','Bulutta').replace('bu Mac’te çalışan Qwen','Cloudflare Workers AI').replace('Qwen’e','Cloudflare Workers AI hizmetine').replace('Qwen','Yapay zekâ').replace('Yerel model','Yapay zekâ').replace('site sunucusundaki Cloudflare','Cloudflare').replace('},4000);','},12000);')
- if pages:
-  if name=='gunluk.html':
-   s=f'''<!doctype html><html lang="tr"><meta charset="utf-8"><title>Günlük</title>
-<meta http-equiv="refresh" content="0;url={host}/gunluk.html">
-<a href="{host}/gunluk.html">Günlüğü aç</a></html>'''
-  else:
-   s=s.replace('href="gunluk.html"',f'href="{host}/gunluk.html"')
-  if name=='profile.js':
-   s=s.replace("fetch('/api/profile'",f"fetch('{host}/api/profile'").replace("link.href = (best ?", "link.href = best && page === 'gunluk' ? '"+host+"/gunluk.html' : (best ?")
-  if name=='account.js':continue
- elif name in ('gunluk.html','gizlilik.html'):
-  for page in ('index','projeler','kesifler','about','yazilar'):
-   s=s.replace('href="'+page+'.html','href="https://yasinbaran.github.io/'+page+'.html')
- (dst/f.name).write_text(s)
-sys.path.insert(0,str(root))
-from yazilar import generate
-from sayfalar import add_tags,generate_guides,share_images,sitemap,visited_cards
-posts=generate(dst/'projeler.html',dst)
-guides,paths=generate_guides(dst/'rehber.html',dst)
-cards=dst/'kesifler.html'
-cards.write_text(cards.read_text().replace('<div id="cards"></div>','<div id="cards">'+visited_cards(guides,paths)+'</div>'))
-for name in ('index','kesifler','projeler','about','gizlilik'):
- f=dst/(name+'.html')
- f.write_text(add_tags(f.read_text(),'' if name=='index' else f.name))
-if pages:
- share_images(guides,dst)
- sitemap(dst,guides,paths,posts)
-else:
- f=dst/'gunluk.html'
- f.write_text(add_tags(f.read_text(),f.name,site=host+'/'))
-(dst/'_headers').write_text('/*\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n')
-(dst/'404.html').write_text('<html lang="tr"><meta charset="utf-8"><a href="/">Ana sayfa</a></html>')
+"""Yayın dosyalarını üretir.
 
-if pages:
- (dst/'.nojekyll').touch()
- (dst/'_headers').unlink(missing_ok=True)
+python3 cloud/build.py --pages   blog      → cloud/pages-dist (GitHub Pages)
+python3 cloud/build.py           Günlük    → cloud/public (Cloudflare Worker)
+"""
+from hashlib import sha256
+from pathlib import Path
+from shutil import copytree, rmtree
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from sayfalar import SITE, add_tags, generate_guides, share_images, shared, sitemap, visited_cards
+from yazilar import generate
+
+PAGES = '--pages' in sys.argv
+HOST = 'https://yasinbaran-journal.yasinbaran.workers.dev'
+OUT = ROOT / 'cloud' / ('pages-dist' if PAGES else 'public')
+# Yerel sunucudaki Qwen anlatımı yayında Cloudflare'e çevrilir.
+WORDS = [
+    ('Mac’teki hesabında', 'Cloudflare üzerindeki özel hesabında'), ('Bu Mac’te', 'Bulutta'),
+    ('bu Mac’te çalışan Qwen', 'Cloudflare Workers AI'), ('Qwen’e', 'Cloudflare Workers AI hizmetine'),
+    ('Qwen', 'Yapay zekâ'), ('Yerel model', 'Yapay zekâ'),
+    ('site sunucusundaki Cloudflare', 'Cloudflare'), ('},4000);', '},12000);'),
+]
+
+
+def put(name, text):
+    (OUT / name).write_text(text, encoding='utf-8')
+
+
+def source(name):
+    text = (ROOT / name).read_text(encoding='utf-8')
+    if name.endswith('.html'):
+        text = shared(text)
+    for old, new in WORDS:
+        text = text.replace(old, new)
+    return text
+
+
+def versions():
+    """Dosya değişince adresi de değişir, tarayıcı eski kopyayı kullanmaz."""
+    def stamp(match):
+        return '%s?v=%s"' % (match[1], sha256((OUT / match[2]).read_bytes()).hexdigest()[:8])
+    for page in OUT.rglob('*.html'):
+        page.write_text(re.sub(r'((?:href|src)="(?:\.\./)?([a-z]+\.(?:css|js)))"', stamp, page.read_text(encoding='utf-8')), encoding='utf-8')
+
+
+def blog():
+    for name in ('maps', 'covers', 'leaflet'):
+        copytree(ROOT / name, OUT / name)
+    for name in 'rehber.html travel.js guides.json about.html app.js countries.json gizlilik.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
+        put(name, source(name).replace('href="gunluk.html"', 'href="%s/gunluk.html"' % HOST))
+    script = (OUT / 'profile.js').read_text(encoding='utf-8')
+    for old, new in (("fetch('/api/profile'", "fetch('%s/api/profile'" % HOST), ("gunluk:'gunluk.html'", "gunluk:'%s/gunluk.html'" % HOST)):
+        if old not in script:
+            raise ValueError('profile.js içinde bulunamadı: ' + old)
+        script = script.replace(old, new)
+    put('profile.js', script)
+    put('gunluk.html', """<!doctype html><html lang="tr"><meta charset="utf-8"><title>Günlük</title>
+<meta http-equiv="refresh" content="0;url={0}/gunluk.html">
+<a href="{0}/gunluk.html">Günlüğü aç</a></html>""".format(HOST))
+    posts = generate(OUT / 'projeler.html', OUT)
+    guides, paths = generate_guides(OUT / 'rehber.html', OUT)
+    put('kesifler.html', (OUT / 'kesifler.html').read_text(encoding='utf-8').replace('<div id="cards"></div>', '<div id="cards">' + visited_cards(guides, paths) + '</div>'))
+    for name in ('index', 'kesifler', 'projeler', 'about', 'gizlilik'):
+        page = name + '.html'
+        put(page, add_tags((OUT / page).read_text(encoding='utf-8'), '' if name == 'index' else page))
+    share_images(guides, OUT)
+    sitemap(OUT, guides, paths, posts)
+    put('404.html', '<!doctype html><html lang="tr"><meta charset="utf-8"><title>Sayfa bulunamadı</title><a href="/">Ana sayfa</a></html>')
+    (OUT / '.nojekyll').touch()
+
+
+def journal():
+    """Worker'da yalnızca Günlük durur, blog sayfalarını worker.mjs asıl siteye yönlendirir."""
+    for name in ('gunluk.html', 'gizlilik.html', 'account.js', 'app.js', 'style.css'):
+        text = source(name)
+        if name.endswith('.html'):
+            text = re.sub(r'href="(index|projeler|kesifler|about|yazilar)\.html', lambda m: 'href="' + SITE + m[1] + '.html', text)
+        put(name, text)
+    put('gunluk.html', add_tags((OUT / 'gunluk.html').read_text(encoding='utf-8'), 'gunluk.html', site=HOST + '/'))
+    put('gizlilik.html', add_tags((OUT / 'gizlilik.html').read_text(encoding='utf-8'), 'gizlilik.html'))
+    put('_headers', '/*\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n')
+
+
+if OUT.exists():
+    rmtree(OUT)
+OUT.mkdir()
+for name in ('simge.svg', 'simge.png', 'paylasim.jpg'):
+    (OUT / name).write_bytes((ROOT / name).read_bytes())
+blog() if PAGES else journal()
+versions()

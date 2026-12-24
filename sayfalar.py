@@ -12,6 +12,7 @@ import unicodedata
 ROOT = Path(__file__).resolve().parent
 SITE = 'https://yasinbaran.github.io/'
 SHARE = 'paylasim.jpg'
+PAGES = ('index', 'kesifler', 'projeler', 'about', 'gizlilik', 'gunluk', 'rehber')
 
 
 def slug(name):
@@ -46,6 +47,25 @@ def add_tags(html, path, site=SITE):
 def nested(html):
     """Alt klasördeki sayfalar için göreli adresleri bir üst klasöre taşır."""
     return re.sub(r'(href|src)="(?!https?:|#|\.\./)', r'\1="../', html)
+
+
+def shared(html):
+    """Üst menü ve alt bilgi yalnızca index.html içinde düzenlenir; sayılar guides.json'dan gelir."""
+    home = (ROOT / 'index.html').read_text(encoding='utf-8')
+    for pattern in (r'<header class="site-header">.*?</header>', r'<footer class="site-footer">.*?</footer>'):
+        part = re.search(pattern, home, re.S)[0].replace(' active" aria-current="page"', '"')
+        old = re.search(pattern, html, re.S)
+        if not old:
+            raise ValueError('Ortak menü veya alt bilgi bulunamadı')
+        active = re.search(r'class="nav-link active" aria-current="page" href="([^"]+)"', old[0])
+        if active:
+            part = part.replace('class="nav-link" href="%s"' % active[1], active[0])
+        html = html.replace(old[0], part)
+    guides = json.loads((ROOT / 'guides.json').read_text(encoding='utf-8'))
+    planned = sum(bool(guide.get('planned')) for guide in guides.values())
+    for name, total in (('visited', len(guides) - planned), ('planned', planned)):
+        html = re.sub(r'(data-count="%s">)\d+' % name, r'\g<1>%d' % total, html)
+    return html
 
 
 def link(url, label):
@@ -143,5 +163,11 @@ def sitemap(out, guides, paths, posts):
 
 if __name__ == '__main__':
     from yazilar import generate
+    for name in PAGES:
+        path = ROOT / (name + '.html')
+        old = path.read_text(encoding='utf-8')
+        if shared(old) != old:
+            path.write_text(shared(old), encoding='utf-8')
+            print('güncellendi', path.name)
     generate(ROOT / 'projeler.html', ROOT, drafts=True)
     print(len(generate_guides(ROOT / 'rehber.html', ROOT)[1]), 'ülke sayfası ve yazılar hazır')

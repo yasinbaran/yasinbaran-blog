@@ -1,0 +1,115 @@
+// Üretilen blogu gerçek tarayıcıda açar: sayfalar, harita ve Yasin AI.
+// Kullanım: node kontrol/sayfa.mjs (önce python3 cloud/build.py --pages). Chrome başka yerdeyse CHROME değişkenini ver.
+import {spawn} from 'node:child_process';
+import {createServer} from 'node:http';
+import {existsSync,mkdtempSync,readFileSync,rmSync,statSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {extname,join,normalize} from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const site=fileURLToPath(new URL('../cloud/pages-dist/',import.meta.url));
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.xml':'application/xml'};
+const server=createServer((req,res)=>{
+  const path=normalize(decodeURIComponent(new URL(req.url,'http://x').pathname));
+  const file=join(site,path==='/'?'index.html':path);
+  if(path==='/favicon.ico'){res.writeHead(204);return res.end()}
+  if(!file.startsWith(site)||!existsSync(file)||!statSync(file).isFile()){res.writeHead(404);return res.end()}
+  res.writeHead(200,{'Content-Type':types[extname(file)]||'application/octet-stream'});
+  res.end(readFileSync(file));
+});
+await new Promise(done=>server.listen(0,'127.0.0.1',done));
+const base='http://127.0.0.1:'+server.address().port+'/';
+
+const chrome=[process.env.CHROME,'/usr/bin/google-chrome','/usr/bin/chromium','/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find(path=>path&&existsSync(path));
+if(!chrome)throw Error('Chrome bulunamadı');
+const profile=mkdtempSync(join(tmpdir(),'kontrol-'));
+const browser=spawn(chrome,['--headless=new','--no-sandbox','--disable-gpu','--no-first-run','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:'ignore'});
+const wait=ms=>new Promise(done=>setTimeout(done,ms));
+const errors=[];
+const finish=async()=>{
+  const closed=new Promise(done=>browser.once('exit',done));
+  browser.kill();await Promise.race([closed,wait(5000)]);
+  server.closeAllConnections();server.close();
+  try{rmSync(profile,{recursive:true,force:true,maxRetries:5})}catch{}
+};
+try{
+  const portFile=join(profile,'DevToolsActivePort');
+  for(let i=0;!existsSync(portFile);i++){if(i>150)throw Error('Chrome açılmadı');await wait(200)}
+  await wait(200);
+  const debug='http://127.0.0.1:'+readFileSync(portFile,'utf8').split('\n')[0];
+  let target;
+  for(let i=0;!target;i++){if(i>50)throw Error('Chrome sekmesi yok');target=(await (await fetch(debug+'/json')).json()).find(t=>t.type==='page');if(!target)await wait(200)}
+  const socket=new WebSocket(target.webSocketDebuggerUrl);
+  await new Promise((done,fail)=>{socket.onopen=done;socket.onerror=fail});
+  let id=0,where='';
+  const pending=new Map();
+  const send=(method,params={})=>new Promise((done,fail)=>{
+    const key=++id,timer=setTimeout(()=>fail(Error(method+' yanıt vermedi')),30000);
+    pending.set(key,value=>{clearTimeout(timer);done(value)});
+    socket.send(JSON.stringify({id:key,method,params}));
+  });
+  socket.onmessage=({data})=>{
+    const {id:key,result,method,params}=JSON.parse(data);
+    if(key){pending.get(key)?.(result||{});pending.delete(key)}
+    // Dış adresler (harita görüntüleri, Worker) kontrolü etkilemesin.
+    if(method==='Fetch.requestPaused')send(params.request.url.startsWith(base)||params.request.url.startsWith('data:')?'Fetch.continueRequest':'Fetch.failRequest',{requestId:params.requestId,...(params.request.url.startsWith(base)?{}:{errorReason:'BlockedByClient'})}).catch(()=>{});
+    if(method==='Runtime.exceptionThrown')errors.push(where+': '+(params.exceptionDetails.exception?.description||params.exceptionDetails.text).split('\n')[0]);
+    if(method==='Network.responseReceived'&&params.response.status>=400)errors.push(where+': '+params.response.status+' '+params.response.url.replace(base,''));
+  };
+  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
+  await send('Fetch.enable',{patterns:[{urlPattern:'http*'}]});
+  const run=async code=>{
+    const out=await send('Runtime.evaluate',{expression:code,awaitPromise:true,returnByValue:true});
+    if(out.exceptionDetails)throw Error(where+': '+(out.exceptionDetails.exception?.description||out.exceptionDetails.text));
+    return out.result?.value;
+  };
+  const until=async(label,code)=>{
+    for(let i=0;i<75;i++){if(await run(code).catch(()=>false))return true;await wait(200)}
+    errors.push(where+': '+label);
+  };
+  const open=async(path,mobile=false)=>{
+    where=path+(mobile?' (telefon)':'');
+    await send('Emulation.setDeviceMetricsOverride',{width:mobile?375:1200,height:850,deviceScaleFactor:1,mobile});
+    await send('Page.navigate',{url:'about:blank'});
+    await send('Page.navigate',{url:base+path});
+    await until('açılmadı',`location.href.startsWith('${base}')&&document.readyState==='complete'&&!!document.querySelector('main h1')`);
+  };
+  const guides=JSON.parse(readFileSync(join(site,'guides.json'),'utf8'));
+  const planned=Object.values(guides).filter(g=>g.planned).length, visited=Object.keys(guides).length-planned;
+
+  const post=readFileSync(join(site,'yazilar.html'),'utf8').match(/href="(yazi\/[^"]+)"/)?.[1];
+  for(const path of ['index.html','yazilar.html','projeler.html','about.html','gizlilik.html',...(post?[post]:[])]){
+    for(const mobile of [false,true]){
+      await open(path,mobile);
+      if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
+    }
+  }
+  await open('kesifler.html',true);
+  await until('harita yüklenmedi',`document.querySelectorAll('#world .seen').length===${visited}&&document.querySelectorAll('#world .planned').length===${planned}`);
+  await until('ülke kartları eksik',`document.querySelectorAll('#cards a').length===${visited}`);
+  await run(`location.hash='planlar'`);
+  await until('gezilecek ülkeler eksik',`document.querySelectorAll('#cards a').length===${planned}`);
+  for(const path of ['rehber/italya.html','rehber/ermenistan.html']){
+    await open(path,true);
+    await until('şehir haritası açılmadı',`document.querySelectorAll('.atlas-list button').length>5&&document.querySelectorAll('.leaflet-marker-icon').length>5`);
+    if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
+  }
+
+  // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
+  await open('index.html');
+  const questions=JSON.parse(readFileSync(new URL('sorular.json',import.meta.url),'utf8'));
+  for(const [question,expected,banned] of questions){
+    where='Yasin AI “'+question+'”';
+    await run(`(()=>{document.querySelector('#reply').replaceChildren();document.querySelector('#ask-form input').value=${JSON.stringify(question)};document.querySelector('#ask-form').requestSubmit()})()`);
+    let text='';
+    for(let i=0;i<50;i++){text=await run(`document.querySelector('#reply').innerText`);if(text&&!text.includes('konusunu belirliyor'))break;await wait(50)}
+    if(process.argv.includes('--yaz'))console.log('S: '+question+'\nY: '+text.replace(/\s+/g,' ').slice(0,260)+'\n');
+    if(!text.includes(expected))errors.push(where+' yanıtı beklenmedik: '+text.replace(/\s+/g,' ').slice(0,140));
+    if(banned&&text.includes(banned))errors.push(where+' yanıtında olmamalı: '+banned);
+  }
+  console.log('Yasin AI: '+questions.length+' soru soruldu');
+  socket.close();
+}catch(error){errors.push(error.message)}
+await finish();
+if(errors.length){console.error([...new Set(errors)].join('\n'));process.exit(1)}
+console.log('Sayfalar tamam');

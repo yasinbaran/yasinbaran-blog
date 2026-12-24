@@ -1,0 +1,84 @@
+// Günlük hesaplarını boş ve geçici bir yerel veritabanında dener. Canlı verilere dokunmaz.
+// Kullanım: node kontrol/hesap.mjs (önce python3 cloud/build.py ve cloud klasöründe npm ci)
+import {spawn,execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
+import {createServer} from 'node:net';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+
+const cloud=fileURLToPath(new URL('../cloud/',import.meta.url));
+const wrangler=cloud+'node_modules/.bin/wrangler';
+const dir=mkdtempSync(join(tmpdir(),'hesap-'));
+const config=join(dir,'wrangler.json');
+const ownerPassword='yerel-sahip-parolasi';
+writeFileSync(config,JSON.stringify({name:'deneme',main:cloud+'worker.mjs',compatibility_date:'2026-01-01',
+  assets:{directory:cloud+'public',binding:'ASSETS',run_worker_first:['/','/api/*'],html_handling:'none'},
+  d1_databases:[{binding:'DB',database_name:'deneme',database_id:'00000000-0000-0000-0000-000000000000'}],
+  vars:{PASSWORD_PEPPER:'yalnizca-yerel-deneme',OWNER_HASH:createHash('sha256').update(ownerPassword).digest('hex')}}));
+const env={...process.env,WRANGLER_SEND_METRICS:'false',CI:'1'};
+for(const key of Object.keys(env))if(key.startsWith('CLOUDFLARE_'))delete env[key];
+execFileSync(wrangler,['d1','execute','deneme','--local','-c',config,'--file',cloud+'schema.sql'],{cwd:dir,env,stdio:'pipe'});
+const port=await new Promise(done=>{const s=createServer().listen(0,'127.0.0.1',()=>{const {port}=s.address();s.close(()=>done(port))})});
+const server=spawn(wrangler,['dev','--local','-c',config,'--port',String(port),'--ip','127.0.0.1'],{cwd:dir,env,stdio:['ignore','pipe','pipe'],detached:true});
+let log='';for(const stream of [server.stdout,server.stderr])stream.on('data',text=>log+=text);
+const base='http://127.0.0.1:'+port;
+let ipn=1, bad=0, count=0;
+const ok=(name,value,result)=>{count++;if(!value){bad++;console.error('HATA '+name+' '+JSON.stringify(result))}};
+try{
+for(let i=0;;i++){
+  if(i>150)throw Error('Yerel Worker açılmadı\n'+log);
+  if(await fetch(base+'/gunluk.html').then(r=>r.ok,()=>false))break;
+  await new Promise(done=>setTimeout(done,200));
+}
+for(const [path,status,to] of [['/',302,base+'/gunluk.html'],['/kesifler.html?a=1',301,'https://yasinbaran.github.io/kesifler.html?a=1'],['/rehber/italya.html',301,'https://yasinbaran.github.io/rehber/italya.html'],['/yok.html',404,null],['/gizlilik.html',200,null]]){
+  const r=await fetch(base+path,{redirect:'manual'});
+  ok('adres '+path,r.status===status&&(!to||r.headers.get('location')===to),[r.status,r.headers.get('location')]);
+}
+const client=()=>{let c='';let ip='10.0.0.'+ipn++;return async(route,body={})=>{
+  const r=await fetch(base+'/api/'+route,{method:'POST',headers:{'content-type':'application/json',origin:base,cookie:c,'CF-Connecting-IP':ip},body:JSON.stringify(body)});
+  const s=r.headers.get('set-cookie'); if(s)c=s.split(';')[0]; return {s:r.status,...await r.json().catch(()=>({}))}}};
+const n='deneme'+Date.now().toString(36), a=client(), b=client(); let r;
+r=await a('register',{name:n,password:'birinci-parola'});ok('onaysız kayıt reddi',r.s===400,r);
+r=await a('register',{name:n,password:'birinci-parola',consent:true});ok('kayıt + kod',r.s===200&&/^(\w{4}-){4}\w{4}$/.test(r.code)&&r.recovery&&r.member,r);const c1=r.code;
+r=await a('save',{account:n,rev:0,entries:{'2026-12-24':{1:"22:00'den önce"}}});ok('kaydet',r.s===200,r);
+r=await b('login',{name:n,password:'birinci-parola'});ok('ikinci cihaz, kod sızmıyor',r.s===200&&!r.code,r);
+r=await a('password',{account:n,password:'yanlis-parola',next:'ikinci-parola'});ok('yanlış parolayla değişmez',r.s===403,r);
+r=await a('password',{account:n,password:'birinci-parola',next:'kisa'});ok('kısa parola reddi',r.s===400,r);
+r=await a('password',{account:n,password:'birinci-parola',next:'ikinci-parola'});ok('parola değişti',r.s===200,r);
+ok('bu cihaz açık',(r=await a('session')).s===200,r);ok('öbür cihaz kapandı',(r=await b('session')).s===401,r);
+ok('eski parola geçmez',(r=await b('login',{name:n,password:'birinci-parola'})).s===401,r);
+r=await b('recover',{name:n,code:'AAAA-AAAA-AAAA-AAAA-AAAA',password:'ucuncu-parola'});ok('yanlış kod',r.s===401,r);
+ok('yanlış kod parolayı bozmadı',(r=await b('login',{name:n,password:'ikinci-parola'})).s===200,r);
+r=await b('recover',{name:n,code:' '+c1.toLowerCase().replaceAll('-',' '),password:'ucuncu-parola'});ok('kodla sıfırlama',r.s===200&&r.code!==c1&&r.entries['2026-12-24'],r);const c2=r.code;
+ok('sıfırlama diğer oturumu kapattı',(r=await a('session')).s===401,r);
+ok('kod tek kullanımlık',(r=await a('recover',{name:n,code:c1,password:'dorduncu-parola'})).s===401,r);
+r=await b('recovery',{account:n,password:'ucuncu-parola'});ok('yeni kod',r.s===200&&r.code!==c2,r);
+ok('eski kod geçersiz',(r=await a('recover',{name:n,code:c2,password:'dorduncu-parola'})).s===401,r);
+ok('başka hesap adına silinmez',(r=await b('delete',{account:'baskasi',password:'ucuncu-parola'})).s===401,r);
+ok('yanlış parolayla silinmez',(r=await b('delete',{account:n,password:'yanlis-parola'})).s===403,r);
+ok('oturumsuz silinmez',(r=await client()('delete',{account:n,password:'ucuncu-parola'})).s===401,r);
+const k=client(), n2=n+'x';await k('register',{name:n2,password:'komsu-parolasi',consent:true});
+await a('login',{name:n,password:'ucuncu-parola'});
+ok('sil',(r=await b('delete',{account:n,password:'ucuncu-parola'})).s===200,r);
+ok('silinince diğer oturum kapalı',(r=await a('session')).s===401,r);
+ok('silinen hesaba giriş yok',(r=await a('login',{name:n,password:'ucuncu-parola'})).s===401,r);
+ok('komşu hesap duruyor',(r=await k('session')).s===200,r);
+r=await a('register',{name:n,password:'yepyeni-parola',consent:true});ok('aynı adla yeni kayıt boş',r.s===200&&!Object.keys(r.entries).length&&r.rev===0,r);
+await a('delete',{account:n,password:'yepyeni-parola'});await k('delete',{account:n2,password:'komsu-parolasi'});
+const o=client();r=await o('login',{name:'baranlarinyasin',password:ownerPassword});ok('sahip girişi',r.s===200&&r.member===false,r);
+ for(const x of ['delete','password','recovery'])ok('sahip '+x+' kapalı',(r=await o(x,{account:'baranlarinyasin',password:ownerPassword,next:'baska-bir-parola'})).s===403,r);
+ ok('sahip kaydediyor',(r=await o('save',{account:'baranlarinyasin',rev:r.rev??(await o('session')).rev,entries:{}})).s===200,r);
+ const f=client();let last;for(let i=0;i<17;i++)last=await f('login',{name:'yokboyle',password:'yanlis-parola'});ok('deneme sınırı',last.s===429,last);
+// Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
+const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
+ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);
+ok('başka ziyaretçi etkilenmez',(p=await h('profile',{question:'deneme'})).s!==429,p);
+}catch(error){bad++;console.error(error.message)}
+const closed=new Promise(done=>server.once('exit',done));
+try{process.kill(-server.pid,'SIGTERM')}catch{}
+await Promise.race([closed,new Promise(done=>setTimeout(done,5000))]);
+rmSync(dir,{recursive:true,force:true,maxRetries:5});
+if(bad){console.error(bad+' hata');process.exit(1)}
+console.log('Hesaplar tamam: '+count+' kontrol');process.exit(0);

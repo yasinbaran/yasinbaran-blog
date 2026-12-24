@@ -1,8 +1,7 @@
 (() => {
-  const countries = 'Almanya, Arnavutluk, Avusturya, Çekya, Macaristan, Slovakya, Belçika, Bosna-Hersek, Danimarka, Fransa, Hollanda, İspanya, İsveç, İsviçre, İtalya, Karadağ, Kuzey Makedonya, Lüksemburg, Malta, Portekiz, Romanya, Sırbistan, Ukrayna, Vatikan ve Yunanistan';
   const topics = [
     ['kimdir kim tanıt kendini anlat hakkında merhaba selam biyografi','Yasin Baran yazılım mühendisi, gezgin ve lisanslı sporcu. Green Digital Studio’nun kurucu ortağı. Boş zamanlarında patikalarda koşuyor, karavanla geziyor ve ukulele çalıyor.','about'],
-    ['ülke gezdin gezdi seyahat gezi dünya dolaştın rota harita ziyaret '+countries,'Yasin’in haritasında 25 ülke var. '+countries+'. Hayali dünyanın her köşesini görmek.','kesifler'],
+    ['ülke gezdin gezdi seyahat gezi dünya dolaştın rota harita ziyaret','Yasin’in gezdiği ülkeler Keşifler sayfasındaki haritada. Hayali dünyanın her köşesini görmek.','kesifler'],
     ['karavan kamp doğa tatil','Yasin karavanıyla seyahat etmeyi, doğa yürüyüşlerini ve kamp yapmayı seviyor. Yolda merak ettiği yerlerde durabilmek onun için bu yolculukların en güzel tarafı.','kesifler'],
     ['iş meslek teknoloji yazılım mühendis çalışıyor çalışıyorsun kariyer deneyim tecrübe java spring oracle programlama kod','Yasin 10 yılı aşkın süredir yazılım geliştiriyor. Kıdemli yazılım mühendisi olarak Java, Spring Boot, Oracle ve web teknolojileriyle çalışıyor.','about'],
     ['proje geliştirdin üretiyor çalışmalar uğraş portföy github','Yasin’in projeleri arasında Green Digital Studio, Studio B Ambiance ve bu sitedeki Günlük Farkındalık Defteri var.','projeler'],
@@ -14,7 +13,47 @@
     ['instagram iletişim sosyal linkedin ulaş takip','Yasin’i Instagram’da @baranlarinyasin adıyla bulabilirsin. LinkedIn ve diğer bağlantıları Hakkımda sayfasında.','about'],
     ['hobi müzik enstrüman ukulele çalıyor','Yasin ukulele çalıyor, video üretiyor ve doğada zaman geçirmeyi seviyor.','about']
   ];
-  const words = text => text.toLowerCase().replaceAll('ı','i').normalize('NFD').replace(/\p{M}/gu,'').match(/[a-z]+/g) || [];
+  const pages = {about:'about.html',projeler:'projeler.html',kesifler:'kesifler.html',yazilar:'yazilar.html',gizlilik:'gizlilik.html',gunluk:'gunluk.html'};
+  const labels = {about:'Hakkımda',projeler:'Projeler',kesifler:'Keşifler',yazilar:'Yazılar',gizlilik:'Gizlilik',gunluk:'Günlük'};
+  // Sık sorular. Kalıplar aksansız küçük harfle eşleşir ve sıra önemlidir: ilk uyan yanıt verilir.
+  // Yalnızca sitede yazan bilgileri kullan. Bilinmeyeni açıkça söyle.
+  const missing = [
+    [/\b(telefon|ev adres\w*|adresin\w*|adresi ne|tc|kimlik no|maas|kazan[ci]|gelir)/,'Bu özel bir bilgi, burada paylaşılmıyor.','about'],
+    [/\bkaravan.*\b(model|marka|hangi|yil|tip|fiyat|kac|ne kadar|ozellik|nereden|satin|motor)|\b(model|marka)\w*.*\bkaravan/,'Karavanın modeli ve özellikleri sitede yazmıyor. Yasin’e Instagram’dan (@baranlarinyasin) sorabilirsin.','about'],
+    [/\b(yaris|maraton|ironman|madalya|derece|kupa|sampiyon)/,'Yasin’in katıldığı yarışlar ve dereceleri sitede yazmıyor. Türkiye Triatlon Federasyonu lisanslı sporcusu olduğunu, uzun mesafe ve patika koştuğunu, duatlon için antrenman yaptığını biliyorum.','about'],
+    [/\b(kac yasin|yasin kac$|yasi kac|yasiniz|dogum|dogdu|burc)/,'Yasin’in yaşı ve doğum tarihi sitede yazmıyor.','about'],
+    [/\b(evli|bekar|sevgili|esi|cocug\w*|cocuk\w*|ailesi|kardes\w*)\b/,'Yasin özel hayatını burada paylaşmıyor.','about'],
+    [/\b(nereli|memleket|nerede (yasiyor|oturuyor|yasiyorsun|oturuyorsun)|hangi sehirde (yasi|otur))/,'Yasin’in nereli olduğu ve nerede yaşadığı sitede yazmıyor.','about'],
+    [/\b(yabanci dil|kac dil|hangi dilleri|ingilizce|almanca|fransizca|ispanyolca)/,'Yasin’in hangi yabancı dilleri konuştuğu sitede yazmıyor.','about'],
+    [/\b(en sevdigi\w*|en sevdigin|favori|en begendi\w*).*\b(ulke|sehir|yer|rota)/,'Yasin bir favori seçip yazmamış. Hayali dünyanın her köşesini görmek.','kesifler'],
+    [/\b(hangi (sirket|firma)|nerede calis|isveren)/,'Yasin’in bugün hangi şirkette çalıştığı sitede yazmıyor. Kıdemli yazılım mühendisi ve Green Digital Studio’nun kurucu ortağı.','about'],
+    [/\b(fiyat|ucret|kac para|teklif).*\b(site|uygulama|proje|web|seo|studio|ajans)|\b(site|uygulama|proje|web|seo|studio|ajans)\w*.*\b(fiyat|ucret|kac para|teklif)/,'Fiyatlar burada yazmıyor. Green Digital Studio’ya greendigitalstudio.com üzerinden ulaşabilirsin.','projeler']
+  ];
+  const answers = [
+    [/^(merhaba|selam|gunaydin|iyi (gunler|aksamlar))( yasin)?$/,'Merhaba! Yasin’in işi, seyahatleri, sporu ve projeleri hakkında sorabilirsin.','about'],
+    [/^(tesekkur|sag ?ol|eyvallah)/,'Rica ederim! Başka bir şey merak edersen buradayım.','about'],
+    [/\b(yapay zeka misin|robot mu|sen kimsin|nasil calisiyorsun|yasin ai)/,'Ben Yasin AI, bu sitenin profil asistanıyım. Yanıtlarım Yasin’in sitede paylaştığı bilgilerden hazırlanmış metinlerdir, Yasin’in kendisi değilim.','about'],
+    [/\b(gunluk|gunlug|defter).*\b(ucret|para|bedava|hesap ac|uye|kayit ol)|\bhesap ac/,'Günlük’ü hesap açmadan kullanabilirsin, kayıtların tarayıcında kalır. Cihazların arasında eşitlemek istersen kullanıcı adı ve parolayla hesap açabilirsin.','gunluk'],
+    [/\b(parolami|sifremi) unuttum|\bhesab\w* .*\bsil/,'Parolanı kayıtta verilen kurtarma koduyla Günlük sayfasında sıfırlayabilirsin. Hesabını da oradaki Hesap ayarları bölümünden silebilirsin.','gunluk'],
+    [/\b(gizlilik|kvkk|cerez|veriler\w*|guvenli mi)/,'Hangi verinin nerede saklandığı ve nasıl silindiği Gizlilik sayfasında yazıyor. Günlük’ü hesapsız kullanırsan yanıtların yalnızca tarayıcında durur.','gizlilik'],
+    [/\b(kac soru|hangi sorular|32 soru|yama|niyama)/,'Günlük’te beş bölümde 32 soru var: sabah rutinleri, hareket ve meditasyon, duygular ve farkındalık, iletişim ve ilişkiler, beslenme, öğrenme ve paylaşım. Sorular yoganın Yama ve Niyama ilkelerinden ilham alıyor.','gunluk'],
+    [/\b(gunluk|gunlug|defter).*\b(neden|niye|nicin|amac)|\b(neden|niye|nicin).*\b(gunluk|gunlug|defter)/,'Yasin defteri, bir koşunun kilometresini ölçmek kolayken birini ne kadar sabırla dinlediğini fark etmenin zor olmasından yola çıkarak geliştirdi. Bunu bir yazısında anlatıyor.','yazilar'],
+    [/\b(blog|yazilar\w*|son yazi\w*|rss|makale)\b/,'Yasin’in yazıları Yazılar sayfasında. Yenilerini aynı sayfadaki RSS bağlantısıyla takip edebilirsin.','yazilar'],
+    [/\b(kac yil\w*|ne zamandir|tecrube|deneyim)/,'Yasin on yılı aşkın süredir yazılım geliştiriyor. Bugün kıdemli yazılım mühendisi.','about'],
+    [/\b(hangi teknoloji|programlama dil|yazilim dil|java|spring|oracle|backend)/,'Yasin Java, Spring Boot, Oracle ve modern web teknolojileriyle çalışıyor.','about'],
+    [/\b(isini|isinin|yazilimi|meslegini).*\b(sev|neden|niye)/,'İşinin en sevdiği kısmı, karmaşık bir sistemi adım adım çözümleyip kullanımı ve bakımı kolay hâle getirmek.','about'],
+    [/\b(birlikte calis|is birligi|isbirligi|site yaptir|uygulama yaptir|hizmet)/,'Green Digital Studio işletmeler için web siteleri ve mobil uygulamalar geliştiriyor, SEO, otomasyon ve yapay zekâ işleri yapıyor. Stüdyoya greendigitalstudio.com üzerinden, Yasin’e LinkedIn’den ulaşabilirsin.','projeler'],
+    [/\b(beden egitimi|canakkale|hala ogrenci|ogrenci mi)/,'Evet, Yasin Çanakkale Onsekiz Mart Üniversitesi’nde Beden Eğitimi ve Spor Öğretmenliği okuyor.','about'],
+    [/\b(formasyon|marmara|ogretmen)/,'Yasin pedagojik formasyonunu Marmara Üniversitesi’nde aldı. Şu an Çanakkale Onsekiz Mart Üniversitesi’nde Beden Eğitimi ve Spor Öğretmenliği öğrencisi.','about'],
+    [/\b(bilgisayar muhendis|ondokuz mayis|omu)/,'Yasin Bilgisayar Mühendisliği’ni Ondokuz Mayıs Üniversitesi’nde okudu.','about'],
+    [/\b(triatlon|duatlon|lisans)/,'Yasin Türkiye Triatlon Federasyonu lisanslı sporcusu ve duatlon için antrenman yapıyor.','about'],
+    [/\b(yoga|mobilite)/,'Yoga ve mobilite çalışmaları Yasin’in rutininin bir parçası. Günlük Farkındalık Defteri de yoganın Yama ve Niyama ilkelerinden ilham alıyor.','about'],
+    [/\b(bisiklet|pedal)/,'Yasin bisiklete biniyor ve duatlon için antrenman yapıyor.','about'],
+    [/\bkaravan/,'Yasin karavanıyla seyahat etmeyi, doğa yürüyüşlerini ve kamp yapmayı seviyor. Yolda merak ettiği yerlerde durabilmek onun için bu yolculukların en güzel tarafı.','kesifler'],
+    [/\b(ukulele|enstruman|muzik)/,'Yasin boş zamanlarında ukulele çalıyor.','about'],
+    [/\b(mail|e posta|eposta|ulas\w*|iletisim|yaz(abilir|ayim))/,'Yasin’e Instagram’dan (@baranlarinyasin) veya LinkedIn’den (yasinbaran) ulaşabilirsin. Bağlantılar Hakkımda sayfasında.','about']
+  ];
+  const words = text => text.toLowerCase().replaceAll('ı','i').normalize('NFD').replace(/\p{M}/gu,'').match(/[a-z]+|\d+/g) || [];
   const examples = topics.map(([terms]) => words(terms));
   const form = document.querySelector('#ask-form');
   const input = form.querySelector('input');
@@ -32,6 +71,8 @@
     }));
   }
   async function showGuide(query, data, current) {
+    // “Sana nasıl ulaşırım?” ve “programlama dili” şehir sormaz, “Sana’da ne yenir?” sorar.
+    query = query.filter((word,i) => !['sana','dili'].includes(word) || /^(da|dan|ya|nin)$/.test(query[i+1]));
     const items = Object.entries(data);
     const match = items.find(([,g]) => [g.name,...(g.aliases||[])].some(name=>matchesPlace(query,name))) ||
       items.find(([,g]) => [g.city,...(g.maps||[]).map(m=>m.city),...(g.visitedPlaces||[]).map(place=>place.name),...(g.days||[]).map(day=>day[0].split(',')[0])].some(city=>matchesPlace(query,city)));
@@ -59,16 +100,22 @@
     if (code === 'UKR') reply.append('Savaş nedeniyle bu rota yalnızca geleceğe yönelik bir taslaktır. ');
     const wantsCategory=query.some(w=>/^(park|kahve|kafe|tatli|alisveris|muze|manzara|restoran|magaza|fotograf)/.test(w));
     const cityMap=g.maps.find(m=>m.groups && (matchesPlace(query,m.city)||(wantsCategory && g.maps.length===1)));
-    if(cityMap && query.some(w=>/^(yenir|icilir|yemek|mutfak)/.test(w)) && !personal)reply.append(g.food+' '+g.drink,document.createElement('br'));
     if(cityMap && !personal){
-      const types=[/tarih|muze|kultur/,/yenir|yemek|restoran|lezzet/,/kahve|kafe|tatli/,/manzara|fotograf/,/park|doga/,/alisveris|magaza/];
-      const index=types.findIndex(pattern=>query.some(word=>pattern.test(word)));
-      const category=['Tarih ve kültür','Yeme içme','Kahve ve tatlı','Manzara','Parklar','Alışveriş'][index];
-      const places=index<0 ? cityMap.groups.map(group=>group[2][0]) : cityMap.groups.find(group=>group[0]===category)?.[2];
+      // Kahve ve tatlı, genel yeme içmeden önce denenir: “kahve nerede içilir” kafeleri sorar.
+      const kinds=[
+        [/^(kahve|kafe|tatli|pastane)/,'Kahve ve tatlı','kahve-ve-tatli'],
+        [/^(yenir|yenen|yemek|yiye|icilir|restoran|lezzet|lokanta|mutfak)/,'Yeme içme','yeme-icme'],
+        [/^(tarih|muze|kultur)/,'Tarih ve kültür','tarih-ve-kultur'],
+        [/^(manzara|fotograf)/,'Manzara','manzara'],
+        [/^(park|doga)/,'Parklar','parklar'],
+        [/^(alisveris|magaza)/,'Alışveriş','alisveris']];
+      const [,category,id]=kinds.find(([pattern])=>query.some(word=>pattern.test(word)))||[];
+      if(category==='Yeme içme')reply.append(g.name+' mutfağından: '+g.food+' '+g.drink,document.createElement('br'));
+      const places=category ? cityMap.groups.find(group=>group[0]===category)?.[2] : cityMap.groups.map(group=>group[2][0]);
       const mapLink=document.createElement('a');
-      mapLink.href=guideUrl(g.name)+'?sehir='+encodeURIComponent(cityMap.city)+(category && places?'&kategori='+['tarih-ve-kultur','yeme-icme','kahve-ve-tatli','manzara','parklar','alisveris'][index]:'')+'#haritalar';
+      mapLink.href=guideUrl(g.name)+'?sehir='+encodeURIComponent(cityMap.city)+(category && places?'&kategori='+id:'')+'#haritalar';
       mapLink.textContent=cityMap.city+' haritasını aç →';
-      reply.append(places ? 'Haritadaki duraklar arasında '+places.map(place=>place[0]).join(', ')+' var. ' : 'Bu kategoride henüz kayıtlı bir durak yok. ',mapLink);
+      reply.append(places ? cityMap.city+' haritasındaki '+(category?'“'+category+'” durakları arasında ':'duraklar arasında ')+places.map(place=>place[0]).join(', ')+' var. ' : 'Bu kategoride henüz kayıtlı bir durak yok. ',mapLink);
       reply.hidden=false;
       return true;
     }
@@ -89,9 +136,19 @@
     reply.hidden = false;
     return true;
   }
+  function say(text,page) {
+    const link = document.createElement('a');
+    link.href = pages[page];
+    link.textContent = ' '+labels[page]+' →';
+    reply.replaceChildren(text,link);
+    reply.hidden = false;
+  }
   async function answer() {
     const current = ++request;
     const query = words(input.value);
+    const sentence = query.join(' ');
+    const unknown = missing.find(([pattern]) => pattern.test(sentence));
+    if (unknown) return say(unknown[1],unknown[2]);
     if (query.length) {
       try {
         guides ??= await fetch('guides.json', {cache:'no-cache'}).then(response=>response.json());
@@ -99,11 +156,14 @@
       if (current !== request) return;
       if (guides && await showGuide(query,guides,current)) return;
     }
+    const known = answers.find(([pattern]) => pattern.test(sentence));
+    if (known) return say(known[1],known[2]);
     const scores = examples.map(terms => query.reduce((score,w) => score + Math.max(0,...terms.map(t =>
       w === t ? 3 : t.length >= 3 && w.startsWith(t) ? 2 : w.length >= 4 && t.startsWith(w) ? 1 : 0)),0));
     let best = Math.max(...scores);
     let index = scores.indexOf(best);
-    if (!best && query.length && !/adres|parola|telefon|özel|şifre|maaş/i.test(input.value)) {
+    let guessed = false;
+    if (!best && query.length) {
       reply.hidden = false;
       reply.textContent = 'Qwen sorunun konusunu belirliyor…';
       try {
@@ -111,12 +171,12 @@
           headers:{'Content-Type':'application/json'},body:JSON.stringify({question:input.value}),signal:AbortSignal.timeout(95000)});
         if (response.ok) {
           const {topic} = await response.json();
-          if (Number.isInteger(topic) && topics[topic]) {index=topic;best=1}
+          if (Number.isInteger(topic) && topics[topic]) {index=topic;best=1;guessed=true}
         }
       } catch {}
       if(current!==request)return;
     }
-    if (guides && ((best && index === 1) || query.some(w=>/^(gezece|gidece|planla)/.test(w)))) {
+    if (guides && ((best && !guessed && index === 1) || query.some(w=>/^(gezece|gidece|planla)/.test(w)))) {
       const list = document.createElement('div');
       list.className = 'country-questions';
       const future=query.some(w=>/^(gezece|gidece|planla)/.test(w));
@@ -139,12 +199,9 @@
       reply.hidden = false;
       return;
     }
+    if (!best) return say('Bunun yanıtını bilmiyorum, sitede yazmıyor. Seyahatler, iş, spor, eğitim veya projeler hakkında sorabilirsin.','about');
     const [,text,page] = topics[index];
-    const link = document.createElement('a');
-    link.href = (best ? page : 'about')+'.html';
-    link.textContent = ' '+({about:'Hakkımda',projeler:'Projeler',kesifler:'Keşifler',gunluk:'Günlük'}[best ? page : 'about'])+' →';
-    reply.replaceChildren(best ? text : 'Bu konuda paylaşılmış bir bilgi bulamadım. Seyahatler, eğitim veya projeler hakkında sorabilirsin.',link);
-    reply.hidden = false;
+    say((guessed ? 'Bunun tam yanıtını bilmiyorum. En yakın bilgi şu: ' : '')+text,page);
   }
   form.onsubmit = event => {event.preventDefault();answer()};
   for (const button of document.querySelectorAll('#ideas button')) button.onclick = () => {

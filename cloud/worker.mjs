@@ -28,12 +28,17 @@ async function question(env,instruction,input){
 }
 export default {async fetch(request,env) {
   const url=new URL(request.url);
-  if(url.pathname==='/')return env.ASSETS.fetch(new URL('/index.html',url));
+  if(url.pathname==='/')return Response.redirect(url.origin+'/gunluk.html',302);
   const headers={'Cache-Control':'private, no-store','X-Frame-Options':'DENY'};
   const send=(status,value)=>Response.json(typeof value==='string'?{error:value}:value,{status,headers});
   const db=(sql,...args)=>env.DB.prepare(sql).bind(...args);
   const route=url.pathname.slice(5);
-  if(!url.pathname.startsWith('/api/'))return new Response('Not found',{status:404});
+  if(!url.pathname.startsWith('/api/')){
+    // Blog sayfalarının eski kopyaları burada dururdu, eski bağlantılar asıl siteye gider.
+    if(/^\/(?:(?:index|about|kesifler|projeler|rehber|yazilar)\.html|(?:rehber|yazi)\/[a-z0-9-]+\.html|feed\.xml)$/.test(url.pathname))
+      return Response.redirect('https://yasinbaran.github.io'+url.pathname+url.search,301);
+    return new Response('Sayfa bulunamadı.',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8'}});
+  }
   const origin=request.headers.get('origin');
   const publicProfile=route==='profile' && origin==='https://yasinbaran.github.io';
   if(publicProfile){
@@ -57,9 +62,10 @@ export default {async fetch(request,env) {
         db('DELETE FROM member_sessions WHERE expires<?',now)]);
       return row.n<=cap;
     }
+    const ip=()=>hash(env.PASSWORD_PEPPER+(request.headers.get('CF-Connecting-IP')||'unknown'));
     if(route==='profile'){
       if(typeof data.question!=='string'||data.question.length>240)return send(400,'Soru geçersiz.');
-      if(!await limit('profile',86400000,60))return send(429,'Günlük sınır doldu.');
+      if(!await limit('profile:'+await ip(),86400000,10)||!await limit('profile',86400000,60))return send(429,'Günlük sınır doldu.');
       const labels=['BIO','TRAVEL','CAMPING','CAREER','PROJECTS','AGENCY','YOUTUBE','JOURNAL','SPORTS','EDUCATION','SOCIAL','MUSIC','UNKNOWN'];
       const text=await question(env,'Classify the topic of this Turkish question, do not answer it. Output only one label: '+labels.join(', ')+'. Sports, running, training and cycling are SPORTS. Programming and software are CAREER. Use UNKNOWN only for unrelated or private topics.',data.question);
       const match=text.toUpperCase().split(/[^A-Z]+/).find(token=>labels.includes(token));
@@ -74,7 +80,6 @@ export default {async fetch(request,env) {
       if(sessionId)await db('DELETE FROM member_sessions WHERE id=?',sessionId).run();
       cookie('');return send(200,{});
     }
-    const ip=()=>hash(env.PASSWORD_PEPPER+(request.headers.get('CF-Connecting-IP')||'unknown'));
     const tooMany=()=>send(429,'Çok fazla deneme yaptın. Lütfen daha sonra tekrar dene.');
     const signIn=async()=>{
       const sid=crypto.randomUUID();

@@ -20,12 +20,14 @@ jobs:
         run: |
           python3 -m pip install --quiet --break-system-packages pillow==11.3.0
           python3 cloud/build.py --pages
-          node --check cloud/pages-dist/profile.js
-          test -s cloud/pages-dist/index.html
           test -f cloud/pages-dist/.nojekyll
-          test -s cloud/pages-dist/sitemap.xml
-          test -s cloud/pages-dist/rehber/italya.html
-          test -s cloud/pages-dist/paylasim/ITA.jpg
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check public site
+        run: |
+          python3 kontrol/veri.py
+          node kontrol/sayfa.mjs
       - name: Update GitHub Pages
         env:
           PUBLISH_KEY: ${{ secrets.BLOG_PAGES_DEPLOY_KEY }}
