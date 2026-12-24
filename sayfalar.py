@@ -104,7 +104,14 @@ def article(code, guide):
             number, escape(city), escape(first), escape(last), escape(text)))
     if planned:
         out.append('<p>Bu rota henüz gezilmedi. Haritalar ve açık kaynaklar taranarak hazırlandı.</p>')
-    out.append('</div><section class="flavours"><div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p>%s</p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p>%s</p></div></section>' % (
+    out.append('</div>')
+    if guide.get('routes'):
+        out.append('<section id="rotalar"><h2>Yürüyüş, bisiklet ve koşu rotaları</h2>')
+        for route in json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8')):
+            out.append('<h3>%s</h3><p>%s · %s · %s km. %s <a href="../rotalar/%s/%s" download>GPX indir</a></p>' % (
+                escape(route['name']), route['kind'], escape(route['place']), str(route['km']).replace('.', ','), escape(route['note']), code, route['file']))
+        out.append('<p>Rota verileri © %s, ODbL 1.0</p></section>' % link('https://www.openstreetmap.org/copyright', 'OpenStreetMap katkıcıları'))
+    out.append('<section class="flavours"><div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p>%s</p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p>%s</p></div></section>' % (
         escape(guide['food']), escape(guide['drink'])))
     return '\n'.join(out)
 

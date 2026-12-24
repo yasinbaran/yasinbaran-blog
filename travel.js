@@ -149,6 +149,72 @@
     (selected||filters.firstElementChild).click();
     return map;
   }
+  // Rota çizgisi indirilen GPX dosyasından okunur, haritayla dosya her zaman aynıdır.
+  const KINDS={'Yürüyüş':'#2E7D32','Bisiklet':'#1565C0','Koşu':'#F57C00'};
+  const kmText=km=>km.toLocaleString('tr',{minimumFractionDigits:1,maximumFractionDigits:1})+' km';
+  async function routeMap(box,code,country){
+    const get=async path=>{const r=await fetch(root+'rotalar/'+path);if(!r.ok)throw new Error(path);return r};
+    const routes=await (await get(code+'.json')).json();
+    box.innerHTML='<h2>Yürüyüş, bisiklet ve koşu rotaları</h2><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="route-info" aria-live="polite"></div><div class="atlas-source"></div></div>';
+    const map=L.map(box.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
+    L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
+    map.getContainer().setAttribute('role','region');
+    map.getContainer().setAttribute('aria-label',country+' rota haritası. Rotalar yanındaki listede.');
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+    const layer=L.featureGroup().addTo(map);
+    const filters=box.querySelector('.map-picks'),list=box.querySelector('.atlas-list'),info=box.querySelector('.route-info');
+    box.querySelector('.atlas-source').append('Rota verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+    let current;
+    async function show(route,row){
+      current=route;
+      for(const b of list.children)b.toggleAttribute('aria-current',b===row);
+      const file='rotalar/'+code+'/'+route.file;
+      const xml=new DOMParser().parseFromString(await (await get(code+'/'+route.file)).text(),'application/xml');
+      if(current!==route)return;
+      const points=[...xml.querySelectorAll('trkpt')].map(p=>[+p.getAttribute('lat'),+p.getAttribute('lon')]);
+      const color=KINDS[route.kind];
+      layer.clearLayers();
+      L.polyline(points,{color:'white',weight:8,opacity:.85}).addTo(layer);
+      L.polyline(points,{color,weight:4}).addTo(layer);
+      const mark=(at,label)=>L.circleMarker(at,{radius:7,color:'white',weight:2,fillColor:color,fillOpacity:1}).addTo(layer).bindTooltip(label,{permanent:true,direction:'top',offset:[0,-6]});
+      mark(points[0],route.loop?'Başlangıç ve bitiş':'Başlangıç');
+      if(!route.loop)mark(points.at(-1),'Bitiş');
+      map.fitBounds(layer.getBounds(),{paddingTopLeft:[36,52],paddingBottomRight:[36,28],animate:false});
+      const title=document.createElement('h3'),facts=document.createElement('div'),note=document.createElement('p'),actions=document.createElement('div'),gpx=document.createElement('a');
+      title.textContent=route.name;
+      facts.className='day-summary';
+      facts.textContent=[route.kind,route.place,kmText(route.km),route.loop?'Başladığı yere döner':'Tek yön'].join(' · ');
+      note.textContent=route.note;
+      actions.className='atlas-actions';
+      gpx.href=root+file;gpx.download=route.file;gpx.textContent='GPX indir ↓';
+      actions.append(gpx,external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:points[0].join(',')}),'Google Maps’te başlangıca git'));
+      info.replaceChildren(title,facts,note,actions);
+    }
+    for(const kind of ['Tümü',...Object.keys(KINDS)]){
+      const some=routes.filter(r=>kind==='Tümü'||r.kind===kind);
+      if(!some.length)continue;
+      const button=document.createElement('button');
+      button.style.setProperty('--pin',KINDS[kind]||'#303630');
+      button.textContent=kind+' · '+some.length;
+      button.onclick=()=>{
+        for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
+        list.replaceChildren(...some.map(route=>{
+          const row=document.createElement('button'),badge=document.createElement('span'),text=document.createElement('span'),sub=document.createElement('span');
+          badge.style.background=KINDS[route.kind];badge.style.color=pinText(KINDS[route.kind]);
+          badge.textContent=routes.indexOf(route)+1;
+          text.className='atlas-label';
+          sub.textContent=route.kind+' · '+kmText(route.km);
+          text.append(route.name,sub);
+          row.append(badge,text);
+          row.onclick=()=>show(route,row).catch(()=>{info.textContent='Rota yüklenemedi. Yeniden dene.'});
+          return row;
+        }));
+        list.firstElementChild.click();
+      };
+      filters.append(button);
+    }
+    filters.firstElementChild.click();
+  }
   try {
     const data = await (await fetch(root+'guides.json')).json();
     const href = code => root + guideUrl(data[code].name);
@@ -313,6 +379,15 @@
       sources.className='reading';
       sources.append('Şehir ve konum kaynakları',external(g.voyage,'Wikivoyage · '+g.city),external('https://www.openstreetmap.org/copyright','OpenStreetMap'));
       tastes.after(sources);
+    }
+    if(g.routes){
+      const box=document.createElement('section');
+      box.id='rotalar';
+      tastes.before(box);
+      const jump=document.createElement('a');
+      jump.href='#rotalar';jump.textContent='Rotalar ↓';
+      jumps.querySelector('[href="#tatlar"]').before(jump);
+      routeMap(box,code,g.name).catch(()=>{box.remove();jump.remove()});
     }
     const stops=new Map();
     if(g.atlasFile){

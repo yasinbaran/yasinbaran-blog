@@ -2885,7 +2885,8 @@
           ]
         ]
       }
-    ]
+    ],
+    "routes": true
   },
   "ESP": {
     "name": "İspanya",
@@ -6854,7 +6855,8 @@
           ]
         ]
       }
-    ]
+    ],
+    "routes": true
   },
   "SWE": {
     "name": "İsveç",
@@ -17772,7 +17774,8 @@
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Ljubljana",
-    "reviewed": "2026-12-24"
+    "reviewed": "2026-12-24",
+    "routes": true
   },
   "SWZ": {
     "name": "Esvatini",

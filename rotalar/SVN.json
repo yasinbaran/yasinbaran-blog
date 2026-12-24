@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Tivoli, Rožnik ve Mostec",
+    "kind": "Yürüyüş",
+    "place": "Ljubljana",
+    "km": 5.4,
+    "loop": false,
+    "note": "Tivoli Parkı’ndan Rožnik tepesindeki ormana girip Mostec’e ulaşır.",
+    "file": "tivoli-roznik-yuruyusu.gpx",
+    "osm": [
+      18187361
+    ]
+  },
+  {
+    "name": "Rudnik’ten Struge’ye",
+    "kind": "Bisiklet",
+    "place": "Ljubljana çevresi",
+    "km": 25.8,
+    "loop": false,
+    "note": "Ljubljana’nın güneyinden Velike Lašče yönüne giden L-046 numaralı bisiklet rotası. Trafiğe açık bölümleri önceden incele.",
+    "file": "ljubljana-velike-lasce-bisiklet.gpx",
+    "osm": [
+      216031
+    ]
+  },
+  {
+    "name": "Ljubljana Hatıra Yolu",
+    "kind": "Koşu",
+    "place": "Ljubljana",
+    "km": 32.7,
+    "loop": true,
+    "note": "II. Dünya Savaşı’nda kenti saran dikenli tel hattını izleyen halka. Tamamı uzun geliyorsa istediğin yerden katılıp ayrılabilirsin.",
+    "file": "ljubljana-hatira-yolu.gpx",
+    "osm": [
+      86438
+    ]
+  }
+]

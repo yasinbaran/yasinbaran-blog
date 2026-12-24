@@ -1,7 +1,9 @@
 """Yayın öncesi veri ve bağlantı kontrolü. Kullanım: python3 kontrol/veri.py (önce cloud/build.py --pages)"""
 from html.parser import HTMLParser
+from math import cos, hypot, radians
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 import json
 import re
 import sys
@@ -61,7 +63,20 @@ def guides():
             check(re.fullmatch(r'#[0-9A-Fa-f]{6}', color), where + 'renk hatalı ' + color)
             for name, lat, lng, _ in places:
                 check(name.strip() and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'konum hatalı ' + name)
+        if guide.get('routes'):
+            routes(code, where)
     return data
+
+
+def routes(code, where):
+    folder = ROOT / 'rotalar'
+    for route in json.loads((folder / (code + '.json')).read_text(encoding='utf-8')):
+        text = (folder / code / route['file']).read_text(encoding='utf-8')
+        points = [(float(p.get('lat')), float(p.get('lon'))) for p in ElementTree.fromstring(text).iter('{http://www.topografix.com/GPX/1/1}trkpt')]
+        km = sum(111.2 * hypot(a[0] - b[0], (a[1] - b[1]) * cos(radians(a[0]))) for a, b in zip(points, points[1:]))
+        check(abs(km - route['km']) < max(0.2, km * .02), where + 'rota uzunluğu dosyayla uyuşmuyor ' + route['name'])
+        check(route['kind'] in ('Yürüyüş', 'Bisiklet', 'Koşu') and route['note'], where + 'rota bilgisi eksik ' + route['name'])
+        check('opendatacommons.org/licenses/odbl' in text, where + 'GPX içinde lisans yok ' + route['file'])
 
 
 def site(data):

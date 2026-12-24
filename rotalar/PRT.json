@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Guincho kıyı halkası",
+    "kind": "Yürüyüş",
+    "place": "Cascais",
+    "km": 9.7,
+    "loop": true,
+    "note": "Guincho kumsalının çevresinde başladığı yere dönen işaretli PR4 rotası. Rüzgâr sert esebilir, yanına rüzgârlık al.",
+    "file": "guincho-kiyi-halkasi.gpx",
+    "osm": [
+      6983697
+    ]
+  },
+  {
+    "name": "Cascais–Guincho kıyı yolu",
+    "kind": "Bisiklet",
+    "place": "Cascais",
+    "km": 8.7,
+    "loop": false,
+    "note": "Cascais’ten okyanus kıyısını izleyerek Guincho yönüne gider. Dönüş aynı yoldan, toplam mesafe iki katına çıkar.",
+    "file": "cascais-guincho-bisiklet.gpx",
+    "osm": [
+      2259860
+    ]
+  },
+  {
+    "name": "Oeiras sahil yolu",
+    "kind": "Koşu",
+    "place": "Oeiras",
+    "km": 3.6,
+    "loop": false,
+    "note": "Praia da Torre ile Paço de Arcos arasında deniz kenarındaki yürüyüş yolu. Gidiş dönüş kısa bir antrenman için uygun.",
+    "file": "oeiras-sahil-kosusu.gpx",
+    "osm": [
+      6344477
+    ]
+  }
+]

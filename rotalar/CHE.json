@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Vitznau’dan Küssnacht’a",
+    "kind": "Yürüyüş",
+    "place": "Luzern Gölü",
+    "km": 18.7,
+    "loop": false,
+    "note": "Luzern Gölü çevresindeki Waldstätterweg’in ikinci etabı. Uzun bir gün ayır, dönüş ulaşımını önceden kontrol et.",
+    "file": "waldstatterweg-vitznau-kussnacht.gpx",
+    "osm": [
+      9576292
+    ]
+  },
+  {
+    "name": "Stans’tan Engelberg’e",
+    "kind": "Bisiklet",
+    "place": "Luzern çevresi",
+    "km": 21.6,
+    "loop": false,
+    "note": "85 numaralı Unterwalden rotasının vadi boyunca Engelberg’e tırmanan bölümü. Engelberg yaklaşık 1.000 metre yükseklikte.",
+    "file": "stans-engelberg-bisiklet.gpx",
+    "osm": [
+      1857522
+    ]
+  },
+  {
+    "name": "Rotsee çevresi",
+    "kind": "Koşu",
+    "place": "Luzern",
+    "km": 6.4,
+    "loop": true,
+    "note": "Kürek yarışlarıyla bilinen Rotsee’nin çevresini dolaşıp başladığı yere dönen yol. Zemin yer yer asfalt, yer yer çakıl.",
+    "file": "rotsee-kosusu.gpx",
+    "osm": [
+      8642712,
+      8642713,
+      8642714,
+      6226733
+    ]
+  }
+]
