@@ -99,6 +99,8 @@ try{
   await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
 
   await until('rotalar şehre göre süzülmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Selanik çevresi')&&document.querySelectorAll('#rotalar .atlas-list button').length>0`);
+  const listed=`(document.querySelector('#haritalar .atlas-actions a').href.match(/map_action=shortlist&place_ids=(.+)$/)?.[1].split(',').length??0)`;
+  await until('harita düğmesi Google Maps listesi açmıyor',listed+'>1&&'+listed+'<=20');
   const camp=city=>`document.querySelector('#kamp .route-scope')?.textContent.startsWith('${city} çevresi')&&document.querySelectorAll('#kamp .atlas-list button').length>0&&document.querySelectorAll('#kamp .leaflet-marker-icon').length>0`;
   await until('kamp alanları şehre göre süzülmedi',camp('Selanik'));
   await until('kamp bağlantısı yok',`!!document.querySelector('.quicklinks a[href="#kamp"]')`);

@@ -48,7 +48,7 @@ def versions():
 
 
 def blog():
-    for name in ('maps', 'sehirler', 'rotalar', 'kamp', 'covers', 'leaflet'):
+    for name in ('maps', 'sehirler', 'rotalar', 'kamp', 'google', 'covers', 'leaflet'):
         copytree(ROOT / name, OUT / name)
     for name in 'rehber.html travel.js guides.json about.html app.js countries.json gizlilik.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
         put(name, source(name).replace('href="gunluk.html"', 'href="%s/gunluk.html"' % HOST))

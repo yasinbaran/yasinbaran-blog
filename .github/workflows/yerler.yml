@@ -1,0 +1,27 @@
+# Durakların Google kimliklerini bulur ve aynı dala kaydeder. Yayına dokunmaz.
+name: Google place IDs
+on:
+  push:
+    branches: [google-yerler]
+    paths: [yerler.py, .github/workflows/yerler.yml]
+permissions:
+  contents: write
+concurrency:
+  group: google-places
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Find place IDs
+        env:
+          GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
+        run: python3 yerler.py
+      - name: Save results
+        if: always()
+        run: |
+          git add google
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Durakların Google kimlikleri"
+          git push origin HEAD:google-yerler

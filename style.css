@@ -550,6 +550,7 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
   .atlas-list {height:178px}
 }
 .atlas-actions {justify-content:flex-start;gap:12px}
+.atlas-actions small {color:var(--ink-soft);font-size:12px;letter-spacing:0;text-transform:none;font-weight:400}
 .atlas-actions [hidden] {display:none}
 .map-only .site-header,.map-only .site-footer,.map-only .itinerary>a,.map-only #guide>:not(#haritalar),.map-only #haritalar>h2 {display:none}
 .map-only .itinerary {width:min(98%,1500px);max-width:none;margin:10px auto}

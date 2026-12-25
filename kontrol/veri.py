@@ -70,6 +70,11 @@ def guides():
         if guide.get('camps'):
             camps(code, where, {city['city'] for city in guide['maps']})
         cities(code, guide, where)
+        file = ROOT / 'google' / (code + '.json')
+        check(file.is_file(), where + 'Google kimlikleri yok, yerler.py çalıştır')
+        for city, places in (json.loads(file.read_text(encoding='utf-8')) if file.is_file() else {}).items():
+            check(any(listed['city'] == city for listed in guide['maps']), where + 'google dosyasında olmayan şehir ' + city)
+            check(all(place is None or re.fullmatch(r'[\w-]{20,}', place) for place in places.values()), where + 'Google kimliği hatalı ' + city)
     return data
 
 

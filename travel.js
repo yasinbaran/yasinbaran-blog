@@ -15,15 +15,23 @@
   // Açık renkli iğnede beyaz sayı okunmuyor.
   const pinText=color=>color==='#F57C00'?'#1d241f':'white';
   const slug=label=>fold(label).replaceAll(' ','-');
-  function cityMap(body,{city,groups,mid,categoryMids},initial){
+  // Google Haritalar bir listede en fazla 20 yer açar; tüm noktalarda her kategoriden sırayla alınır.
+  const LISTED=20;
+  function googleList(groups,ids){
+    const queues=groups.map(group=>group[2].map(place=>ids[place[0]]).filter(Boolean)),picked=[];
+    for(let i=0;queues.some(queue=>i<queue.length);i++)for(const queue of queues)if(i<queue.length)picked.push(queue[i]);
+    return {total:picked.length,ids:picked.slice(0,LISTED)};
+  }
+  function cityMap(body,{city,groups,mid},initial,ids={}){
     body.innerHTML='<div class="atlas"><strong>Yasin Baran Maps</strong><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div></div>';
     const filters=body.querySelector('.map-picks');
     const actions=document.createElement('div');
     actions.className='atlas-actions';
     const search=query=>'https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query});
     const open=standalone?document.createElement('a'):external('#','');
-    const google=external('#','Google Maps’te aç');
-    actions.append(open,google);
+    const limit=document.createElement('small');
+    limit.textContent='Google Maps en fazla '+LISTED+' yer açar, hepsi aşağıdaki haritada.';
+    actions.append(open,limit);
     filters.after(actions);
     const list=body.querySelector('.atlas-list');
     const map=L.map(body.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
@@ -69,11 +77,13 @@
           url.hash='';
           open.textContent=(full?city:label)+' haritasını aç ↗';
         }
-        open.href=url.href;
-        const googleId=full?mid:categoryMids?.[slug(label)];
-        google.hidden=!googleId;
-        if(googleId)google.href='https://www.google.com/maps/d/viewer?mid='+encodeURIComponent(googleId);
-        else google.removeAttribute('href');
+        const found=googleList(full?groups:groups.filter(group=>group[0]===label),ids);
+        const custom=full&&mid;
+        limit.hidden=standalone||!!custom||found.total<=LISTED;
+        // Google karşılığı olmayan yerlerde sitedeki büyük harita açılır.
+        open.href=standalone||!custom&&found.ids.length<2?url.href:custom?
+          'https://www.google.com/maps/d/viewer?mid='+encodeURIComponent(mid):
+          'https://www.google.com/maps/@?api=1&map_action=shortlist&place_ids='+found.ids.join(',');
         layer.clearLayers();
         list.replaceChildren();
         list.scrollTop=0;
@@ -431,7 +441,7 @@
       about.className='city-about';
       about.hidden=true;
       body.before(about);
-      let localMap,cities,chosen;
+      let localMap,cities,chosen,googleIds;
       function describe({city,about:text,tour,groups}){
         // İlk şehirlerin önerisi guides.json içindeki günlerden, sonradan eklenenlerinki şehir dosyasından gelir.
         const plan=g.days.find(day=>day[0].split(',')[0]===city);
@@ -468,9 +478,12 @@
           }
           if(chosen!==map)return;
         }
+        googleIds??=fetch(root+'google/'+code+'.json').then(response=>response.ok?response.json():{}).catch(()=>({}));
+        const ids=(await googleIds)[map.city];
+        if(chosen!==map)return;
         localMap?.remove();
         describe(map);
-        localMap=cityMap(body,map,initial);
+        localMap=cityMap(body,map,initial,ids);
       }
       for(const map of g.maps){
         const btn=document.createElement('button');
