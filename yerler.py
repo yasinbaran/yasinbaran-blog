@@ -42,16 +42,18 @@ def search(body):
         time.sleep(wait)
 
 
-def find(city, country, name, lat, lng):
-    """Kimlik dışında bilgi istemediğimiz için ad denetlenemez; iki ayrı arama aynı yeri verirse kabul edilir."""
-    up, side = .3 / 111.2, .3 / (111.2 * max(cos(radians(lat)), .05))
-    near = search({'textQuery': name, 'pageSize': 1, 'locationRestriction': {'rectangle': {
+def inside(name, lat, lng, km):
+    up, side = km / 111.2, km / (111.2 * max(cos(radians(lat)), .05))
+    return search({'textQuery': name, 'pageSize': 1, 'locationRestriction': {'rectangle': {
         'low': {'latitude': lat - up, 'longitude': max(lng - side, -180)}, 'high': {'latitude': lat + up, 'longitude': min(lng + side, 180)}}}})
-    if not near:
-        return None
-    same = search({'textQuery': '%s, %s, %s' % (name, city, country), 'pageSize': 1, 'locationBias': {'circle': {
+
+
+def find(city, country, name, lat, lng):
+    """Kimlik dışında bilgi istemediğimiz için ad denetlenemez; iki ayrı arama aynı yeri verirse kabul edilir.
+    Kale ve köprü gibi geniş yerlerin noktası uzak düşebildiği için ikinci deneme 1,2 km içinde yapılır."""
+    place = search({'textQuery': '%s, %s, %s' % (name, city, country), 'pageSize': 1, 'locationBias': {'circle': {
         'center': {'latitude': lat, 'longitude': lng}, 'radius': 500}}})
-    return near if near == same else None
+    return place if place and any(inside(name, lat, lng, km) == place for km in (.3, 1.2)) else None
 
 
 def main():
