@@ -131,7 +131,7 @@ try{
   const other={en:['Hello','Rome','What do you do for work?','more than ten years'],es:['Hola','Roma','¿A qué te dedicas?','más de diez años'],de:['Hallo','Rom','Was machst du beruflich?','über zehn Jahren'],pt:['Olá','Roma','O que fazes profissionalmente?','mais de dez anos']};
   const turkish=`(()=>{const seen=[];const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walk.nextNode()){const e=walk.currentNode.parentElement;if(/[ğşıİ]/.test(walk.currentNode.data.replace(/Ondokuz.Mayıs|Yozgat/g,''))&&!e.closest('script,.atlas-list,.leaflet-container,figcaption,.langs')&&e.checkVisibility())seen.push(walk.currentNode.data.trim())}return seen.join(' | ')})()`;
   for(const [lang,[hello,rome,question,answer]] of Object.entries(other)){
-    for(const path of ['index.html','kesifler.html','projeler.html','about.html','rehber/italya.html','rehber/japonya.html','rehber/yunanistan.html']){
+    for(const path of ['index.html','kesifler.html','projeler.html','about.html','yazilar.html','yazi/neden-32-soru.html','rehber/italya.html','rehber/japonya.html','rehber/yunanistan.html']){
       for(const mobile of [false,true]){
         await open(lang+'/'+path,mobile);
         if(path.startsWith('rehber/'))await until('şehir haritası açılmadı',`document.querySelectorAll('#haritalar .atlas-list button').length>5`);

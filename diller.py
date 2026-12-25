@@ -138,7 +138,7 @@ def localize(html, dil):
     """Türkçe sayfadan dil klasöründeki karşılığını üretir."""
     html = translate(html, dil)
     html = html.replace('<html lang="tr">', '<html lang="%s" data-base="../">' % dil.lang, 1)
-    own = '|'.join(PAGES)
+    own = '|'.join((*PAGES, 'yazilar'))
     html = re.sub(r'(href|src)="(?!https?:|#|data:|(?:%s|rehber)\.html|rehber/)([^"]+)"' % own, r'\1="../\2"', html)
     html = html.replace('"../profile.js"', '"../asistan.js"')
     return html.replace('<script src="../app.js"', '<script src="sozluk.js" defer></script>\n  <script src="../app.js"', 1)

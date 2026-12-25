@@ -95,12 +95,13 @@ def translated(lang, guides):
     put(lang + '/sozluk.js', dil.script([guide['title'] for guide in guides.values()]))
     for name in (*TRANSLATED, 'rehber'):
         put(lang + '/' + name + '.html', localize((OUT / (name + '.html')).read_text(encoding='utf-8'), dil))
+    posts = generate(folder / 'projeler.html', folder, dil=dil)
     paths = generate_guides(folder / 'rehber.html', folder, dil)[1]
     for name in TRANSLATED:
         page = lang + '/' + name + '.html'
         html = (OUT / page).read_text(encoding='utf-8').replace('<div id="cards"></div>', '<div id="cards">' + visited_cards(guides, paths, dil) + '</div>')
         put(page, add_tags(html, page, dil=dil))
-    return [lang + '/' + name + '.html' for name in TRANSLATED] + [lang + '/' + path for path in paths.values() if 'name="robots"' not in (folder / path).read_text(encoding='utf-8')]
+    return [lang + '/' + name + '.html' for name in (*TRANSLATED, 'yazilar')] + [lang + '/yazi/' + post['slug'] + '.html' for post in posts if not post.get('original')] + [lang + '/' + path for path in paths.values() if 'name="robots"' not in (folder / path).read_text(encoding='utf-8')]
 
 
 def journal():
