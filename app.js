@@ -100,6 +100,17 @@ window.tArea = (place, code) => {
     });
   }
 
+  // Açık dil menüsü dışarı dokununca veya Esc ile kapanır.
+  const langMenu = document.querySelector("details.langs");
+  if (langMenu) {
+    document.addEventListener("click", (event) => { if (!langMenu.contains(event.target)) langMenu.open = false; });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape" || !langMenu.open) return;
+      langMenu.open = false;
+      langMenu.querySelector("summary").focus();
+    });
+  }
+
   function updateThemeButtons() {
     const isDark = document.body.classList.contains("dark-theme");
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {

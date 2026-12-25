@@ -91,6 +91,8 @@ r=await s2('review');ok('sahip bekleyeni görür',r.comments?.length===1&&!r.com
 const no=r.comments[0].id;
 await s2('review',{id:no,action:'approve'});r=await liste();
 ok('onaylanan görünür',r.length===1&&r[0].author==='Deniz <b>'&&r[0].body==='Trastevere’de cacio e pepe\nçok iyiydi 👨‍👩‍👧'&&!('id' in r[0]),r);
+ok('çeviri yoksa aslı görünür',(r=(await client()('comments',{country:'ITA',lang:'en'})).comments).length===1&&!r[0].translated,r);
+ok('geçersiz dil',(r=await client()('comments',{country:'ITA',lang:'xx'})).s===400,r);
 ok('başka ülkede görünmez',(r=await client()('comments',{country:'FRA'})).comments.length===0,r);
 await s2('review',{id:no,action:'delete'});ok('silinen kaybolur',(r=await liste()).length===0,r);
 for(let i=0;i<4;i++)r=await y('comment',oneri);ok('beşinci öneri geçer',r.s===200,r);

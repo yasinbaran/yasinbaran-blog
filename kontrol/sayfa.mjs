@@ -128,6 +128,7 @@ try{
   // Diğer diller: her sayfa kendi dilinde açılmalı, ekranda Türkçe metin kalmamalı.
   await open('index.html');
   if(await run(`document.querySelectorAll('.langs a').length`)!==5)errors.push(where+': beş dil bayrağı yok');
+  if(!await run(`(()=>{const m=document.querySelector('.langs'),a=m.querySelector('a');const kapali=!a.checkVisibility();m.querySelector('summary').click();const r=m.querySelector('nav').getBoundingClientRect();const acik=a.checkVisibility()&&r.left>=0&&r.right<=innerWidth;document.body.click();return kapali&&acik&&!m.open})()`))errors.push(where+': dil menüsü açılıp kapanmıyor');
   const other={en:['Hello','Rome','What do you do for work?','more than ten years'],es:['Hola','Roma','¿A qué te dedicas?','más de diez años'],de:['Hallo','Rom','Was machst du beruflich?','über zehn Jahren'],pt:['Olá','Roma','O que fazes profissionalmente?','mais de dez anos']};
   const turkish=`(()=>{const seen=[];const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walk.nextNode()){const e=walk.currentNode.parentElement;if(/[ğşıİ]/.test(walk.currentNode.data.replace(/Ondokuz.Mayıs|Yozgat/g,''))&&!e.closest('script,.atlas-list,.leaflet-container,figcaption,.langs')&&e.checkVisibility())seen.push(walk.currentNode.data.trim())}return seen.join(' | ')})()`;
   for(const [lang,[hello,rome,question,answer]] of Object.entries(other)){

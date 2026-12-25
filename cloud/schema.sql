@@ -21,3 +21,7 @@ CREATE TABLE IF NOT EXISTS comments(
  author TEXT NOT NULL, body TEXT NOT NULL, created INTEGER NOT NULL, approved INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS comment_list ON comments(country,approved,id);
+
+CREATE TABLE IF NOT EXISTS comment_texts(
+ comment INTEGER NOT NULL, lang TEXT NOT NULL, body TEXT NOT NULL, PRIMARY KEY(comment,lang)
+);

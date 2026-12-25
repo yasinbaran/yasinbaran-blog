@@ -56,7 +56,7 @@ Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri b
 
 ## Okur önerileri
 
-Ülke rehberlerinin altındaki form (`yorum.js`) önerileri `comments` tablosuna yazar. Öneriler onaylanana kadar görünmez. Site sahibi Günlük’te giriş yapınca “Okur önerileri” altında yayınlar veya siler. Tablo, yeni sürüm yayınlanmadan önce `schema.sql` ile oluşturulmalıdır.
+Ülke rehberlerinin altındaki form (`yorum.js`) önerileri `comments` tablosuna yazar. Öneriler onaylanana kadar görünmez. Site sahibi Günlük’te giriş yapınca “Okur önerileri” altında yayınlar veya siler. Yayınlanan öneri, sayfası bir dilde ilk açıldığında Workers AI ile o dile çevrilir ve `comment_texts` tablosunda saklanır. Tablolar, yeni sürüm yayınlanmadan önce `schema.sql` ile oluşturulmalıdır.
 
 ## Diller
 

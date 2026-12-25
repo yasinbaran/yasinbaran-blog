@@ -33,10 +33,21 @@ window.readerComments=(box,code)=>{
     if(!mine.length){list.textContent=t('{city} için henüz öneri yok. İlkini sen yazabilirsin.',{city:tCity(city,code)});return}
     for(const comment of mine){
       const card=document.createElement('article'), head=document.createElement('p'), kind=document.createElement('span'), name=document.createElement('strong'), day=document.createElement('time'), text=document.createElement('p');
-      kind.textContent=t(comment.kind);name.textContent=comment.author;text.textContent=comment.body;
+      kind.textContent=t(comment.kind);name.textContent=comment.author;text.textContent=comment.translated||comment.body;
       day.dateTime=new Date(comment.created).toISOString();
       day.textContent=new Date(comment.created).toLocaleDateString(siteLang==='en'?'en-GB':siteLang,{day:'numeric',month:'long',year:'numeric'});
-      head.append(kind,name,day);card.append(head,text);list.append(card);
+      head.append(kind,name,day);card.append(head,text);
+      if(comment.translated){
+        const note=document.createElement('p'), swap=document.createElement('button');
+        let original=false;
+        note.className='comment-origin';swap.type='button';swap.textContent=t('Aslını göster');
+        swap.onclick=()=>{
+          original=!original;
+          text.textContent=original?comment.body:comment.translated;
+          swap.textContent=t(original?'Çeviriyi göster':'Aslını göster');
+        };
+        note.append(t('Otomatik çeviri')+' · ',swap);card.append(note);
+      }list.append(card);
     }
   };
   form.onsubmit=async event=>{
@@ -50,6 +61,6 @@ window.readerComments=(box,code)=>{
     }catch(error){state.textContent=t(error.shown?error.message:'Gönderilemedi. Yazdıkların duruyor, birazdan tekrar dene.')}
     finally{button.disabled=false}
   };
-  call('comments',{country:code}).then(result=>{comments=result.comments}).catch(()=>{failed=true}).finally(()=>{if(city)draw()});
+  call('comments',{country:code,lang:siteLang}).then(result=>{comments=result.comments}).catch(()=>{failed=true}).finally(()=>{if(city)draw()});
   return name=>{if(name!==city){city=name;state.textContent='';draw()}};
 };

@@ -121,13 +121,13 @@ def translate(html, dil):
             return text
         return text.replace(core, dil.words[core])
 
-    parts = re.split(r'(<(?:script|style|svg|nav class="langs")[ >].*?</(?:script|style|svg|nav)>|<[^>]+>)', html, flags=re.S)
+    parts = re.split(r'(<(?:script|style|svg|details class="langs")[ >].*?</(?:script|style|svg|details)>|<[^>]+>)', html, flags=re.S)
     for i, part in enumerate(parts):
         if i % 2 == 0:
             parts[i] = escape(word(unescape(part)), quote=False)
         elif part.startswith('<meta') and 'name="description"' not in part:
             continue
-        elif not part.startswith(('<script', '<nav class="langs"')):
+        elif not part.startswith(('<script', '<details class="langs"')):
             parts[i] = re.sub(r'\b(aria-label|placeholder|alt|content)="([^"]*[^\W\d_][^"]*)"', lambda m: '%s="%s"' % (m[1], escape(word(unescape(m[2])))), part)
     if missing:
         raise ValueError('diller/arayuz.txt içinde olmayan metinler: ' + ' | '.join(dict.fromkeys(missing)))
@@ -146,16 +146,19 @@ def localize(html, dil):
 
 def flags(lang, target, up=''):
     """Bayraklı dil seçimi. target(dil) o dildeki sayfanın site kökünden adresini verir."""
-    return '<nav class="langs" aria-label="%s">%s</nav>' % (escape(Dil(lang).t('Dil seçimi')) if lang != 'tr' else 'Dil seçimi', ''.join(
-        '<a href="%s" lang="%s" hreflang="%s" title="%s" aria-label="%s"%s><img src="%sbayrak/%s.svg" alt="" width="21" height="14">%s</a>' % (
-            up + target(code), code, code, name, name, ' aria-current="true"' if code == lang else '', up, code, code.upper()) for code, name in LANGS.items()))
+    label = escape(Dil(lang).t('Dil seçimi')) if lang != 'tr' else 'Dil seçimi'
+    image = lambda code: '<img src="%sbayrak/%s.svg" alt="" width="21" height="14">' % (up, code)
+    links = ''.join('<a href="%s" lang="%s" hreflang="%s"%s>%s%s</a>' % (
+        up + target(code), code, code, ' aria-current="true"' if code == lang else '', image(code), name) for code, name in LANGS.items())
+    return '<details class="langs"><summary aria-label="%s: %s" title="%s">%s<span>%s</span></summary><nav aria-label="%s">%s</nav></details>' % (
+        label, LANGS[lang], label, image(lang), lang.upper(), label, links)
 
 
 def finish(out, site):
     """Her sayfaya kendi bayrak bağlantılarını ve arama motorları için dil eşlerini koyar."""
     for file in out.rglob('*.html'):
         html = file.read_text(encoding='utf-8')
-        if '<nav class="langs"' not in html:
+        if '<details class="langs"' not in html:
             continue
         path = file.relative_to(out).as_posix()
         lang = path.split('/')[0] if path.split('/')[0] in OTHERS else 'tr'
@@ -163,7 +166,7 @@ def finish(out, site):
         paired = all((out / code / plain).is_file() for code in OTHERS)
         same = plain if paired else 'index.html'
         target = lambda code: (path if code == lang else same) if code == 'tr' else code + '/' + same
-        html = re.sub(r'<nav class="langs".*?</nav>', lambda m: flags(lang, target, '../' * path.count('/')), html, count=1, flags=re.S)
+        html = re.sub(r'<details class="langs".*?</details>', lambda m: flags(lang, target, '../' * path.count('/')), html, count=1, flags=re.S)
         if paired and 'name="robots"' not in html and all('name="robots"' not in (out / code / plain).read_text(encoding='utf-8') for code in OTHERS):
             home = lambda code: '' if code == 'tr' and plain == 'index.html' else target(code)
             links = ['<link rel="alternate" hreflang="%s" href="%s">' % (code, escape(site + home(code))) for code in LANGS]
