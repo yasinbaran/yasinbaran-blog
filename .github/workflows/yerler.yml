@@ -3,7 +3,7 @@ name: Google place IDs
 on:
   push:
     branches: [google-yerler]
-    paths: [yerler.py, .github/workflows/yerler.yml]
+    paths: [yerler.txt, yerler.py, .github/workflows/yerler.yml]
 permissions:
   contents: write
 concurrency:
@@ -17,7 +17,8 @@ jobs:
       - name: Find place IDs
         env:
           GOOGLE_PLACES_KEY: ${{ secrets.GOOGLE_PLACES_KEY }}
-        run: python3 yerler.py
+        # yerler.txt boşsa bütün ülkeler, doluysa yalnızca yazılanlar.
+        run: python3 yerler.py $(cat yerler.txt)
       - name: Save results
         if: always()
         run: |
