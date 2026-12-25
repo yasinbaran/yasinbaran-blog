@@ -53,6 +53,10 @@ window.journalAccount = refresh => {
     el('signin').hidden = !!user;
     el('signout').hidden = el('ai').hidden = !user;
     el('manage').hidden = !data?.member;
+    el('review').hidden = !user || data.member;
+    el('comments').replaceChildren();
+    el('review-count').textContent = '';
+    if (user && !data.member) review();
     el('no-code').hidden = !!data?.recovery;
     if (!user) {
       el('manage').open = false;
@@ -64,6 +68,27 @@ window.journalAccount = refresh => {
     status(user ? 'Senkronize · Bu Mac’te' : 'Cihazlar arasında eşitlemek için giriş yap. Misafir kayıtların ayrı kalır.');
     clearAnalysis();
     refresh();
+  }
+  // Okur önerilerini yalnızca site sahibi görür ve onaylar.
+  async function review(change = {}) {
+    try {
+      const {comments} = await api('review',change);
+      const waiting = comments.filter(comment => !comment.approved).length;
+      el('review-count').textContent = waiting ? ' · '+waiting+' bekliyor' : '';
+      el('comments').replaceChildren(...comments.map(comment => {
+        const row = document.createElement('div'), head = document.createElement('p'), body = document.createElement('p'), actions = document.createElement('p');
+        head.append(Object.assign(document.createElement('strong'),{textContent:comment.author}),' · '+comment.city+' · '+comment.kind+' · '+new Date(comment.created).toLocaleDateString('tr-TR')+(comment.approved ? ' · Yayında' : ''));
+        body.textContent = comment.body;
+        for (const [action,label] of comment.approved ? [['delete','Sil']] : [['approve','Yayınla'],['delete','Sil']]) {
+          const button = Object.assign(document.createElement('button'),{type:'button',textContent:label});
+          button.onclick = () => {if (action !== 'delete' || confirm('Bu öneri kalıcı olarak silinsin mi?')) review({id:comment.id,action})};
+          actions.append(button,' ');
+        }
+        row.append(head,body,actions);
+        return row;
+      }));
+      if (!comments.length) el('comments').textContent = 'Henüz öneri yok.';
+    } catch(error) {el('comments').textContent = 'Öneriler yüklenemedi. Sayfayı yenile.'}
   }
   async function syncNow() {
     if (!user || busy || failed) return;

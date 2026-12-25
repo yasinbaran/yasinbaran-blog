@@ -119,6 +119,7 @@ try{
   await open('rehber/yunanistan.html?sehir=Selanik',true);
   const camp=city=>`document.querySelector('#kamp .route-scope')?.textContent.startsWith('${city} çevresi')&&document.querySelectorAll('#kamp .atlas-list button').length>0&&document.querySelectorAll('#kamp .leaflet-marker-icon').length>0`;
   await until('kamp alanları şehre göre süzülmedi',camp('Selanik'));
+  await until('öneri alanı seçilen şehirde değil',`document.querySelector('#oneriler form h3')?.textContent==='Selanik için öneri yaz'&&!!document.querySelector('.quicklinks a[href="#oneriler"]')`);
   await until('kamp bağlantısı yok',`!!document.querySelector('.quicklinks a[href="#kamp"]')`);
   await run(`[...document.querySelectorAll('#haritalar>.map-picks button')].find(b=>b.textContent==='Atina').click()`);
   await until('şehir değişince rotalar değişmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Atina çevresi')&&document.querySelectorAll('#rotalar path').length>1`);

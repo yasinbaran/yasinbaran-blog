@@ -615,3 +615,29 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .atlas-map .leaflet-bar a { background:var(--surface); color:var(--ink); border-color:var(--line) }
 .route-scope {margin:0 0 14px}
 .route-scope button {padding:6px 0;border:0;background:none;color:var(--sage-dark);font:inherit;text-decoration:underline;cursor:pointer}
+
+#oneriler {margin:32px 0;padding:clamp(16px,3vw,28px);border:1px solid var(--line);border-radius:20px;background:var(--surface);scroll-margin-top:24px}
+#oneriler h2 {margin-top:0}
+.comment-list {margin:18px 0;color:var(--ink-soft)}
+.comment-list article {padding:14px 0;border-top:1px solid var(--line);color:var(--ink)}
+.comment-list article p {margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.comment-list article p:first-child {display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-bottom:6px;white-space:normal}
+.comment-list span {padding:2px 9px;border-radius:12px;background:var(--sage-wash);color:var(--sage-dark);font-size:12px;font-weight:600}
+.comment-list time {color:var(--muted);font-size:13px}
+.comment-form {display:grid;gap:14px;padding-top:18px;border-top:1px solid var(--line)}
+.comment-form h3,.comment-form p,.comment-form fieldset {margin:0}
+.comment-form fieldset {padding:0;border:0}
+.comment-form legend {padding:0}
+.comment-form legend,.comment-form>label {font-size:14px;font-weight:600}
+.comment-kinds {display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.comment-kinds label {display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:24px;font-size:14px;cursor:pointer}
+.comment-kinds label:has(:checked) {border-color:var(--sage-dark);background:var(--sage-wash)}
+.comment-kinds input {accent-color:var(--sage-dark)}
+.comment-form>label input,.comment-form textarea {display:block;width:100%;margin-top:6px;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--ink);font-size:16px;font-weight:400;line-height:1.5;resize:vertical}
+.comment-form .comment-trap {position:absolute;left:-9999px}
+.comment-note {color:var(--ink-soft);font-size:13px}
+.comment-send {justify-self:start;min-height:44px;padding:10px 20px;border:0;border-radius:24px;background:var(--sage-dark);color:var(--page);font-weight:600;cursor:pointer}
+.comment-send:disabled {opacity:.6}
+.comment-state:empty {display:none}
+#comments>div {padding:10px 0;border-top:1px solid var(--line)}
+#comments p {white-space:pre-line}

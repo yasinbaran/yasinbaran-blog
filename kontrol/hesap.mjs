@@ -75,6 +75,31 @@ const o=client();r=await o('login',{name:'baranlarinyasin',password:ownerPasswor
  for(const x of ['delete','password','recovery'])ok('sahip '+x+' kapalı',(r=await o(x,{account:'baranlarinyasin',password:ownerPassword,next:'baska-bir-parola'})).s===403,r);
  ok('sahip kaydediyor',(r=await o('save',{account:'baranlarinyasin',rev:r.rev??(await o('session')).rev,entries:{}})).s===200,r);
  const f=client();let last;for(let i=0;i<17;i++)last=await f('login',{name:'yokboyle',password:'yanlis-parola'});ok('deneme sınırı',last.s===429,last);
+// Okur önerileri: herkes yazar, yalnızca sahip onaylayınca görünür.
+const y=client(), oneri={country:'ITA',city:'Roma',kind:'Yemek',author:'Deniz <b>',body:'Trastevere’de cacio e pepe\r\nçok iyiydi 👨‍👩‍👧'};
+const liste=async()=>(await client()('comments',{country:'ITA'})).comments;
+ok('öneri gönderilir',(r=await y('comment',oneri)).s===200,r);
+ok('onaysız görünmez',(r=await liste()).length===0,r);
+for(const [ad,ek] of [['ülke',{country:'x'}],['tür',{kind:'Reklam'}],['kısa',{body:'kısa'}],['uzun',{body:'a'.repeat(1001)}],['bağlantı',{body:'bak https://ornek.example güzel'}],['ad',{author:'a'}],['şehir',{city:''}]])
+  ok('geçersiz '+ad,(r=await y('comment',{...oneri,...ek})).s===400,r);
+ok('tuzak alan sessizce atlanır',(r=await y('comment',{...oneri,site:'x'})).s===200,r);
+ok('oturumsuz onay yok',(r=await client()('review',{id:1,action:'approve'})).s===401,r);
+const u=client();await u('register',{name:n+'y',password:'uye-parolasi-1',consent:true});
+ok('üye onaylayamaz',(r=await u('review',{id:1,action:'approve'})).s===403,r);
+const s2=client();await s2('login',{name:'baranlarinyasin',password:ownerPassword});
+r=await s2('review');ok('sahip bekleyeni görür',r.comments?.length===1&&!r.comments[0].approved,r);
+const no=r.comments[0].id;
+await s2('review',{id:no,action:'approve'});r=await liste();
+ok('onaylanan görünür',r.length===1&&r[0].author==='Deniz <b>'&&r[0].body==='Trastevere’de cacio e pepe\nçok iyiydi 👨‍👩‍👧'&&!('id' in r[0]),r);
+ok('başka ülkede görünmez',(r=await client()('comments',{country:'FRA'})).comments.length===0,r);
+await s2('review',{id:no,action:'delete'});ok('silinen kaybolur',(r=await liste()).length===0,r);
+for(let i=0;i<4;i++)r=await y('comment',oneri);ok('beşinci öneri geçer',r.s===200,r);
+ok('altıncı öneri durur',(r=await y('comment',oneri)).s===429,r);
+for(const [origin,allowed] of [['https://baranlarinyasin.com',true],['https://baska.example',false]]){
+  r=await fetch(base+'/api/comment',{method:'POST',headers:{'content-type':'application/json',origin,'CF-Connecting-IP':'10.9.9.9'},body:JSON.stringify(oneri)});
+  ok('öneri kaynağı '+origin,(r.status===200)===allowed&&(r.headers.get('access-control-allow-origin')===origin)===allowed,r.status);
+}
+r=await fetch(base+'/api/review',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('onay blogdan çağrılamaz',r.status===403,r.status);
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
 ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);

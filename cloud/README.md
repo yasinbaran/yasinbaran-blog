@@ -49,3 +49,7 @@ Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri b
 ## Hesap işlemleri
 
 Üyeler günlük sayfasındaki hesap ayarlarından parolalarını değiştirebilir, kurtarma kodu oluşturabilir ve hesaplarını silebilir. Parola sıfırlama yalnızca kurtarma koduyla yapılır, e-posta gönderilmez. Site sahibinin hesabı `OWNER_HASH` ile çalıştığı için bu işlemlerin dışındadır. `member_details` tablosu yeni sürüm yayınlanmadan önce `schema.sql` ile oluşturulmalıdır. Saklanan veriler değişirse `gizlilik.html` dosyasını da güncelle.
+
+## Okur önerileri
+
+Ülke rehberlerinin altındaki form (`yorum.js`) önerileri `comments` tablosuna yazar. Öneriler onaylanana kadar görünmez. Site sahibi Günlük’te giriş yapınca “Okur önerileri” altında yayınlar veya siler. Tablo, yeni sürüm yayınlanmadan önce `schema.sql` ile oluşturulmalıdır.

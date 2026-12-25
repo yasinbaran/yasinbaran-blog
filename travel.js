@@ -415,7 +415,7 @@
       warning.append('Savaş nedeniyle bu plan yalnızca geleceğe yönelik bir taslaktır. Seyahat kararı öncesinde ',external('https://www.gov.uk/foreign-travel-advice/ukraine','güncel güvenlik uyarılarını incele'));
       guide.querySelector('figure').before(warning);
     }
-    let routeCity=g.maps[0].city,setRouteCity,setCampCity;
+    let routeCity=g.maps[0].city,setRouteCity,setCampCity,setCommentCity;
     const tastes=document.createElement('section');
     tastes.className='flavours';
     tastes.id='tatlar';
@@ -464,6 +464,7 @@
         routeCity=map.city;
         setRouteCity?.(routeCity);
         setCampCity?.(routeCity);
+        setCommentCity?.(routeCity);
         for(const btn of picks.children)btn.setAttribute('aria-pressed',String(btn.textContent===map.city));
         if(!map.groups){
           // Diğer şehirlerin durakları ancak bir şehir seçilince iner.
@@ -520,6 +521,16 @@
       campMap(box,code,g.name,()=>routeCity).then(f=>{setCampCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
     }
     const nav=guide.querySelector('nav');
+    if(window.readerComments){
+      const box=document.createElement('section');
+      box.id='oneriler';
+      nav.before(box);
+      const jump=document.createElement('a');
+      jump.href='#oneriler';jump.textContent='Öneriler ↓';
+      jumps.append(jump);
+      setCommentCity=window.readerComments(box,code);
+      setCommentCity(routeCity);
+    }
     nav.append(g.planned?'Bu ülkeyi henüz gezmedim, duraklar haritalar ve açık kaynaklar taranarak derlendi. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');
     const next=document.createElement('a');
     const group=codes.filter(k=>!!data[k].planned===!!g.planned);

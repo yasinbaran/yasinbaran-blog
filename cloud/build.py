@@ -50,7 +50,7 @@ def versions():
 def blog():
     for name in ('maps', 'sehirler', 'rotalar', 'kamp', 'google', 'covers', 'leaflet'):
         copytree(ROOT / name, OUT / name)
-    for name in 'rehber.html travel.js guides.json about.html app.js countries.json gizlilik.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
+    for name in 'rehber.html travel.js yorum.js guides.json about.html app.js countries.json gizlilik.html index.html kesifler.html map.js profile.js projeler.html style.css'.split():
         put(name, source(name).replace('href="gunluk.html"', 'href="%s/gunluk.html"' % HOST))
     script = (OUT / 'profile.js').read_text(encoding='utf-8')
     for old, new in (("fetch('/api/profile'", "fetch('%s/api/profile'" % HOST), ("gunluk:'gunluk.html'", "gunluk:'%s/gunluk.html'" % HOST)):
@@ -58,6 +58,10 @@ def blog():
             raise ValueError('profile.js içinde bulunamadı: ' + old)
         script = script.replace(old, new)
     put('profile.js', script)
+    script = (OUT / 'yorum.js').read_text(encoding='utf-8')
+    if "fetch('/api/'" not in script:
+        raise ValueError('yorum.js içinde sunucu adresi bulunamadı')
+    put('yorum.js', script.replace("fetch('/api/'", "fetch('%s/api/'" % HOST))
     put('gunluk.html', """<!doctype html><html lang="tr"><meta charset="utf-8"><title>Günlük</title>
 <meta http-equiv="refresh" content="0;url={0}/gunluk.html">
 <a href="{0}/gunluk.html">Günlüğü aç</a></html>""".format(HOST))

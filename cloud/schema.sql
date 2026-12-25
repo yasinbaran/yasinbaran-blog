@@ -15,3 +15,9 @@ CREATE INDEX IF NOT EXISTS session_expiry ON member_sessions(expires);
 CREATE TABLE IF NOT EXISTS member_details(
  name TEXT PRIMARY KEY, recovery TEXT, consent INTEGER
 );
+
+CREATE TABLE IF NOT EXISTS comments(
+ id INTEGER PRIMARY KEY, country TEXT NOT NULL, city TEXT NOT NULL, kind TEXT NOT NULL,
+ author TEXT NOT NULL, body TEXT NOT NULL, created INTEGER NOT NULL, approved INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS comment_list ON comments(country,approved,id);

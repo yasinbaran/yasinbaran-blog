@@ -41,16 +41,17 @@ export default {async fetch(request,env) {
     return new Response('Sayfa bulunamadı.',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8'}});
   }
   const origin=request.headers.get('origin');
-  const publicProfile=route==='profile' && [BLOG,'https://yasinbaran.github.io'].includes(origin);
-  if(publicProfile){
+  // Bu yolları blog sayfaları da çağırır.
+  const open=['profile','comments','comment'].includes(route) && [BLOG,'https://yasinbaran.github.io'].includes(origin);
+  if(open){
     headers['Access-Control-Allow-Origin']=origin;
     headers['Access-Control-Allow-Methods']='POST';
     headers['Access-Control-Allow-Headers']='Content-Type';
     headers['Vary']='Origin';
     if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
   }
-  if(request.method!=='POST'||(!publicProfile&&origin!==url.origin)||request.headers.get('content-type')!=='application/json')return send(403,'İzin yok.');
-  const max=route==='save'?1600000:4096;
+  if(request.method!=='POST'||(!open&&origin!==url.origin)||request.headers.get('content-type')!=='application/json')return send(403,'İzin yok.');
+  const max=route==='save'?1600000:8192;
   if(!request.headers.has('content-length')||Number(request.headers.get('content-length'))>max)return send(413,'İstek çok büyük.');
   try {
     const data=await request.json();
@@ -71,6 +72,27 @@ export default {async fetch(request,env) {
       const text=await question(env,'Classify the topic of this Turkish question, do not answer it. Output only one label: '+labels.join(', ')+'. Sports, running, training and cycling are SPORTS. Programming and software are CAREER. Use UNKNOWN only for unrelated or private topics.',data.question);
       const match=text.toUpperCase().split(/[^A-Z]+/).find(token=>labels.includes(token));
       return send(200,{topic:match?labels.indexOf(match):12});
+    }
+    if(route==='comments'){
+      if(!/^[A-Z]{3}$/.test(data.country))return send(400,'Geçersiz ülke.');
+      const {results}=await db('SELECT city,kind,author,body,created FROM comments WHERE country=? AND approved=1 ORDER BY id DESC LIMIT 300',data.country).all();
+      return send(200,{comments:results});
+    }
+    if(route==='comment'){
+      const text=(value,min,max)=>{
+        if(typeof value!=='string')return;
+        const clean=value.normalize('NFC').replace(/\r\n?/g,'\n').replace(/[^\P{C}\n\u200d]/gu,'').replace(/\n{3,}/g,'\n\n').trim();
+        return clean.length>=min&&clean.length<=max?clean:undefined;
+      };
+      const city=text(data.city,1,60), author=text(data.author,2,40)?.replace(/\s+/g,' '), body=text(data.body,10,1000);
+      if(!/^[A-Z]{3}$/.test(data.country)||!city||!['Yer','Yemek','Rota'].includes(data.kind))return send(400,'Geçersiz öneri.');
+      if(!author||!body)return send(400,'Adın 2–40, önerin 10–1000 karakter olmalı.');
+      if(/https?:|www\.|<\/?a\b/i.test(author+' '+body))return send(400,'Öneriye bağlantı ekleme, yerin adını yazman yeterli.');
+      // Görünmeyen alanı yalnızca otomatik yazılımlar doldurur.
+      if(data.site)return send(200,{});
+      if(!await limit('comment:'+await ip(),3600000,5)||!await limit('comment',86400000,200))return send(429,'Kısa sürede çok öneri geldi. Daha sonra tekrar dene.');
+      await db('INSERT INTO comments(country,city,kind,author,body,created) VALUES(?,?,?,?,?,?)',data.country,city,data.kind,author,body,now).run();
+      return send(200,{});
     }
     const id=request.headers.get('cookie')?.match(/(?:^|; )__Host-journal=([a-f0-9-]{36})/)?.[1];
     const cookie=value=>headers['Set-Cookie']='__Host-journal='+value+'; Secure; HttpOnly; SameSite=Strict; Path=/; Max-Age='+(value?604800:0);
@@ -155,6 +177,15 @@ export default {async fetch(request,env) {
       await env.DB.batch([db('UPDATE members SET salt=?,verifier=? WHERE name=?',salt,await verifier(data.next,salt,env.PASSWORD_PEPPER),name),
         endSessions(),await signIn()]);
       return send(200,{});
+    }
+    if(route==='review'){
+      if(name!==owner)return send(403,'İzin yok.');
+      if(data.id!==undefined){
+        if(!Number.isInteger(data.id)||!['approve','delete'].includes(data.action))return send(400,'Geçersiz işlem.');
+        await db(data.action==='approve'?'UPDATE comments SET approved=1 WHERE id=?':'DELETE FROM comments WHERE id=?',data.id).run();
+      }
+      const {results}=await db('SELECT * FROM comments ORDER BY approved,id DESC LIMIT 200').all();
+      return send(200,{comments:results});
     }
     if(route==='save'){
       if(data.account!==name||!valid(data.entries)||!Number.isInteger(data.rev))return send(400,'Geçersiz kayıt.');
