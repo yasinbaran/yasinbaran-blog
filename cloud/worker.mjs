@@ -75,7 +75,7 @@ export default {async fetch(request,env) {
       if(typeof data.question!=='string'||data.question.length>240)return send(400,'Soru geçersiz.');
       if(!await limit('profile:'+await ip(),86400000,10)||!await limit('profile',86400000,60))return send(429,'Günlük sınır doldu.');
       const labels=['BIO','TRAVEL','CAMPING','CAREER','PROJECTS','AGENCY','YOUTUBE','JOURNAL','SPORTS','EDUCATION','SOCIAL','MUSIC','UNKNOWN'];
-      const text=await question(env,'Classify the topic of this Turkish question, do not answer it. Output only one label: '+labels.join(', ')+'. Sports, running, training and cycling are SPORTS. Programming and software are CAREER. Use UNKNOWN only for unrelated or private topics.',data.question);
+      const text=await question(env,'Classify the topic of this question (Turkish, English, Spanish, German or Portuguese), do not answer it. Output only one label: '+labels.join(', ')+'. Sports, running, training and cycling are SPORTS. Programming and software are CAREER. Use UNKNOWN only for unrelated or private topics.',data.question);
       const match=text.toUpperCase().split(/[^A-Z]+/).find(token=>labels.includes(token));
       return send(200,{topic:match?labels.indexOf(match):12});
     }

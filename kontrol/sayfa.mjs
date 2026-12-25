@@ -125,6 +125,31 @@ try{
   await until('şehir değişince rotalar değişmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Atina çevresi')&&document.querySelectorAll('#rotalar path').length>1`);
   await until('şehir değişince kamp alanları değişmedi',camp('Atina'));
 
+  // Diğer diller: her sayfa kendi dilinde açılmalı, ekranda Türkçe metin kalmamalı.
+  await open('index.html');
+  if(await run(`document.querySelectorAll('.langs a').length`)!==5)errors.push(where+': beş dil bayrağı yok');
+  const other={en:['Hello','Rome','What do you do for work?','more than ten years'],es:['Hola','Roma','¿A qué te dedicas?','más de diez años'],de:['Hallo','Rom','Was machst du beruflich?','über zehn Jahren'],pt:['Olá','Roma','O que fazes profissionalmente?','mais de dez anos']};
+  const turkish=`(()=>{const seen=[];const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walk.nextNode()){const e=walk.currentNode.parentElement;if(/[ğşıİ]/.test(walk.currentNode.data.replace(/Ondokuz.Mayıs|Yozgat/g,''))&&!e.closest('script,.atlas-list,.leaflet-container,figcaption,.langs')&&e.checkVisibility())seen.push(walk.currentNode.data.trim())}return seen.join(' | ')})()`;
+  for(const [lang,[hello,rome,question,answer]] of Object.entries(other)){
+    for(const path of ['index.html','kesifler.html','projeler.html','about.html','rehber/italya.html','rehber/japonya.html','rehber/yunanistan.html']){
+      for(const mobile of [false,true]){
+        await open(lang+'/'+path,mobile);
+        if(path.startsWith('rehber/'))await until('şehir haritası açılmadı',`document.querySelectorAll('#haritalar .atlas-list button').length>5`);
+        if(path==='kesifler.html')await until('ülke kartları eksik',`document.querySelectorAll('#cards a').length===${visited}`);
+        if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
+        if(await run(`document.documentElement.lang!=='${lang}'||document.querySelector('.langs [aria-current]')?.lang!=='${lang}'`))errors.push(where+': dil yanlış');
+        const left=await run(turkish);
+        if(left)errors.push(where+': Türkçe kalan metin '+left.slice(0,300));
+      }
+    }
+    await open(lang+'/rehber/italya.html');
+    await until('şehir adı çevrilmedi',`document.querySelector('.city-about h3')?.textContent==='${rome}'`);
+    await open(lang+'/index.html');
+    if(!await run(`document.querySelector('h1').innerText.startsWith('${hello}')`))errors.push(where+': karşılama çevrilmemiş');
+    await run(`document.querySelector('#ask-form input').value=${JSON.stringify(question)};document.querySelector('#ask-form').requestSubmit()`);
+    await until('Yasin AI bu dilde yanıtlamadı',`document.querySelector('#reply').innerText.includes('${answer}')`);
+  }
+
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
   await open('index.html');
   const questions=JSON.parse(readFileSync(new URL('sorular.json',import.meta.url),'utf8'));

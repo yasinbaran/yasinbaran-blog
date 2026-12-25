@@ -2,6 +2,36 @@
 window.guideUrl = name => "rehber/" + name.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
   .replaceAll("ı", "i").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
 
+// Çok dilli metinler. Başka dildeki sayfalarda sozluk.js önce yüklenir ve window.DIL sözlüğünü kurar.
+// Türkçe sayfalarda sözlük yoktur, metin olduğu gibi kalır.
+window.siteLang = document.documentElement.lang || "tr";
+window.siteBase = document.documentElement.dataset.base || "";
+window.t = (text, values = {}) => (window.DIL?.[text] ?? text).replace(/\{(\w+)\}/g, (all, key) => values[key] ?? all);
+// Uzun tanıtım metinleri: çevirisi yoksa Türkçesi gösterilmez.
+window.tText = text => window.DIL ? window.DIL[text] || "" : text;
+window.tCountry = (code, name) => window.DIL?.["#" + code] ?? name;
+window.tCity = (city, code) => window.DIL?.["@" + city + "/" + code] ?? window.DIL?.["@" + city] ?? city;
+const tNumber = text => siteLang === "en" ? text.replace(",", ".") : text;
+window.tDetail = text => {
+  if (!window.DIL || window.DIL[text]) return t(text);
+  const [, kind, rest] = text.match(/^(.+?) · (.+)$/) || [];
+  if (!window.DIL[kind]) return "";
+  const far = rest.match(/^(.+) ile kuş uçuşu yaklaşık ([\d,]+ k?m) mesafede\.$/), near = rest.match(/^(.+) ile aynı rotaya ekleyebilirsin\.$/);
+  const more = far ? t("{place} ile kuş uçuşu yaklaşık {km} mesafede.", {place: t(far[1]), km: tNumber(far[2])}) :
+    near ? t("{place} ile aynı rotaya ekleyebilirsin.", {place: t(near[1])}) : tText(rest);
+  return t(kind) + (more ? " · " + more : "");
+};
+window.tNote = (text, code) => !window.DIL ? text : text.split(/(?<!\b(?:St|S|s|Vf|II))\. /).map(part => {
+  part = part.replace(/\.$/, "") + ".";
+  const away = part.match(/^(.+) merkezine yaklaşık ([\d,]+) km uzaklıkta\.$/), between = part.match(/^(.+) ile (.+) arasında\.$/);
+  return window.DIL[part] || (away ? t("{city} merkezine yaklaşık {km} km uzaklıkta.", {city: tCity(away[1], code), km: tNumber(away[2])}) :
+    between ? t("{a} ile {b} arasında.", {a: between[1], b: between[2]}) : "");
+}).filter(Boolean).join(" ");
+window.tArea = (place, code) => {
+  const city = place.match(/^(.+) çevresi$/)?.[1];
+  return window.DIL?.[place] ?? (city ? t("{city} çevresi", {city: tCity(city, code)}) : tCity(place, code));
+};
+
 (() => {
   "use strict";
 
@@ -73,11 +103,11 @@ window.guideUrl = name => "rehber/" + name.toLowerCase().normalize("NFD").replac
   function updateThemeButtons() {
     const isDark = document.body.classList.contains("dark-theme");
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
-      button.setAttribute("aria-label", isDark ? "Açık temaya geç" : "Koyu temaya geç");
+      button.setAttribute("aria-label", t(isDark ? "Açık temaya geç" : "Koyu temaya geç"));
       const icon = button.querySelector(".theme-icon");
       const label = button.querySelector(".theme-label");
       if (icon) icon.textContent = isDark ? "☀" : "☾";
-      if (label) label.textContent = isDark ? "Açık tema" : "Koyu tema";
+      if (label) label.textContent = t(isDark ? "Açık tema" : "Koyu tema");
     });
   }
 

@@ -1,7 +1,8 @@
 (async () => {
   const cards = document.querySelector('#cards');
   const guide = document.querySelector('#guide');
-  const root = guide?.dataset.root || '';
+  // Ülke sayfaları kendi dil klasöründe, veri dosyaları sitenin kökünde durur.
+  const pages = guide?.dataset.root || '', root = pages + siteBase;
   const fold = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i');
   const external = (url, label) => {
     const link = document.createElement('a');
@@ -22,7 +23,7 @@
     for(let i=0;queues.some(queue=>i<queue.length);i++)for(const queue of queues)if(i<queue.length)picked.push(queue[i]);
     return {total:picked.length,ids:picked.slice(0,LISTED)};
   }
-  function cityMap(body,{city,groups,mid},initial,ids={}){
+  function cityMap(body,{city,groups,mid},initial,ids={},town=city){
     body.innerHTML='<div class="atlas"><strong>Yasin Baran Maps</strong><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div></div>';
     const filters=body.querySelector('.map-picks');
     const actions=document.createElement('div');
@@ -30,26 +31,26 @@
     const search=query=>'https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query});
     const open=standalone?document.createElement('a'):external('#','');
     const limit=document.createElement('small');
-    limit.textContent='Google Maps en fazla '+LISTED+' yer açar, hepsi aşağıdaki haritada.';
+    limit.textContent=t('Google Maps en fazla {n} yer açar, hepsi aşağıdaki haritada.',{n:LISTED});
     actions.append(open,limit);
     filters.after(actions);
     const list=body.querySelector('.atlas-list');
     const map=L.map(body.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
-    L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
+    L.control.zoom({zoomInTitle:t('Yakınlaştır'),zoomOutTitle:t('Uzaklaştır')}).addTo(map);
     const canvas=map.getContainer();
     canvas.setAttribute('role','region');
-    canvas.setAttribute('aria-label',city+' haritası. Mekânlar yanındaki listede.');
+    canvas.setAttribute('aria-label',t('{city} haritası. Mekânlar yanındaki listede.',{city:town}));
     canvas.addEventListener('keydown',event=>{if(event.key==='Escape')map.closePopup()});
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       maxZoom:19, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
     const layer=L.featureGroup().addTo(map);
     const all=groups.flatMap(([category,color,places])=>places.map(([name,lat,lng,detail])=>({category,color,name,lat,lng,detail})));
-    body.querySelector('.atlas>strong').textContent='Yasin Baran Maps · '+city;
+    body.querySelector('.atlas>strong').textContent='Yasin Baran Maps · '+town;
     if(city!=='Londra'){
       const note=document.createElement('div');
       note.className='atlas-source';
-      note.append('Mekân verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://openfreemap.org/','OpenFreeMap'),' · ',external('https://en.wikivoyage.org/','Wikivoyage'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+      note.append(t('Mekân verileri')+' © ',external('https://www.openstreetmap.org/copyright',t('OpenStreetMap katkıcıları')),' · ',external('https://openfreemap.org/','OpenFreeMap'),' · ',external('https://en.wikivoyage.org/','Wikivoyage'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
       body.firstElementChild.append(note);
     }
     for(const [label,tint] of [['Tümü','#303630'],...groups]){
@@ -57,7 +58,7 @@
       const places=label==='Tümü'?all:all.filter(p=>p.category===label);
       button.dataset.category=slug(label);
       button.style.setProperty('--pin',tint);
-      button.textContent=label+' · '+places.length;
+      button.textContent=t(label)+' · '+places.length;
       button.onclick=()=>{
         for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
         const full=label==='Tümü';
@@ -66,16 +67,16 @@
         if(full)url.searchParams.delete('kategori');
         else url.searchParams.set('kategori',slug(label));
         history.replaceState(null,'',url);
-        const title=city+' · '+(full?'Tüm noktalar':label);
+        const title=town+' · '+t(full?'Tüm noktalar':label);
         if(standalone){
           document.title=title+' – Yasin Baran Maps';
           url.searchParams.delete('mod');
           url.hash='haritalar';
-          open.textContent='← Rehbere dön';
+          open.textContent=t('← Rehbere dön');
         }else{
           url.searchParams.set('mod','harita');
           url.hash='';
-          open.textContent=(full||mid?city:label)+' haritasını aç ↗';
+          open.textContent=t('{name} haritasını aç ↗',{name:full||mid?town:t(label)});
         }
         const found=googleList(full?groups:groups.filter(group=>group[0]===label),ids);
         limit.hidden=standalone||!!mid||found.total<=LISTED;
@@ -92,15 +93,15 @@
           const icon=L.divIcon({className:'atlas-pin',html:'<span style="background:'+color+';color:'+pinText(color)+'">'+number+'</span>',iconSize:[26,26]});
           const popup=document.createElement('div');
           const title=document.createElement('strong');
-          title.textContent=name;
+          title.textContent=t(name);
           const coords=lat+','+lng;
           const params=new URLSearchParams({api:'1',destination:coords});
           const tag=document.createElement('span');
           tag.className='atlas-tag';
-          tag.textContent=category;
+          tag.textContent=t(category);
           popup.append(tag);
-          popup.append(title,document.createElement('br'),detail,document.createElement('br'),external(search(coords),'Google Maps’te aç'),document.createElement('br'),external('https://www.google.com/maps/dir/?'+params,'Yol tarifi al'));
-          const marker=L.marker([lat,lng],{icon,title:name+' · '+category,alt:name,riseOnHover:true,keyboard:false}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
+          popup.append(title,document.createElement('br'),tDetail(detail),document.createElement('br'),external(search(coords),t('Google Maps’te aç')),document.createElement('br'),external('https://www.google.com/maps/dir/?'+params,t('Yol tarifi al')));
+          const marker=L.marker([lat,lng],{icon,title:t(name)+' · '+t(category),alt:t(name),riseOnHover:true,keyboard:false}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
           const row=document.createElement('button');
           const badge=document.createElement('span');
           badge.style.background=color;
@@ -108,19 +109,19 @@
           badge.textContent=number;
           const text=document.createElement('span');
           text.className='atlas-label';
-          text.append(name);
+          text.append(t(name));
           const kind=document.createElement('span');
-          kind.textContent=category;
+          kind.textContent=t(category);
           text.append(kind);
           row.append(badge,text);
-          row.title=category;
+          row.title=t(category);
           row.onclick=event=>{
             map.setView([lat,lng],Math.max(17,map.getZoom()),{animate:false});
             marker.openPopup();
             // Klavyeyle açıldıysa odak penceredeki bağlantılara geçer, kapanınca listeye döner.
             if(!event.detail)popup.querySelector('a').focus({preventScroll:true});
           };
-          marker.on('popupopen',event=>{event.popup.getElement().querySelector('.leaflet-popup-close-button')?.setAttribute('aria-label','Kapat');row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
+          marker.on('popupopen',event=>{event.popup.getElement().querySelector('.leaflet-popup-close-button')?.setAttribute('aria-label',t('Kapat'));row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
           marker.on('popupclose',event=>{
             row.removeAttribute('aria-current');
             if(event.popup.getElement()?.contains(document.activeElement))row.focus();
@@ -137,20 +138,20 @@
   }
   // Rota çizgisi indirilen GPX dosyasından okunur, haritayla dosya her zaman aynıdır.
   const KINDS={'Yürüyüş':'#2E7D32','Bisiklet':'#1565C0','Koşu':'#F57C00'};
-  const kmText=km=>km.toLocaleString('tr',{minimumFractionDigits:1,maximumFractionDigits:1})+' km';
+  const kmText=km=>km.toLocaleString(siteLang,{minimumFractionDigits:1,maximumFractionDigits:1})+' km';
   async function routeMap(box,code,country,firstCity){
     const get=async path=>{const r=await fetch(root+'rotalar/'+path);if(!r.ok)throw new Error(path);return r};
     const routes=await (await get(code+'.json')).json();
-    const kinds=Object.keys(KINDS).filter(k=>routes.some(r=>r.kind===k)),title=kinds.join(', ').replace(/, ([^,]*)$/,' ve $1').toLocaleLowerCase('tr');
-    box.innerHTML='<h2>'+title[0].toLocaleUpperCase('tr')+title.slice(1)+' rotaları</h2><p class="route-scope" aria-live="polite"></p><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="route-info" aria-live="polite"></div><div class="atlas-source"></div></div>';
+    const kinds=Object.keys(KINDS).filter(k=>routes.some(r=>r.kind===k)),title=t(kinds.join(', ').replace(/, ([^,]*)$/,' ve $1').toLocaleLowerCase('tr').replace(/^./,first=>first.toLocaleUpperCase('tr'))+' rotaları');
+    box.innerHTML='<h2>'+title+'</h2><p class="route-scope" aria-live="polite"></p><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="route-info" aria-live="polite"></div><div class="atlas-source"></div></div>';
     const map=L.map(box.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
-    L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
+    L.control.zoom({zoomInTitle:t('Yakınlaştır'),zoomOutTitle:t('Uzaklaştır')}).addTo(map);
     map.getContainer().setAttribute('role','region');
-    map.getContainer().setAttribute('aria-label',country+' rota haritası. Rotalar yanındaki listede.');
+    map.getContainer().setAttribute('aria-label',t('{country} rota haritası. Rotalar yanındaki listede.',{country}));
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     const layer=L.featureGroup().addTo(map);
     const filters=box.querySelector('.map-picks'),list=box.querySelector('.atlas-list'),info=box.querySelector('.route-info');
-    box.querySelector('.atlas-source').append('Rotalar yerinde denenmedi, gitmeden önce güncel durumu kontrol et. Rota verileri © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+    box.querySelector('.atlas-source').append(t('Rotalar yerinde denenmedi, gitmeden önce güncel durumu kontrol et. Rota verileri')+' © ',external('https://www.openstreetmap.org/copyright',t('OpenStreetMap katkıcıları')),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
     const scope=box.querySelector('.route-scope'),atlas=box.querySelector('.atlas');
     let current,city;
     async function show(route,row){
@@ -165,17 +166,17 @@
       L.polyline(points,{color:'white',weight:8,opacity:.85}).addTo(layer);
       L.polyline(points,{color,weight:4}).addTo(layer);
       const mark=(at,label)=>L.circleMarker(at,{radius:7,color:'white',weight:2,fillColor:color,fillOpacity:1}).addTo(layer).bindTooltip(label,{permanent:true,direction:'top',offset:[0,-6]});
-      mark(points[0],route.loop?'Başlangıç ve bitiş':'Başlangıç');
-      if(!route.loop)mark(points.at(-1),'Bitiş');
+      mark(points[0],t(route.loop?'Başlangıç ve bitiş':'Başlangıç'));
+      if(!route.loop)mark(points.at(-1),t('Bitiş'));
       map.fitBounds(layer.getBounds(),{paddingTopLeft:[36,52],paddingBottomRight:[36,28],animate:false});
       const title=document.createElement('h3'),facts=document.createElement('div'),note=document.createElement('p'),actions=document.createElement('div'),gpx=document.createElement('a');
-      title.textContent=route.name;
+      title.textContent=t(route.name);
       facts.className='day-summary';
-      facts.textContent=[route.kind,route.place,kmText(route.km),route.loop?'Başladığı yere döner':'Tek yön'].join(' · ');
-      note.textContent=route.note;
+      facts.textContent=[t(route.kind),tArea(route.place,code),kmText(route.km),t(route.loop?'Başladığı yere döner':'Tek yön')].join(' · ');
+      note.textContent=tNote(route.note,code);
       actions.className='atlas-actions';
-      gpx.href=root+file;gpx.download=route.file;gpx.textContent='GPX indir ↓';
-      actions.append(gpx,external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:points[0].join(',')}),'Google Maps’te başlangıca git'));
+      gpx.href=root+file;gpx.download=route.file;gpx.textContent=t('GPX indir ↓');
+      actions.append(gpx,external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:points[0].join(',')}),t('Google Maps’te başlangıca git')));
       info.replaceChildren(title,facts,note,actions);
     }
     // Şehir verilirse yalnızca 15 km çevresindeki rotalar, yakından uzağa listelenir.
@@ -183,9 +184,9 @@
       const pool=all?routes:routes.filter(r=>r.near[city]!==undefined).sort((a,b)=>a.near[city]-b.near[city]);
       const other=document.createElement('button');
       other.className='link';
-      other.textContent=all?city+' çevresini göster':'Ülkedeki tüm rotalar · '+routes.length;
+      other.textContent=all?t('{city} çevresini göster',{city:tCity(city,code)}):t('Ülkedeki tüm rotalar')+' · '+routes.length;
       other.onclick=()=>draw(!all);
-      scope.replaceChildren((all?country+' · '+routes.length+' rota':pool.length?city+' çevresi · '+pool.length+' rota':city+' çevresinde uygun bir rota bulunamadı.')+' ');
+      scope.replaceChildren((all?country+' · '+t('{n} rota',{n:routes.length}):pool.length?t('{city} çevresi',{city:tCity(city,code)})+' · '+t('{n} rota',{n:pool.length}):t('{city} çevresinde uygun bir rota bulunamadı.',{city:tCity(city,code)}))+' ');
       if(all||pool.length<routes.length)scope.append(other);
       atlas.hidden=!pool.length;
       if(!pool.length){current=null;return}
@@ -196,7 +197,7 @@
         if(!some.length)continue;
         const button=document.createElement('button');
         button.style.setProperty('--pin',KINDS[kind]||'#303630');
-        button.textContent=kind+' · '+some.length;
+        button.textContent=t(kind)+' · '+some.length;
         button.onclick=()=>{
           for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
           list.replaceChildren(...some.map(route=>{
@@ -204,10 +205,10 @@
             badge.style.background=KINDS[route.kind];badge.style.color=pinText(KINDS[route.kind]);
             badge.textContent=pool.indexOf(route)+1;
             text.className='atlas-label';
-            sub.textContent=[route.kind,kmText(route.km),all?route.place:route.near[city]<1?'merkezde':'merkeze '+Math.round(route.near[city])+' km'].join(' · ');
-            text.append(route.name,sub);
+            sub.textContent=[t(route.kind),kmText(route.km),all?tArea(route.place,code):route.near[city]<1?t('merkezde'):t('merkeze {km} km',{km:Math.round(route.near[city])})].join(' · ');
+            text.append(t(route.name),sub);
             row.append(badge,text);
-            row.onclick=()=>show(route,row).catch(()=>{info.textContent='Rota yüklenemedi. Yeniden dene.'});
+            row.onclick=()=>show(route,row).catch(()=>{info.textContent=t('Rota yüklenemedi. Yeniden dene.')});
             return row;
           }));
           list.firstElementChild.click();
@@ -226,24 +227,24 @@
     const response=await fetch(root+'kamp/'+code+'.json');
     if(!response.ok)throw new Error('Kamp verisi bulunamadı');
     const camps=await response.json();
-    box.innerHTML='<h2>Kamp ve karavan alanları</h2><p class="route-scope" aria-live="polite"></p><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="atlas-source"></div></div>';
+    box.innerHTML='<h2>'+t('Kamp ve karavan alanları')+'</h2><p class="route-scope" aria-live="polite"></p><div class="atlas"><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div><div class="atlas-source"></div></div>';
     const map=L.map(box.querySelector('.atlas-map'),{scrollWheelZoom:false,zoomSnap:0.25,zoomControl:false});
-    L.control.zoom({zoomInTitle:'Yakınlaştır',zoomOutTitle:'Uzaklaştır'}).addTo(map);
+    L.control.zoom({zoomInTitle:t('Yakınlaştır'),zoomOutTitle:t('Uzaklaştır')}).addTo(map);
     map.getContainer().setAttribute('role','region');
-    map.getContainer().setAttribute('aria-label',country+' kamp ve karavan alanları haritası. Yerler yanındaki listede.');
+    map.getContainer().setAttribute('aria-label',t('{country} kamp ve karavan alanları haritası. Yerler yanındaki listede.',{country}));
     map.getContainer().addEventListener('keydown',event=>{if(event.key==='Escape')map.closePopup()});
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     const layer=L.featureGroup().addTo(map);
     const filters=box.querySelector('.map-picks'),list=box.querySelector('.atlas-list'),scope=box.querySelector('.route-scope'),atlas=box.querySelector('.atlas');
-    box.querySelector('.atlas-source').append('Yerler açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sorunuz. Veriler © ',external('https://www.openstreetmap.org/copyright','OpenStreetMap katkıcıları'),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
+    box.querySelector('.atlas-source').append(t('Yerler açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sorunuz. Veriler')+' © ',external('https://www.openstreetmap.org/copyright',t('OpenStreetMap katkıcıları')),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
     let city;
     function place(camp,number,all){
-      const color=CAMPS[camp.kind],kind=camp.kind+' alanı',at=camp.at.join(',');
+      const color=CAMPS[camp.kind],kind=t(camp.kind+' alanı'),at=camp.at.join(',');
       const [town,away]=all?Object.entries(camp.near).sort((a,b)=>a[1]-b[1])[0]:[city,camp.near[city]];
-      const facts=kind+' · '+(all?town:'şehir')+' merkezi'+(away<1?'nde':'ne '+Math.round(away)+' km');
+      const facts=kind+' · '+t((all?'{city}':'şehir')+' merkezi'+(away<1?'nde':'ne {km} km'),{city:tCity(town,code),km:Math.round(away)});
       const popup=document.createElement('div'),title=document.createElement('strong');
       title.textContent=camp.name;
-      popup.append(title,document.createElement('br'),facts,document.createElement('br'),external('https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query:at}),'Google Maps’te aç'),document.createElement('br'),external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:at}),'Yol tarifi al'));
+      popup.append(title,document.createElement('br'),facts,document.createElement('br'),external('https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query:at}),t('Google Maps’te aç')),document.createElement('br'),external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:at}),t('Yol tarifi al')));
       const marker=L.marker(camp.at,{icon:L.divIcon({className:'atlas-pin',html:'<span style="background:'+color+';color:white">'+number+'</span>',iconSize:[26,26]}),title:camp.name+' · '+kind,alt:camp.name,riseOnHover:true,keyboard:false}).addTo(layer).bindPopup(popup,{maxWidth:205,minWidth:135});
       const row=document.createElement('button'),badge=document.createElement('span'),text=document.createElement('span'),sub=document.createElement('span');
       badge.style.background=color;badge.style.color='white';badge.textContent=number;
@@ -256,7 +257,7 @@
         marker.openPopup();
         if(!event.detail)popup.querySelector('a').focus({preventScroll:true});
       };
-      marker.on('popupopen',event=>{event.popup.getElement().querySelector('.leaflet-popup-close-button')?.setAttribute('aria-label','Kapat');row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
+      marker.on('popupopen',event=>{event.popup.getElement().querySelector('.leaflet-popup-close-button')?.setAttribute('aria-label',t('Kapat'));row.setAttribute('aria-current','true');list.scrollTop=row.offsetTop-list.clientHeight/2});
       marker.on('popupclose',event=>{
         row.removeAttribute('aria-current');
         if(event.popup.getElement()?.contains(document.activeElement))row.focus();
@@ -267,9 +268,9 @@
     function draw(all){
       const pool=all?camps:camps.filter(c=>c.near[city]!==undefined).sort((a,b)=>a.near[city]-b.near[city]);
       const other=document.createElement('button');
-      other.textContent=all?city+' çevresini göster':'Ülkedeki tüm yerler · '+camps.length;
+      other.textContent=all?t('{city} çevresini göster',{city:tCity(city,code)}):t('Ülkedeki tüm yerler')+' · '+camps.length;
       other.onclick=()=>draw(!all);
-      scope.replaceChildren((all?country+' · '+camps.length+' yer':pool.length?city+' çevresi · '+pool.length+' yer':city+' çevresinde kayıtlı bir yer bulunamadı.')+' ');
+      scope.replaceChildren((all?country+' · '+t('{n} yer',{n:camps.length}):pool.length?t('{city} çevresi',{city:tCity(city,code)})+' · '+t('{n} yer',{n:pool.length}):t('{city} çevresinde kayıtlı bir yer bulunamadı.',{city:tCity(city,code)}))+' ');
       if(all||pool.length<camps.length)scope.append(other);
       atlas.hidden=!pool.length;
       if(!pool.length)return;
@@ -280,7 +281,7 @@
         if(!some.length)continue;
         const button=document.createElement('button');
         button.style.setProperty('--pin',CAMPS[kind]||'#303630');
-        button.textContent=kind+' · '+some.length;
+        button.textContent=t(kind)+' · '+some.length;
         button.onclick=()=>{
           for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
           layer.clearLayers();
@@ -299,8 +300,8 @@
   }
   try {
     const data = await (await fetch(root+'guides.json')).json();
-    const href = code => root + guideUrl(data[code].name);
-    const codes = Object.keys(data).sort((a,b)=>data[a].name.localeCompare(data[b].name,'tr'));
+    const href = code => pages + guideUrl(data[code].name), country = code => tCountry(code,data[code].name);
+    const codes = Object.keys(data).sort((a,b)=>country(a).localeCompare(country(b),siteLang));
     if (cards) {
       const filter = document.querySelector('#filter');
       const regions=document.getElementById('regions');
@@ -309,7 +310,8 @@
       let region='Tümü';
       for(const name of ['Tümü','Avrupa','Asya','Afrika','Kuzey Amerika','Güney Amerika','Okyanusya']){
         const button=document.createElement('button');
-        button.textContent=name;
+        button.textContent=t(name);
+        button.dataset.region=name;
         button.onclick=()=>{region=name;render()};
         regions.append(button);
       }
@@ -321,35 +323,35 @@
           if(future===planned) link.setAttribute('aria-current','true');
           else link.removeAttribute('aria-current');
         });
-        document.querySelector('#rehberler h2').textContent=planned?'Gezeceğim ülkeler':'Gezdiğim ülkeler';
+        document.querySelector('#rehberler h2').textContent=t(planned?'Gezeceğim ülkeler':'Gezdiğim ülkeler');
         regions.hidden=!planned;
-        searchHelp.textContent=planned?'Kıta seç veya bir şehir ara. Rehberlerde şehir haritaları, rotalar, kamp ve karavan alanları ve yerel tatlar var.':originalHelp;
-        for(const button of regions.children)button.setAttribute('aria-pressed',String(button.textContent===region));
+        searchHelp.textContent=planned?t('Kıta seç veya bir şehir ara. Rehberlerde şehir haritaları, rotalar, kamp ve karavan alanları ve yerel tatlar var.'):originalHelp;
+        for(const button of regions.children)button.setAttribute('aria-pressed',String(button.dataset.region===region));
 
         cards.replaceChildren();
         for (const code of codes) {
           const g=data[code];
           if (!!g.planned!==planned) continue;
           if(planned && region!=='Tümü' && region!==g.region)continue;
-          if (!fold([g.name,...(g.aliases||[]),g.city,...g.days.flat(),...g.maps.map(m=>m.city),g.food,g.drink].join(' ')).includes(fold(filter.value.trim()))) continue;
+          if (!fold([country(code),...g.maps.map(m=>tCity(m.city,code)),g.name,...(g.aliases||[]),g.city,...g.days.flat(),...g.maps.map(m=>m.city),g.food,g.drink].join(' ')).includes(fold(filter.value.trim()))) continue;
           const card=document.createElement('a');
-          const city=filter.value.trim() && g.maps.find(m=>fold(m.city).includes(fold(filter.value.trim())));
+          const city=filter.value.trim() && g.maps.find(m=>fold(m.city+' '+tCity(m.city,code)).includes(fold(filter.value.trim())));
           card.href=href(code)+(city?'?sehir='+encodeURIComponent(city.city)+'#haritalar':'');
           card.innerHTML='<img loading="lazy" alt=""><div><small></small><h3></h3><span></span></div>';
-          card.querySelector('img').src='covers/'+code+'.webp';
-          card.querySelector('small').textContent=(g.maps.length===1 ? g.maps[0].city : g.maps.length+' şehir')+' · '+g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)+' nokta';
-          card.querySelector('h3').textContent=g.name+' ↗';
-          card.querySelector('span').textContent=g.title;
+          card.querySelector('img').src=root+'covers/'+code+'.webp';
+          card.querySelector('small').textContent=(g.maps.length===1 ? tCity(g.maps[0].city,code) : t('{n} şehir',{n:g.maps.length}))+' · '+t('{n} nokta',{n:g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)});
+          card.querySelector('h3').textContent=country(code)+' ↗';
+          card.querySelector('span').textContent=tText(g.title);
           cards.append(card);
         }
         const total=cards.childElementCount;
-        document.getElementById('plan-count').textContent=planned?total+' ülke rehberi':'';
-        if(!total) cards.textContent='Sonuç bulunamadı. Başka bir şehir veya ülke dene.';
+        document.getElementById('plan-count').textContent=planned?t('{n} ülke rehberi',{n:total}):'';
+        if(!total) cards.textContent=t('Sonuç bulunamadı. Başka bir şehir veya ülke dene.');
       };
       function switchList(){
         region='Tümü';
-        const target=data[new URLSearchParams(location.search).get('hedef')];
-        filter.value=target?.planned && location.hash==='#planlar'?target.name:'';
+        const wanted=new URLSearchParams(location.search).get('hedef'), target=data[wanted]&&{...data[wanted],code:wanted};
+        filter.value=target?.planned && location.hash==='#planlar'?country(target.code):'';
         render();
         document.querySelector('#rehberler').scrollIntoView();
       }
@@ -362,8 +364,8 @@
     }
     const query=new URLSearchParams(location.search);
     const code=guide.dataset.code||query.get('ulke');
-    if (!codes.includes(code)) {guide.textContent='Bu ülkenin rehberi bulunamadı.';return}
-    const g=data[code];
+    if (!codes.includes(code)) {guide.textContent=t('Bu ülkenin rehberi bulunamadı.');return}
+    const g=data[code], name=country(code);
     if(!guide.dataset.code){
       // Eski rehber.html?ulke=… bağlantıları yeni adrese taşınır.
       query.delete('ulke');
@@ -376,63 +378,64 @@
       g.maps[0].groups=await response.json();
     }
     if(standalone)document.body.classList.add('map-only');
-    if(g.planned)document.querySelector('.itinerary > a').href=root+'kesifler.html#planlar';
-    document.title=g.name+' gezi rehberi — Yasin Baran';
+    if(g.planned)document.querySelector('.itinerary > a').href=pages+'kesifler.html#planlar';
+    document.title=t('{name} gezi rehberi',{name})+' — Yasin Baran';
     guide.innerHTML='<header><small></small><h1></h1><p></p></header><figure><img><figcaption></figcaption></figure><nav class="tools"></nav>';
-    guide.querySelector('small').textContent=(g.planned?'GEZECEĞİM':'GEZDİM')+' · '+g.maps.length+' ŞEHİR · '+g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)+' NOKTA';
-    guide.querySelector('h1').textContent=g.name;
-    guide.querySelector('p').textContent=g.title;
+    guide.querySelector('small').textContent=t(g.planned?'GEZECEĞİM':'GEZDİM')+' · '+t('{n} ŞEHİR',{n:g.maps.length})+' · '+t('{n} NOKTA',{n:g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)});
+    guide.querySelector('h1').textContent=name;
+    guide.querySelector('p').textContent=tText(g.title)||t('Bu rehberin tanıtım metinleri şimdilik yalnızca Türkçe. Haritalar, rotalar ve kamp alanları bu dilde.');
     const photo=guide.querySelector('img');
     photo.src=root+'covers/'+code+'.webp';
-    photo.alt=g.city+' · '+g.name;
-    guide.querySelector('figcaption').append(external(g.photo,'Fotoğraf · '+g.author),' · ',external(g.licenseUrl,g.license),' · Wikimedia Commons, web için boyutlandırıldı');
+    photo.alt=tCity(g.city,code)+' · '+name;
+    guide.querySelector('figcaption').append(external(g.photo,t('Fotoğraf')+' · '+g.author),' · ',external(g.licenseUrl,g.license),' · '+t('Wikimedia Commons, web için boyutlandırıldı'));
     if (g.highlight) {
       const note=document.createElement('p');
-      note.append(external(g.highlight,'Instagram’da '+g.name+' hikâyelerim'));
+      note.append(external(g.highlight,t('Instagram’da {name} hikâyelerim',{name})));
       guide.querySelector('figure').after(note);
     }
     if (g.visitedPlaces?.length) {
       const section = document.createElement('section');
       const title = document.createElement('h2');
-      title.textContent = 'Gezdiğim yerler';
+      title.textContent = t('Gezdiğim yerler');
       section.append(title);
       for (const place of g.visitedPlaces) {
         const row = document.createElement('p');
-        row.textContent = place.name;
+        row.textContent = t(tCity(place.name,code));
         if (place.post && /^https:\/\/www\.instagram\.com\/(?:p|reel|stories\/highlights)\/[a-zA-Z0-9_-]+\/?$/.test(place.post))
-          row.append(' · ', external(place.post,'Instagram’da gör'));
+          row.append(' · ', external(place.post,t('Instagram’da gör')));
         section.append(row);
       }
       guide.querySelector('figure').after(section);
     }
     if(g.caution){
       const warning=document.createElement('aside');
-      warning.append('Bu rehber geleceğe yönelik bir taslak. Ulaşım, giriş koşulları ve güvenlik durumu değişebilir. Plan yapmadan önce ',external('https://www.mfa.gov.tr/seyahat-duyurulari.tr.mfa','Dışişleri Bakanlığı seyahat duyurularını kontrol et'));
+      warning.append(t('Bu rehber geleceğe yönelik bir taslak. Ulaşım, giriş koşulları ve güvenlik durumu değişebilir. Plan yapmadan önce')+' ',external(t('https://www.mfa.gov.tr/seyahat-duyurulari.tr.mfa'),t('Dışişleri Bakanlığı seyahat duyurularını kontrol et')));
       guide.querySelector('figure').before(warning);
     }
     if(code==='UKR'){
       const warning=document.createElement('aside');
-      warning.append('Savaş nedeniyle bu plan yalnızca geleceğe yönelik bir taslaktır. Seyahat kararı öncesinde ',external('https://www.gov.uk/foreign-travel-advice/ukraine','güncel güvenlik uyarılarını incele'));
+      warning.append(t('Savaş nedeniyle bu plan yalnızca geleceğe yönelik bir taslaktır. Seyahat kararı öncesinde')+' ',external('https://www.gov.uk/foreign-travel-advice/ukraine',t('güncel güvenlik uyarılarını incele')));
       guide.querySelector('figure').before(warning);
     }
     let routeCity=g.maps[0].city,setRouteCity,setCampCity,setCommentCity;
     const tastes=document.createElement('section');
     tastes.className='flavours';
     tastes.id='tatlar';
-    tastes.innerHTML='<div><small>YEREL MUTFAK</small><h2>Ne yenir?</h2><p></p></div><div><small>İÇECEKLER</small><h2>Ne içilir?</h2><p></p></div>';
-    tastes.querySelector('p').textContent=g.food;
-    tastes.lastChild.querySelector('p').textContent=g.drink;
+    tastes.innerHTML='<div><small>'+t('YEREL MUTFAK')+'</small><h2>'+t('Ne yenir?')+'</h2><p></p></div><div><small>'+t('İÇECEKLER')+'</small><h2>'+t('Ne içilir?')+'</h2><p></p></div>';
+    tastes.querySelector('p').textContent=tText(g.food);
+    tastes.lastChild.querySelector('p').textContent=tText(g.drink);
+    tastes.lastChild.hidden=!tText(g.drink);
     const where=g.search+(code==='VAT'?'':' '+g.city);
-    tastes.firstChild.append(external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(where),'Google Maps’te mekân ara'));
+    tastes.firstChild.append(external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(where),t('Google Maps’te mekân ara')));
     guide.querySelector('nav').before(tastes);
     const jumps=document.createElement('div');
     jumps.className='quicklinks';
-    jumps.innerHTML='<a href="#haritalar">Gezilecek yerler ↓</a><a href="#tatlar">Yeme içme ↓</a>';
+    jumps.innerHTML='<a href="#haritalar">'+t('Gezilecek yerler')+' ↓</a><a href="#tatlar">'+t('Yeme içme')+' ↓</a>';
     guide.querySelector('header').append(jumps);
     {
       const box=document.createElement('section');
       box.id='haritalar';
-      box.innerHTML='<h2>Gezilecek yerler</h2><div class="map-picks"></div><div class="map-body"></div>';
+      box.innerHTML='<h2>'+t('Gezilecek yerler')+'</h2><div class="map-picks"></div><div class="map-body"></div>';
       const body=box.querySelector('.map-body');
       const picks=box.querySelector('.map-picks');
       tastes.before(box);
@@ -449,14 +452,14 @@
         about.hidden=!tour;
         if(!tour)return;
         const title=document.createElement('h3'),line=document.createElement('p');
-        title.textContent=city;
-        line.textContent=text||plan[3];
+        title.textContent=tCity(city,code);
+        line.textContent=tText(text||plan[3]);
         const places=groups.flatMap(group=>group[2]);
         const at=tour.map(name=>places.find(place=>place[0]===name).slice(1,3).join(','));
         const day=document.createElement('p');
-        day.append('Bir günün varsa: ',external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(at[0]),tour[0]),' → ',external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(at[1]),tour[1]));
+        day.append(t('Bir günün varsa:')+' ',external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(at[0]),t(tour[0])),' → ',external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(at[1]),t(tour[1])));
         const note=document.createElement('small');
-        note.textContent='Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.';
+        note.textContent=t('Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.');
         about.replaceChildren(title,...(text?[line,day]:[day,line]),note);
       }
       async function select(map,initial){
@@ -465,7 +468,7 @@
         setRouteCity?.(routeCity);
         setCampCity?.(routeCity);
         setCommentCity?.(routeCity);
-        for(const btn of picks.children)btn.setAttribute('aria-pressed',String(btn.textContent===map.city));
+        for(const btn of picks.children)btn.setAttribute('aria-pressed',String(btn.dataset.city===map.city));
         if(!map.groups){
           // Diğer şehirlerin durakları ancak bir şehir seçilince iner.
           try{
@@ -474,7 +477,7 @@
             Object.assign(map,found);
           }catch{
             cities=undefined;
-            if(chosen===map){localMap?.remove();localMap=undefined;about.hidden=true;body.textContent=map.city+' haritası yüklenemedi. Yeniden dene.'}
+            if(chosen===map){localMap?.remove();localMap=undefined;about.hidden=true;body.textContent=t('{city} haritası yüklenemedi. Yeniden dene.',{city:tCity(map.city,code)})}
             return;
           }
           if(chosen!==map)return;
@@ -485,11 +488,12 @@
         if(chosen!==map)return;
         localMap?.remove();
         describe(map);
-        localMap=cityMap(body,map,initial,ids);
+        localMap=cityMap(body,map,initial,ids,tCity(map.city,code));
       }
       for(const map of g.maps){
         const btn=document.createElement('button');
-        btn.textContent=map.city;
+        btn.textContent=tCity(map.city,code);
+        btn.dataset.city=map.city;
         btn.onclick=()=>select(map);
         picks.append(btn);
       }
@@ -499,7 +503,7 @@
     if(g.voyage){
       const sources=document.createElement('div');
       sources.className='reading';
-      sources.append('Şehir ve konum kaynakları',external(g.voyage,'Wikivoyage · '+g.city),external('https://www.openstreetmap.org/copyright','OpenStreetMap'));
+      sources.append(t('Şehir ve konum kaynakları'),external(g.voyage,'Wikivoyage · '+tCity(g.city,code)),external('https://www.openstreetmap.org/copyright','OpenStreetMap'));
       tastes.after(sources);
     }
     if(g.routes){
@@ -507,18 +511,18 @@
       box.id='rotalar';
       tastes.before(box);
       const jump=document.createElement('a');
-      jump.href='#rotalar';jump.textContent='Rotalar ↓';
+      jump.href='#rotalar';jump.textContent=t('Rotalar')+' ↓';
       jumps.querySelector('[href="#tatlar"]').before(jump);
-      routeMap(box,code,g.name,()=>routeCity).then(f=>{setRouteCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
+      routeMap(box,code,name,()=>routeCity).then(f=>{setRouteCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
     }
     if(g.camps){
       const box=document.createElement('section');
       box.id='kamp';
       tastes.before(box);
       const jump=document.createElement('a');
-      jump.href='#kamp';jump.textContent='Kamp ve karavan ↓';
+      jump.href='#kamp';jump.textContent=t('Kamp ve karavan')+' ↓';
       jumps.querySelector('[href="#tatlar"]').before(jump);
-      campMap(box,code,g.name,()=>routeCity).then(f=>{setCampCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
+      campMap(box,code,name,()=>routeCity).then(f=>{setCampCity=f;f(routeCity)}).catch(()=>{box.remove();jump.remove()});
     }
     const nav=guide.querySelector('nav');
     if(window.readerComments){
@@ -526,17 +530,17 @@
       box.id='oneriler';
       nav.before(box);
       const jump=document.createElement('a');
-      jump.href='#oneriler';jump.textContent='Öneriler ↓';
+      jump.href='#oneriler';jump.textContent=t('Öneriler')+' ↓';
       jumps.append(jump);
       setCommentCity=window.readerComments(box,code);
       setCommentCity(routeCity);
     }
-    nav.append(g.planned?'Bu ülkeyi henüz gezmedim, duraklar haritalar ve açık kaynaklar taranarak derlendi. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.');
+    nav.append(t(g.planned?'Bu ülkeyi henüz gezmedim, duraklar haritalar ve açık kaynaklar taranarak derlendi. Gitmeden önce ulaşımı, erişim koşullarını ve açılış saatlerini doğrula.':'Şehirler arası ulaşımı ve ziyaret saatlerini ayrıca kontrol et.'));
     const next=document.createElement('a');
     const group=codes.filter(k=>!!data[k].planned===!!g.planned);
     const nextCode=group[(group.indexOf(code)+1)%group.length];
     next.href=href(nextCode);
-    next.textContent='Sonraki rehber · '+data[nextCode].name+' →';
+    next.textContent=t('Sonraki rehber')+' · '+country(nextCode)+' →';
     nav.append(next);
     if(location.hash==='#haritalar'){
       const cover=guide.querySelector('figure img');
@@ -544,5 +548,5 @@
       if(cover && !cover.complete)cover.decode().then(reveal,reveal);
       else reveal();
     }
-  } catch { if(!guide?.dataset.code) (cards||guide).textContent='Rehber yüklenemedi. Sayfayı yenileyip tekrar dene.' }
+  } catch { if(!guide?.dataset.code) (cards||guide).textContent=t('Rehber yüklenemedi. Sayfayı yenileyip tekrar dene.') }
 })();

@@ -644,3 +644,9 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 #moved { background:var(--amber-wash); border-radius:18px; padding:16px 20px; margin-bottom:18px }
 #moved p { margin:6px 0 0; font-size:14px }
 #moved a { color:var(--sage-dark); font-weight:600 }
+.langs { width:min(100% - 40px, 1120px); margin:0 auto; padding-top:10px; display:flex; justify-content:flex-end; gap:4px }
+.langs a { display:inline-flex; align-items:center; gap:6px; min-height:28px; padding:0 8px; border-radius:14px; color:var(--ink-soft); font-size:12px; font-weight:600; text-decoration:none }
+.langs a:hover { color:var(--sage-dark) }
+.langs a[aria-current] { background:var(--sage-wash); color:var(--sage-dark) }
+.langs img { display:block; width:21px; height:14px; border-radius:2px; box-shadow:0 0 0 1px rgba(48,54,48,.14) }
+@media(max-width:820px){ .langs { justify-content:space-between } }

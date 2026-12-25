@@ -1,10 +1,10 @@
 async function initMap() {
   const get = id => document.getElementById(id);
-  const [data,guides] = await Promise.all(['countries.json','guides.json'].map(file=>fetch(file).then(r=>r.json())));
+  const [data,guides] = await Promise.all(['countries.json','guides.json'].map(file=>fetch(siteBase+file).then(r=>r.json())));
   const world = get("world");
   const legend = [...get("place").childNodes];
   const svg = name => document.createElementNS("http://www.w3.org/2000/svg",name);
-  const label = guide => guide.name + (guide.planned ? " · Gezeceğim" : " · Gezdim");
+  const label = guide => guide.shown + " · " + t(guide.planned ? "Gezeceğim" : "Gezdim");
   // Ülkenin en büyük parçasının ortası: uzak adalar ve tarih çizgisi merkezi kaydırmaz.
   const center = path => {
     const probe = svg("path");
@@ -22,7 +22,8 @@ async function initMap() {
     const path = svg("path");
     path.setAttribute("d",d);
     const guide = guides[code];
-    if (!guide) {
+    if (guide) guide.shown = tCountry(code,guide.name);
+    else {
       path.setAttribute("aria-hidden","true");
       world.append(path);
       continue;
@@ -40,7 +41,7 @@ async function initMap() {
     link.onblur = reset;
     rows.push(row);
   }
-  rows.sort((a,b) => a.guide.name.localeCompare(b.guide.name,"tr"));
+  rows.sort((a,b) => a.guide.shown.localeCompare(b.guide.shown,siteLang));
 
   // Klavye: harita tek sekme durağıdır, ülkeler arasında ok tuşlarıyla gezilir.
   const outline = svg("path"), ring = svg("circle");
@@ -81,20 +82,20 @@ async function initMap() {
     } else if (event.key === "Home") target = rows[0];
     else if (event.key === "End") target = rows.at(-1);
     else if (/^\p{L}$/u.test(event.key)) {
-      const letter = event.key.toLocaleLowerCase("tr"), start = rows.indexOf(current)+1;
-      target = [...rows.slice(start),...rows.slice(0,start)].find(row => row.guide.name.toLocaleLowerCase("tr").startsWith(letter));
+      const letter = event.key.toLocaleLowerCase(siteLang), start = rows.indexOf(current)+1;
+      target = [...rows.slice(start),...rows.slice(0,start)].find(row => row.guide.shown.toLocaleLowerCase(siteLang).startsWith(letter));
     } else return;
     event.preventDefault();
     target?.link.focus({preventScroll:true});
   };
 
   const visited = rows.filter(row => !row.guide.planned);
-  get("total").textContent = visited.length + " ülke";
+  get("total").textContent = t("{n} ülke",{n:visited.length});
   get("visited").replaceChildren(...visited.flatMap(({guide},i) => {
     const link = document.createElement("a");
     link.href = guideUrl(guide.name);
-    link.textContent = guide.name;
+    link.textContent = guide.shown;
     return i ? [" · ",link] : [link];
   }));
 }
-initMap().catch(() => document.getElementById("total").textContent = "Harita yüklenemedi.");
+initMap().catch(() => document.getElementById("total").textContent = t("Harita yüklenemedi."));
