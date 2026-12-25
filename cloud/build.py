@@ -88,7 +88,7 @@ def journal():
         put(name, text)
     put('gunluk.html', add_tags((OUT / 'gunluk.html').read_text(encoding='utf-8'), 'gunluk.html', site=HOST + '/'))
     put('gizlilik.html', add_tags((OUT / 'gizlilik.html').read_text(encoding='utf-8'), 'gizlilik.html'))
-    put('_headers', '/*\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n')
+    put('_headers', '/*\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000\n')
 
 
 if OUT.exists():

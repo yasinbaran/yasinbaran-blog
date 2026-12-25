@@ -14,7 +14,7 @@ const dir=mkdtempSync(join(tmpdir(),'hesap-'));
 const config=join(dir,'wrangler.json');
 const ownerPassword='yerel-sahip-parolasi';
 writeFileSync(config,JSON.stringify({name:'deneme',main:cloud+'worker.mjs',compatibility_date:'2026-01-01',
-  assets:{directory:cloud+'public',binding:'ASSETS',run_worker_first:['/','/api/*'],html_handling:'none'},
+  assets:{directory:cloud+'public',binding:'ASSETS',run_worker_first:['/','/gunluk.html','/gizlilik.html','/api/*'],html_handling:'none'},
   d1_databases:[{binding:'DB',database_name:'deneme',database_id:'00000000-0000-0000-0000-000000000000'}],
   vars:{PASSWORD_PEPPER:'yalnizca-yerel-deneme',OWNER_HASH:createHash('sha256').update(ownerPassword).digest('hex')}}));
 const env={...process.env,WRANGLER_SEND_METRICS:'false',CI:'1'};

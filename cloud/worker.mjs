@@ -29,6 +29,12 @@ async function question(env,instruction,input){
 const BLOG='https://baranlarinyasin.com';
 export default {async fetch(request,env) {
   const url=new URL(request.url);
+  // Parola yazılan sayfa şifresiz bağlantıyla açılmasın. Yerel deneme http kullanır.
+  if(url.protocol==='http:'&&!['127.0.0.1','localhost'].includes(url.hostname)){
+    url.protocol='https:';
+    return Response.redirect(url.href,301);
+  }
+  if(/^\/(?:gunluk|gizlilik)\.html$/.test(url.pathname))return env.ASSETS.fetch(request);
   if(url.pathname==='/')return Response.redirect(url.origin+'/gunluk.html',302);
   const headers={'Cache-Control':'private, no-store','X-Frame-Options':'DENY'};
   const send=(status,value)=>Response.json(typeof value==='string'?{error:value}:value,{status,headers});

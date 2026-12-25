@@ -8,6 +8,8 @@
     "binding": "ASSETS",
     "run_worker_first": [
       "/",
+      "/gunluk.html",
+      "/gizlilik.html",
       "/api/*"
     ],
     "html_handling": "none"
