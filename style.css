@@ -641,3 +641,6 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .comment-state:empty {display:none}
 #comments>div {padding:10px 0;border-top:1px solid var(--line)}
 #comments p {white-space:pre-line}
+#moved { background:var(--amber-wash); border-radius:18px; padding:16px 20px; margin-bottom:18px }
+#moved p { margin:6px 0 0; font-size:14px }
+#moved a { color:var(--sage-dark); font-weight:600 }

@@ -1,5 +1,7 @@
 window.journalAccount = refresh => {
   const el = id => document.getElementById(id);
+  // Eski adres, tarayıcıda kalan hesapsız günlükler taşınabilsin diye açık duruyor.
+  el('moved').hidden = !location.hostname.endsWith('.workers.dev');
   const lan = location.protocol === 'https:' && location.port === '8788';
   let mode = 'login';
   function setMode(next) {

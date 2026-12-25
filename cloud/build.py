@@ -15,7 +15,7 @@ from sayfalar import DOMAIN, SITE, add_tags, generate_guides, share_images, shar
 from yazilar import generate
 
 PAGES = '--pages' in sys.argv
-HOST = 'https://yasinbaran-journal.yasinbaran.workers.dev'
+HOST = 'https://gunluk.baranlarinyasin.com'
 OUT = ROOT / 'cloud' / ('pages-dist' if PAGES else 'public')
 # Yerel sunucudaki Qwen anlatımı yayında Cloudflare'e çevrilir.
 WORDS = [

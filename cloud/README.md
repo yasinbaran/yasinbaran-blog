@@ -1,6 +1,6 @@
 # Cloudflare sürümü
 
-[Canlı günlük](https://yasinbaran-journal.yasinbaran.workers.dev/gunluk.html) Cloudflare Workers, D1 ve Workers AI kullanır. Bu klasör kökteki yerel Node.js sunucusundan bağımsızdır. `main` dalına gönderim, `CLOUDFLARE_API_TOKEN` tanımlıysa günlüğü de yayınlar.
+[Canlı günlük](https://gunluk.baranlarinyasin.com/gunluk.html) Cloudflare Workers, D1 ve Workers AI kullanır. Bu klasör kökteki yerel Node.js sunucusundan bağımsızdır. `main` dalına gönderim, `CLOUDFLARE_API_TOKEN` tanımlıysa günlüğü de yayınlar.
 
 ## Kurulum
 
@@ -23,6 +23,10 @@ Günlük hesapları ve oturumları Cloudflare üzerinde kalır. GitHub Pages üz
 ## Günlüğün otomatik yayını
 
 `main` dalına yapılan gönderimler `.github/workflows/journal.yml` ile Worker'ı da yayınlar. Üç GitHub sırrı gerekir: `CLOUDFLARE_API_TOKEN` (Edit Cloudflare Workers izinleri, yalnızca bu hesap), `CLOUDFLARE_ACCOUNT_ID` ve `CLOUDFLARE_D1_ID`. Token yoksa iş uyarı verip yayını atlar. `schema.sql` otomatik çalışmaz. Şema değişirse önce onu elle uygula.
+
+## Günlük adresi
+
+`gunluk.baranlarinyasin.com`, Worker'a özel alan adı olarak bağlıdır. Alan adının DNS'i Cloudflare'dedir, blog kayıtları "DNS only" kalmalıdır. Bağlantı yerelden bir kez `npx wrangler deploy --domain gunluk.baranlarinyasin.com` ile kuruldu, otomatik yayın ona dokunmaz. Eski `workers.dev` adresi açık durur, çünkü hesapsız günlükler tarayıcıda o adrese bağlıdır. Orada `account.js` taşınma notunu gösterir.
 
 ## Yayın öncesi kontroller
 
