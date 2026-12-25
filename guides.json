@@ -663,6 +663,7 @@
     "maps": [
       {
         "city": "Valletta",
+        "mid": "11EFVKinnkKjLi7WNDmDfFMgkN7qjLrM",
         "groups": [
           [
             "Tarih ve kültür",
@@ -806,6 +807,7 @@
       },
       {
         "city": "Birgu",
+        "mid": "1a7IPS2BAveOg2MLtfEHRVDVrpBDe6QE",
         "groups": [
           [
             "Tarih ve kültür",
@@ -937,6 +939,7 @@
       },
       {
         "city": "Mdina",
+        "mid": "1aDfqfWcNKhL9RSlQztNYW7O74riOFlU",
         "groups": [
           [
             "Tarih ve kültür",
@@ -1080,10 +1083,12 @@
       },
       {
         "city": "Victoria (Gozo)",
+        "mid": "1K8JRtLCNYGsW-K9I0XXO-FeSYvxzvOI",
         "count": 23
       },
       {
         "city": "Marsaxlokk",
+        "mid": "1uAMxwTiGdorEgajCkxX5j4unpyPoZOA",
         "count": 22
       }
     ],
@@ -1130,6 +1135,7 @@
     "maps": [
       {
         "city": "Atina",
+        "mid": "1GwD1K0eC0NMj-DIDdCer-JGkyGqIsu8",
         "groups": [
           [
             "Tarih ve kültür",
@@ -1387,18 +1393,22 @@
       },
       {
         "city": "Selanik",
+        "mid": "1FIBDGTtTmTE6kQRq5Dh8UJS4izWKRnQ",
         "count": 21
       },
       {
         "city": "Nafplio",
+        "mid": "1THKW560D0cX7Ve6cLjSZl1k5on0AFbw",
         "count": 22
       },
       {
         "city": "Hanya",
+        "mid": "1mt8U7po4Lu-rOZUyOAvofaAzzNZy7E8",
         "count": 22
       },
       {
         "city": "Rodos",
+        "mid": "18c1JK4hIq4V9UBGZ9VARA88SfKxGnrQ",
         "count": 23
       }
     ],
@@ -1475,6 +1485,7 @@
     "maps": [
       {
         "city": "Roma",
+        "mid": "14qHUXuXx5rQBCleXxSLMEXq8Do_4AMk",
         "groups": [
           [
             "Tarih ve kültür",
@@ -1732,6 +1743,7 @@
       },
       {
         "city": "Floransa",
+        "mid": "1QzGXpZPwNzjkEqjCZ1xum59IuCmE0OM",
         "groups": [
           [
             "Tarih ve kültür",
@@ -1989,6 +2001,7 @@
       },
       {
         "city": "Venedik",
+        "mid": "1FAZMQXMJZLlttfon8V9KOfgEJleF3TU",
         "groups": [
           [
             "Tarih ve kültür",
@@ -2240,6 +2253,7 @@
       },
       {
         "city": "Milano",
+        "mid": "19j6Eun6meINRYrIRJj2i1P9tubFibWE",
         "groups": [
           [
             "Tarih ve kültür",
@@ -2491,18 +2505,22 @@
       },
       {
         "city": "Pisa",
+        "mid": "1-ZwdrYl7yyEzTJ0r9O_9LFd4GO7Zn_g",
         "count": 20
       },
       {
         "city": "Como",
+        "mid": "1L8E9tBJg15Z-bJbAItWVmFiptioQuXA",
         "count": 23
       },
       {
         "city": "Prato",
+        "mid": "1ZteXTj2tCbBQoJmbjFm9FI5WCEb3K4k",
         "count": 22
       },
       {
         "city": "Napoli",
+        "mid": "1wDEasXOzvn8shkiIe8p49mzh7uZ1aIo",
         "count": 23
       }
     ],
@@ -2561,6 +2579,7 @@
     "maps": [
       {
         "city": "Lizbon",
+        "mid": "1w2ug6ifzhCJWjzzRd6pr9TGRMrh6710",
         "groups": [
           [
             "Tarih ve kültür",
@@ -2818,6 +2837,7 @@
       },
       {
         "city": "Sintra",
+        "mid": "1Zq2Zq3z6gEW5yB4CRz3GXiBWIwELWlI",
         "groups": [
           [
             "Tarih ve kültür",
@@ -2967,14 +2987,17 @@
       },
       {
         "city": "Porto",
+        "mid": "1yo3qtuCVu9FFZmMRRRgBK6XnDYLvQJA",
         "count": 23
       },
       {
         "city": "Coimbra",
+        "mid": "1LbCK3m3TTU8n-KeqgnPNIj6tKXMWU4Y",
         "count": 22
       },
       {
         "city": "Aveiro",
+        "mid": "1UsL3lUBishf77VNqXJZL9noE-LagfpU",
         "count": 21
       }
     ],
@@ -3033,6 +3056,7 @@
     "maps": [
       {
         "city": "Barselona",
+        "mid": "11K85asfXgbcHgTAlE7gOP9HXa0g53yQ",
         "groups": [
           [
             "Tarih ve kültür",
@@ -3290,6 +3314,7 @@
       },
       {
         "city": "Madrid",
+        "mid": "1jHoLQCDev-s_4lx7Ozd3BZFlB0MTdyg",
         "groups": [
           [
             "Tarih ve kültür",
@@ -3547,6 +3572,7 @@
       },
       {
         "city": "Sevilla",
+        "mid": "1vdvgiRSEpirAxp3krCHY40MmFAgWlH0",
         "groups": [
           [
             "Tarih ve kültür",
@@ -3804,14 +3830,17 @@
       },
       {
         "city": "Málaga",
+        "mid": "1qG0C-Gjr-7Heef1OJxL0MGHg6aExZ8Y",
         "count": 23
       },
       {
         "city": "Granada",
+        "mid": "1Gl0mZD4ZTeQft7PjF2W9bF7h7GdcvDI",
         "count": 23
       },
       {
         "city": "Valencia",
+        "mid": "11Vk5wM8W1XSJA-z-OChCwGYdKMv5qNw",
         "count": 22
       }
     ],
@@ -3862,6 +3891,7 @@
     "maps": [
       {
         "city": "Paris",
+        "mid": "1T9PG1Sp5nanSS3GesQyvG42RVbxE9E0",
         "groups": [
           [
             "Tarih ve kültür",
@@ -4113,22 +4143,27 @@
       },
       {
         "city": "Strazburg",
+        "mid": "1ZJKpySR_7mbEinbhcdGsO9lGTONztIw",
         "count": 23
       },
       {
         "city": "Colmar",
+        "mid": "1aYWU-H2_AvP7AEoPOJs0rfuWukYLTNk",
         "count": 21
       },
       {
         "city": "Lyon",
+        "mid": "19Aeb_jnZnrkctfB9waWVQteSEGYB_RE",
         "count": 23
       },
       {
         "city": "Bordeaux",
+        "mid": "1k9vcT71y_ien4mov9tX2jnGV7szRvJs",
         "count": 20
       },
       {
         "city": "Nice",
+        "mid": "1SOgkKH5slRlLZpPfXznmIuoUfDs7uUQ",
         "count": 23
       }
     ],
@@ -4179,6 +4214,7 @@
     "maps": [
       {
         "city": "Brüksel",
+        "mid": "1SvYN1HxYc7feN87rVjt66PZYv_F7jsU",
         "groups": [
           [
             "Tarih ve kültür",
@@ -4424,6 +4460,7 @@
       },
       {
         "city": "Brugge",
+        "mid": "10d_5B75eCS777mZXiJnDzMG7drVlniw",
         "groups": [
           [
             "Tarih ve kültür",
@@ -4675,6 +4712,7 @@
       },
       {
         "city": "Gent",
+        "mid": "1GyZWW3YSUeop8Uh7A0keDrevlvF6flE",
         "groups": [
           [
             "Tarih ve kültür",
@@ -4920,10 +4958,12 @@
       },
       {
         "city": "Anvers",
+        "mid": "1RYfLsxiB35YmxtNL1npzqTb3-j9MYFs",
         "count": 23
       },
       {
         "city": "Leuven",
+        "mid": "1HvigCSrnU_BwqgB1wKx7EVRPwlcZCJs",
         "count": 23
       }
     ],
@@ -4972,6 +5012,7 @@
     "maps": [
       {
         "city": "Ohri",
+        "mid": "1Ss90HTE8MyclZbRqChp_5oBkVpZuQ7g",
         "groups": [
           [
             "Tarih ve kültür",
@@ -5109,22 +5150,27 @@
       },
       {
         "city": "Üsküp",
+        "mid": "1j9TT_nkCEkghZuaY-ODAoOFJmn9GTP8",
         "count": 23
       },
       {
         "city": "Bitola",
+        "mid": "1P8iohEkRbK4kG_5Ml0u28Ke9XW4SvEA",
         "count": 20
       },
       {
         "city": "Tetovo",
+        "mid": "1lnX1LmliPpLh_F2wg6B5l0gLZfCiLrs",
         "count": 19
       },
       {
         "city": "Mavrovo",
+        "mid": "1kzyhri0e7ZDflRy3fAJUXI2j1TDGMCE",
         "count": 11
       },
       {
         "city": "Struga",
+        "mid": "14AkIAGsGDP_8WZzegMWpU2ykns_DWxg",
         "count": 16
       }
     ],
@@ -5165,6 +5211,7 @@
     "maps": [
       {
         "city": "Berat",
+        "mid": "166IGhvGzDat5r28fX62ZlrfNkltuu8E",
         "groups": [
           [
             "Tarih ve kültür",
@@ -5314,18 +5361,22 @@
       },
       {
         "city": "Tiran",
+        "mid": "14mY6ICekxEYK2pTcYLhsAFB7b3TQk8E",
         "count": 23
       },
       {
         "city": "Gjirokastër",
+        "mid": "1Diri4Xf6ym_y6REraN6CJa5HW2ZYD94",
         "count": 20
       },
       {
         "city": "İşkodra",
+        "mid": "120-LBUu_a9_4dcW1wjTVM7ahE4XgMHA",
         "count": 23
       },
       {
         "city": "Dıraç",
+        "mid": "1GuuED2SjpW2kvJMIYhLHOMFlAwdKmm8",
         "count": 23
       },
       {
@@ -10130,7 +10181,7 @@
     "maps": [
       {
         "city": "Londra",
-        "mid": "1hqM8_LCQrJxlA4IpeAKwMYZm5yaRnRI",
+        "list": true,
         "groups": [
           [
             "Tarih ve kültür",

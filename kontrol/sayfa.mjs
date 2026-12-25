@@ -2,7 +2,7 @@
 // Kullanım: node kontrol/sayfa.mjs (önce python3 cloud/build.py --pages). Chrome başka yerdeyse CHROME değişkenini ver.
 import {spawn} from 'node:child_process';
 import {createServer} from 'node:http';
-import {existsSync,mkdtempSync,readFileSync,rmSync,statSync} from 'node:fs';
+import {existsSync,mkdtempSync,readdirSync,readFileSync,rmSync,statSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {extname,join,normalize} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -95,10 +95,28 @@ try{
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
   }
 
+  let linked=0;
   await open('rehber/yunanistan.html?sehir=Selanik',true);
   await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
 
   await until('rotalar şehre göre süzülmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Selanik çevresi')&&document.querySelectorAll('#rotalar .atlas-list button').length>0`);
+  const listed=`(document.querySelector('#haritalar .atlas-actions a').href.match(/map_action=shortlist&place_ids=(.+)$/)?.[1].split(',').length??0)`;
+  const allGuides=JSON.parse(readFileSync(join(site,'guides.json')));
+  for(const file of readdirSync(join(site,'rehber')).filter(name=>name.endsWith('.html'))){
+    const code=readFileSync(join(site,'rehber',file),'utf8').match(/id="guide"[^>]*data-code="([A-Z]{3})"/)?.[1];
+    for(const {city,mid} of allGuides[code]?.maps||[])if(mid){
+      await open('rehber/'+file+'?sehir='+encodeURIComponent(city));
+      await until('harita düğmesi şehrin Google haritasını açmıyor',`document.querySelector('#haritalar .atlas-actions a').textContent==='${city} haritasını aç ↗'&&document.querySelector('#haritalar .atlas-actions a').href==='https://www.google.com/maps/d/viewer?mid=${mid}'`);
+      await run(`document.querySelectorAll('#haritalar .atlas .map-picks button')[1].click()`);
+      await until('kategori seçilince düğme şehrin haritasını açmıyor',`document.querySelector('#haritalar .atlas-actions a').href.endsWith('mid=${mid}')`);
+      linked++;
+    }
+  }
+  await open('rehber/almanya.html?sehir=Berlin',true);
+  await until('haritası olmayan şehrin düğmesi sitedeki büyük haritayı açmıyor',`document.querySelector('#haritalar .atlas-actions a').textContent==='Berlin haritasını aç ↗'&&document.querySelector('#haritalar .atlas-actions a').href.includes('mod=harita')`);
+  await open('rehber/birlesik-krallik.html?sehir=Londra',true);
+  await until('harita düğmesi Google Maps listesi açmıyor',listed+'>1&&'+listed+'<=20');
+  await open('rehber/yunanistan.html?sehir=Selanik',true);
   const camp=city=>`document.querySelector('#kamp .route-scope')?.textContent.startsWith('${city} çevresi')&&document.querySelectorAll('#kamp .atlas-list button').length>0&&document.querySelectorAll('#kamp .leaflet-marker-icon').length>0`;
   await until('kamp alanları şehre göre süzülmedi',camp('Selanik'));
   await until('kamp bağlantısı yok',`!!document.querySelector('.quicklinks a[href="#kamp"]')`);
@@ -118,6 +136,7 @@ try{
     if(!text.includes(expected))errors.push(where+' yanıtı beklenmedik: '+text.replace(/\s+/g,' ').slice(0,140));
     if(banned&&text.includes(banned))errors.push(where+' yanıtında olmamalı: '+banned);
   }
+  console.log('Google haritasına bağlı şehir: '+linked);
   console.log('Yasin AI: '+questions.length+' soru soruldu');
   socket.close();
 }catch(error){errors.push(error.message)}
