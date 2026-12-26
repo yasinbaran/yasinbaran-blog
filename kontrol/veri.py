@@ -121,6 +121,11 @@ def site(data):
     count = 0
     for name, page in pages.items():
         check(page.titles == 1, name + ': başlık yok veya birden fazla')
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', files[name].read_text(encoding='utf-8')):
+            try:
+                check(json.loads(block)['@graph'], name + ': schema.org bilgisi boş')
+            except ValueError:
+                check(False, name + ': schema.org bilgisi okunamıyor')
         check(len(page.ids) == len(set(page.ids)), name + ': yinelenen id')
         for link in page.links:
             if link.startswith(SITE):

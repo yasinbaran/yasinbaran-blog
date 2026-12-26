@@ -379,7 +379,7 @@
     }
     if(standalone)document.body.classList.add('map-only');
     if(g.planned)document.querySelector('.itinerary > a').href=pages+'kesifler.html#planlar';
-    document.title=t('{name} gezi rehberi',{name})+' — Yasin Baran';
+    document.title=t(g.routes?'{name} gezi rehberi: gezilecek yerler ve rotalar':'{name} gezi rehberi: gezilecek yerler',{name})+' — Yasin Baran';
     guide.innerHTML='<header><small></small><h1></h1><p></p></header><figure><img><figcaption></figcaption></figure><nav class="tools"></nav>';
     guide.querySelector('small').textContent=t(g.planned?'GEZECEĞİM':'GEZDİM')+' · '+t('{n} ŞEHİR',{n:g.maps.length})+' · '+t('{n} NOKTA',{n:g.maps.reduce((sum,m)=>sum+(m.count??m.groups.reduce((n,group)=>n+group[2].length,0)),0)});
     guide.querySelector('h1').textContent=name;

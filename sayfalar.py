@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent
 DOMAIN = 'baranlarinyasin.com'
 SITE = 'https://' + DOMAIN + '/'
 SHARE = 'paylasim.jpg'
+PROFILES = ['https://github.com/yasinbaran', 'https://www.linkedin.com/in/yasinbaran/', 'https://www.instagram.com/baranlarinyasin/', 'https://www.youtube.com/channel/UCwLr0K66ILVKxOx46y0lSNw']
 PAGES = ('index', 'kesifler', 'projeler', 'about', 'gizlilik', 'gunluk', 'rehber')
 
 
@@ -23,6 +24,31 @@ def slug(name):
     name = unicodedata.normalize('NFD', name.lower())
     name = ''.join(c for c in name if not unicodedata.combining(c)).replace('ı', 'i')
     return re.sub(r'[^a-z0-9]+', '-', name).strip('-')
+
+
+def data(kind, path, title, dil=Dil(), **more):
+    """Arama motorlarının okuduğu schema.org bilgisi. Yalnızca sayfada da yazan bilgiler girer."""
+    folder = dil.lang + '/' if dil.base else ''
+    person = {
+        '@type': 'Person', '@id': SITE + '#yasin', 'name': 'Yasin Baran', 'url': SITE + folder + 'about.html', 'jobTitle': dil.t('Yazılım mühendisi'),
+        'worksFor': {'@type': 'Organization', 'name': 'Green Digital Studio', 'url': 'https://greendigitalstudio.com'},
+        'sameAs': PROFILES,
+    }
+    url = SITE + path
+    if kind == 'WebSite':
+        items = [{'@type': 'WebSite', 'name': 'Yasin Baran', 'url': SITE, 'inLanguage': dil.lang, 'publisher': {'@id': person['@id']}, **more}, person]
+    elif kind == 'ProfilePage':
+        items = [{'@type': 'ProfilePage', 'url': url, 'inLanguage': dil.lang, 'mainEntity': {'@id': person['@id']}, **more}, person]
+    else:
+        parent, name = (('yazilar', 'Yazılar') if kind == 'BlogPosting' else ('kesifler', 'Keşifler'))
+        items = [
+            {'@type': kind, 'headline': title, 'url': url, 'mainEntityOfPage': url, 'inLanguage': dil.lang, 'author': {'@id': person['@id']}, **more},
+            person,
+            {'@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': dil.t(name), 'item': SITE + folder + parent + '.html'},
+                {'@type': 'ListItem', 'position': 2, 'name': more['about']['name'] if 'about' in more else title, 'item': url}]},
+        ]
+    return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': items}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
 
 
 def tags(title, summary, path, kind='website', image=SHARE, alt='Dağların arasında gün batımında park etmiş bir karavan', site=SITE, lang='tr'):
@@ -44,7 +70,11 @@ def add_tags(html, path, site=SITE, dil=Dil()):
     """Elle yazılmış bir sayfaya kendi başlığından ve açıklamasından etiket ekler."""
     title = unescape(re.search(r'<title>(.*?)</title>', html)[1])
     summary = unescape(re.search(r'<meta name="description" content="([^"]*)">', html)[1])
-    return html.replace('</title>', '</title>\n  ' + tags(title, summary, path, site=site, lang=dil.lang, alt=dil.t('Dağların arasında gün batımında park etmiş bir karavan')), 1)
+    extra = tags(title, summary, path, site=site, lang=dil.lang, alt=dil.t('Dağların arasında gün batımında park etmiş bir karavan'))
+    kind = {'': 'WebSite', 'index.html': 'WebSite', 'about.html': 'ProfilePage'}.get(path.split('/')[-1])
+    if kind and site == SITE:
+        extra += '\n  ' + data(kind, path, title, dil, description=summary)
+    return html.replace('</title>', '</title>\n  ' + extra, 1)
 
 
 def nested(html, deep=False):
@@ -95,7 +125,9 @@ def city_groups(code, guide):
 
 def summary_of(code, guide, dil):
     if dil.lang != 'tr':
-        return dil.t('{name}: {cities} için şehir haritaları, rotalar ve kamp alanları.', name=dil.country(code, guide['name']), cities=', '.join(dil.city(city['city'], code) for city in guide['maps'][:3]))
+        extra = {(1, 1): 'Yürüyüş ve bisiklet rotaları, kamp alanları, yerel tatlar.', (1, 0): 'Yürüyüş ve bisiklet rotaları, yerel tatlar.', (0, 1): 'Kamp alanları, yerel tatlar.', (0, 0): 'Yerel tatlar.'}[bool(guide.get('routes')), bool(guide.get('camps'))]
+        title = dil.text(guide['title']).rstrip('.')
+        return ' '.join(filter(None, [dil.t('{name} gezi rehberi: {cities}. Harita.', name=dil.country(code, guide['name']), cities=', '.join(dil.city(city['city'], code) for city in guide['maps'][:3])), dil.t(extra), title + '.' if title else '']))
     names = [city['city'] for city in guide['maps']]
     kind = 'gezi planı taslağı' if draft(guide) else 'gezi planı' if guide.get('planned') else 'gezi rehberi'
     parts = ['şehir haritaları' if len(names) > 1 else 'şehir haritası'] + ['yürüyüş ve bisiklet rotaları'] * bool(guide.get('routes')) + ['kamp ve karavan alanları'] * bool(guide.get('camps'))
@@ -165,11 +197,12 @@ def generate_guides(template, out, dil=Dil()):
         if path in paths.values():
             raise ValueError('Aynı adrese düşen iki ülke var: ' + path)
         paths[code] = path
-        title, summary = dil.t('{name} gezi rehberi', name=dil.country(code, guide['name'])), summary_of(code, guide, dil)
+        title, summary = dil.t('{name} gezi rehberi: gezilecek yerler ve rotalar' if guide.get('routes') else '{name} gezi rehberi: gezilecek yerler', name=dil.country(code, guide['name'])), summary_of(code, guide, dil)
         cities = [about for _, about, _ in city_groups(code, guide) if about]
         # guides.json içinde "reviewed" tarihi olmayan planlar arama sonuçlarına girmez.
         robots = '<meta name="robots" content="noindex, follow">' if draft(guide) or not dil.text(guide['title']) else ''
         head = tags(title, summary, (dil.lang + '/' if dil.base else '') + path, 'article', 'paylasim/' + code + '.jpg', dil.city(guide['city'], code) + ' · ' + dil.country(code, guide['name']), lang=dil.lang)
+        head += '\n  ' + data('Article', (dil.lang + '/' if dil.base else '') + path, title, dil, description=summary, image=SITE + 'paylasim/' + code + '.jpg', about={'@type': 'Country', 'name': dil.country(code, guide['name'])}, **({'dateModified': guide['reviewed']} if guide.get('reviewed') else {}))
         page = nested(template, deep=bool(dil.base))
         if dil.base:
             words = json.dumps(dil.guide_words(code, guide, cities), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')

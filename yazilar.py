@@ -11,7 +11,7 @@ from shutil import copy2
 import re
 
 from diller import Dil
-from sayfalar import SITE, nested, tags
+from sayfalar import SHARE, SITE, data, nested, tags
 
 ROOT = Path(__file__).resolve().parent
 MONTHS = 'Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
@@ -112,7 +112,7 @@ def read(path, base=None):
     }
 
 
-def page(template, title, summary, main, path, kind='website', dil=Dil()):
+def page(template, title, summary, main, path, kind='website', dil=Dil(), post=None):
     """projeler.html sayfasının üst ve alt bölümünü kullanır, böylece menü tek yerde kalır."""
     head, rest = template.split('<main', 1)
     foot = rest.split('</main>', 1)[1]
@@ -121,6 +121,8 @@ def page(template, title, summary, main, path, kind='website', dil=Dil()):
         '<link rel="alternate" type="application/rss+xml" title="Yasin Baran — %s" href="feed.xml">' % dil.t('Yazılar'),
         tags(title, summary, (dil.lang + '/' if dil.base else '') + path, kind, lang=dil.lang, alt=dil.t('Dağların arasında gün batımında park etmiş bir karavan')),
     ]
+    if post:
+        extra.append(data('BlogPosting', (dil.lang + '/' if dil.base else '') + path, title, dil, description=summary, datePublished=str(post['day']), image=SITE + SHARE))
     head = re.sub(r'<meta name="description"[^>]*>', lambda m: '<meta name="description" content="' + escape(summary) + '">\n  ' + '\n  '.join(extra), head)
     head = head.replace(' active" aria-current="page"', '"')
     head = head.replace('class="nav-link" href="yazilar.html"', 'class="nav-link active" aria-current="page" href="yazilar.html"')
@@ -179,7 +181,7 @@ def generate(template, out, drafts=False, dil=Dil()):
 </div>
 </article>
 </main>''' % (t('Yazılar'), escape(post['topic']), label, escape(post['title']), escape(post['summary']), post['day'], when, minutes, post['body'])
-        (out / path).write_text(page(template, post['title'], post['summary'], main, path, 'article', dil), encoding='utf-8')
+        (out / path).write_text(page(template, post['title'], post['summary'], main, path, 'article', dil, post), encoding='utf-8')
         moment = datetime(post['day'].year, post['day'].month, post['day'].day, 9, tzinfo=timezone.utc)
         items.append('<item><title>%s</title><link>%s</link><guid>%s</guid><pubDate>%s</pubDate><description>%s</description></item>' % (
             escape(post['title']), site + path, site + path, format_datetime(moment), escape(post['summary'])))
@@ -191,7 +193,7 @@ def generate(template, out, drafts=False, dil=Dil()):
 %s
 <a class="text-link" href="feed.xml">%s</a>
 </main>''' % (t('NOT DEFTERİ'), t('Yazılar'), t('Yazılımdan, yoldan ve hareketten notlar.'), listing, t('RSS ile takip et'))
-    (out / 'yazilar.html').write_text(page(template, t('Yazılar'), summary, main, 'yazilar.html', dil=dil), encoding='utf-8')
+    (out / 'yazilar.html').write_text(page(template, t('Yazılar: yazılım, seyahat ve koşu'), summary, main, 'yazilar.html', dil=dil), encoding='utf-8')
     (out / 'feed.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Yasin Baran — %s</title><link>%syazilar.html</link><description>%s</description><language>%s</language>\n%s\n</channel></rss>\n' % (
         t('Yazılar'), site, escape(summary), dil.lang, '\n'.join(items)), encoding='utf-8')
     return posts
