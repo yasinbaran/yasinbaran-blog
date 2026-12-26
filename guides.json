@@ -21938,8 +21938,6 @@
   "TUR": {
     "name": "Türkiye",
     "city": "Ankara",
-    "planned": true,
-    "region": "Asya",
     "flag": "🇹🇷",
     "aliases": [
       "Türkiye",
@@ -21962,7 +21960,7 @@
       [
         "Ankara",
         "Kurtuluş Savaşı Müzesi",
-        "Hacı Bayram Mosque",
+        "Hacı Bayram Camii",
         "1920’de açılan ilk Meclis binasını gez. Ulus’tan yürüyüp Augustus Tapınağı’nın yanı başındaki 15. yüzyıl camisine ulaş."
       ],
       [
