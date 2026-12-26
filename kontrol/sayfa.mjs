@@ -54,6 +54,12 @@ try{
   socket.onmessage=({data})=>{
     const {id:key,result,method,params}=JSON.parse(data);
     if(key){pending.get(key)?.(result||{});pending.delete(key)}
+    // Tema denemesinde iki gerçek adres, üretilen dosyalardan yanıtlanır; ağa çıkılmaz.
+    const live=method==='Fetch.requestPaused'&&where==='tema'&&new URL(params.request.url);
+    if(live&&/(^|\.)baranlarinyasin\.com$/.test(live.hostname)){
+      const file=join(live.hostname.startsWith('gunluk.')?journal:site,live.pathname), found=existsSync(file)&&statSync(file).isFile();
+      return send('Fetch.fulfillRequest',{requestId:params.requestId,responseCode:found?200:404,responseHeaders:[{name:'Content-Type',value:types[extname(file)]||'text/plain'}],body:found?readFileSync(file).toString('base64'):''}).catch(()=>{});
+    }
     // Dış adresler (harita görüntüleri, Worker) kontrolü etkilemesin.
     if(method==='Fetch.requestPaused')send(params.request.url.startsWith(base)||params.request.url.startsWith('data:')?'Fetch.continueRequest':'Fetch.failRequest',{requestId:params.requestId,...(params.request.url.startsWith(base)?{}:{errorReason:'BlockedByClient'})}).catch(()=>{});
     if(method==='Runtime.exceptionThrown')errors.push(where+': '+(params.exceptionDetails.exception?.description||params.exceptionDetails.text).split('\n')[0]);
@@ -173,6 +179,29 @@ try{
     for(const view of ['weekly','stats']){await run(`document.querySelector('#${view}-tab').click()`);await problem(view)}
     await run('localStorage.clear()');
   }
+
+  // Tema seçimi blog ile Günlük arasında ortak olmalı.
+  where='tema';
+  const blog='https://baranlarinyasin.com/', diary='https://gunluk.baranlarinyasin.com/';
+  const theme=async(address,expected,step)=>{
+    await send('Page.navigate',{url:address});
+    await until('tema: sayfa açılmadı '+address,`location.href===${JSON.stringify(address)}&&document.readyState==='complete'`);
+    const dark=await run(`document.body.classList.contains('dark-theme')`);
+    if(dark!==expected)errors.push('tema: '+step);
+  };
+  const press=()=>run(`document.querySelector('[data-theme-toggle]').click()`);
+  await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:'light'}]});
+  await theme(diary+'gunluk.html',false,'ilk açılış açık değil');
+  await run(`localStorage.setItem('yasinbaran-theme','light')`);
+  await theme(blog+'index.html',false,'blog açık başlamadı');
+  await run(`localStorage.setItem('yasinbaran-theme','dark')`);
+  await theme(blog+'index.html',true,'blogdaki eski seçim korunmadı');
+  await theme(diary+'gunluk.html',true,'blogdaki koyu tema Günlük’e geçmedi');
+  await theme(diary+'de/gunluk.html',true,'koyu tema Almanca Günlük’e geçmedi');
+  await press();
+  await theme(blog+'en/index.html',false,'Günlük’teki açık tema bloga geçmedi');
+  await press();
+  await theme(diary+'gizlilik.html',true,'blogdaki ikinci seçim Günlük’e geçmedi');
 
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
   await open('index.html');

@@ -89,16 +89,31 @@ window.tArea = (place, code) => {
   });
 
   function initializeTheme() {
-    const savedTheme = localStorage.getItem(THEME_KEY);
-    if (savedTheme ? savedTheme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) document.body.classList.add("dark-theme");
-    updateThemeButtons();
+    applyTheme();
+    // Geri tuşuyla hafızadan açılan sayfa da son seçimi göstersin.
+    window.addEventListener("pageshow", (event) => { if (event.persisted) applyTheme(); });
     document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
       button.addEventListener("click", () => {
-        document.body.classList.toggle("dark-theme");
-        localStorage.setItem(THEME_KEY, document.body.classList.contains("dark-theme") ? "dark" : "light");
-        updateThemeButtons();
+        saveTheme(document.body.classList.contains("dark-theme") ? "light" : "dark");
+        applyTheme();
       });
     });
+  }
+
+  // Blog ve Günlük ayrı adreslerde; localStorage paylaşılmadığı için seçim ortak çerezde de durur.
+  function saveTheme(theme) {
+    localStorage.setItem(THEME_KEY, theme);
+    const shared = /(^|\.)baranlarinyasin\.com$/.test(location.hostname) ? "; Domain=baranlarinyasin.com; Secure" : "";
+    document.cookie = THEME_KEY + "=" + theme + "; Path=/; Max-Age=31536000; SameSite=Lax" + shared;
+  }
+
+  function applyTheme() {
+    const shared = document.cookie.match(/(?:^|; )yasinbaran-theme=(dark|light)/)?.[1];
+    const theme = shared || localStorage.getItem(THEME_KEY);
+    // Günlük'ün çerezden önceki kendi seçimi blogunkini ezmesin; ortak seçim yoksa blog belirler.
+    if (theme && (shared || !location.hostname.startsWith("gunluk."))) saveTheme(theme);
+    document.body.classList.toggle("dark-theme", theme ? theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches);
+    updateThemeButtons();
   }
 
   // Açık dil menüsü dışarı dokununca veya Esc ile kapanır.
