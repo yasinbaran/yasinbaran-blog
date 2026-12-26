@@ -15,7 +15,7 @@ from sayfalar import SITE, nested, tags
 
 ROOT = Path(__file__).resolve().parent
 MONTHS = 'Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık'.split()
-DATES = {'tr': '{d} {m} {y}', 'en': '{d} {m} {y}', 'es': '{d} de {m} de {y}', 'de': '{d}. {m} {y}', 'pt': '{d} de {m} de {y}'}
+DATES = {'tr': '{d} {m} {y}', 'en': '{d} {m} {y}', 'es': '{d} de {m} de {y}', 'de': '{d}. {m} {y}', 'pt': '{d} de {m} de {y}', 'it': '{d} {m} {y}'}
 IMAGE = re.compile(r'!\[([^\]]*)\]\(([^)\s]+)\)')
 
 

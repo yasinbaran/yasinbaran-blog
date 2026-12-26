@@ -14,8 +14,8 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parent
-LANGS = {'tr': 'Türkçe', 'en': 'English', 'es': 'Español', 'de': 'Deutsch', 'pt': 'Português'}
-LOCALES = {'tr': 'tr_TR', 'en': 'en_GB', 'es': 'es_ES', 'de': 'de_DE', 'pt': 'pt_PT'}
+LANGS = {'tr': 'Türkçe', 'en': 'English', 'es': 'Español', 'de': 'Deutsch', 'pt': 'Português', 'it': 'Italiano'}
+LOCALES = {'tr': 'tr_TR', 'en': 'en_GB', 'es': 'es_ES', 'de': 'de_DE', 'pt': 'pt_PT', 'it': 'it_IT'}
 OTHERS = [lang for lang in LANGS if lang != 'tr']
 PAGES = ('index', 'kesifler', 'projeler', 'about')
 

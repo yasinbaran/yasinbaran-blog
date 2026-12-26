@@ -60,6 +60,6 @@ Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri b
 
 ## Diller
 
-Türkçe sayfalar sitenin kökünde durur. İngilizce, İspanyolca, Almanca ve Portekizce sayfaları `cloud/build.py --pages` yayın sırasında `/en/`, `/es/`, `/de/` ve `/pt/` klasörlerine üretir; depoda tutulmazlar. Yerelde görmek için komutu çalıştırıp `cloud/pages-dist` klasörünü aç.
+Türkçe sayfalar sitenin kökünde durur. İngilizce, İspanyolca, Almanca, Portekizce ve İtalyanca sayfaları `cloud/build.py --pages` yayın sırasında `/en/`, `/es/`, `/de/`, `/pt/` ve `/it/` klasörlerine üretir; depoda tutulmazlar. Yerelde görmek için komutu çalıştırıp `cloud/pages-dist` klasörünü aç.
 
-Çeviriler `diller/` klasöründedir: `Türkçe | İngilizce | İspanyolca | Almanca | Portekizce`. Türkçe bir metni değiştirince ilgili satırı da değiştir. Menü ve sayfa metinlerinden biri çevrilmemişse yayın durur ve eksik metni yazar. Tanıtım metni çevrilmemiş ülke rehberleri o dilde aramaya kapalıdır. Günlük ve Gizlilik şimdilik yalnızca Türkçedir.
+Çeviriler `diller/` klasöründedir: `Türkçe | İngilizce | İspanyolca | Almanca | Portekizce | İtalyanca`. Türkçe bir metni değiştirince ilgili satırı da değiştir. Menü ve sayfa metinlerinden biri çevrilmemişse yayın durur ve eksik metni yazar. Tanıtım metni çevrilmemiş ülke rehberleri o dilde aramaya kapalıdır. Günlük ve Gizlilik şimdilik yalnızca Türkçedir.

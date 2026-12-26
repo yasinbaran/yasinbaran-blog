@@ -101,6 +101,31 @@
         [/\bonde.*\b(vive|mora|e|nasceu)\b|\bistambul\b/, 'O Yasin é de Yozgat e vive em Istambul.', 'about'],
         [/\b(linguas?|idiomas?|ingles)\b/, 'O Yasin fala inglês como língua estrangeira.', 'about'],
         [/\b(favorit|preferid)/, 'De todos os lugares que viu, o Yasin gosta mais de Espanha e Itália. A sua rota favorita é Itália, Suíça, Alsácia-Lorena, Portugal e Espanha.', 'kesifler']]
+    },
+    it: {
+      unknown: 'Non conosco la risposta, sul sito non c’è. Puoi chiedere di viaggi, lavoro, sport, formazione o progetti.',
+      guess: 'Non conosco la risposta esatta. L’informazione più vicina è: ', wait: 'Cerco l’argomento della tua domanda…',
+      been: 'Yasin ha già visitato questo paese: {country}.', plan: 'È nella lista di Yasin: {country}.', open: 'Apri la guida: {country} →', list: 'Yasin ha visitato {n} paesi: ', all: 'Tutti i viaggi →',
+      topics: [
+        ['presenta ciao biograf parlami', 'Yasin Baran è ingegnere del software, viaggiatore e atleta tesserato, e cofondatore di Green Digital Studio. Nel tempo libero corre sui sentieri, viaggia in camper e suona l’ukulele.', 'about'],
+        ['paes viagg visitat visto mondo mappa', '', 'kesifler'],
+        ['campegg camper roulotte natura vacanz', 'Yasin ama viaggiare con il suo camper, camminare e campeggiare. Per lui il bello è potersi fermare dove qualcosa lo incuriosisce.', 'kesifler'],
+        ['lavor mestiere profession carriera ingegner software programm java spring oracle tecnolog esperienz', 'Yasin sviluppa software da oltre dieci anni. Come ingegnere senior lavora con Java, Spring Boot, Oracle e tecnologie web.', 'about'],
+        ['progett portfolio github creato', 'Tra i progetti di Yasin ci sono Green Digital Studio, Studio B Ambiance e il Diario di consapevolezza di questo sito.', 'projeler'],
+        ['green agenzia aziend studio fondator automaz seo', 'Yasin è cofondatore di Green Digital Studio. Il team crea applicazioni web e mobili e si occupa di SEO, automazione e intelligenza artificiale.', 'projeler'],
+        ['youtube canale video ambiance', 'Studio B Ambiance è il canale YouTube dove Yasin condivide i suoi video. Vuole farne uno studio creativo con uno stile proprio.', 'projeler'],
+        ['diario consapevol abitudin medita yama niyama', 'Yasin ha creato un diario con 32 domande per osservare abitudini e relazioni. Puoi averne uno anche tu. È in turco.', 'gunluk'],
+        ['sport corr corsa biciclett ciclis triathlon duathlon yoga allena trail', 'Yasin è un atleta della Federazione turca di triathlon. Corre lunghe distanze e sui sentieri, va in bicicletta e si allena per il duathlon. Yoga e mobilità fanno parte della sua routine.', 'about'],
+        ['scuola universit studi istruzione formazione laurea', 'Yasin ha studiato Ingegneria informatica all’Università Ondokuz Mayıs e ha completato la formazione pedagogica all’Università di Marmara. Studia Insegnamento di educazione fisica e sport all’Università Çanakkale Onsekiz Mart.', 'about'],
+        ['instagram contatt social linkedin seguire mail', 'Trovi Yasin su Instagram come @baranlarinyasin. LinkedIn e altri collegamenti sono nella pagina Chi sono.', 'about'],
+        ['hobby passatemp musica strumento ukulele', 'Yasin suona l’ukulele, realizza video e ama passare il tempo nella natura.', 'about']],
+      facts: [
+        [/\b(telefono|indirizzo|stipendio|guadagna|sposato|moglie|fidanzata|figli|famiglia)\b/, 'È un’informazione privata e non viene condivisa qui.', 'about'],
+        [/\b(che|quale|modello|marca).*\b(camper|furgone)/, 'Il camper di Yasin è un Fiat Ducato del 2012.', 'kesifler'],
+        [/\b(gare|gara|maraton\w*|utmb)\b/, 'Yasin ha partecipato, tra le altre, alla Maratona di Istanbul, al Kaçkar by UTMB, alla Maratona di Malta, alla Maratona di La Valletta e alla Mezza maratona di Istanbul.', 'about'],
+        [/\bdove?\b.*\b(vive|vivi|abita|abiti|nato)\b|\bdi dove? (e|sei)\b|\bistanbul\b/, 'Yasin è di Yozgat e vive a Istanbul.', 'about'],
+        [/\b(lingu[ae]|inglese)\b/, 'Yasin parla inglese come lingua straniera.', 'about'],
+        [/\b(preferit|favorit)/, 'Tra tutti i luoghi che ha visto, Yasin preferisce la Spagna e l’Italia. Il suo percorso preferito è Italia, Svizzera, Alsazia-Lorena, Portogallo e Spagna.', 'kesifler']]
     }
   };
   const A = ALL[siteLang];

@@ -27,7 +27,7 @@ async function question(env,instruction,input){
   return text.trim();
 }
 // Onaylı öneriler ilk istendiğinde çevrilir ve saklanır, sonraki ziyaretçiler hazır metni görür.
-const languages={tr:'Turkish',en:'English',es:'Spanish',de:'German',pt:'European Portuguese'};
+const languages={tr:'Turkish',en:'English',es:'Spanish',de:'German',pt:'European Portuguese',it:'Italian'};
 async function translate(env,comment,lang){
   const to=languages[lang];
   const out=await env.AI.run('@cf/google/gemma-4-26b-a4b-it',{messages:[
