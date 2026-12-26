@@ -6,7 +6,7 @@ ozet: Medir os quilómetros de uma corrida é fácil. Medir com quanta paciênci
 
 É fácil medir quantos quilómetros teve uma corrida. Mas quanta paciência tive hoje ao ouvir alguém? Reparei quando levantei a voz? Quando foi a última vez que liguei a alguém com quem não falava há muito tempo?
 
-Criei o [Diário de atenção plena](../gunluk.html) para dar espaço também a este tipo de perguntas. O diário está em turco.
+Criei o [Diário de atenção plena](../gunluk.html) para dar espaço também a este tipo de perguntas.
 
 ## De onde vêm as perguntas?
 

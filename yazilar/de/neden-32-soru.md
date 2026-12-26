@@ -6,7 +6,7 @@ ozet: Kilometer beim Laufen zu messen ist leicht. Zu messen, wie geduldig ich je
 
 Es ist leicht zu messen, wie viele Kilometer ein Lauf hatte. Aber wie geduldig war ich heute, als ich jemandem zugehört habe? Habe ich gemerkt, dass ich laut geworden bin? Wann habe ich zuletzt jemanden angerufen, mit dem ich lange nicht gesprochen hatte?
 
-Das [Achtsamkeitstagebuch](../gunluk.html) habe ich entwickelt, um auch solchen Fragen Raum zu geben. Das Tagebuch selbst ist auf Türkisch.
+Das [Achtsamkeitstagebuch](../gunluk.html) habe ich entwickelt, um auch solchen Fragen Raum zu geben.
 
 ## Woher kommen die Fragen?
 

@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from sayfalar import DOMAIN, SITE, add_tags, generate_guides, share_images, shared, sitemap, visited_cards
 from yazilar import generate
-from diller import OTHERS, Dil, finish, localize
+from diller import LANGS, OTHERS, Dil, finish, localize
 from diller import PAGES as TRANSLATED
 
 PAGES = '--pages' in sys.argv
@@ -59,20 +59,12 @@ def blog():
         old = "fetch('/api/profile'"
         if old not in script:
             raise ValueError(name + ' içinde bulunamadı: ' + old)
-        put(name, script.replace(old, "fetch('%s/api/profile'" % HOST).replace("gunluk:siteBase+'gunluk.html'", "gunluk:'%s/gunluk.html'" % HOST))
-    script = (OUT / 'profile.js').read_text(encoding='utf-8')
-    for old, new in (("gunluk:'gunluk.html'", "gunluk:'%s/gunluk.html'" % HOST),):
-        if old not in script:
-            raise ValueError('profile.js içinde bulunamadı: ' + old)
-        script = script.replace(old, new)
-    put('profile.js', script)
+        put(name, script.replace(old, "fetch('%s/api/profile'" % HOST).replace("gunluk:'gunluk.html'}", "gunluk:'%s/'+siteLang+'/gunluk.html'}" % HOST if name == 'asistan.js' else "gunluk:'%s/gunluk.html'}" % HOST))
     script = (OUT / 'yorum.js').read_text(encoding='utf-8')
     if "fetch('/api/'" not in script:
         raise ValueError('yorum.js içinde sunucu adresi bulunamadı')
     put('yorum.js', script.replace("fetch('/api/'", "fetch('%s/api/'" % HOST))
-    put('gunluk.html', """<!doctype html><html lang="tr"><meta charset="utf-8"><title>Günlük</title>
-<meta http-equiv="refresh" content="0;url={0}/gunluk.html">
-<a href="{0}/gunluk.html">Günlüğü aç</a></html>""".format(HOST))
+    redirect('gunluk.html', 'tr', 'Günlük')
     posts = generate(OUT / 'projeler.html', OUT)
     guides, paths = generate_guides(OUT / 'rehber.html', OUT)
     extra = [path for lang in OTHERS for path in translated(lang, guides)]
@@ -88,13 +80,20 @@ def blog():
     put('CNAME', DOMAIN + '\n')
 
 
+def redirect(name, lang, title):
+    put(name, """<!doctype html><html lang="{0}"><meta charset="utf-8"><title>{1}</title>
+<meta http-equiv="refresh" content="0;url={2}">
+<a href="{2}">{1}</a></html>""".format(lang, title, HOST + '/' + name))
+
+
 def translated(lang, guides):
     """Bir dilin klasörünü üretir, aramaya açık sayfalarını döndürür."""
     dil, folder = Dil(lang), OUT / lang
     folder.mkdir()
     put(lang + '/sozluk.js', dil.script([guide['title'] for guide in guides.values()]))
+    redirect(lang + '/gunluk.html', lang, dil.t('Günlük'))
     for name in (*TRANSLATED, 'rehber'):
-        put(lang + '/' + name + '.html', localize((OUT / (name + '.html')).read_text(encoding='utf-8'), dil))
+        put(lang + '/' + name + '.html', localize((OUT / (name + '.html')).read_text(encoding='utf-8'), dil).replace(HOST + '/gunluk.html', HOST + '/' + lang + '/gunluk.html'))
     posts = generate(folder / 'projeler.html', folder, dil=dil)
     paths = generate_guides(folder / 'rehber.html', folder, dil)[1]
     for name in TRANSLATED:
@@ -106,14 +105,22 @@ def translated(lang, guides):
 
 def journal():
     """Worker'da yalnızca Günlük durur, blog sayfalarını worker.mjs asıl siteye yönlendirir."""
-    for name in ('gunluk.html', 'gizlilik.html', 'account.js', 'app.js', 'style.css'):
-        text = source(name)
-        if name.endswith('.html'):
-            text = re.sub(r'href="((?:[a-z]{2}/)?(?:index|projeler|kesifler|about|yazilar))\.html', lambda m: 'href="' + SITE + m[1] + '.html', text)
-        put(name, text)
-    put('gunluk.html', add_tags((OUT / 'gunluk.html').read_text(encoding='utf-8'), 'gunluk.html', site=HOST + '/'))
-    put('gizlilik.html', add_tags((OUT / 'gizlilik.html').read_text(encoding='utf-8'), 'gizlilik.html'))
+    for name in ('account.js', 'app.js', 'style.css'):
+        put(name, source(name))
     copytree(ROOT / 'bayrak', OUT / 'bayrak')
+    for lang in LANGS:
+        dil, folder = Dil(lang), '' if lang == 'tr' else lang + '/'
+        if folder:
+            (OUT / lang).mkdir()
+            put(folder + 'sozluk.js', dil.journal())
+        for name, home in (('gunluk.html', HOST + '/'), ('gizlilik.html', SITE)):
+            text = source(name)
+            if folder:
+                # Menüdeki "Günlük" sayfanın adı, sekmedeki ise tek günün görünümüdür.
+                text = localize(text.replace('aria-controls="daily-view">Günlük<', 'aria-controls="daily-view">Günlük görünüm<'), dil)
+            text = re.sub(r'href="((?:index|projeler|kesifler|about|yazilar)\.html)', lambda m: 'href="' + SITE + folder + m[1], text)
+            put(folder + name, add_tags(text, folder + name, site=home, dil=dil))
+    finish(OUT, HOST + '/')
     put('_headers', '/*\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  X-Content-Type-Options: nosniff\n  Strict-Transport-Security: max-age=31536000\n')
 
 

@@ -14,7 +14,7 @@ const dir=mkdtempSync(join(tmpdir(),'hesap-'));
 const config=join(dir,'wrangler.json');
 const ownerPassword='yerel-sahip-parolasi';
 writeFileSync(config,JSON.stringify({name:'deneme',main:cloud+'worker.mjs',compatibility_date:'2026-01-01',
-  assets:{directory:cloud+'public',binding:'ASSETS',run_worker_first:['/','/gunluk.html','/gizlilik.html','/api/*'],html_handling:'none'},
+  assets:{directory:cloud+'public',binding:'ASSETS',run_worker_first:['/','/gunluk.html','/gizlilik.html','/*/gunluk.html','/*/gizlilik.html','/api/*'],html_handling:'none'},
   d1_databases:[{binding:'DB',database_name:'deneme',database_id:'00000000-0000-0000-0000-000000000000'}],
   vars:{PASSWORD_PEPPER:'yalnizca-yerel-deneme',OWNER_HASH:createHash('sha256').update(ownerPassword).digest('hex')}}));
 const env={...process.env,WRANGLER_SEND_METRICS:'false',CI:'1'};
@@ -32,7 +32,7 @@ for(let i=0;;i++){
   if(await fetch(base+'/gunluk.html').then(r=>r.ok,()=>false))break;
   await new Promise(done=>setTimeout(done,200));
 }
-for(const [path,status,to] of [['/',302,base+'/gunluk.html'],['/kesifler.html?a=1',301,'https://baranlarinyasin.com/kesifler.html?a=1'],['/rehber/italya.html',301,'https://baranlarinyasin.com/rehber/italya.html'],['/yok.html',404,null],['/gizlilik.html',200,null]]){
+for(const [path,status,to] of [['/',302,base+'/gunluk.html'],['/kesifler.html?a=1',301,'https://baranlarinyasin.com/kesifler.html?a=1'],['/rehber/italya.html',301,'https://baranlarinyasin.com/rehber/italya.html'],['/yok.html',404,null],['/gizlilik.html',200,null],['/en/gunluk.html',200,null],['/it/gizlilik.html',200,null],['/xx/gunluk.html',404,null]]){
   const r=await fetch(base+path,{redirect:'manual'});
   ok('adres '+path,r.status===status&&(!to||r.headers.get('location')===to),[r.status,r.headers.get('location')]);
 }

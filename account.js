@@ -12,8 +12,8 @@ window.journalAccount = refresh => {
     form.elements.code.required = mode === 'recover';
     form.elements.consent.required = mode === 'register';
     form.elements.pass.autocomplete = mode === 'login' ? 'current-password' : 'new-password';
-    el('pass-label').textContent = (mode === 'recover' ? 'Yeni parola' : 'Parola') + ' · en az 10 karakter';
-    el('submit').textContent = {login:'Giriş yap',register:'Kayıt ol',recover:'Parolayı sıfırla'}[mode];
+    el('pass-label').textContent = t(mode === 'recover' ? 'Yeni parola · en az 10 karakter' : 'Parola · en az 10 karakter');
+    el('submit').textContent = t({login:'Giriş yap',register:'Kayıt ol',recover:'Parolayı sıfırla'}[mode]);
   }
   function showCode(code) {
     el('code').textContent = code || '';
@@ -21,6 +21,8 @@ window.journalAccount = refresh => {
     if (code) el('code').focus();
   }
   const status = text => el('state').textContent = text;
+  // Sunucu Türkçe yanıt verir. Sonuna teknik ayrıntı eklenmişse yalnızca ilk cümle çevrilir.
+  const reason = text => window.DIL?.[text] ?? text.replace(/^.*?\.(?= )/,t);
   const privacy = document.querySelector('.privacy-note');
   const panel = document.querySelector('.tracker-panel');
   let user, entries, rev, generation = 0, analysis = 0;
@@ -32,7 +34,7 @@ window.journalAccount = refresh => {
       signal:AbortSignal.timeout(route === 'analysis' ? 250000 : 10000)
     });
     const result = await response.json();
-    if (!response.ok) throw Object.assign(new Error(result.error), {code:response.status});
+    if (!response.ok) throw Object.assign(new Error(result.error && reason(result.error)), {code:response.status});
     return result;
   }
   function clearAnalysis() {
@@ -65,9 +67,9 @@ window.journalAccount = refresh => {
       for (const form of el('manage').querySelectorAll('form')) form.reset();
     }
     setMode('login');
-    el('identity').textContent = user ? 'Günlüğüm · '+user : 'Misafir günlüğü';
-    privacy.textContent = user ? 'Kayıtlar Mac’teki hesabında saklanır.' : 'Kayıtlar yalnızca bu tarayıcıda saklanır.';
-    status(user ? 'Senkronize · Bu Mac’te' : 'Cihazlar arasında eşitlemek için giriş yap. Misafir kayıtların ayrı kalır.');
+    el('identity').textContent = user ? t('Günlüğüm')+' · '+user : t('Misafir günlüğü');
+    privacy.textContent = t(user ? 'Kayıtlar Mac’teki hesabında saklanır.' : 'Kayıtlar yalnızca bu tarayıcıda saklanır.');
+    status(t(user ? 'Senkronize · Bu Mac’te' : 'Cihazlar arasında eşitlemek için giriş yap. Misafir kayıtların ayrı kalır.'));
     clearAnalysis();
     refresh();
   }
@@ -76,21 +78,21 @@ window.journalAccount = refresh => {
     try {
       const {comments} = await api('review',change);
       const waiting = comments.filter(comment => !comment.approved).length;
-      el('review-count').textContent = waiting ? ' · '+waiting+' bekliyor' : '';
+      el('review-count').textContent = waiting ? ' · '+t('{n} bekliyor',{n:waiting}) : '';
       el('comments').replaceChildren(...comments.map(comment => {
         const row = document.createElement('div'), head = document.createElement('p'), body = document.createElement('p'), actions = document.createElement('p');
-        head.append(Object.assign(document.createElement('strong'),{textContent:comment.author}),' · '+comment.city+' · '+comment.kind+' · '+new Date(comment.created).toLocaleDateString('tr-TR')+(comment.approved ? ' · Yayında' : ''));
+        head.append(Object.assign(document.createElement('strong'),{textContent:comment.author}),' · '+comment.city+' · '+t(comment.kind)+' · '+new Date(comment.created).toLocaleDateString(siteLocale)+(comment.approved ? ' · '+t('Yayında') : ''));
         body.textContent = comment.body;
         for (const [action,label] of comment.approved ? [['delete','Sil']] : [['approve','Yayınla'],['delete','Sil']]) {
-          const button = Object.assign(document.createElement('button'),{type:'button',textContent:label});
-          button.onclick = () => {if (action !== 'delete' || confirm('Bu öneri kalıcı olarak silinsin mi?')) review({id:comment.id,action})};
+          const button = Object.assign(document.createElement('button'),{type:'button',textContent:t(label)});
+          button.onclick = () => {if (action !== 'delete' || confirm(t('Bu öneri kalıcı olarak silinsin mi?'))) review({id:comment.id,action})};
           actions.append(button,' ');
         }
         row.append(head,body,actions);
         return row;
       }));
-      if (!comments.length) el('comments').textContent = 'Henüz öneri yok.';
-    } catch(error) {el('comments').textContent = 'Öneriler yüklenemedi. Sayfayı yenile.'}
+      if (!comments.length) el('comments').textContent = t('Henüz öneri yok.');
+    } catch(error) {el('comments').textContent = t('Öneriler yüklenemedi. Sayfayı yenile.')}
   }
   async function syncNow() {
     if (!user || busy || failed) return;
@@ -104,13 +106,13 @@ window.journalAccount = refresh => {
       } else if (!dirty && data.rev !== rev) {
         load(data);
       }
-      if (!dirty) status('Senkronize · Bu Mac’te');
+      if (!dirty) status(t('Senkronize · Bu Mac’te'));
     } catch (error) {
       if(error.code===401 && !dirty){load(null);return}
       failed = true;
       el('resolve').hidden = false;
-      status((error.code ? error.message : 'Sunucuya ulaşılamadı.') +
-        (dirty ? ' Değişiklikler gönderilmedi. Sayfayı kapatmadan önce aşağıdan yedek indir.' : ' Eşitleme durdu.'));
+      status((error.code ? error.message : t('Sunucuya ulaşılamadı.')) +
+        ' ' + t(dirty ? 'Değişiklikler gönderilmedi. Sayfayı kapatmadan önce aşağıdan yedek indir.' : 'Eşitleme durdu.'));
     } finally {
       busy = false;
       if (dirty && !failed) syncNow();
@@ -118,9 +120,9 @@ window.journalAccount = refresh => {
   }
   el('retry').onclick = () => {failed=false; el('resolve').hidden=true; syncNow()};
   el('remote').onclick = async () => {
-    if (dirty && !confirm('Gönderilmemiş düzenlemeleri bırakıp sunucudaki günlüğü açmak istiyor musun?')) return;
+    if (dirty && !confirm(t('Gönderilmemiş düzenlemeleri bırakıp sunucudaki günlüğü açmak istiyor musun?'))) return;
     panel.inert = true;
-    try {load(await api('session'))} catch {status('Bağlantını kontrol et. Oturum süren dolduysa yedek indirip tekrar giriş yap.')}
+    try {load(await api('session'))} catch {status(t('Bağlantını kontrol et. Oturum süren dolduysa yedek indirip tekrar giriş yap.'))}
     finally {panel.inert=false}
   };
   el('signin').onsubmit = async event => {
@@ -132,7 +134,7 @@ window.journalAccount = refresh => {
       load(await api(mode,{name:fields.user.value.trim(),password:fields.pass.value,code:fields.code.value,consent:fields.consent.checked}));
       form.reset();
       localStorage.setItem('journal-account-event',crypto.randomUUID());
-    } catch(error) {status(error.code ? error.message : 'Sunucuya ulaşılamadı.')}
+    } catch(error) {status(error.code ? error.message : t('Sunucuya ulaşılamadı.'))}
     finally {form.inert=panel.inert=false}
   };
   for (const button of el('signin').querySelectorAll('[data-mode]')) button.onclick = () => {
@@ -141,16 +143,16 @@ window.journalAccount = refresh => {
     el('signin').elements.user.focus();
   };
   el('copy-code').onclick = async () => {
-    try {await navigator.clipboard.writeText(el('code').textContent);status('Kod kopyalandı.')}
-    catch {getSelection().selectAllChildren(el('code'));status('Kodu seçtim, elle kopyala.')}
+    try {await navigator.clipboard.writeText(el('code').textContent);status(t('Kod kopyalandı.'))}
+    catch {getSelection().selectAllChildren(el('code'));status(t('Kodu seçtim, elle kopyala.'))}
   };
-  el('code-saved').onclick = () => {showCode();status('Kurtarma kodu gizlendi.')};
+  el('code-saved').onclick = () => {showCode();status(t('Kurtarma kodu gizlendi.'))};
   for (const form of el('manage').querySelectorAll('form')) form.onsubmit = async event => {
     event.preventDefault();
     const action = form.dataset.action;
-    if (busy) return status('Eşitleme sürüyor. Birazdan tekrar dene.');
-    if (action !== 'delete' && dirty) return status('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.');
-    if (action === 'delete' && !confirm('“'+user+'” hesabı ve bütün günlük kayıtları silinsin mi? Bu işlem geri alınamaz.')) return;
+    if (busy) return status(t('Eşitleme sürüyor. Birazdan tekrar dene.'));
+    if (action !== 'delete' && dirty) return status(t('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.'));
+    if (action === 'delete' && !confirm(t('“{name}” hesabı ve bütün günlük kayıtları silinsin mi? Bu işlem geri alınamaz.',{name:user}))) return;
     busy = panel.inert = form.inert = true;
     try {
       const result = await api(action,Object.fromEntries(new FormData(form)));
@@ -158,24 +160,24 @@ window.journalAccount = refresh => {
       if (action === 'delete') {
         load(null);
         localStorage.setItem('journal-account-event',crypto.randomUUID());
-        status('Hesabın ve günlüğün silindi.');
+        status(t('Hesabın ve günlüğün silindi.'));
       } else if (action === 'recovery') {
         el('no-code').hidden = true;
         showCode(result.code);
-        status('Yeni kurtarma kodu hazır.');
-      } else status('Parolan değişti. Diğer cihazlardaki oturumlar kapandı.');
-    } catch(error) {status(error.code ? error.message : 'Sunucuya ulaşılamadı.')}
+        status(t('Yeni kurtarma kodu hazır.'));
+      } else status(t('Parolan değişti. Diğer cihazlardaki oturumlar kapandı.'));
+    } catch(error) {status(error.code ? error.message : t('Sunucuya ulaşılamadı.'))}
     finally {busy=panel.inert=form.inert=false}
   };
   el('signout').onclick = async () => {
-    if (dirty) return status('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.');
+    if (dirty) return status(t('Gönderilmemiş kayıt var. Önce eşitle veya yedek indir.'));
     if (busy) return;
     busy = panel.inert = true;
-    try {await api('logout');load(null);localStorage.setItem('journal-account-event',crypto.randomUUID())} catch {status('Çıkış tamamlanamadı.')}
+    try {await api('logout');load(null);localStorage.setItem('journal-account-event',crypto.randomUUID())} catch {status(t('Çıkış tamamlanamadı.'))}
     finally {busy=panel.inert=false}
   };
   el('analyze').onclick = async () => {
-    if (dirty || failed) return status('Analiz için önce günlüğü eşitle.');
+    if (dirty || failed) return status(t('Analiz için önce günlüğü eşitle.'));
     const id = ++analysis;
     el('analyze').disabled = true;
     const end = el('selected-date').value;
@@ -184,38 +186,37 @@ window.journalAccount = refresh => {
       const date = new Date(Date.parse(end) - i * 86400000).toISOString().slice(0,10);
       if (entries[date] && Object.keys(entries[date]).length) days.push(entries[date]);
     }
-    const practices = [[6,'yoga yaptın'],[7,'meditasyona zaman ayırdın'],[8,'başka bir egzersiz yaptın'],[32,'yürüyüşe çıktın']];
+    const practices = [[6,'{n} gün yoga yaptın'],[7,'{n} gün meditasyona zaman ayırdın'],[8,'{n} gün başka bir egzersiz yaptın'],[32,'{n} gün yürüyüşe çıktın']];
     const parts = [];
     let answered = false;
     for (const [key,verb] of practices) {
       const count = days.filter(day => day[key] === 'EVET').length;
       if (days.some(day => day[key])) answered = true;
-      if (count) parts.push(count+' gün '+verb);
+      if (count) parts.push(t(verb,{n:count}));
     }
     const minutes = days.reduce((sum,d) => sum + (d[7] === 'EVET' && Number(d['7.duration']) > 0 ? Number(d['7.duration']) : 0),0);
-    const join = list => list.length < 2 ? list.join('') : list.slice(0,-1).join(', ')+' ve '+list.at(-1);
-    const first = days.length === 7 ? 'Bu hafta her gün kendine dönüp günlüğünü açtın.' :
-      'Son 7 günün '+days.length+' gününde kendine zaman ayırıp günlüğüne yazdın.';
-    const detail = parts.length ? join(parts)+'.' : '';
-    const time = minutes ? 'Kaydettiğin meditasyon süresi toplam '+minutes.toLocaleString('tr-TR')+' dakika.' : '';
-    const encouragement = days.length === 7 ? 'Bir hafta boyunca her gün kendine bu alanı açman kutlamaya değer.' :
+    const first = days.length === 7 ? t('Bu hafta her gün kendine dönüp günlüğünü açtın.') :
+      t('Son 7 günün {n} gününde kendine zaman ayırıp günlüğüne yazdın.',{n:days.length});
+    const detail = parts.length ? t('{list}.',{list:new Intl.ListFormat(siteLocale).format(parts)}) : '';
+    const time = minutes ? t('Kaydettiğin meditasyon süresi toplam {n} dakika.',{n:minutes.toLocaleString(siteLocale)}) : '';
+    const encouragement = t(days.length === 7 ? 'Bir hafta boyunca her gün kendine bu alanı açman kutlamaya değer.' :
       parts.length ? 'Kendine ayırdığın bu anların her biri değerli. Yarın da sana iyi gelen birine birkaç dakika ayırabilirsin.' :
-      'Nasıl bir hafta geçirdiğini fark etmek de bir adım. Bugün birkaç sakin nefesle başlayabilirsin.';
+      'Nasıl bir hafta geçirdiğini fark etmek de bir adım. Bugün birkaç sakin nefesle başlayabilirsin.');
     const summary = days.length ? [first,detail,time,encouragement].filter(Boolean).join(' ') :
-      'Bu hafta için henüz kaydın yok. Bugün tek bir soruyla başlayabilirsin.';
+      t('Bu hafta için henüz kaydın yok. Bugün tek bir soruyla başlayabilirsin.');
     const output = el('insight');
     output.textContent = summary;
     if (!answered) {
       el('analyze').disabled = false;
       return;
     }
-    output.textContent += '\n\nQwen haftana özel bir soru hazırlıyor…';
+    output.textContent += '\n\n'+t('Qwen haftana özel bir soru hazırlıyor…');
     try {
-      const result = await api('analysis',{end});
+      const result = await api('analysis',{end,lang:siteLang});
       const question = result.text.replace(/^\d+ gün kayıt tuttun\. /,'');
-      if (id === analysis) output.textContent = summary+'\n\nBir an durup düşün · '+question;
+      if (id === analysis) output.textContent = summary+'\n\n'+t('Bir an durup düşün')+' · '+question;
     } catch(error) {
-      if (id === analysis) output.textContent = summary+'\n\nYerel model şu anda soru üretemedi.';
+      if (id === analysis) output.textContent = summary+'\n\n'+t('Yerel model şu anda soru üretemedi.');
     } finally {if (id === analysis) el('analyze').disabled=false}
   };
   window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});
@@ -243,7 +244,7 @@ window.journalAccount = refresh => {
       entries=data;
       generation++;
       dirty=true;
-      if(!failed) status('Eşitleniyor…');
+      if(!failed) status(t('Eşitleniyor…'));
       syncNow();
     }
   };

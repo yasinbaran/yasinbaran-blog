@@ -6,7 +6,7 @@ ozet: Measuring kilometres on a run is easy. Measuring how patiently I listened 
 
 It is easy to measure how many kilometres a run was. But how patient was I while listening to someone today? Did I notice when I raised my voice? When did I last call someone I hadn’t spoken to for a long time?
 
-I built the [Daily Mindfulness Journal](../gunluk.html) to make room for questions like these too. The journal itself is in Turkish.
+I built the [Daily Mindfulness Journal](../gunluk.html) to make room for questions like these too.
 
 ## Where do the questions come from?
 

@@ -14,7 +14,7 @@
         ['project portfolio github built', 'Yasin’s projects include Green Digital Studio, Studio B Ambiance and the Daily Mindfulness Journal on this site.', 'projeler'],
         ['green agency company studio founder automation seo startup', 'Yasin is co-founder of Green Digital Studio. The team builds web and mobile apps and works on SEO, automation and AI.', 'projeler'],
         ['youtube channel video ambiance', 'Studio B Ambiance is the YouTube channel where Yasin shares his videos. He wants to turn it into a creative studio with a style of its own.', 'projeler'],
-        ['journal diary mindful habit meditat yama niyama', 'Yasin built a journal with 32 questions to observe daily habits and relationships. You can keep your own. It is in Turkish.', 'gunluk'],
+        ['journal diary mindful habit meditat yama niyama', 'Yasin built a journal with 32 questions to observe daily habits and relationships. You can keep your own.', 'gunluk'],
         ['sport run cycl bike triathlon duathlon yoga training trail', 'Yasin is a licensed athlete of the Turkish Triathlon Federation. He runs long distances and trails, cycles and trains for duathlon. Yoga and mobility are part of his routine.', 'about'],
         ['school universit study studied education degree graduat', 'Yasin studied Computer Engineering at Ondokuz Mayıs University and took his teaching certificate at Marmara University. He is a student of Physical Education and Sports Teaching at Çanakkale Onsekiz Mart University.', 'about'],
         ['instagram contact social linkedin reach follow email', 'You can find Yasin on Instagram as @baranlarinyasin. LinkedIn and other links are on the About page.', 'about'],
@@ -39,7 +39,7 @@
         ['proyecto portafolio github creado', 'Entre los proyectos de Yasin están Green Digital Studio, Studio B Ambiance y el Diario de atención plena de este sitio.', 'projeler'],
         ['green agencia empresa estudio fundador automatiza seo', 'Yasin es cofundador de Green Digital Studio. El equipo crea aplicaciones web y móviles y trabaja en SEO, automatización e inteligencia artificial.', 'projeler'],
         ['youtube canal video ambiance', 'Studio B Ambiance es el canal de YouTube donde Yasin comparte sus vídeos. Quiere convertirlo en un estudio creativo con estilo propio.', 'projeler'],
-        ['diario atencion habito medita yama niyama', 'Yasin creó un diario con 32 preguntas para observar los hábitos y las relaciones. Tú también puedes llevar el tuyo. Está en turco.', 'gunluk'],
+        ['diario atencion habito medita yama niyama', 'Yasin creó un diario con 32 preguntas para observar los hábitos y las relaciones. Tú también puedes llevar el tuyo.', 'gunluk'],
         ['deport corr bici ciclis triatlon duatlon yoga entren sendero', 'Yasin es deportista de la Federación Turca de Triatlón. Corre largas distancias y por senderos, monta en bicicleta y entrena para duatlón. El yoga y la movilidad forman parte de su rutina.', 'about'],
         ['escuela universidad estudi educacion formacion carrera titulo', 'Yasin estudió Ingeniería Informática en la Universidad Ondokuz Mayıs y la formación pedagógica en la Universidad de Mármara. Estudia Magisterio de Educación Física y Deporte en la Universidad Çanakkale Onsekiz Mart.', 'about'],
         ['instagram contact social linkedin seguir correo', 'Encontrarás a Yasin en Instagram como @baranlarinyasin. LinkedIn y otros enlaces están en la página Sobre mí.', 'about'],
@@ -64,7 +64,7 @@
         ['projekt portfolio github gebaut', 'Zu Yasins Projekten gehören Green Digital Studio, Studio B Ambiance und das Achtsamkeitstagebuch auf dieser Website.', 'projeler'],
         ['green agentur firma unternehmen studio grunder automatisier seo', 'Yasin ist Mitgründer von Green Digital Studio. Das Team entwickelt Web- und Mobile-Apps und arbeitet an SEO, Automatisierung und KI.', 'projeler'],
         ['youtube kanal video ambiance', 'Studio B Ambiance ist der YouTube-Kanal, auf dem Yasin seine Videos teilt. Er möchte daraus ein kreatives Studio mit eigenem Stil machen.', 'projeler'],
-        ['tagebuch achtsam gewohnheit medita yama niyama', 'Yasin hat ein Tagebuch mit 32 Fragen entwickelt, um Gewohnheiten und Beziehungen zu beobachten. Du kannst dein eigenes führen. Es ist auf Türkisch.', 'gunluk'],
+        ['tagebuch achtsam gewohnheit medita yama niyama', 'Yasin hat ein Tagebuch mit 32 Fragen entwickelt, um Gewohnheiten und Beziehungen zu beobachten. Du kannst dein eigenes führen.', 'gunluk'],
         ['sport lauf lauft rad fahrrad triathlon duathlon yoga training trail', 'Yasin ist lizenzierter Sportler des Türkischen Triathlonverbands. Er läuft Langstrecken und Trails, fährt Rad und trainiert für Duathlon. Yoga und Mobility gehören zu seiner Routine.', 'about'],
         ['schule universitat studi ausbildung abschluss', 'Yasin studierte Technische Informatik an der Ondokuz-Mayıs-Universität und absolvierte die pädagogische Zusatzausbildung an der Marmara-Universität. Er studiert Lehramt Sport an der Çanakkale-Onsekiz-Mart-Universität.', 'about'],
         ['instagram kontakt social linkedin folgen mail erreich', 'Du findest Yasin auf Instagram als @baranlarinyasin. LinkedIn und weitere Links stehen auf der Seite Über mich.', 'about'],
@@ -89,7 +89,7 @@
         ['projet projec portefolio github criou', 'Entre os projetos do Yasin estão a Green Digital Studio, o Studio B Ambiance e o Diário de atenção plena deste site.', 'projeler'],
         ['green agencia empresa estudio fundador automa seo', 'O Yasin é cofundador da Green Digital Studio. A equipa cria aplicações web e móveis e trabalha em SEO, automação e inteligência artificial.', 'projeler'],
         ['youtube canal video ambiance', 'O Studio B Ambiance é o canal de YouTube onde o Yasin partilha os seus vídeos. Quer transformá-lo num estúdio criativo com estilo próprio.', 'projeler'],
-        ['diario atencao habito medita yama niyama', 'O Yasin criou um diário com 32 perguntas para observar os hábitos e as relações. Também podes ter o teu. Está em turco.', 'gunluk'],
+        ['diario atencao habito medita yama niyama', 'O Yasin criou um diário com 32 perguntas para observar os hábitos e as relações. Também podes ter o teu.', 'gunluk'],
         ['desport esport corr bicicleta ciclis triatlo duatlo yoga trein trilho', 'O Yasin é atleta da Federação Turca de Triatlo. Corre longas distâncias e em trilhos, anda de bicicleta e treina para duatlo. O yoga e a mobilidade fazem parte da sua rotina.', 'about'],
         ['escola universidade estud educacao formacao curso', 'O Yasin estudou Engenharia Informática na Universidade Ondokuz Mayıs e fez a formação pedagógica na Universidade de Mármara. Estuda Ensino de Educação Física e Desporto na Universidade Çanakkale Onsekiz Mart.', 'about'],
         ['instagram contact contat social linkedin seguir mail', 'Encontras o Yasin no Instagram como @baranlarinyasin. O LinkedIn e outras ligações estão na página Sobre mim.', 'about'],
@@ -114,7 +114,7 @@
         ['progett portfolio github creato', 'Tra i progetti di Yasin ci sono Green Digital Studio, Studio B Ambiance e il Diario di consapevolezza di questo sito.', 'projeler'],
         ['green agenzia aziend studio fondator automaz seo', 'Yasin è cofondatore di Green Digital Studio. Il team crea applicazioni web e mobili e si occupa di SEO, automazione e intelligenza artificiale.', 'projeler'],
         ['youtube canale video ambiance', 'Studio B Ambiance è il canale YouTube dove Yasin condivide i suoi video. Vuole farne uno studio creativo con uno stile proprio.', 'projeler'],
-        ['diario consapevol abitudin medita yama niyama', 'Yasin ha creato un diario con 32 domande per osservare abitudini e relazioni. Puoi averne uno anche tu. È in turco.', 'gunluk'],
+        ['diario consapevol abitudin medita yama niyama', 'Yasin ha creato un diario con 32 domande per osservare abitudini e relazioni. Puoi averne uno anche tu.', 'gunluk'],
         ['sport corr corsa biciclett ciclis triathlon duathlon yoga allena trail', 'Yasin è un atleta della Federazione turca di triathlon. Corre lunghe distanze e sui sentieri, va in bicicletta e si allena per il duathlon. Yoga e mobilità fanno parte della sua routine.', 'about'],
         ['scuola universit studi istruzione formazione laurea', 'Yasin ha studiato Ingegneria informatica all’Università Ondokuz Mayıs e ha completato la formazione pedagogica all’Università di Marmara. Studia Insegnamento di educazione fisica e sport all’Università Çanakkale Onsekiz Mart.', 'about'],
         ['instagram contatt social linkedin seguire mail', 'Trovi Yasin su Instagram come @baranlarinyasin. LinkedIn e altri collegamenti sono nella pagina Chi sono.', 'about'],
@@ -129,7 +129,7 @@
     }
   };
   const A = ALL[siteLang];
-  const pages = {about:'about.html',projeler:'projeler.html',kesifler:'kesifler.html',gunluk:siteBase+'gunluk.html'};
+  const pages = {about:'about.html',projeler:'projeler.html',kesifler:'kesifler.html',gunluk:'gunluk.html'};
   const labels = {about:'Hakkımda',projeler:'Projeler',kesifler:'Keşifler',gunluk:'Günlük'};
   const words = text => text.toLowerCase().replaceAll('ı','i').normalize('NFD').replace(/\p{M}/gu,'').match(/[a-z]+|\d+/g) || [];
   const fill = (text, values) => text.replace(/\{(\w+)\}/g, (all, key) => values[key]);

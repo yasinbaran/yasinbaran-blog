@@ -1,6 +1,7 @@
 """Sitenin diğer dillerdeki sayfaları ve metinleri.
 
 diller/arayuz.txt    düğmeler, sayfa metinleri, mekân türleri, yinelenen rota cümleleri
+diller/gunluk.txt    Günlük sayfası; diller/gizlilik/ gizlilik metninin tam çevirileri
 diller/rehber.txt    ülke rehberlerinin tanıtım metinleri
 diller/ulkeler.json  ülke adları (Unicode CLDR)
 diller/sehirler.json, diller/yerler.json  şehir ve mekân adları (Wikidata, CC0)
@@ -17,7 +18,7 @@ ROOT = Path(__file__).resolve().parent
 LANGS = {'tr': 'Türkçe', 'en': 'English', 'es': 'Español', 'de': 'Deutsch', 'pt': 'Português', 'it': 'Italiano'}
 LOCALES = {'tr': 'tr_TR', 'en': 'en_GB', 'es': 'es_ES', 'de': 'de_DE', 'pt': 'pt_PT', 'it': 'it_IT'}
 OTHERS = [lang for lang in LANGS if lang != 'tr']
-PAGES = ('index', 'kesifler', 'projeler', 'about')
+PAGES = ('index', 'kesifler', 'projeler', 'about', 'gizlilik')
 
 
 def table(name):
@@ -57,6 +58,13 @@ class Dil:
                 for key, found in data(name).items():
                     code, place = key.split('/', 1)
                     into.setdefault(code, {})[place] = found[pick]
+
+    def journal(self):
+        """Günlük sayfasının metinlerini ekler, tarayıcıya gidecek sözlüğü döndürür."""
+        own = {text: found[OTHERS.index(self.lang)] for text, found in table('gunluk.txt').items()}
+        self.words = {**self.words, **own}
+        theme = ('Açık tema', 'Koyu tema', 'Açık temaya geç', 'Koyu temaya geç')
+        return 'window.DIL=%s;\n' % json.dumps({**own, **{text: self.words[text] for text in theme}}, ensure_ascii=False, separators=(',', ':'))
 
     def t(self, text, **values):
         text = (self.words or {}).get(text, text)
@@ -136,10 +144,19 @@ def translate(html, dil):
 
 def localize(html, dil):
     """Türkçe sayfadan dil klasöründeki karşılığını üretir."""
-    html = translate(html, dil)
+    privacy = '<article class="folio post">\n      <p class="eyebrow">GİZLİLİK</p>'
+    if privacy in html:
+        # Gizlilik metni bağlantılarıyla birlikte bütün olarak çevrilir.
+        old = re.search(r'<article class="folio post">\n(.*?)    </article>', html, re.S)[1]
+        new = (ROOT / 'diller' / 'gizlilik' / (dil.lang + '.html')).read_text(encoding='utf-8')
+        if re.findall(r'<[^>]+>', old) != re.findall(r'<[^>]+>', new):
+            raise ValueError('diller/gizlilik/%s.html: paragraflar veya bağlantılar gizlilik.html ile aynı değil' % dil.lang)
+        html = new.join(translate(part, dil) for part in html.split(old))
+    else:
+        html = translate(html, dil)
     html = html.replace('<html lang="tr">', '<html lang="%s" data-base="../">' % dil.lang, 1)
-    own = '|'.join((*PAGES, 'yazilar'))
-    html = re.sub(r'(href|src)="(?!https?:|#|data:|(?:%s|rehber)\.html|rehber/)([^"]+)"' % own, r'\1="../\2"', html)
+    own = '|'.join((*PAGES, 'yazilar', 'gunluk'))
+    html = re.sub(r'(href|src)="(?!https?:|mailto:|#|data:|(?:%s|rehber)\.html|rehber/)([^"]+)"' % own, r'\1="../\2"', html)
     html = html.replace('"../profile.js"', '"../asistan.js"')
     return html.replace('<script src="../app.js"', '<script src="sozluk.js" defer></script>\n  <script src="../app.js"', 1)
 
@@ -167,7 +184,7 @@ def finish(out, site):
         same = plain if paired else 'index.html'
         target = lambda code: (path if code == lang else same) if code == 'tr' else code + '/' + same
         html = re.sub(r'<details class="langs".*?</details>', lambda m: flags(lang, target, '../' * path.count('/')), html, count=1, flags=re.S)
-        if paired and 'name="robots"' not in html and all('name="robots"' not in (out / code / plain).read_text(encoding='utf-8') for code in OTHERS):
+        if paired and 'rel="canonical" href="%s' % site in html and 'name="robots"' not in html and all('name="robots"' not in (out / code / plain).read_text(encoding='utf-8') for code in OTHERS):
             home = lambda code: '' if code == 'tr' and plain == 'index.html' else target(code)
             links = ['<link rel="alternate" hreflang="%s" href="%s">' % (code, escape(site + home(code))) for code in LANGS]
             links.append('<link rel="alternate" hreflang="x-default" href="%s">' % escape(site + home('en')))

@@ -28,6 +28,8 @@ async function question(env,instruction,input){
 }
 // Onaylı öneriler ilk istendiğinde çevrilir ve saklanır, sonraki ziyaretçiler hazır metni görür.
 const languages={tr:'Turkish',en:'English',es:'Spanish',de:'German',pt:'European Portuguese',it:'Italian'};
+// Model uygun bir soru yazamazsa gösterilir.
+const reflections={en:'Which practice would you like to make time for again this week, and why?',es:'¿A qué práctica te gustaría volver a dedicar tiempo esta semana y por qué?',de:'Welcher Praxis möchtest du dir diese Woche wieder Zeit nehmen, und warum?',pt:'A que prática gostarias de voltar a dedicar tempo esta semana, e porquê?',it:'A quale pratica vorresti dedicare di nuovo del tempo questa settimana, e perché?'};
 async function translate(env,comment,lang){
   const to=languages[lang];
   const out=await env.AI.run('@cf/google/gemma-4-26b-a4b-it',{messages:[
@@ -48,7 +50,7 @@ export default {async fetch(request,env,ctx) {
     url.protocol='https:';
     return Response.redirect(url.href,301);
   }
-  if(/^\/(?:gunluk|gizlilik)\.html$/.test(url.pathname))return env.ASSETS.fetch(request);
+  if(/^\/(?:(?:en|es|de|pt|it)\/)?(?:gunluk|gizlilik)\.html$/.test(url.pathname))return env.ASSETS.fetch(request);
   if(url.pathname==='/')return Response.redirect(url.origin+'/gunluk.html',302);
   const headers={'Cache-Control':'private, no-store','X-Frame-Options':'DENY'};
   const send=(status,value)=>Response.json(typeof value==='string'?{error:value}:value,{status,headers});
@@ -89,7 +91,7 @@ export default {async fetch(request,env,ctx) {
       if(typeof data.question!=='string'||data.question.length>240)return send(400,'Soru geçersiz.');
       if(!await limit('profile:'+await ip(),86400000,10)||!await limit('profile',86400000,60))return send(429,'Günlük sınır doldu.');
       const labels=['BIO','TRAVEL','CAMPING','CAREER','PROJECTS','AGENCY','YOUTUBE','JOURNAL','SPORTS','EDUCATION','SOCIAL','MUSIC','UNKNOWN'];
-      const text=await question(env,'Classify the topic of this question (Turkish, English, Spanish, German or Portuguese), do not answer it. Output only one label: '+labels.join(', ')+'. Sports, running, training and cycling are SPORTS. Programming and software are CAREER. Use UNKNOWN only for unrelated or private topics.',data.question);
+      const text=await question(env,'Classify the topic of this question (Turkish, English, Spanish, German, Portuguese or Italian), do not answer it. Output only one label: '+labels.join(', ')+'. Sports, running, training and cycling are SPORTS. Programming and software are CAREER. Use UNKNOWN only for unrelated or private topics.',data.question);
       const match=text.toUpperCase().split(/[^A-Z]+/).find(token=>labels.includes(token));
       return send(200,{topic:match?labels.indexOf(match):12});
     }
@@ -231,6 +233,8 @@ export default {async fetch(request,env,ctx) {
     if(!row)return send(401,'Oturum değişti. Tekrar giriş yap.');
     const entries=JSON.parse(row.entries);
     if(route==='analysis'){
+      const lang=data.lang??'tr';
+      if(!Object.hasOwn(languages,lang))return send(400,'Geçersiz dil.');
       const counts={};
       const days=Array.from({length:7},(_,i)=>entries[new Date(Date.parse(data.end)-86400000*i).toISOString().slice(0,10)]).filter(Boolean);
       for(const [key,label] of [[6,'Yoga'],[7,'Meditasyon'],[8,'Egzersiz'],[32,'Yürüyüş']]){
@@ -239,9 +243,9 @@ export default {async fetch(request,env,ctx) {
       }
       if(!Object.keys(counts).length)return send(422,'Henüz yanıt yok.');
       if(!await limit('analysis:'+name,86400000,10))return send(429,'Günlük sınır doldu.');
-      const text=await question(env,'Son 7 gün için evet sayısı / yanıt sayısı verildi. Yalnızca bir pratiğe ilişkin kısa, destekleyici, açık uçlu tek bir Türkçe soru yaz. Sayı verme, sağlık önerisi yapma.',JSON.stringify(counts));
+      const text=await question(env,lang!=='tr'?'For the last 7 days you get, per practice, days with a yes / days answered (Yoga, Meditasyon = meditation, Egzersiz = exercise, Yürüyüş = walking). Write exactly one short, supportive, open-ended question in '+languages[lang]+' about one of these practices, addressing the reader informally. No numbers, no health advice, no Turkish words. Output only the question.':'Son 7 gün için evet sayısı / yanıt sayısı verildi. Yalnızca bir pratiğe ilişkin kısa, destekleyici, açık uçlu tek bir Türkçe soru yaz. Sayı verme, sağlık önerisi yapma.',JSON.stringify(counts));
       const prompt=text.split('?')[0].trim();
-      const fallback=Object.keys(counts).length>1 ? 'Bu hafta hangi pratiğe yeniden zaman ayırmak istersin, neden?' : Object.keys(counts)[0]+' için günün hangi anında kendine küçük bir alan açabilirsin?';
+      const fallback=reflections[lang]||(Object.keys(counts).length>1 ? 'Bu hafta hangi pratiğe yeniden zaman ayırmak istersin, neden?' : Object.keys(counts)[0]+' için günün hangi anında kendine küçük bir alan açabilirsin?');
       return send(200,{text:text.includes('?') && !/[.!0-9]/.test(prompt) && prompt.length>10 ? prompt+'?' : fallback});
     }
     if(!['login','register','recover','session'].includes(route))return send(404,'Geçersiz işlem.');

@@ -142,8 +142,6 @@ def translated(post, dil):
     if not file.is_file():
         return {**post, 'original': True}
     found = read(file, post)
-    # Dil sayfaları bir klasör daha derinde; yazılar arası bağlantılar aynı kalır.
-    found['body'] = found['body'].replace('href="../gunluk.html"', 'href="../../gunluk.html"').replace('href="../gizlilik.html"', 'href="../../gizlilik.html"')
     return found
 
 

@@ -10,6 +10,8 @@
       "/",
       "/gunluk.html",
       "/gizlilik.html",
+      "/*/gunluk.html",
+      "/*/gizlilik.html",
       "/api/*"
     ],
     "html_handling": "none"

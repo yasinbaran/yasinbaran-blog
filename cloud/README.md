@@ -35,8 +35,8 @@ Yayın, aşağıdaki kontrollerden biri başarısız olursa durur. Yerelde kök 
 ```
 python3 cloud/build.py --pages   # blogu üret
 python3 kontrol/veri.py          # rehber verisi, iç bağlantılar, ortak menü
-node kontrol/sayfa.mjs           # sayfaları Chrome'da aç, Yasin AI'a örnek soruları sor
 python3 cloud/build.py           # Günlük dosyalarını üret
+node kontrol/sayfa.mjs           # blog ve Günlük sayfalarını Chrome'da aç, Yasin AI'a örnek soruları sor
 node kontrol/hesap.mjs           # hesap işlemlerini geçici bir yerel veritabanında dene
 ```
 
@@ -62,4 +62,4 @@ Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri b
 
 Türkçe sayfalar sitenin kökünde durur. İngilizce, İspanyolca, Almanca, Portekizce ve İtalyanca sayfaları `cloud/build.py --pages` yayın sırasında `/en/`, `/es/`, `/de/`, `/pt/` ve `/it/` klasörlerine üretir; depoda tutulmazlar. Yerelde görmek için komutu çalıştırıp `cloud/pages-dist` klasörünü aç.
 
-Çeviriler `diller/` klasöründedir: `Türkçe | İngilizce | İspanyolca | Almanca | Portekizce | İtalyanca`. Türkçe bir metni değiştirince ilgili satırı da değiştir. Menü ve sayfa metinlerinden biri çevrilmemişse yayın durur ve eksik metni yazar. Tanıtım metni çevrilmemiş ülke rehberleri o dilde aramaya kapalıdır. Günlük ve Gizlilik şimdilik yalnızca Türkçedir.
+Çeviriler `diller/` klasöründedir: `Türkçe | İngilizce | İspanyolca | Almanca | Portekizce | İtalyanca`. Türkçe bir metni değiştirince ilgili satırı da değiştir. Menü ve sayfa metinlerinden biri çevrilmemişse yayın durur ve eksik metni yazar. Tanıtım metni çevrilmemiş ülke rehberleri o dilde aramaya kapalıdır. Günlük metinleri `diller/gunluk.txt` içindedir. Gizlilik metninin her dili `diller/gizlilik/` klasöründe ayrı dosyadır; `gizlilik.html` değişince hepsini güncelle. Günlük yanıtları her dilde aynı Türkçe değerlerle (`EVET`, `HAYIR`) saklanır, yalnızca ekranda çevrilir.

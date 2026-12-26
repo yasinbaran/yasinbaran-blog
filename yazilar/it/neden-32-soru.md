@@ -6,7 +6,7 @@ ozet: Misurare i chilometri di una corsa è facile. Misurare con quanta pazienza
 
 Misurare quanti chilometri è durata una corsa è facile. Ma oggi, mentre ascoltavo qualcuno, quanto sono stato paziente? Me ne sono accorto quando ho alzato la voce? Quando ho chiamato l’ultima volta una persona che non sentivo da tempo?
 
-Ho creato il [Diario quotidiano di consapevolezza](../gunluk.html) per dare spazio anche a domande come queste. Il diario è in turco.
+Ho creato il [Diario quotidiano di consapevolezza](../gunluk.html) per dare spazio anche a domande come queste.
 
 ## Da dove vengono le domande?
 

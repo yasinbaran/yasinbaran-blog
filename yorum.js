@@ -15,7 +15,7 @@ window.readerComments=(box,code)=>{
     '<p class="comment-note">'+t('Adın ve önerin onaylanınca herkese açık yayınlanır. E-posta istenmez.')+' <a>'+t('Gizlilik')+'</a></p>'+
     '<button class="comment-send">'+t('Öneriyi gönder')+'</button><p class="comment-state" role="status"></p></form>';
   const find=selector=>box.querySelector(selector), form=find('form'), list=find('.comment-list'), state=find('.comment-state');
-  find('.comment-note a').href='../'+siteBase+'gizlilik.html';
+  find('.comment-note a').href='../gizlilik.html';
   kinds.forEach((kind,i)=>{
     const label=document.createElement('label'), input=document.createElement('input');
     Object.assign(input,{type:'radio',name:'kind',value:kind,checked:!i});

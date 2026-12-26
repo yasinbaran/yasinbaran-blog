@@ -5,6 +5,7 @@ window.guideUrl = name => "rehber/" + name.toLowerCase().normalize("NFD").replac
 // Çok dilli metinler. Başka dildeki sayfalarda sozluk.js önce yüklenir ve window.DIL sözlüğünü kurar.
 // Türkçe sayfalarda sözlük yoktur, metin olduğu gibi kalır.
 window.siteLang = document.documentElement.lang || "tr";
+window.siteLocale = { tr: "tr-TR", en: "en-GB" }[siteLang] || siteLang;
 window.siteBase = document.documentElement.dataset.base || "";
 window.t = (text, values = {}) => (window.DIL?.[text] ?? text).replace(/\{(\w+)\}/g, (all, key) => values[key] ?? all);
 // Uzun tanıtım metinleri: çevirisi yoksa Türkçesi gösterilmez.
@@ -170,7 +171,7 @@ window.tArea = (place, code) => {
       number.textContent = String(question.id);
       const text = document.createElement("span");
       text.className = "question-text";
-      text.textContent = question.text;
+      text.textContent = t(question.text);
       main.append(number, text);
 
       const answerArea = document.createElement("div");
@@ -178,14 +179,14 @@ window.tArea = (place, code) => {
       const options = document.createElement("div");
       options.className = "answer-options";
       options.setAttribute("role", "group");
-      options.setAttribute("aria-label", `Madde ${question.id} yanıtı`);
+      options.setAttribute("aria-label", t("Madde {n} yanıtı", {n: question.id}));
       question.options.forEach((option, index) => {
         const button = document.createElement("button");
         button.className = `answer-button ${index === 0 ? "positive" : "neutral"}`;
         button.type = "button";
         button.dataset.answer = option;
         button.setAttribute("aria-pressed", "false");
-        button.textContent = option;
+        button.textContent = t(option);
         options.append(button);
       });
       answerArea.append(options);
@@ -197,8 +198,8 @@ window.tArea = (place, code) => {
         question.fields.forEach((field) => {
           const input = document.createElement("input");
           input.type = field.type || "text";
-          input.placeholder = field.placeholder;
-          input.setAttribute("aria-label", field.label);
+          input.placeholder = t(field.placeholder);
+          input.setAttribute("aria-label", t(field.label));
           input.dataset.detail = field.key;
           input.autocomplete = "off";
           if (field.min !== undefined) input.min = String(field.min);
@@ -214,7 +215,7 @@ window.tArea = (place, code) => {
       const section = document.createElement("details");
       section.open = index === 0;
       const summary = document.createElement("summary");
-      summary.textContent = name;
+      summary.textContent = t(name);
       summary.append(document.createElement("span"));
       section.append(summary, ...ids.map(id => cards.get(id)));
       fragment.append(section);
@@ -282,11 +283,11 @@ window.tArea = (place, code) => {
     });
     document.querySelector(".completion").style.setProperty("--arc", percent + "%");
     if (!document.querySelector("#stats-view").hidden) renderStats();
-    document.querySelector("#completion-count").textContent = `${completed} / ${questions.length} tamamlandı`;
+    document.querySelector("#completion-count").textContent = t("{n} / {total} tamamlandı", {n: completed, total: questions.length});
     document.querySelector("#completion-percent").textContent = `${percent}%`;
     document.querySelector("#progress-bar").setAttribute("aria-valuenow", String(completed));
     document.querySelector("#progress-fill").style.width = `${percent}%`;
-    document.querySelector("#selected-day-heading").textContent = dateInput.value === toDateKey(new Date()) ? "Bugünün niyeti" : formatDate(dateInput.value);
+    document.querySelector("#selected-day-heading").textContent = dateInput.value === toDateKey(new Date()) ? t("Bugünün niyeti") : formatDate(dateInput.value);
     renderWeek();
   }
 
@@ -324,7 +325,7 @@ window.tArea = (place, code) => {
       if (count) days.push(entry);
       const cell = document.createElement("button");
       cell.textContent = date.getDate();
-      cell.title = formatDate(key) + " · " + count + " yanıt";
+      cell.title = formatDate(key) + " · " + t("{n} yanıt", {n: count});
       cell.setAttribute("aria-label", cell.title);
       cell.dataset.level = Math.ceil(count / 8);
       cell.onclick = () => {
@@ -339,11 +340,11 @@ window.tArea = (place, code) => {
     metrics.replaceChildren();
     const minutes = days.reduce((sum, d) => sum + (d[7] === "EVET" ? Number(d["7.duration"]) || 0 : 0), 0);
     const full = days.filter(d => questions.every(q => d[q.id])).length;
-    for (const [label, value] of [["Kayıtlı gün", days.length], ["Tam gün", full], ["Meditasyon", minutes + " dk"]]) {
+    for (const [label, value] of [["Kayıtlı gün", days.length], ["Tam gün", full], ["Meditasyon", t("{n} dk", {n: minutes})]]) {
       const box = document.createElement("div");
       const number = document.createElement("strong");
       number.textContent = value;
-      box.append(number, label);
+      box.append(number, t(label));
       metrics.append(box);
     }
     const habits = document.querySelector("#habits");
@@ -354,8 +355,8 @@ window.tArea = (place, code) => {
       const bar = document.createElement("progress");
       bar.max = 28;
       bar.value = total;
-      bar.setAttribute("aria-label", label);
-      row.append(label, bar, total + " gün");
+      bar.setAttribute("aria-label", t(label));
+      row.append(t(label), bar, t("{n} gün", {n: total}));
       habits.append(row);
     }
   }
@@ -383,17 +384,16 @@ window.tArea = (place, code) => {
         if (!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(key) || toDateKey(parseDateKey(key)) !== key ||
             !record(entry) || !Object.entries(entry).every(([k,v]) => allowed.get(k)?.(v))) throw Error();
       }
-      if (!keys.length) return showStatus("Yedekte kayıt yok.");
+      if (!keys.length) return showStatus(t("Yedekte kayıt yok."));
       const current = readEntries();
       const conflicts = keys.filter(key => current[key]).length;
-      if (!confirm(keys.length + " gün yüklenecek. Aynı tarihteki " + conflicts +
-        " günün kaydı tamamen değişecek. Diğer günler korunacak. Devam edilsin mi?")) return;
+      if (!confirm(t("{n} gün yüklenecek. Aynı tarihteki {same} günün kaydı tamamen değişecek. Diğer günler korunacak. Devam edilsin mi?", {n: keys.length, same: conflicts}))) return;
       writeEntries({...current, ...data.entries});
     } catch {
-      return alert("Yedek yüklenemedi. JSON dosyasını ve tarayıcıdaki boş alanı kontrol et.");
+      return alert(t("Yedek yüklenemedi. JSON dosyasını ve tarayıcıdaki boş alanı kontrol et."));
     }
     updateDay();
-    showStatus("Yedek yüklendi.");
+    showStatus(t("Yedek yüklendi."));
   }
 
   function renderWeek() {
@@ -408,7 +408,7 @@ window.tArea = (place, code) => {
     });
     const start = weekDates[0];
     const end = weekDates[6];
-    document.querySelector("#week-range").textContent = `${start.getDate()} ${monthName(start)} — ${end.getDate()} ${monthName(end)}`;
+    document.querySelector("#week-range").textContent = `${shortDate(start)} — ${shortDate(end)}`;
 
     const entries = readEntries();
     const body = document.querySelector("#weekly-rows");
@@ -425,14 +425,14 @@ window.tArea = (place, code) => {
       dayButton.className = "weekly-day-button";
       dayButton.type = "button";
       dayButton.dataset.date = key;
-      dayButton.textContent = `${weekdayName(date)} · ${date.getDate()} ${monthName(date)}`;
+      dayButton.textContent = `${weekdayName(date)} · ${shortDate(date)}`;
       dayCell.append(dayButton);
       const countCell = document.createElement("td");
       countCell.textContent = `${completed} / 32`;
       const progressCell = document.createElement("td");
       const progress = document.createElement("div");
       progress.className = "week-progress";
-      progress.setAttribute("aria-label", `${percent}% tamamlandı`);
+      progress.setAttribute("aria-label", t("{n}% tamamlandı", {n: percent}));
       const track = document.createElement("span");
       track.className = "week-progress-track";
       const fill = document.createElement("span");
@@ -443,7 +443,7 @@ window.tArea = (place, code) => {
       progress.append(track);
       progressCell.append(progress);
       const statusCell = document.createElement("td");
-      statusCell.textContent = completed === 0 ? "Başlanmadı" : completed === questions.length ? "Tamamlandı" : "Devam ediyor";
+      statusCell.textContent = t(completed === 0 ? "Başlanmadı" : completed === questions.length ? "Tamamlandı" : "Devam ediyor");
       row.append(dayCell, countCell, progressCell, statusCell);
       fragment.append(row);
     });
@@ -459,11 +459,11 @@ window.tArea = (place, code) => {
   }
 
   function resetEntries() {
-    if (!window.confirm(sync?.active() ? "Hesabındaki günlük tüm cihazlardan silinsin mi? Geri alınamaz." : "Bu tarayıcıdaki misafir kayıtları silinsin mi?")) return;
+    if (!window.confirm(t(sync?.active() ? "Hesabındaki günlük tüm cihazlardan silinsin mi? Geri alınamaz." : "Bu tarayıcıdaki misafir kayıtları silinsin mi?"))) return;
     if (sync?.active()) sync.write({});
     else localStorage.removeItem(ENTRIES_KEY);
     updateDay();
-    showStatus("Tüm günlük kayıtlar silindi.");
+    showStatus(t("Tüm günlük kayıtlar silindi."));
   }
 
   function exportEntries() {
@@ -482,7 +482,7 @@ window.tArea = (place, code) => {
     link.click();
     link.remove();
     window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-    showStatus("JSON yedeğin indirildi.");
+    showStatus(t("JSON yedeğin indirildi."));
   }
 
   function readEntries() {
@@ -524,14 +524,14 @@ window.tArea = (place, code) => {
   }
 
   function formatDate(key) {
-    return parseDateKey(key).toLocaleDateString("tr-TR", { weekday: "long", day: "numeric", month: "long" });
+    return parseDateKey(key).toLocaleDateString(siteLocale, { weekday: "long", day: "numeric", month: "long" });
   }
 
-  function monthName(date) {
-    return date.toLocaleDateString("tr-TR", { month: "short" }).replace(".", "");
+  function shortDate(date) {
+    return date.toLocaleDateString(siteLocale, { day: "numeric", month: "short" });
   }
 
   function weekdayName(date) {
-    return date.toLocaleDateString("tr-TR", { weekday: "short" }).replace(".", "");
+    return date.toLocaleDateString(siteLocale, { weekday: "short" }).replace(".", "");
   }
 })();

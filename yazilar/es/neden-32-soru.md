@@ -6,7 +6,7 @@ ozet: Medir los kilómetros de una carrera es fácil. Medir con cuánta pacienci
 
 Es fácil medir cuántos kilómetros ha tenido una carrera. Pero ¿cuánta paciencia he tenido hoy al escuchar a alguien? ¿Me di cuenta cuando levanté la voz? ¿Cuándo fue la última vez que llamé a alguien con quien no hablaba desde hacía mucho?
 
-Creé el [Diario de atención plena](../gunluk.html) para dar espacio también a este tipo de preguntas. El diario está en turco.
+Creé el [Diario de atención plena](../gunluk.html) para dar espacio también a este tipo de preguntas.
 
 ## ¿De dónde salen las preguntas?
 

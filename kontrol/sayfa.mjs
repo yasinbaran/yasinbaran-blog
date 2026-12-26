@@ -1,5 +1,5 @@
-// Üretilen blogu gerçek tarayıcıda açar: sayfalar, harita ve Yasin AI.
-// Kullanım: node kontrol/sayfa.mjs (önce python3 cloud/build.py --pages). Chrome başka yerdeyse CHROME değişkenini ver.
+// Üretilen blogu ve Günlük’ü gerçek tarayıcıda açar: sayfalar, harita, diller ve Yasin AI.
+// Kullanım: node kontrol/sayfa.mjs (önce python3 cloud/build.py --pages ve python3 cloud/build.py). Chrome başka yerdeyse CHROME değişkenini ver.
 import {spawn} from 'node:child_process';
 import {createServer} from 'node:http';
 import {existsSync,mkdtempSync,readdirSync,readFileSync,rmSync,statSync} from 'node:fs';
@@ -8,12 +8,15 @@ import {extname,join,normalize} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 const site=fileURLToPath(new URL('../cloud/pages-dist/',import.meta.url));
+const journal=fileURLToPath(new URL('../cloud/public/',import.meta.url));
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.xml':'application/xml'};
 const server=createServer((req,res)=>{
   const path=normalize(decodeURIComponent(new URL(req.url,'http://x').pathname));
-  const file=join(site,path==='/'?'index.html':path);
+  // Günlük ayrı adreste yayınlanır; burada /_gunluk/ altında, oturum açmamış ziyaretçi olarak denenir.
+  if(path.startsWith('/api/')){res.writeHead(401,{'Content-Type':'application/json'});return res.end('{"error":"Oturum değişti. Tekrar giriş yap."}')}
+  const own=path.startsWith('/_gunluk/'), root=own?journal:site, file=join(root,path==='/'?'index.html':own?path.slice(9):path);
   if(path==='/favicon.ico'){res.writeHead(204);return res.end()}
-  if(!file.startsWith(site)||!existsSync(file)||!statSync(file).isFile()){res.writeHead(404);return res.end()}
+  if(!file.startsWith(root)||!existsSync(file)||!statSync(file).isFile()){res.writeHead(404);return res.end()}
   res.writeHead(200,{'Content-Type':types[extname(file)]||'application/octet-stream'});
   res.end(readFileSync(file));
 });
@@ -54,7 +57,7 @@ try{
     // Dış adresler (harita görüntüleri, Worker) kontrolü etkilemesin.
     if(method==='Fetch.requestPaused')send(params.request.url.startsWith(base)||params.request.url.startsWith('data:')?'Fetch.continueRequest':'Fetch.failRequest',{requestId:params.requestId,...(params.request.url.startsWith(base)?{}:{errorReason:'BlockedByClient'})}).catch(()=>{});
     if(method==='Runtime.exceptionThrown')errors.push(where+': '+(params.exceptionDetails.exception?.description||params.exceptionDetails.text).split('\n')[0]);
-    if(method==='Network.responseReceived'&&params.response.status>=400)errors.push(where+': '+params.response.status+' '+params.response.url.replace(base,''));
+    if(method==='Network.responseReceived'&&params.response.status>=400&&!params.response.url.includes('/api/'))errors.push(where+': '+params.response.status+' '+params.response.url.replace(base,''));
   };
   await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
   await send('Fetch.enable',{patterns:[{urlPattern:'http*'}]});
@@ -132,7 +135,7 @@ try{
   const other={en:['Hello','Rome','What do you do for work?','more than ten years'],es:['Hola','Roma','¿A qué te dedicas?','más de diez años'],de:['Hallo','Rom','Was machst du beruflich?','über zehn Jahren'],pt:['Olá','Roma','O que fazes profissionalmente?','mais de dez anos'],it:['Ciao','Roma','Che lavoro fai?','oltre dieci anni']};
   const turkish=`(()=>{const seen=[];const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(walk.nextNode()){const e=walk.currentNode.parentElement;if(/[ğşıİ]/.test(walk.currentNode.data.replace(/Ondokuz.Mayıs|Yozgat/g,''))&&!e.closest('script,.atlas-list,.leaflet-container,figcaption,.langs')&&e.checkVisibility())seen.push(walk.currentNode.data.trim())}return seen.join(' | ')})()`;
   for(const [lang,[hello,rome,question,answer]] of Object.entries(other)){
-    for(const path of ['index.html','kesifler.html','projeler.html','about.html','yazilar.html','yazi/neden-32-soru.html','rehber/italya.html','rehber/japonya.html','rehber/yunanistan.html']){
+    for(const path of ['index.html','kesifler.html','projeler.html','about.html','yazilar.html','yazi/neden-32-soru.html','gizlilik.html','rehber/italya.html','rehber/japonya.html','rehber/yunanistan.html']){
       for(const mobile of [false,true]){
         await open(lang+'/'+path,mobile);
         if(path.startsWith('rehber/'))await until('şehir haritası açılmadı',`document.querySelectorAll('#haritalar .atlas-list button').length>5`);
@@ -149,6 +152,26 @@ try{
     if(!await run(`document.querySelector('h1').innerText.startsWith('${hello}')`))errors.push(where+': karşılama çevrilmemiş');
     await run(`document.querySelector('#ask-form input').value=${JSON.stringify(question)};document.querySelector('#ask-form').requestSubmit()`);
     await until('Yasin AI bu dilde yanıtlamadı',`document.querySelector('#reply').innerText.includes('${answer}')`);
+  }
+
+  // Günlük: her dilde aynı değerleri kaydetmeli, hiçbir görünümde Türkçe metin kalmamalı.
+  for(const lang of ['tr',...Object.keys(other)])for(const mobile of [false,true]){
+    const folder='_gunluk/'+(lang==='tr'?'':lang+'/');
+    await open(folder+'gizlilik.html',mobile);
+    const problem=async view=>{
+      if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+' '+view+': yatay taşma');
+      const left=lang!=='tr'&&await run(turkish);
+      if(left)errors.push(where+' '+view+': Türkçe kalan metin '+left.slice(0,300));
+    };
+    await problem('');
+    await open(folder+'gunluk.html',mobile);
+    await until('giriş formu açılmadı',`document.querySelector('#signin').checkVisibility()`);
+    if(await run(`document.documentElement.lang!=='${lang}'||document.querySelector('.langs [aria-current]')?.lang!=='${lang}'`))errors.push(where+': dil yanlış');
+    await run(`document.querySelectorAll('#question-list details').forEach(d=>d.open=true);document.querySelectorAll('.question-card').forEach(c=>c.querySelector('.answer-button').click());document.querySelector('[data-mode=register]').click()`);
+    await problem('sorular');
+    if(!await run(`(()=>{const day=Object.values(JSON.parse(localStorage.getItem('yasinbaran-awareness-entries-v1')))[0];return Object.keys(day).length===32&&day[1]==="22:00'den önce"&&day[6]==='EVET'&&day[10]==='HAYIR'})()`))errors.push(where+': yanıtlar ortak değerlerle kaydedilmedi');
+    for(const view of ['weekly','stats']){await run(`document.querySelector('#${view}-tab').click()`);await problem(view)}
+    await run('localStorage.clear()');
   }
 
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
