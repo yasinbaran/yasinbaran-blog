@@ -398,7 +398,13 @@
       const title = document.createElement('h2');
       title.textContent = t('Gezdiğim yerler');
       section.append(title);
-      for (const place of g.visitedPlaces) {
+      if (g.provinces) {
+        // Uzun il listesi tek paragrafta, sayısıyla görünür.
+        const total = document.createElement('p'), names = document.createElement('p');
+        total.textContent = t('{total} ilden {n} tanesini gezdim.',{total:g.provinces,n:g.visitedPlaces.length});
+        names.textContent = g.visitedPlaces.map(place=>t(tCity(place.name,code))).join(' · ');
+        section.append(total,names);
+      } else for (const place of g.visitedPlaces) {
         const row = document.createElement('p');
         row.textContent = t(tCity(place.name,code));
         if (place.post && /^https:\/\/www\.instagram\.com\/(?:p|reel|stories\/highlights)\/[a-zA-Z0-9_-]+\/?$/.test(place.post))

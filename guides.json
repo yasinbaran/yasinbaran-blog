@@ -21939,8 +21939,157 @@
     "name": "Türkiye",
     "city": "Ankara",
     "flag": "🇹🇷",
+    "provinces": 81,
+    "visitedPlaces": [
+      {
+        "name": "Adana"
+      },
+      {
+        "name": "Adıyaman"
+      },
+      {
+        "name": "Afyonkarahisar"
+      },
+      {
+        "name": "Aksaray"
+      },
+      {
+        "name": "Amasya"
+      },
+      {
+        "name": "Ankara"
+      },
+      {
+        "name": "Antalya"
+      },
+      {
+        "name": "Artvin"
+      },
+      {
+        "name": "Aydın"
+      },
+      {
+        "name": "Balıkesir"
+      },
+      {
+        "name": "Bartın"
+      },
+      {
+        "name": "Bolu"
+      },
+      {
+        "name": "Bursa"
+      },
+      {
+        "name": "Çanakkale"
+      },
+      {
+        "name": "Denizli"
+      },
+      {
+        "name": "Diyarbakır"
+      },
+      {
+        "name": "Düzce"
+      },
+      {
+        "name": "Edirne"
+      },
+      {
+        "name": "Erzincan"
+      },
+      {
+        "name": "Eskişehir"
+      },
+      {
+        "name": "Gaziantep"
+      },
+      {
+        "name": "Hatay"
+      },
+      {
+        "name": "Isparta"
+      },
+      {
+        "name": "İstanbul"
+      },
+      {
+        "name": "İzmir"
+      },
+      {
+        "name": "Karabük"
+      },
+      {
+        "name": "Kars"
+      },
+      {
+        "name": "Kayseri"
+      },
+      {
+        "name": "Kırıkkale"
+      },
+      {
+        "name": "Kırklareli"
+      },
+      {
+        "name": "Kocaeli"
+      },
+      {
+        "name": "Konya"
+      },
+      {
+        "name": "Manisa"
+      },
+      {
+        "name": "Mardin"
+      },
+      {
+        "name": "Mersin"
+      },
+      {
+        "name": "Muğla"
+      },
+      {
+        "name": "Nevşehir"
+      },
+      {
+        "name": "Ordu"
+      },
+      {
+        "name": "Rize"
+      },
+      {
+        "name": "Sakarya"
+      },
+      {
+        "name": "Samsun"
+      },
+      {
+        "name": "Siirt"
+      },
+      {
+        "name": "Sinop"
+      },
+      {
+        "name": "Sivas"
+      },
+      {
+        "name": "Şanlıurfa"
+      },
+      {
+        "name": "Trabzon"
+      },
+      {
+        "name": "Yozgat"
+      },
+      {
+        "name": "Zonguldak"
+      }
+    ],
     "aliases": [
       "Türkiye",
+      "Urfa",
+      "Afyon",
       "İstanbul",
       "İzmir",
       "Antalya"

@@ -130,7 +130,7 @@
     if (g.planned) reply.append(g.name+' gelecek rotalar arasında. ',document.createElement('br'));
     else if (personal || (g.visitedPlaces?.length && !g.maps.some(m=>matchesPlace(query,m.city)))) {
       reply.append('Yasin’in ziyaret ettiği ülkeler arasında '+g.name+' var. ');
-      reply.append(g.visitedPlaces?.length ? 'Gezdiği yerler: '+g.visitedPlaces.map(place=>place.name).join(', ')+'.' :
+      reply.append(g.visitedPlaces?.length ? (g.provinces ? g.provinces+' ilden '+g.visitedPlaces.length+' tanesini gezdi. ' : '')+'Gezdiği yerler: '+g.visitedPlaces.map(place=>place.name).join(', ')+'.' :
         'Hangi duraklara uğradığı henüz bu rehberde doğrulanmadı.');
       reply.append(document.createElement('br'));
     }

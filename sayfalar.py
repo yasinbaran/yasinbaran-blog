@@ -117,7 +117,10 @@ def article(code, guide, dil=Dil()):
     out.append('<figure><img src="%scovers/%s.webp" alt="%s"><figcaption>%s · %s · %s</figcaption></figure>' % (
         root, code, escape(dil.city(guide['city'], code) + ' · ' + name), link(guide['photo'], t('Fotoğraf') + ' · ' + guide['author']), link(guide['licenseUrl'], guide['license']), t('Wikimedia Commons, web için boyutlandırıldı')))
     if guide.get('visitedPlaces'):
-        out.append('<section><h2>%s</h2>%s</section>' % (t('Gezdiğim yerler'), ''.join('<p>%s</p>' % escape(dil.place(dil.city(p['name'], code), code)) for p in guide['visitedPlaces'])))
+        places = [escape(dil.place(dil.city(p['name'], code), code)) for p in guide['visitedPlaces']]
+        if guide.get('provinces'):
+            places = [t('{total} ilden {n} tanesini gezdim.', total=guide['provinces'], n=len(places)), ' · '.join(places)]
+        out.append('<section><h2>%s</h2>%s</section>' % (t('Gezdiğim yerler'), ''.join('<p>%s</p>' % place for place in places)))
     out.append('<section id="haritalar"><h2>%s</h2>' % t('Gezilecek yerler'))
     for city, about, groups in cities:
         places = [dil.place(place[0], code) for group in groups if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]
