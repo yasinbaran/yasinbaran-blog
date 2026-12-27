@@ -5381,6 +5381,7 @@
       },
       {
         "city": "Sarandë",
+        "mid": "1ZEXqNS80q7zXzT4g5iHop1u1roEhiE4",
         "count": 21
       }
     ],
@@ -5425,6 +5426,7 @@
     "maps": [
       {
         "city": "Kotor",
+        "mid": "1AEup6SCEJKOPphqtyVQaRRHOOdAgyqE",
         "groups": [
           [
             "Tarih ve kültür",
@@ -5562,6 +5564,7 @@
       },
       {
         "city": "Perast",
+        "mid": "1jbWAbjq6dZEFChDg5JatNj58I_EDTIY",
         "groups": [
           [
             "Tarih ve kültür",
@@ -5657,14 +5660,17 @@
       },
       {
         "city": "Budva",
+        "mid": "1gNvVfqSuJsUtBPD3gJuLTgEeBwoC-EM",
         "count": 21
       },
       {
         "city": "Cetinje",
+        "mid": "1Wg7jQhFvsrEAH_kuYyGZkVu2HyO-3jg",
         "count": 21
       },
       {
         "city": "Herceg Novi",
+        "mid": "1HDy0NbdgyslY9gtvSc-7H_FaX403dM0",
         "count": 21
       }
     ],
@@ -5723,6 +5729,7 @@
     "maps": [
       {
         "city": "Mostar",
+        "mid": "1cRCWA7uhl_EppdIpots5H_wA4H2eNbs",
         "groups": [
           [
             "Tarih ve kültür",
@@ -5872,6 +5879,7 @@
       },
       {
         "city": "Saraybosna",
+        "mid": "1evWxsMAJCFPYzD6nGl8f6XvMKiqXrPA",
         "groups": [
           [
             "Tarih ve kültür",
@@ -6117,18 +6125,22 @@
       },
       {
         "city": "Počitelj",
+        "mid": "1L_hpnnm9ipRyfix4AbXjKY100l7CP9c",
         "count": 17
       },
       {
         "city": "Trebinje",
+        "mid": "1Rvbdf2FceNO6L34BAAv5JWsxZmDG7YY",
         "count": 20
       },
       {
         "city": "Jajce",
+        "mid": "1NMfRbAc0k54ER6HmjHg-Gxxh8rlZI5E",
         "count": 21
       },
       {
         "city": "Travnik",
+        "mid": "1yyV_9zJOIWHFd7p3UqTnWmnP37O3LQ0",
         "count": 19
       }
     ],
@@ -6191,6 +6203,7 @@
     "maps": [
       {
         "city": "Belgrad",
+        "mid": "1-_br41oZI65Pnk2j5D1K1Vh-bEDtRrU",
         "groups": [
           [
             "Tarih ve kültür",
@@ -6436,6 +6449,7 @@
       },
       {
         "city": "Zemun",
+        "mid": "12EZBU0z2OD3c-E-iZYMS3yXJavvQasU",
         "groups": [
           [
             "Tarih ve kültür",
@@ -6567,14 +6581,17 @@
       },
       {
         "city": "Novi Sad",
+        "mid": "1VqXf9sVYBRhSTPzYoyindwJP8kRnEOE",
         "count": 23
       },
       {
         "city": "Niş",
+        "mid": "1D1eov5yeeiszlGrWS_uWhw0WE1OE0Do",
         "count": 21
       },
       {
         "city": "Subotica",
+        "mid": "1JAWElGwFQXz3p5QXt3VaXCqC6qtvW2Y",
         "count": 21
       }
     ],
@@ -6629,6 +6646,7 @@
     "maps": [
       {
         "city": "Luzern",
+        "mid": "1rEmCX7_HpB7Fsy7J2GnRoc3F8iynCao",
         "groups": [
           [
             "Tarih ve kültür",
@@ -6886,6 +6904,7 @@
       },
       {
         "city": "Bern",
+        "mid": "1hLstxpWn55hMFk4DwNWtP2bGKie7F58",
         "groups": [
           [
             "Tarih ve kültür",
@@ -7137,14 +7156,17 @@
       },
       {
         "city": "Interlaken",
+        "mid": "1V9lji5vlQe_YwPtz5n9a_bPkjpMQGgU",
         "count": 23
       },
       {
         "city": "Zürih",
+        "mid": "1dKS5zwGizGhi8xdAnDJ6qhXD2p_glmU",
         "count": 23
       },
       {
         "city": "Cenevre",
+        "mid": "1iwj64MTp5jWjlqjgjzUEWGkaHFv_D-8",
         "count": 23
       }
     ],
@@ -7191,6 +7213,7 @@
     "maps": [
       {
         "city": "Stockholm",
+        "mid": "1neBCM_sp5TCCQRUqmQYFUr8AJGS-aXM",
         "groups": [
           [
             "Tarih ve kültür",
@@ -7448,18 +7471,22 @@
       },
       {
         "city": "Göteborg",
+        "mid": "1_WF4T6H9aPsmyEw2gTCu_4hRstbiijY",
         "count": 23
       },
       {
         "city": "Malmö",
+        "mid": "1jRcsycyKpGzXh0BIUr7XN0kq_dFeuAc",
         "count": 22
       },
       {
         "city": "Uppsala",
+        "mid": "1FSdH0yjQ43QcXlvtT0nVbdDOEnA9JlM",
         "count": 21
       },
       {
         "city": "Visby",
+        "mid": "1ugSDlvtnSzqIdfe_Cvu15bcxRtmmo4g",
         "count": 23
       }
     ],
@@ -7506,6 +7533,7 @@
     "maps": [
       {
         "city": "Kopenhag",
+        "mid": "1zjhEhfwGsOaGI3ybTG1S_62l2FaTLqk",
         "groups": [
           [
             "Tarih ve kültür",
@@ -7757,18 +7785,22 @@
       },
       {
         "city": "Aarhus",
+        "mid": "1sKyxMHdTp0mPVmFN2_Odn3FAc_xnS84",
         "count": 23
       },
       {
         "city": "Odense",
+        "mid": "1yeQUwDPa0DXpZhQ2BtGGoZqFYSSfkDA",
         "count": 23
       },
       {
         "city": "Aalborg",
+        "mid": "1TO7pUleFMORSOXdXa3D4gjDLu36zxwM",
         "count": 23
       },
       {
         "city": "Roskilde",
+        "mid": "1ze_hmPRf4OjkOjUmB7ih-GUejWSA9jk",
         "count": 23
       }
     ],
@@ -7813,6 +7845,7 @@
     "maps": [
       {
         "city": "Lüksemburg",
+        "mid": "1KsSYWnTjBvzqBLHjMH_znrbHEuh4ITE",
         "groups": [
           [
             "Tarih ve kültür",
@@ -8070,18 +8103,22 @@
       },
       {
         "city": "Echternach",
+        "mid": "1F-t2IZFYqNHbySK9CGoSO_jlqIPcmqQ",
         "count": 13
       },
       {
         "city": "Vianden",
+        "mid": "1B2xslAhDAnQQZ1fQ7MLWVddPYZyVhz0",
         "count": 7
       },
       {
         "city": "Esch-sur-Alzette",
+        "mid": "1SyzWB1pJ_mG5MvaI8PYR9Q0G_uOdPIY",
         "count": 21
       },
       {
         "city": "Clervaux",
+        "mid": "1zpA5N7HyVj7_BrJWBh-y9fOxrg5ChhI",
         "count": 14
       }
     ],
@@ -8468,6 +8505,7 @@
     "maps": [
       {
         "city": "Berlin",
+        "mid": "113hofypUsKlpJmGdsa2JQiAfhyi51sc",
         "groups": [
           [
             "Tarih ve kültür",
@@ -8725,18 +8763,22 @@
       },
       {
         "city": "Münih",
+        "mid": "1f-wnYBVvd6PAja7txzaTjVkmRHxaG7g",
         "count": 23
       },
       {
         "city": "Hamburg",
+        "mid": "11ldWHDkftIOc2jh0OSyWTnZCkmpSvB4",
         "count": 23
       },
       {
         "city": "Köln",
+        "mid": "1dj899dRngVq-tP7ZTEHenlvusQAcRC8",
         "count": 23
       },
       {
         "city": "Dresden",
+        "mid": "1InMXWy2XxrwzXUEuA_AX_PTObxmkezE",
         "count": 23
       }
     ],
@@ -8957,6 +8999,7 @@
     "maps": [
       {
         "city": "Prag",
+        "mid": "18I9mwQvLqLmKlhzt2F3-qG0LlpqMfLI",
         "groups": [
           [
             "Tarih ve kültür",
@@ -9214,18 +9257,22 @@
       },
       {
         "city": "Brno",
+        "mid": "1Q74iswyN0bd0_uexpASm3gLquST--qk",
         "count": 21
       },
       {
         "city": "Český Krumlov",
+        "mid": "1yNq64gb8f8YWbYO_8WzG9Vy6Ya-E7H4",
         "count": 21
       },
       {
         "city": "Olomouc",
+        "mid": "11_wufyFR8mlXedc9Ajf2sdOUU71msZk",
         "count": 22
       },
       {
         "city": "Karlovy Vary",
+        "mid": "10KcsPGA83u5kxasSh-kQaoTjMWd7UnA",
         "count": 23
       }
     ],
@@ -9266,6 +9313,7 @@
     "maps": [
       {
         "city": "Bratislava",
+        "mid": "1NHvHUzl5_94IYAYl4k9G7R4BDH2_PDg",
         "groups": [
           [
             "Tarih ve kültür",
@@ -9505,14 +9553,17 @@
       },
       {
         "city": "Košice",
+        "mid": "1Iw8uURrBNno2L5gGAx0V0NGb0w5FpRs",
         "count": 20
       },
       {
         "city": "Banská Štiavnica",
+        "mid": "12zA_oS2wqn9Tn_JNzPTRNz1RMdykQbs",
         "count": 23
       },
       {
         "city": "Bardejov",
+        "mid": "1EBIwWlktfRbE7xr5hIKNsy6Q-5PA3kw",
         "count": 21
       },
       {
