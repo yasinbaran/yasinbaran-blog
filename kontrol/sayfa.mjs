@@ -121,8 +121,8 @@ try{
       linked++;
     }
   }
-  await open('rehber/avusturya.html?sehir=Viyana',true);
-  await until('haritası olmayan şehrin düğmesi sitedeki büyük haritayı açmıyor',`document.querySelector('#haritalar .atlas-actions a').textContent==='Viyana haritasını aç ↗'&&document.querySelector('#haritalar .atlas-actions a').href.includes('mod=harita')`);
+  await open('rehber/hollanda.html?sehir=Amsterdam',true);
+  await until('haritası olmayan şehrin düğmesi sitedeki büyük haritayı açmıyor',`document.querySelector('#haritalar .atlas-actions a').textContent==='Amsterdam haritasını aç ↗'&&document.querySelector('#haritalar .atlas-actions a').href.includes('mod=harita')`);
   await open('rehber/birlesik-krallik.html?sehir=Londra',true);
   await until('harita düğmesi Google Maps listesi açmıyor',listed+'>1&&'+listed+'<=20');
   await open('rehber/yunanistan.html?sehir=Selanik',true);
