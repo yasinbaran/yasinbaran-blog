@@ -1,4 +1,4 @@
-// Otelden başlayıp otele dönen gezi rotası. travel.js, Google haritası olan ("mid") şehirlerde açar.
+// Otelden başlayıp otele dönen gezi rotası. travel.js her şehir haritasında açar.
 (() => {
   const STORE='yasinbaran-otel-rota', MAX_DAYS=5, FULL_DAY=10, WALK_KM=3, CITY_KM=60;
   const km=(a,b)=>111.2*Math.hypot(a.lat-b.lat,(a.lng-b.lng)*Math.cos((a.lat+b.lat)*Math.PI/360));
@@ -49,15 +49,25 @@
     return rows[count][n].cuts.map(([i,j],day)=>order(day?hotel:start,tour.slice(i,j),hotel));
   }
 
+  function suggest(all,plans){
+    const lines=['Tarih ve kültür','Manzara','Parklar'].map(category=>all.filter(place=>place.category===category));
+    const mixed=all.flatMap((_,i)=>lines.flatMap(line=>line[i]||[]));
+    const names=new Set(all.map(place=>place.name));
+    return [...new Set([...plans.filter(name=>names.has(name)),...[...mixed,...all].map(place=>place.name)])].slice(0,6);
+  }
+
   const away=value=>value<.995?t('{n} m',{n:Math.max(10,Math.round(value*100)*10)}):t('{n} km',{n:value.toLocaleString(siteLang,{minimumFractionDigits:1,maximumFractionDigits:1})});
   const make=(tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
   const press=(text,action,cls)=>{const button=make('button',text,cls);button.type='button';button.onclick=action;return button};
 
-  function open({body,map,layer,actions,all,top,id,town,color}){
+  function open({body,map,layer,actions,all,top:picked,start:plans,id,town,color}){
     const saved=()=>{try{return JSON.parse(localStorage.getItem(STORE))||{}}catch{return {}}};
     const byName=new Map(all.map(place=>[place.name,place]));
     const centre={lat:all.reduce((sum,p)=>sum+p.lat,0)/all.length,lng:all.reduce((sum,p)=>sum+p.lng,0)/all.length};
     const categories=[...new Set(all.map(place=>place.category))];
+    // Öne çıkanları seçilmemiş şehirde günlük planın durakları, ardından gezi kategorilerinin ilk sıraları önerilir.
+    const topLabel=picked?.length?'Öne çıkanlar':'Başlangıç önerisi';
+    const top=picked?.length?picked:suggest(all,plans);
     let state, marking=false, searching=0, choosing=false;
     const fresh=()=>({open:true,hotel:null,days:1,cats:['top'],add:[],drop:[],done:[],plan:[[]],day:0});
     const load=()=>{
@@ -150,7 +160,7 @@
       if(!query)return say(t('Önce otelinin adını veya adresini yaz.'));
       say(t('Aranıyor…'));
       try{
-        const reach=.35, box=[centre.lng-reach,centre.lat-reach,centre.lng+reach,centre.lat+reach].map(n=>n.toFixed(3)).join(',');
+        const reach=.35, box=[Math.max(-180,centre.lng-reach),centre.lat-reach,Math.min(180,centre.lng+reach),centre.lat+reach].map(n=>n.toFixed(3)).join(',');
         const ask=async q=>{
           const url='https://photon.komoot.io/api/?'+new URLSearchParams({q,limit:8,lang:'en',lat:centre.lat.toFixed(3),lon:centre.lng.toFixed(3),bbox:box});
           const response=await fetch(url,{referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});
@@ -215,7 +225,7 @@
       cats.append(make('span',t('Neler olsun?')));
       ['top',...categories].forEach((cat,i)=>{
         const names=cat==='top'?top:all.filter(place=>place.category===cat).map(place=>place.name);
-        const pick=press((cat==='top'?t('Öne çıkanlar'):t(cat))+' · '+names.length,()=>{
+        const pick=press(t(cat==='top'?topLabel:cat)+' · '+names.length,()=>{
           const on=state.cats.includes(cat);
           state.cats=on?without(state.cats,cat):[...state.cats,cat];
           // Kategoriye yeniden basmak, tek tek çıkarılan durakları da geri getirir.
@@ -229,7 +239,7 @@
       const status=make('p',undefined,'trip-say');
       status.setAttribute('role','status');
       // Yolda sıradaki durak öne çıksın diye seçimler, rota kurulduktan sonraki açılışlarda kapalı gelir.
-      const more=make('details'), chosen=['top',...categories].filter(cat=>state.cats.includes(cat)).map(cat=>cat==='top'?t('Öne çıkanlar'):t(cat));
+      const more=make('details'), chosen=['top',...categories].filter(cat=>state.cats.includes(cat)).map(cat=>t(cat==='top'?topLabel:cat));
       more.append(make('summary',[t(state.days===1?'1 gün':'{n} gün',{n:state.days}),...chosen].join(' · ')),days,cats);
       more.open=choosing;
       more.ontoggle=()=>{choosing=more.open};
@@ -237,7 +247,7 @@
     }
     const guide=(place,from)=>{
       const link=make('a',t('Yol tarifi al')+' ↗');
-      link.href='https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:place.lat+','+place.lng,travelmode:km(from,place)>WALK_KM?'transit':'walking'});
+      link.href='https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:place.lat+','+place.lng,...km(from,place)>WALK_KM?{}:{travelmode:'walking'}});
       link.target='_blank';link.rel='noopener noreferrer';
       return link;
     };
@@ -345,5 +355,5 @@
     label();
     if(state?.open)enter();
   }
-  window.hotelTrip={open,order,plan,total};
+  window.hotelTrip={open,order,plan,total,suggest};
 })();

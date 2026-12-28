@@ -170,28 +170,25 @@ try{
     await click('.trip-wipe');
     if(await run(`localStorage.getItem('yasinbaran-otel-rota')!=='{}'`))errors.push(where+': silinen rota tarayıcıda kaldı');
   }
-  // Google haritası olan her şehirde rota kurulur, otel şehrin ortasında sayılır.
+  // Her ülkenin ilk ve son şehrinde rota kurulur, --hepsi ile bütün şehirlerde. Otel şehrin ortasında sayılır.
   let trips=0;
   for(const file of readdirSync(join(site,'rehber')).filter(name=>name.endsWith('.html'))){
     const code=readFileSync(join(site,'rehber',file),'utf8').match(/id="guide"[^>]*data-code="([A-Z]{3})"/)?.[1];
-    const mine=(allGuides[code]?.maps||[]).filter(map=>map.mid);
-    if(!mine.length)continue;
+    const all=(allGuides[code]?.maps||[]).map(map=>map.city), mine=process.argv.includes('--hepsi')?all:[...new Set([all[0],all.at(-1)])];
+    if(!all.length)continue;
     await open('rehber/'+file,true);
     await run(`(()=>{const real=window.fetch;window.fetch=(url,...rest)=>{if(!String(url).startsWith('https://photon.komoot.io/'))return real(url,...rest);const q=new URL(url).searchParams;return Promise.resolve(new Response(JSON.stringify({features:[{properties:{osm_key:'tourism',name:'Otel'},geometry:{coordinates:[+q.get('lon'),+q.get('lat')]}}]})))}})()`);
-    const pick=city=>run(`[...document.querySelectorAll('#haritalar>.map-picks button')].find(b=>b.dataset.city===${JSON.stringify(city)}).click()`);
-    for(const {city} of mine){
-      await pick(city);
+    await until('şehir düğmeleri gelmedi',`document.querySelectorAll('#haritalar>.map-picks button').length===${all.length}`);
+    for(const city of mine){
+      await run(`[...document.querySelectorAll('#haritalar>.map-picks button')].find(b=>b.dataset.city===${JSON.stringify(city)}).click()`);
       await until(city+' için rota düğmesi yok',`document.querySelector('#haritalar .atlas strong')?.textContent.endsWith(${JSON.stringify(' · '+city)})&&!!document.querySelector('.trip-open')`);
       await find();
-      await until(city+' rotası altı durak değil',trip+'===6');
+      await until(city+' rotasında durak eksik',`(n=>n>=3&&n===Math.min(6,document.querySelectorAll('#haritalar .atlas-list button').length)&&n===+document.querySelectorAll('.trip-pick')[1].children[1].textContent.split(' · ')[1])(${trip})`);
       if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(city+': rota açıkken yatay taşma');
       await click('.trip-wipe');
       trips++;
     }
   }
-  await open('rehber/hollanda.html?sehir=Amsterdam',true);
-  await until('Google haritası olmayan şehirde rota düğmesi var',`document.querySelector('.city-about h3')?.textContent==='Amsterdam'&&!!document.querySelector('#haritalar .atlas-actions a')&&!document.querySelector('.trip-open')`);
-  if(trips!==linked)errors.push('otelden rota '+trips+' şehirde kuruldu, haritalı şehir '+linked);
   console.log('Otelden rota kurulan şehir: '+trips);
 
   // Diğer diller: her sayfa kendi dilinde açılmalı, ekranda Türkçe metin kalmamalı.
