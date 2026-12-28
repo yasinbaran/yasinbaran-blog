@@ -146,6 +146,11 @@ try{
     await until('ilk rota altı durak değil',trip+'===6');
     if(await run(`asked.length!==1||!asked[0].includes('q=Hotel+Artemide')`))errors.push(where+': otel araması beklenenden farklı istek attı');
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': rota açıkken yatay taşma');
+    await click('.trip .link','Değiştir');
+    await run(`(()=>{const old=window.fetch;window.fetch=(url,...rest)=>{const q=String(url).startsWith('https://photon.komoot.io/')&&new URL(url).searchParams.get('q');return q==='Hotel Danieli'?Promise.resolve(new Response('{"features":[]}')):old(url,...rest)};const i=document.querySelector('.trip input');i.value='Hotel Danieli';i.form.requestSubmit()})()`);
+    await until('“Hotel” sözcüğü olmadan yeniden aranmadı',`asked.at(-1).includes('q=Danieli&')&&!!document.querySelector('.trip-found button')`);
+    await click('.trip-found button');
+    await until('otel değişince rota kurulmadı',trip+'===6');
     const next=await run(`document.querySelectorAll('.trip-name')[1].textContent`);
     await click('.trip-visit');
     await until('gezilen durak düşmedi',trip+`===5&&document.querySelector('.trip-next .trip-name').textContent===${JSON.stringify(next)}&&document.querySelector('.trip-next .trip-no').textContent==='2'&&document.querySelectorAll('.trip-done p').length===1`);
