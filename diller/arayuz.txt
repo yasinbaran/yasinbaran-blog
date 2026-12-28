@@ -450,3 +450,53 @@ SEYAHAT | TRAVEL | VIAJES | REISEN | VIAGENS | VIAGGI
 YAZILAR | WRITING | TEXTOS | TEXTE | TEXTOS | ARTICOLI
 Yazılar ↗ | Writing ↗ | Textos ↗ | Texte ↗ | Textos ↗ | Articoli ↗
 Ana sayfa ↗ | Home ↗ | Inicio ↗ | Startseite ↗ | Início ↗ | Home ↗
+# Otelden gezi rotası
+Otelden gezi rotası | Sightseeing route from your hotel | Ruta desde tu hotel | Rundgang ab deinem Hotel | Rota a partir do teu hotel | Itinerario dal tuo hotel
+Otelden gezi rotan | Your route from your hotel | Tu ruta desde el hotel | Deine Route ab dem Hotel | A tua rota a partir do hotel | Il tuo itinerario dall’hotel
+Otelimden rota çıkar | Plan a route from my hotel | Crear ruta desde mi hotel | Route ab meinem Hotel planen | Criar rota a partir do meu hotel | Crea un itinerario dal mio hotel
+Rotama dön | Back to my route | Volver a mi ruta | Zurück zu meiner Route | Voltar à minha rota | Torna al mio itinerario
+Otelin nerede? | Where is your hotel? | ¿Dónde está tu hotel? | Wo ist dein Hotel? | Onde fica o teu hotel? | Dov’è il tuo hotel?
+Otel adı veya adres | Hotel name or address | Nombre del hotel o dirección | Hotelname oder Adresse | Nome do hotel ou morada | Nome dell’hotel o indirizzo
+Ara | Search | Buscar | Suchen | Procurar | Cerca
+Aranıyor… | Searching… | Buscando… | Suche läuft… | A procurar… | Ricerca in corso…
+Otelini seç: | Choose your hotel: | Elige tu hotel: | Wähle dein Hotel: | Escolhe o teu hotel: | Scegli il tuo hotel:
+Önce otelinin adını veya adresini yaz. | Type the name or address of your hotel first. | Escribe primero el nombre o la dirección de tu hotel. | Gib zuerst den Namen oder die Adresse deines Hotels ein. | Escreve primeiro o nome ou a morada do teu hotel. | Scrivi prima il nome o l’indirizzo del tuo hotel.
+Sonuç çıkmadı. Adını farklı yaz, adresini dene veya haritada işaretle. | Nothing found. Try another spelling, the address, or mark it on the map. | Sin resultados. Prueba con otro nombre, con la dirección o márcalo en el mapa. | Nichts gefunden. Versuche eine andere Schreibweise, die Adresse oder markiere es auf der Karte. | Sem resultados. Tenta outro nome, a morada ou marca-o no mapa. | Nessun risultato. Prova un altro nome, l’indirizzo o segnalo sulla mappa.
+Arama şu an çalışmıyor. Haritada işaretleyebilir veya konumunu kullanabilirsin. | Search isn’t working right now. You can mark it on the map or use your location. | La búsqueda no funciona ahora mismo. Puedes marcarlo en el mapa o usar tu ubicación. | Die Suche funktioniert gerade nicht. Du kannst es auf der Karte markieren oder deinen Standort verwenden. | A pesquisa não está a funcionar. Podes marcá-lo no mapa ou usar a tua localização. | La ricerca al momento non funziona. Puoi segnalarlo sulla mappa o usare la tua posizione.
+Haritada işaretle | Mark on the map | Marcar en el mapa | Auf der Karte markieren | Marcar no mapa | Segna sulla mappa
+Haritada otelinin olduğu yere dokun. | Tap your hotel’s spot on the map. | Toca en el mapa el lugar de tu hotel. | Tippe auf der Karte auf die Stelle deines Hotels. | Toca no mapa no local do teu hotel. | Tocca sulla mappa il punto del tuo hotel.
+Haritada işaretlediğin yer | The spot you marked | El punto que marcaste | Deine Markierung | O local que marcaste | Il punto che hai segnato
+Konumumu kullan | Use my location | Usar mi ubicación | Meinen Standort verwenden | Usar a minha localização | Usa la mia posizione
+Konumun alınıyor… | Getting your location… | Obteniendo tu ubicación… | Standort wird ermittelt… | A obter a tua localização… | Rilevamento della posizione…
+Konumun alınamadı. Otelini adıyla ara veya haritada işaretle. | Couldn’t get your location. Search for your hotel by name or mark it on the map. | No se pudo obtener tu ubicación. Busca tu hotel por su nombre o márcalo en el mapa. | Dein Standort konnte nicht ermittelt werden. Suche dein Hotel nach Namen oder markiere es auf der Karte. | Não foi possível obter a tua localização. Procura o hotel pelo nome ou marca-o no mapa. | Impossibile rilevare la posizione. Cerca l’hotel per nome o segnalo sulla mappa.
+Bulunduğun yer | Your location | Tu ubicación | Dein Standort | A tua localização | La tua posizione
+Bu konum {city} merkezine {km} km uzakta. Otelini adıyla ara veya haritada işaretle. | This location is {km} km from the centre of {city}. Search for your hotel by name or mark it on the map. | Esta ubicación está a {km} km del centro de {city}. Busca tu hotel por su nombre o márcalo en el mapa. | Dieser Ort liegt {km} km vom Zentrum von {city} entfernt. Suche dein Hotel nach Namen oder markiere es auf der Karte. | Este local fica a {km} km do centro de {city}. Procura o hotel pelo nome ou marca-o no mapa. | Questa posizione è a {km} km dal centro di {city}. Cerca l’hotel per nome o segnalo sulla mappa.
+Yazdığın ad yalnızca aramak için Photon hizmetine gider. Otelin ve rotan bu tarayıcıda kalır. | What you type is sent only to the Photon search service. Your hotel and route stay in this browser. | Lo que escribes se envía solo al servicio de búsqueda Photon. Tu hotel y tu ruta se quedan en este navegador. | Deine Eingabe geht nur an den Suchdienst Photon. Hotel und Route bleiben in diesem Browser. | O que escreves é enviado apenas ao serviço de pesquisa Photon. O hotel e a rota ficam neste navegador. | Ciò che scrivi viene inviato solo al servizio di ricerca Photon. Hotel e itinerario restano in questo browser.
+Vazgeç | Cancel | Cancelar | Abbrechen | Cancelar | Annulla
+Değiştir | Change | Cambiar | Ändern | Alterar | Cambia
+Kaç gün? | How many days? | ¿Cuántos días? | Wie viele Tage? | Quantos dias? | Quanti giorni?
+1 gün | 1 day | 1 día | 1 Tag | 1 dia | 1 giorno
+{n} gün | {n} days | {n} días | {n} Tage | {n} dias | {n} giorni
+{n}. gün | Day {n} | Día {n} | Tag {n} | Dia {n} | Giorno {n}
+Neler olsun? | What to include? | ¿Qué incluir? | Was soll dabei sein? | O que incluir? | Cosa includere?
+Öne çıkanlar | Highlights | Imprescindibles | Höhepunkte | Destaques | Da non perdere
+{n} m | {n} m | {n} m | {n} m | {n} m | {n} m
+{n} km | {n} km | {n} km | {n} km | {n} km | {n} km
+{n} durak, otele dönüş dahil yaklaşık {km} | {n} stops, about {km} including the way back | {n} paradas, unos {km} con la vuelta al hotel | {n} Stopps, etwa {km} mit Rückweg zum Hotel | {n} paragens, cerca de {km} com o regresso ao hotel | {n} tappe, circa {km} compreso il ritorno in hotel
+{n} durak kaldı, otele dönüş dahil yaklaşık {km} | {n} stops left, about {km} including the way back | Paradas pendientes: {n}, unos {km} con la vuelta al hotel | Noch {n} Stopps, etwa {km} mit Rückweg zum Hotel | Paragens por visitar: {n}, cerca de {km} com o regresso ao hotel | Tappe rimaste: {n}, circa {km} compreso il ritorno in hotel
+Mesafeler kuş uçuşu, yürürken biraz daha uzun olur. | Distances are in a straight line, walking takes a little longer. | Las distancias son en línea recta, a pie son algo mayores. | Entfernungen sind Luftlinie, zu Fuß ist es etwas weiter. | As distâncias são em linha reta, a pé são um pouco maiores. | Le distanze sono in linea d’aria, a piedi sono un po’ più lunghe.
+Bir güne çok durak düştü. Gün sayısını artırabilir veya bazılarını çıkarabilirsin. | That’s a lot of stops for one day. You can add days or remove some. | Son muchas paradas para un día. Puedes añadir días o quitar algunas. | Das sind viele Stopps für einen Tag. Du kannst Tage hinzufügen oder einige entfernen. | São muitas paragens para um dia. Podes acrescentar dias ou retirar algumas. | Sono tante tappe per un giorno. Puoi aggiungere giorni o toglierne qualcuna.
+İlk durak yürümek için uzak. Oraya toplu taşımayla gitmeyi düşün. | The first stop is far to walk. Consider public transport to get there. | La primera parada queda lejos para ir a pie. Piensa en ir en transporte público. | Der erste Stopp ist zu Fuß weit weg. Nimm am besten öffentliche Verkehrsmittel. | A primeira paragem fica longe para ir a pé. Considera os transportes públicos. | La prima tappa è lontana a piedi. Valuta i mezzi pubblici.
+Bu günün durakları bitti. | You’ve finished this day’s stops. | Has terminado las paradas de este día. | Du hast alle Stopps dieses Tages geschafft. | Terminaste as paragens deste dia. | Hai finito le tappe di questo giorno.
+Rotada durak yok. Yukarıdan bir kategori seç veya haritadaki noktalara dokunup ekle. | No stops in the route. Choose a category above or tap the dots on the map to add some. | No hay paradas en la ruta. Elige una categoría arriba o toca los puntos del mapa para añadirlas. | Keine Stopps in der Route. Wähle oben eine Kategorie oder tippe auf Punkte in der Karte. | Não há paragens na rota. Escolhe uma categoria acima ou toca nos pontos do mapa para as adicionar. | Nessuna tappa nell’itinerario. Scegli una categoria qui sopra o tocca i punti sulla mappa.
+Sıradaki durak | Next stop | Próxima parada | Nächster Stopp | Próxima paragem | Prossima tappa
+otelden {km} | {km} from the hotel | a {km} del hotel | {km} vom Hotel | a {km} do hotel | a {km} dall’hotel
+önceki duraktan {km} | {km} from the previous stop | a {km} de la parada anterior | {km} vom vorigen Stopp | a {km} da paragem anterior | a {km} dalla tappa precedente
+son gezdiğin yerden {km} | {km} from your last visit | a {km} de tu última visita | {km} vom zuletzt besuchten Ort | a {km} da tua última visita | a {km} dall’ultima visita
+Gezdin | Visited | Visitado | Besucht | Visitado | Visitato
+Çıkar | Remove | Quitar | Entfernen | Retirar | Togli
+Otele dönüş | Back to the hotel | Vuelta al hotel | Zurück zum Hotel | Regresso ao hotel | Ritorno in hotel
+Gezdiklerin | Visited so far | Ya visitados | Schon besucht | Já visitados | Già visitati
+Geri al | Undo | Deshacer | Rückgängig | Anular | Annulla
+Rotayı ve otelimi sil | Delete my route and hotel | Borrar mi ruta y mi hotel | Route und Hotel löschen | Apagar a minha rota e o hotel | Elimina itinerario e hotel
+Rotaya ekle | Add to route | Añadir a la ruta | Zur Route hinzufügen | Adicionar à rota | Aggiungi all’itinerario

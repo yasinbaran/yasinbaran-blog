@@ -23,7 +23,7 @@
     for(let i=0;queues.some(queue=>i<queue.length);i++)for(const queue of queues)if(i<queue.length)picked.push(queue[i]);
     return {total:picked.length,ids:picked.slice(0,LISTED)};
   }
-  function cityMap(body,{city,groups,mid},initial,ids={},town=city){
+  function cityMap(body,{city,groups,mid,trip,top},initial,ids={},town=city,code=''){
     body.innerHTML='<div class="atlas"><strong>Yasin Baran Maps</strong><div class="map-picks"></div><div class="atlas-view"><div class="atlas-map"></div><div class="atlas-list"></div></div></div>';
     const filters=body.querySelector('.map-picks');
     const actions=document.createElement('div');
@@ -134,6 +134,7 @@
     }
     const selected=[...filters.children].find(b=>b.dataset.category===initial);
     (selected||filters.firstElementChild).click();
+    if(trip)window.hotelTrip?.open({body,map,layer,actions,all,top,town,id:code+'/'+city,color:pinText});
     return map;
   }
   // Rota çizgisi indirilen GPX dosyasından okunur, haritayla dosya her zaman aynıdır.
@@ -494,7 +495,7 @@
         if(chosen!==map)return;
         localMap?.remove();
         describe(map);
-        localMap=cityMap(body,map,initial,ids,tCity(map.city,code));
+        localMap=cityMap(body,map,initial,ids,tCity(map.city,code),code);
       }
       for(const map of g.maps){
         const btn=document.createElement('button');

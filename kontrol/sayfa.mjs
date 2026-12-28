@@ -134,6 +134,40 @@ try{
   await until('şehir değişince rotalar değişmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Atina çevresi')&&document.querySelectorAll('#rotalar path').length>1`);
   await until('şehir değişince kamp alanları değişmedi',camp('Atina'));
 
+  // Otelden rota: arama yanıtı burada taklit edilir, dış servise gidilmez.
+  const trip=`document.querySelectorAll('.trip-list li:not(.trip-home)').length`, click=(selector,text='')=>run(`[...document.querySelectorAll(${JSON.stringify(selector)})].find(b=>b.textContent.startsWith(${JSON.stringify(text)})).click()`);
+  const hotel=JSON.stringify({features:[{properties:{osm_key:'tourism',name:'Hotel Artemide',street:'Via Nazionale',housenumber:'22'},geometry:{coordinates:[12.4936,41.9008]}}]});
+  const fake=async()=>{await run(`(()=>{const real=window.fetch;window.asked=[];window.fetch=(url,...rest)=>String(url).startsWith('https://photon.komoot.io/')?(window.asked.push(String(url)),Promise.resolve(new Response(${JSON.stringify(hotel)}))):real(url,...rest)})()`)};
+  const find=async()=>{await click('.trip-open');await run(`(()=>{const i=document.querySelector('.trip input');i.value='Hotel Artemide';i.form.requestSubmit()})()`);await until('otel bulunamadı',`!!document.querySelector('.trip-found button')`);await click('.trip-found button')};
+  for(const mobile of [false,true]){
+    await open('rehber/italya.html?sehir=Roma',mobile);
+    await until('otelden rota düğmesi yok',`!!document.querySelector('.trip-open')?.checkVisibility()`);
+    await fake();await find();
+    await until('ilk rota altı durak değil',trip+'===6');
+    if(await run(`asked.length!==1||!asked[0].includes('q=Hotel+Artemide')`))errors.push(where+': otel araması beklenenden farklı istek attı');
+    if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': rota açıkken yatay taşma');
+    const next=await run(`document.querySelectorAll('.trip-name')[1].textContent`);
+    await click('.trip-visit');
+    await until('gezilen durak düşmedi',trip+`===5&&document.querySelector('.trip-next .trip-name').textContent===${JSON.stringify(next)}&&document.querySelector('.trip-next .trip-no').textContent==='2'&&document.querySelectorAll('.trip-done p').length===1`);
+    await open('rehber/italya.html?sehir=Roma',mobile);
+    await until('sayfa yenilenince rota kayboldu',trip+'===5');
+    await click('.trip-done button');
+    await until('geri alınan durak dönmedi',trip+'===6');
+    await click('.trip-list .link','Çıkar');
+    await until('çıkarılan durak duruyor',trip+'===5');
+    await click('.trip-pick button','2');
+    await until('iki güne bölünmedi',`document.querySelectorAll('.trip-days button').length===2`);
+    await click('.trip-pick button','Yeme içme');
+    await until('kategori eklenmedi',`[...document.querySelectorAll('.trip-days button')].reduce((n,b)=>n+ +b.textContent.split(' · ')[1],0)===11`);
+    await click('.trip .link','Kapat');
+    await until('rota kapanınca harita eski haline dönmedi',`document.querySelectorAll('#haritalar .atlas-list button').length===35&&document.querySelector('#haritalar .atlas-list').checkVisibility()&&document.querySelectorAll('#haritalar .leaflet-marker-icon').length===35`);
+    await click('.trip-open','Rotama dön');
+    await click('.trip-wipe');
+    if(await run(`localStorage.getItem('yasinbaran-otel-rota')!=='{}'`))errors.push(where+': silinen rota tarayıcıda kaldı');
+    await run(`[...document.querySelectorAll('#haritalar>.map-picks button')].find(b=>b.textContent==='Floransa').click()`);
+    await until('deneme dışındaki şehirde rota düğmesi var',`document.querySelector('.city-about h3').textContent==='Floransa'&&!document.querySelector('.trip-open')`);
+  }
+
   // Diğer diller: her sayfa kendi dilinde açılmalı, ekranda Türkçe metin kalmamalı.
   await open('index.html');
   if(await run(`document.querySelectorAll('.langs a').length`)!==6)errors.push(where+': altı dil bayrağı yok');
@@ -154,6 +188,15 @@ try{
     }
     await open(lang+'/rehber/italya.html');
     await until('şehir adı çevrilmedi',`document.querySelector('.city-about h3')?.textContent==='${rome}'`);
+    await fake();await click('.trip-open');
+    let left=await run(turkish);
+    if(left)errors.push(where+': otel sorusunda Türkçe kalan metin '+left.slice(0,300));
+    await click('.trip .link');await find();
+    await until('rota kurulmadı',trip+'===6');
+    await click('.trip-visit');await click('.trip-pick button','2');
+    left=await run(turkish.replace(',.atlas-list',''));
+    if(left)errors.push(where+': rotada Türkçe kalan metin '+left.slice(0,300));
+    await run(`localStorage.removeItem('yasinbaran-otel-rota')`);
     await open(lang+'/index.html');
     if(!await run(`document.querySelector('h1').innerText.startsWith('${hello}')`))errors.push(where+': karşılama çevrilmemiş');
     await run(`document.querySelector('#ask-form input').value=${JSON.stringify(question)};document.querySelector('#ask-form').requestSubmit()`);

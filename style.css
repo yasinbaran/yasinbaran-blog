@@ -666,3 +666,65 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 
 .comment-list .comment-origin { margin:8px 0 0; color:var(--muted); font-size:12px }
 .comment-origin button { padding:0; border:0; background:none; color:var(--sage-dark); font:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer }
+
+/* Otelden gezi rotası */
+.trip-open { font:600 14px system-ui; background:none; color:var(--sage-dark); border:1px solid var(--sage-dark); border-radius:24px; padding:9px 16px; min-height:40px; cursor:pointer }
+.trip-open:hover { background:var(--sage-wash) }
+.trip-on>.map-picks,.trip-on>.atlas-actions small,.trip-on .atlas-list { display:none }
+.trip,.trip-list { font:14px/1.5 system-ui }
+.trip { background:var(--sage-wash); border-radius:14px; padding:16px 18px; margin:14px 0 }
+.trip[hidden],.trip-list[hidden] { display:none }
+.trip h3,.trip p { margin:0 }
+.trip h3 { font-size:18px; outline-offset:4px }
+.trip-head { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:10px }
+.trip button,.trip-list button,.trip-add { font:600 13px/1.35 system-ui; cursor:pointer; color:var(--ink) }
+.trip .link,.trip-list .link { background:none; border:0; padding:8px 4px; min-height:36px; color:var(--ink-soft); text-decoration:underline }
+.trip form { display:flex; gap:8px }
+.trip input { flex:1; min-width:0; font:16px system-ui; padding:10px 14px; border:1px solid var(--muted); border-radius:22px; background:var(--surface); color:var(--ink) }
+.trip form button { background:var(--sage-dark); color:var(--page); border:0; border-radius:22px; padding:0 18px; min-height:44px }
+.trip-say:not(:empty) { margin-top:10px; font-weight:600 }
+.trip small,.trip-list small { display:block; color:var(--ink-soft); font-size:12px; font-weight:400; letter-spacing:0; text-transform:none }
+.trip summary { cursor:pointer; font-weight:600; font-size:13px; padding:8px 0 }
+#guide .leaflet-tile { border-radius:0 }
+.trip-found { display:grid; gap:6px; margin-top:8px }
+.trip-found:empty { display:none }
+.trip-found button { text-align:left; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 14px }
+.trip-found span { display:block; font-weight:400; color:var(--ink-soft) }
+.trip-other,.trip-pick,.trip-days { display:flex; flex-wrap:wrap; align-items:center; gap:6px }
+.trip-other { margin:12px 0 }
+.trip-pick { margin-top:8px }
+.trip-pick>span { flex:0 0 100%; font-size:13px; color:var(--ink-soft) }
+.trip-other button:not(.link),.trip-pick button,.trip-days button { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:8px 12px; min-width:40px; min-height:38px }
+.trip-other [aria-pressed=true],.trip-pick [aria-pressed=true],.trip-days [aria-pressed=true] { background:var(--ink); color:var(--page); border-color:var(--ink) }
+.trip-ready .atlas-view { grid-template-columns:minmax(0,1fr) minmax(290px,38%) }
+.trip-on:not(.trip-ready) .atlas-view { grid-template-columns:minmax(0,1fr) }
+.trip-ready .atlas-map,.trip-list { height:clamp(480px,70vh,660px) }
+.trip-list { overflow:auto; padding:14px; position:relative }
+.trip-days { margin-bottom:10px }
+.trip-list p { margin:0 }
+.trip-sum { font-weight:600 }
+.trip-list ol { list-style:none; margin:10px 0; padding:0 }
+.trip-list li { display:flex; gap:10px; padding:12px 0; border-top:1px solid var(--line) }
+.trip-list li>div { min-width:0; flex:1; overflow-wrap:anywhere }
+.trip-list .trip-next { background:var(--sage-wash); border:0; border-radius:12px; padding:12px }
+.trip-next+li { border-top:0 }
+.trip-no { display:grid; place-items:center; flex:none; width:26px; height:26px; border-radius:50%; font:bold 12px system-ui }
+.trip-home .trip-no { background:var(--ink); color:var(--page) }
+.trip-tag { display:block; font:600 12px/1.5 system-ui; color:var(--sage-dark) }
+.trip-list .trip-name { display:block; background:none; border:0; padding:2px 0; text-align:left; font-size:15px }
+.trip-sub { display:block; font-size:12.5px; color:var(--ink-soft) }
+.trip-tools { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; margin-top:6px }
+.trip-tools a { font-weight:600; font-size:13px; color:var(--sage-dark); padding:8px 0 }
+.trip-tools .trip-visit { background:var(--surface); border:1px solid var(--line); border-radius:18px; padding:7px 11px; min-height:36px }
+.trip-next .trip-tools a { background:var(--sage-dark); color:var(--page); text-decoration:none; border-radius:18px; padding:8px 13px }
+.trip-done { border-top:1px solid var(--line); padding-top:10px }
+.trip-mark .atlas-map { cursor:crosshair; box-shadow:inset 0 0 0 3px var(--sage-dark) }
+.trip-add { background:var(--sage-dark); color:var(--page)!important; border:0; border-radius:18px; padding:8px 13px; margin-top:8px }
+.atlas-pin.trip-first span { box-shadow:0 0 0 3px var(--focus),0 2px 5px #0005 }
+.atlas-pin.trip-bed span { border-radius:8px; font-size:16px }
+@media (max-width:740px) {
+  .trip { padding:14px }
+  .trip-ready .atlas-view { grid-template-columns:minmax(0,1fr) }
+  .trip-ready .atlas-map { height:min(340px,48vh) }
+  .trip-list { height:auto; overflow:visible }
+}

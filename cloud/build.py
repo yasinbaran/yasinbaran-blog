@@ -53,7 +53,7 @@ def versions():
 def blog():
     for name in ('maps', 'sehirler', 'rotalar', 'kamp', 'google', 'covers', 'leaflet', 'bayrak'):
         copytree(ROOT / name, OUT / name)
-    for name in 'rehber.html travel.js yorum.js guides.json about.html app.js countries.json gizlilik.html index.html kesifler.html map.js profile.js asistan.js projeler.html style.css'.split():
+    for name in 'rehber.html travel.js gezi.js yorum.js guides.json about.html app.js countries.json gizlilik.html index.html kesifler.html map.js profile.js asistan.js projeler.html style.css'.split():
         put(name, source(name).replace('href="gunluk.html"', 'href="%s/gunluk.html"' % HOST))
     for name in ('profile.js', 'asistan.js'):
         script = (OUT / name).read_text(encoding='utf-8')
