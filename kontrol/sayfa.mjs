@@ -148,7 +148,7 @@ try{
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': rota açıkken yatay taşma');
     await click('.trip .link','Değiştir');
     await run(`(()=>{const old=window.fetch;window.fetch=(url,...rest)=>{const q=String(url).startsWith('https://photon.komoot.io/')&&new URL(url).searchParams.get('q');return q==='Hotel Danieli'?Promise.resolve(new Response('{"features":[]}')):old(url,...rest)};const i=document.querySelector('.trip input');i.value='Hotel Danieli';i.form.requestSubmit()})()`);
-    await until('“Hotel” sözcüğü olmadan yeniden aranmadı',`asked.at(-1).includes('q=Danieli&')&&!!document.querySelector('.trip-found button')`);
+    await until('“Hotel” sözcüğü olmadan yeniden aranmadı',`asked.at(-1).includes('q=Danieli&')&&asked.at(-1).includes('osm_tag=tourism:hotel')&&!!document.querySelector('.trip-found button')`);
     await click('.trip-found button');
     await until('otel değişince rota kurulmadı',trip+'===6');
     const next=await run(`document.querySelectorAll('.trip-name')[1].textContent`);

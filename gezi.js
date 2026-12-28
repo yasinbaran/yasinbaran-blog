@@ -161,16 +161,19 @@
       say(t('Aranıyor…'));
       try{
         const reach=.35, box=[Math.max(-180,centre.lng-reach),centre.lat-reach,Math.min(180,centre.lng+reach),centre.lat+reach].map(n=>n.toFixed(3)).join(',');
-        const ask=async q=>{
-          const url='https://photon.komoot.io/api/?'+new URLSearchParams({q,limit:8,lang:'en',lat:centre.lat.toFixed(3),lon:centre.lng.toFixed(3),bbox:box});
+        const ask=async (q,stays=[])=>{
+          const url='https://photon.komoot.io/api/?'+new URLSearchParams({q,limit:8,lang:'en',lat:centre.lat.toFixed(3),lon:centre.lng.toFixed(3),bbox:box})+stays.map(kind=>'&osm_tag=tourism:'+kind).join('');
           const response=await fetch(url,{referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});
           if(!response.ok)throw Error('Otel araması yanıt vermedi');
           return (await response.json()).features;
         };
         let features=await ask(query);
-        // Haritada adı yalnızca "Danieli" olan otel, "Hotel Danieli" diye arayınca çıkmıyor.
-        const short=query.replace(/(^|\s)(h[oôó]tel|otel|oteli)(?=\s|$)/gi,' ').replace(/\s+/g,' ').trim();
-        if(short&&short!==query&&!features.some(item=>item.properties.osm_key==='tourism'))features=[...await ask(short),...features];
+        // Haritada adı "Danieli" veya "Savoy Hotel" olan yer, "Hotel Danieli" ya da "The Savoy" yazınca çıkmıyor.
+        // Konaklama bulunmazsa bu sözcükler atılıp yalnızca konaklama yerlerinde aranır. Rakam varsa yazılan bir adrestir.
+        if(!/\d/.test(query)&&!features.some(item=>item.properties.osm_key==='tourism')){
+          const short=query.replace(/(^|\s)(the|h[oôó]tel|otel|oteli)(?=\s|$)/gi,' ').replace(/\s+/g,' ').trim();
+          if(short)features=[...await ask(short,['hotel','hostel','guest_house','apartment','motel']),...features];
+        }
         if(turn!==searching||!state?.open)return;
         const seen=new Set();
         const found=features.map(({properties:p,geometry})=>{
