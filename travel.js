@@ -134,7 +134,7 @@
     }
     const selected=[...filters.children].find(b=>b.dataset.category===initial);
     (selected||filters.firstElementChild).click();
-    window.hotelTrip?.open({body,map,layer,actions,all,top,start:[...days||[],...tour||[]],town,id:code+'/'+city,color:pinText});
+    window.hotelTrip?.open({body,map,layer,actions,all,top,start:[...days||[],...tour||[]],town,id:code+'/'+city,color:pinText,walksOf:async()=>{const response=await fetch(root+'yuru/'+code+'.json');return response.ok?(await response.json())[city]?.m:undefined}});
     return map;
   }
   // Rota çizgisi indirilen GPX dosyasından okunur, haritayla dosya her zaman aynıdır.

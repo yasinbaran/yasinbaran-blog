@@ -11,6 +11,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 from sayfalar import DOMAIN, PAGES, SITE, shared, slug
+from yuruyus import key
 
 SITE_DIR = ROOT / 'cloud' / 'pages-dist'
 errors = []
@@ -93,10 +94,14 @@ def cities(code, guide, where):
             km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
             check(name.strip() and text.strip() and km < 30, at + 'konum hatalı ' + name)
 
+    walks = json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))
     known = json.loads((ROOT / 'maps' / (code + '.json')).read_text(encoding='utf-8')) if guide.get('atlasFile') else []
     stops = {city['city']: city['groups'] for city in extra}
     for i, city in enumerate(guide['maps']):
         groups = city.get('groups') or (known if guide.get('atlasFile') and not i else stops.get(city['city'], []))
+        points = [(place[1], place[2]) for group in groups for place in group[2]]
+        walk = walks.get(city['city'], {})
+        check(walk.get('key') == key(points) and len(walk['m']) == len(points) * (len(points) - 1) // 2, where + city['city'] + ': yürüyüş mesafeleri eski, python3 yuruyus.py çalıştır')
         top = city.get('top', [])
         check(not top or len(set(top)) == len(top) == 6 and set(top) <= {place[0] for group in groups for place in group[2]}, where + city['city'] + ': öne çıkan durak haritada yok')
 

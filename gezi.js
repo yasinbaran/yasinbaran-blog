@@ -1,7 +1,22 @@
 // Otelden başlayıp otele dönen gezi rotası. travel.js her şehir haritasında açar.
 (() => {
-  const STORE='yasinbaran-otel-rota', MAX_DAYS=5, FULL_DAY=10, WALK_KM=3, CITY_KM=60;
-  const km=(a,b)=>111.2*Math.hypot(a.lat-b.lat,(a.lng-b.lng)*Math.cos((a.lat+b.lat)*Math.PI/360));
+  const STORE='yasinbaran-otel-rota', MAX_DAYS=5, FULL_DAY=10, WALK_KM=3, CITY_KM=60, DETOUR=1.3, SPEED=4.5, OFF_ROAD=400;
+  const air=(a,b)=>111.2*Math.hypot(a.lat-b.lat,(a.lng-b.lng)*Math.cos((a.lat+b.lat)*Math.PI/360));
+  // Duraklar arasındaki yürüyüş yolu yuru/ dosyasından okunur. Otel gibi listede olmayan nokta için
+  // kuş uçuşu DETOUR ile çarpılır, ölçülen şehirlerde ortalama sapma %8.
+  let walks;
+  function real(a,b){
+    // Okur isterse otelin mesafeleri servisten alınır ve otelle birlikte saklanır (far, metre).
+    const known=a.far?.[b.name]??b.far?.[a.name];
+    if(known!==undefined)return known/1000;
+    const i=walks?.at.get(a), j=walks?.at.get(b);
+    if(i===undefined||j===undefined)return;
+    if(i===j)return 0;
+    const low=Math.min(i,j), high=Math.max(i,j), found=walks.m[low*(2*walks.at.size-low-1)/2+high-low-1];
+    return found<0?undefined:found/100;
+  }
+  const km=(a,b)=>real(a,b)??air(a,b)*DETOUR;
+  const setWalks=(all,m)=>{walks=m?.length===all.length*(all.length-1)/2?{m,at:new Map(all.map((place,i)=>[place,i]))}:undefined};
   const total=points=>points.slice(1).reduce((sum,point,i)=>sum+km(points[i],point),0);
 
   // En kısa yola yakın sıra: her duraktan başlayan açgözlü yol, parça çevirme ve parça taşımayla kısaltılır.
@@ -35,7 +50,7 @@
   function plan(hotel,stops,days,start=hotel){
     if(!stops.length)return [[]];
     const tour=order(start,stops,hotel), n=tour.length, count=Math.min(days,n);
-    const load=(i,j)=>(total([i?hotel:start,...tour.slice(i,j),hotel])/3.5+.75*(j-i))**2;
+    const load=(i,j)=>(total([i?hotel:start,...tour.slice(i,j),hotel])/SPEED+.75*(j-i))**2;
     let rows=[{0:{cost:0,cuts:[]}}];
     for(let day=1;day<=count;day++){
       const row={};
@@ -57,10 +72,13 @@
   }
 
   const away=value=>value<.995?t('{n} m',{n:Math.max(10,Math.round(value*100)*10)}):t('{n} km',{n:value.toLocaleString(siteLang,{minimumFractionDigits:1,maximumFractionDigits:1})});
+  const spent=value=>{const all=Math.max(1,Math.round(value/SPEED*60));return all<60?t('{n} dk yürüyüş',{n:all}):t('{h} sa {n} dk yürüyüş',{h:Math.floor(all/60),n:all%60})};
+  // Ölçülmemiş aralar ~ ile yazılır.
+  const leg=(a,b)=>(real(a,b)===undefined?'~':'')+away(km(a,b));
   const make=(tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
   const press=(text,action,cls)=>{const button=make('button',text,cls);button.type='button';button.onclick=action;return button};
 
-  function open({body,map,layer,actions,all,top:picked,start:plans,id,town,color}){
+  function open({body,map,layer,actions,all,top:picked,start:plans,id,town,color,walksOf}){
     const saved=()=>{try{return JSON.parse(localStorage.getItem(STORE))||{}}catch{return {}}};
     const byName=new Map(all.map(place=>[place.name,place]));
     const centre={lat:all.reduce((sum,p)=>sum+p.lat,0)/all.length,lng:all.reduce((sum,p)=>sum+p.lng,0)/all.length};
@@ -77,7 +95,7 @@
         const known=list=>list.filter(name=>byName.has(name));
         const point=old.hotel;
         if(point&&!(Number.isFinite(point.lat)&&Number.isFinite(point.lng)))return null;
-        const next={open:!!old.open,hotel:point&&{name:String(point.name),lat:point.lat,lng:point.lng},days:Math.min(MAX_DAYS,Math.max(1,old.days|0)),cats:old.cats.filter(cat=>cat==='top'||categories.includes(cat)),add:known(old.add),drop:known(old.drop),done:old.done.filter(item=>byName.has(item.name)&&Number.isInteger(item.day)&&item.day>=0),plan:old.plan.map(known),day:old.day|0};
+        const next={open:!!old.open,hotel:point&&{name:String(point.name),lat:point.lat,lng:point.lng,...point.far&&{far:Object.fromEntries(Object.entries(point.far).filter(([name,m])=>byName.has(name)&&m>=0))}},days:Math.min(MAX_DAYS,Math.max(1,old.days|0)),cats:old.cats.filter(cat=>cat==='top'||categories.includes(cat)),add:known(old.add),drop:known(old.drop),done:old.done.filter(item=>byName.has(item.name)&&Number.isInteger(item.day)&&item.day>=0),plan:old.plan.map(known),day:old.day|0};
         if(!next.plan.length)next.plan=[[]];
         next.day=Math.min(next.plan.length-1,Math.max(0,next.day));
         return next;
@@ -97,7 +115,12 @@
     view.append(list);
     const label=()=>{button.textContent=t(state?.hotel?'Rotama dön':'Otelimden rota çıkar');button.hidden=!!state?.open};
 
+    // Yürüyüş dosyası rota ilk açıldığında iner. İnmezse mesafeler tahminle sürer.
+    let loading;
+    const ready=()=>loading??=Promise.resolve().then(walksOf).then(m=>{if(panel.isConnected)setWalks(all,m)}).catch(()=>{loading=undefined});
+    setWalks(all);
     function enter(){
+      if(!walks)ready().then(()=>{if(walks&&state?.open&&state.hotel&&panel.isConnected)draw()});
       atlas.classList.add('trip-on');
       panel.hidden=false;
       map.removeLayer(layer);pins.addTo(map);
@@ -142,14 +165,42 @@
       state.plan[state.day]=[...day.slice(0,at),name,...day.slice(at)];
       change();
     }
-    function settle(point){
-      const far=km(point,centre);
+    async function settle(point){
+      const far=air(point,centre);
       if(far>CITY_KM)return say(t('Bu konum {city} merkezine {km} km uzakta. Otelini adıyla ara veya haritada işaretle.',{city:town,km:Math.round(far).toLocaleString(siteLang)}));
       marking=false;
+      const turn=++searching;
+      await ready();
+      if(turn!==searching||!state?.open)return;
       state.hotel=point;
       choosing=true;
       replan();
       panel.querySelector('h3')?.focus({preventScroll:true});
+    }
+    async function measure(button,status){
+      const hotel=state.hotel;
+      button.disabled=true;
+      status.textContent=t('Hesaplanıyor…');
+      try{
+        const url='https://routing.openstreetmap.de/routed-foot/table/v1/foot/'+[hotel,...all].map(p=>p.lng.toFixed(5)+','+p.lat.toFixed(5)).join(';')+'?sources=0&annotations=distance';
+        const response=await fetch(url,{signal:AbortSignal.timeout(25000)});
+        const data=await response.json();
+        if(data.code!=='Ok')throw Error('Yürüyüş servisi yanıt vermedi');
+        if(state?.hotel!==hotel||!panel.isConnected)return;
+        const far={};
+        // Yola uzak düşen nokta için servis başka bir yerden ölçer, o mesafe kullanılmaz.
+        all.forEach((place,i)=>{const m=data.distances[0][i+1];if(m!==null&&data.destinations[i+1].distance<=OFF_ROAD)far[place.name]=Math.round(m)});
+        if(data.sources[0].distance>OFF_ROAD||!Object.keys(far).length){
+          status.textContent=t('Otelin yürüyüş yoluna uzak görünüyor, mesafe tahmini kaldı.');
+          return;
+        }
+        hotel.far=far;
+        replan();
+        list.querySelector('.trip-sum')?.focus({preventScroll:true});
+      }catch{
+        button.disabled=false;
+        status.textContent=t('Servis şu an yanıt vermiyor, mesafe tahmini kaldı. Biraz sonra yeniden dene.');
+      }
     }
     const say=text=>{const out=panel.querySelector('.trip-say');if(out)out.textContent=text};
     map.on('click',event=>{if(marking&&state?.open)settle({name:t('Haritada işaretlediğin yer'),lat:event.latlng.lat,lng:event.latlng.lng})});
@@ -210,7 +261,7 @@
         const turn=++searching;results.replaceChildren();say(t('Konumun alınıyor…'));
         navigator.geolocation.getCurrentPosition(({coords})=>{if(turn===searching&&state?.open)settle({name:t('Bulunduğun yer'),lat:coords.latitude,lng:coords.longitude})},()=>{if(turn===searching)say(t('Konumun alınamadı. Otelini adıyla ara veya haritada işaretle.'))},{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
       }));
-      note.textContent=t('Yazdığın ad yalnızca aramak için Photon hizmetine gider. Otelin ve rotan bu tarayıcıda kalır.');
+      note.textContent=t('Yazdığın ad yalnızca aramak için Photon hizmetine gider. Otelin ve rotan sen istemedikçe bu tarayıcıdan çıkmaz.');
       if(state.hotel)other.append(press(t('Vazgeç'),()=>{marking=false;searching++;draw()}));
       panel.replaceChildren(head(title),form,status,results,other,note);
     }
@@ -285,8 +336,19 @@
         list.append(tabs);
       }
       if(stops.length){
-        list.append(make('p',t(seen.length?'{n} durak kaldı, otele dönüş dahil yaklaşık {km}':'{n} durak, otele dönüş dahil yaklaşık {km}',{n:stops.length,km:away(length)}),'trip-sum'));
-        list.append(make('small',t('Mesafeler kuş uçuşu. Kanal, nehir ve yokuşlar hesaba katılmaz, gerçek yol daha uzun olur.')));
+        list.append(make('p',t(seen.length?'{n} durak kaldı, otele dönüş dahil yaklaşık {km}':'{n} durak, otele dönüş dahil yaklaşık {km}',{n:stops.length,km:away(length)})+' · '+spent(length),'trip-sum'));
+        const note=make('small',t(walks?'Duraklar arası mesafeler gerçek yürüyüş yolundan, ~ ile yazılanlar tahmini. Süreler molasız ve düz yola göredir.':'Yürüyüş yolları yüklenemedi, mesafe ve süreler tahmini.')+' '), fix=make('a',t('Haritada hata bildir')+' ↗');
+        fix.href='https://www.openstreetmap.org/fixthemap';fix.target='_blank';fix.rel='noopener noreferrer';
+        note.append(fix);
+        list.append(note);
+        if(!hotel.far){
+          const exact=make('div',undefined,'trip-exact'), status=make('span'), refine=press(t('Otel mesafesini netleştir'),()=>measure(refine,status));
+          status.setAttribute('role','status');
+          status.textContent=t('Basınca otelin ve durakların konumu FOSSGIS yürüyüş servisine gider.');
+          exact.append(refine,status);
+          list.append(exact);
+        }
+        list.querySelector('.trip-sum').tabIndex=-1;
         if(stops.length>FULL_DAY)say(t('Bir güne çok durak düştü. Gün sayısını artırabilir veya bazılarını çıkarabilirsin.'));
         else if(path.slice(1).some((point,i)=>km(path[i],point)>WALK_KM))say(t('Bu rotada yürümek için uzun aralar var. Oralarda araç veya toplu taşıma kullan.'));
       }else list.append(make('p',t(seen.length?'Bu günün durakları bitti.':'Rotada durak yok. Yukarıdan bir kategori seç veya haritadaki noktalara dokunup ekle.'),'trip-sum'));
@@ -297,7 +359,7 @@
         badge.style.background=place.color;badge.style.color=color(place.color);
         const name=press(t(place.name),()=>{map.setView([place.lat,place.lng],Math.max(16,map.getZoom()),{animate:false});marker.openPopup()},'trip-name');
         if(!i)text.append(make('span',t('Sıradaki durak'),'trip-tag'));
-        text.append(name,make('span',t(place.category)+' · '+t(i?'önceki duraktan {km}':seen.length?'son gezdiğin yerden {km}':'otelden {km}',{km:away(km(path[i],place))}),'trip-sub'));
+        text.append(name,make('span',t(place.category)+' · '+t(i?'önceki duraktan {km}':seen.length?'son gezdiğin yerden {km}':'otelden {km}',{km:leg(path[i],place)})+' · '+spent(km(path[i],place)),'trip-sub'));
         const visit=press(t('Gezdim')+' ✓',()=>{
           state.plan[day]=without(state.plan[day],place.name);
           state.done.push({name:place.name,day});
@@ -317,7 +379,7 @@
       });
       if(stops.length||seen.length){
         const last=make('li',undefined,'trip-home'), text=make('div'), tools=make('div',undefined,'trip-tools');
-        text.append(make('strong',t('Otele dönüş')),make('span',away(km(path.at(-2),hotel)),'trip-sub'));
+        text.append(make('strong',t('Otele dönüş')),make('span',leg(path.at(-2),hotel)+' · '+spent(km(path.at(-2),hotel)),'trip-sub'));
         tools.append(guide(hotel,path.at(-2)));
         text.append(tools);
         last.append(make('span','⌂','trip-no'),text);
@@ -358,5 +420,5 @@
     label();
     if(state?.open)enter();
   }
-  window.hotelTrip={open,order,plan,total,suggest};
+  window.hotelTrip={open,order,plan,total,suggest,setWalks,real};
 })();

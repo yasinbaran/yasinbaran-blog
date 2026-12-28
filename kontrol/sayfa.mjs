@@ -151,11 +151,18 @@ try{
     await until('“Hotel” sözcüğü olmadan yeniden aranmadı',`asked.at(-1).includes('q=Danieli&')&&asked.at(-1).includes('osm_tag=tourism:hotel')&&!!document.querySelector('.trip-found button')`);
     await click('.trip-found button');
     await until('otel değişince rota kurulmadı',trip+'===6');
+    // Otel mesafesi yalnızca düğmeye basılınca sorulur; önce hata, sonra yanıt taklit edilir.
+    await run(`(()=>{const old=window.fetch;window.walked=[];window.fetch=(url,...rest)=>{if(!String(url).startsWith('https://routing.openstreetmap.de/'))return old(url,...rest);walked.push(String(url));const n=String(url).split(';').length;return Promise.resolve(new Response(JSON.stringify(walked.length===1?{code:'TooBig'}:{code:'Ok',distances:[Array.from({length:n},(_,i)=>i*100)],sources:[{distance:5}],destinations:Array.from({length:n},()=>({distance:5}))})))}})()`);
+    if(!await run(`document.querySelector('.trip-next .trip-sub').textContent.includes('~')&&document.querySelector('.trip-home .trip-sub').textContent.includes('~')`))errors.push(where+': tahmini otel mesafesi işaretlenmemiş');
+    await click('.trip-exact button');
+    await until('servis hatasında açıklama yok',`walked.length===1&&!document.querySelector('.trip-exact button').disabled&&document.querySelector('.trip-exact span').textContent.startsWith('Servis')`);
+    await click('.trip-exact button');
+    await until('otel mesafesi netleşmedi',`walked.length===2&&!document.querySelector('.trip-exact')&&!document.querySelector('.trip-next .trip-sub').textContent.includes('~')&&!document.querySelector('.trip-home .trip-sub').textContent.includes('~')&&`+trip+'===6');
     const next=await run(`document.querySelectorAll('.trip-name')[1].textContent`);
     await click('.trip-visit');
     await until('gezilen durak düşmedi',trip+`===5&&document.querySelector('.trip-next .trip-name').textContent===${JSON.stringify(next)}&&document.querySelector('.trip-next .trip-no').textContent==='2'&&document.querySelectorAll('.trip-done p').length===1`);
     await open('rehber/italya.html?sehir=Roma',mobile);
-    await until('sayfa yenilenince rota kayboldu',trip+'===5');
+    await until('sayfa yenilenince rota kayboldu',trip+`===5&&!document.querySelector('.trip-exact')`);
     await click('.trip-done button');
     await until('geri alınan durak dönmedi',trip+'===6');
     await click('.trip-list .link','Çıkar');
