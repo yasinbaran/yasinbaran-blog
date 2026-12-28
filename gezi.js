@@ -1,4 +1,4 @@
-// Otelden başlayıp otele dönen gezi rotası. travel.js, guides.json içinde "trip" işaretli şehirlerde açar.
+// Otelden başlayıp otele dönen gezi rotası. travel.js, Google haritası olan ("mid") şehirlerde açar.
 (() => {
   const STORE='yasinbaran-otel-rota', MAX_DAYS=5, FULL_DAY=10, WALK_KM=3, CITY_KM=60;
   const km=(a,b)=>111.2*Math.hypot(a.lat-b.lat,(a.lng-b.lng)*Math.cos((a.lat+b.lat)*Math.PI/360));
@@ -267,9 +267,9 @@
       }
       if(stops.length){
         list.append(make('p',t(seen.length?'{n} durak kaldı, otele dönüş dahil yaklaşık {km}':'{n} durak, otele dönüş dahil yaklaşık {km}',{n:stops.length,km:away(length)}),'trip-sum'));
-        list.append(make('small',t('Mesafeler kuş uçuşu, yürürken biraz daha uzun olur.')));
+        list.append(make('small',t('Mesafeler kuş uçuşu. Kanal, nehir ve yokuşlar hesaba katılmaz, gerçek yol daha uzun olur.')));
         if(stops.length>FULL_DAY)say(t('Bir güne çok durak düştü. Gün sayısını artırabilir veya bazılarını çıkarabilirsin.'));
-        else if(km(path[0],stops[0])>WALK_KM)say(t('İlk durak yürümek için uzak. Oraya toplu taşımayla gitmeyi düşün.'));
+        else if(path.slice(1).some((point,i)=>km(path[i],point)>WALK_KM))say(t('Bu rotada yürümek için uzun aralar var. Oralarda araç veya toplu taşıma kullan.'));
       }else list.append(make('p',t(seen.length?'Bu günün durakları bitti.':'Rotada durak yok. Yukarıdan bir kategori seç veya haritadaki noktalara dokunup ekle.'),'trip-sum'));
 
       const rows=make('ol');
