@@ -23,6 +23,15 @@
       "database_id": "YOUR_D1_DATABASE_ID"
     }
   ],
+  "send_email": [
+    {
+      "name": "MAIL",
+      "destination_address": "OWNER_MAIL_ADDRESS"
+    }
+  ],
+  "vars": {
+    "OWNER_MAIL": "OWNER_MAIL_ADDRESS"
+  },
   "ai": {
     "binding": "AI"
   }

@@ -18,10 +18,34 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
+      "Dom Luís I Köprüsü",
+      41.139722,
+      -8.609444,
+      "Gezi noktası · Porto Katedrali ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
+      "Torre dos Clérigos",
+      41.14565,
+      -8.61464,
+      "Gezi noktası · Livraria Lello ile kuş uçuşu yaklaşık 130 m mesafede."
+     ],
+     [
+      "São Bento İstasyonu",
+      41.145417,
+      -8.610403,
+      "Gezi noktası · Porto Katedrali ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
       "Porto Katedrali",
       41.142818,
       -8.611203,
       "İbadethane · Livraria Lello ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Ribeira",
+      41.140648,
+      -8.61268,
+      "Gezi noktası · Porto Katedrali ile kuş uçuşu yaklaşık 270 m mesafede."
      ],
      [
       "Casa da Música",
@@ -36,19 +60,13 @@
       "İbadethane · Livraria Lello ile kuş uçuşu yaklaşık 650 m mesafede."
      ],
      [
-      "City Hall",
+      "Porto Belediye Binası",
       41.149947,
       -8.610803,
       "Gezi noktası · Livraria Lello ile kuş uçuşu yaklaşık 490 m mesafede."
      ],
      [
-      "Torre dos Clérigos",
-      41.14565,
-      -8.61464,
-      "Gezi noktası · Livraria Lello ile kuş uçuşu yaklaşık 130 m mesafede."
-     ],
-     [
-      "National Museum Soares dos Reis",
+      "Soares dos Reis Ulusal Müzesi",
       41.147708,
       -8.62155,
       "Müze · Livraria Lello ile kuş uçuşu yaklaşık 570 m mesafede."
@@ -114,7 +132,7 @@
     "#F57C00",
     [
      [
-      "Port Wine Institute",
+      "Porto Şarabı Enstitüsü",
       41.141961,
       -8.615486,
       "Seyir noktası · Livraria Lello ile kuş uçuşu yaklaşık 540 m mesafede."
@@ -188,7 +206,7 @@
   "about": "Tepedeki tarihî üniversitesi ve barok kütüphanesiyle öğrencilerin şehri.",
   "tour": [
    "Yeni Coimbra Katedrali",
-   "Museu Municipal"
+   "Belediye Müzesi"
   ],
   "groups": [
    [
@@ -196,16 +214,16 @@
     "#1565C0",
     [
      [
-      "Yeni Coimbra Katedrali",
-      40.209444,
-      -8.424444,
-      "Müze · Şehir turunun başlangıcı."
+      "Coimbra Üniversitesi",
+      40.2074,
+      -8.4265,
+      "Gezi noktası · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 290 m mesafede."
      ],
      [
-      "Santa Cruz de Coimbra Manastırı",
-      40.210945,
-      -8.428761,
-      "İbadethane · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 400 m mesafede."
+      "Joanina Kütüphanesi",
+      40.2071,
+      -8.4265,
+      "Gezi noktası · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 310 m mesafede."
      ],
      [
       "Eski Coimbra Katedrali",
@@ -214,13 +232,25 @@
       "İbadethane · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
      ],
      [
+      "Santa Cruz de Coimbra Manastırı",
+      40.210945,
+      -8.428761,
+      "İbadethane · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
       "Machado de Castro Ulusal Müzesi",
       40.208792,
       -8.425494,
       "Müze · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
      ],
      [
-      "Museu Municipal",
+      "Yeni Coimbra Katedrali",
+      40.209444,
+      -8.424444,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Belediye Müzesi",
       40.212424,
       -8.428879,
       "Müze · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
@@ -316,6 +346,12 @@
     "#2E7D32",
     [
      [
+      "Coimbra Botanik Bahçesi",
+      40.205609,
+      -8.42274,
+      "Bahçe · Yeni Coimbra Katedrali ile kuş uçuşu yaklaşık 450 m mesafede."
+     ],
+     [
       "Portugal dos Pequenitos",
       40.2023,
       -8.4344,
@@ -365,7 +401,7 @@
   "city": "Aveiro",
   "about": "Renkli moliceiro teknelerinin dolaştığı kanalları ve art nouveau cepheleriyle tanınır.",
   "tour": [
-   "Cathedral of Aveiro",
+   "Aveiro Katedrali",
    "Praça do Peixe"
   ],
   "groups": [
@@ -374,46 +410,46 @@
     "#1565C0",
     [
      [
-      "Cathedral of Aveiro",
+      "Aveiro Müzesi (İsa Manastırı)",
+      40.639428,
+      -8.651169,
+      "Müze · Aveiro Katedrali ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
+      "Aveiro Katedrali",
       40.639722,
       -8.650278,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
+      "Aveiro Kent Müzesi",
+      40.641625,
+      -8.654459,
+      "Müze · Aveiro Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
       "Praça do Peixe",
       40.6424,
       -8.6554,
-      "Gezi noktası · Cathedral of Aveiro ile kuş uçuşu yaklaşık 520 m mesafede."
+      "Gezi noktası · Aveiro Katedrali ile kuş uçuşu yaklaşık 520 m mesafede."
      ],
      [
-      "Jesus, compreendendo o túmulo de Santa Joana Manastırı",
-      40.639428,
-      -8.651169,
-      "Müze · Cathedral of Aveiro ile kuş uçuşu yaklaşık 80 m mesafede."
+      "São Gonçalinho Şapeli",
+      40.643119,
+      -8.655226,
+      "Anıt · Aveiro Katedrali ile kuş uçuşu yaklaşık 560 m mesafede."
      ],
      [
-      "Circular Pedestrian Bridge",
+      "Dairesel Yaya Köprüsü",
       40.6442,
       -8.65639,
-      "Gezi noktası · Cathedral of Aveiro ile kuş uçuşu yaklaşık 720 m mesafede."
-     ],
-     [
-      "City Museum Aveiro",
-      40.641625,
-      -8.654459,
-      "Müze · Cathedral of Aveiro ile kuş uçuşu yaklaşık 410 m mesafede."
+      "Gezi noktası · Aveiro Katedrali ile kuş uçuşu yaklaşık 720 m mesafede."
      ],
      [
       "Edifício das Obras Públicas de Aveiro",
       40.638643,
       -8.653658,
-      "Gezi noktası · Cathedral of Aveiro ile kuş uçuşu yaklaşık 310 m mesafede."
-     ],
-     [
-      "São Gonçalinho (Paulo Noves)",
-      40.643119,
-      -8.655226,
-      "Anıt · Cathedral of Aveiro ile kuş uçuşu yaklaşık 560 m mesafede."
+      "Gezi noktası · Aveiro Katedrali ile kuş uçuşu yaklaşık 310 m mesafede."
      ]
     ]
    ],
@@ -425,25 +461,25 @@
       "Trincaxá",
       40.6397,
       -8.6531,
-      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 240 m mesafede."
+      "Restoran · Aveiro Katedrali ile kuş uçuşu yaklaşık 240 m mesafede."
      ],
      [
       "La Mamaroma",
       40.6399,
       -8.6578,
-      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 640 m mesafede."
+      "Restoran · Aveiro Katedrali ile kuş uçuşu yaklaşık 640 m mesafede."
      ],
      [
       "Porta 35",
       40.6422,
       -8.6547,
-      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 460 m mesafede."
+      "Restoran · Aveiro Katedrali ile kuş uçuşu yaklaşık 460 m mesafede."
      ],
      [
       "Restaurante O Moliceiro",
       40.6423,
       -8.6561,
-      "Restoran · Cathedral of Aveiro ile kuş uçuşu yaklaşık 570 m mesafede."
+      "Restoran · Aveiro Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
      ]
     ]
    ],
@@ -455,19 +491,19 @@
       "Maravilhas Café",
       40.642,
       -8.6494,
-      "Kafe · Cathedral of Aveiro ile kuş uçuşu yaklaşık 260 m mesafede."
+      "Kafe · Aveiro Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
      ],
      [
       "Cafe Zig-Zag",
       40.6422,
       -8.6499,
-      "Kafe · Cathedral of Aveiro ile kuş uçuşu yaklaşık 280 m mesafede."
+      "Kafe · Aveiro Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
      ],
      [
       "Atrium",
       40.637347,
       -8.641106,
-      "Kafe · Cathedral of Aveiro ile kuş uçuşu yaklaşık 820 m mesafede."
+      "Kafe · Aveiro Katedrali ile kuş uçuşu yaklaşık 820 m mesafede."
      ]
     ]
    ],
@@ -479,7 +515,7 @@
       "Lago da Fonte Nova",
       40.638857,
       -8.644534,
-      "Su kıyısı · Cathedral of Aveiro ile kuş uçuşu yaklaşık 490 m mesafede."
+      "Su kıyısı · Aveiro Katedrali ile kuş uçuşu yaklaşık 490 m mesafede."
      ]
     ]
    ],
@@ -488,22 +524,22 @@
     "#2E7D32",
     [
      [
-      "Dom Pedro Children's Park",
+      "Dom Pedro Çocuk Parkı",
       40.6352,
       -8.6533,
-      "Park · Cathedral of Aveiro ile kuş uçuşu yaklaşık 560 m mesafede."
+      "Park · Aveiro Katedrali ile kuş uçuşu yaklaşık 560 m mesafede."
      ],
      [
-      "Santo António Park",
+      "Santo António Parkı",
       40.63789,
       -8.65539,
-      "Park · Cathedral of Aveiro ile kuş uçuşu yaklaşık 480 m mesafede."
+      "Park · Aveiro Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
      ],
      [
       "Parque dos Amores",
       40.633683,
       -8.65072,
-      "Park · Cathedral of Aveiro ile kuş uçuşu yaklaşık 670 m mesafede."
+      "Park · Aveiro Katedrali ile kuş uçuşu yaklaşık 670 m mesafede."
      ]
     ]
    ],
@@ -515,19 +551,19 @@
       "Forum Aveiro",
       40.640906,
       -8.653711,
-      "Alışveriş · Cathedral of Aveiro ile kuş uçuşu yaklaşık 320 m mesafede."
+      "Alışveriş · Aveiro Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
      ],
      [
       "Grupo 3 Metades",
       40.643013,
       -8.65269,
-      "Alışveriş · Cathedral of Aveiro ile kuş uçuşu yaklaşık 420 m mesafede."
+      "Alışveriş · Aveiro Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
      ],
      [
       "Mercado de Santiago",
       40.626765,
       -8.653648,
-      "Pazar · Cathedral of Aveiro ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      "Pazar · Aveiro Katedrali ile kuş uçuşu yaklaşık 1,5 km mesafede."
      ]
     ]
    ]

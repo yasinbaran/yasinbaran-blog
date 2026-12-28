@@ -12,10 +12,10 @@
     "#1565C0",
     [
      [
-      "Sultanahmet Camii",
-      41.005385,
-      28.976825,
-      "Tarihî yapı · Şehir turunun başlangıcı."
+      "Ayasofya",
+      41.008333,
+      28.98,
+      "Gezi noktası · İstanbul Arkeoloji Müzeleri ile kuş uçuşu yaklaşık 390 m mesafede."
      ],
      [
       "Topkapı Sarayı",
@@ -24,10 +24,10 @@
       "Müze · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,0 km mesafede."
      ],
      [
-      "Süleymaniye Camii",
-      41.016111,
-      28.963889,
-      "Tarihî yapı · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+      "Sultanahmet Camii",
+      41.005385,
+      28.976825,
+      "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
       "Yerebatan Sarnıcı",
@@ -40,6 +40,12 @@
       41.025632,
       28.974153,
       "Müze · Sultanahmet Camii ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ],
+     [
+      "Süleymaniye Camii",
+      41.016111,
+      28.963889,
+      "Tarihî yapı · Sultanahmet Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ],
      [
       "İstanbul Arkeoloji Müzeleri",
@@ -118,18 +124,6 @@
       41.021111,
       29.004167,
       "Deniz feneri · Sultanahmet Camii ile kuş uçuşu yaklaşık 2,9 km mesafede."
-     ],
-     [
-      "Terrace",
-      41.009989,
-      28.976532,
-      "Seyir noktası · Sultanahmet Camii ile kuş uçuşu yaklaşık 510 m mesafede."
-     ],
-     [
-      "Eyüp B Fotoğraf Noktası",
-      41.02724,
-      28.975781,
-      "Seyir noktası · Sultanahmet Camii ile kuş uçuşu yaklaşık 2,4 km mesafede."
      ]
     ]
    ],
@@ -188,13 +182,31 @@
   "about": "Kordon’da gün batımı, Kemeraltı’nda çarşı gezmesiyle Ege’nin merkezi.",
   "tour": [
    "Kadifekale",
-   "Smyrna"
+   "Smyrna Agorası"
   ],
   "groups": [
    [
     "Tarih ve kültür",
     "#1565C0",
     [
+     [
+      "İzmir Saat Kulesi",
+      38.418861,
+      27.128667,
+      "Anıt · Kadifekale ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Smyrna Agorası",
+      38.423889,
+      27.142778,
+      "Tarihî kalıntılar · Kadifekale ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Tarihî Asansör",
+      38.4088,
+      27.1175,
+      "Gezi noktası · Kadifekale ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
      [
       "Kadifekale",
       38.4138,
@@ -208,28 +220,10 @@
       "Müze · Kadifekale ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
-      "Smyrna",
-      38.423889,
-      27.142778,
-      "Tarihî kalıntılar · Kadifekale ile kuş uçuşu yaklaşık 1,1 km mesafede."
-     ],
-     [
-      "Tarihî Asansör",
-      38.4088,
-      27.1175,
-      "Gezi noktası · Kadifekale ile kuş uçuşu yaklaşık 2,5 km mesafede."
-     ],
-     [
-      "Hisar Mosque",
+      "Hisar Camii",
       38.4215,
       27.1336,
       "İbadethane · Kadifekale ile kuş uçuşu yaklaşık 1,3 km mesafede."
-     ],
-     [
-      "İzmir Saat Kulesi",
-      38.418861,
-      27.128667,
-      "Anıt · Kadifekale ile kuş uçuşu yaklaşık 1,5 km mesafede."
      ],
      [
       "İzmir Memleket Sağlık Müzesi",
@@ -334,7 +328,7 @@
     "#D81B60",
     [
      [
-      "Kemeraltı",
+      "Kemeraltı Çarşısı",
       38.418333,
       27.132222,
       "Pazar · Kadifekale ile kuş uçuşu yaklaşık 1,2 km mesafede."
@@ -368,16 +362,16 @@
     "#1565C0",
     [
      [
+      "Hadrian Kapısı",
+      36.88531,
+      30.70835,
+      "Anıt · Yivli Minare ile kuş uçuşu yaklaşık 370 m mesafede."
+     ],
+     [
       "Yivli Minare",
       36.8864,
       30.7044,
       "İbadethane · Şehir turunun başlangıcı."
-     ],
-     [
-      "Hıdırlık Kulesi",
-      36.8813,
-      30.7036,
-      "Gezi noktası · Yivli Minare ile kuş uçuşu yaklaşık 570 m mesafede."
      ],
      [
       "Antalya Müzesi",
@@ -386,25 +380,25 @@
       "Müze · Yivli Minare ile kuş uçuşu yaklaşık 2,2 km mesafede."
      ],
      [
+      "Hıdırlık Kulesi",
+      36.8813,
+      30.7036,
+      "Gezi noktası · Yivli Minare ile kuş uçuşu yaklaşık 570 m mesafede."
+     ],
+     [
       "Kaleiçi Müzesi",
       36.8842,
       30.7073,
       "Müze · Yivli Minare ile kuş uçuşu yaklaşık 360 m mesafede."
      ],
      [
-      "Atatürk House Museum",
+      "Atatürk Evi Müzesi",
       36.8808,
       30.7081,
       "Müze · Yivli Minare ile kuş uçuşu yaklaşık 700 m mesafede."
      ],
      [
-      "Hadrian Kapısı",
-      36.88531,
-      30.70835,
-      "Anıt · Yivli Minare ile kuş uçuşu yaklaşık 370 m mesafede."
-     ],
-     [
-      "Murat Paşa Mosque",
+      "Murat Paşa Camii",
       36.8915,
       30.7025,
       "İbadethane · Yivli Minare ile kuş uçuşu yaklaşık 590 m mesafede."
@@ -470,7 +464,7 @@
     "#F57C00",
     [
      [
-      "Harbour piers",
+      "Liman iskeleleri",
       36.8836,
       30.7018,
       "Seyir noktası · Yivli Minare ile kuş uçuşu yaklaşık 390 m mesafede."
@@ -498,6 +492,12 @@
       36.880667,
       30.703972,
       "Park · Yivli Minare ile kuş uçuşu yaklaşık 640 m mesafede."
+     ],
+     [
+      "Düden Şelalesi",
+      36.9638,
+      30.7269,
+      "Doğa alanı · Yivli Minare ile kuş uçuşu yaklaşık 8,8 km mesafede."
      ],
      [
       "Sucu Parkı",
@@ -552,6 +552,36 @@
     "#1565C0",
     [
      [
+      "Göreme Açık Hava Müzesi",
+      38.6408,
+      34.8448,
+      "Müze · Kapadokya ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Zelve Ören Yeri",
+      38.669167,
+      34.864167,
+      "Tarihî kalıntılar · Kapadokya ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Karanlık Kilise",
+      38.6387,
+      34.846267,
+      "İbadethane · Kapadokya ile kuş uçuşu yaklaşık 3,6 km mesafede."
+     ],
+     [
+      "Uçhisar Kalesi",
+      38.63044,
+      34.80532,
+      "Gezi noktası · Kapadokya ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Paşabağları",
+      38.67708,
+      34.85581,
+      "Gezi noktası · Göreme Millî Parkı ve Kapadokya ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
       "Kapadokya",
       38.670556,
       34.839167,
@@ -564,31 +594,13 @@
       "Tarihî kalıntılar · Kapadokya ile kuş uçuşu yaklaşık 2,9 km mesafede."
      ],
      [
-      "Zelve Ören Yeri",
-      38.669167,
-      34.864167,
-      "Tarihî kalıntılar · Kapadokya ile kuş uçuşu yaklaşık 2,2 km mesafede."
-     ],
-     [
-      "Göreme Open Air Museum",
-      38.6408,
-      34.8448,
-      "Müze · Kapadokya ile kuş uçuşu yaklaşık 3,3 km mesafede."
-     ],
-     [
-      "Roman Castle",
+      "Roma Kalesi",
       38.642459,
       34.829621,
       "Tarihî yapı · Kapadokya ile kuş uçuşu yaklaşık 3,2 km mesafede."
      ],
      [
-      "Karanlık Kilise",
-      38.6387,
-      34.846267,
-      "İbadethane · Kapadokya ile kuş uçuşu yaklaşık 3,6 km mesafede."
-     ],
-     [
-      "Aynalı Church",
+      "Aynalı Kilise",
       38.6348,
       34.854,
       "İbadethane · Kapadokya ile kuş uçuşu yaklaşık 4,2 km mesafede."
@@ -654,22 +666,16 @@
     "#F57C00",
     [
      [
-      "Lovers' Hill",
+      "Âşıklar Tepesi",
       38.6426,
       34.8335,
       "Seyir noktası · Kapadokya ile kuş uçuşu yaklaşık 3,1 km mesafede."
      ],
      [
-      "mirador globos",
+      "Balon seyir noktası",
       38.644583,
       34.835506,
       "Seyir noktası · Kapadokya ile kuş uçuşu yaklaşık 2,9 km mesafede."
-     ],
-     [
-      "Sillón",
-      38.648835,
-      34.846031,
-      "Seyir noktası · Kapadokya ile kuş uçuşu yaklaşık 2,5 km mesafede."
      ]
     ]
    ],
@@ -682,12 +688,6 @@
       38.66667,
       34.85,
       "Doğa alanı · Kapadokya ile kuş uçuşu yaklaşık 1,0 km mesafede."
-     ],
-     [
-      "Faruks Garden",
-      38.643862,
-      34.822143,
-      "Bahçe · Kapadokya ile kuş uçuşu yaklaşık 3,3 km mesafede."
      ],
      [
       "Göreme Tarihî Parkı",
@@ -736,28 +736,10 @@
     "#1565C0",
     [
      [
-      "İzzet Mehmet Paşa Camii",
-      41.24833,
-      32.68594,
-      "İbadethane · Şehir turunun başlangıcı."
-     ],
-     [
       "Cinci Han",
       41.2448,
       32.6933,
       "Gezi noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 730 m mesafede."
-     ],
-     [
-      "Kazdağlı Camii",
-      41.245536,
-      32.692773,
-      "İbadethane · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 650 m mesafede."
-     ],
-     [
-      "Safranbolu Saat Kulesi",
-      41.245917,
-      32.690417,
-      "Anıt · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 460 m mesafede."
      ],
      [
       "Kaymakamlar Gezi Evi",
@@ -766,10 +748,28 @@
       "Gezi noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 840 m mesafede."
      ],
      [
-      "İncekaya Aqueduct",
+      "İzzet Mehmet Paşa Camii",
+      41.24833,
+      32.68594,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "İncekaya Su Kemeri",
       41.2814,
       32.6847,
       "Gezi noktası · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 3,7 km mesafede."
+     ],
+     [
+      "Safranbolu Saat Kulesi",
+      41.245917,
+      32.690417,
+      "Anıt · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 460 m mesafede."
+     ],
+     [
+      "Kazdağlı Camii",
+      41.245536,
+      32.692773,
+      "İbadethane · İzzet Mehmet Paşa Camii ile kuş uçuşu yaklaşık 650 m mesafede."
      ],
      [
       "Lütfiye Camii",
@@ -837,6 +837,12 @@
     "Manzara",
     "#F57C00",
     [
+     [
+      "Hıdırlık Tepesi",
+      41.24387,
+      32.69573,
+      "Tepe · Kazdağlı Camii ile kuş uçuşu yaklaşık 310 m mesafede."
+     ],
      [
       "Saklı Değirmen",
       41.239008,

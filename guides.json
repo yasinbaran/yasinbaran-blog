@@ -39,6 +39,12 @@
                 "İki meydan arasındaki kısa yürüyüşte çan kulelerini ve kubbeleri karşılaştır."
               ],
               [
+                "Kiev Mağaralar Manastırı",
+                50.434148,
+                30.558323,
+                "İbadethane · Aziz Mihail Manastırı ile kuş uçuşu yaklaşık 3,5 km mesafede."
+              ],
+              [
                 "Aziz Mihail Manastırı",
                 50.4556,
                 30.5227,
@@ -49,6 +55,18 @@
                 50.459,
                 30.5187,
                 "Andriyivskyy Yokuşu boyunca Podil semtine inen tarihi sokakları keşfet."
+              ],
+              [
+                "Altın Kapı",
+                50.448333,
+                30.513056,
+                "Gezi noktası · Aziz Sofya Katedrali ile kuş uçuşu yaklaşık 520 m mesafede."
+              ],
+              [
+                "Bağımsızlık Meydanı",
+                50.45025,
+                30.523889,
+                "Gezi noktası · Aziz Mihail Manastırı ile kuş uçuşu yaklaşık 600 m mesafede."
               ],
               [
                 "Kontraktova Meydanı",
@@ -63,28 +81,10 @@
                 "Müze · Volodımır Tepesi ile kuş uçuşu yaklaşık 170 m mesafede."
               ],
               [
-                "The Great Western Palace",
-                50.457087,
-                30.516645,
-                "Müze · Aziz Andreas Kilisesi ile kuş uçuşu yaklaşık 260 m mesafede."
-              ],
-              [
-                "8a Tarasa Shevchenka Lane",
-                50.451165,
-                30.52047,
-                "Müze · Aziz Sofya Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
-              ],
-              [
-                "Water Museum",
+                "Su Müzesi",
                 50.452651,
                 30.531564,
                 "Müze · Volodımır Tepesi ile kuş uçuşu yaklaşık 680 m mesafede."
-              ],
-              [
-                "Museum \"Cultural wealth of Ukraine\"",
-                50.458068,
-                30.519065,
-                "Müze · Aziz Andreas Kilisesi ile kuş uçuşu yaklaşık 110 m mesafede."
               ],
               [
                 "Ukrayna Ulusal Tarih Müzesi",
@@ -183,13 +183,13 @@
                 "Manzara ve fotoğraf · Aziz Mihail Manastırı ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "Tsar observation deck",
+                "Çarlık Bahçesi seyir noktası",
                 50.448518,
                 30.539626,
                 "Seyir noktası · Volodımır Tepesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
               ],
               [
-                "View at Podil district",
+                "Podil manzarası",
                 50.473751,
                 30.525609,
                 "Seyir noktası · Kontraktova Meydanı ile kuş uçuşu yaklaşık 1,2 km mesafede."
@@ -274,23 +274,63 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Aziz Sofya Katedrali",
+          "Kiev Mağaralar Manastırı",
+          "Aziz Mihail Manastırı",
+          "Aziz Andreas Kilisesi",
+          "Altın Kapı",
+          "Bağımsızlık Meydanı"
         ]
       },
       {
         "city": "Lviv",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Rynok Meydanı",
+          "Lviv Belediye Binası",
+          "Latin Katedrali, Lviv",
+          "Aziz Yura Katedrali, Lviv",
+          "Lviv Ermeni Katedrali",
+          "Lviv Opera Binası"
+        ]
       },
       {
         "city": "Odesa",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Potemkin Merdivenleri",
+          "Odesa Opera ve Bale Tiyatrosu",
+          "Deribasivska Caddesi",
+          "Odesa Başkalaşım Katedrali",
+          "Odesa Güzel Sanatlar Müzesi",
+          "Odessa Arkeoloji Müzesi"
+        ]
       },
       {
         "city": "Çernivtsi",
-        "count": 18
+        "count": 19,
+        "top": [
+          "Çernivtsi Üniversitesi",
+          "Merkez Meydan",
+          "Tiyatro Meydanı",
+          "Ermeni Kilisesi",
+          "Çernivtsi Sanat Müzesi",
+          "Alman Evi"
+        ]
       },
       {
         "city": "Kamyanets-Podilskyi",
-        "count": 20
+        "count": 18,
+        "top": [
+          "Kamaniçe Kalesi",
+          "Aziz Petrus ve Pavlus Katedrali",
+          "Ermeni Kuyusu",
+          "Novoplanivskyi Köprüsü",
+          "Aziz Nikola Kilisesi",
+          "Kovpak Kulesi"
+        ]
       }
     ]
   },
@@ -340,12 +380,6 @@
                 "Prinsengracht kıyısını izle, ardından Jordaan’ın küçük avlularına zaman ayır."
               ],
               [
-                "Westerkerk",
-                52.3745,
-                4.8838,
-                "Prinsengracht kıyısını izle, ardından Jordaan’ın küçük avlularına zaman ayır."
-              ],
-              [
                 "Rijksmuseum",
                 52.36,
                 4.8852,
@@ -358,6 +392,18 @@
                 "İki müzede de her salonu görmeye çalışmak yerine birer koleksiyon seç."
               ],
               [
+                "Westerkerk",
+                52.3745,
+                4.8838,
+                "Prinsengracht kıyısını izle, ardından Jordaan’ın küçük avlularına zaman ayır."
+              ],
+              [
+                "Amsterdam Kraliyet Sarayı",
+                52.373167,
+                4.891361,
+                "Gezi noktası · Westerkerk ile kuş uçuşu yaklaşık 530 m mesafede."
+              ],
+              [
                 "Allard Pierson Müzesi",
                 52.368807,
                 4.893057,
@@ -368,18 +414,6 @@
                 52.370431,
                 4.890429,
                 "Müze · Westerkerk ile kuş uçuşu yaklaşık 640 m mesafede."
-              ],
-              [
-                "Torture Museum",
-                52.367287,
-                4.890665,
-                "Müze · Magere Brug ile kuş uçuşu yaklaşık 890 m mesafede."
-              ],
-              [
-                "Art Zoo Museum",
-                52.368505,
-                4.886137,
-                "Müze · Westerkerk ile kuş uçuşu yaklaşık 680 m mesafede."
               ],
               [
                 "Cat Cabinet",
@@ -484,19 +518,19 @@
                 "Manzara ve fotoğraf · Albert Cuypmarkt ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "Dancing Houses",
+                "Dans Eden Evler",
                 52.367097,
                 4.89714,
                 "Seyir noktası · Magere Brug ile kuş uçuşu yaklaşık 520 m mesafede."
               ],
               [
-                "Leidsegracht-Keizersgracht intersection",
+                "Leidsegracht ve Keizersgracht kavşağı",
                 52.366655,
                 4.884861,
                 "Seyir noktası · Rijksmuseum ile kuş uçuşu yaklaşık 740 m mesafede."
               ],
               [
-                "7 Bridges in a row",
+                "Yedi köprü manzarası",
                 52.364761,
                 4.895874,
                 "Seyir noktası · Magere Brug ile kuş uçuşu yaklaşık 450 m mesafede."
@@ -581,23 +615,63 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Anne Frank Evi",
+          "Rijksmuseum",
+          "Van Gogh Müzesi",
+          "Westerkerk",
+          "Magere Brug",
+          "Amsterdam Kraliyet Sarayı"
         ]
       },
       {
         "city": "Rotterdam",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Küp Evler",
+          "Markthal",
+          "Erasmus Köprüsü",
+          "Euromast",
+          "Museum Boijmans Van Beuningen",
+          "Kunsthal"
+        ]
       },
       {
         "city": "Utrecht",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Domtoren",
+          "Aziz Martinus Katedrali",
+          "Rietveld Schröder Evi",
+          "Centraal Museum",
+          "Van Speelklok tot Pierement Müzesi",
+          "Nederlands Spoorwegmuseum"
+        ]
       },
       {
         "city": "Lahey",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Mauritshuis",
+          "Binnenhof",
+          "Barış Sarayı",
+          "Panorama Mesdag",
+          "Kunstmuseum Den Haag",
+          "Madurodam"
+        ]
       },
       {
         "city": "Haarlem",
-        "count": 20
+        "count": 22,
+        "top": [
+          "Grote Kerk",
+          "Teylers Müzesi",
+          "Frans Hals Müzesi",
+          "Vleeshal",
+          "Adriaan Yel Değirmeni",
+          "Corrie ten Boom Evi"
+        ]
       }
     ],
     "routes": true,
@@ -614,20 +688,20 @@
     "days": [
       [
         "Valletta",
-        "Upper Barrakka Gardens",
-        "St John's Co-Cathedral",
+        "Yukarı Barrakka Bahçeleri",
+        "Aziz Yuhanna Eş Katedrali",
         "Büyük Liman’a yukarıdan bakıp taş balkonlu sokaklardan katedrale geç."
       ],
       [
         "Birgu",
-        "Inquisitor’s Palace",
-        "Fort St Angelo",
+        "Engizisyon Sarayı",
+        "St. Angelo Kalesi",
         "Dar sokaklardan yat limanına in ve karşı kıyıdaki Valletta siluetini seyret."
       ],
       [
         "Mdina",
-        "Mdina Gate",
-        "Bastion Square",
+        "Mdina Kapısı",
+        "Burç Meydanı",
         "Surların içindeki sessiz geçitlerden yürüyerek manzara terasına ulaş."
       ]
     ],
@@ -670,34 +744,52 @@
             "#1565C0",
             [
               [
-                "St John's Co-Cathedral",
+                "Aziz Yuhanna Eş Katedrali",
                 35.8977,
                 14.5125,
                 "Büyük Liman’a yukarıdan bakıp taş balkonlu sokaklardan katedrale geç."
               ],
               [
-                "Lascaris War Rooms",
+                "Büyük Üstat Sarayı",
+                35.898833,
+                14.514056,
+                "Gezi noktası · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 190 m mesafede."
+              ],
+              [
+                "Ulusal Arkeoloji Müzesi",
+                35.8975,
+                14.51125,
+                "Müze · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
+              ],
+              [
+                "Aziz Elmo Kalesi",
+                35.901944,
+                14.518611,
+                "Gezi noktası · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+              ],
+              [
+                "Lascaris Savaş Odaları",
                 35.894887,
                 14.512784,
-                "Müze · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Müze · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 70 m mesafede."
               ],
               [
-                "Malta Time-Gun Museum",
+                "Malta Saat Topu Müzesi",
                 35.895299,
                 14.511614,
-                "Müze · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 60 m mesafede."
+                "Müze · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 60 m mesafede."
               ],
               [
-                "MUŻA - National Art Museum",
+                "MUŻA Ulusal Sanat Müzesi",
                 35.896295,
                 14.51126,
-                "Müze · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 170 m mesafede."
+                "Müze · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 170 m mesafede."
               ],
               [
-                "Underground Valletta",
+                "Valletta Yeraltı Tünelleri",
                 35.897068,
                 14.512661,
-                "Müze · St John's Co-Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Müze · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 70 m mesafede."
               ]
             ]
           ],
@@ -709,19 +801,19 @@
                 "Ta' Nenu",
                 35.89905,
                 14.516383,
-                "Restoran · Lower Barrakka Gardens ile kuş uçuşu yaklaşık 370 m mesafede."
+                "Restoran · Aşağı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 370 m mesafede."
               ],
               [
                 "Harbour Club",
                 35.895165,
                 14.513631,
-                "Restoran · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 150 m mesafede."
+                "Restoran · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 150 m mesafede."
               ],
               [
                 "Tony's Sicilia Bar",
                 35.896095,
                 14.513422,
-                "Restoran · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 180 m mesafede."
+                "Restoran · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 180 m mesafede."
               ]
             ]
           ],
@@ -733,19 +825,19 @@
                 "Kir Royal Café",
                 35.896103,
                 14.512339,
-                "Kafe · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 140 m mesafede."
+                "Kafe · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 140 m mesafede."
               ],
               [
                 "Mettelina Café / Cupcakes",
                 35.89659,
                 14.512854,
-                "Kafe · St John's Co-Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+                "Kafe · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 130 m mesafede."
               ],
               [
                 "Lucentini",
                 35.89722,
                 14.513551,
-                "Kafe · St John's Co-Cathedral ile kuş uçuşu yaklaşık 110 m mesafede."
+                "Kafe · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
               ]
             ]
           ],
@@ -754,7 +846,7 @@
             "#F57C00",
             [
               [
-                "Lower Barrakka Gardens",
+                "Aşağı Barrakka Bahçeleri",
                 35.896,
                 14.518,
                 "Manzara ve fotoğraf · St John's Co-Cathedral ile aynı rotaya ekleyebilirsin."
@@ -766,16 +858,16 @@
             "#2E7D32",
             [
               [
-                "Upper Barrakka Gardens",
+                "Yukarı Barrakka Bahçeleri",
                 35.8949,
                 14.512,
                 "Büyük Liman’a yukarıdan bakıp taş balkonlu sokaklardan katedrale geç."
               ],
               [
-                "Herbert Ganado Gardens",
+                "Herbert Ganado Bahçeleri",
                 35.893339,
                 14.509807,
-                "Park · Upper Barrakka Gardens ile kuş uçuşu yaklaşık 260 m mesafede."
+                "Park · Yukarı Barrakka Bahçeleri ile kuş uçuşu yaklaşık 260 m mesafede."
               ]
             ]
           ],
@@ -787,22 +879,30 @@
                 "Agenda Bookshop",
                 35.897368,
                 14.511287,
-                "Kitapçı · St John's Co-Cathedral ile kuş uçuşu yaklaşık 120 m mesafede."
+                "Kitapçı · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 120 m mesafede."
               ],
               [
                 "M&S Outlet",
                 35.898915,
                 14.513079,
-                "Çok katlı mağaza · St John's Co-Cathedral ile kuş uçuşu yaklaşık 140 m mesafede."
+                "Çok katlı mağaza · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
               ],
               [
                 "Faith Hope & Charity Gift Shop",
                 35.896612,
                 14.51207,
-                "Hediyelik eşya dükkânı · St John's Co-Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+                "Hediyelik eşya dükkânı · Aziz Yuhanna Eş Katedrali ile kuş uçuşu yaklaşık 130 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "Aziz Yuhanna Eş Katedrali",
+          "Yukarı Barrakka Bahçeleri",
+          "Büyük Üstat Sarayı",
+          "Ulusal Arkeoloji Müzesi",
+          "Aziz Elmo Kalesi",
+          "Aşağı Barrakka Bahçeleri"
         ]
       },
       {
@@ -814,34 +914,40 @@
             "#1565C0",
             [
               [
-                "Inquisitor’s Palace",
-                35.8877,
-                14.5231,
-                "Dar sokaklardan yat limanına in ve karşı kıyıdaki Valletta siluetini seyret."
-              ],
-              [
-                "Fort St Angelo",
+                "St. Angelo Kalesi",
                 35.8925,
                 14.5185,
                 "Dar sokaklardan yat limanına in ve karşı kıyıdaki Valletta siluetini seyret."
               ],
               [
-                "Saint Joseph Oratory",
-                35.887642,
-                14.521759,
-                "Müze · Inquisitor’s Palace ile kuş uçuşu yaklaşık 120 m mesafede."
+                "Engizisyon Sarayı",
+                35.8877,
+                14.5231,
+                "Dar sokaklardan yat limanına in ve karşı kıyıdaki Valletta siluetini seyret."
               ],
               [
-                "The Norman House",
-                35.888116,
-                14.523207,
-                "Müze · Inquisitor’s Palace ile kuş uçuşu yaklaşık 50 m mesafede."
-              ],
-              [
-                "Malta Maritime Museum",
+                "Malta Denizcilik Müzesi",
                 35.887768,
                 14.520782,
-                "Müze · Birgu Waterfront ile kuş uçuşu yaklaşık 140 m mesafede."
+                "Müze · Birgu Rıhtımı ile kuş uçuşu yaklaşık 140 m mesafede."
+              ],
+              [
+                "Aziz Lawrence Kilisesi",
+                35.8874,
+                14.5215,
+                "İbadethane · Engizisyon Sarayı ile kuş uçuşu yaklaşık 150 m mesafede."
+              ],
+              [
+                "Norman Evi",
+                35.888116,
+                14.523207,
+                "Müze · Engizisyon Sarayı ile kuş uçuşu yaklaşık 50 m mesafede."
+              ],
+              [
+                "Aziz Yusuf Şapeli",
+                35.887642,
+                14.521759,
+                "Müze · Engizisyon Sarayı ile kuş uçuşu yaklaşık 120 m mesafede."
               ]
             ]
           ],
@@ -853,19 +959,19 @@
                 "Marea",
                 35.89164,
                 14.523872,
-                "Restoran · Birgu Waterfront ile kuş uçuşu yaklaşık 390 m mesafede."
+                "Restoran · Birgu Rıhtımı ile kuş uçuşu yaklaşık 390 m mesafede."
               ],
               [
                 "Terrone",
                 35.891175,
                 14.519409,
-                "Restoran · Fort St Angelo ile kuş uçuşu yaklaşık 170 m mesafede."
+                "Restoran · St. Angelo Kalesi ile kuş uçuşu yaklaşık 170 m mesafede."
               ],
               [
                 "Bebirgu",
                 35.887937,
                 14.522252,
-                "Restoran · Inquisitor’s Palace ile kuş uçuşu yaklaşık 80 m mesafede."
+                "Restoran · Engizisyon Sarayı ile kuş uçuşu yaklaşık 80 m mesafede."
               ]
             ]
           ],
@@ -877,19 +983,19 @@
                 "M's Cafe",
                 35.886903,
                 14.521281,
-                "Kafe · Inquisitor’s Palace ile kuş uçuşu yaklaşık 190 m mesafede."
+                "Kafe · Engizisyon Sarayı ile kuş uçuşu yaklaşık 190 m mesafede."
               ],
               [
                 "Café Riche",
                 35.885486,
                 14.523105,
-                "Kafe · Inquisitor’s Palace ile kuş uçuşu yaklaşık 250 m mesafede."
+                "Kafe · Engizisyon Sarayı ile kuş uçuşu yaklaşık 250 m mesafede."
               ],
               [
                 "Bacino",
                 35.885352,
                 14.521308,
-                "Kafe · Inquisitor’s Palace ile kuş uçuşu yaklaşık 310 m mesafede."
+                "Kafe · Engizisyon Sarayı ile kuş uçuşu yaklaşık 310 m mesafede."
               ]
             ]
           ],
@@ -898,7 +1004,7 @@
             "#F57C00",
             [
               [
-                "Birgu Waterfront",
+                "Birgu Rıhtımı",
                 35.889,
                 14.521,
                 "Manzara ve fotoğraf · Inquisitor’s Palace ile aynı rotaya ekleyebilirsin."
@@ -910,16 +1016,16 @@
             "#2E7D32",
             [
               [
-                "Birgu Ditch Gardens",
+                "Birgu Hendek Bahçeleri",
                 35.886473,
                 14.523717,
-                "Park · Inquisitor’s Palace ile kuş uçuşu yaklaşık 150 m mesafede."
+                "Park · Engizisyon Sarayı ile kuş uçuşu yaklaşık 150 m mesafede."
               ],
               [
                 "Pjazza Sagra Familja",
                 35.890241,
                 14.526479,
-                "Park · Inquisitor’s Palace ile kuş uçuşu yaklaşık 410 m mesafede."
+                "Park · Engizisyon Sarayı ile kuş uçuşu yaklaşık 410 m mesafede."
               ]
             ]
           ],
@@ -931,10 +1037,18 @@
                 "Esplora Shop",
                 35.892253,
                 14.524001,
-                "Hediyelik eşya dükkânı · Birgu Waterfront ile kuş uçuşu yaklaşık 450 m mesafede."
+                "Hediyelik eşya dükkânı · Birgu Rıhtımı ile kuş uçuşu yaklaşık 450 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "St. Angelo Kalesi",
+          "Engizisyon Sarayı",
+          "Malta Denizcilik Müzesi",
+          "Birgu Rıhtımı",
+          "Aziz Lawrence Kilisesi",
+          "Norman Evi"
         ]
       },
       {
@@ -946,34 +1060,46 @@
             "#1565C0",
             [
               [
-                "Mdina Gate",
+                "Mdina Kapısı",
                 35.8848,
                 14.403,
                 "Surların içindeki sessiz geçitlerden yürüyerek manzara terasına ulaş."
               ],
               [
-                "Mdina Cathedral Museum",
-                35.885821,
-                14.404117,
-                "Müze · Mdina Gate ile kuş uçuşu yaklaşık 150 m mesafede."
+                "Aziz Pavlus Katedrali",
+                35.886389,
+                14.403889,
+                "İbadethane · Mdina Kapısı ile kuş uçuşu yaklaşık 190 m mesafede."
               ],
               [
-                "The Mdina Dungeons Museum",
-                35.884769,
-                14.403613,
-                "Müze · Mdina Gate ile kuş uçuşu yaklaşık 60 m mesafede."
-              ],
-              [
-                "Domvs Romana",
+                "Roma Evi (Domvs Romana)",
                 35.885243,
                 14.400346,
-                "Müze · Mdina Gate ile kuş uçuşu yaklaşık 240 m mesafede."
+                "Müze · Mdina Kapısı ile kuş uçuşu yaklaşık 240 m mesafede."
+              ],
+              [
+                "Mdina Katedrali Müzesi",
+                35.885821,
+                14.404117,
+                "Müze · Mdina Kapısı ile kuş uçuşu yaklaşık 150 m mesafede."
+              ],
+              [
+                "Aziz Pavlus Katakompları",
+                35.8807,
+                14.3976,
+                "Gezi noktası · Mdina Kapısı ile kuş uçuşu yaklaşık 670 m mesafede."
+              ],
+              [
+                "Mdina Zindanları Müzesi",
+                35.884769,
+                14.403613,
+                "Müze · Mdina Kapısı ile kuş uçuşu yaklaşık 60 m mesafede."
               ],
               [
                 "The Mdina Experience",
                 35.885899,
                 14.402583,
-                "Müze · Mdina Gate ile kuş uçuşu yaklaşık 130 m mesafede."
+                "Müze · Mdina Kapısı ile kuş uçuşu yaklaşık 130 m mesafede."
               ]
             ]
           ],
@@ -985,19 +1111,19 @@
                 "Coogi's",
                 35.886781,
                 14.403092,
-                "Restoran · Bastion Square ile kuş uçuşu yaklaşık 90 m mesafede."
+                "Restoran · Burç Meydanı ile kuş uçuşu yaklaşık 90 m mesafede."
               ],
               [
                 "Yana’s",
                 35.883226,
                 14.401295,
-                "Restoran · Howard Gardens ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Restoran · Howard Bahçeleri ile kuş uçuşu yaklaşık 70 m mesafede."
               ],
               [
                 "AGATA Restaurant",
                 35.884261,
                 14.400501,
-                "Restoran · Howard Gardens ile kuş uçuşu yaklaşık 160 m mesafede."
+                "Restoran · Howard Bahçeleri ile kuş uçuşu yaklaşık 160 m mesafede."
               ]
             ]
           ],
@@ -1009,19 +1135,19 @@
                 "Fior di Latte",
                 35.884395,
                 14.403114,
-                "Dondurmacı · Mdina Gate ile kuş uçuşu yaklaşık 50 m mesafede."
+                "Dondurmacı · Mdina Kapısı ile kuş uçuşu yaklaşık 50 m mesafede."
               ],
               [
                 "Palazzo Gatto Murina",
                 35.885791,
                 14.403291,
-                "Kafe · Mdina Gate ile kuş uçuşu yaklaşık 110 m mesafede."
+                "Kafe · Mdina Kapısı ile kuş uçuşu yaklaşık 110 m mesafede."
               ],
               [
                 "Il-Baxa Café and Snack Bar",
                 35.882513,
                 14.399455,
-                "Kafe · Howard Gardens ile kuş uçuşu yaklaşık 250 m mesafede."
+                "Kafe · Howard Bahçeleri ile kuş uçuşu yaklaşık 250 m mesafede."
               ]
             ]
           ],
@@ -1030,7 +1156,7 @@
             "#F57C00",
             [
               [
-                "Bastion Square",
+                "Burç Meydanı",
                 35.8875,
                 14.4035,
                 "Surların içindeki sessiz geçitlerden yürüyerek manzara terasına ulaş."
@@ -1042,7 +1168,7 @@
             "#2E7D32",
             [
               [
-                "Howard Gardens",
+                "Howard Bahçeleri",
                 35.8835,
                 14.402,
                 "Yeşil alan · Mdina Gate ile aynı rotaya ekleyebilirsin."
@@ -1051,7 +1177,7 @@
                 "Il-Foss tal-Imdina",
                 35.884817,
                 14.404455,
-                "Park · Mdina Gate ile kuş uçuşu yaklaşık 130 m mesafede."
+                "Park · Mdina Kapısı ile kuş uçuşu yaklaşık 130 m mesafede."
               ]
             ]
           ],
@@ -1063,33 +1189,57 @@
                 "Mdina Souvenirs",
                 35.885295,
                 14.402786,
-                "Hediyelik eşya dükkânı · Mdina Gate ile kuş uçuşu yaklaşık 60 m mesafede."
+                "Hediyelik eşya dükkânı · Mdina Kapısı ile kuş uçuşu yaklaşık 60 m mesafede."
               ],
               [
                 "mics+co",
                 35.883765,
                 14.400013,
-                "Hediyelik eşya dükkânı · Howard Gardens ile kuş uçuşu yaklaşık 180 m mesafede."
+                "Hediyelik eşya dükkânı · Howard Bahçeleri ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
                 "Green Hand Leathercraft",
                 35.88609,
                 14.401665,
-                "Hediyelik eşya dükkânı · Mdina Gate ile kuş uçuşu yaklaşık 190 m mesafede."
+                "Hediyelik eşya dükkânı · Mdina Kapısı ile kuş uçuşu yaklaşık 190 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "Mdina Kapısı",
+          "Aziz Pavlus Katedrali",
+          "Burç Meydanı",
+          "Roma Evi (Domvs Romana)",
+          "Mdina Katedrali Müzesi",
+          "Aziz Pavlus Katakompları"
         ]
       },
       {
         "city": "Victoria (Gozo)",
         "mid": "1K8JRtLCNYGsW-K9I0XXO-FeSYvxzvOI",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Gozo Hisarı (Cittadella)",
+          "Ġgantija Tapınakları",
+          "Aziz George Bazilikası",
+          "Ta' Pinu Bazilikası",
+          "Dwejra İç Denizi",
+          "Ramla Plajı"
+        ]
       },
       {
         "city": "Marsaxlokk",
         "mid": "1uAMxwTiGdorEgajCkxX5j4unpyPoZOA",
-        "count": 22
+        "count": 25,
+        "top": [
+          "Għar Dalam",
+          "Marsaxlokk Balıkçı Limanı",
+          "St. Peter's Pool",
+          "Tas-Silġ",
+          "Delimara Kalesi",
+          "St. Lucian Kalesi"
+        ]
       }
     ],
     "routes": true,
@@ -1119,7 +1269,7 @@
       [
         "Atina",
         "Syntagma Meydanı",
-        "Panathenaic Stadium",
+        "Panathenaic Stadyumu",
         "Ulusal Bahçe’nin gölgeli yollarından geçip mermer stadyuma ulaş."
       ]
     ],
@@ -1160,43 +1310,49 @@
                 "Attalos Stoası’ndan çıkıp pazar sokaklarında gezintiye devam et."
               ],
               [
+                "Ulusal Arkeoloji Müzesi",
+                37.989167,
+                23.732222,
+                "Müze · Syntagma Meydanı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+              ],
+              [
+                "Panathenaic Stadyumu",
+                37.9683,
+                23.7411,
+                "Ulusal Bahçe’nin gölgeli yollarından geçip mermer stadyuma ulaş."
+              ],
+              [
+                "Olimpos Zeus Tapınağı",
+                37.969372,
+                23.733078,
+                "Gezi noktası · Akropolis Müzesi ile kuş uçuşu yaklaşık 410 m mesafede."
+              ],
+              [
                 "Syntagma Meydanı",
                 37.9755,
                 23.7354,
                 "Ulusal Bahçe’nin gölgeli yollarından geçip mermer stadyuma ulaş."
               ],
               [
-                "Panathenaic Stadium",
-                37.9683,
-                23.7411,
-                "Ulusal Bahçe’nin gölgeli yollarından geçip mermer stadyuma ulaş."
-              ],
-              [
-                "Aerides Bath",
+                "Rüzgârlar Hamamı",
                 37.973919,
                 23.727765,
                 "Müze · Akropolis ile kuş uçuşu yaklaşık 280 m mesafede."
               ],
               [
-                "Benizelos Mansion",
+                "Benizelos Konağı",
                 37.974134,
                 23.729047,
                 "Müze · Akropolis ile kuş uçuşu yaklaşık 360 m mesafede."
               ],
               [
-                "Athens University History Museum",
+                "Atina Üniversitesi Tarih Müzesi",
                 37.973149,
                 23.726918,
                 "Müze · Akropolis ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
-                "Man and Tools Exhibition",
-                37.973373,
-                23.725786,
-                "Müze · Akropolis ile kuş uçuşu yaklaşık 220 m mesafede."
-              ],
-              [
-                "Maria Callas Museum",
+                "Maria Callas Müzesi",
                 37.975526,
                 23.730785,
                 "Müze · Syntagma Meydanı ile kuş uçuşu yaklaşık 400 m mesafede."
@@ -1211,7 +1367,7 @@
                 "Taverna O Kostas",
                 37.964784,
                 23.743853,
-                "Restoran · Panathenaic Stadium ile kuş uçuşu yaklaşık 460 m mesafede."
+                "Restoran · Panathenaic Stadyumu ile kuş uçuşu yaklaşık 460 m mesafede."
               ],
               [
                 "Karyatis",
@@ -1292,19 +1448,13 @@
                 "Manzara ve fotoğraf · Akropolis ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "Arch of Hadrian",
+                "Hadrianus Kemeri",
                 37.970159,
                 23.732148,
                 "Seyir noktası · Akropolis Müzesi ile kuş uçuşu yaklaşık 370 m mesafede."
               ],
               [
-                "Άνδηρο",
-                37.969009,
-                23.720255,
-                "Seyir noktası · Areopagus Tepesi ile kuş uçuşu yaklaşık 440 m mesafede."
-              ],
-              [
-                "Lycabettus",
+                "Likavitos Tepesi",
                 37.981894,
                 23.743182,
                 "Seyir noktası · Syntagma Meydanı ile kuş uçuşu yaklaşık 980 m mesafede."
@@ -1389,27 +1539,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Akropolis",
+          "Akropolis Müzesi",
+          "Antik Agora",
+          "Ulusal Arkeoloji Müzesi",
+          "Panathenaic Stadyumu",
+          "Olimpos Zeus Tapınağı"
         ]
       },
       {
         "city": "Selanik",
         "mid": "1FIBDGTtTmTE6kQRq5Dh8UJS4izWKRnQ",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Beyaz Kule",
+          "Aziz Dimitrios Bazilikası",
+          "Rotonda",
+          "Atatürk Evi Müzesi",
+          "Ayasofya Camii",
+          "Selanik Arkeoloji Müzesi"
+        ]
       },
       {
         "city": "Nafplio",
         "mid": "1THKW560D0cX7Ve6cLjSZl1k5on0AFbw",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Palamidi Kalesi",
+          "Bourtzi",
+          "İç Kale",
+          "Tiryns",
+          "Syntagma Meydanı",
+          "Nafplio Arkeoloji Müzesi"
+        ]
       },
       {
         "city": "Hanya",
         "mid": "1mt8U7po4Lu-rOZUyOAvofaAzzNZy7E8",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Hanya Eski Venedik Limanı",
+          "Hanya Deniz Feneri",
+          "Küçük Hasan Paşa Camii",
+          "Hanya Arkeoloji Müzesi",
+          "Girit Denizcilik Müzesi",
+          "Etz Hayyim Sinagogu"
+        ]
       },
       {
         "city": "Rodos",
         "mid": "18c1JK4hIq4V9UBGZ9VARA88SfKxGnrQ",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Rodos Büyük Usta Sarayı",
+          "Şövalyeler Sokağı",
+          "Rodos Arkeoloji Müzesi",
+          "Rodos Akropolisi",
+          "Süleymaniye Camii",
+          "Mandraki Limanı"
+        ]
       }
     ],
     "routes": true,
@@ -1498,10 +1688,10 @@
                 "Arena çevresinden başlayıp antik kentin meydanları ve yürüyüş yolları için birkaç saat ayır."
               ],
               [
-                "Roma Forumu",
-                41.8925,
-                12.4853,
-                "Arena çevresinden başlayıp antik kentin meydanları ve yürüyüş yolları için birkaç saat ayır."
+                "Aşk Çeşmesi",
+                41.900932,
+                12.483313,
+                "Gezi noktası · Pantheon ile kuş uçuşu yaklaşık 590 m mesafede."
               ],
               [
                 "Pantheon",
@@ -1510,10 +1700,16 @@
                 "Kubbenin ortasından düşen ışığı izle, ardından meydandaki çeşmeleri dolaş."
               ],
               [
-                "Mostra di Mattoncini LEGO®",
-                41.895094,
-                12.480056,
-                "Müze · Pantheon ile kuş uçuşu yaklaşık 470 m mesafede."
+                "Roma Forumu",
+                41.8925,
+                12.4853,
+                "Arena çevresinden başlayıp antik kentin meydanları ve yürüyüş yolları için birkaç saat ayır."
+              ],
+              [
+                "İspanyol Merdivenleri",
+                41.90611,
+                12.48278,
+                "Gezi noktası · Pantheon ile kuş uçuşu yaklaşık 970 m mesafede."
               ],
               [
                 "Museo Nazionale Romano - Crypta Balbi",
@@ -1522,22 +1718,10 @@
                 "Müze · Pantheon ile kuş uçuşu yaklaşık 460 m mesafede."
               ],
               [
-                "Fox Gallery",
-                41.89606,
-                12.478731,
-                "Müze · Pantheon ile kuş uçuşu yaklaşık 320 m mesafede."
-              ],
-              [
                 "Palazzo di Venezia Müzesi",
                 41.896368,
                 12.481536,
                 "Müze · Pantheon ile kuş uçuşu yaklaşık 460 m mesafede."
-              ],
-              [
-                "Sacrario delle Bandiere delle Forze Armate",
-                41.894922,
-                12.483585,
-                "Müze · Roma Forumu ile kuş uçuşu yaklaşık 300 m mesafede."
               ],
               [
                 "Capitol Müzesi",
@@ -1654,7 +1838,7 @@
                 "Seyir noktası · Roma Forumu ile kuş uçuşu yaklaşık 590 m mesafede."
               ],
               [
-                "Forum Romanum view",
+                "Roma Forumu manzarası",
                 41.892462,
                 12.483634,
                 "Seyir noktası · Roma Forumu ile kuş uçuşu yaklaşık 140 m mesafede."
@@ -1739,6 +1923,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Kolezyum",
+          "Aşk Çeşmesi",
+          "Pantheon",
+          "Roma Forumu",
+          "Piazza Navona",
+          "İspanyol Merdivenleri"
         ]
       },
       {
@@ -1762,16 +1954,22 @@
                 "Galeride seçtiğin eserleri gördükten sonra nehri geçip şehir manzarasına çık."
               ],
               [
-                "Museum of Orsanmichele",
+                "Akademi Galerisi",
+                43.776944,
+                11.258889,
+                "Müze · Santa Maria del Fiore ile kuş uçuşu yaklaşık 490 m mesafede."
+              ],
+              [
+                "Palazzo Vecchio",
+                43.769444,
+                11.256111,
+                "Gezi noktası · Uffizi Galerisi ile kuş uçuşu yaklaşık 80 m mesafede."
+              ],
+              [
+                "Orsanmichele Müzesi",
                 43.770675,
                 11.255182,
                 "Müze · Uffizi Galerisi ile kuş uçuşu yaklaşık 230 m mesafede."
-              ],
-              [
-                "Gucci Museum",
-                43.769715,
-                11.256775,
-                "Müze · Uffizi Galerisi ile kuş uçuşu yaklaşık 130 m mesafede."
               ],
               [
                 "Santo Stefano al Ponte Kilisesi",
@@ -1786,7 +1984,7 @@
                 "Müze · Ponte Vecchio ile kuş uçuşu yaklaşık 230 m mesafede."
               ],
               [
-                "House of Dante",
+                "Dante’nin Evi",
                 43.771094,
                 11.257049,
                 "Müze · Santa Maria del Fiore ile kuş uçuşu yaklaşık 240 m mesafede."
@@ -1802,12 +2000,6 @@
                 43.767665,
                 11.255906,
                 "Müze · Uffizi Galerisi ile kuş uçuşu yaklaşık 110 m mesafede."
-              ],
-              [
-                "Cccs - Centro di Cultura Contemporanea Strozzina",
-                43.771171,
-                11.251904,
-                "Müze · Ponte Vecchio ile kuş uçuşu yaklaşık 360 m mesafede."
               ]
             ]
           ],
@@ -1997,6 +2189,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Santa Maria del Fiore",
+          "Uffizi Galerisi",
+          "Ponte Vecchio",
+          "Akademi Galerisi",
+          "Palazzo Vecchio",
+          "Piazzale Michelangelo"
         ]
       },
       {
@@ -2020,16 +2220,22 @@
                 "Tarih ve kültür · San Marco Bazilikası ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "TIM Future Center",
-                45.436726,
-                12.336112,
-                "Müze · Rialto Köprüsü ile kuş uçuşu yaklaşık 140 m mesafede."
+                "San Marco Meydanı",
+                45.434,
+                12.338,
+                "Gezi noktası · San Marco Bazilikası ile kuş uçuşu yaklaşık 140 m mesafede."
               ],
               [
-                "Human Safety Net",
-                45.434328,
-                12.337593,
-                "Müze · San Marco Bazilikası ile kuş uçuşu yaklaşık 170 m mesafede."
+                "Ahlar Köprüsü",
+                45.434056,
+                12.340861,
+                "Gezi noktası · San Marco Bazilikası ile kuş uçuşu yaklaşık 100 m mesafede."
+              ],
+              [
+                "Gallerie dell'Accademia",
+                45.431078,
+                12.328139,
+                "Müze · San Marco Bazilikası ile kuş uçuşu yaklaşık 980 m mesafede."
               ],
               [
                 "Le Stanze della Fotografia",
@@ -2050,19 +2256,19 @@
                 "Müze · Giardini Reali ile kuş uçuşu yaklaşık 130 m mesafede."
               ],
               [
-                "Querini Stampalia Foundation",
+                "Querini Stampalia Vakfı",
                 45.436459,
                 12.341037,
                 "Müze · San Marco Bazilikası ile kuş uçuşu yaklaşık 240 m mesafede."
               ],
               [
-                "Soranzo Van Axel Museum",
+                "Soranzo Van Axel Sarayı",
                 45.439462,
                 12.339556,
                 "Müze · Rialto Köprüsü ile kuş uçuşu yaklaşık 320 m mesafede."
               ],
               [
-                "Music Museum",
+                "Müzik Müzesi",
                 45.433029,
                 12.331542,
                 "Müze · Giardini Reali ile kuş uçuşu yaklaşık 430 m mesafede."
@@ -2249,6 +2455,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "San Marco Bazilikası",
+          "Dükler Sarayı",
+          "Rialto Köprüsü",
+          "San Marco Meydanı",
+          "Ahlar Köprüsü",
+          "Gallerie dell'Accademia"
         ]
       },
       {
@@ -2266,13 +2480,37 @@
                 "Tarih ve kültür · Galleria Vittorio Emanuele II ile aynı rotaya ekleyebilirsin."
               ],
               [
+                "Son Akşam Yemeği",
+                45.466667,
+                9.170833,
+                "Gezi noktası · Duomo di Milano ile kuş uçuşu yaklaşık 1,7 km mesafede."
+              ],
+              [
+                "Sforza Kalesi",
+                45.471005,
+                9.179693,
+                "Gezi noktası · Duomo di Milano ile kuş uçuşu yaklaşık 1,2 km mesafede."
+              ],
+              [
+                "La Scala",
+                45.4675,
+                9.189167,
+                "Tiyatro · Duomo di Milano ile kuş uçuşu yaklaşık 430 m mesafede."
+              ],
+              [
+                "Brera Sanat Galerisi",
+                45.471955,
+                9.187815,
+                "Müze · Duomo di Milano ile kuş uçuşu yaklaşık 930 m mesafede."
+              ],
+              [
                 "Museo del Novecento",
                 45.463393,
                 9.19023,
                 "Müze · Duomo di Milano ile kuş uçuşu yaklaşık 150 m mesafede."
               ],
               [
-                "San Fedele museum",
+                "San Fedele Müzesi",
                 45.466643,
                 9.191453,
                 "Müze · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 140 m mesafede."
@@ -2284,7 +2522,7 @@
                 "Müze · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 160 m mesafede."
               ],
               [
-                "Theater museum La Scala",
+                "La Scala Tiyatro Müzesi",
                 45.467309,
                 9.189259,
                 "Müze · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 170 m mesafede."
@@ -2296,19 +2534,19 @@
                 "Müze · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 400 m mesafede."
               ],
               [
-                "House Manzoni",
+                "Manzoni’nin Evi",
                 45.467806,
                 9.19208,
                 "Müze · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 270 m mesafede."
               ],
               [
-                "Clerici Palace",
+                "Clerici Sarayı",
                 45.466771,
                 9.187188,
                 "Tarihi yapı · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 240 m mesafede."
               ],
               [
-                "monument to Victor Emmanuel II",
+                "II. Vittorio Emanuele Anıtı",
                 45.464187,
                 9.189259,
                 "Anıt · Galleria Vittorio Emanuele II ile kuş uçuşu yaklaşık 200 m mesafede."
@@ -2501,27 +2739,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Duomo di Milano",
+          "Son Akşam Yemeği",
+          "Galleria Vittorio Emanuele II",
+          "Sforza Kalesi",
+          "La Scala",
+          "Brera Sanat Galerisi"
         ]
       },
       {
         "city": "Pisa",
         "mid": "1-ZwdrYl7yyEzTJ0r9O_9LFd4GO7Zn_g",
-        "count": 20
+        "count": 19,
+        "top": [
+          "Pisa Kulesi",
+          "Pisa Katedrali",
+          "Pisa Vaftizhanesi",
+          "Camposanto",
+          "Piazza dei Cavalieri",
+          "Santa Maria della Spina"
+        ]
       },
       {
         "city": "Como",
         "mid": "1L8E9tBJg15Z-bJbAItWVmFiptioQuXA",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Como Katedrali",
+          "Como–Brunate Füniküleri",
+          "Villa Olmo",
+          "Tempio Voltiano",
+          "Basilica di San Fedele",
+          "Faro Voltiano"
+        ]
       },
       {
         "city": "Prato",
         "mid": "1ZteXTj2tCbBQoJmbjFm9FI5WCEb3K4k",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Prato Katedrali",
+          "Castello dell'Imperatore",
+          "Santa Maria delle Carceri Bazilikası",
+          "Palazzo Comunale",
+          "Prato Tekstil Müzesi",
+          "San Francesco, Prato"
+        ]
       },
       {
         "city": "Napoli",
         "mid": "1wDEasXOzvn8shkiIe8p49mzh7uZ1aIo",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Napoli Ulusal Arkeoloji Müzesi",
+          "Cappella Sansevero",
+          "Castel Nuovo",
+          "Castel dell'Ovo",
+          "Napoli Katedrali",
+          "Sant’Elmo Kalesi"
+        ]
       }
     ],
     "routes": true,
@@ -2586,10 +2864,10 @@
             "#1565C0",
             [
               [
-                "São Jorge Kalesi",
-                38.7139,
-                -9.1335,
-                "Alfama’nın merdivenli sokaklarından kiremit çatıları gören terasa in."
+                "Belém Kulesi",
+                38.6916,
+                -9.216,
+                "Manastırın taş işçiliğine bak, ardından nehir kıyısından kuleye yürü."
               ],
               [
                 "Jerónimos Manastırı",
@@ -2598,22 +2876,34 @@
                 "Manastırın taş işçiliğine bak, ardından nehir kıyısından kuleye yürü."
               ],
               [
-                "Belém Kulesi",
-                38.6916,
-                -9.216,
-                "Manastırın taş işçiliğine bak, ardından nehir kıyısından kuleye yürü."
+                "São Jorge Kalesi",
+                38.7139,
+                -9.1335,
+                "Alfama’nın merdivenli sokaklarından kiremit çatıları gören terasa in."
+              ],
+              [
+                "Praça do Comércio",
+                38.7075,
+                -9.136389,
+                "Gezi noktası · Miradouro de Santa Luzia ile kuş uçuşu yaklaşık 690 m mesafede."
+              ],
+              [
+                "Santa Justa Asansörü",
+                38.71194,
+                -9.13917,
+                "Gezi noktası · São Jorge Kalesi ile kuş uçuşu yaklaşık 540 m mesafede."
+              ],
+              [
+                "Lizbon Katedrali",
+                38.70985,
+                -9.132983,
+                "İbadethane · Miradouro de Santa Luzia ile kuş uçuşu yaklaşık 300 m mesafede."
               ],
               [
                 "Museu de Lisboa - Torreão Poente",
                 38.706758,
                 -9.137363,
                 "Müze · Miradouro de Santa Luzia ile kuş uçuşu yaklaşık 810 m mesafede."
-              ],
-              [
-                "Hospital de Bonecas",
-                38.7142,
-                -9.137836,
-                "Müze · São Jorge Kalesi ile kuş uçuşu yaklaşık 380 m mesafede."
               ],
               [
                 "GNR Müzesi",
@@ -2833,6 +3123,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Belém Kulesi",
+          "Jerónimos Manastırı",
+          "São Jorge Kalesi",
+          "Praça do Comércio",
+          "Santa Justa Asansörü",
+          "Lizbon Katedrali"
         ]
       },
       {
@@ -2843,12 +3141,6 @@
             "Tarih ve kültür",
             "#1565C0",
             [
-              [
-                "Sintra Ulusal Sarayı",
-                38.7978,
-                -9.3905,
-                "Merkezdeki saraydan sonra bahçelerdeki tünelleri ve kuyuyu keşfet."
-              ],
               [
                 "Pena Sarayı",
                 38.7876,
@@ -2862,13 +3154,31 @@
                 "Tarihi yapı · Castelo dos Mouros ile kuş uçuşu yaklaşık 60 m mesafede."
               ],
               [
+                "Sintra Ulusal Sarayı",
+                38.7978,
+                -9.3905,
+                "Merkezdeki saraydan sonra bahçelerdeki tünelleri ve kuyuyu keşfet."
+              ],
+              [
+                "Monserrate Sarayı",
+                38.794278,
+                -9.420706,
+                "Gezi noktası · Quinta da Regaleira ile kuş uçuşu yaklaşık 2,1 km mesafede."
+              ],
+              [
+                "Capuchos Manastırı",
+                38.784396,
+                -9.438173,
+                "İbadethane · Quinta da Regaleira ile kuş uçuşu yaklaşık 3,9 km mesafede."
+              ],
+              [
                 "NewsMuseum",
                 38.796398,
                 -9.389931,
                 "Müze · Sintra Ulusal Sarayı ile kuş uçuşu yaklaşık 160 m mesafede."
               ],
               [
-                "Sintra Natural History Museum",
+                "Sintra Doğa Tarihi Müzesi",
                 38.798171,
                 -9.389974,
                 "Müze · Sintra Ulusal Sarayı ile kuş uçuşu yaklaşık 60 m mesafede."
@@ -2983,22 +3293,54 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Pena Sarayı",
+          "Quinta da Regaleira",
+          "Mağribi Kalesi",
+          "Sintra Ulusal Sarayı",
+          "Monserrate Sarayı",
+          "Capuchos Manastırı"
         ]
       },
       {
         "city": "Porto",
         "mid": "1yo3qtuCVu9FFZmMRRRgBK6XnDYLvQJA",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Livraria Lello",
+          "Dom Luís I Köprüsü",
+          "Torre dos Clérigos",
+          "São Bento İstasyonu",
+          "Porto Katedrali",
+          "Ribeira"
+        ]
       },
       {
         "city": "Coimbra",
         "mid": "1LbCK3m3TTU8n-KeqgnPNIj6tKXMWU4Y",
-        "count": 22
+        "count": 25,
+        "top": [
+          "Coimbra Üniversitesi",
+          "Joanina Kütüphanesi",
+          "Eski Coimbra Katedrali",
+          "Santa Cruz de Coimbra Manastırı",
+          "Machado de Castro Ulusal Müzesi",
+          "Coimbra Botanik Bahçesi"
+        ]
       },
       {
         "city": "Aveiro",
         "mid": "1UsL3lUBishf77VNqXJZL9noE-LagfpU",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Aveiro Müzesi (İsa Manastırı)",
+          "Aveiro Katedrali",
+          "Aveiro Kent Müzesi",
+          "Praça do Peixe",
+          "São Gonçalinho Şapeli",
+          "Dairesel Yaya Köprüsü"
+        ]
       }
     ],
     "routes": true,
@@ -3063,6 +3405,12 @@
             "#1565C0",
             [
               [
+                "Sagrada Família",
+                41.4036,
+                2.1744,
+                "Bazilikanın vitraylarından sonra Avinguda de Gaudí boyunca renkli pavyonlara yürü."
+              ],
+              [
                 "Casa Batlló",
                 41.3916,
                 2.1649,
@@ -3075,10 +3423,10 @@
                 "Passeig de Gràcia boyunca iki yapının cephelerini ve balkonlarını karşılaştır."
               ],
               [
-                "Sagrada Família",
-                41.4036,
-                2.1744,
-                "Bazilikanın vitraylarından sonra Avinguda de Gaudí boyunca renkli pavyonlara yürü."
+                "Barselona Katedrali",
+                41.3839,
+                2.1762,
+                "Gotik mahalleden eski limana in, günü sahilde tamamla."
               ],
               [
                 "Hospital de Sant Pau",
@@ -3087,34 +3435,10 @@
                 "Bazilikanın vitraylarından sonra Avinguda de Gaudí boyunca renkli pavyonlara yürü."
               ],
               [
-                "Barselona Katedrali",
-                41.3839,
-                2.1762,
-                "Gotik mahalleden eski limana in, günü sahilde tamamla."
-              ],
-              [
-                "Paradox Museum",
-                41.389298,
-                2.172686,
-                "Müze · Barselona Katedrali ile kuş uçuşu yaklaşık 670 m mesafede."
-              ],
-              [
-                "Museu Banksy",
-                41.389053,
-                2.176194,
-                "Müze · Barselona Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
-              ],
-              [
                 "Baró de Vilagaià Sarayı",
                 41.386396,
                 2.173474,
                 "Tarihi yapı · Barselona Katedrali ile kuş uçuşu yaklaşık 360 m mesafede."
-              ],
-              [
-                "Museu del Café",
-                41.385788,
-                2.17672,
-                "Müze · Barselona Katedrali ile kuş uçuşu yaklaşık 210 m mesafede."
               ],
               [
                 "Dou Sarayı",
@@ -3144,7 +3468,7 @@
                 "Can Culleretes",
                 41.381216,
                 2.174419,
-                "Restoran · La Boqueria ile kuş uçuşu yaklaşık 240 m mesafede."
+                "Restoran · La Boqueria Pazarı ile kuş uçuşu yaklaşık 240 m mesafede."
               ],
               [
                 "Cal PEP",
@@ -3156,7 +3480,7 @@
                 "Restaurant El Cafetí",
                 41.379457,
                 2.1698,
-                "Restoran · La Boqueria ile kuş uçuşu yaklaşık 280 m mesafede."
+                "Restoran · La Boqueria Pazarı ile kuş uçuşu yaklaşık 280 m mesafede."
               ],
               [
                 "Dafu Don",
@@ -3174,7 +3498,7 @@
                 "Granja Dulcinea",
                 41.382472,
                 2.17341,
-                "Kafe · La Boqueria ile kuş uçuşu yaklaşık 180 m mesafede."
+                "Kafe · La Boqueria Pazarı ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
                 "Xocolates Fargas",
@@ -3237,6 +3561,12 @@
             "#2E7D32",
             [
               [
+                "Park Güell",
+                41.413611,
+                2.152778,
+                "Park · Hospital de Sant Pau ile kuş uçuşu yaklaşık 1,8 km mesafede."
+              ],
+              [
                 "Parc de la Ciutadella",
                 41.388,
                 2.187,
@@ -3273,7 +3603,7 @@
             "#D81B60",
             [
               [
-                "La Boqueria",
+                "La Boqueria Pazarı",
                 41.3816,
                 2.1716,
                 "Alışveriş · Barselona Katedrali ile aynı rotaya ekleyebilirsin."
@@ -3306,10 +3636,18 @@
                 "tokomusic",
                 41.384352,
                 2.170304,
-                "Çok katlı mağaza · La Boqueria ile kuş uçuşu yaklaşık 320 m mesafede."
+                "Çok katlı mağaza · La Boqueria Pazarı ile kuş uçuşu yaklaşık 320 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "Sagrada Família",
+          "Park Güell",
+          "Casa Batlló",
+          "Casa Milà",
+          "Barselona Katedrali",
+          "La Boqueria Pazarı"
         ]
       },
       {
@@ -3333,6 +3671,18 @@
                 "Tarih ve kültür · Mercado de San Miguel ile aynı rotaya ekleyebilirsin."
               ],
               [
+                "Reina Sofía Müzesi",
+                40.408571,
+                -3.693996,
+                "Müze · Prado Müzesi ile kuş uçuşu yaklaşık 600 m mesafede."
+              ],
+              [
+                "Plaza Mayor",
+                40.415456,
+                -3.707381,
+                "Gezi noktası · Prado Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+              ],
+              [
                 "Casa Museo del Ratón Pérez",
                 40.417196,
                 -3.705493,
@@ -3345,28 +3695,10 @@
                 "Müze · Mercado de San Miguel ile kuş uçuşu yaklaşık 760 m mesafede."
               ],
               [
-                "Velázquez Tech",
-                40.414391,
-                -3.704592,
-                "Müze · Mercado de San Miguel ile kuş uçuşu yaklaşık 390 m mesafede."
-              ],
-              [
-                "Museum of Senses",
-                40.418581,
-                -3.699694,
-                "Müze · Prado Müzesi ile kuş uçuşu yaklaşık 830 m mesafede."
-              ],
-              [
                 "Espacio Fundación Telefónica",
                 40.420411,
                 -3.701599,
                 "Müze · Mercado de San Miguel ile kuş uçuşu yaklaşık 830 m mesafede."
-              ],
-              [
-                "Museo de las ilusiones",
-                40.413251,
-                -3.703916,
-                "Müze · Mercado de San Miguel ile kuş uçuşu yaklaşık 500 m mesafede."
               ],
               [
                 "Museo de la Imprenta Municipal - Artes del Libro",
@@ -3568,6 +3900,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Prado Müzesi",
+          "Madrid Kraliyet Sarayı",
+          "Reina Sofía Müzesi",
+          "Plaza Mayor",
+          "Retiro Parkı",
+          "Debod Tapınağı"
         ]
       },
       {
@@ -3591,6 +3931,18 @@
                 "Tarih ve kültür · Sevilla Katedrali ile aynı rotaya ekleyebilirsin."
               ],
               [
+                "Giralda",
+                37.38614,
+                -5.99238,
+                "Gezi noktası · Sevilla Katedrali ile kuş uçuşu yaklaşık 40 m mesafede."
+              ],
+              [
+                "Metropol Parasol",
+                37.393253,
+                -5.991881,
+                "Gezi noktası · Sevilla Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
+              ],
+              [
                 "Tesoro Devocional Esperanza de Triana",
                 37.384127,
                 -6.000794,
@@ -3603,19 +3955,13 @@
                 "Müze · Sevilla Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
               ],
               [
-                "Antepecho Puente de Triana",
-                37.385947,
-                -6.003122,
-                "Tarihi kalıntılar · Sevilla Katedrali ile kuş uçuşu yaklaşık 980 m mesafede."
-              ],
-              [
                 "Teatro Triana",
                 37.38012,
                 -6.007435,
                 "Tiyatro · Real Alcázar ile kuş uçuşu yaklaşık 1,5 km mesafede."
               ],
               [
-                "Museum and Treasury of Seville",
+                "Sevilla Hazinesi Müzesi",
                 37.386015,
                 -5.993584,
                 "Müze · Sevilla Katedrali ile kuş uçuşu yaklaşık 140 m mesafede."
@@ -3735,12 +4081,6 @@
                 "Seyir noktası · Real Alcázar ile kuş uçuşu yaklaşık 470 m mesafede."
               ],
               [
-                "Av.Hernán Cortés",
-                37.375571,
-                -5.988032,
-                "Seyir noktası · María Luisa Parkı ile kuş uçuşu yaklaşık 110 m mesafede."
-              ],
-              [
                 "Monte Gurugù",
                 37.373291,
                 -5.987501,
@@ -3826,22 +4166,54 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Sevilla Katedrali",
+          "Real Alcázar",
+          "Plaza de España",
+          "Giralda",
+          "Torre del Oro",
+          "Metropol Parasol"
         ]
       },
       {
         "city": "Málaga",
         "mid": "1qG0C-Gjr-7Heef1OJxL0MGHg6aExZ8Y",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Alkazaba",
+          "Picasso Müzesi, Malaga",
+          "Gibralfaro Kalesi",
+          "Málaga Katedrali",
+          "Roma Tiyatrosu, Malaca",
+          "Museo Carmen Thyssen"
+        ]
       },
       {
         "city": "Granada",
         "mid": "1Gl0mZD4ZTeQft7PjF2W9bF7h7GdcvDI",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Elhamra Sarayı",
+          "Generalife",
+          "San Nicolás Seyir Noktası",
+          "Granada Katedrali",
+          "V. Carlos Sarayı",
+          "Kraliyet Şapeli"
+        ]
       },
       {
         "city": "Valencia",
         "mid": "11Vk5wM8W1XSJA-z-OChCwGYdKMv5qNw",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Sanat ve Bilim Şehri",
+          "Valensiya Katedrali",
+          "Llotja de la Seda",
+          "Valensiya Merkez Pazarı",
+          "Torres de Serrano",
+          "Museu de Belles Arts de València"
+        ]
       }
     ],
     "routes": true,
@@ -3898,28 +4270,40 @@
             "#1565C0",
             [
               [
-                "Notre-Dame de Paris",
-                48.853,
-                2.3499,
-                "Île de la Cité’de taş cepheleri incele ve şapelin vitraylarına zaman ayır."
-              ],
-              [
-                "Sainte-Chapelle",
-                48.8554,
-                2.345,
-                "Île de la Cité’de taş cepheleri incele ve şapelin vitraylarına zaman ayır."
-              ],
-              [
                 "Louvre Müzesi",
                 48.8606,
                 2.3376,
                 "Müzede bir kanat seç, sonra bahçedeki havuz başında dinlen."
               ],
               [
+                "Notre-Dame de Paris",
+                48.853,
+                2.3499,
+                "Île de la Cité’de taş cepheleri incele ve şapelin vitraylarına zaman ayır."
+              ],
+              [
+                "Zafer Takı",
+                48.87378,
+                2.29504,
+                "Gezi noktası · Eyfel Kulesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+              ],
+              [
+                "Sacré-Cœur Bazilikası",
+                48.88665,
+                2.34295,
+                "İbadethane · Tuileries Bahçesi ile kuş uçuşu yaklaşık 2,8 km mesafede."
+              ],
+              [
                 "Orsay Müzesi",
                 48.86,
                 2.3266,
                 "Empresyonist tabloların ardından Seine’in sol kıyısını izleyerek kuleye ilerle."
+              ],
+              [
+                "Sainte-Chapelle",
+                48.8554,
+                2.345,
+                "Île de la Cité’de taş cepheleri incele ve şapelin vitraylarına zaman ayır."
               ],
               [
                 "Hôtel de la Monnaie",
@@ -3946,7 +4330,7 @@
                 "Müze · Pont des Arts ile kuş uçuşu yaklaşık 430 m mesafede."
               ],
               [
-                "Museum of the History of Medicine",
+                "Tıp Tarihi Müzesi",
                 48.851324,
                 2.340903,
                 "Müze · Sainte-Chapelle ile kuş uçuşu yaklaşık 540 m mesafede."
@@ -4139,32 +4523,80 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Eyfel Kulesi",
+          "Louvre Müzesi",
+          "Notre-Dame de Paris",
+          "Zafer Takı",
+          "Sacré-Cœur Bazilikası",
+          "Orsay Müzesi"
         ]
       },
       {
         "city": "Strazburg",
         "mid": "1ZJKpySR_7mbEinbhcdGsO9lGTONztIw",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Strazburg Notre Dame Katedrali",
+          "Petite France",
+          "Palais des Rohan",
+          "Maison Kammerzell",
+          "Alsas Müzesi",
+          "Vauban Barajı"
+        ]
       },
       {
         "city": "Colmar",
         "mid": "1aYWU-H2_AvP7AEoPOJs0rfuWukYLTNk",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Küçük Venedik",
+          "Unterlinden Müzesi",
+          "Pfister Evi",
+          "Aziz Martin Kilisesi",
+          "Bartholdi Müzesi",
+          "Başlar Evi (Maison des Têtes)"
+        ]
       },
       {
         "city": "Lyon",
         "mid": "19Aeb_jnZnrkctfB9waWVQteSEGYB_RE",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Notre-Dame de Fourvière Bazilikası",
+          "Eski Lyon",
+          "Lyon Katedrali",
+          "Galya-Roma Tiyatrosu",
+          "Place des Terreaux",
+          "Parc de la Tête d'or"
+        ]
       },
       {
         "city": "Bordeaux",
         "mid": "1k9vcT71y_ien4mov9tX2jnGV7szRvJs",
-        "count": 20
+        "count": 23,
+        "top": [
+          "Place de la Bourse",
+          "La Cité du Vin",
+          "Bordeaux Katedrali",
+          "Porte Cailhau",
+          "Bordeaux Büyük Tiyatrosu",
+          "Pont de Pierre"
+        ]
       },
       {
         "city": "Nice",
         "mid": "1SOgkKH5slRlLZpPfXznmIuoUfDs7uUQ",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Promenade des Anglais",
+          "Kale Tepesi",
+          "Cours Saleya",
+          "Marc Chagall Müzesi",
+          "Musée Matisse",
+          "Nice Rus Ortodoks Katedrali"
+        ]
       }
     ],
     "routes": true,
@@ -4227,25 +4659,43 @@
                 "Lonca evlerinin cephelerinden cam çatılı pasajlara geç, çikolata dükkânlarına uğra."
               ],
               [
-                "Fin-de-Siècle Museum",
+                "Atomium",
+                50.895,
+                4.341389,
+                "Gezi noktası · Galeries Royales Saint-Hubert ile kuş uçuşu yaklaşık 5,4 km mesafede."
+              ],
+              [
+                "Manneken Pis",
+                50.844984,
+                4.349988,
+                "Gezi noktası · Grand Place ile kuş uçuşu yaklaşık 260 m mesafede."
+              ],
+              [
+                "Belçika Kraliyet Güzel Sanatlar Müzeleri",
+                50.84168,
+                4.358238,
+                "Müze · Grand Place ile kuş uçuşu yaklaşık 690 m mesafede."
+              ],
+              [
+                "Aziz Mihail ve Gudula Katedrali",
+                50.847778,
+                4.360278,
+                "İbadethane · Galeries Royales Saint-Hubert ile kuş uçuşu yaklaşık 390 m mesafede."
+              ],
+              [
+                "Fin de Siècle Müzesi",
                 50.84175,
                 4.357983,
                 "Müze · Mont des Arts ile kuş uçuşu yaklaşık 210 m mesafede."
               ],
               [
-                "Illusion Brussels",
-                50.84571,
-                4.353392,
-                "Müze · Grand Place ile kuş uçuşu yaklaşık 130 m mesafede."
-              ],
-              [
-                "Brussels Comics Figurines Museum",
+                "Çizgi Roman Figürleri Müzesi",
                 50.846022,
                 4.356036,
                 "Müze · Galeries Royales Saint-Hubert ile kuş uçuşu yaklaşık 190 m mesafede."
               ],
               [
-                "Fashion & Lace Museum",
+                "Moda ve Dantel Müzesi",
                 50.845839,
                 4.351895,
                 "Müze · Grand Place ile kuş uçuşu yaklaşık 100 m mesafede."
@@ -4273,12 +4723,6 @@
                 50.848003,
                 4.350672,
                 "Müze · Grand Place ile kuş uçuşu yaklaşık 190 m mesafede."
-              ],
-              [
-                "Museum of Infinite Realities",
-                50.848894,
-                4.350865,
-                "Müze · Grand Place ile kuş uçuşu yaklaşık 270 m mesafede."
               ]
             ]
           ],
@@ -4456,6 +4900,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Grand Place",
+          "Atomium",
+          "Manneken Pis",
+          "Belçika Kraliyet Güzel Sanatlar Müzeleri",
+          "Aziz Mihail ve Gudula Katedrali",
+          "Mont des Arts"
         ]
       },
       {
@@ -4473,10 +4925,16 @@
                 "Çan kulesinden kanalların kıyısına inip köprülerden yansımaları izle."
               ],
               [
-                "Torture Museum Bruges",
-                51.20764,
-                3.226279,
-                "Müze · Rozenhoedkaai ile kuş uçuşu yaklaşık 100 m mesafede."
+                "Brugge Çan Kulesi",
+                51.207984,
+                3.225295,
+                "Gezi noktası · Markt ile kuş uçuşu yaklaşık 130 m mesafede."
+              ],
+              [
+                "Kutsal Kan Bazilikası",
+                51.208333,
+                3.226944,
+                "İbadethane · Rozenhoedkaai ile kuş uçuşu yaklaşık 140 m mesafede."
               ],
               [
                 "Groeningemuseum",
@@ -4485,16 +4943,10 @@
                 "Müze · Rozenhoedkaai ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
-                "Musea Sculpta 3D Museum",
-                51.205754,
-                3.222867,
-                "Müze · Rozenhoedkaai ile kuş uçuşu yaklaşık 360 m mesafede."
-              ],
-              [
-                "Lucifernum",
-                51.209881,
-                3.228291,
-                "Müze · Markt ile kuş uçuşu yaklaşık 300 m mesafede."
+                "Meryem Ana Kilisesi",
+                51.204648,
+                3.22447,
+                "İbadethane · Rozenhoedkaai ile kuş uçuşu yaklaşık 340 m mesafede."
               ],
               [
                 "Choco-Story Bruges",
@@ -4515,7 +4967,7 @@
                 "Müze · Rozenhoedkaai ile kuş uçuşu yaklaşık 390 m mesafede."
               ],
               [
-                "Bladelin Court",
+                "Bladelin Avlusu",
                 51.211141,
                 3.222213,
                 "Müze · Markt ile kuş uçuşu yaklaşık 280 m mesafede."
@@ -4617,13 +5069,13 @@
                 "Çan kulesinden kanalların kıyısına inip köprülerden yansımaları izle."
               ],
               [
-                "Meebrug Scenic Viewpoint",
+                "Meebrug manzara noktası",
                 51.208779,
                 3.229224,
                 "Seyir noktası · Rozenhoedkaai ile kuş uçuşu yaklaşık 220 m mesafede."
               ],
               [
-                "Augustines bridge",
+                "Augustinus Köprüsü",
                 51.213141,
                 3.224809,
                 "Seyir noktası · Markt ile kuş uçuşu yaklaşık 470 m mesafede."
@@ -4708,6 +5160,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Markt",
+          "Brugge Çan Kulesi",
+          "Rozenhoedkaai",
+          "Kutsal Kan Bazilikası",
+          "Groeningemuseum",
+          "Meryem Ana Kilisesi"
         ]
       },
       {
@@ -4725,16 +5185,28 @@
                 "Kaleden çıktıktan sonra Leie kıyısındaki tarihî ticaret evlerini takip et."
               ],
               [
-                "Design Museum Gent",
-                51.055743,
-                3.719757,
-                "Müze · Graslei ile kuş uçuşu yaklaşık 110 m mesafede."
+                "Aziz Bavo Katedrali",
+                51.052974,
+                3.727059,
+                "İbadethane · Graslei ile kuş uçuşu yaklaşık 490 m mesafede."
               ],
               [
                 "Gent Çan Kulesi",
                 51.05366,
                 3.724789,
                 "Müze · Sint-Michielsbrug ile kuş uçuşu yaklaşık 270 m mesafede."
+              ],
+              [
+                "Aziz Nikola Kilisesi",
+                51.053889,
+                3.722778,
+                "İbadethane · Graslei ile kuş uçuşu yaklaşık 190 m mesafede."
+              ],
+              [
+                "Tasarım Müzesi",
+                51.055743,
+                3.719757,
+                "Müze · Graslei ile kuş uçuşu yaklaşık 110 m mesafede."
               ],
               [
                 "Huis van Alijn",
@@ -4749,7 +5221,7 @@
                 "Müze · Graslei ile kuş uçuşu yaklaşık 250 m mesafede."
               ],
               [
-                "Caermers monastry",
+                "Caermers Manastırı",
                 51.058586,
                 3.722327,
                 "Müze · Gravensteen ile kuş uçuşu yaklaşık 170 m mesafede."
@@ -4954,17 +5426,41 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Gravensteen",
+          "Aziz Bavo Katedrali",
+          "Gent Çan Kulesi",
+          "Graslei",
+          "Sint-Michielsbrug",
+          "Aziz Nikola Kilisesi"
         ]
       },
       {
         "city": "Anvers",
         "mid": "1RYfLsxiB35YmxtNL1npzqTb3-j9MYFs",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Meryem Ana Katedrali",
+          "Anvers Merkez İstasyonu",
+          "Plantin-Moretus Müzesi",
+          "Rubenshuis",
+          "Museum aan de Stroom",
+          "Grote Markt"
+        ]
       },
       {
         "city": "Leuven",
         "mid": "1HvigCSrnU_BwqgB1wKx7EVRPwlcZCJs",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Leuven Belediye Binası",
+          "Aziz Petrus Kilisesi, Leuven",
+          "Büyük Beginaj",
+          "Üniversite Kütüphanesi",
+          "M Leuven",
+          "Park Manastırı"
+        ]
       }
     ],
     "routes": true,
@@ -4982,13 +5478,13 @@
       [
         "Ohri",
         "Samuel Kalesi",
-        "Saint John at Kaneo",
+        "Kaneo Aziz Yuhanna Kilisesi",
         "Kaleden gölü seyret, Plaošnik üzerinden kıyıdaki kiliseye doğru in."
       ],
       [
         "Ohri",
-        "Saint Sophia Church",
-        "Ancient Theatre of Ohrid",
+        "Ohri Ayasofya Kilisesi",
+        "Ohri Antik Tiyatrosu",
         "Taş evlerin arasından tiyatroya çıkıp akşamüstü göl kıyısına dön."
       ]
     ],
@@ -5025,28 +5521,34 @@
                 "Kaleden gölü seyret, Plaošnik üzerinden kıyıdaki kiliseye doğru in."
               ],
               [
-                "Saint Sophia Church",
+                "Ohri Ayasofya Kilisesi",
                 41.1123,
                 20.7937,
                 "Taş evlerin arasından tiyatroya çıkıp akşamüstü göl kıyısına dön."
               ],
               [
-                "Ancient Theatre of Ohrid",
+                "Ohri Antik Tiyatrosu",
                 41.1142,
                 20.7932,
                 "Taş evlerin arasından tiyatroya çıkıp akşamüstü göl kıyısına dön."
               ],
               [
-                "Lapidarium, Ohrid",
-                41.112469,
-                20.795928,
-                "Müze · Saint Sophia Church ile kuş uçuşu yaklaşık 190 m mesafede."
+                "Plaošnik",
+                41.112736,
+                20.791244,
+                "İbadethane · Samuel Kalesi ile kuş uçuşu yaklaşık 200 m mesafede."
               ],
               [
-                "House of Lambeski",
+                "Ohri Lapidaryumu",
+                41.112469,
+                20.795928,
+                "Müze · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 190 m mesafede."
+              ],
+              [
+                "Lambeski Evi",
                 41.112327,
                 20.797044,
-                "Müze · Saint Sophia Church ile kuş uçuşu yaklaşık 280 m mesafede."
+                "Müze · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 280 m mesafede."
               ]
             ]
           ],
@@ -5058,19 +5560,19 @@
                 "Kaneo",
                 41.111034,
                 20.790129,
-                "Restoran · Saint John at Kaneo ile kuş uçuşu yaklaşık 130 m mesafede."
+                "Restoran · Kaneo Aziz Yuhanna Kilisesi ile kuş uçuşu yaklaşık 130 m mesafede."
               ],
               [
                 "St. Sofija",
                 41.11261,
                 20.794281,
-                "Restoran · Saint Sophia Church ile kuş uçuşu yaklaşık 60 m mesafede."
+                "Restoran · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 60 m mesafede."
               ],
               [
                 "Ristorante Stazione",
                 41.10698,
                 20.807526,
-                "Restoran · Ohrid City Park ile kuş uçuşu yaklaşık 770 m mesafede."
+                "Restoran · Ohri Şehir Parkı ile kuş uçuşu yaklaşık 770 m mesafede."
               ]
             ]
           ],
@@ -5082,19 +5584,19 @@
                 "Baptisterium",
                 41.11217,
                 20.791401,
-                "Kafe · Saint Sophia Church ile kuş uçuşu yaklaşık 190 m mesafede."
+                "Kafe · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 190 m mesafede."
               ],
               [
                 "Roastery coffee",
                 41.112117,
                 20.796443,
-                "Kafe · Saint Sophia Church ile kuş uçuşu yaklaşık 230 m mesafede."
+                "Kafe · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 230 m mesafede."
               ],
               [
                 "Retro 45 Café",
                 41.112036,
                 20.794727,
-                "Kafe · Saint Sophia Church ile kuş uçuşu yaklaşık 90 m mesafede."
+                "Kafe · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 90 m mesafede."
               ]
             ]
           ],
@@ -5103,7 +5605,7 @@
             "#F57C00",
             [
               [
-                "Saint John at Kaneo",
+                "Kaneo Aziz Yuhanna Kilisesi",
                 41.1111,
                 20.7886,
                 "Kaleden gölü seyret, Plaošnik üzerinden kıyıdaki kiliseye doğru in."
@@ -5115,7 +5617,13 @@
             "#2E7D32",
             [
               [
-                "Ohrid City Park",
+                "Ohri Gölü",
+                41.1113,
+                20.7985,
+                "Doğa alanı · Samuel Kalesi ile kuş uçuşu yaklaşık 740 m mesafede."
+              ],
+              [
+                "Ohri Şehir Parkı",
                 41.111,
                 20.8,
                 "Yeşil alan · Saint Sophia Church ile aynı rotaya ekleyebilirsin."
@@ -5136,42 +5644,90 @@
                 "Wood carving TRON",
                 41.11242,
                 20.794984,
-                "Hediyelik eşya dükkânı · Saint Sophia Church ile kuş uçuşu yaklaşık 110 m mesafede."
+                "Hediyelik eşya dükkânı · Ohri Ayasofya Kilisesi ile kuş uçuşu yaklaşık 110 m mesafede."
               ],
               [
                 "Knigovez Workshop & Gift Shop Ohrid",
                 41.119125,
                 20.803218,
-                "Hediyelik eşya dükkânı · Ohrid City Park ile kuş uçuşu yaklaşık 940 m mesafede."
+                "Hediyelik eşya dükkânı · Ohri Şehir Parkı ile kuş uçuşu yaklaşık 940 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "Kaneo Aziz Yuhanna Kilisesi",
+          "Samuel Kalesi",
+          "Ohri Ayasofya Kilisesi",
+          "Ohri Antik Tiyatrosu",
+          "Plaošnik",
+          "Ohri Gölü"
         ]
       },
       {
         "city": "Üsküp",
         "mid": "1j9TT_nkCEkghZuaY-ODAoOFJmn9GTP8",
-        "count": 23
+        "count": 22,
+        "top": [
+          "Taşköprü",
+          "Eski Üsküp Çarşısı",
+          "Üsküp Kalesi",
+          "Makedonya Meydanı",
+          "Mustafa Paşa Camii",
+          "Rahibe Teresa Anıt Evi"
+        ]
       },
       {
         "city": "Bitola",
         "mid": "1P8iohEkRbK4kG_5Ml0u28Ke9XW4SvEA",
-        "count": 20
+        "count": 21,
+        "top": [
+          "Heraclea Lyncestis",
+          "Şirok Sokak",
+          "Manastır Saat Kulesi",
+          "İshak Çelebi Camii",
+          "Bitola Müzesi",
+          "Haydar Kadı Camii"
+        ]
       },
       {
         "city": "Tetovo",
         "mid": "1lnX1LmliPpLh_F2wg6B5l0gLZfCiLrs",
-        "count": 19
+        "count": 18,
+        "top": [
+          "Alaca Cami, Kalkandelen",
+          "Harabati Baba Tekkesi",
+          "Kalkandelen Kalesi",
+          "Aziz Kiril ve Metodiy Kilisesi",
+          "Popova Şapka",
+          "Şipkovitsa köyü"
+        ]
       },
       {
         "city": "Mavrovo",
         "mid": "1kzyhri0e7ZDflRy3fAJUXI2j1TDGMCE",
-        "count": 11
+        "count": 12,
+        "top": [
+          "Aziz Jovan Bigorski Manastırı",
+          "Sular Altındaki Aziz Nikola Kilisesi",
+          "Galičnik",
+          "Mavrovo Gölü",
+          "Mavrova Millî Parkı",
+          "Šarkova Mağarası"
+        ]
       },
       {
         "city": "Struga",
         "mid": "14AkIAGsGDP_8WZzegMWpU2ykns_DWxg",
-        "count": 16
+        "count": 16,
+        "top": [
+          "Şiir Köprüsü",
+          "Nikola Nezlobinski Doğa Müzesi",
+          "Kališta Manastırı",
+          "Miladinov Kardeşler Evi",
+          "Aziz Georgi Kilisesi",
+          "Mustafa Çelebi Camii"
+        ]
       }
     ],
     "routes": true,
@@ -5224,28 +5780,34 @@
                 "Kale içindeki yerleşimi dolaş, ikon koleksiyonunu görmek için müzeye uğra."
               ],
               [
-                "Onufri Müzesi",
-                40.709,
-                19.9456,
-                "Kale içindeki yerleşimi dolaş, ikon koleksiyonunu görmek için müzeye uğra."
-              ],
-              [
                 "Mangalem",
                 40.7055,
                 19.949,
                 "Yamaçtaki beyaz evleri önce yakından, sonra köprüyü geçerek karşıdan gör."
               ],
               [
-                "Solomon Museum",
-                40.706567,
-                19.950432,
-                "Müze · Mangalem ile kuş uçuşu yaklaşık 170 m mesafede."
+                "Onufri Müzesi",
+                40.709,
+                19.9456,
+                "Kale içindeki yerleşimi dolaş, ikon koleksiyonunu görmek için müzeye uğra."
               ],
               [
-                "Berat National Ethnographic Museum",
+                "Berat Etnografya Müzesi",
                 40.707673,
                 19.950394,
                 "Müze · Mangalem ile kuş uçuşu yaklaşık 270 m mesafede."
+              ],
+              [
+                "Kurşunlu Cami",
+                40.704444,
+                19.955278,
+                "İbadethane · Mangalem ile kuş uçuşu yaklaşık 540 m mesafede."
+              ],
+              [
+                "Solomon Müzesi",
+                40.706567,
+                19.950432,
+                "Müze · Mangalem ile kuş uçuşu yaklaşık 170 m mesafede."
               ]
             ]
           ],
@@ -5308,7 +5870,7 @@
                 "Yamaçtaki beyaz evleri önce yakından, sonra köprüyü geçerek karşıdan gör."
               ],
               [
-                "Sunrise Point",
+                "Gün doğumu noktası",
                 40.704819,
                 19.947685,
                 "Seyir noktası · Mangalem ile kuş uçuşu yaklaşık 130 m mesafede."
@@ -5357,32 +5919,80 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Berat Kalesi",
+          "Mangalem",
+          "Onufri Müzesi",
+          "Gorica Köprüsü",
+          "Berat Etnografya Müzesi",
+          "Kurşunlu Cami"
         ]
       },
       {
         "city": "Tiran",
         "mid": "14mY6ICekxEYK2pTcYLhsAFB7b3TQk8E",
-        "count": 23
+        "count": 26,
+        "top": [
+          "İskender Bey Meydanı",
+          "Ethem Bey Camii",
+          "Ulusal Tarih Müzesi",
+          "Tiran Piramidi",
+          "Bunk'Art",
+          "Tiran Saat Kulesi"
+        ]
       },
       {
         "city": "Gjirokastër",
         "mid": "1Diri4Xf6ym_y6REraN6CJa5HW2ZYD94",
-        "count": 20
+        "count": 21,
+        "top": [
+          "Ergiri Kalesi",
+          "Ergiri Eski Çarşısı",
+          "Skenduli Evi",
+          "Zekate Evi",
+          "Etnografya Müzesi",
+          "Kadare’nin Evi"
+        ]
       },
       {
         "city": "İşkodra",
         "mid": "120-LBUu_a9_4dcW1wjTVM7ahE4XgMHA",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Rozafa Kalesi",
+          "İşkodra Kurşunlu Camii",
+          "Marubi Ulusal Fotoğraf Müzesi",
+          "Mesi Köprüsü",
+          "Ebu Bekir Camii",
+          "İşkodra Gölü"
+        ]
       },
       {
         "city": "Dıraç",
         "mid": "1GuuED2SjpW2kvJMIYhLHOMFlAwdKmm8",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Dıraç Amfitiyatrosu",
+          "Dıraç Arkeoloji Müzesi",
+          "Venedik Kulesi",
+          "Dıraç Fatih Camii",
+          "Kral Zog’un Villası",
+          "Vollga Sahil Yolu"
+        ]
       },
       {
         "city": "Sarandë",
         "mid": "1ZEXqNS80q7zXzT4g5iHop1u1roEhiE4",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Lekursi Kalesi",
+          "Sinagog Kalıntıları",
+          "Butrint",
+          "Mavi Göz Kaynağı",
+          "Phoenice",
+          "Kırk Azizler Manastırı"
+        ]
       }
     ],
     "routes": true,
@@ -5399,14 +6009,14 @@
     "days": [
       [
         "Kotor",
-        "Sea Gate",
-        "Saint Tryphon Cathedral",
+        "Deniz Kapısı",
+        "Aziz Tryphon Katedrali",
         "Surlardan geçip küçük meydanlar arasında katedrale uzanan bir yürüyüş yap."
       ],
       [
         "Perast",
-        "Saint Nicholas Church",
-        "Perast Museum",
+        "Aziz Nikola Kilisesi",
+        "Perast Müzesi",
         "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
       ]
     ],
@@ -5433,34 +6043,40 @@
             "#1565C0",
             [
               [
-                "Sea Gate",
-                42.4247,
-                18.7697,
+                "Aziz Tryphon Katedrali",
+                42.4239,
+                18.7714,
                 "Surlardan geçip küçük meydanlar arasında katedrale uzanan bir yürüyüş yap."
               ],
               [
-                "Saint Tryphon Cathedral",
-                42.4239,
-                18.7714,
+                "Deniz Kapısı",
+                42.4247,
+                18.7697,
                 "Surlardan geçip küçük meydanlar arasında katedrale uzanan bir yürüyüş yap."
               ],
               [
                 "Deniz Müzesi",
                 42.425036,
                 18.771386,
-                "Müze · Saint Tryphon Cathedral ile kuş uçuşu yaklaşık 130 m mesafede."
+                "Müze · Aziz Tryphon Katedrali ile kuş uçuşu yaklaşık 130 m mesafede."
               ],
               [
-                "Cat's museum",
-                42.4251,
-                18.770254,
-                "Müze · Sea Gate ile kuş uçuşu yaklaşık 60 m mesafede."
+                "Aziz Luka Kilisesi",
+                42.4255,
+                18.7712,
+                "İbadethane · Deniz Kapısı ile kuş uçuşu yaklaşık 150 m mesafede."
               ],
               [
-                "The Palace Bizanti",
+                "Bizanti Sarayı",
                 42.424549,
                 18.770388,
-                "Tarihi yapı · Sea Gate ile kuş uçuşu yaklaşık 60 m mesafede."
+                "Tarihi yapı · Deniz Kapısı ile kuş uçuşu yaklaşık 60 m mesafede."
+              ],
+              [
+                "Kedi Müzesi",
+                42.4251,
+                18.770254,
+                "Müze · Deniz Kapısı ile kuş uçuşu yaklaşık 60 m mesafede."
               ]
             ]
           ],
@@ -5472,19 +6088,19 @@
                 "Cesarica",
                 42.425322,
                 18.770919,
-                "Restoran · Sea Gate ile kuş uçuşu yaklaşık 120 m mesafede."
+                "Restoran · Deniz Kapısı ile kuş uçuşu yaklaşık 120 m mesafede."
               ],
               [
                 "Restaurant City",
                 42.424502,
                 18.771204,
-                "Restoran · Saint Tryphon Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Restoran · Aziz Tryphon Katedrali ile kuş uçuşu yaklaşık 70 m mesafede."
               ],
               [
                 "Konoba Trpeza",
                 42.425512,
                 18.77152,
-                "Restoran · Sea Gate ile kuş uçuşu yaklaşık 170 m mesafede."
+                "Restoran · Deniz Kapısı ile kuş uçuşu yaklaşık 170 m mesafede."
               ]
             ]
           ],
@@ -5502,7 +6118,7 @@
                 "Klub Invalida",
                 42.425908,
                 18.77137,
-                "Kafe · Sea Gate ile kuş uçuşu yaklaşık 190 m mesafede."
+                "Kafe · Deniz Kapısı ile kuş uçuşu yaklaşık 190 m mesafede."
               ],
               [
                 "CAVE coffee",
@@ -5544,22 +6160,30 @@
                 "Rosa Style",
                 42.422894,
                 18.771772,
-                "Hediyelik eşya dükkânı · Saint Tryphon Cathedral ile kuş uçuşu yaklaşık 120 m mesafede."
+                "Hediyelik eşya dükkânı · Aziz Tryphon Katedrali ile kuş uçuşu yaklaşık 120 m mesafede."
               ],
               [
                 "Korea",
                 42.423314,
                 18.771778,
-                "Hediyelik eşya dükkânı · Saint Tryphon Cathedral ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Hediyelik eşya dükkânı · Aziz Tryphon Katedrali ile kuş uçuşu yaklaşık 70 m mesafede."
               ],
               [
                 "Farmers Market",
                 42.424094,
                 18.770168,
-                "Pazar · Sea Gate ile kuş uçuşu yaklaşık 80 m mesafede."
+                "Pazar · Deniz Kapısı ile kuş uçuşu yaklaşık 80 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "San Giovanni Kalesi",
+          "Aziz Tryphon Katedrali",
+          "Deniz Kapısı",
+          "Deniz Müzesi",
+          "Aziz Luka Kilisesi",
+          "Bizanti Sarayı"
         ]
       },
       {
@@ -5571,34 +6195,40 @@
             "#1565C0",
             [
               [
-                "Saint Nicholas Church",
-                42.4863,
-                18.699,
-                "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
-              ],
-              [
-                "Perast Museum",
-                42.4878,
-                18.696,
-                "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
-              ],
-              [
-                "Our Lady of the Rocks",
+                "Kayalıklar Meryem Ana Adası",
                 42.4867,
                 18.6883,
                 "Tarih ve kültür · Perast Museum ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "Palača Visković",
-                42.48528,
-                18.700238,
-                "Tarihi yapı · Saint Nicholas Church ile kuş uçuşu yaklaşık 150 m mesafede."
+                "Sveti Đorđe Adası",
+                42.485559,
+                18.690697,
+                "Gezi noktası · Aziz Nikola Kilisesi ile kuş uçuşu yaklaşık 690 m mesafede."
+              ],
+              [
+                "Aziz Nikola Kilisesi",
+                42.4863,
+                18.699,
+                "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
+              ],
+              [
+                "Perast Müzesi",
+                42.4878,
+                18.696,
+                "Körfez kıyısını takip et, adaların karşısındaki iskelelerde fotoğraf molası ver."
               ],
               [
                 "Sveti Križ",
                 42.487238,
                 18.699535,
-                "Tarihi yapı · Saint Nicholas Church ile kuş uçuşu yaklaşık 110 m mesafede."
+                "Tarihi yapı · Aziz Nikola Kilisesi ile kuş uçuşu yaklaşık 110 m mesafede."
+              ],
+              [
+                "Visković Sarayı",
+                42.48528,
+                18.700238,
+                "Tarihi yapı · Aziz Nikola Kilisesi ile kuş uçuşu yaklaşık 150 m mesafede."
               ]
             ]
           ],
@@ -5610,13 +6240,13 @@
                 "Konoba Perast",
                 42.485675,
                 18.69931,
-                "Restoran · Saint Nicholas Church ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Restoran · Aziz Nikola Kilisesi ile kuş uçuşu yaklaşık 70 m mesafede."
               ],
               [
                 "Locanda",
                 42.484971,
                 18.700662,
-                "Restoran · Saint Nicholas Church ile kuş uçuşu yaklaşık 200 m mesafede."
+                "Restoran · Aziz Nikola Kilisesi ile kuş uçuşu yaklaşık 200 m mesafede."
               ],
               [
                 "Đardin",
@@ -5634,7 +6264,7 @@
                 "Boca Libre",
                 42.485157,
                 18.701423,
-                "Kafe · Saint Nicholas Church ile kuş uçuşu yaklaşık 240 m mesafede."
+                "Kafe · Aziz Nikola Kilisesi ile kuş uçuşu yaklaşık 240 m mesafede."
               ]
             ]
           ],
@@ -5649,29 +6279,61 @@
                 "Manzara ve fotoğraf · Saint Nicholas Church ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "View over Perast",
+                "Perast manzarası",
                 42.488472,
                 18.695753,
-                "Seyir noktası · Perast Museum ile kuş uçuşu yaklaşık 80 m mesafede."
+                "Seyir noktası · Perast Müzesi ile kuş uçuşu yaklaşık 80 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "Kayalıklar Meryem Ana Adası",
+          "Sveti Đorđe Adası",
+          "Aziz Nikola Kilisesi",
+          "Perast Müzesi",
+          "Perast sahili",
+          "Sveti Križ"
         ]
       },
       {
         "city": "Budva",
         "mid": "1gNvVfqSuJsUtBPD3gJuLTgEeBwoC-EM",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Budva Eski Şehri",
+          "Sveti Stefan",
+          "Budva Kent Müzesi",
+          "Kutsal Üçlü Kilisesi",
+          "Mogren Kalesi",
+          "Jaz Plajı"
+        ]
       },
       {
         "city": "Cetinje",
         "mid": "1Wg7jQhFvsrEAH_kuYyGZkVu2HyO-3jg",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Cetinje Manastırı",
+          "Karadağ Ulusal Müzesi",
+          "Lipa Mağarası",
+          "Lovćen Millî Parkı",
+          "Zetski Dom Kraliyet Tiyatrosu",
+          "Vlah Kilisesi"
+        ]
       },
       {
         "city": "Herceg Novi",
         "mid": "1HDy0NbdgyslY9gtvSc-7H_FaX403dM0",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Kanlı Kule",
+          "Forte Mare",
+          "Savina Manastırı",
+          "Saat Kulesi",
+          "Hisar (Citadela)",
+          "Mamula Adası"
+        ]
       }
     ],
     "routes": true,
@@ -5701,7 +6363,7 @@
       [
         "Saraybosna",
         "Vijećnica",
-        "Yellow Fortress",
+        "Sarı Tabya",
         "Belediye binasının renkli cephesinden başlayıp gün batımı için yamaca çık."
       ]
     ],
@@ -5742,16 +6404,28 @@
                 "Çarşıdan köprüye ilerle, kemeri görmek için nehir kıyısına in."
               ],
               [
-                "Millennium cross",
-                43.329505,
-                17.806976,
-                "Anıt · Stari Most ile kuş uçuşu yaklaşık 1,1 km mesafede."
+                "Karagöz Bey Camii",
+                43.341382,
+                17.813912,
+                "İbadethane · Koski Mehmed Paşa Camii ile kuş uçuşu yaklaşık 250 m mesafede."
+              ],
+              [
+                "Kriva Ćuprija",
+                43.336834,
+                17.813117,
+                "Gezi noktası · Stari Most ile kuş uçuşu yaklaşık 160 m mesafede."
               ],
               [
                 "Savaş Fotoğrafı Sergisi",
                 43.337555,
                 17.813762,
                 "Müze · Stari Most ile kuş uçuşu yaklaşık 100 m mesafede."
+              ],
+              [
+                "Milenyum Haçı",
+                43.329505,
+                17.806976,
+                "Anıt · Stari Most ile kuş uçuşu yaklaşık 1,1 km mesafede."
               ],
               [
                 "Bunker",
@@ -5838,7 +6512,7 @@
             "#2E7D32",
             [
               [
-                "Park Zrinjevac",
+                "Zrinjevac Parkı",
                 43.344,
                 17.804,
                 "Yeşil alan · Koski Mehmed Paşa Camii ile aynı rotaya ekleyebilirsin."
@@ -5875,6 +6549,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Stari Most",
+          "Koski Mehmed Paşa Camii",
+          "Karagöz Bey Camii",
+          "Kriva Ćuprija",
+          "Savaş Fotoğrafı Sergisi",
+          "Zrinjevac Parkı"
         ]
       },
       {
@@ -5892,6 +6574,12 @@
                 "Başçarşı’nın bakırcılar sokağına uğrayıp Miljacka üzerindeki köprüye yürü."
               ],
               [
+                "Gazi Hüsrev Bey Camii",
+                43.859167,
+                18.429028,
+                "İbadethane · Sebilj ile kuş uçuşu yaklaşık 190 m mesafede."
+              ],
+              [
                 "Latin Köprüsü",
                 43.857,
                 18.429,
@@ -5902,6 +6590,12 @@
                 43.859,
                 18.4339,
                 "Belediye binasının renkli cephesinden başlayıp gün batımı için yamaca çık."
+              ],
+              [
+                "Umut Tüneli",
+                43.819722,
+                18.337222,
+                "Gezi noktası · Latin Köprüsü ile kuş uçuşu yaklaşık 8,4 km mesafede."
               ],
               [
                 "Svrzo’nun Evi",
@@ -5932,12 +6626,6 @@
                 43.85798,
                 18.428986,
                 "Müze · Latin Köprüsü ile kuş uçuşu yaklaşık 110 m mesafede."
-              ],
-              [
-                "Tito Sarajevo - Yugoslavia",
-                43.85885,
-                18.424276,
-                "Müze · At Mejdan ile kuş uçuşu yaklaşık 400 m mesafede."
               ],
               [
                 "Bursa Bedesteni",
@@ -5979,7 +6667,7 @@
                 "Kod Bibana",
                 43.855589,
                 18.441592,
-                "Restoran · Yellow Fortress ile kuş uçuşu yaklaşık 670 m mesafede."
+                "Restoran · Sarı Tabya ile kuş uçuşu yaklaşık 670 m mesafede."
               ],
               [
                 "Trattoria Boccone",
@@ -6030,7 +6718,7 @@
             "#F57C00",
             [
               [
-                "Yellow Fortress",
+                "Sarı Tabya",
                 43.861,
                 18.438,
                 "Belediye binasının renkli cephesinden başlayıp gün batımı için yamaca çık."
@@ -6039,7 +6727,7 @@
                 "Zmajevac",
                 43.866949,
                 18.441893,
-                "Seyir noktası · Yellow Fortress ile kuş uçuşu yaklaşık 730 m mesafede."
+                "Seyir noktası · Sarı Tabya ile kuş uçuşu yaklaşık 730 m mesafede."
               ],
               [
                 "Park Princeva",
@@ -6069,7 +6757,7 @@
                 "Park prijateljstva",
                 43.858072,
                 18.448271,
-                "Park · Yellow Fortress ile kuş uçuşu yaklaşık 880 m mesafede."
+                "Park · Sarı Tabya ile kuş uçuşu yaklaşık 880 m mesafede."
               ],
               [
                 "Mali Park",
@@ -6121,27 +6809,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Sebilj",
+          "Gazi Hüsrev Bey Camii",
+          "Latin Köprüsü",
+          "Vijećnica",
+          "Umut Tüneli",
+          "Sarı Tabya"
         ]
       },
       {
         "city": "Počitelj",
         "mid": "1L_hpnnm9ipRyfix4AbXjKY100l7CP9c",
-        "count": 17
+        "count": 19,
+        "top": [
+          "Počitelj Kalesi",
+          "Şişman İbrahim Paşa Camii",
+          "Kravica Şelalesi",
+          "Mogorjelo",
+          "Blagaj Tekkesi",
+          "Počitelj Surları"
+        ]
       },
       {
         "city": "Trebinje",
         "mid": "1Rvbdf2FceNO6L34BAAv5JWsxZmDG7YY",
-        "count": 20
+        "count": 21,
+        "top": [
+          "Arslanağa Köprüsü",
+          "Hercegovačka Gračanica",
+          "Tvrdoš Manastırı",
+          "Osman Paşa Camii, Trebinje",
+          "Hersek Müzesi",
+          "Meryem Ana’nın Doğuşu Katedrali"
+        ]
       },
       {
         "city": "Jajce",
         "mid": "1NMfRbAc0k54ER6HmjHg-Gxxh8rlZI5E",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Pliva Şelalesi",
+          "Jajce Kalesi",
+          "Jajce Yeraltı Kilisesi",
+          "AVNOJ Müzesi",
+          "Jajce Mithras Tapınağı",
+          "Esma Sultan Camii"
+        ]
       },
       {
         "city": "Travnik",
         "mid": "1yyV_9zJOIWHFd7p3UqTnWmnP37O3LQ0",
-        "count": 19
+        "count": 20,
+        "top": [
+          "Travnik Kalesi",
+          "Alaca Camii, Travnik",
+          "İvo Andriç’in Doğduğu Ev",
+          "Plava Voda Kaynağı",
+          "Travnik Saat Kulesi",
+          "Lonçarica Camii"
+        ]
       }
     ],
     "routes": true,
@@ -6210,10 +6938,10 @@
             "#1565C0",
             [
               [
-                "Cumhuriyet Meydanı",
-                44.816,
-                20.46,
-                "Knez Mihailova boyunca kaleye yürüyüp Sava ile Tuna’nın birleştiği noktaya bak."
+                "Aziz Sava Kilisesi",
+                44.798,
+                20.469,
+                "Müzedeki deney gösterilerine zaman ayırıp Vračar sokaklarını keşfet."
               ],
               [
                 "Nikola Tesla Müzesi",
@@ -6222,16 +6950,22 @@
                 "Müzedeki deney gösterilerine zaman ayırıp Vračar sokaklarını keşfet."
               ],
               [
-                "Aziz Sava Kilisesi",
-                44.798,
-                20.469,
-                "Müzedeki deney gösterilerine zaman ayırıp Vračar sokaklarını keşfet."
+                "Cumhuriyet Meydanı",
+                44.816,
+                20.46,
+                "Knez Mihailova boyunca kaleye yürüyüp Sava ile Tuna’nın birleştiği noktaya bak."
               ],
               [
-                "Museum of the Paranormal",
-                44.816683,
-                20.457133,
-                "Müze · Cumhuriyet Meydanı ile kuş uçuşu yaklaşık 240 m mesafede."
+                "Yugoslavya Müzesi",
+                44.786667,
+                20.451667,
+                "Müze · Aziz Sava Kilisesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
+              ],
+              [
+                "Skadarlija",
+                44.8178,
+                20.4643,
+                "Gezi noktası · Cumhuriyet Meydanı ile kuş uçuşu yaklaşık 390 m mesafede."
               ],
               [
                 "Zepter Müzesi",
@@ -6246,7 +6980,7 @@
                 "Müze · Kalemegdan ile kuş uçuşu yaklaşık 420 m mesafede."
               ],
               [
-                "Museum of Applied Arts",
+                "Uygulamalı Sanatlar Müzesi",
                 44.816973,
                 20.454445,
                 "Müze · Cumhuriyet Meydanı ile kuş uçuşu yaklaşık 450 m mesafede."
@@ -6258,13 +6992,13 @@
                 "Müze · Kalemegdan ile kuş uçuşu yaklaşık 540 m mesafede."
               ],
               [
-                "Jewish Historical Museum",
+                "Yahudi Tarihi Müzesi",
                 44.821584,
                 20.457122,
                 "Müze · Kalemegdan ile kuş uçuşu yaklaşık 410 m mesafede."
               ],
               [
-                "Pedagogical Museum",
+                "Pedagoji Müzesi",
                 44.820987,
                 20.454778,
                 "Müze · Kalemegdan ile kuş uçuşu yaklaşık 250 m mesafede."
@@ -6291,7 +7025,7 @@
                 "Barakuda",
                 44.8233,
                 20.440825,
-                "Restoran · Pobednik ile kuş uçuşu yaklaşık 570 m mesafede."
+                "Restoran · Zafer Anıtı (Pobednik) ile kuş uçuşu yaklaşık 570 m mesafede."
               ],
               [
                 "Perlo's Burgers",
@@ -6354,7 +7088,7 @@
             "#F57C00",
             [
               [
-                "Pobednik",
+                "Zafer Anıtı (Pobednik)",
                 44.824,
                 20.448,
                 "Manzara ve fotoğraf · Kalemegdan ile aynı rotaya ekleyebilirsin."
@@ -6378,7 +7112,7 @@
                 "Knez Mihailova boyunca kaleye yürüyüp Sava ile Tuna’nın birleştiği noktaya bak."
               ],
               [
-                "Diana Budisavljević Park",
+                "Diana Budisavljević Parkı",
                 44.816794,
                 20.449462,
                 "Park · Kalemegdan ile kuş uçuşu yaklaşık 610 m mesafede."
@@ -6387,13 +7121,13 @@
                 "Upper Town",
                 44.823689,
                 20.449843,
-                "Park · Pobednik ile kuş uçuşu yaklaşık 150 m mesafede."
+                "Park · Zafer Anıtı (Pobednik) ile kuş uçuşu yaklaşık 150 m mesafede."
               ],
               [
                 "Lower Town",
                 44.825237,
                 20.448073,
-                "Park · Pobednik ile kuş uçuşu yaklaşık 140 m mesafede."
+                "Park · Zafer Anıtı (Pobednik) ile kuş uçuşu yaklaşık 140 m mesafede."
               ],
               [
                 "The Honey Garden",
@@ -6445,6 +7179,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Kalemegdan",
+          "Aziz Sava Kilisesi",
+          "Nikola Tesla Müzesi",
+          "Cumhuriyet Meydanı",
+          "Yugoslavya Müzesi",
+          "Skadarlija"
         ]
       },
       {
@@ -6456,22 +7198,28 @@
             "#1565C0",
             [
               [
-                "Gardoš Tower",
-                44.848324,
-                20.409733,
-                "Anıt · Gardoš Kulesi ile kuş uçuşu yaklaşık 70 m mesafede."
+                "Aziz Nikola Kilisesi",
+                44.8479,
+                20.412,
+                "İbadethane · Gardoš Kulesi ile kuş uçuşu yaklaşık 240 m mesafede."
               ],
               [
-                "Zavičajni muzej Zemuna",
-                44.843162,
-                20.41219,
-                "Müze · Zemunski Kej ile kuş uçuşu yaklaşık 400 m mesafede."
+                "Büyük Savaş Adası",
+                44.833333,
+                20.433333,
+                "Gezi noktası · Zemunski Kej ile kuş uçuşu yaklaşık 1,9 km mesafede."
               ],
               [
                 "Madlenianum Opera ve Tiyatrosu",
                 44.845467,
                 20.410704,
                 "Tiyatro · Gardoš Kulesi ile kuş uçuşu yaklaşık 310 m mesafede."
+              ],
+              [
+                "Zemun Yerel Tarih Müzesi",
+                44.843162,
+                20.41219,
+                "Müze · Zemunski Kej ile kuş uçuşu yaklaşık 400 m mesafede."
               ]
             ]
           ],
@@ -6546,7 +7294,7 @@
                 "Kırmızı çatıların üzerinden Tuna’ya bak ve kıyı boyunca yürüyüşle bitir."
               ],
               [
-                "Kalvarija Park",
+                "Kalvarija Parkı",
                 44.840226,
                 20.401504,
                 "Park · Gardoš Kulesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
@@ -6577,22 +7325,54 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Gardoš Kulesi",
+          "Zemunski Kej",
+          "Aziz Nikola Kilisesi",
+          "Büyük Savaş Adası",
+          "Madlenianum Opera ve Tiyatrosu",
+          "Zemun Yerel Tarih Müzesi"
         ]
       },
       {
         "city": "Novi Sad",
         "mid": "1VqXf9sVYBRhSTPzYoyindwJP8kRnEOE",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Petrovaradin Kalesi",
+          "Meryem Adı Kilisesi",
+          "Matica Srpska Galerisi",
+          "Novi Sad Sinagogu",
+          "Voyvodina Müzesi",
+          "Tuna Parkı"
+        ]
       },
       {
         "city": "Niş",
         "mid": "1D1eov5yeeiszlGrWS_uWhw0WE1OE0Do",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Kelle Kulesi",
+          "Niş Kalesi",
+          "Mediana",
+          "Kızılhaç Toplama Kampı",
+          "Bubanj Anıtı",
+          "Čegar"
+        ]
       },
       {
         "city": "Subotica",
         "mid": "1JAWElGwFQXz3p5QXt3VaXCqC6qtvW2Y",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Subotica Sinagogu",
+          "Raichle Sarayı",
+          "Subotica Belediye Binası",
+          "Subotica Katedrali",
+          "Palić Gölü",
+          "Özgürlük Meydanı"
+        ]
       }
     ],
     "routes": true,
@@ -6653,16 +7433,16 @@
             "#1565C0",
             [
               [
-                "Museggmauer",
-                47.0554,
-                8.305,
-                "Ahşap köprüden eski şehre geçip surlara çıkan sokakları izle."
-              ],
-              [
                 "Löwendenkmal",
                 47.0583,
                 8.3106,
                 "Aslan anıtından sonra göl kıyısından ulaşım müzesine uzan."
+              ],
+              [
+                "Museggmauer",
+                47.0554,
+                8.305,
+                "Ahşap köprüden eski şehre geçip surlara çıkan sokakları izle."
               ],
               [
                 "Verkehrshaus der Schweiz",
@@ -6671,7 +7451,19 @@
                 "Aslan anıtından sonra göl kıyısından ulaşım müzesine uzan."
               ],
               [
-                "Former National Bank Building",
+                "Cizvit Kilisesi",
+                47.050531,
+                8.305194,
+                "İbadethane · Kapellbrücke ile kuş uçuşu yaklaşık 220 m mesafede."
+              ],
+              [
+                "Rosengart Koleksiyonu",
+                47.049561,
+                8.307403,
+                "Müze · Kapellbrücke ile kuş uçuşu yaklaşık 240 m mesafede."
+              ],
+              [
+                "Eski Ulusal Banka Binası",
                 47.049694,
                 8.307322,
                 "Müze · Vögeligärtli ile kuş uçuşu yaklaşık 190 m mesafede."
@@ -6683,7 +7475,7 @@
                 "Müze · Kapellbrücke ile kuş uçuşu yaklaşık 340 m mesafede."
               ],
               [
-                "Historical Museum (collection)",
+                "Tarih Müzesi",
                 47.051349,
                 8.301732,
                 "Müze · Kapellbrücke ile kuş uçuşu yaklaşık 440 m mesafede."
@@ -6900,6 +7692,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Kapellbrücke",
+          "Löwendenkmal",
+          "Museggmauer",
+          "Verkehrshaus der Schweiz",
+          "Cizvit Kilisesi",
+          "Rosengart Koleksiyonu"
         ]
       },
       {
@@ -6917,16 +7717,28 @@
                 "Kemerli çarşıları geçip Aare’nin karşı kıyısındaki gül bahçesine çık."
               ],
               [
+                "Bern Katedrali",
+                46.947222,
+                7.451389,
+                "İbadethane · Zytglogge ile kuş uçuşu yaklaşık 290 m mesafede."
+              ],
+              [
+                "Federal Saray",
+                46.946667,
+                7.444167,
+                "Gezi noktası · Zytglogge ile kuş uçuşu yaklaşık 320 m mesafede."
+              ],
+              [
+                "Bern Tarih Müzesi",
+                46.942967,
+                7.44887,
+                "Müze · Münsterplattform ile kuş uçuşu yaklaşık 480 m mesafede."
+              ],
+              [
                 "Klingendes Museum Bern",
                 46.948124,
                 7.449235,
                 "Müze · Zytglogge ile kuş uçuşu yaklaşık 110 m mesafede."
-              ],
-              [
-                "Moneyverse",
-                46.947431,
-                7.445303,
-                "Müze · Zytglogge ile kuş uçuşu yaklaşık 200 m mesafede."
               ],
               [
                 "Polit-Forum Bern",
@@ -6941,13 +7753,13 @@
                 "Müze · Münsterplattform ile kuş uçuşu yaklaşık 330 m mesafede."
               ],
               [
-                "Swiss Alpine Museum",
+                "İsviçre Alp Müzesi",
                 46.944059,
                 7.448178,
                 "Müze · Münsterplattform ile kuş uçuşu yaklaşık 410 m mesafede."
               ],
               [
-                "Museum of Fine Arts Bern",
+                "Bern Güzel Sanatlar Müzesi",
                 46.951211,
                 7.443098,
                 "Müze · Zytglogge ile kuş uçuşu yaklaşık 500 m mesafede."
@@ -6957,12 +7769,6 @@
                 46.949361,
                 7.447212,
                 "Tiyatro · Zytglogge ile kuş uçuşu yaklaşık 150 m mesafede."
-              ],
-              [
-                "Historical Museum of Bern",
-                46.942967,
-                7.44887,
-                "Müze · Münsterplattform ile kuş uçuşu yaklaşık 480 m mesafede."
               ],
               [
                 "Narrenpack",
@@ -7085,6 +7891,12 @@
                 "Kemerli çarşıları geçip Aare’nin karşı kıyısındaki gül bahçesine çık."
               ],
               [
+                "Ayı Parkı",
+                46.948056,
+                7.459167,
+                "Park · Rosengarten ile kuş uçuşu yaklaşık 500 m mesafede."
+              ],
+              [
                 "Kleine Schanze",
                 46.945611,
                 7.440383,
@@ -7152,22 +7964,54 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Zytglogge",
+          "Bern Katedrali",
+          "Rosengarten",
+          "Federal Saray",
+          "Ayı Parkı",
+          "Bern Tarih Müzesi"
         ]
       },
       {
         "city": "Interlaken",
         "mid": "1V9lji5vlQe_YwPtz5n9a_bPkjpMQGgU",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Harderkulm",
+          "Höhematte",
+          "Unspunnen Kalesi",
+          "Unterseen Şatosu",
+          "Schynige Platte",
+          "Weissenau Kalesi"
+        ]
       },
       {
         "city": "Zürih",
         "mid": "1dKS5zwGizGhi8xdAnDJ6qhXD2p_glmU",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Grossmünster",
+          "Fraumünster",
+          "Zürih Sanatevi",
+          "Landesmuseum",
+          "Lindenhof",
+          "Bahnhofstrasse"
+        ]
       },
       {
         "city": "Cenevre",
         "mid": "1iwj64MTp5jWjlqjgjzUEWGkaHFv_D-8",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Jet d'eau",
+          "St. Pierre Katedrali",
+          "Milletler Sarayı",
+          "Reform Anıtı",
+          "Jardin Anglais",
+          "Musée d'Art et d'Histoire"
+        ]
       }
     ],
     "routes": true,
@@ -7220,10 +8064,10 @@
             "#1565C0",
             [
               [
-                "Stortorget",
-                59.325,
-                18.071,
-                "Gamla Stan’ın renkli evleri arasından sarayın avlularına doğru ilerle."
+                "Vasa Müzesi",
+                59.328,
+                18.0914,
+                "Djurgården’de tarihî gemiyi gördükten sonra açık hava müzesinde gez."
               ],
               [
                 "Stockholm Kraliyet Sarayı",
@@ -7232,10 +8076,16 @@
                 "Gamla Stan’ın renkli evleri arasından sarayın avlularına doğru ilerle."
               ],
               [
-                "Vasa Müzesi",
-                59.328,
-                18.0914,
-                "Djurgården’de tarihî gemiyi gördükten sonra açık hava müzesinde gez."
+                "Stortorget",
+                59.325,
+                18.071,
+                "Gamla Stan’ın renkli evleri arasından sarayın avlularına doğru ilerle."
+              ],
+              [
+                "Stockholm Belediye Binası",
+                59.3275,
+                18.054722,
+                "Gezi noktası · Monteliusvägen ile kuş uçuşu yaklaşık 930 m mesafede."
               ],
               [
                 "Nationalmuseum",
@@ -7262,13 +8112,13 @@
                 "Müze · Stortorget ile kuş uçuşu yaklaşık 170 m mesafede."
               ],
               [
-                "Royal Stables",
+                "Kraliyet Ahırları",
                 59.332965,
                 18.078614,
                 "Müze · Stockholm Kraliyet Sarayı ile kuş uçuşu yaklaşık 770 m mesafede."
               ],
               [
-                "Tessin Palace",
+                "Tessin Sarayı",
                 59.325634,
                 18.073186,
                 "Tarihi yapı · Stortorget ile kuş uçuşu yaklaşık 140 m mesafede."
@@ -7467,27 +8317,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Vasa Müzesi",
+          "Stockholm Kraliyet Sarayı",
+          "Stortorget",
+          "Skansen",
+          "Stockholm Belediye Binası",
+          "Monteliusvägen"
         ]
       },
       {
         "city": "Göteborg",
         "mid": "1_WF4T6H9aPsmyEw2gTCu_4hRstbiijY",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Haga",
+          "Göteborg Sanat Müzesi",
+          "Liseberg",
+          "Feskekôrka",
+          "Universeum",
+          "Göteborg Katedrali"
+        ]
       },
       {
         "city": "Malmö",
         "mid": "1jRcsycyKpGzXh0BIUr7XN0kq_dFeuAc",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Malmöhus Kalesi",
+          "Turning Torso",
+          "Stortorget",
+          "Aziz Petri Kilisesi",
+          "Kungsparken",
+          "Lilla Torg"
+        ]
       },
       {
         "city": "Uppsala",
         "mid": "1FSdH0yjQ43QcXlvtT0nVbdDOEnA9JlM",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Uppsala Katedrali",
+          "Uppsala Kalesi",
+          "Gustavianum",
+          "Linnéträdgården & Linnémuseet",
+          "Gamla Uppsala",
+          "Uppsala Botanik Bahçesi"
+        ]
       },
       {
         "city": "Visby",
         "mid": "1ugSDlvtnSzqIdfe_Cvu15bcxRtmmo4g",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Visby Şehir Surları",
+          "Visby Katedrali",
+          "Gotland Müzesi",
+          "Azize Katarina Kilisesi",
+          "Almedalen",
+          "DBW Botanik Bahçesi"
+        ]
       }
     ],
     "routes": true,
@@ -7540,10 +8430,10 @@
             "#1565C0",
             [
               [
-                "Amalienborg",
-                55.684,
-                12.593,
-                "Kanal boyunca eski gemilere bakıp saray meydanına yürü."
+                "Küçük Deniz Kızı",
+                55.69286,
+                12.59926,
+                "Gezi noktası · Amalienborg ile kuş uçuşu yaklaşık 1,1 km mesafede."
               ],
               [
                 "Rosenborg Kalesi",
@@ -7552,16 +8442,16 @@
                 "Kulenin spiral yolundan yukarı çık, ardından Kralın Bahçesi’nde dinlen."
               ],
               [
+                "Amalienborg",
+                55.684,
+                12.593,
+                "Kanal boyunca eski gemilere bakıp saray meydanına yürü."
+              ],
+              [
                 "Tivolis Koncertsal",
                 55.672621,
                 12.568708,
                 "Tiyatro · Christiansborg Kulesi ile kuş uçuşu yaklaşık 800 m mesafede."
-              ],
-              [
-                "Guinness World Records",
-                55.680167,
-                12.583846,
-                "Müze · Nyhavn ile kuş uçuşu yaklaşık 390 m mesafede."
               ],
               [
                 "Lykkemuseet",
@@ -7570,7 +8460,7 @@
                 "Müze · Christiansborg Kulesi ile kuş uçuşu yaklaşık 250 m mesafede."
               ],
               [
-                "Royal Cast Collection",
+                "Kraliyet Alçı Koleksiyonu",
                 55.686098,
                 12.597402,
                 "Müze · Amalienborg ile kuş uçuşu yaklaşık 360 m mesafede."
@@ -7582,19 +8472,19 @@
                 "Müze · Christiansborg Kulesi ile kuş uçuşu yaklaşık 400 m mesafede."
               ],
               [
-                "Thorvaldsen Museum",
+                "Thorvaldsen Müzesi",
                 55.676753,
                 12.578788,
                 "Müze · Christiansborg Kulesi ile kuş uçuşu yaklaşık 110 m mesafede."
               ],
               [
-                "Danish War Museum",
+                "Danimarka Savaş Müzesi",
                 55.674221,
                 12.580354,
                 "Müze · Christiansborg Kulesi ile kuş uçuşu yaklaşık 200 m mesafede."
               ],
               [
-                "The David Collection",
+                "David Koleksiyonu",
                 55.684281,
                 12.582387,
                 "Müze · Rosenborg Kalesi ile kuş uçuşu yaklaşık 390 m mesafede."
@@ -7708,6 +8598,12 @@
             "#2E7D32",
             [
               [
+                "Tivoli Bahçeleri",
+                55.673611,
+                12.568333,
+                "Bahçe · Rundetaarn ile kuş uçuşu yaklaşık 940 m mesafede."
+              ],
+              [
                 "Botanisk Have",
                 55.687,
                 12.573,
@@ -7781,27 +8677,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Nyhavn",
+          "Tivoli Bahçeleri",
+          "Küçük Deniz Kızı",
+          "Rosenborg Kalesi",
+          "Amalienborg",
+          "Rundetaarn"
         ]
       },
       {
         "city": "Aarhus",
         "mid": "1sKyxMHdTp0mPVmFN2_Odn3FAc_xnS84",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Den Gamle By",
+          "ARoS",
+          "Aarhus Katedrali",
+          "Moesgaard Müzesi",
+          "Aarhus Viking Müzesi",
+          "Meryem Ana Kilisesi"
+        ]
       },
       {
         "city": "Odense",
         "mid": "1yeQUwDPa0DXpZhQ2BtGGoZqFYSSfkDA",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Hans Christian Andersen Müzesi",
+          "Aziz Knud Katedrali",
+          "Danimarka Demiryolu Müzesi",
+          "Brandts Klædefabrik",
+          "Funen Köyü",
+          "Munke Mose"
+        ]
       },
       {
         "city": "Aalborg",
         "mid": "1TO7pUleFMORSOXdXa3D4gjDLu36zxwM",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Aalborghus Kalesi",
+          "Utzon Merkezi",
+          "KUNSTEN Modern Sanat Müzesi",
+          "Budolfi Kilisesi",
+          "Lindholm Høje",
+          "Jens Bang Evi"
+        ]
       },
       {
         "city": "Roskilde",
         "mid": "1ze_hmPRf4OjkOjUmB7ih-GUejWSA9jk",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Roskilde Katedrali",
+          "Viking Gemi Müzesi",
+          "Roskilde Müzesi",
+          "Roskilde Limanı",
+          "Skjoldungernes Land Millî Parkı",
+          "Azize Katerina Manastırı"
+        ]
       }
     ],
     "routes": true,
@@ -7818,14 +8754,14 @@
     "days": [
       [
         "Lüksemburg",
-        "Bock Casemates",
+        "Bock Tünelleri",
         "Chemin de la Corniche",
         "Tarihî savunma hattından yürüyüş yoluna geçip Grund mahallesini yukarıdan seyret."
       ],
       [
         "Lüksemburg",
         "Place Guillaume II",
-        "Neumünster Abbey",
+        "Neumünster Manastırı",
         "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
       ]
     ],
@@ -7852,40 +8788,10 @@
             "#1565C0",
             [
               [
-                "Bock Casemates",
+                "Bock Tünelleri",
                 49.6119,
                 6.136,
                 "Tarihî savunma hattından yürüyüş yoluna geçip Grund mahallesini yukarıdan seyret."
-              ],
-              [
-                "Place Guillaume II",
-                49.6106,
-                6.1312,
-                "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
-              ],
-              [
-                "Neumünster Abbey",
-                49.6104,
-                6.1361,
-                "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
-              ],
-              [
-                "Grandük Jean Modern Sanatlar Müzesi",
-                49.616862,
-                6.140285,
-                "Müze · Bock Casemates ile kuş uçuşu yaklaşık 630 m mesafede."
-              ],
-              [
-                "Ulusal Tarih ve Sanat Müzesi",
-                49.611704,
-                6.133702,
-                "Müze · Bock Casemates ile kuş uçuşu yaklaşık 170 m mesafede."
-              ],
-              [
-                "Wachhaus",
-                49.615034,
-                6.13698,
-                "Tarihi kalıntılar · Bock Casemates ile kuş uçuşu yaklaşık 350 m mesafede."
               ],
               [
                 "Büyük Dükalık Sarayı",
@@ -7894,16 +8800,58 @@
                 "Tarihi yapı · Place Guillaume II ile kuş uçuşu yaklaşık 130 m mesafede."
               ],
               [
+                "Notre-Dame Katedrali",
+                49.609667,
+                6.131556,
+                "İbadethane · Place Guillaume II ile kuş uçuşu yaklaşık 110 m mesafede."
+              ],
+              [
+                "Adolphe Köprüsü",
+                49.608314,
+                6.127072,
+                "Gezi noktası · Place Guillaume II ile kuş uçuşu yaklaşık 390 m mesafede."
+              ],
+              [
+                "Neumünster Manastırı",
+                49.6104,
+                6.1361,
+                "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
+              ],
+              [
+                "Place Guillaume II",
+                49.6106,
+                6.1312,
+                "Merkezden aşağı mahalleye inip Alzette kıyısındaki avluları keşfet."
+              ],
+              [
+                "Grandük Jean Modern Sanatlar Müzesi",
+                49.616862,
+                6.140285,
+                "Müze · Bock Tünelleri ile kuş uçuşu yaklaşık 630 m mesafede."
+              ],
+              [
+                "Ulusal Tarih ve Sanat Müzesi",
+                49.611704,
+                6.133702,
+                "Müze · Bock Tünelleri ile kuş uçuşu yaklaşık 170 m mesafede."
+              ],
+              [
+                "Wachhaus",
+                49.615034,
+                6.13698,
+                "Tarihi kalıntılar · Bock Tünelleri ile kuş uçuşu yaklaşık 350 m mesafede."
+              ],
+              [
                 "Casino Luxembourg",
                 49.609782,
                 6.127169,
                 "Müze · Place Guillaume II ile kuş uçuşu yaklaşık 300 m mesafede."
               ],
               [
-                "Grund Lock",
+                "Grund Savağı",
                 49.607561,
                 6.136653,
-                "Tarihi kalıntılar · Neumünster Abbey ile kuş uçuşu yaklaşık 320 m mesafede."
+                "Tarihi kalıntılar · Neumünster Manastırı ile kuş uçuşu yaklaşık 320 m mesafede."
               ],
               [
                 "Musee de la Banque",
@@ -7921,7 +8869,7 @@
                 "D'Artagnan",
                 49.60755,
                 6.142666,
-                "Restoran · Neumünster Abbey ile kuş uçuşu yaklaşık 570 m mesafede."
+                "Restoran · Neumünster Manastırı ile kuş uçuşu yaklaşık 570 m mesafede."
               ],
               [
                 "Casa Gabriele",
@@ -8008,7 +8956,7 @@
                 "Seyir noktası · Place Guillaume II ile kuş uçuşu yaklaşık 280 m mesafede."
               ],
               [
-                "Pfaffenthal panorama elevator",
+                "Pfaffenthal Panoramik Asansörü",
                 49.615594,
                 6.130645,
                 "Seyir noktası · Place Guillaume II ile kuş uçuşu yaklaşık 560 m mesafede."
@@ -8017,7 +8965,7 @@
                 "Hammer Dällchen",
                 49.60868,
                 6.151539,
-                "Seyir noktası · Neumünster Abbey ile kuş uçuşu yaklaşık 1,1 km mesafede."
+                "Seyir noktası · Neumünster Manastırı ile kuş uçuşu yaklaşık 1,1 km mesafede."
               ]
             ]
           ],
@@ -8041,7 +8989,7 @@
                 "Square Aloyse Meyer",
                 49.606632,
                 6.144651,
-                "Park · Neumünster Abbey ile kuş uçuşu yaklaşık 740 m mesafede."
+                "Park · Neumünster Manastırı ile kuş uçuşu yaklaşık 740 m mesafede."
               ],
               [
                 "Vallée de la Pétrusse",
@@ -8099,27 +9047,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Bock Tünelleri",
+          "Büyük Dükalık Sarayı",
+          "Chemin de la Corniche",
+          "Notre-Dame Katedrali",
+          "Adolphe Köprüsü",
+          "Neumünster Manastırı"
         ]
       },
       {
         "city": "Echternach",
         "mid": "1F-t2IZFYqNHbySK9CGoSO_jlqIPcmqQ",
-        "count": 13
+        "count": 16,
+        "top": [
+          "Echternach Manastırı",
+          "Roma Villası",
+          "Echternach Gölü",
+          "Schiessentümpel Şelalesi",
+          "Wolfsschlucht",
+          "Lauterborn Kalesi"
+        ]
       },
       {
         "city": "Vianden",
         "mid": "1B2xslAhDAnQQZ1fQ7MLWVddPYZyVhz0",
-        "count": 7
+        "count": 9,
+        "top": [
+          "Vianden Kalesi",
+          "Victor Hugo Evi",
+          "Brandenbourg Kalesi",
+          "Vianden Pompajlı Santrali",
+          "Bettendorf Kalesi",
+          "Herrenberg"
+        ]
       },
       {
         "city": "Esch-sur-Alzette",
         "mid": "1SyzWB1pJ_mG5MvaI8PYR9Q0G_uOdPIY",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Ulusal Direniş Müzesi",
+          "Belval Yüksek Fırınları",
+          "Ulusal Maden Müzesi",
+          "Kulturfabrik Esch-sur-Alzette",
+          "Ellergronn Tabiatı Koruma Alanı",
+          "Gaalgebierg"
+        ]
       },
       {
         "city": "Clervaux",
         "mid": "1zpA5N7HyVj7_BrJWBh-y9fOxrg5ChhI",
-        "count": 14
+        "count": 15,
+        "top": [
+          "The Family of Man",
+          "Clervaux Kalesi",
+          "Clervaux Manastırı",
+          "Ardenler Muharebesi Müzesi",
+          "Église Saints-Côme-et-Damien",
+          "Chapelle Notre-Dame de Lorette"
+        ]
       }
     ],
     "routes": true,
@@ -8165,15 +9153,15 @@
             "#1565C0",
             [
               [
-                "Piața Sfatului",
-                45.642,
-                25.589,
-                "Meydanın renkli cephelerini görüp dar Strada Sforii sokağına uğra."
-              ],
-              [
                 "Kara Kilise",
                 45.641,
                 25.588,
+                "Meydanın renkli cephelerini görüp dar Strada Sforii sokağına uğra."
+              ],
+              [
+                "Piața Sfatului",
+                45.642,
+                25.589,
                 "Meydanın renkli cephelerini görüp dar Strada Sforii sokağına uğra."
               ],
               [
@@ -8181,6 +9169,12 @@
                 45.6395,
                 25.586,
                 "Şehir kapısından Şchei mahallesine geçip eski evleri izle."
+              ],
+              [
+                "İp Sokağı",
+                45.639644,
+                25.588474,
+                "Gezi noktası · Kara Kilise ile kuş uçuşu yaklaşık 160 m mesafede."
               ],
               [
                 "Piața Unirii",
@@ -8249,6 +9243,12 @@
             "#F57C00",
             [
               [
+                "Tâmpa Dağı",
+                45.634169,
+                25.59291,
+                "Tepe · Poarta Ecaterinei ile kuş uçuşu yaklaşık 800 m mesafede."
+              ],
+              [
                 "Beyaz Kule",
                 45.643,
                 25.585,
@@ -8304,6 +9304,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Kara Kilise",
+          "Piața Sfatului",
+          "Tâmpa Dağı",
+          "Beyaz Kule",
+          "Poarta Ecaterinei",
+          "İp Sokağı"
         ]
       },
       {
@@ -8320,28 +9328,28 @@
                 "Orman içindeki saray bahçelerinden manastıra doğru in."
               ],
               [
+                "Pelișor Kalesi",
+                45.3606,
+                25.539141,
+                "Tarihi yapı · Peleș Kalesi ile kuş uçuşu yaklaşık 230 m mesafede."
+              ],
+              [
                 "Sinaia Manastırı",
                 45.355,
                 25.549,
                 "Orman içindeki saray bahçelerinden manastıra doğru in."
               ],
               [
-                "Peleș Castle",
-                45.360084,
-                25.542735,
-                "Tarihi yapı · Peleș Kalesi ile kuş uçuşu yaklaşık 60 m mesafede."
-              ],
-              [
-                "Pelișor Castle",
-                45.3606,
-                25.539141,
-                "Tarihi yapı · Peleș Kalesi ile kuş uçuşu yaklaşık 230 m mesafede."
-              ],
-              [
-                "\"George Enescu\" Memorial House",
+                "George Enescu Anıt Evi",
                 45.366348,
                 25.548363,
                 "Müze · Peleș Kalesi ile kuş uçuşu yaklaşık 860 m mesafede."
+              ],
+              [
+                "Sinaia Kumarhanesi",
+                45.35516,
+                25.55331,
+                "Gezi noktası · Sinaia Manastırı ile kuş uçuşu yaklaşık 340 m mesafede."
               ]
             ]
           ],
@@ -8447,19 +9455,51 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Peleș Kalesi",
+          "Pelișor Kalesi",
+          "Sinaia Manastırı",
+          "George Enescu Anıt Evi",
+          "Sinaia Kumarhanesi",
+          "Dimitrie Ghica Parkı"
         ]
       },
       {
         "city": "Bükreş",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Parlamento Sarayı, Bükreş",
+          "Ateneum, Bükreş",
+          "Stavropoleos Kilisesi",
+          "Köy Müzesi",
+          "Zafer Takı",
+          "Devrim Meydanı"
+        ]
       },
       {
         "city": "Sibiu",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Büyük Meydan",
+          "Brukenthal Ulusal Müzesi",
+          "Yalancılar Köprüsü",
+          "Konsey Kulesi",
+          "ASTRA Açık Hava Müzesi",
+          "Kutsal Üçlü Katedrali"
+        ]
       },
       {
         "city": "Sighişoara",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Saat Kulesi",
+          "Tepe Kilisesi",
+          "Vlad Dracul Evi",
+          "Terziler Kulesi",
+          "Öğrenci Merdiveni",
+          "Sighişoara'nın Tarihi Merkezi"
+        ]
       }
     ],
     "routes": true,
@@ -8524,16 +9564,10 @@
                 "Pariser Platz’dan parlamento binasına yürüyüp Spree kıyısına çık."
               ],
               [
-                "Berlin Katedrali",
-                52.519,
-                13.401,
-                "Müzeler Adası’nda bir koleksiyon seçip kanal kenarındaki köprüleri dolaş."
-              ],
-              [
-                "Neues Museum",
-                52.5209,
-                13.3978,
-                "Müzeler Adası’nda bir koleksiyon seçip kanal kenarındaki köprüleri dolaş."
+                "Müzeler Adası",
+                52.521389,
+                13.395556,
+                "Müze · Neues Museum ile kuş uçuşu yaklaşık 160 m mesafede."
               ],
               [
                 "East Side Gallery",
@@ -8542,16 +9576,28 @@
                 "Duvar resimlerini izleyerek tuğla köprüye yürü, karşıda Kreuzberg sokaklarına geç."
               ],
               [
+                "Berlin Katedrali",
+                52.519,
+                13.401,
+                "Müzeler Adası’nda bir koleksiyon seçip kanal kenarındaki köprüleri dolaş."
+              ],
+              [
+                "Holokost Anıtı",
+                52.513889,
+                13.378889,
+                "Gezi noktası · Brandenburg Kapısı ile kuş uçuşu yaklaşık 280 m mesafede."
+              ],
+              [
+                "Neues Museum",
+                52.5209,
+                13.3978,
+                "Müzeler Adası’nda bir koleksiyon seçip kanal kenarındaki köprüleri dolaş."
+              ],
+              [
                 "Stabi Kulturwerk",
                 52.517951,
                 13.391562,
                 "Müze · Neues Museum ile kuş uçuşu yaklaşık 530 m mesafede."
-              ],
-              [
-                "Bud Spencer Museum",
-                52.517452,
-                13.390419,
-                "Müze · Neues Museum ile kuş uçuşu yaklaşık 630 m mesafede."
               ],
               [
                 "Eski Saray, Berlin",
@@ -8759,27 +9805,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Brandenburg Kapısı",
+          "Reichstag",
+          "Müzeler Adası",
+          "East Side Gallery",
+          "Berlin Katedrali",
+          "Holokost Anıtı"
         ]
       },
       {
         "city": "Münih",
         "mid": "1f-wnYBVvd6PAja7txzaTjVkmRHxaG7g",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Marienplatz",
+          "Münih Residansı",
+          "Englischer Garten",
+          "Deutsches Museum",
+          "Nymphenburg Sarayı",
+          "Münih Katedrali"
+        ]
       },
       {
         "city": "Hamburg",
         "mid": "11ldWHDkftIOc2jh0OSyWTnZCkmpSvB4",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Miniatur Wunderland",
+          "Elbphilharmonie",
+          "Speicherstadt",
+          "Aziz Mihail Kilisesi",
+          "Hamburg Belediye Binası",
+          "Kunsthalle Hamburg"
+        ]
       },
       {
         "city": "Köln",
         "mid": "1dj899dRngVq-tP7ZTEHenlvusQAcRC8",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Köln Katedrali",
+          "Hohenzollern Köprüsü",
+          "Ludwig Müzesi",
+          "Römisch-Germanisches Museum",
+          "Groß-St. Martin",
+          "Schokoladenmuseum Köln"
+        ]
       },
       {
         "city": "Dresden",
         "mid": "1InMXWy2XxrwzXUEuA_AX_PTObxmkezE",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Frauenkirche",
+          "Zwinger Sarayı",
+          "Semperoper",
+          "Fürstenzug",
+          "Brühl Terası",
+          "Grünes Gewölbe"
+        ]
       }
     ],
     "routes": true,
@@ -8813,16 +9899,28 @@
             "#1565C0",
             [
               [
+                "Aziz Petrus Bazilikası",
+                41.9022,
+                12.4539,
+                "Sabah müzeleri ve Sistina Şapeli’ni gez. Çıkıştan sonra surların çevresinden Aziz Petrus Meydanı’na yürü. Bazilikanın ayrı güvenlik sırası için zaman bırak."
+              ],
+              [
+                "Sistina Şapeli",
+                41.902956,
+                12.454433,
+                "İbadethane · Aziz Petrus Bazilikası ile kuş uçuşu yaklaşık 90 m mesafede."
+              ],
+              [
                 "Vatikan Müzeleri",
                 41.9065,
                 12.4536,
                 "Sabah müzeleri ve Sistina Şapeli’ni gez. Çıkıştan sonra surların çevresinden Aziz Petrus Meydanı’na yürü. Bazilikanın ayrı güvenlik sırası için zaman bırak."
               ],
               [
-                "Aziz Petrus Bazilikası",
-                41.9022,
-                12.4539,
-                "Sabah müzeleri ve Sistina Şapeli’ni gez. Çıkıştan sonra surların çevresinden Aziz Petrus Meydanı’na yürü. Bazilikanın ayrı güvenlik sırası için zaman bırak."
+                "Aziz Petrus Meydanı",
+                41.902183,
+                12.457239,
+                "Gezi noktası · Aziz Petrus Bazilikası ile kuş uçuşu yaklaşık 280 m mesafede."
               ],
               [
                 "Raffaello Odaları",
@@ -8921,7 +10019,7 @@
                 "Yeşil alan · Vatikan Müzeleri ile aynı rotaya ekleyebilirsin."
               ],
               [
-                "Hadrian's Mausoleum Park",
+                "Hadrianus Mozolesi Parkı",
                 41.903814,
                 12.466274,
                 "Park · Aziz Petrus Bazilikası ile kuş uçuşu yaklaşık 1,0 km mesafede."
@@ -8952,6 +10050,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Aziz Petrus Bazilikası",
+          "Sistina Şapeli",
+          "Vatikan Müzeleri",
+          "Aziz Petrus Meydanı",
+          "Aziz Petrus Kubbesi",
+          "Raffaello Odaları"
         ]
       }
     ]
@@ -9006,16 +10112,28 @@
             "#1565C0",
             [
               [
+                "Prag Kalesi",
+                50.091,
+                14.401,
+                "Aziz Vitus Katedrali’ni gördükten sonra eski kale merdivenlerinden Malá Strana’ya in."
+              ],
+              [
                 "Eski Şehir Meydanı, Prag",
                 50.0875,
                 14.4213,
                 "Astronomik saatin önünden başlayıp Karlova Sokağı üzerinden nehir kıyısına yürü. Köprüden kale siluetini izle."
               ],
               [
-                "Prag Kalesi",
-                50.091,
-                14.401,
-                "Aziz Vitus Katedrali’ni gördükten sonra eski kale merdivenlerinden Malá Strana’ya in."
+                "Astronomik Saat",
+                50.08699,
+                14.4207,
+                "Gezi noktası · Eski Şehir Meydanı, Prag ile kuş uçuşu yaklaşık 70 m mesafede."
+              ],
+              [
+                "Aziz Vitus Katedrali",
+                50.090833,
+                14.400556,
+                "İbadethane · Prag Kalesi ile kuş uçuşu yaklaşık 40 m mesafede."
               ],
               [
                 "Dans Eden Ev",
@@ -9024,37 +10142,31 @@
                 "Nehir boyunca güneye ilerle. Náplavka kıyısında mola verip Vyšehrad surlarına çık."
               ],
               [
-                "Charles Bridge Museum",
+                "Karl Köprüsü Müzesi",
                 50.086511,
                 14.413928,
                 "Müze · Karl Köprüsü ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
-                "Bohemian Garnet Museum",
+                "Bohem Lal Taşı Müzesi",
                 50.085785,
                 14.415151,
                 "Müze · Karl Köprüsü ile kuş uçuşu yaklaşık 280 m mesafede."
               ],
               [
-                "Jaroslav Ježek Memorial",
+                "Jaroslav Ježek Anıt Odası",
                 50.088181,
                 14.417303,
                 "Müze · Eski Şehir Meydanı, Prag ile kuş uçuşu yaklaşık 290 m mesafede."
               ],
               [
-                "Bedřich Smetana Museum",
+                "Bedřich Smetana Müzesi",
                 50.085613,
                 14.412925,
                 "Müze · Karl Köprüsü ile kuş uçuşu yaklaşık 150 m mesafede."
               ],
               [
-                "Prague Beer Museum",
-                50.085052,
-                14.414036,
-                "Müze · Karl Köprüsü ile kuş uçuşu yaklaşık 250 m mesafede."
-              ],
-              [
-                "Czech Beer Museum",
+                "Çek Bira Müzesi",
                 50.08604,
                 14.417952,
                 "Müze · Eski Şehir Meydanı, Prag ile kuş uçuşu yaklaşık 290 m mesafede."
@@ -9253,27 +10365,67 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Karl Köprüsü",
+          "Prag Kalesi",
+          "Eski Şehir Meydanı, Prag",
+          "Astronomik Saat",
+          "Aziz Vitus Katedrali",
+          "Dans Eden Ev"
         ]
       },
       {
         "city": "Brno",
         "mid": "1Q74iswyN0bd0_uexpASm3gLquST--qk",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Tugendhat Villası",
+          "Şpilberk Kalesi",
+          "Aziz Peter ve Paul Katedrali, Brno",
+          "Eski Belediye Binası",
+          "Özgürlük Meydanı",
+          "Aziz Yakup Kilisesi"
+        ]
       },
       {
         "city": "Český Krumlov",
         "mid": "1yNq64gb8f8YWbYO_8WzG9Vy6Ya-E7H4",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Český Krumlov Kalesi",
+          "Aziz Vitus Kilisesi",
+          "Barok Tiyatro",
+          "Egon Schiele Sanat Merkezi",
+          "Kale Bahçesi",
+          "Český Krumlov Manastırları"
+        ]
       },
       {
         "city": "Olomouc",
         "mid": "11_wufyFR8mlXedc9Ajf2sdOUU71msZk",
-        "count": 22
+        "count": 22,
+        "top": [
+          "Olomouc'taki Kutsal Teslis Sütunu",
+          "Olomouc Astronomik Saati",
+          "Aziz Vaclav Katedrali",
+          "Yukarı Meydan",
+          "Başpiskoposluk Sarayı",
+          "Aziz Mihail Kilisesi"
+        ]
       },
       {
         "city": "Karlovy Vary",
         "mid": "10KcsPGA83u5kxasSh-kQaoTjMWd7UnA",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Değirmen Kolonadı",
+          "Vřídlo Kaynağı",
+          "Azize Maria Magdalena Kilisesi",
+          "Aziz Petrus ve Pavlus Kilisesi",
+          "Diana Seyir Kulesi",
+          "Grandhotel Pupp"
+        ]
       }
     ],
     "routes": true,
@@ -9290,7 +10442,7 @@
     "days": [
       [
         "Bratislava",
-        "Michael’s Gate",
+        "Mihail Kapısı",
         "Bratislava Kalesi",
         "Michalská Sokağı’ndan tarihi merkeze gir. Aziz Martin Katedrali’nin yanından kaleye çıkıp Tuna’ya yukarıdan bak."
       ],
@@ -9320,12 +10472,6 @@
             "#1565C0",
             [
               [
-                "Michael’s Gate",
-                48.1457,
-                17.1066,
-                "Michalská Sokağı’ndan tarihi merkeze gir. Aziz Martin Katedrali’nin yanından kaleye çıkıp Tuna’ya yukarıdan bak."
-              ],
-              [
                 "Bratislava Kalesi",
                 48.1421,
                 17.1,
@@ -9338,6 +10484,24 @@
                 "Pastel mavi cepheyi gördükten sonra Šafárikovo Meydanı üzerinden nehir kıyısına in. Ulusal Tiyatro önünde yürüyüşü tamamla."
               ],
               [
+                "Mihail Kapısı",
+                48.1457,
+                17.1066,
+                "Michalská Sokağı’ndan tarihi merkeze gir. Aziz Martin Katedrali’nin yanından kaleye çıkıp Tuna’ya yukarıdan bak."
+              ],
+              [
+                "Aziz Martin Katedrali",
+                48.141944,
+                17.104722,
+                "İbadethane · Hviezdoslavovo námestie ile kuş uçuşu yaklaşık 250 m mesafede."
+              ],
+              [
+                "Devín Kalesi",
+                48.173889,
+                16.978056,
+                "Gezi noktası · Bratislava Kalesi ile kuş uçuşu yaklaşık 9,7 km mesafede."
+              ],
+              [
                 "Hviezdoslavovo námestie",
                 48.1415,
                 17.108,
@@ -9347,7 +10511,7 @@
                 "Múzeum obchodu",
                 48.144177,
                 17.107537,
-                "Müze · Michael’s Gate ile kuş uçuşu yaklaşık 180 m mesafede."
+                "Müze · Mihail Kapısı ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
                 "Bratislava Şehir Müzesi",
@@ -9356,19 +10520,13 @@
                 "Müze · Hviezdoslavovo námestie ile kuş uçuşu yaklaşık 260 m mesafede."
               ],
               [
-                "Antimúzeum JK",
-                48.145125,
-                17.107784,
-                "Müze · Michael’s Gate ile kuş uçuşu yaklaşık 110 m mesafede."
-              ],
-              [
-                "Central European House of Photography",
+                "Orta Avrupa Fotoğraf Evi",
                 48.143303,
                 17.106013,
                 "Müze · Hviezdoslavovo námestie ile kuş uçuşu yaklaşık 250 m mesafede."
               ],
               [
-                "House of Palugyay",
+                "Palugyay Sarayı",
                 48.143196,
                 17.107767,
                 "Tarihi yapı · Hviezdoslavovo námestie ile kuş uçuşu yaklaşık 190 m mesafede."
@@ -9401,7 +10559,7 @@
                 "Da Vinci",
                 48.144184,
                 17.105681,
-                "Restoran · Michael’s Gate ile kuş uçuşu yaklaşık 180 m mesafede."
+                "Restoran · Mihail Kapısı ile kuş uçuşu yaklaşık 180 m mesafede."
               ],
               [
                 "Archa",
@@ -9413,13 +10571,13 @@
                 "Basilicò",
                 48.145068,
                 17.105584,
-                "Restoran · Michael’s Gate ile kuş uçuşu yaklaşık 100 m mesafede."
+                "Restoran · Mihail Kapısı ile kuş uçuşu yaklaşık 100 m mesafede."
               ],
               [
                 "Mille Baci",
                 48.145884,
                 17.108679,
-                "Restoran · Michael’s Gate ile kuş uçuşu yaklaşık 160 m mesafede."
+                "Restoran · Mihail Kapısı ile kuş uçuşu yaklaşık 160 m mesafede."
               ]
             ]
           ],
@@ -9437,7 +10595,7 @@
                 "Lab",
                 48.144617,
                 17.111555,
-                "Kafe · Michael’s Gate ile kuş uçuşu yaklaşık 390 m mesafede."
+                "Kafe · Mihail Kapısı ile kuş uçuşu yaklaşık 390 m mesafede."
               ],
               [
                 "OPERA",
@@ -9455,7 +10613,7 @@
                 "F.X.Messerschmidt",
                 48.146256,
                 17.110042,
-                "Kafe · Michael’s Gate ile kuş uçuşu yaklaşık 260 m mesafede."
+                "Kafe · Mihail Kapısı ile kuş uçuşu yaklaşık 260 m mesafede."
               ]
             ]
           ],
@@ -9515,19 +10673,19 @@
                 "Trhovisko Jedlíkova",
                 48.147173,
                 17.110745,
-                "Pazar · Michael’s Gate ile kuş uçuşu yaklaşık 350 m mesafede."
+                "Pazar · Mihail Kapısı ile kuş uçuşu yaklaşık 350 m mesafede."
               ],
               [
                 "Starožitnosti",
                 48.147785,
                 17.103814,
-                "Antikacı · Michael’s Gate ile kuş uçuşu yaklaşık 310 m mesafede."
+                "Antikacı · Mihail Kapısı ile kuş uçuşu yaklaşık 310 m mesafede."
               ],
               [
                 "Lúč",
                 48.145548,
                 17.111169,
-                "Kitapçı · Michael’s Gate ile kuş uçuşu yaklaşık 340 m mesafede."
+                "Kitapçı · Mihail Kapısı ile kuş uçuşu yaklaşık 340 m mesafede."
               ],
               [
                 "U bandyho",
@@ -9545,30 +10703,70 @@
                 "Brot",
                 48.148021,
                 17.106088,
-                "Kitapçı · Michael’s Gate ile kuş uçuşu yaklaşık 260 m mesafede."
+                "Kitapçı · Mihail Kapısı ile kuş uçuşu yaklaşık 260 m mesafede."
               ]
             ]
           ]
+        ],
+        "top": [
+          "Bratislava Kalesi",
+          "Mavi Kilise",
+          "Mihail Kapısı",
+          "Aziz Martin Katedrali",
+          "UFO Seyir Terası",
+          "Devín Kalesi"
         ]
       },
       {
         "city": "Košice",
         "mid": "1Iw8uURrBNno2L5gGAx0V0NGb0w5FpRs",
-        "count": 20
+        "count": 23,
+        "top": [
+          "Azize Elizabeth Katedrali",
+          "Doğu Slovakya Müzesi",
+          "Aziz Urban Kulesi",
+          "Košice Devlet Tiyatrosu",
+          "Aşağı Kapı Arkeoloji Müzesi",
+          "Botanik Bahçesi"
+        ]
       },
       {
         "city": "Banská Štiavnica",
         "mid": "12zA_oS2wqn9Tn_JNzPTRNz1RMdykQbs",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Banská Štiavnica Kalvaryası",
+          "Eski Kale",
+          "Yeni Kale",
+          "Azize Katerina Kilisesi",
+          "Vurma Kulesi (Klopačka)",
+          "Açık Hava Maden Müzesi"
+        ]
       },
       {
         "city": "Bardejov",
         "mid": "1EBIwWlktfRbE7xr5hIKNsy6Q-5PA3kw",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Bardejov Belediye Meydanı",
+          "Aziz Aegidius Bazilikası",
+          "Bardejov Surları",
+          "İkona Sergisi",
+          "Bardejov Kaplıcaları",
+          "Aziz Petrus ve Pavlus Kilisesi"
+        ]
       },
       {
         "city": "Trenčín",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Trenčín Kalesi",
+          "Trenčín Roma Yazıtı",
+          "Trenčín Sinagogu",
+          "Piyarist Kilisesi",
+          "M. A. Bazovský Galerisi",
+          "Trenčianske Teplice"
+        ]
       }
     ],
     "routes": true,
@@ -9620,6 +10818,12 @@
             "#1565C0",
             [
               [
+                "Schönbrunn Sarayı",
+                48.1845,
+                16.3122,
+                "Saray bahçesinin ana eksenini takip et. Neptün Çeşmesi’nden sonra tepeye çıkarak bahçelere yukarıdan bak."
+              ],
+              [
                 "Aziz Stefan Katedrali",
                 48.2083,
                 16.3731,
@@ -9632,10 +10836,22 @@
                 "Graben boyunca yürüyüp Kohlmarkt üzerinden Michaelerplatz’a geç. Sarayın avlularını dolaş."
               ],
               [
+                "Belvedere Sarayı",
+                48.1934,
+                16.380519,
+                "Gezi noktası · Aziz Stefan Katedrali ile kuş uçuşu yaklaşık 1,7 km mesafede."
+              ],
+              [
                 "Kunsthistorisches Museum",
                 48.2038,
                 16.3617,
                 "Sanat Tarihi Müzesi’nde bir koleksiyon seç. Maria Theresia Meydanı’nı geçip müzeler bölgesinde kahve molası ver."
+              ],
+              [
+                "Viyana Devlet Operası",
+                48.203333,
+                16.369167,
+                "Tiyatro · Hofburg ile kuş uçuşu yaklaşık 470 m mesafede."
               ],
               [
                 "MuseumsQuartier",
@@ -9644,13 +10860,7 @@
                 "Sanat Tarihi Müzesi’nde bir koleksiyon seç. Maria Theresia Meydanı’nı geçip müzeler bölgesinde kahve molası ver."
               ],
               [
-                "Schönbrunn Sarayı",
-                48.1845,
-                16.3122,
-                "Saray bahçesinin ana eksenini takip et. Neptün Çeşmesi’nden sonra tepeye çıkarak bahçelere yukarıdan bak."
-              ],
-              [
-                "Jewish Museum Vienna",
+                "Viyana Yahudi Müzesi",
                 48.207129,
                 16.369291,
                 "Müze · Aziz Stefan Katedrali ile kuş uçuşu yaklaşık 310 m mesafede."
@@ -9660,12 +10870,6 @@
                 48.208116,
                 16.370058,
                 "Tarihi yapı · Aziz Stefan Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
-              ],
-              [
-                "Time Travel Vienna",
-                48.208245,
-                16.368245,
-                "Müze · Hofburg ile kuş uçuşu yaklaşık 310 m mesafede."
               ],
               [
                 "Palais Equitable",
@@ -9770,7 +10974,7 @@
                 "Saray bahçesinin ana eksenini takip et. Neptün Çeşmesi’nden sonra tepeye çıkarak bahçelere yukarıdan bak."
               ],
               [
-                "Spanish Riding School stable",
+                "İspanyol Binicilik Okulu ahırları",
                 48.207126,
                 16.367349,
                 "Seyir noktası · Hofburg ile kuş uçuşu yaklaşık 190 m mesafede."
@@ -9861,23 +11065,63 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Schönbrunn Sarayı",
+          "Aziz Stefan Katedrali",
+          "Hofburg",
+          "Belvedere Sarayı",
+          "Kunsthistorisches Museum",
+          "Viyana Devlet Operası"
         ]
       },
       {
         "city": "Salzburg",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Hohensalzburg Kalesi",
+          "Mirabell Sarayı",
+          "Salzburg Katedrali",
+          "Mozart'ın Doğduğu Ev",
+          "Getreidegasse",
+          "Hellbrunn Sarayı"
+        ]
       },
       {
         "city": "Innsbruck",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Altın Çatı",
+          "Hofburg, Innsbruck",
+          "Hofkirche",
+          "Ambras Kalesi",
+          "Nordkette",
+          "Bergiselschanze"
+        ]
       },
       {
         "city": "Graz",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Schlossberg",
+          "Saat Kulesi",
+          "Kunsthaus",
+          "Murinsel",
+          "Eggenberg Şatosu",
+          "Graz Katedrali"
+        ]
       },
       {
         "city": "Hallstatt",
-        "count": 20
+        "count": 20,
+        "top": [
+          "Hallstatt Tuz Madeni",
+          "Hallstatt Kemik Evi",
+          "Hallstatt Müzesi",
+          "Hallstatt Gölü",
+          "Rudolfsturm",
+          "Christuskirche"
+        ]
       }
     ],
     "routes": true,
@@ -9924,27 +11168,33 @@
             "#1565C0",
             [
               [
-                "Buda Kalesi",
-                47.496,
-                19.04,
-                "Matthias Kilisesi’nin renkli çatısına bakıp Tárnok Sokağı boyunca saray avlularına yürü."
-              ],
-              [
                 "Macaristan Parlamento Binası",
                 47.507,
                 19.045,
                 "Kossuth Meydanı’ndan Tuna kıyısına in. Tuna Kıyısındaki Ayakkabılar anıtında durup köprüye doğru devam et."
               ],
               [
-                "Kahramanlar Meydanı",
-                47.515,
-                19.078,
-                "Şehir Parkı’na girip gölün çevresinde dolaş. Vajdahunyad Kalesi’nden sonra hamama geç."
+                "Buda Kalesi",
+                47.496,
+                19.04,
+                "Matthias Kilisesi’nin renkli çatısına bakıp Tárnok Sokağı boyunca saray avlularına yürü."
               ],
               [
                 "Széchenyi Termal Hamamı",
                 47.518,
                 19.081,
+                "Şehir Parkı’na girip gölün çevresinde dolaş. Vajdahunyad Kalesi’nden sonra hamama geç."
+              ],
+              [
+                "Aziz Stefan Bazilikası",
+                47.500833,
+                19.053889,
+                "İbadethane · Zincir Köprü ile kuş uçuşu yaklaşık 840 m mesafede."
+              ],
+              [
+                "Kahramanlar Meydanı",
+                47.515,
+                19.078,
                 "Şehir Parkı’na girip gölün çevresinde dolaş. Vajdahunyad Kalesi’nden sonra hamama geç."
               ],
               [
@@ -9972,13 +11222,13 @@
                 "Müze · Zincir Köprü ile kuş uçuşu yaklaşık 310 m mesafede."
               ],
               [
-                "The Bastion of Liberty",
+                "Özgürlük Burcu",
                 47.487038,
                 19.045047,
                 "Müze · Buda Kalesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
               ],
               [
-                "Budapest Retro Museum",
+                "Budapeşte Retro Müzesi",
                 47.499804,
                 19.051012,
                 "Müze · Zincir Köprü ile kuş uçuşu yaklaşık 610 m mesafede."
@@ -10171,23 +11421,63 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Macaristan Parlamento Binası",
+          "Buda Kalesi",
+          "Balıkçı Tabyası",
+          "Zincir Köprü",
+          "Széchenyi Termal Hamamı",
+          "Aziz Stefan Bazilikası"
         ]
       },
       {
         "city": "Eger",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Eger Kalesi",
+          "Eğri Katedral Bazilikası",
+          "Eger minaresi",
+          "Dobó Meydanı",
+          "Güzel Kadınlar Vadisi",
+          "Lise ve Kamera Obskura (Lyceum)"
+        ]
       },
       {
         "city": "Pécs",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Peç Erken Hristiyan Nekropolü",
+          "Gazi Kasım Paşa Camii",
+          "Pécs Katedrali",
+          "Zsolnay Kültür Mahallesi",
+          "Yakovalı Hasan Paşa Camii, Peç",
+          "Széchenyi Meydanı"
+        ]
       },
       {
         "city": "Szentendre",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Macar Açık Hava Müzesi",
+          "Szentendre Ana Meydanı",
+          "Blagoveştenska Kilisesi",
+          "Ferenczy Müzesi",
+          "Marzipan Müzesi",
+          "Kovács Margit Müzesi"
+        ]
       },
       {
         "city": "Szeged",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Macar Meryem Anası Katedrali",
+          "Segedin Sinagogu",
+          "Reök Sarayı",
+          "Móra Ferenc Müzesi",
+          "Széchenyi Meydanı",
+          "Dóm Meydanı"
+        ]
       }
     ],
     "routes": true,
@@ -22176,27 +23466,75 @@
     "maps": [
       {
         "city": "Ankara",
-        "count": 34
+        "count": 35,
+        "top": [
+          "Anıtkabir",
+          "Anadolu Medeniyetleri Müzesi",
+          "Ankara Kalesi",
+          "Hacı Bayram Camii",
+          "Augustus Tapınağı",
+          "Resim ve Heykel Müzesi"
+        ]
       },
       {
         "city": "İstanbul",
-        "count": 23
+        "count": 22,
+        "top": [
+          "Ayasofya",
+          "Topkapı Sarayı",
+          "Sultanahmet Camii",
+          "Yerebatan Sarnıcı",
+          "Galata Kulesi",
+          "Süleymaniye Camii"
+        ]
       },
       {
         "city": "İzmir",
-        "count": 21
+        "count": 21,
+        "top": [
+          "İzmir Saat Kulesi",
+          "Kemeraltı Çarşısı",
+          "Smyrna Agorası",
+          "Tarihî Asansör",
+          "Kadifekale",
+          "İzmir Arkeoloji Müzesi"
+        ]
       },
       {
         "city": "Antalya",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Hadrian Kapısı",
+          "Yivli Minare",
+          "Antalya Müzesi",
+          "Hıdırlık Kulesi",
+          "Karaalioğlu Parkı",
+          "Düden Şelalesi"
+        ]
       },
       {
         "city": "Göreme (Kapadokya)",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Göreme Açık Hava Müzesi",
+          "Zelve Ören Yeri",
+          "Karanlık Kilise",
+          "Uçhisar Kalesi",
+          "Âşıklar Tepesi",
+          "Paşabağları"
+        ]
       },
       {
         "city": "Safranbolu",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Cinci Han",
+          "Kaymakamlar Gezi Evi",
+          "İzzet Mehmet Paşa Camii",
+          "İncekaya Su Kemeri",
+          "Safranbolu Saat Kulesi",
+          "Hıdırlık Tepesi"
+        ]
       }
     ],
     "atlasFile": true,

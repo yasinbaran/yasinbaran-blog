@@ -4,7 +4,7 @@
   "about": "Neretva’nın üstünde, taş kulesi ve basamaklı sokaklarıyla küçük bir Osmanlı yerleşimi.",
   "tour": [
    "Počitelj Kalesi",
-   "Walled town of Počitelj"
+   "Počitelj Surları"
   ],
   "groups": [
    [
@@ -24,7 +24,25 @@
       "İbadethane · Počitelj Kalesi ile kuş uçuşu yaklaşık 110 m mesafede."
      ],
      [
-      "Walled town of Počitelj",
+      "Kravica Şelalesi",
+      43.15583,
+      17.60833,
+      "Doğa alanı · Počitelj Kalesi ile kuş uçuşu yaklaşık 10,3 km mesafede."
+     ],
+     [
+      "Mogorjelo",
+      43.0995,
+      17.6997,
+      "Tarihî kalıntılar · Počitelj Kalesi ile kuş uçuşu yaklaşık 4,8 km mesafede."
+     ],
+     [
+      "Blagaj Tekkesi",
+      43.256986,
+      17.90302,
+      "İbadethane · Počitelj Kalesi ile kuş uçuşu yaklaşık 19,4 km mesafede."
+     ],
+     [
+      "Počitelj Surları",
       43.134499,
       17.732639,
       "Tarihî yapı · Počitelj Kalesi ile kuş uçuşu yaklaşık 130 m mesafede."
@@ -36,19 +54,13 @@
       "Anıt · Počitelj Kalesi ile kuş uçuşu yaklaşık 4,1 km mesafede."
      ],
      [
-      "Mogorjelo",
-      43.0995,
-      17.6997,
-      "Tarihî kalıntılar · Počitelj Kalesi ile kuş uçuşu yaklaşık 4,8 km mesafede."
-     ],
-     [
-      "Franjo Tuđman Bridge",
+      "Franjo Tuđman Köprüsü",
       43.108889,
       17.706667,
       "Gezi noktası · Počitelj Kalesi ile kuş uçuşu yaklaşık 3,6 km mesafede."
      ],
      [
-      "Latta Castle",
+      "Latta Kalesi",
       43.178125,
       17.682343,
       "Tarihî yapı · Počitelj Kalesi ile kuş uçuşu yaklaşık 6,2 km mesafede."
@@ -108,7 +120,7 @@
     "#F57C00",
     [
      [
-      "Škrka Lake",
+      "Škrka Gölü",
       43.081111,
       17.744722,
       "Seyir noktası · Počitelj Kalesi ile kuş uçuşu yaklaşık 6,1 km mesafede."
@@ -120,7 +132,7 @@
       "Tepe · Počitelj Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
-      "Počitelj panorama",
+      "Počitelj manzarası",
       43.133629,
       17.730786,
       "Seyir noktası · Počitelj Kalesi ile kuş uçuşu yaklaşık 200 m mesafede."
@@ -146,7 +158,7 @@
   "about": "Trebišnjica kıyısında, Arslanagiç Köprüsü ve çınar gölgeli meydanıyla sakin bir güney kenti.",
   "tour": [
    "Arslanağa Köprüsü",
-   "Herzegovina Museum"
+   "Hersek Müzesi"
   ],
   "groups": [
    [
@@ -160,28 +172,34 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Cathedral of the Birth of Mary",
-      42.711111,
-      18.344167,
-      "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 900 m mesafede."
-     ],
-     [
-      "Herzegovina Museum",
-      42.711214,
-      18.347161,
-      "Müze · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 680 m mesafede."
-     ],
-     [
       "Hercegovačka Gračanica",
       42.710722,
       18.359833,
       "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 650 m mesafede."
      ],
      [
+      "Tvrdoš Manastırı",
+      42.7176,
+      18.2929,
+      "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
       "Osman Paşa Camii, Trebinje",
       42.710764,
       18.346461,
       "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Hersek Müzesi",
+      42.711214,
+      18.347161,
+      "Müze · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Meryem Ana’nın Doğuşu Katedrali",
+      42.711111,
+      18.344167,
+      "İbadethane · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 900 m mesafede."
      ],
      [
       "Mostaći Eski Köprü",
@@ -268,7 +286,7 @@
     "#2E7D32",
     [
      [
-      "Gradski park",
+      "Şehir Parkı",
       42.709868,
       18.344555,
       "Park · Arslanağa Köprüsü ile kuş uçuşu yaklaşık 940 m mesafede."
@@ -311,8 +329,8 @@
   "city": "Jajce",
   "about": "Şehir merkezinde iki nehrin birleştiği yerde dökülen şelalesi ve kalesiyle tanınır.",
   "tour": [
-   "Underground church - Catacombs",
-   "Pliva Waterfall"
+   "Jajce Yeraltı Kilisesi",
+   "Pliva Şelalesi"
   ],
   "groups": [
    [
@@ -320,46 +338,46 @@
     "#1565C0",
     [
      [
-      "Underground church - Catacombs",
+      "Jajce Kalesi",
+      44.34084,
+      17.2691,
+      "Tarihî yapı · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Jajce Yeraltı Kilisesi",
       44.33953,
       17.26828,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Fortress",
-      44.34084,
-      17.2691,
-      "Tarihî yapı · Underground church - Catacombs ile kuş uçuşu yaklaşık 160 m mesafede."
-     ],
-     [
-      "Museum of the National Struggle for Liberation",
+      "AVNOJ Müzesi",
       44.338158,
       17.268197,
-      "Müze · Underground church - Catacombs ile kuş uçuşu yaklaşık 150 m mesafede."
+      "Müze · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 150 m mesafede."
      ],
      [
-      "Ethno museum",
-      44.3395,
-      17.2695,
-      "Müze · Underground church - Catacombs ile kuş uçuşu yaklaşık 100 m mesafede."
-     ],
-     [
-      "Jajce Mithraeum",
+      "Jajce Mithras Tapınağı",
       44.340762,
       17.266034,
-      "Tarihî kalıntılar · Underground church - Catacombs ile kuş uçuşu yaklaşık 230 m mesafede."
-     ],
-     [
-      "Franciscan monastery",
-      44.3412,
-      17.2738,
-      "İbadethane · Underground church - Catacombs ile kuş uçuşu yaklaşık 480 m mesafede."
+      "Tarihî kalıntılar · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 230 m mesafede."
      ],
      [
       "Esma Sultan Camii",
       44.339786,
       17.27127,
-      "İbadethane · Underground church - Catacombs ile kuş uçuşu yaklaşık 240 m mesafede."
+      "İbadethane · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Etnoloji Müzesi",
+      44.3395,
+      17.2695,
+      "Müze · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Fransisken Manastırı",
+      44.3412,
+      17.2738,
+      "İbadethane · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 480 m mesafede."
      ]
     ]
    ],
@@ -371,25 +389,25 @@
       "Cevab Dzinica Dedo",
       44.33834,
       17.271241,
-      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 270 m mesafede."
+      "Restoran · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 270 m mesafede."
      ],
      [
       "Konoba Slapovi",
       44.345658,
       17.247543,
-      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 1,8 km mesafede."
+      "Restoran · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 1,8 km mesafede."
      ],
      [
       "Dea",
       44.339404,
       17.271511,
-      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 260 m mesafede."
+      "Restoran · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 260 m mesafede."
      ],
      [
       "Beach Bar Ležaja",
       44.34865,
       17.240773,
-      "Restoran · Underground church - Catacombs ile kuş uçuşu yaklaşık 2,4 km mesafede."
+      "Restoran · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 2,4 km mesafede."
      ]
     ]
    ],
@@ -401,19 +419,19 @@
       "Caffe bar Amadeus",
       44.338667,
       17.270765,
-      "Kafe · Underground church - Catacombs ile kuş uçuşu yaklaşık 220 m mesafede."
+      "Kafe · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 220 m mesafede."
      ],
      [
       "Non Stop",
       44.341142,
       17.266656,
-      "Fırın · Underground church - Catacombs ile kuş uçuşu yaklaşık 220 m mesafede."
+      "Fırın · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 220 m mesafede."
      ],
      [
       "Kinder",
       44.339254,
       17.271983,
-      "Kafe · Underground church - Catacombs ile kuş uçuşu yaklaşık 300 m mesafede."
+      "Kafe · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 300 m mesafede."
      ]
     ]
    ],
@@ -422,22 +440,22 @@
     "#F57C00",
     [
      [
-      "Pliva Waterfall",
+      "Pliva Şelalesi",
       44.33754,
       17.27065,
-      "Seyir noktası · Underground church - Catacombs ile kuş uçuşu yaklaşık 290 m mesafede."
+      "Seyir noktası · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 290 m mesafede."
      ],
      [
-      "Veliko Plivsko Lake",
+      "Büyük Pliva Gölü",
       44.34417,
       17.20889,
-      "Seyir noktası · Underground church - Catacombs ile kuş uçuşu yaklaşık 4,8 km mesafede."
+      "Seyir noktası · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 4,8 km mesafede."
      ],
      [
-      "Malo Plivsko Lake",
+      "Küçük Pliva Gölü",
       44.34833,
       17.23111,
-      "Seyir noktası · Underground church - Catacombs ile kuş uçuşu yaklaşık 3,1 km mesafede."
+      "Seyir noktası · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 3,1 km mesafede."
      ]
     ]
    ],
@@ -446,16 +464,16 @@
     "#2E7D32",
     [
      [
-      "Gradski park",
+      "Şehir Parkı",
       44.338706,
       17.269306,
-      "Park · Underground church - Catacombs ile kuş uçuşu yaklaşık 120 m mesafede."
+      "Park · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 120 m mesafede."
      ],
      [
       "Slapovi na Plivi",
       44.346799,
       17.242797,
-      "Doğa alanı · Underground church - Catacombs ile kuş uçuşu yaklaşık 2,2 km mesafede."
+      "Doğa alanı · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 2,2 km mesafede."
      ]
     ]
    ],
@@ -467,13 +485,13 @@
       "TROPIC Supermarket",
       44.34033,
       17.26721,
-      "Alışveriş · Underground church - Catacombs ile kuş uçuşu yaklaşık 120 m mesafede."
+      "Alışveriş · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 120 m mesafede."
      ],
      [
       "Gradska tržnica",
       44.340812,
       17.264704,
-      "Pazar · Underground church - Catacombs ile kuş uçuşu yaklaşık 320 m mesafede."
+      "Pazar · Jajce Yeraltı Kilisesi ile kuş uçuşu yaklaşık 320 m mesafede."
      ]
     ]
    ]
@@ -492,28 +510,28 @@
     "#1565C0",
     [
      [
-      "Alaca Camii, Travnik",
-      44.225833,
-      17.666389,
-      "İbadethane · Şehir turunun başlangıcı."
-     ],
-     [
-      "Birth house of Andrić",
-      44.2265,
-      17.6681,
-      "Gezi noktası · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 160 m mesafede."
-     ],
-     [
       "Travnik Kalesi",
       44.229972,
       17.670876,
       "Tarihî yapı · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 580 m mesafede."
      ],
      [
-      "Pozorište",
-      44.225762,
-      17.657518,
-      "Tiyatro · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 710 m mesafede."
+      "Alaca Camii, Travnik",
+      44.225833,
+      17.666389,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "İvo Andriç’in Doğduğu Ev",
+      44.2265,
+      17.6681,
+      "Gezi noktası · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 160 m mesafede."
+     ],
+     [
+      "Travnik Saat Kulesi",
+      44.22722,
+      17.670295,
+      "Gezi noktası · Travnik Kalesi ile kuş uçuşu yaklaşık 310 m mesafede."
      ],
      [
       "Lonçarica Camii",
@@ -522,7 +540,13 @@
       "İbadethane · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 320 m mesafede."
      ],
      [
-      "Crkva sv. Ivana Krstitelja",
+      "Pozorište",
+      44.225762,
+      17.657518,
+      "Tiyatro · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Aziz Yahya Kilisesi",
       44.226662,
       17.661864,
       "İbadethane · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 370 m mesafede."
@@ -594,16 +618,16 @@
     "#F57C00",
     [
      [
+      "Plava Voda Kaynağı",
+      44.229568,
+      17.672796,
+      "Seyir noktası · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
       "Meokrnje",
       44.28,
       17.66,
       "Tepe · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 6,0 km mesafede."
-     ],
-     [
-      "Plava voda",
-      44.229568,
-      17.672796,
-      "Seyir noktası · Alaca Camii, Travnik ile kuş uçuşu yaklaşık 660 m mesafede."
      ]
     ]
    ],

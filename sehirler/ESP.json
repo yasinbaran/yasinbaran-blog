@@ -18,22 +18,16 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Málaga Katedrali",
-      36.720172,
-      -4.41972,
-      "İbadethane · Alkazaba ile kuş uçuşu yaklaşık 400 m mesafede."
-     ],
-     [
       "Picasso Müzesi, Malaga",
       36.721771,
       -4.41847,
       "Müze · Alkazaba ile kuş uçuşu yaklaşık 260 m mesafede."
      ],
      [
-      "Museum Jorge Rando",
-      36.726831,
-      -4.423723,
-      "Müze · Alkazaba ile kuş uçuşu yaklaşık 950 m mesafede."
+      "Málaga Katedrali",
+      36.720172,
+      -4.41972,
+      "İbadethane · Alkazaba ile kuş uçuşu yaklaşık 400 m mesafede."
      ],
      [
       "Roma Tiyatrosu, Malaca",
@@ -42,16 +36,22 @@
       "Tiyatro · Alkazaba ile kuş uçuşu yaklaşık 120 m mesafede."
      ],
      [
-      "Interactive Museum of Music",
-      36.72334,
-      -4.419733,
-      "Müze · Alkazaba ile kuş uçuşu yaklaşık 430 m mesafede."
-     ],
-     [
       "Museo Carmen Thyssen",
       36.721462,
       -4.422971,
       "Müze · Alkazaba ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Jorge Rando Müzesi",
+      36.726831,
+      -4.423723,
+      "Müze · Alkazaba ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "İnteraktif Müzik Müzesi",
+      36.72334,
+      -4.419733,
+      "Müze · Alkazaba ile kuş uçuşu yaklaşık 430 m mesafede."
      ]
     ]
    ],
@@ -114,7 +114,7 @@
     "#F57C00",
     [
      [
-      "Castillo de Gibralfaro",
+      "Gibralfaro Kalesi",
       36.723344,
       -4.411653,
       "Deniz feneri · Alkazaba ile kuş uçuşu yaklaşık 410 m mesafede."
@@ -138,13 +138,13 @@
     "#2E7D32",
     [
      [
-      "Manuel Atienza García Gardens",
+      "Manuel Atienza García Bahçeleri",
       36.721549,
       -4.417421,
       "Bahçe · Alkazaba ile kuş uçuşu yaklaşık 170 m mesafede."
      ],
      [
-      "Cathedral Gardens",
+      "Katedral Bahçeleri",
       36.72047,
       -4.418854,
       "Park · Alkazaba ile kuş uçuşu yaklaşık 310 m mesafede."
@@ -196,12 +196,6 @@
     "#1565C0",
     [
      [
-      "Granada Katedrali",
-      37.17599,
-      -3.59904,
-      "İbadethane · Şehir turunun başlangıcı."
-     ],
-     [
       "Elhamra Sarayı",
       37.17634,
       -3.58821,
@@ -212,6 +206,24 @@
       37.17706,
       -3.58512,
       "Gezi noktası · Granada Katedrali ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Granada Katedrali",
+      37.17599,
+      -3.59904,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "V. Carlos Sarayı",
+      37.17678,
+      -3.5899,
+      "Tarihî yapı · Granada Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Kraliyet Şapeli",
+      37.17629,
+      -3.59856,
+      "İbadethane · Granada Katedrali ile kuş uçuşu yaklaşık 50 m mesafede."
      ],
      [
       "Genil",
@@ -230,12 +242,6 @@
       37.184889,
       -3.600944,
       "Müze · Granada Katedrali ile kuş uçuşu yaklaşık 1,0 km mesafede."
-     ],
-     [
-      "Palace of Charles V",
-      37.17678,
-      -3.5899,
-      "Tarihî yapı · Granada Katedrali ile kuş uçuşu yaklaşık 810 m mesafede."
      ]
     ]
    ],
@@ -298,7 +304,7 @@
     "#F57C00",
     [
      [
-      "San Nicolas Viewpoint",
+      "San Nicolás Seyir Noktası",
       37.18112,
       -3.59266,
       "Seyir noktası · Granada Katedrali ile kuş uçuşu yaklaşık 800 m mesafede."
@@ -328,7 +334,7 @@
       "Park · Granada Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ],
      [
-      "Triunfo Gardens",
+      "Triunfo Bahçeleri",
       37.1839,
       -3.6021,
       "Bahçe · Granada Katedrali ile kuş uçuşu yaklaşık 920 m mesafede."
@@ -380,6 +386,12 @@
     "#1565C0",
     [
      [
+      "Sanat ve Bilim Şehri",
+      39.454528,
+      -0.350364,
+      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
       "Valensiya Katedrali",
       39.4756,
       -0.37506,
@@ -390,6 +402,12 @@
       39.47441,
       -0.37843,
       "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 320 m mesafede."
+     ],
+     [
+      "Torres de Serrano",
+      39.4792,
+      -0.37601,
+      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
      ],
      [
       "Museu de Belles Arts de València",
@@ -408,12 +426,6 @@
       39.47573,
       -0.3839,
       "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 760 m mesafede."
-     ],
-     [
-      "Torres de Serrano",
-      39.4792,
-      -0.37601,
-      "Gezi noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."
      ],
      [
       "Museu Taurí de València",
@@ -482,7 +494,7 @@
     "#F57C00",
     [
      [
-      "Mirador Valencia",
+      "Valensiya seyir noktası",
       39.4709,
       -0.37621,
       "Seyir noktası · Valensiya Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
@@ -524,7 +536,7 @@
     "#D81B60",
     [
      [
-      "Mercat Central",
+      "Valensiya Merkez Pazarı",
       39.47353,
       -0.37895,
       "Alışveriş · Valensiya Katedrali ile kuş uçuşu yaklaşık 410 m mesafede."

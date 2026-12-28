@@ -12,10 +12,34 @@
     "#1565C0",
     [
      [
+      "Marienplatz",
+      48.137222,
+      11.575278,
+      "Gezi noktası · Münih Katedrali ile kuş uçuşu yaklaşık 190 m mesafede."
+     ],
+     [
+      "Münih Residansı",
+      48.141049,
+      11.578714,
+      "Tarihî yapı · Deutsches Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
       "Deutsches Museum",
       48.13,
       11.583333,
       "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nymphenburg Sarayı",
+      48.158056,
+      11.503611,
+      "Gezi noktası · Münih Katedrali ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ],
+     [
+      "Münih Katedrali",
+      48.138579,
+      11.573616,
+      "İbadethane · Deutsches Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
      ],
      [
       "Alte Pinakothek",
@@ -30,25 +54,13 @@
       "Müze · Deutsches Museum ile kuş uçuşu yaklaşık 2,3 km mesafede."
      ],
      [
-      "Münih Katedrali",
-      48.138579,
-      11.573616,
-      "İbadethane · Deutsches Museum ile kuş uçuşu yaklaşık 1,2 km mesafede."
-     ],
-     [
-      "Münih Residansı",
-      48.141049,
-      11.578714,
-      "Tarihî yapı · Deutsches Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
-     ],
-     [
       "Haus der Kunst",
       48.144115,
       11.585939,
       "Müze · Deutsches Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ],
      [
-      "Bavarian State Opera",
+      "Bavyera Devlet Operası",
       48.139858,
       11.578753,
       "Tiyatro · Deutsches Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
@@ -188,7 +200,7 @@
   "about": "Speicherstadt’ın tuğla depoları ve Elbphilharmonie’siyle Elbe kıyısındaki liman şehri.",
   "tour": [
    "Miniatur Wunderland",
-   "St. Michaelis Church, Hamburg"
+   "Aziz Mihail Kilisesi"
   ],
   "groups": [
    [
@@ -200,6 +212,30 @@
       53.543823,
       9.988945,
       "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Elbphilharmonie",
+      53.541417,
+      9.984194,
+      "Tiyatro · Miniatur Wunderland ile kuş uçuşu yaklaşık 410 m mesafede."
+     ],
+     [
+      "Speicherstadt",
+      53.543333,
+      9.991944,
+      "Gezi noktası · Miniatur Wunderland ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Aziz Mihail Kilisesi",
+      53.548333,
+      9.978889,
+      "İbadethane · Miniatur Wunderland ile kuş uçuşu yaklaşık 830 m mesafede."
+     ],
+     [
+      "Hamburg Belediye Binası",
+      53.55022,
+      9.99277,
+      "Gezi noktası · Miniatur Wunderland ile kuş uçuşu yaklaşık 750 m mesafede."
      ],
      [
       "Kunsthalle Hamburg",
@@ -214,19 +250,13 @@
       "Müze · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,3 km mesafede."
      ],
      [
-      "St. Michaelis Church, Hamburg",
-      53.548333,
-      9.978889,
-      "İbadethane · Miniatur Wunderland ile kuş uçuşu yaklaşık 830 m mesafede."
-     ],
-     [
-      "Hamburg State Opera",
+      "Hamburg Devlet Operası",
       53.556667,
       9.988889,
       "Tiyatro · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
-      "St. Catherine's Church, Hamburg",
+      "Azize Katerina Kilisesi",
       53.546,
       9.994375,
       "İbadethane · Miniatur Wunderland ile kuş uçuşu yaklaşık 430 m mesafede."
@@ -328,7 +358,7 @@
       "Bahçe · Miniatur Wunderland ile kuş uçuşu yaklaşık 2,1 km mesafede."
      ],
      [
-      "Old Botanical Garden",
+      "Eski Botanik Bahçesi",
       53.56,
       9.987339,
       "Park · Miniatur Wunderland ile kuş uçuşu yaklaşık 1,8 km mesafede."
@@ -386,10 +416,10 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Wallraf-Richartz-Museum & Fondation Corboud",
-      50.9375,
-      6.958611,
-      "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
+      "Hohenzollern Köprüsü",
+      50.941389,
+      6.965556,
+      "Gezi noktası · Köln Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
      ],
      [
       "Ludwig Müzesi",
@@ -416,10 +446,10 @@
       "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ],
      [
-      "Hohenzollern Köprüsü",
-      50.941389,
-      6.965556,
-      "Gezi noktası · Köln Katedrali ile kuş uçuşu yaklaşık 530 m mesafede."
+      "Wallraf-Richartz-Museum & Fondation Corboud",
+      50.9375,
+      6.958611,
+      "Müze · Köln Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
      ]
     ]
    ],
@@ -506,7 +536,7 @@
     "#2E7D32",
     [
      [
-      "Flora and Botanical Garden",
+      "Flora Botanik Bahçesi",
       50.95932,
       6.97194,
       "Bahçe · Köln Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
@@ -556,7 +586,7 @@
   "about": "Zwinger ve yeniden yapılan Frauenkirche’siyle Elbe kıyısındaki barok şehir.",
   "tour": [
    "Semperoper",
-   "Albertinum Museum"
+   "Albertinum Müzesi"
   ],
   "groups": [
    [
@@ -564,16 +594,28 @@
     "#1565C0",
     [
      [
+      "Frauenkirche",
+      51.051944,
+      13.741667,
+      "İbadethane · Semperoper ile kuş uçuşu yaklaşık 530 m mesafede."
+     ],
+     [
+      "Zwinger Sarayı",
+      51.053056,
+      13.733889,
+      "Tarihî yapı · Semperoper ile kuş uçuşu yaklaşık 180 m mesafede."
+     ],
+     [
       "Semperoper",
       51.054444,
       13.735278,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Zwinger Palace",
-      51.053056,
-      13.733889,
-      "Tarihî yapı · Semperoper ile kuş uçuşu yaklaşık 180 m mesafede."
+      "Fürstenzug",
+      51.0527,
+      13.7392,
+      "Gezi noktası · Semperoper ile kuş uçuşu yaklaşık 340 m mesafede."
      ],
      [
       "Grünes Gewölbe",
@@ -588,7 +630,7 @@
       "Sanat galerisi · Semperoper ile kuş uçuşu yaklaşık 110 m mesafede."
      ],
      [
-      "Albertinum Museum",
+      "Albertinum Müzesi",
       51.0519,
       13.7444,
       "Müze · Semperoper ile kuş uçuşu yaklaşık 700 m mesafede."
@@ -598,12 +640,6 @@
       51.0522,
       13.7346,
       "Gezi noktası · Semperoper ile kuş uçuşu yaklaşık 250 m mesafede."
-     ],
-     [
-      "Fürstenzug",
-      51.0527,
-      13.7392,
-      "Gezi noktası · Semperoper ile kuş uçuşu yaklaşık 340 m mesafede."
      ]
     ]
    ],
@@ -690,7 +726,7 @@
     "#2E7D32",
     [
      [
-      "Brühl's Terrace",
+      "Brühl Terası",
       51.053427,
       13.740206,
       "Park · Semperoper ile kuş uçuşu yaklaşık 360 m mesafede."

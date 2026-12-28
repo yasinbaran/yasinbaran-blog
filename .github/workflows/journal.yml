@@ -40,7 +40,10 @@ jobs:
         run: |
           set -euo pipefail
           test -n "$D1_ID"
-          sed "s/YOUR_D1_DATABASE_ID/$D1_ID/" wrangler.example.jsonc > wrangler.jsonc
+          # Bildirim adresi, gizlilik sayfasındaki iletişim adresidir.
+          mail=$(grep -o 'mailto:[^"?]*' ../gizlilik.html | head -n 1 | cut -d: -f2)
+          test -n "$mail"
+          sed "s/YOUR_D1_DATABASE_ID/$D1_ID/;s/OWNER_MAIL_ADDRESS/$mail/" wrangler.example.jsonc > wrangler.jsonc
           npm ci --no-audit --no-fund
           python3 build.py
           node --check worker.mjs

@@ -93,6 +93,13 @@ def cities(code, guide, where):
             km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
             check(name.strip() and text.strip() and km < 30, at + 'konum hatalı ' + name)
 
+    known = json.loads((ROOT / 'maps' / (code + '.json')).read_text(encoding='utf-8')) if guide.get('atlasFile') else []
+    stops = {city['city']: city['groups'] for city in extra}
+    for i, city in enumerate(guide['maps']):
+        groups = city.get('groups') or (known if guide.get('atlasFile') and not i else stops.get(city['city'], []))
+        top = city.get('top', [])
+        check(not top or len(set(top)) == len(top) == 6 and set(top) <= {place[0] for group in groups for place in group[2]}, where + city['city'] + ': öne çıkan durak haritada yok')
+
 
 def camps(code, where, cities):
     for camp in json.loads((ROOT / 'kamp' / (code + '.json')).read_text(encoding='utf-8')):

@@ -12,6 +12,24 @@
     "#1565C0",
     [
      [
+      "Küp Evler",
+      51.920278,
+      4.490556,
+      "Gezi noktası · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Markthal",
+      51.92011,
+      4.48695,
+      "Gezi noktası · Museum Boijmans Van Beuningen ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Erasmus Köprüsü",
+      51.90864,
+      4.48654,
+      "Gezi noktası · Kunsthal ile kuş uçuşu yaklaşık 930 m mesafede."
+     ],
+     [
       "Museum Boijmans Van Beuningen",
       51.914215,
       4.473341,
@@ -196,10 +214,16 @@
     "#1565C0",
     [
      [
-      "Centraal Museum",
-      52.083333,
-      5.125833,
-      "Müze · Şehir turunun başlangıcı."
+      "Domtoren",
+      52.090679,
+      5.121297,
+      "Gezi noktası · Centraal Museum ile kuş uçuşu yaklaşık 870 m mesafede."
+     ],
+     [
+      "Aziz Martinus Katedrali",
+      52.09092,
+      5.122233,
+      "İbadethane · Nederlands Spoorwegmuseum ile kuş uçuşu yaklaşık 750 m mesafede."
      ],
      [
       "Rietveld Schröder Evi",
@@ -208,28 +232,28 @@
       "Gezi noktası · Centraal Museum ile kuş uçuşu yaklaşık 1,5 km mesafede."
      ],
      [
+      "Centraal Museum",
+      52.083333,
+      5.125833,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
       "Van Speelklok tot Pierement Müzesi",
       52.090292,
       5.118899,
       "Müze · Centraal Museum ile kuş uçuşu yaklaşık 910 m mesafede."
      ],
      [
-      "Domtoren",
-      52.090679,
-      5.121297,
-      "Gezi noktası · Centraal Museum ile kuş uçuşu yaklaşık 870 m mesafede."
+      "Nederlands Spoorwegmuseum",
+      52.087222,
+      5.131389,
+      "Müze · Centraal Museum ile kuş uçuşu yaklaşık 580 m mesafede."
      ],
      [
       "Museum Catharijneconvent",
       52.087222,
       5.124167,
       "Müze · Centraal Museum ile kuş uçuşu yaklaşık 450 m mesafede."
-     ],
-     [
-      "Nederlands Spoorwegmuseum",
-      52.087222,
-      5.131389,
-      "Müze · Centraal Museum ile kuş uçuşu yaklaşık 580 m mesafede."
      ],
      [
       "Pieterskerk",
@@ -386,10 +410,10 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Paleis Noordeinde",
-      52.08098,
-      4.3066,
-      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 530 m mesafede."
+      "Binnenhof",
+      52.07962,
+      4.31337,
+      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 110 m mesafede."
      ],
      [
       "Barış Sarayı",
@@ -398,10 +422,16 @@
       "Tarihî yapı · Mauritshuis ile kuş uçuşu yaklaşık 1,5 km mesafede."
      ],
      [
-      "Binnenhof",
-      52.07962,
-      4.31337,
-      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 110 m mesafede."
+      "Kunstmuseum Den Haag",
+      52.08972,
+      4.28072,
+      "Müze · Mauritshuis ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Paleis Noordeinde",
+      52.08098,
+      4.3066,
+      "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 530 m mesafede."
      ],
      [
       "Grote Kerk",
@@ -414,12 +444,6 @@
       52.08315,
       4.3134,
       "Gezi noktası · Mauritshuis ile kuş uçuşu yaklaşık 310 m mesafede."
-     ],
-     [
-      "Kunstmuseum Den Haag",
-      52.08972,
-      4.28072,
-      "Müze · Mauritshuis ile kuş uçuşu yaklaşık 2,5 km mesafede."
      ]
     ]
    ],
@@ -512,7 +536,7 @@
       "Park · Mauritshuis ile kuş uçuşu yaklaşık 2,4 km mesafede."
      ],
      [
-      "Palace Gardens",
+      "Saray Bahçesi",
       52.08105,
       4.30434,
       "Bahçe · Mauritshuis ile kuş uçuşu yaklaşık 680 m mesafede."
@@ -555,8 +579,8 @@
   "city": "Haarlem",
   "about": "Grote Markt çevresinde yürüyerek gezilen, Amsterdam’dan daha sakin bir tarihî kent.",
   "tour": [
-   "Teylers' Museum",
-   "Frans Hals Museum"
+   "Teylers Müzesi",
+   "Frans Hals Müzesi"
   ],
   "groups": [
    [
@@ -564,46 +588,58 @@
     "#1565C0",
     [
      [
-      "Teylers' Museum",
+      "Grote Kerk",
+      52.38131,
+      4.637359,
+      "Gezi noktası · Teylers Müzesi ile kuş uçuşu yaklaşık 220 m mesafede."
+     ],
+     [
+      "Teylers Müzesi",
       52.380556,
       4.640278,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Grote Kerk",
-      52.38131,
-      4.637359,
-      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 220 m mesafede."
-     ],
-     [
-      "Frans Hals Museum",
+      "Frans Hals Müzesi",
       52.376667,
       4.633333,
-      "Müze · Teylers' Museum ile kuş uçuşu yaklaşık 640 m mesafede."
-     ],
-     [
-      "Rooms-Katholieke Kathedrale Basiliek Sint Bavo",
-      52.376529,
-      4.622133,
-      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 1,3 km mesafede."
+      "Müze · Teylers Müzesi ile kuş uçuşu yaklaşık 640 m mesafede."
      ],
      [
       "Vleeshal",
       52.381094,
       4.636161,
-      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+      "Gezi noktası · Teylers Müzesi ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Adriaan Yel Değirmeni",
+      52.383806,
+      4.642667,
+      "Gezi noktası · Teylers Müzesi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Corrie ten Boom Evi",
+      52.382264,
+      4.635411,
+      "Gezi noktası · Teylers Müzesi ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Aziz Bavo Katedrali",
+      52.376529,
+      4.622133,
+      "Gezi noktası · Teylers Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
      ],
      [
       "Hoofdwacht",
       52.381685,
       4.636469,
-      "Gezi noktası · Teylers' Museum ile kuş uçuşu yaklaşık 290 m mesafede."
+      "Gezi noktası · Teylers Müzesi ile kuş uçuşu yaklaşık 290 m mesafede."
      ],
      [
       "Museum het Dolhuys",
       52.39028,
       4.63778,
-      "Müze · Teylers' Museum ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      "Müze · Teylers Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ]
     ]
    ],
@@ -615,25 +651,25 @@
       "La-Plume",
       52.380599,
       4.638167,
-      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 140 m mesafede."
+      "Restoran · Teylers Müzesi ile kuş uçuşu yaklaşık 140 m mesafede."
      ],
      [
       "Babbels",
       52.380078,
       4.637846,
-      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 170 m mesafede."
+      "Restoran · Teylers Müzesi ile kuş uçuşu yaklaşık 170 m mesafede."
      ],
      [
       "El Pincho (tapas)",
       52.381332,
       4.638323,
-      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 160 m mesafede."
+      "Restoran · Teylers Müzesi ile kuş uçuşu yaklaşık 160 m mesafede."
      ],
      [
       "De Kloosterkeuken",
       52.378545,
       4.640331,
-      "Restoran · Teylers' Museum ile kuş uçuşu yaklaşık 220 m mesafede."
+      "Restoran · Teylers Müzesi ile kuş uçuşu yaklaşık 220 m mesafede."
      ]
     ]
    ],
@@ -645,19 +681,19 @@
       "Coffeedate",
       52.380752,
       4.63498,
-      "Kafe · Teylers' Museum ile kuş uçuşu yaklaşık 360 m mesafede."
+      "Kafe · Teylers Müzesi ile kuş uçuşu yaklaşık 360 m mesafede."
      ],
      [
       "Studentencafé de Koning",
       52.379254,
       4.637621,
-      "Kafe · Teylers' Museum ile kuş uçuşu yaklaşık 230 m mesafede."
+      "Kafe · Teylers Müzesi ile kuş uçuşu yaklaşık 230 m mesafede."
      ],
      [
       "Eet-Biercafé Bruxelles",
       52.383041,
       4.636625,
-      "Kafe · Teylers' Museum ile kuş uçuşu yaklaşık 370 m mesafede."
+      "Kafe · Teylers Müzesi ile kuş uçuşu yaklaşık 370 m mesafede."
      ]
     ]
    ],
@@ -666,22 +702,22 @@
     "#2E7D32",
     [
      [
-      "Zuid-Kennemerland National Park",
+      "Zuid-Kennemerland Millî Parkı",
       52.396199,
       4.592096,
-      "Milli park · Teylers' Museum ile kuş uçuşu yaklaşık 3,7 km mesafede."
+      "Milli park · Teylers Müzesi ile kuş uçuşu yaklaşık 3,7 km mesafede."
      ],
      [
       "Hortus Medicus, Haarlem",
       52.381428,
       4.633484,
-      "Bahçe · Teylers' Museum ile kuş uçuşu yaklaşık 470 m mesafede."
+      "Bahçe · Teylers Müzesi ile kuş uçuşu yaklaşık 470 m mesafede."
      ],
      [
       "Bruiningshofje",
       52.38005,
       4.631665,
-      "Bahçe · Teylers' Museum ile kuş uçuşu yaklaşık 590 m mesafede."
+      "Bahçe · Teylers Müzesi ile kuş uçuşu yaklaşık 590 m mesafede."
      ]
     ]
    ],
@@ -693,19 +729,19 @@
       "Vrijdagmarkt",
       52.37706,
       4.649942,
-      "Pazar · Teylers' Museum ile kuş uçuşu yaklaşık 760 m mesafede."
+      "Pazar · Teylers Müzesi ile kuş uçuşu yaklaşık 760 m mesafede."
      ],
      [
       "Antiek De Provenier",
       52.377734,
       4.63085,
-      "Antikacı · Teylers' Museum ile kuş uçuşu yaklaşık 710 m mesafede."
+      "Antikacı · Teylers Müzesi ile kuş uçuşu yaklaşık 710 m mesafede."
      ],
      [
       "De Vries & De Vries",
       52.380478,
       4.639251,
-      "Antikacı · Teylers' Museum ile kuş uçuşu yaklaşık 70 m mesafede."
+      "Antikacı · Teylers Müzesi ile kuş uçuşu yaklaşık 70 m mesafede."
      ]
     ]
    ]

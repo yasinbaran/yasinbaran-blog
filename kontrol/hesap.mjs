@@ -16,7 +16,8 @@ const ownerPassword='yerel-sahip-parolasi';
 writeFileSync(config,JSON.stringify({name:'deneme',main:cloud+'worker.mjs',compatibility_date:'2026-01-01',
   assets:{directory:cloud+'public',binding:'ASSETS',run_worker_first:['/','/gunluk.html','/gizlilik.html','/*/gunluk.html','/*/gizlilik.html','/api/*'],html_handling:'none'},
   d1_databases:[{binding:'DB',database_name:'deneme',database_id:'00000000-0000-0000-0000-000000000000'}],
-  vars:{PASSWORD_PEPPER:'yalnizca-yerel-deneme',OWNER_HASH:createHash('sha256').update(ownerPassword).digest('hex')}}));
+  send_email:[{name:'MAIL',destination_address:'sahip@example.com'}],
+  vars:{OWNER_MAIL:'sahip@example.com',PASSWORD_PEPPER:'yalnizca-yerel-deneme',OWNER_HASH:createHash('sha256').update(ownerPassword).digest('hex')}}));
 const env={...process.env,WRANGLER_SEND_METRICS:'false',CI:'1'};
 for(const key of Object.keys(env))if(key.startsWith('CLOUDFLARE_'))delete env[key];
 execFileSync(wrangler,['d1','execute','deneme','--local','-c',config,'--file',cloud+'schema.sql'],{cwd:dir,env,stdio:'pipe'});
@@ -79,6 +80,8 @@ const o=client();r=await o('login',{name:'baranlarinyasin',password:ownerPasswor
 const y=client(), oneri={country:'ITA',city:'Roma',kind:'Yemek',author:'Deniz <b>',body:'Trastevere’de cacio e pepe\r\nçok iyiydi 👨‍👩‍👧'};
 const liste=async()=>(await client()('comments',{country:'ITA'})).comments;
 ok('öneri gönderilir',(r=await y('comment',oneri)).s===200,r);
+for(let i=0;i<50&&!/Yeni okur önerisi/.test(log);i++)await new Promise(done=>setTimeout(done,100));
+ok('sahibe bildirim gider',/sahip@example\.com/.test(log)&&/Yeni okur önerisi/.test(log)&&!/Bildirim gönderilemedi/.test(log),log.slice(-600));
 ok('onaysız görünmez',(r=await liste()).length===0,r);
 for(const [ad,ek] of [['ülke',{country:'x'}],['tür',{kind:'Reklam'}],['kısa',{body:'kısa'}],['uzun',{body:'a'.repeat(1001)}],['bağlantı',{body:'bak https://ornek.example güzel'}],['ad',{author:'a'}],['şehir',{city:''}]])
   ok('geçersiz '+ad,(r=await y('comment',{...oneri,...ek})).s===400,r);

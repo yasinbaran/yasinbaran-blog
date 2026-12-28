@@ -4,7 +4,7 @@
   "about": "Kahvehaneleri ve Arnavut kaldırımlı Rynok Meydanı’yla Orta Avrupa havası taşıyan şehir.",
   "tour": [
    "Aziz Yura Katedrali, Lviv",
-   "Ivan Franko Park"
+   "Ivan Franko Parkı"
   ],
   "groups": [
    [
@@ -12,10 +12,16 @@
     "#1565C0",
     [
      [
-      "Aziz Yura Katedrali, Lviv",
-      49.838611,
-      24.013056,
-      "İbadethane · Şehir turunun başlangıcı."
+      "Rynok Meydanı",
+      49.841466,
+      24.031265,
+      "Gezi noktası · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Lviv Belediye Binası",
+      49.841835,
+      24.031326,
+      "Gezi noktası · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
       "Latin Katedrali, Lviv",
@@ -24,16 +30,22 @@
       "İbadethane · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,3 km mesafede."
      ],
      [
-      "Armenian Cathedral",
+      "Aziz Yura Katedrali, Lviv",
+      49.838611,
+      24.013056,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Lviv Ermeni Katedrali",
       49.843333,
       24.030833,
       "İbadethane · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
-      "Lviv Belediye Binası",
-      49.841835,
-      24.031326,
-      "Gezi noktası · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,4 km mesafede."
+      "Lviv Opera Binası",
+      49.843989,
+      24.026178,
+      "Tiyatro · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ],
      [
       "Lviv Yüksek Kale",
@@ -114,16 +126,10 @@
     "#F57C00",
     [
      [
-      "City view",
+      "Şehir manzarası",
       49.860359,
       23.995551,
       "Seyir noktası · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 2,7 km mesafede."
-     ],
-     [
-      "Shembeka",
-      49.835585,
-      24.02401,
-      "Tepe · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 850 m mesafede."
      ]
     ]
    ],
@@ -132,19 +138,19 @@
     "#2E7D32",
     [
      [
-      "Ivan Franko Park",
+      "Ivan Franko Parkı",
       49.838333,
       24.019167,
       "Park · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 440 m mesafede."
      ],
      [
-      "Stryiskyi Park",
+      "Stryiskyi Parkı",
       49.8234,
       24.0257,
       "Park · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 1,9 km mesafede."
      ],
      [
-      "Regional Landscape Park Znesinnya",
+      "Znesinnya Doğa Parkı",
       49.84653,
       24.06139,
       "Park · Aziz Yura Katedrali, Lviv ile kuş uçuşu yaklaşık 3,6 km mesafede."
@@ -182,7 +188,7 @@
   "about": "Potemkin Merdivenleri’nden limana inen, opera binasıyla ünlü Karadeniz kenti.",
   "tour": [
    "Odesa Güzel Sanatlar Müzesi",
-   "Odesa Museum of Regional History"
+   "Odesa Bölge Tarihi Müzesi"
   ],
   "groups": [
    [
@@ -190,16 +196,34 @@
     "#1565C0",
     [
      [
+      "Potemkin Merdivenleri",
+      46.488542,
+      30.741994,
+      "Anıt · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Odesa Opera ve Bale Tiyatrosu",
+      46.4855,
+      30.7413,
+      "Tiyatro · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Deribasivska Caddesi",
+      46.484444,
+      30.734444,
+      "Gezi noktası · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Odesa Başkalaşım Katedrali",
+      46.483178,
+      30.731042,
+      "İbadethane · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
       "Odesa Güzel Sanatlar Müzesi",
       46.4934,
       30.7288,
       "Müze · Şehir turunun başlangıcı."
-     ],
-     [
-      "Odesa Museum of Regional History",
-      46.486264,
-      30.735686,
-      "Müze · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 950 m mesafede."
      ],
      [
       "Odessa Arkeoloji Müzesi",
@@ -208,25 +232,25 @@
       "Müze · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
      ],
      [
-      "Museum of Western and Eastern Art",
+      "Odesa Bölge Tarihi Müzesi",
+      46.486264,
+      30.735686,
+      "Müze · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 950 m mesafede."
+     ],
+     [
+      "Batı ve Doğu Sanatları Müzesi",
       46.482663,
       30.743272,
       "Müze · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ],
      [
-      "Numismatics Museum",
+      "Nümismatik Müzesi",
       46.482526,
       30.737548,
       "Müze · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
-      "Potemkin Merdivenleri",
-      46.488542,
-      30.741994,
-      "Anıt · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
-     ],
-     [
-      "St. Paul’s Lutheran Cathedral",
+      "Aziz Pavlus Lüteriyen Katedrali",
       46.482853,
       30.723892,
       "İbadethane · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
@@ -292,7 +316,7 @@
     "#F57C00",
     [
      [
-      "Vorontsov Lighthouse",
+      "Vorontsov Deniz Feneri",
       46.496556,
       30.760056,
       "Deniz feneri · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,4 km mesafede."
@@ -316,7 +340,7 @@
     "#2E7D32",
     [
      [
-      "Shevchenko Park",
+      "Şevçenko Parkı",
       46.478889,
       30.753333,
       "Park · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 2,5 km mesafede."
@@ -328,7 +352,7 @@
       "Bahçe · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 3,2 km mesafede."
      ],
      [
-      "Odesa Botanical Gardens",
+      "Odesa Botanik Bahçesi",
       46.441944,
       30.768889,
       "Bahçe · Odesa Güzel Sanatlar Müzesi ile kuş uçuşu yaklaşık 6,5 km mesafede."
@@ -365,8 +389,8 @@
   "city": "Çernivtsi",
   "about": "Kırmızı tuğlalı metropolit sarayı bugün üniversite olarak kullanılan, Habsburg izleri taşıyan kent.",
   "tour": [
-   "German House",
-   "Main (Central) Square Complex"
+   "Alman Evi",
+   "Merkez Meydan"
   ],
   "groups": [
    [
@@ -374,46 +398,52 @@
     "#1565C0",
     [
      [
-      "German House",
+      "Çernivtsi Üniversitesi",
+      48.296642,
+      25.924906,
+      "Gezi noktası · Alman Evi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Merkez Meydan",
+      48.292053,
+      25.935539,
+      "Gezi noktası · Alman Evi ile kuş uçuşu yaklaşık 670 m mesafede."
+     ],
+     [
+      "Tiyatro Meydanı",
+      48.29186,
+      25.93224,
+      "Tiyatro · Alman Evi ile kuş uçuşu yaklaşık 790 m mesafede."
+     ],
+     [
+      "Ermeni Kilisesi",
+      48.28878,
+      25.938931,
+      "İbadethane · Alman Evi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Çernivtsi Sanat Müzesi",
+      48.2917,
+      25.9343,
+      "Müze · Alman Evi ile kuş uçuşu yaklaşık 680 m mesafede."
+     ],
+     [
+      "Alman Evi",
       48.28649,
       25.93917,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Great Synagogue",
+      "Büyük Sinagog",
       48.2971,
       25.9394,
-      "İbadethane · German House ile kuş uçuşu yaklaşık 1,2 km mesafede."
+      "İbadethane · Alman Evi ile kuş uçuşu yaklaşık 1,2 km mesafede."
      ],
      [
-      "Main (Central) Square Complex",
-      48.292053,
-      25.935539,
-      "Gezi noktası · German House ile kuş uçuşu yaklaşık 670 m mesafede."
-     ],
-     [
-      "Armenian Church",
-      48.28878,
-      25.938931,
-      "İbadethane · German House ile kuş uçuşu yaklaşık 260 m mesafede."
-     ],
-     [
-      "Theatre Square",
-      48.29186,
-      25.93224,
-      "Tiyatro · German House ile kuş uçuşu yaklaşık 790 m mesafede."
-     ],
-     [
-      "Memorial Museum of Vladimir Ivasyuka",
+      "Volodımır İvasyuk Müzesi",
       48.28775,
       25.94545,
-      "Müze · German House ile kuş uçuşu yaklaşık 490 m mesafede."
-     ],
-     [
-      "Chernivsti Museum of Arts",
-      48.2917,
-      25.9343,
-      "Müze · German House ile kuş uçuşu yaklaşık 680 m mesafede."
+      "Müze · Alman Evi ile kuş uçuşu yaklaşık 490 m mesafede."
      ]
     ]
    ],
@@ -425,25 +455,25 @@
       "Rita Steinberg",
       48.294932,
       25.927075,
-      "Restoran · German House ile kuş uçuşu yaklaşık 1,3 km mesafede."
+      "Restoran · Alman Evi ile kuş uçuşu yaklaşık 1,3 km mesafede."
      ],
      [
       "Khelen",
       48.297288,
       25.936693,
-      "Restoran · German House ile kuş uçuşu yaklaşık 1,2 km mesafede."
+      "Restoran · Alman Evi ile kuş uçuşu yaklaşık 1,2 km mesafede."
      ],
      [
       "Zatishok",
       48.289475,
       25.952915,
-      "Restoran · German House ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      "Restoran · Alman Evi ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ],
      [
       "Di Bocca",
       48.294319,
       25.934166,
-      "Restoran · German House ile kuş uçuşu yaklaşık 950 m mesafede."
+      "Restoran · Alman Evi ile kuş uçuşu yaklaşık 950 m mesafede."
      ]
     ]
    ],
@@ -455,19 +485,19 @@
       "My Cake",
       48.295207,
       25.933329,
-      "Kafe · German House ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      "Kafe · Alman Evi ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ],
      [
       "Bimbo",
       48.294379,
       25.935878,
-      "Kafe · German House ile kuş uçuşu yaklaşık 910 m mesafede."
+      "Kafe · Alman Evi ile kuş uçuşu yaklaşık 910 m mesafede."
      ],
      [
       "Italia",
       48.288233,
       25.939118,
-      "Kafe · German House ile kuş uçuşu yaklaşık 190 m mesafede."
+      "Kafe · Alman Evi ile kuş uçuşu yaklaşık 190 m mesafede."
      ]
     ]
    ],
@@ -476,22 +506,22 @@
     "#2E7D32",
     [
      [
-      "Central city park of the name of Shevchenko T.H",
+      "Taras Şevçenko Parkı",
       48.2792,
       25.9391,
-      "Park · German House ile kuş uçuşu yaklaşık 810 m mesafede."
+      "Park · Alman Evi ile kuş uçuşu yaklaşık 810 m mesafede."
      ],
      [
-      "Yurii Fedkovych Park",
+      "Fedkoviç Parkı",
       48.300167,
       25.918278,
-      "Park · German House ile kuş uçuşu yaklaşık 2,2 km mesafede."
+      "Park · Alman Evi ile kuş uçuşu yaklaşık 2,2 km mesafede."
      ],
      [
-      "Chernivtsi Arboretum",
+      "Çernivtsi Arboretumu",
       48.297933,
       25.922932,
-      "Doğa alanı · German House ile kuş uçuşu yaklaşık 1,7 km mesafede."
+      "Doğa alanı · Alman Evi ile kuş uçuşu yaklaşık 1,7 km mesafede."
      ]
     ]
    ],
@@ -503,7 +533,7 @@
       "KSD",
       48.297152,
       25.93628,
-      "Kitapçı · German House ile kuş uçuşu yaklaşık 1,2 km mesafede."
+      "Kitapçı · Alman Evi ile kuş uçuşu yaklaşık 1,2 km mesafede."
      ]
     ]
    ]
@@ -514,7 +544,7 @@
   "about": "Smotrych Nehri’nin kıvrımında, kanyonun üstünde yükselen kalesiyle tanınır.",
   "tour": [
    "Kamaniçe Kalesi",
-   "Armenian or City well"
+   "Ermeni Kuyusu"
   ],
   "groups": [
    [
@@ -528,40 +558,40 @@
       "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
-      "Podolya",
-      48.683333,
-      26.583333,
-      "Gezi noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
-     ],
-     [
-      "Armenian or City well",
-      48.6752,
-      26.5724,
-      "Gezi noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 710 m mesafede."
-     ],
-     [
-      "Sts. Peter and Paul Cathedral, Kamianets-Podilskyi",
+      "Aziz Petrus ve Pavlus Katedrali",
       48.676803,
       26.571964,
       "İbadethane · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 760 m mesafede."
      ],
      [
-      "Novoplanivskyi bridge",
+      "Ermeni Kuyusu",
+      48.6752,
+      26.5724,
+      "Gezi noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 710 m mesafede."
+     ],
+     [
+      "Novoplanivskyi Köprüsü",
       48.677778,
       26.577222,
       "Gezi noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
      ],
      [
-      "Kovpak tower",
+      "Aziz Nikola Kilisesi",
+      48.671664,
+      26.574487,
+      "İbadethane · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 860 m mesafede."
+     ],
+     [
+      "Kovpak Kulesi",
       48.673361,
       26.56225,
       "Gezi noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 60 m mesafede."
      ],
      [
-      "Saint Nicholas Church in Kamyanets Podilsky",
-      48.671664,
-      26.574487,
-      "İbadethane · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 860 m mesafede."
+      "Podolya",
+      48.683333,
+      26.583333,
+      "Gezi noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
      ]
     ]
    ],
@@ -624,7 +654,7 @@
     "#F57C00",
     [
      [
-      "Secret Viewpoint",
+      "Gizli seyir noktası",
       48.672437,
       26.569549,
       "Seyir noktası · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 480 m mesafede."
@@ -636,22 +666,10 @@
     "#2E7D32",
     [
      [
-      "State botanical garden",
-      48.670581,
-      26.582689,
-      "Bahçe · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
-     ],
-     [
-      "Kamianets-Podilskyi Botanic Garden",
+      "Botanik Bahçesi",
       48.669294,
       26.581496,
       "Bahçe · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
-     ],
-     [
-      "Juniperus virginiana",
-      48.674806,
-      26.5825,
-      "Doğa alanı · Kamaniçe Kalesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ]
     ]
    ],

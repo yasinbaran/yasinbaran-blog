@@ -18,10 +18,22 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
+      "Petite France",
+      48.580923,
+      7.74063,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
       "Palais des Rohan",
       48.581,
       7.752,
       "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 110 m mesafede."
+     ],
+     [
+      "Maison Kammerzell",
+      48.581944,
+      7.749722,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 90 m mesafede."
      ],
      [
       "Alsas Müzesi",
@@ -30,22 +42,22 @@
       "Müze · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
      ],
      [
-      "Council of Europe's seat",
+      "Vauban Barajı",
+      48.579444,
+      7.738056,
+      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 970 m mesafede."
+     ],
+     [
+      "Avrupa Konseyi",
       48.59516,
       7.77189,
       "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 2,2 km mesafede."
      ],
      [
-      "Historical Museum",
+      "Tarih Müzesi",
       48.58002,
       7.75092,
       "Müze · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 180 m mesafede."
-     ],
-     [
-      "Maison Kammerzell",
-      48.581944,
-      7.749722,
-      "Gezi noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 90 m mesafede."
      ],
      [
       "Place de la République",
@@ -114,7 +126,7 @@
     "#F57C00",
     [
      [
-      "Cathedral view",
+      "Katedral manzarası",
       48.581338,
       7.749567,
       "Seyir noktası · Strazburg Notre Dame Katedrali ile kuş uçuşu yaklaşık 100 m mesafede."
@@ -187,8 +199,8 @@
   "city": "Colmar",
   "about": "Küçük Venedik kıyısı ve yarı ahşap evleriyle Alsace’ın en renkli kasabalarından.",
   "tour": [
-   "Unterlinden Museum",
-   "Little Venice"
+   "Unterlinden Müzesi",
+   "Küçük Venedik"
   ],
   "groups": [
    [
@@ -196,46 +208,52 @@
     "#1565C0",
     [
      [
-      "Unterlinden Museum",
+      "Küçük Venedik",
+      48.074,
+      7.35732,
+      "Gezi noktası · Unterlinden Müzesi ile kuş uçuşu yaklaşık 660 m mesafede."
+     ],
+     [
+      "Unterlinden Müzesi",
       48.079841,
       7.355535,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Maison des Tetes",
-      48.0786,
-      7.3556,
-      "Gezi noktası · Unterlinden Museum ile kuş uçuşu yaklaşık 140 m mesafede."
+      "Pfister Evi",
+      48.07667,
+      7.35833,
+      "Gezi noktası · Unterlinden Müzesi ile kuş uçuşu yaklaşık 410 m mesafede."
      ],
      [
-      "Bartholdi Museum",
-      48.07657,
-      7.35758,
-      "Müze · Unterlinden Museum ile kuş uçuşu yaklaşık 390 m mesafede."
-     ],
-     [
-      "St. Martin Church",
+      "Aziz Martin Kilisesi",
       48.07726,
       7.3584,
-      "İbadethane · Unterlinden Museum ile kuş uçuşu yaklaşık 360 m mesafede."
+      "İbadethane · Unterlinden Müzesi ile kuş uçuşu yaklaşık 360 m mesafede."
      ],
      [
-      "Dominican Church",
+      "Bartholdi Müzesi",
+      48.07657,
+      7.35758,
+      "Müze · Unterlinden Müzesi ile kuş uçuşu yaklaşık 390 m mesafede."
+     ],
+     [
+      "Başlar Evi (Maison des Têtes)",
+      48.0786,
+      7.3556,
+      "Gezi noktası · Unterlinden Müzesi ile kuş uçuşu yaklaşık 140 m mesafede."
+     ],
+     [
+      "Dominiken Kilisesi",
       48.07828,
       7.35656,
-      "İbadethane · Unterlinden Museum ile kuş uçuşu yaklaşık 190 m mesafede."
+      "İbadethane · Unterlinden Müzesi ile kuş uçuşu yaklaşık 190 m mesafede."
      ],
      [
-      "Little Venice",
-      48.074,
-      7.35732,
-      "Gezi noktası · Unterlinden Museum ile kuş uçuşu yaklaşık 660 m mesafede."
-     ],
-     [
-      "The Toy Museum of Colmar",
+      "Oyuncak Müzesi",
       48.0796,
       7.36231,
-      "Müze · Unterlinden Museum ile kuş uçuşu yaklaşık 500 m mesafede."
+      "Müze · Unterlinden Müzesi ile kuş uçuşu yaklaşık 500 m mesafede."
      ]
     ]
    ],
@@ -247,25 +265,25 @@
       "Ile aux Saveurs",
       48.08488,
       7.35703,
-      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 570 m mesafede."
+      "Restoran · Unterlinden Müzesi ile kuş uçuşu yaklaşık 570 m mesafede."
      ],
      [
       "Virevol'Thés & Gourmandises",
       48.079113,
       7.358996,
-      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 270 m mesafede."
+      "Restoran · Unterlinden Müzesi ile kuş uçuşu yaklaşık 270 m mesafede."
      ],
      [
       "Restaurant Marmaris",
       48.079784,
       7.360311,
-      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 350 m mesafede."
+      "Restoran · Unterlinden Müzesi ile kuş uçuşu yaklaşık 350 m mesafede."
      ],
      [
       "La Cocotte de Grand-Mère",
       48.077514,
       7.356213,
-      "Restoran · Unterlinden Museum ile kuş uçuşu yaklaşık 260 m mesafede."
+      "Restoran · Unterlinden Müzesi ile kuş uçuşu yaklaşık 260 m mesafede."
      ]
     ]
    ],
@@ -277,19 +295,19 @@
       "Choco en Tetes",
       48.078946,
       7.356339,
-      "Şekerleme dükkânı · Unterlinden Museum ile kuş uçuşu yaklaşık 120 m mesafede."
+      "Şekerleme dükkânı · Unterlinden Müzesi ile kuş uçuşu yaklaşık 120 m mesafede."
      ],
      [
       "Boulangerie Feuillette",
       48.082677,
       7.363833,
-      "Fırın · Unterlinden Museum ile kuş uçuşu yaklaşık 690 m mesafede."
+      "Fırın · Unterlinden Müzesi ile kuş uçuşu yaklaşık 690 m mesafede."
      ],
      [
       "Alain Robert",
       48.088332,
       7.360041,
-      "Fırın · Unterlinden Museum ile kuş uçuşu yaklaşık 1,0 km mesafede."
+      "Fırın · Unterlinden Müzesi ile kuş uçuşu yaklaşık 1,0 km mesafede."
      ]
     ]
    ],
@@ -301,7 +319,7 @@
       "Port de plaisance de Colmar",
       48.080115,
       7.376429,
-      "Liman · Unterlinden Museum ile kuş uçuşu yaklaşık 1,6 km mesafede."
+      "Liman · Unterlinden Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ]
     ]
    ],
@@ -313,19 +331,19 @@
       "Parc de la Montagne Verte",
       48.075355,
       7.360454,
-      "Park · Unterlinden Museum ile kuş uçuşu yaklaşık 620 m mesafede."
+      "Park · Unterlinden Müzesi ile kuş uçuşu yaklaşık 620 m mesafede."
      ],
      [
       "Square Pfeffel",
       48.075527,
       7.357755,
-      "Park · Unterlinden Museum ile kuş uçuşu yaklaşık 510 m mesafede."
+      "Park · Unterlinden Müzesi ile kuş uçuşu yaklaşık 510 m mesafede."
      ],
      [
       "Parc de Lattre de Tassigny",
       48.077247,
       7.35142,
-      "Park · Unterlinden Museum ile kuş uçuşu yaklaşık 420 m mesafede."
+      "Park · Unterlinden Müzesi ile kuş uçuşu yaklaşık 420 m mesafede."
      ]
     ]
    ],
@@ -337,19 +355,19 @@
       "Le Marché Couvert de Colmar",
       48.07448,
       7.35954,
-      "Pazar · Unterlinden Museum ile kuş uçuşu yaklaşık 670 m mesafede."
+      "Pazar · Unterlinden Müzesi ile kuş uçuşu yaklaşık 670 m mesafede."
      ],
      [
       "La Belle Alsace",
       48.077971,
       7.357466,
-      "Hediyelik eşya · Unterlinden Museum ile kuş uçuşu yaklaşık 250 m mesafede."
+      "Hediyelik eşya · Unterlinden Müzesi ile kuş uçuşu yaklaşık 250 m mesafede."
      ],
      [
       "Caffard-Guy",
       48.075986,
       7.358367,
-      "Antikacı · Unterlinden Museum ile kuş uçuşu yaklaşık 480 m mesafede."
+      "Antikacı · Unterlinden Müzesi ile kuş uçuşu yaklaşık 480 m mesafede."
      ]
     ]
    ]
@@ -368,16 +386,28 @@
     "#1565C0",
     [
      [
+      "Notre-Dame de Fourvière Bazilikası",
+      45.762292,
+      4.822556,
+      "İbadethane · Lyon Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+     ],
+     [
+      "Eski Lyon",
+      45.763056,
+      4.828056,
+      "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
       "Lyon Katedrali",
       45.7606,
       4.8275,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Notre-Dame de Fourvière Bazilikası",
-      45.762292,
-      4.822556,
-      "İbadethane · Lyon Katedrali ile kuş uçuşu yaklaşık 430 m mesafede."
+      "Galya-Roma Tiyatrosu",
+      45.759722,
+      4.819722,
+      "Tiyatro · Notre-Dame de Fourvière Bazilikası ile kuş uçuşu yaklaşık 360 m mesafede."
      ],
      [
       "Place des Terreaux",
@@ -392,7 +422,7 @@
       "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ],
      [
-      "City Hall",
+      "Lyon Belediye Binası",
       45.767778,
       4.835,
       "Gezi noktası · Lyon Katedrali ile kuş uçuşu yaklaşık 990 m mesafede."
@@ -552,6 +582,42 @@
     "#1565C0",
     [
      [
+      "Place de la Bourse",
+      44.8416,
+      -0.5699,
+      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "La Cité du Vin",
+      44.8625,
+      -0.550278,
+      "Gezi noktası · Musée D'Aquitaine ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Bordeaux Katedrali",
+      44.837642,
+      -0.5778,
+      "İbadethane · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 250 m mesafede."
+     ],
+     [
+      "Porte Cailhau",
+      44.8388,
+      -0.5685,
+      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
+      "Bordeaux Büyük Tiyatrosu",
+      44.8425,
+      -0.573611,
+      "Tiyatro · Musée D'Aquitaine ile kuş uçuşu yaklaşık 760 m mesafede."
+     ],
+     [
+      "Pont de Pierre",
+      44.838472,
+      -0.562778,
+      "Gezi noktası · Musée D'Aquitaine ile kuş uçuşu yaklaşık 990 m mesafede."
+     ],
+     [
       "Musée des Beaux-Arts",
       44.8373,
       -0.5809,
@@ -568,24 +634,6 @@
       44.8456,
       -0.5736,
       "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 1,1 km mesafede."
-     ],
-     [
-      "Place de la Bourse",
-      44.8416,
-      -0.5699,
-      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 990 m mesafede."
-     ],
-     [
-      "Bordeaux Katedrali",
-      44.837642,
-      -0.5778,
-      "İbadethane · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 250 m mesafede."
-     ],
-     [
-      "Porte Cailhau",
-      44.8388,
-      -0.5685,
-      "Gezi noktası · Musée des Beaux-Arts ile kuş uçuşu yaklaşık 990 m mesafede."
      ],
      [
       "Musée d'Art Contemporain",
@@ -712,22 +760,40 @@
     "#1565C0",
     [
      [
+      "Promenade des Anglais",
+      43.691111,
+      7.2475,
+      "Gezi noktası · Notre-Dame de Nice ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Cours Saleya",
+      43.6956,
+      7.27504,
+      "Gezi noktası · Notre-Dame de Nice ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
       "Marc Chagall Müzesi",
       43.70914,
       7.26986,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Nice Güzel Sanatlar Müzesi",
-      43.694537,
-      7.248861,
-      "Müze · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
-     ],
-     [
       "Musée Matisse",
       43.71939,
       7.2763,
       "Müze · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Nice Rus Ortodoks Katedrali",
+      43.703889,
+      7.253889,
+      "İbadethane · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Nice Güzel Sanatlar Müzesi",
+      43.694537,
+      7.248861,
+      "Müze · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,3 km mesafede."
      ],
      [
       "Musée de la photographie Charles Nègre",
@@ -745,12 +811,6 @@
       "Nice Katedrali",
       43.697222,
       7.275833,
-      "İbadethane · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
-     ],
-     [
-      "Russian Orthodox Katedrali, Nice",
-      43.703889,
-      7.253889,
       "İbadethane · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ]
     ]
@@ -814,13 +874,19 @@
     "#F57C00",
     [
      [
+      "Kale Tepesi",
+      43.695911,
+      7.280672,
+      "Tepe · Notre-Dame de Nice ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
       "Baie des Anges",
       43.685998,
       7.257843,
       "Seyir noktası · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,7 km mesafede."
      ],
      [
-      "Cliff Walk",
+      "Kıyı yürüyüş yolu",
       43.6901,
       7.29391,
       "Seyir noktası · Marc Chagall Müzesi ile kuş uçuşu yaklaşık 2,9 km mesafede."

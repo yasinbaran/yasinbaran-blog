@@ -12,10 +12,10 @@
     "#1565C0",
     [
      [
-      "Eger minaresi",
-      47.904722,
-      20.376667,
-      "Gezi noktası · Şehir turunun başlangıcı."
+      "Eger Kalesi",
+      47.90413,
+      20.37967,
+      "Tarihî yapı · Eger minaresi ile kuş uçuşu yaklaşık 230 m mesafede."
      ],
      [
       "Eğri Katedral Bazilikası",
@@ -24,34 +24,40 @@
       "İbadethane · Eger minaresi ile kuş uçuşu yaklaşık 650 m mesafede."
      ],
      [
-      "Castle of Eger",
-      47.90413,
-      20.37967,
-      "Tarihî yapı · Eger minaresi ile kuş uçuşu yaklaşık 230 m mesafede."
+      "Eger minaresi",
+      47.904722,
+      20.376667,
+      "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Saint Nikolaus Orthodox Church",
+      "Dobó Meydanı",
+      47.902183,
+      20.377145,
+      "Gezi noktası · Eger minaresi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Lise ve Kamera Obskura (Lyceum)",
+      47.900056,
+      20.375749,
+      "Gezi noktası · Eger minaresi ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Aziz Nikola Ortodoks Kilisesi",
       47.90807,
       20.37046,
       "İbadethane · Eger minaresi ile kuş uçuşu yaklaşık 590 m mesafede."
      ],
      [
-      "Saint Anton Church",
+      "Aziz Anton Kilisesi",
       47.90213,
       20.37749,
       "İbadethane · Eger minaresi ile kuş uçuşu yaklaşık 290 m mesafede."
      ],
      [
-      "Egri Road Beatles Museum",
+      "Beatles Müzesi",
       47.90335,
       20.369931,
       "Müze · Eger minaresi ile kuş uçuşu yaklaşık 520 m mesafede."
-     ],
-     [
-      "Lyceum",
-      47.900056,
-      20.375749,
-      "Gezi noktası · Eger minaresi ile kuş uçuşu yaklaşık 520 m mesafede."
      ]
     ]
    ],
@@ -114,7 +120,7 @@
     "#F57C00",
     [
      [
-      "Nagy-Eged Hill",
+      "Nagy-Eged Tepesi",
       47.93333,
       20.41667,
       "Yanardağ · Eger minaresi ile kuş uçuşu yaklaşık 4,4 km mesafede."
@@ -138,7 +144,13 @@
     "#2E7D32",
     [
      [
-      "Archbishop's Garden",
+      "Güzel Kadınlar Vadisi",
+      47.891274,
+      20.358545,
+      "Doğa alanı · Eğri Katedral Bazilikası ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Başpiskoposluk Bahçesi",
       47.89685,
       20.380344,
       "Park · Eger minaresi ile kuş uçuşu yaklaşık 920 m mesafede."
@@ -188,7 +200,7 @@
   "about": "Kubbeli camiden kiliseye dönüşmüş yapısı ve Roma dönemi mezar odalarıyla güneyin merkezi.",
   "tour": [
    "Peç Erken Hristiyan Nekropolü",
-   "National Theatre"
+   "Pécs Ulusal Tiyatrosu"
   ],
   "groups": [
    [
@@ -208,16 +220,16 @@
       "İbadethane · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 290 m mesafede."
      ],
      [
-      "Cathedral",
+      "Pécs Katedrali",
       46.07859,
       18.22371,
       "İbadethane · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 120 m mesafede."
      ],
      [
-      "National Theatre",
-      46.07638,
-      18.23086,
-      "Tiyatro · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 520 m mesafede."
+      "Zsolnay Kültür Mahallesi",
+      46.08,
+      18.251111,
+      "Gezi noktası · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 2,1 km mesafede."
      ],
      [
       "Yakovalı Hasan Paşa Camii, Peç",
@@ -226,13 +238,19 @@
       "Müze · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 470 m mesafede."
      ],
      [
-      "Széchenyi square",
+      "Széchenyi Meydanı",
       46.0761,
       18.2283,
       "Gezi noktası · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 340 m mesafede."
      ],
      [
-      "Gyugyi Laszlo Collection",
+      "Pécs Ulusal Tiyatrosu",
+      46.07638,
+      18.23086,
+      "Tiyatro · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 520 m mesafede."
+     ],
+     [
+      "Gyugyi László Koleksiyonu",
       46.078909,
       18.248338,
       "Gezi noktası · Peç Erken Hristiyan Nekropolü ile kuş uçuşu yaklaşık 1,9 km mesafede."
@@ -372,7 +390,7 @@
   "about": "Tuna kıyısında, sanatçı atölyeleri ve küçük müzeleriyle Budapeşte’den günübirlik gidilen kasaba.",
   "tour": [
    "Gallery Ecclesia",
-   "Ferenczy Museum"
+   "Ferenczy Müzesi"
   ],
   "groups": [
    [
@@ -380,43 +398,61 @@
     "#1565C0",
     [
      [
+      "Macar Açık Hava Müzesi",
+      47.693889,
+      19.048333,
+      "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Szentendre Ana Meydanı",
+      47.6675,
+      19.076389,
+      "Gezi noktası · Gallery Ecclesia ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Blagoveştenska Kilisesi",
+      47.6678,
+      19.07665,
+      "İbadethane · Gallery Ecclesia ile kuş uçuşu yaklaşık 70 m mesafede."
+     ],
+     [
+      "Ferenczy Müzesi",
+      47.66445,
+      19.07598,
+      "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 440 m mesafede."
+     ],
+     [
+      "Marzipan Müzesi",
+      47.66648,
+      19.07656,
+      "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 210 m mesafede."
+     ],
+     [
+      "Kovács Margit Müzesi",
+      47.667806,
+      19.077,
+      "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
       "Gallery Ecclesia",
       47.66839,
       19.07627,
       "Sanat galerisi · Şehir turunun başlangıcı."
      ],
      [
-      "Ferenczy Museum",
-      47.66445,
-      19.07598,
-      "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 440 m mesafede."
-     ],
-     [
-      "Blagovestenška Church",
-      47.6678,
-      19.07665,
-      "İbadethane · Gallery Ecclesia ile kuş uçuşu yaklaşık 70 m mesafede."
-     ],
-     [
-      "Marzipan Museum and Confectionery",
-      47.66648,
-      19.07656,
-      "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 210 m mesafede."
-     ],
-     [
-      "Public Urban Transport Museum",
+      "Toplu Taşıma Müzesi",
       47.6589,
       19.0731,
       "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 1,1 km mesafede."
      ],
      [
-      "Czóbel Museum",
+      "Czóbel Müzesi",
       47.66839,
       19.07512,
       "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 90 m mesafede."
      ],
      [
-      "Vajda Museum",
+      "Vajda Müzesi",
       47.66982,
       19.07596,
       "Müze · Gallery Ecclesia ile kuş uçuşu yaklaşık 160 m mesafede."
@@ -556,7 +592,7 @@
   "about": "Tisza kıyısında, art nouveau yapıları ve biberli balık çorbasıyla tanınan güney kenti.",
   "tour": [
    "Segedin Sinagogu",
-   "Cathedral of Our Lady of Hungary"
+   "Macar Meryem Anası Katedrali"
   ],
   "groups": [
    [
@@ -564,46 +600,58 @@
     "#1565C0",
     [
      [
+      "Macar Meryem Anası Katedrali",
+      46.2489,
+      20.1492,
+      "İbadethane · Segedin Sinagogu ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
       "Segedin Sinagogu",
       46.253901,
       20.142649,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Cathedral of Our Lady of Hungary",
-      46.2489,
-      20.1492,
-      "İbadethane · Segedin Sinagogu ile kuş uçuşu yaklaşık 750 m mesafede."
+      "Reök Sarayı",
+      46.251928,
+      20.145003,
+      "Gezi noktası · Segedin Sinagogu ile kuş uçuşu yaklaşık 280 m mesafede."
      ],
      [
-      "Serbian Orthodox Church",
+      "Móra Ferenc Müzesi",
+      46.2523,
+      20.1521,
+      "Müze · Segedin Sinagogu ile kuş uçuşu yaklaşık 750 m mesafede."
+     ],
+     [
+      "Széchenyi Meydanı",
+      46.253611,
+      20.149167,
+      "Gezi noktası · Segedin Sinagogu ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Dóm Meydanı",
+      46.248167,
+      20.148417,
+      "Gezi noktası · Segedin Sinagogu ile kuş uçuşu yaklaşık 780 m mesafede."
+     ],
+     [
+      "Sırp Ortodoks Kilisesi",
       46.24929,
       20.15033,
       "İbadethane · Segedin Sinagogu ile kuş uçuşu yaklaşık 780 m mesafede."
      ],
      [
-      "National Theatre of Szeged",
+      "Szeged Ulusal Tiyatrosu",
       46.253739,
       20.152508,
       "Tiyatro · Segedin Sinagogu ile kuş uçuşu yaklaşık 760 m mesafede."
-     ],
-     [
-      "Ferenc Mora Art Museum",
-      46.2523,
-      20.1521,
-      "Müze · Segedin Sinagogu ile kuş uçuşu yaklaşık 750 m mesafede."
      ],
      [
       "Castrum Partiscum",
       46.252567,
       20.150408,
       "Tarihî yapı · Segedin Sinagogu ile kuş uçuşu yaklaşık 610 m mesafede."
-     ],
-     [
-      "Széchenyi Square",
-      46.253611,
-      20.149167,
-      "Gezi noktası · Segedin Sinagogu ile kuş uçuşu yaklaşık 500 m mesafede."
      ]
     ]
    ],
@@ -696,7 +744,7 @@
       "Bahçe · Segedin Sinagogu ile kuş uçuşu yaklaşık 390 m mesafede."
      ],
      [
-      "Botanical Garden of Szeged",
+      "Szeged Botanik Bahçesi",
       46.23156,
       20.158878,
       "Bahçe · Segedin Sinagogu ile kuş uçuşu yaklaşık 2,8 km mesafede."

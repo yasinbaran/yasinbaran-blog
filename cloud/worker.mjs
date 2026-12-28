@@ -26,6 +26,15 @@ async function question(env,instruction,input){
   if(typeof text!=='string'||!text.trim())throw Error('format:'+Object.keys(out).join(','));
   return text.trim();
 }
+// Onay bekleyen öneriyi site sahibine e-postayla bildirir. Gönderilemezse öneri yine kaydedilmiş olur.
+async function notify(env,country,city,kind,author,body){
+  if(!env.MAIL||!env.OWNER_MAIL)return;
+  try{
+    const place=city+' ('+country+')';
+    await env.MAIL.send({from:{email:'gunluk@baranlarinyasin.com',name:'Blog'},to:env.OWNER_MAIL,subject:'Yeni okur önerisi: '+place.replace(/\s+/g,' '),
+      text:author+', '+place+' için bir öneri bıraktı ('+kind+'):\n\n'+body+'\n\nYayınlamak veya silmek için: https://gunluk.baranlarinyasin.com/gunluk.html'});
+  }catch(error){console.error('Bildirim gönderilemedi',error?.code||error?.name)}
+}
 // Onaylı öneriler ilk istendiğinde çevrilir ve saklanır, sonraki ziyaretçiler hazır metni görür.
 const languages={tr:'Turkish',en:'English',es:'Spanish',de:'German',pt:'European Portuguese',it:'Italian'};
 // Model uygun bir soru yazamazsa gösterilir.
@@ -123,6 +132,7 @@ export default {async fetch(request,env,ctx) {
       if(data.site)return send(200,{});
       if(!await limit('comment:'+await ip(),3600000,5)||!await limit('comment',86400000,200))return send(429,'Kısa sürede çok öneri geldi. Daha sonra tekrar dene.');
       await db('INSERT INTO comments(country,city,kind,author,body,created) VALUES(?,?,?,?,?,?)',data.country,city,data.kind,author,body,now).run();
+      ctx.waitUntil(notify(env,data.country,city,data.kind,author,body));
       return send(200,{});
     }
     const id=request.headers.get('cookie')?.match(/(?:^|; )__Host-journal=([a-f0-9-]{36})/)?.[1];

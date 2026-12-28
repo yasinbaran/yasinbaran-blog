@@ -6,6 +6,7 @@ python3 cloud/build.py           Günlük    → cloud/public (Cloudflare Worker
 from hashlib import sha256
 from pathlib import Path
 from shutil import copytree, rmtree
+from urllib.parse import urljoin
 import re
 import sys
 
@@ -74,10 +75,28 @@ def blog():
         put(page, add_tags((OUT / page).read_text(encoding='utf-8'), '' if name == 'index' else page))
     share_images(guides, OUT)
     sitemap(OUT, guides, paths, posts, extra)
-    put('404.html', '<!doctype html><html lang="tr"><meta charset="utf-8"><title>Sayfa bulunamadı</title><a href="/">Ana sayfa</a></html>')
+    not_found(guides, paths)
     (OUT / '.nojekyll').touch()
     # GitHub Pages özel alan adını bu dosyadan okur, eksik olursa site kapanır.
     put('CNAME', DOMAIN + '\n')
+
+
+def not_found(guides, paths):
+    """GitHub Pages olmayan her adreste kökteki 404.html dosyasını açar, sayfa ilk klasöre bakıp kendi diline geçer."""
+    html = source('404.html').replace('href="gunluk.html"', 'href="%s/gunluk.html"' % HOST)
+    for lang in LANGS:
+        dil = Dil(lang)
+        page = html if lang == 'tr' else localize(html, dil).replace(HOST + '/gunluk.html', HOST + '/' + lang + '/gunluk.html')
+        links = ' · '.join('<a href="%s">%s</a>' % (paths[code], dil.country(code, guides[code]['name'])) for code in ('ITA', 'PRT', 'FRA', 'ESP', 'TUR'))
+        put(('' if lang == 'tr' else lang + '/') + '404.html', page.replace('<!-- rehberler -->', '<p class="outlinks">%s %s</p>' % (dil.t('Ya da bir rehbere göz at:'), links)))
+
+
+def absolute():
+    """404 sayfası her klasörde açılabildiği için adresleri site kökünden başlar, dil seçimi ana sayfalara gider."""
+    for lang in LANGS:
+        file = OUT / ('' if lang == 'tr' else lang) / '404.html'
+        html = file.read_text(encoding='utf-8').replace('data-base="../"', 'data-base="/"').replace('404.html" lang=', 'index.html" lang=')
+        file.write_text(re.sub(r'(href|src)="(?!https?:|/)([^"]+)"', lambda m: '%s="%s"' % (m[1], urljoin('/' if lang == 'tr' else '/%s/' % lang, m[2])), html), encoding='utf-8')
 
 
 def redirect(name, lang, title):
@@ -133,3 +152,5 @@ blog() if PAGES else journal()
 if PAGES:
     finish(OUT, SITE)
 versions()
+if PAGES:
+    absolute()

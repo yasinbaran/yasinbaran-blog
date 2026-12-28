@@ -4,52 +4,16 @@
     "#1565C0",
     [
       [
-        "Ankara Kalesi",
-        39.9416,
-        32.8656,
-        "Tarih ve kültür · Anadolu Medeniyetleri Müzesi ile kuş uçuşu yaklaşık 450 m mesafede."
-      ],
-      [
         "Anadolu Medeniyetleri Müzesi",
         39.9387,
         32.8619,
         "Tarih ve kültür · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 190 m mesafede."
       ],
       [
-        "Kurtuluş Savaşı Müzesi",
-        39.9417,
-        32.8545,
-        "Tarih ve kültür · Anadolu Medeniyetleri Müzesi ile kuş uçuşu yaklaşık 710 m mesafede."
-      ],
-      [
-        "Roman Theatre",
+        "Ankara Kalesi",
         39.9416,
-        32.8602,
-        "Gezi noktası · Anadolu Medeniyetleri Müzesi ile kuş uçuşu yaklaşık 350 m mesafede."
-      ],
-      [
-        "Chess Museum",
-        39.9348,
-        32.8633,
-        "Gezi noktası · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 270 m mesafede."
-      ],
-      [
-        "Painting and Sculpture Museum",
-        39.9331,
-        32.8558,
-        "Gezi noktası · Gençlik Parkı ile kuş uçuşu yaklaşık 390 m mesafede."
-      ],
-      [
-        "Column of Julianus",
-        39.9433,
-        32.856,
-        "Gezi noktası · Kurtuluş Savaşı Müzesi ile kuş uçuşu yaklaşık 220 m mesafede."
-      ],
-      [
-        "Arslanhane Mosque",
-        39.9369,
-        32.8652,
-        "Gezi noktası · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 270 m mesafede."
+        32.8656,
+        "Tarih ve kültür · Anadolu Medeniyetleri Müzesi ile kuş uçuşu yaklaşık 450 m mesafede."
       ],
       [
         "Hacı Bayram Camii",
@@ -58,7 +22,49 @@
         "Gezi noktası · Kurtuluş Savaşı Müzesi ile kuş uçuşu yaklaşık 410 m mesafede."
       ],
       [
-        "Hacettepe Art Museum",
+        "Augustus Tapınağı",
+        39.944336,
+        32.858267,
+        "Gezi noktası · Hacı Bayram Camii ile kuş uçuşu yaklaşık 40 m mesafede."
+      ],
+      [
+        "Resim ve Heykel Müzesi",
+        39.9331,
+        32.8558,
+        "Gezi noktası · Gençlik Parkı ile kuş uçuşu yaklaşık 390 m mesafede."
+      ],
+      [
+        "Kurtuluş Savaşı Müzesi",
+        39.9417,
+        32.8545,
+        "Tarih ve kültür · Anadolu Medeniyetleri Müzesi ile kuş uçuşu yaklaşık 710 m mesafede."
+      ],
+      [
+        "Roma Tiyatrosu",
+        39.9416,
+        32.8602,
+        "Gezi noktası · Anadolu Medeniyetleri Müzesi ile kuş uçuşu yaklaşık 350 m mesafede."
+      ],
+      [
+        "Satranç Müzesi",
+        39.9348,
+        32.8633,
+        "Gezi noktası · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 270 m mesafede."
+      ],
+      [
+        "Julianus Sütunu",
+        39.9433,
+        32.856,
+        "Gezi noktası · Kurtuluş Savaşı Müzesi ile kuş uçuşu yaklaşık 220 m mesafede."
+      ],
+      [
+        "Arslanhane Camii",
+        39.9369,
+        32.8652,
+        "Gezi noktası · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 270 m mesafede."
+      ],
+      [
+        "Hacettepe Sanat Müzesi",
         39.9318,
         32.8628,
         "Gezi noktası · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 580 m mesafede."
@@ -148,19 +154,19 @@
         "Manzara · Gençlik Parkı ile kuş uçuşu yaklaşık 1,8 km mesafede."
       ],
       [
-        "Hittite Sun Disc Statue",
+        "Hitit Güneş Kursu Anıtı",
         39.9267,
         32.8552,
         "Gezi noktası · Gençlik Parkı ile kuş uçuşu yaklaşık 960 m mesafede."
       ],
       [
-        "Monument to Security",
+        "Güvenlik Anıtı",
         39.92,
         32.8532,
         "Gezi noktası · Anıtkabir ile kuş uçuşu yaklaşık 1,6 km mesafede."
       ],
       [
-        "Castle Gate and Clock Tower",
+        "Kale Kapısı ve Saat Kulesi",
         39.93774,
         32.863653,
         "Manzara · Çıkrıkçılar Yokuşu ile kuş uçuşu yaklaşık 160 m mesafede."

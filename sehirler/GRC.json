@@ -12,10 +12,28 @@
     "#1565C0",
     [
      [
-      "Kasımiye Camii",
-      40.63876,
-      22.94788,
-      "İbadethane · Şehir turunun başlangıcı."
+      "Beyaz Kule",
+      40.626369,
+      22.948428,
+      "Gezi noktası · Kasımiye Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+     ],
+     [
+      "Aziz Dimitrios Bazilikası",
+      40.638822,
+      22.947858,
+      "İbadethane · Kasımiye Camii ile kuş uçuşu yaklaşık 10 m mesafede."
+     ],
+     [
+      "Rotonda",
+      40.633301,
+      22.952853,
+      "Gezi noktası · Ayasofya Camii ile kuş uçuşu yaklaşık 500 m mesafede."
+     ],
+     [
+      "Atatürk Evi Müzesi",
+      40.63575,
+      22.954306,
+      "Müze · Kasımiye Camii ile kuş uçuşu yaklaşık 640 m mesafede."
      ],
      [
       "Ayasofya Camii",
@@ -24,10 +42,16 @@
       "İbadethane · Kasımiye Camii ile kuş uçuşu yaklaşık 670 m mesafede."
      ],
      [
-      "Beyaz Kule",
-      40.626369,
-      22.948428,
-      "Gezi noktası · Kasımiye Camii ile kuş uçuşu yaklaşık 1,4 km mesafede."
+      "Selanik Arkeoloji Müzesi",
+      40.625,
+      22.9539,
+      "Müze · Kasımiye Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Kasımiye Camii",
+      40.63876,
+      22.94788,
+      "İbadethane · Şehir turunun başlangıcı."
      ],
      [
       "Panaya Halkeon Kilisesi",
@@ -36,13 +60,7 @@
       "İbadethane · Kasımiye Camii ile kuş uçuşu yaklaşık 410 m mesafede."
      ],
      [
-      "Selanik Arkeoloji Müzesi",
-      40.625,
-      22.9539,
-      "Müze · Kasımiye Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
-     ],
-     [
-      "Saint Panteleimon",
+      "Aziz Panteleimon Kilisesi",
       40.6331,
       22.9512,
       "Gezi noktası · Kasımiye Camii ile kuş uçuşu yaklaşık 690 m mesafede."
@@ -126,13 +144,13 @@
     "#2E7D32",
     [
      [
-      "Floral Clock",
+      "Çiçek Saat",
       40.633541,
       22.942028,
       "Bahçe · Kasımiye Camii ile kuş uçuşu yaklaşık 760 m mesafede."
      ],
      [
-      "Thessaloniki Zoological Garden",
+      "Selanik Hayvanat Bahçesi",
       40.63597,
       22.966637,
       "Bahçe · Kasımiye Camii ile kuş uçuşu yaklaşık 1,6 km mesafede."
@@ -184,10 +202,22 @@
     "#1565C0",
     [
      [
+      "Palamidi Kalesi",
+      37.5619,
+      22.8038,
+      "Gezi noktası · Bourtzi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
       "Bourtzi",
       37.5697,
       22.7906,
       "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "İç Kale",
+      37.564178,
+      22.796363,
+      "Tarihî yapı · Bourtzi ile kuş uçuşu yaklaşık 800 m mesafede."
      ],
      [
       "Tiryns",
@@ -196,13 +226,19 @@
       "Gezi noktası · Bourtzi ile kuş uçuşu yaklaşık 3,4 km mesafede."
      ],
      [
-      "Palamidi",
-      37.5619,
-      22.8038,
-      "Gezi noktası · Bourtzi ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      "Syntagma Meydanı",
+      37.56602,
+      22.79682,
+      "Gezi noktası · Vouleftikon ile kuş uçuşu yaklaşık 70 m mesafede."
      ],
      [
-      "The War Museum",
+      "Nafplio Arkeoloji Müzesi",
+      37.566111,
+      22.796111,
+      "Müze · Vouleftikon ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
+      "Savaş Müzesi",
       37.56603,
       22.7988,
       "Müze · Bourtzi ile kuş uçuşu yaklaşık 830 m mesafede."
@@ -214,13 +250,7 @@
       "Gezi noktası · Bourtzi ile kuş uçuşu yaklaşık 680 m mesafede."
      ],
      [
-      "İç Kale",
-      37.564178,
-      22.796363,
-      "Tarihî yapı · Bourtzi ile kuş uçuşu yaklaşık 800 m mesafede."
-     ],
-     [
-      "St Nicolaus",
+      "Aziz Nikolaos Kilisesi",
       37.5669,
       22.797,
       "Gezi noktası · Bourtzi ile kuş uçuşu yaklaşık 640 m mesafede."
@@ -292,13 +322,13 @@
       "Seyir noktası · Bourtzi ile kuş uçuşu yaklaşık 780 m mesafede."
      ],
      [
-      "Karathona",
+      "Karathona Plajı",
       37.543437,
       22.822271,
       "Plaj · Bourtzi ile kuş uçuşu yaklaşık 4,0 km mesafede."
      ],
      [
-      "Nafplio Bay",
+      "Nafplio Körfezi",
       37.5722,
       22.7938,
       "Seyir noktası · Bourtzi ile kuş uçuşu yaklaşık 400 m mesafede."
@@ -310,13 +340,13 @@
     "#2E7D32",
     [
      [
-      "Nafplio Railway Park",
+      "Nafplio Demiryolu Parkı",
       37.565301,
       22.803208,
       "Park · Bourtzi ile kuş uçuşu yaklaşık 1,2 km mesafede."
      ],
      [
-      "Nafplio-Nea Kios Wetland",
+      "Nafplio-Nea Kios Sulak Alanı",
       37.589415,
       22.777625,
       "Doğa alanı · Bourtzi ile kuş uçuşu yaklaşık 2,5 km mesafede."
@@ -354,31 +384,13 @@
   "about": "Eski Venedik limanı ve deniz feneriyle Girit’in batısındaki en sevilen durak.",
   "tour": [
    "Kydonia",
-   "Fortifications of Chania"
+   "Hanya surları"
   ],
   "groups": [
    [
     "Tarih ve kültür",
     "#1565C0",
     [
-     [
-      "Kydonia",
-      35.517291,
-      24.019485,
-      "Tarihî kalıntılar · Şehir turunun başlangıcı."
-     ],
-     [
-      "Assumption Cathedral, Chania",
-      35.515403,
-      24.017289,
-      "İbadethane · Kydonia ile kuş uçuşu yaklaşık 290 m mesafede."
-     ],
-     [
-      "Etz Hayyim Synagogue",
-      35.51595,
-      24.01683,
-      "İbadethane · Kydonia ile kuş uçuşu yaklaşık 280 m mesafede."
-     ],
      [
       "Küçük Hasan Paşa Camii",
       35.517365,
@@ -392,13 +404,31 @@
       "Müze · Kydonia ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ],
      [
-      "Nautical Museum of Crete",
+      "Girit Denizcilik Müzesi",
       35.518083,
       24.015833,
       "Müze · Kydonia ile kuş uçuşu yaklaşık 340 m mesafede."
      ],
      [
-      "Fortifications of Chania",
+      "Etz Hayyim Sinagogu",
+      35.51595,
+      24.01683,
+      "İbadethane · Kydonia ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Kydonia",
+      35.517291,
+      24.019485,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Meryem Ana Katedrali",
+      35.515403,
+      24.017289,
+      "İbadethane · Kydonia ile kuş uçuşu yaklaşık 290 m mesafede."
+     ],
+     [
+      "Hanya surları",
       35.518245,
       24.013659,
       "Tarihî yapı · Kydonia ile kuş uçuşu yaklaşık 540 m mesafede."
@@ -464,7 +494,13 @@
     "#F57C00",
     [
      [
-      "Chania Lighthouse",
+      "Hanya Eski Venedik Limanı",
+      35.517242,
+      24.016852,
+      "Liman · Kydonia ile kuş uçuşu yaklaşık 240 m mesafede."
+     ],
+     [
+      "Hanya Deniz Feneri",
       35.519494,
       24.016718,
       "Deniz feneri · Kydonia ile kuş uçuşu yaklaşık 350 m mesafede."
@@ -488,13 +524,13 @@
     "#2E7D32",
     [
      [
-      "Park of Peace and Friendship",
+      "Barış ve Dostluk Parkı",
       35.511225,
       24.025893,
       "Park · Kydonia ile kuş uçuşu yaklaşık 890 m mesafede."
      ],
      [
-      "Morfou Park",
+      "Morfou Parkı",
       35.511391,
       24.04344,
       "Park · Kydonia ile kuş uçuşu yaklaşık 2,3 km mesafede."
@@ -540,10 +576,28 @@
     "#1565C0",
     [
      [
+      "Rodos Büyük Usta Sarayı",
+      36.445694,
+      28.224111,
+      "Müze · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 280 m mesafede."
+     ],
+     [
+      "Şövalyeler Sokağı",
+      36.445054,
+      28.226245,
+      "Gezi noktası · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 80 m mesafede."
+     ],
+     [
       "Rodos Arkeoloji Müzesi",
       36.44483,
       28.22706,
       "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rodos Akropolisi",
+      36.4399,
+      28.21041,
+      "İbadethane · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
      ],
      [
       "Süleymaniye Camii",
@@ -556,18 +610,6 @@
       36.45698,
       28.2207,
       "Gezi noktası · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,5 km mesafede."
-     ],
-     [
-      "Rodos Akropolisi",
-      36.4399,
-      28.21041,
-      "İbadethane · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,6 km mesafede."
-     ],
-     [
-      "Rodos Büyük Usta Sarayı",
-      36.445694,
-      28.224111,
-      "Müze · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 280 m mesafede."
      ],
      [
       "Rodos Odeonu",
@@ -642,6 +684,12 @@
     "#F57C00",
     [
      [
+      "Mandraki Limanı",
+      36.449379,
+      28.226555,
+      "Liman · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 510 m mesafede."
+     ],
+     [
       "Mylon Burnu",
       36.4582,
       28.2212,
@@ -666,19 +714,19 @@
     "#2E7D32",
     [
      [
-      "Rodini Park",
+      "Rodini Parkı",
       36.42718,
       28.21961,
       "Park · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
      ],
      [
-      "Alhadeff Park",
+      "Alhadeff Parkı",
       36.44246,
       28.231328,
       "Bahçe · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 460 m mesafede."
      ],
      [
-      "Park Platanakia",
+      "Platanakia Parkı",
       36.446159,
       28.221817,
       "Park · Rodos Arkeoloji Müzesi ile kuş uçuşu yaklaşık 490 m mesafede."

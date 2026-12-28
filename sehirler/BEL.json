@@ -12,6 +12,18 @@
     "#1565C0",
     [
      [
+      "Meryem Ana Katedrali",
+      51.220268,
+      4.40025,
+      "İbadethane · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 260 m mesafede."
+     ],
+     [
+      "Anvers Merkez İstasyonu",
+      51.216944,
+      4.421111,
+      "Gezi noktası · Rubenshuis ile kuş uçuşu yaklaşık 820 m mesafede."
+     ],
+     [
       "Plantin-Moretus Müzesi",
       51.218294,
       4.398164,
@@ -24,7 +36,13 @@
       "Gezi noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 790 m mesafede."
      ],
      [
-      "The hidden street Vlaeykensgang",
+      "Museum aan de Stroom",
+      51.22893,
+      4.40474,
+      "Müze · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
+     ],
+     [
+      "Vlaeykensgang Geçidi",
       51.22042,
       4.39954,
       "Gezi noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 260 m mesafede."
@@ -34,12 +52,6 @@
       51.20844,
       4.39488,
       "Müze · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,1 km mesafede."
-     ],
-     [
-      "Museum aan de Stroom",
-      51.22893,
-      4.40474,
-      "Müze · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,3 km mesafede."
      ],
      [
       "Boerentoren",
@@ -114,18 +126,6 @@
     "#F57C00",
     [
      [
-      "Berggeiten",
-      51.214509,
-      4.421718,
-      "Seyir noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
-     ],
-     [
-      "Stokstaartjes",
-      51.215167,
-      4.421766,
-      "Seyir noktası · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
-     ],
-     [
       "Bonapartedok",
       51.228673,
       4.403206,
@@ -162,7 +162,7 @@
     "#D81B60",
     [
      [
-      "City Hall/Old Market Square",
+      "Grote Markt",
       51.2213,
       4.39916,
       "Pazar · Plantin-Moretus Müzesi ile kuş uçuşu yaklaşık 340 m mesafede."
@@ -188,7 +188,7 @@
   "about": "Taş işçiliğiyle dikkat çeken belediye binası ve köklü üniversitesiyle canlı bir öğrenci şehri.",
   "tour": [
    "Aziz Petrus Kilisesi, Leuven",
-   "St. Gertrude Church"
+   "Aziz Gertrude Kilisesi"
   ],
   "groups": [
    [
@@ -196,28 +196,28 @@
     "#1565C0",
     [
      [
+      "Leuven Belediye Binası",
+      50.8789,
+      4.7012,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 60 m mesafede."
+     ],
+     [
       "Aziz Petrus Kilisesi, Leuven",
       50.879444,
       4.701111,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Town Hall",
-      50.8789,
-      4.7012,
-      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 60 m mesafede."
+      "Büyük Beginaj",
+      50.871667,
+      4.696944,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 910 m mesafede."
      ],
      [
-      "Keizersberg Abbey",
-      50.88861,
-      4.696482,
-      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 1,1 km mesafede."
-     ],
-     [
-      "Castle of Arenberg",
-      50.863,
-      4.683,
-      "Tarihî yapı · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 2,2 km mesafede."
+      "Üniversite Kütüphanesi",
+      50.878014,
+      4.707406,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 470 m mesafede."
      ],
      [
       "M Leuven",
@@ -226,7 +226,19 @@
       "Müze · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 240 m mesafede."
      ],
      [
-      "St. Gertrude Church",
+      "Keizersberg Manastırı",
+      50.88861,
+      4.696482,
+      "Gezi noktası · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Arenberg Şatosu",
+      50.863,
+      4.683,
+      "Tarihî yapı · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Aziz Gertrude Kilisesi",
       50.884114,
       4.699018,
       "İbadethane · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 540 m mesafede."
@@ -322,7 +334,13 @@
     "#2E7D32",
     [
      [
-      "Sint-Donatus Park",
+      "Park Manastırı",
+      50.86444,
+      4.717083,
+      "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 2,0 km mesafede."
+     ],
+     [
+      "Sint-Donatus Parkı",
       50.87555,
       4.70291,
       "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 450 m mesafede."
@@ -332,12 +350,6 @@
       50.8739,
       4.69666,
       "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 690 m mesafede."
-     ],
-     [
-      "Park Abbey",
-      50.86444,
-      4.717083,
-      "Park · Aziz Petrus Kilisesi, Leuven ile kuş uçuşu yaklaşık 2,0 km mesafede."
      ]
     ]
    ],

@@ -30,16 +30,22 @@
       "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 220 m mesafede."
      ],
      [
-      "Santa Maria della Spina",
-      43.71524,
-      10.39673,
-      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 860 m mesafede."
+      "Camposanto",
+      43.724,
+      10.39495,
+      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 170 m mesafede."
      ],
      [
       "Piazza dei Cavalieri",
       43.719444,
       10.4,
       "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 480 m mesafede."
+     ],
+     [
+      "Santa Maria della Spina",
+      43.71524,
+      10.39673,
+      "Gezi noktası · Pisa Kulesi ile kuş uçuşu yaklaşık 860 m mesafede."
      ],
      [
       "Museo Nazionale di San Matteo",
@@ -118,18 +124,6 @@
       43.719206,
       10.396205,
       "Bahçe · Pisa Kulesi ile kuş uçuşu yaklaşık 420 m mesafede."
-     ],
-     [
-      "Idrofitorio",
-      43.719734,
-      10.396022,
-      "Bahçe · Pisa Kulesi ile kuş uçuşu yaklaşık 370 m mesafede."
-     ],
-     [
-      "eigenOrto",
-      43.72206,
-      10.407738,
-      "Bahçe · Pisa Kulesi ile kuş uçuşu yaklaşık 900 m mesafede."
      ]
     ]
    ],
@@ -178,16 +172,28 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Tempio Voltiano",
-      45.814825,
-      9.075233,
-      "Gezi noktası · Como Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+      "Como–Brunate Füniküleri",
+      45.81767,
+      9.08286,
+      "Gezi noktası · Tempio Voltiano ile kuş uçuşu yaklaşık 670 m mesafede."
      ],
      [
       "Villa Olmo",
       45.81905,
       9.065386,
       "Gezi noktası · Como Katedrali ile kuş uçuşu yaklaşık 1,6 km mesafede."
+     ],
+     [
+      "Tempio Voltiano",
+      45.814825,
+      9.075233,
+      "Gezi noktası · Como Katedrali ile kuş uçuşu yaklaşık 730 m mesafede."
+     ],
+     [
+      "Basilica di San Fedele",
+      45.809756,
+      9.084628,
+      "İbadethane · Como Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
      ],
      [
       "Casa del Fascio",
@@ -206,12 +212,6 @@
       45.808411,
       9.086219,
       "Müze · Como Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
-     ],
-     [
-      "Basilica di San Fedele",
-      45.809756,
-      9.084628,
-      "İbadethane · Como Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
      ]
     ]
    ],
@@ -310,7 +310,7 @@
       "Park · Como Katedrali ile kuş uçuşu yaklaşık 610 m mesafede."
      ],
      [
-      "Giardino di Via Anzani",
+      "Volta Bahçesi (Via Anzani)",
       45.8013,
       9.091374,
       "Park · Como Katedrali ile kuş uçuşu yaklaşık 1,3 km mesafede."
@@ -347,8 +347,8 @@
   "city": "Prato",
   "about": "Floransa’nın yanı başında, dokuma geçmişi ve katedral freskleriyle öne çıkan Toskana kenti.",
   "tour": [
-   "Duomo of Prato",
-   "Textile Museum"
+   "Prato Katedrali",
+   "Prato Tekstil Müzesi"
   ],
   "groups": [
    [
@@ -356,7 +356,7 @@
     "#1565C0",
     [
      [
-      "Duomo of Prato",
+      "Prato Katedrali",
       43.88189,
       11.09787,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -365,37 +365,43 @@
       "Castello dell'Imperatore",
       43.87894,
       11.09856,
-      "Gezi noktası · Duomo of Prato ile kuş uçuşu yaklaşık 330 m mesafede."
+      "Gezi noktası · Prato Katedrali ile kuş uçuşu yaklaşık 330 m mesafede."
+     ],
+     [
+      "Santa Maria delle Carceri Bazilikası",
+      43.879417,
+      11.098444,
+      "İbadethane · Prato Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
      ],
      [
       "Palazzo Comunale",
       43.88085,
       11.09677,
-      "Gezi noktası · Duomo of Prato ile kuş uçuşu yaklaşık 150 m mesafede."
+      "Gezi noktası · Prato Katedrali ile kuş uçuşu yaklaşık 150 m mesafede."
      ],
      [
-      "Madonna del Giglio",
-      43.88,
-      11.098333,
-      "İbadethane · Duomo of Prato ile kuş uçuşu yaklaşık 210 m mesafede."
+      "Prato Tekstil Müzesi",
+      43.876516,
+      11.097908,
+      "Müze · Prato Katedrali ile kuş uçuşu yaklaşık 600 m mesafede."
      ],
      [
       "San Francesco, Prato",
       43.87923,
       11.09711,
-      "İbadethane · Duomo of Prato ile kuş uçuşu yaklaşık 300 m mesafede."
+      "İbadethane · Prato Katedrali ile kuş uçuşu yaklaşık 300 m mesafede."
+     ],
+     [
+      "Madonna del Giglio",
+      43.88,
+      11.098333,
+      "İbadethane · Prato Katedrali ile kuş uçuşu yaklaşık 210 m mesafede."
      ],
      [
       "Teatro Metastasio",
       43.8797,
       11.0994,
-      "Tiyatro · Duomo of Prato ile kuş uçuşu yaklaşık 270 m mesafede."
-     ],
-     [
-      "Textile Museum",
-      43.876516,
-      11.097908,
-      "Müze · Duomo of Prato ile kuş uçuşu yaklaşık 600 m mesafede."
+      "Tiyatro · Prato Katedrali ile kuş uçuşu yaklaşık 270 m mesafede."
      ]
     ]
    ],
@@ -407,25 +413,25 @@
       "Ristorante Pizzeria Lo Scoglio",
       43.87988,
       11.09987,
-      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 280 m mesafede."
+      "Restoran · Prato Katedrali ile kuş uçuşu yaklaşık 280 m mesafede."
      ],
      [
       "La vecchia cucina di Soldano",
       43.876114,
       11.100757,
-      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 680 m mesafede."
+      "Restoran · Prato Katedrali ile kuş uçuşu yaklaşık 680 m mesafede."
      ],
      [
       "Fantastico",
       43.886998,
       11.097946,
-      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 570 m mesafede."
+      "Restoran · Prato Katedrali ile kuş uçuşu yaklaşık 570 m mesafede."
      ],
      [
       "Sushi Yi",
       43.879737,
       11.103401,
-      "Restoran · Duomo of Prato ile kuş uçuşu yaklaşık 500 m mesafede."
+      "Restoran · Prato Katedrali ile kuş uçuşu yaklaşık 500 m mesafede."
      ]
     ]
    ],
@@ -437,19 +443,19 @@
       "Il lingotto",
       43.879061,
       11.102344,
-      "Dondurmacı · Duomo of Prato ile kuş uçuşu yaklaşık 480 m mesafede."
+      "Dondurmacı · Prato Katedrali ile kuş uçuşu yaklaşık 480 m mesafede."
      ],
      [
       "Caffè le Mura",
       43.87577,
       11.097012,
-      "Kafe · Duomo of Prato ile kuş uçuşu yaklaşık 680 m mesafede."
+      "Kafe · Prato Katedrali ile kuş uçuşu yaklaşık 680 m mesafede."
      ],
      [
       "L'oasi dei golosi",
       43.887459,
       11.100048,
-      "Kafe · Duomo of Prato ile kuş uçuşu yaklaşık 640 m mesafede."
+      "Kafe · Prato Katedrali ile kuş uçuşu yaklaşık 640 m mesafede."
      ]
     ]
    ],
@@ -461,13 +467,13 @@
       "Monte Retaia",
       43.90664,
       11.1404,
-      "Tepe · Duomo of Prato ile kuş uçuşu yaklaşık 4,4 km mesafede."
+      "Tepe · Prato Katedrali ile kuş uçuşu yaklaşık 4,4 km mesafede."
      ],
      [
       "Villa Gherardi",
       43.894947,
       11.116405,
-      "Seyir noktası · Duomo of Prato ile kuş uçuşu yaklaşık 2,1 km mesafede."
+      "Seyir noktası · Prato Katedrali ile kuş uçuşu yaklaşık 2,1 km mesafede."
      ]
     ]
    ],
@@ -479,19 +485,19 @@
       "Giardino Buonamici",
       43.879962,
       11.097103,
-      "Park · Duomo of Prato ile kuş uçuşu yaklaşık 220 m mesafede."
+      "Park · Prato Katedrali ile kuş uçuşu yaklaşık 220 m mesafede."
      ],
      [
       "Giardini della Passerella",
       43.88319,
       11.100081,
-      "Park · Duomo of Prato ile kuş uçuşu yaklaşık 230 m mesafede."
+      "Park · Prato Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
      ],
      [
       "Piazza Giovanni Ciardi",
       43.885622,
       11.097704,
-      "Park · Duomo of Prato ile kuş uçuşu yaklaşık 420 m mesafede."
+      "Park · Prato Katedrali ile kuş uçuşu yaklaşık 420 m mesafede."
      ]
     ]
    ],
@@ -503,19 +509,19 @@
       "Biscottificio Antonio Mattei",
       43.87984,
       11.09627,
-      "Alışveriş · Duomo of Prato ile kuş uçuşu yaklaşık 260 m mesafede."
+      "Alışveriş · Prato Katedrali ile kuş uçuşu yaklaşık 260 m mesafede."
      ],
      [
       "Piazza del Mercato Nuovo",
       43.888031,
       11.099142,
-      "Pazar · Duomo of Prato ile kuş uçuşu yaklaşık 690 m mesafede."
+      "Pazar · Prato Katedrali ile kuş uçuşu yaklaşık 690 m mesafede."
      ],
      [
       "La Feltrinelli",
       43.880352,
       11.099802,
-      "Kitapçı · Duomo of Prato ile kuş uçuşu yaklaşık 230 m mesafede."
+      "Kitapçı · Prato Katedrali ile kuş uçuşu yaklaşık 230 m mesafede."
      ]
     ]
    ]
@@ -540,10 +546,34 @@
       "Müze · Şehir turunun başlangıcı."
      ],
      [
+      "Cappella Sansevero",
+      40.84928,
+      14.25489,
+      "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 590 m mesafede."
+     ],
+     [
       "Castel Nuovo",
       40.8383,
       14.2532,
       "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Castel dell'Ovo",
+      40.828315,
+      14.247656,
+      "Gezi noktası · Cappella Sansevero ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Napoli Katedrali",
+      40.852606,
+      14.259528,
+      "İbadethane · Cappella Sansevero ile kuş uçuşu yaklaşık 540 m mesafede."
+     ],
+     [
+      "Sant’Elmo Kalesi",
+      40.8438,
+      14.239,
+      "Tarihî yapı · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ],
      [
       "Santa Chiara",
@@ -552,13 +582,7 @@
       "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 780 m mesafede."
      ],
      [
-      "Cappella Sansevero",
-      40.84928,
-      14.25489,
-      "Gezi noktası · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 590 m mesafede."
-     ],
-     [
-      "Reale Sarayı",
+      "Napoli Kraliyet Sarayı",
       40.83619,
       14.249565,
       "Tarihî yapı · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,9 km mesafede."
@@ -568,12 +592,6 @@
       40.843333,
       14.24124,
       "Müze · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
-     ],
-     [
-      "Sant’Elmo Kalesi",
-      40.8438,
-      14.239,
-      "Tarihî yapı · Napoli Ulusal Arkeoloji Müzesi ile kuş uçuşu yaklaşık 1,4 km mesafede."
      ]
     ]
    ],

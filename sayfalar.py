@@ -154,8 +154,9 @@ def article(code, guide, dil=Dil()):
             places = [t('{total} ilden {n} tanesini gezdim.', total=guide['provinces'], n=len(places)), ' · '.join(places)]
         out.append('<section><h2>%s</h2>%s</section>' % (t('Gezdiğim yerler'), ''.join('<p>%s</p>' % place for place in places)))
     out.append('<section id="haritalar"><h2>%s</h2>' % t('Gezilecek yerler'))
+    top = {city['city']: city['top'] for city in guide['maps'] if city.get('top')}
     for city, about, groups in cities:
-        places = [dil.place(place[0], code) for group in groups if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]
+        places = [dil.place(name, code) for name in top.get(city) or [place[0] for group in groups if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]]
         about = about or next((day[3] for day in guide['days'] if day[0].split(',')[0] == city), '')
         out.append('<h3>%s</h3><p>%s</p>' % (escape(dil.city(city, code)), escape(' '.join(filter(None, [
             dil.text(about), t('Öne çıkan duraklar:') + ' %s.' % ', '.join(places) if places else ''])))))
