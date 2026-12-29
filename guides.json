@@ -12406,7 +12406,15 @@
       },
       {
         "city": "Varna",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Meryem Ana Katedrali",
+          "Varna Arkeoloji Müzesi",
+          "Roma Hamamları",
+          "Varna Aquarium",
+          "Drazki Müze Gemisi",
+          "Deniz Bahçesi"
+        ]
       },
       {
         "city": "Burgaz",
@@ -13970,7 +13978,7 @@
     "days": [
       [
         "Erivan",
-        "Republic Square",
+        "Cumhuriyet Meydanı",
         "Vernissage",
         "Tüf taşından yapıların çevrelediği meydanda Tarih Müzesi’ne zaman ayır. Yakındaki açık hava pazarında halı, oyma ve gümüş işlerine bak."
       ],
@@ -13993,11 +14001,27 @@
     "maps": [
       {
         "city": "Erivan",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Cumhuriyet Meydanı",
+          "Ermenistan Tarih Müzesi",
+          "Matenadaran",
+          "Cascades, Sculpture Park and Cafesjian Museum",
+          "Gök Cami",
+          "Erebuni Kalesi"
+        ]
       },
       {
         "city": "Gümrü",
-        "count": 20
+        "count": 21,
+        "top": [
+          "Vartanants Meydanı",
+          "Kutsal Kurtarıcı Kilisesi, Gümrü",
+          "Yedi Yara Katedrali",
+          "Aslamazyan Kardeşler Galerisi",
+          "Dzitoghtsyan Müzesi",
+          "Kara Kale"
+        ]
       },
       {
         "city": "Dilican",
@@ -14005,7 +14029,15 @@
       },
       {
         "city": "Eçmiadzin",
-        "count": 16
+        "count": 18,
+        "top": [
+          "Eçmiadzin Katedrali",
+          "Alex and Marie Manoogian Treasury House",
+          "Azize Gayane Kilisesi",
+          "Şoğakat Kilisesi",
+          "Azize Hripsime Kilisesi",
+          "Zvartnots Katedrali"
+        ]
       },
       {
         "city": "Goris",
@@ -20117,7 +20149,15 @@
       },
       {
         "city": "Jaffna",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Jaffna Kalesi",
+          "Jaffna Library",
+          "Azize Meryem Katedrali",
+          "Vaitheeswaran Tapınağı",
+          "Jaffna Arkeoloji Müzesi",
+          "Nallur Kandaswamy Tapınağı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -20256,7 +20296,15 @@
       },
       {
         "city": "Klaipėda",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Klaipėda Kalesi",
+          "The History Museum of Lithuania Minor",
+          "The Blacksmith Museum",
+          "Pranas Domšaitis Gallery",
+          "Klaipėda Heykel Parkı",
+          "Klaipėda Deniz Feneri"
+        ]
       },
       {
         "city": "Trakai",
@@ -22471,11 +22519,27 @@
     "maps": [
       {
         "city": "Manila",
-        "count": 34
+        "count": 39,
+        "top": [
+          "Santiago Kalesi",
+          "Manila Katedrali",
+          "San Agustin Museum",
+          "Rizal Parkı",
+          "Quiapo Kilisesi",
+          "San Sebastian Kilisesi"
+        ]
       },
       {
         "city": "Cebu",
-        "count": 23
+        "count": 25,
+        "top": [
+          "San Pedro Kalesi",
+          "Macellan Haçı",
+          "Santo Niño Bazilikası",
+          "Cebu Metropolitan Katedrali",
+          "Colon Caddesi",
+          "Cebu Taoist Tapınağı"
+        ]
       },
       {
         "city": "Vigan",
@@ -24463,7 +24527,7 @@
     "days": [
       [
         "Duşanbe",
-        "National Museum of Tajikistan",
+        "Tacikistan Eski Eserler Müzesi",
         "Dushanbe Flagpole",
         "Ajina Tepe’den esinlenen Buda kopyasını ve tarih salonlarını gör. Rudaki Parkı’ndaki 165 metrelik bayrak direğine araçla geç."
       ],
@@ -24475,7 +24539,7 @@
       ],
       [
         "Duşanbe",
-        "Haji Yaqub Mosque",
+        "Hacı Yakub Camii",
         "Mehrgon market (bazar)",
         "Turkuaz kubbeli camiyi ibadet dışındaki saatlerde ziyaret et. Araçla büyük kapalı pazara geçip kuru meyve ve ekmeklere bak."
       ]
@@ -24486,7 +24550,15 @@
     "maps": [
       {
         "city": "Duşanbe",
-        "count": 33
+        "count": 35,
+        "top": [
+          "Tacikistan Eski Eserler Müzesi",
+          "Ayni Opera ve Bale Tiyatrosu",
+          "Rudaki Park",
+          "Monument of Amir Ismail Samani",
+          "Tacikistan Ulusal Müzesi",
+          "Hacı Yakub Camii"
+        ]
       },
       {
         "city": "Hocend",

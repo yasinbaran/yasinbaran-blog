@@ -3,8 +3,8 @@
   "city": "Cebu",
   "about": "Macellan Haçı ve bazilikasıyla Visayas’ın merkezi.",
   "tour": [
-   "Magellan's Cross",
-   "Fort San Pedro"
+   "Macellan Haçı",
+   "San Pedro Kalesi"
   ],
   "groups": [
    [
@@ -12,46 +12,58 @@
     "#1565C0",
     [
      [
-      "Magellan's Cross",
+      "Macellan Haçı",
       10.29359,
       123.90195,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Fort San Pedro",
+      "San Pedro Kalesi",
       10.29253,
       123.90586,
-      "Tarihî yapı · Magellan's Cross ile arası yürüyerek 590 m."
+      "Tarihî yapı · Macellan Haçı ile arası yürüyerek 590 m."
      ],
      [
-      "Basilica of Santo Niño",
+      "Santo Niño Bazilikası",
       10.294019,
       123.901472,
-      "İbadethane · Magellan's Cross ile arası yürüyerek 100 m."
+      "İbadethane · Macellan Haçı ile arası yürüyerek 100 m."
      ],
      [
       "Cebu Provincial Museum",
       10.303611,
       123.906389,
-      "Müze · Magellan's Cross ile arası yürüyerek 1,5 km."
+      "Müze · Macellan Haçı ile arası yürüyerek 1,5 km."
      ],
      [
-      "The Chinese Taoist Temple",
+      "Cebu Taoist Tapınağı",
       10.333611,
       123.888056,
-      "İbadethane · Magellan's Cross ile arası yürüyerek 5,0 km."
+      "İbadethane · Jose R. Gullas Halad Museum ile arası yürüyerek 4,6 km."
      ],
      [
       "Jose R. Gullas Halad Museum",
       10.296973,
       123.902124,
-      "Müze · Magellan's Cross ile arası yürüyerek 460 m."
+      "Müze · Macellan Haçı ile arası yürüyerek 460 m."
      ],
      [
       "Yap-Sandiego Ancestral House",
       10.29929,
       123.90399,
-      "Gezi noktası · Magellan's Cross ile arası yürüyerek 780 m."
+      "Gezi noktası · Macellan Haçı ile arası yürüyerek 780 m."
+     ],
+     [
+      "Cebu Metropolitan Katedrali",
+      10.295814,
+      123.902869,
+      "İbadethane · Jose R. Gullas Halad Museum ile arası yürüyerek 180 m."
+     ],
+     [
+      "Colon Caddesi",
+      10.296744,
+      123.899014,
+      "Gezi noktası · Jose R. Gullas Halad Museum ile arası yürüyerek 370 m."
      ]
     ]
    ],
@@ -63,25 +75,25 @@
       "Cebu IT Park",
       10.3272,
       123.9063,
-      "Restoran · Magellan's Cross ile arası yürüyerek 4,2 km."
+      "Restoran · Jose R. Gullas Halad Museum ile arası yürüyerek 3,8 km."
      ],
      [
       "Orange Brutus",
       10.3107,
       123.8933,
-      "Restoran · Magellan's Cross ile arası yürüyerek 2,5 km."
+      "Restoran · Macellan Haçı ile arası yürüyerek 2,5 km."
      ],
      [
       "Alberto's Pizza",
       10.309,
       123.8912,
-      "Restoran · Magellan's Cross ile arası yürüyerek 2,5 km."
+      "Restoran · Macellan Haçı ile arası yürüyerek 2,5 km."
      ],
      [
       "Muvanz Pocherohan And Seafoods",
       10.311455,
       123.894959,
-      "Restoran · Magellan's Cross ile arası yürüyerek 2,5 km."
+      "Restoran · Macellan Haçı ile arası yürüyerek 2,5 km."
      ]
     ]
    ],
@@ -93,19 +105,19 @@
       "Yoyi's Cake and Pastries",
       10.311367,
       123.892994,
-      "Şekerleme dükkânı · Magellan's Cross ile arası yürüyerek 2,6 km."
+      "Şekerleme dükkânı · Macellan Haçı ile arası yürüyerek 2,6 km."
      ],
      [
       "Streetside Cafeteria",
       10.310164,
       123.886347,
-      "Kafe · Magellan's Cross ile arası yürüyerek 3,1 km."
+      "Kafe · Jose R. Gullas Halad Museum ile arası yürüyerek 2,9 km."
      ],
      [
       "Med Cafe and Resto",
       10.302099,
       123.886927,
-      "Kafe · Magellan's Cross ile arası yürüyerek 2,3 km."
+      "Kafe · Macellan Haçı ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -117,19 +129,19 @@
       "Muelle Osmeña Lighthouse",
       10.313528,
       123.948,
-      "Deniz feneri · Magellan's Cross ile arası yürüyerek 6,4 km."
+      "Deniz feneri · Jose R. Gullas Halad Museum ile arası yürüyerek 6,1 km."
      ],
      [
       "Beverly View",
       10.338483,
       123.888547,
-      "Seyir noktası · Magellan's Cross ile arası yürüyerek 5,8 km."
+      "Seyir noktası · Jose R. Gullas Halad Museum ile arası yürüyerek 5,4 km."
      ],
      [
       "Emerald Lake",
       10.357808,
       123.897479,
-      "Su kıyısı · Magellan's Cross ile arası yürüyerek 8,8 km."
+      "Su kıyısı · Jose R. Gullas Halad Museum ile arası yürüyerek 8,3 km."
      ]
     ]
    ],
@@ -141,19 +153,19 @@
       "Cebu Business Park",
       10.315833,
       123.911389,
-      "Park · Magellan's Cross ile arası yürüyerek 3,4 km."
+      "Park · Jose R. Gullas Halad Museum ile arası yürüyerek 3,1 km."
      ],
      [
       "Eukarisyiya Garden",
       10.308866,
       123.898133,
-      "Bahçe · Magellan's Cross ile arası yürüyerek 2,0 km."
+      "Bahçe · Macellan Haçı ile arası yürüyerek 2,0 km."
      ],
      [
       "Cebu Ocean Park",
       10.28105,
       123.87834,
-      "Park · Magellan's Cross ile arası yürüyerek 3,7 km."
+      "Park · Macellan Haçı ile arası yürüyerek 3,7 km."
      ]
     ]
    ],
@@ -165,19 +177,19 @@
       "Carbon Market",
       10.2914,
       123.9,
-      "Pazar · Magellan's Cross ile arası yürüyerek 480 m."
+      "Pazar · Macellan Haçı ile arası yürüyerek 480 m."
      ],
      [
       "Pasil Fish Market",
       10.289643,
       123.891417,
-      "Pazar · Magellan's Cross ile arası yürüyerek 1,6 km."
+      "Pazar · Macellan Haçı ile arası yürüyerek 1,6 km."
      ],
      [
       "Robinson Mall Fuente",
       10.30925,
       123.89385,
-      "Alışveriş merkezi · Magellan's Cross ile arası yürüyerek 2,3 km."
+      "Alışveriş merkezi · Macellan Haçı ile arası yürüyerek 2,3 km."
      ]
     ]
    ]

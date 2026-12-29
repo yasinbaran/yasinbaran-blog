@@ -3,8 +3,8 @@
   "city": "Gümrü",
   "about": "Kara taş evleri ve usta atölyeleriyle ülkenin ikinci şehri.",
   "tour": [
-   "Sev Berd",
-   "Gallery of Mariam and Eranuhi Aslamazyan Sisters"
+   "Kara Kale",
+   "Aslamazyan Kardeşler Galerisi"
   ],
   "groups": [
    [
@@ -12,46 +12,52 @@
     "#1565C0",
     [
      [
-      "Sev Berd",
+      "Kara Kale",
       40.7822,
       43.8253,
       "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
-      "Museum of National Architecture and Urban Life",
+      "Dzitoghtsyan Müzesi",
       40.7813,
       43.8456,
-      "Müze · Sev Berd ile arası yürüyerek 2,7 km."
+      "Müze · Kara Kale ile arası yürüyerek 2,7 km."
      ],
      [
-      "Gallery of Mariam and Eranuhi Aslamazyan Sisters",
+      "Aslamazyan Kardeşler Galerisi",
       40.786246,
       43.840955,
-      "Sanat galerisi · Sev Berd ile arası yürüyerek 1,9 km."
+      "Sanat galerisi · Kara Kale ile arası yürüyerek 1,9 km."
      ],
      [
-      "Town Square",
+      "Vartanants Meydanı",
       40.7853,
       43.8417,
-      "Gezi noktası · Sev Berd ile arası yürüyerek 2,0 km."
+      "Gezi noktası · Kara Kale ile arası yürüyerek 2,0 km."
      ],
      [
       "Kutsal Kurtarıcı Kilisesi, Gümrü",
       40.7842,
       43.8414,
-      "İbadethane · Sev Berd ile arası yürüyerek 2,1 km."
+      "İbadethane · Kara Kale ile arası yürüyerek 2,1 km."
      ],
      [
       "Avetik İsahakyan Heykeli",
       40.79022,
       43.845707,
-      "Anıt · Sev Berd ile arası yürüyerek 2,9 km."
+      "Anıt · Kara Kale ile arası yürüyerek 2,9 km."
      ],
      [
       "Hovhannes Shiraz Ev-Müzesi",
       40.787619,
       43.843169,
-      "Müze · Sev Berd ile arası yürüyerek 2,2 km."
+      "Müze · Kara Kale ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Yedi Yara Katedrali",
+      40.7861,
+      43.8422,
+      "İbadethane · Vartanants Meydanı ile arası yürüyerek 120 m."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "Ponchik-monchik",
       40.79044,
       43.84636,
-      "Restoran · Sev Berd ile arası yürüyerek 2,8 km."
+      "Restoran · Kara Kale ile arası yürüyerek 2,8 km."
      ],
      [
       "Tashir Pizza",
       40.791991,
       43.846334,
-      "Restoran · Sev Berd ile arası yürüyerek 3,0 km."
+      "Restoran · Kara Kale ile arası yürüyerek 3,0 km."
      ],
      [
       "Yaghli House",
       40.786519,
       43.843708,
-      "Restoran · Sev Berd ile arası yürüyerek 2,1 km."
+      "Restoran · Kara Kale ile arası yürüyerek 2,1 km."
      ],
      [
       "Herbs and Honey",
       40.78627,
       43.843556,
-      "Restoran · Sev Berd ile arası yürüyerek 2,1 km."
+      "Restoran · Kara Kale ile arası yürüyerek 2,1 km."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Loft",
       40.787016,
       43.846752,
-      "Kafe · Sev Berd ile arası yürüyerek 2,4 km."
+      "Kafe · Kara Kale ile arası yürüyerek 2,4 km."
      ],
      [
       "\"Anusharan\"",
       40.792812,
       43.8479,
-      "Kafe · Sev Berd ile arası yürüyerek 3,3 km."
+      "Kafe · Vartanants Meydanı ile arası yürüyerek 1,4 km."
      ],
      [
       "Piano",
       40.783401,
       43.840604,
-      "Kafe · Sev Berd ile arası yürüyerek 2,1 km."
+      "Kafe · Kara Kale ile arası yürüyerek 2,1 km."
      ]
     ]
    ],
@@ -117,19 +123,19 @@
       "Bagratunyats Park",
       40.787739,
       43.845829,
-      "Park · Sev Berd ile arası yürüyerek 2,4 km."
+      "Park · Kara Kale ile arası yürüyerek 2,4 km."
      ],
      [
       "theater park",
       40.790773,
       43.845727,
-      "Park · Sev Berd ile arası yürüyerek 2,9 km."
+      "Park · Kara Kale ile arası yürüyerek 2,9 km."
      ],
      [
       "Friendship Park",
       40.80534,
       43.851151,
-      "Park · Sev Berd ile arası yürüyerek 4,8 km."
+      "Park · Vartanants Meydanı ile arası yürüyerek 2,9 km."
      ]
     ]
    ],
@@ -141,19 +147,19 @@
       "Gyumri Central Market",
       40.783661,
       43.84371,
-      "Pazar · Sev Berd ile arası yürüyerek 2,3 km."
+      "Pazar · Kara Kale ile arası yürüyerek 2,3 km."
      ],
      [
       "Karo Market",
       40.778145,
       43.854589,
-      "Pazar · Sev Berd ile arası yürüyerek 14,4 km."
+      "Pazar · Kara Kale ile arası yürüyerek 14,4 km."
      ],
      [
       "Aida's Market",
       40.777934,
       43.857422,
-      "Pazar · Sev Berd ile arası yürüyerek 14,5 km."
+      "Pazar · Kara Kale ile arası yürüyerek 14,5 km."
      ]
     ]
    ]
@@ -383,7 +389,19 @@
       "Alex and Marie Manoogian Treasury House",
       40.161292,
       44.288497,
-      "Gezi noktası · Azize Hripsime Kilisesi ile arası yürüyerek 3,2 km."
+      "Gezi noktası · Catholicosal Museum ile arası yürüyerek 230 m."
+     ],
+     [
+      "Eçmiadzin Katedrali",
+      40.161861,
+      44.291,
+      "İbadethane · Catholicosal Museum ile arası yürüyerek 110 m."
+     ],
+     [
+      "Zvartnots Katedrali",
+      40.1597,
+      44.3366,
+      "İbadethane · Azize Hripsime Kilisesi ile arası yürüyerek 8,5 km."
      ]
     ]
    ],
@@ -449,7 +467,7 @@
       "\"Antar\"",
       40.156491,
       44.286844,
-      "Park · Azize Hripsime Kilisesi ile arası yürüyerek 3,1 km."
+      "Park · Catholicosal Museum ile arası yürüyerek 1,1 km."
      ]
     ]
    ],

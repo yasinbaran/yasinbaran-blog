@@ -4,16 +4,16 @@
     "#1565C0",
     [
       [
-        "History Museum of Armenia",
+        "Ermenistan Tarih Müzesi",
         40.1789,
         44.5137,
-        "Gezi noktası · Republic Square ile arası yürüyerek 410 m."
+        "Gezi noktası · Cumhuriyet Meydanı ile arası yürüyerek 410 m."
       ],
       [
         "St Gregory the Illuminator Cathedral",
         40.171944,
         44.516667,
-        "Gezi noktası · Republic Square ile arası yürüyerek 960 m."
+        "Gezi noktası · Cumhuriyet Meydanı ile arası yürüyerek 960 m."
       ],
       [
         "Saint Sarkis Cathedral",
@@ -25,7 +25,7 @@
         "The Yerevan History Museum",
         40.174332,
         44.503446,
-        "Gezi noktası · Republic Square ile arası yürüyerek 930 m."
+        "Gezi noktası · Cumhuriyet Meydanı ile arası yürüyerek 930 m."
       ],
       [
         "Cascade Memorial to the Victims of Soviet Repression",
@@ -74,6 +74,24 @@
         40.193353,
         44.515722,
         "Gezi noktası · Zodiac Fountain of Aznavour Square ile arası yürüyerek 1,6 km."
+      ],
+      [
+        "Matenadaran",
+        40.19207,
+        44.52113,
+        "Gezi noktası · Cafesjian Museum of Modern Art ile arası yürüyerek 580 m."
+      ],
+      [
+        "Gök Cami",
+        40.1781,
+        44.5056,
+        "İbadethane · Saint Sarkis Cathedral ile arası yürüyerek 520 m."
+      ],
+      [
+        "Erebuni Kalesi",
+        40.140647,
+        44.537949,
+        "Tarihî yapı · Train Station and Sasuntsi David Statue ile arası yürüyerek 4,2 km."
       ]
     ]
   ],
@@ -151,13 +169,13 @@
         "Zodiac Fountain of Aznavour Square",
         40.18162,
         44.51686,
-        "Gezi noktası · History Museum of Armenia ile arası yürüyerek 480 m."
+        "Gezi noktası · Ermenistan Tarih Müzesi ile arası yürüyerek 480 m."
       ],
       [
-        "Republic Square",
+        "Cumhuriyet Meydanı",
         40.177525,
         44.512572,
-        "Gezi noktası · History Museum of Armenia ile arası yürüyerek 410 m."
+        "Gezi noktası · Ermenistan Tarih Müzesi ile arası yürüyerek 410 m."
       ],
       [
         "Freedom (or Theatrical) Square",
@@ -181,7 +199,7 @@
         "2,750 fountains of Shahumyan Park",
         40.176874,
         44.511238,
-        "Park · Republic Square ile arası yürüyerek 190 m."
+        "Park · Cumhuriyet Meydanı ile arası yürüyerek 190 m."
       ],
       [
         "Fountains of Saryan Post Park",
@@ -205,7 +223,7 @@
         "Vernissage",
         40.176111,
         44.517898,
-        "Alışveriş · History Museum of Armenia ile arası yürüyerek 650 m."
+        "Alışveriş · Ermenistan Tarih Müzesi ile arası yürüyerek 650 m."
       ],
       [
         "Covered Market",

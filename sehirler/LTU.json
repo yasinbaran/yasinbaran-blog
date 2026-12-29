@@ -205,7 +205,7 @@
   "city": "Klaipėda",
   "about": "Eski Prusya dokusunu taşıyan, Kuron Kıstağı’na feribotların kalktığı liman kenti.",
   "tour": [
-   "Klaipėda Castle",
+   "Klaipėda Kalesi",
    "St. John's Church"
   ],
   "groups": [
@@ -214,7 +214,7 @@
     "#1565C0",
     [
      [
-      "Klaipėda Castle",
+      "Klaipėda Kalesi",
       55.705556,
       21.128889,
       "Tarihî yapı · Şehir turunun başlangıcı."
@@ -223,37 +223,37 @@
       "Lithuanian Sea Museum",
       55.7168,
       21.0999,
-      "Müze · Klaipėda Castle ile arası yürüyerek 3,4 km."
+      "Müze · Klaipėda Kalesi ile arası yürüyerek 3,4 km."
      ],
      [
       "The History Museum of Lithuania Minor",
       55.70736,
       21.1347,
-      "Müze · Klaipėda Castle ile arası yürüyerek 660 m."
+      "Müze · Klaipėda Kalesi ile arası yürüyerek 660 m."
      ],
      [
       "The Clock and Watch Museum",
       55.711944,
       21.133889,
-      "Müze · Klaipėda Castle ile arası yürüyerek 1,3 km."
+      "Müze · Klaipėda Kalesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Pranas Domšaitis Gallery",
       55.7146,
       21.1402,
-      "Müze · Klaipėda Castle ile arası yürüyerek 1,8 km."
+      "Müze · Klaipėda Kalesi ile arası yürüyerek 1,8 km."
      ],
      [
       "The Blacksmith Museum",
       55.7067,
       21.136992,
-      "Müze · Klaipėda Castle ile arası yürüyerek 660 m."
+      "Müze · Klaipėda Kalesi ile arası yürüyerek 660 m."
      ],
      [
       "St. John's Church",
       55.709576,
       21.136703,
-      "İbadethane · Klaipėda Castle ile arası yürüyerek 950 m."
+      "İbadethane · Klaipėda Kalesi ile arası yürüyerek 950 m."
      ]
     ]
    ],
@@ -265,25 +265,25 @@
       "Grynas Maistas",
       55.702168,
       21.140077,
-      "Restoran · Klaipėda Castle ile arası yürüyerek 990 m."
+      "Restoran · Klaipėda Kalesi ile arası yürüyerek 990 m."
      ],
      [
       "CaCa",
       55.697397,
       21.119472,
-      "Restoran · Klaipėda Castle ile arası yürüyerek 3,1 km."
+      "Restoran · Klaipėda Kalesi ile arası yürüyerek 3,1 km."
      ],
      [
       "Čili pica",
       55.697784,
       21.147593,
-      "Restoran · Klaipėda Castle ile arası yürüyerek 1,8 km."
+      "Restoran · Klaipėda Kalesi ile arası yürüyerek 1,8 km."
      ],
      [
       "Juodasis varnas",
       55.698679,
       21.14594,
-      "Restoran · Klaipėda Castle ile arası yürüyerek 1,6 km."
+      "Restoran · Klaipėda Kalesi ile arası yürüyerek 1,6 km."
      ]
     ]
    ],
@@ -295,19 +295,19 @@
       "UAB „Javinė“",
       55.695426,
       21.139927,
-      "Fırın · Klaipėda Castle ile arası yürüyerek 1,6 km."
+      "Fırın · Klaipėda Kalesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Palva",
       55.701052,
       21.116924,
-      "Kafe · Klaipėda Castle ile arası yürüyerek 2,5 km."
+      "Kafe · Klaipėda Kalesi ile arası yürüyerek 2,5 km."
      ],
      [
       "Agluona",
       55.691931,
       21.146729,
-      "Fırın · Klaipėda Castle ile arası yürüyerek 2,2 km."
+      "Fırın · Klaipėda Kalesi ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -316,22 +316,22 @@
     "#F57C00",
     [
      [
-      "Klaipėda Lighthouse",
+      "Klaipėda Deniz Feneri",
       55.727222,
       21.095278,
-      "Deniz feneri · Klaipėda Castle ile arası yürüyerek 6,0 km."
+      "Deniz feneri · Klaipėda Kalesi ile arası yürüyerek 6,0 km."
      ],
      [
       "White lighthouse",
       55.730413,
       21.08036,
-      "Deniz feneri · Klaipėda Castle ile arası yürüyerek 6,4 km."
+      "Deniz feneri · Klaipėda Kalesi ile arası yürüyerek 6,4 km."
      ],
      [
       "South Pier",
       55.7264,
       21.0813,
-      "Seyir noktası · Klaipėda Castle ile arası yürüyerek 5,0 km."
+      "Seyir noktası · Klaipėda Kalesi ile arası yürüyerek 5,0 km."
      ]
     ]
    ],
@@ -340,22 +340,22 @@
     "#2E7D32",
     [
      [
-      "Klaipeda Sculpture Park",
+      "Klaipėda Heykel Parkı",
       55.716667,
       21.141667,
-      "Bahçe · Klaipėda Castle ile arası yürüyerek 2,1 km."
+      "Bahçe · Klaipėda Kalesi ile arası yürüyerek 2,1 km."
      ],
      [
       "Danės skveras",
       55.711486,
       21.137443,
-      "Park · Klaipėda Castle ile arası yürüyerek 1,4 km."
+      "Park · Klaipėda Kalesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Ferdinando aikštė-skveras",
       55.713314,
       21.124874,
-      "Park · Klaipėda Castle ile arası yürüyerek 1,4 km."
+      "Park · Klaipėda Kalesi ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -367,19 +367,19 @@
       "Akropolis",
       55.69302,
       21.15636,
-      "Alışveriş · Klaipėda Castle ile arası yürüyerek 2,6 km."
+      "Alışveriş · Klaipėda Kalesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Old Market",
       55.705901,
       21.137025,
-      "Pazar · Klaipėda Castle ile arası yürüyerek 660 m."
+      "Pazar · Klaipėda Kalesi ile arası yürüyerek 660 m."
      ],
      [
       "Saturn",
       55.70539,
       21.142362,
-      "Mağaza · Klaipėda Castle ile arası yürüyerek 1,1 km."
+      "Mağaza · Klaipėda Kalesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ]

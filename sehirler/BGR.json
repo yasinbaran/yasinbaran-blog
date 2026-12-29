@@ -347,7 +347,7 @@
   "city": "Varna",
   "about": "Deniz Bahçesi ve dünyanın en eski işlenmiş altınlarını sergileyen müzesiyle Karadeniz kenti.",
   "tour": [
-   "Archaeological Museum",
+   "Varna Arkeoloji Müzesi",
    "Meryem Ana Katedrali"
   ],
   "groups": [
@@ -356,7 +356,7 @@
     "#1565C0",
     [
      [
-      "Archaeological Museum",
+      "Varna Arkeoloji Müzesi",
       43.207512,
       27.915039,
       "Müze · Şehir turunun başlangıcı."
@@ -365,37 +365,37 @@
       "Varna Aquarium",
       43.2014,
       27.9225,
-      "Gezi noktası · Archaeological Museum ile arası yürüyerek 1,2 km."
+      "Gezi noktası · Varna Arkeoloji Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Naval Museum",
       43.200278,
       27.921389,
-      "Müze · Archaeological Museum ile arası yürüyerek 1,3 km."
+      "Müze · Varna Arkeoloji Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
-      "Roman Thermae in Varna",
+      "Roma Hamamları",
       43.2,
       27.918056,
-      "Müze · Archaeological Museum ile arası yürüyerek 1,0 km."
+      "Müze · Varna Arkeoloji Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "Meryem Ana Katedrali",
       43.205278,
       27.91,
-      "İbadethane · Archaeological Museum ile arası yürüyerek 700 m."
+      "İbadethane · Varna Arkeoloji Müzesi ile arası yürüyerek 700 m."
      ],
      [
-      "Draçki",
+      "Drazki Müze Gemisi",
       43.2,
       27.916667,
-      "Müze · Archaeological Museum ile arası yürüyerek 910 m."
+      "Müze · Varna Arkeoloji Müzesi ile arası yürüyerek 910 m."
      ],
      [
       "Independence Square",
       43.20383,
       27.91268,
-      "Gezi noktası · Archaeological Museum ile arası yürüyerek 560 m."
+      "Gezi noktası · Varna Arkeoloji Müzesi ile arası yürüyerek 560 m."
      ]
     ]
    ],
@@ -407,25 +407,25 @@
       "Restorant Trifon Zarezan",
       43.204059,
       27.914453,
-      "Restoran · Archaeological Museum ile arası yürüyerek 520 m."
+      "Restoran · Varna Arkeoloji Müzesi ile arası yürüyerek 520 m."
      ],
      [
       "Korean cuisine \"Kimbap\"",
       43.205419,
       27.913409,
-      "Restoran · Archaeological Museum ile arası yürüyerek 390 m."
+      "Restoran · Varna Arkeoloji Müzesi ile arası yürüyerek 390 m."
      ],
      [
       "Arrest Bar Billiard",
       43.197803,
       27.916434,
-      "Restoran · Archaeological Museum ile arası yürüyerek 1,3 km."
+      "Restoran · Varna Arkeoloji Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Nord",
       43.204218,
       27.925727,
-      "Restoran · Archaeological Museum ile arası yürüyerek 1,2 km."
+      "Restoran · Varna Arkeoloji Müzesi ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -437,19 +437,19 @@
       "The Social Teahouse",
       43.201963,
       27.91513,
-      "Kafe · Archaeological Museum ile arası yürüyerek 740 m."
+      "Kafe · Varna Arkeoloji Müzesi ile arası yürüyerek 740 m."
      ],
      [
       "Endorfino",
       43.20568,
       27.919242,
-      "Şekerleme dükkânı · Archaeological Museum ile arası yürüyerek 510 m."
+      "Şekerleme dükkânı · Varna Arkeoloji Müzesi ile arası yürüyerek 510 m."
      ],
      [
       "Nemo",
       43.193202,
       27.921147,
-      "Kafe · Archaeological Museum ile arası yürüyerek 1,9 km."
+      "Kafe · Varna Arkeoloji Müzesi ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -461,19 +461,19 @@
       "Cape Galata",
       43.169722,
       27.943611,
-      "Seyir noktası · Archaeological Museum ile arası yürüyerek 60,8 km."
+      "Seyir noktası · Varna Arkeoloji Müzesi ile arası yürüyerek 60,8 km."
      ],
      [
       "Euxinograd Lighthouse",
       43.216671,
       27.986856,
-      "Deniz feneri · Archaeological Museum ile kuş uçuşu yaklaşık 5,9 km mesafede."
+      "Deniz feneri · Varna Arkeoloji Müzesi ile kuş uçuşu yaklaşık 5,9 km mesafede."
      ],
      [
       "BEACH BAR SELFIE",
       43.205477,
       27.926774,
-      "Seyir noktası · Archaeological Museum ile arası yürüyerek 1,3 km."
+      "Seyir noktası · Varna Arkeoloji Müzesi ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -482,22 +482,22 @@
     "#2E7D32",
     [
      [
-      "Sea Garden",
+      "Deniz Bahçesi",
       43.211389,
       27.939444,
-      "Park · Archaeological Museum ile arası yürüyerek 2,5 km."
+      "Park · Varna Arkeoloji Müzesi ile arası yürüyerek 2,5 km."
      ],
      [
       "Grand entrance to the Sea Garden",
       43.203867,
       27.922195,
-      "Bahçe · Archaeological Museum ile arası yürüyerek 830 m."
+      "Bahçe · Varna Arkeoloji Müzesi ile arası yürüyerek 830 m."
      ],
      [
       "Bulgarian-Soviet friendship monument",
       43.218944,
       27.949064,
-      "Park · Archaeological Museum ile arası yürüyerek 3,7 km."
+      "Park · Varna Arkeoloji Müzesi ile arası yürüyerek 3,7 km."
      ]
     ]
    ],
@@ -509,19 +509,19 @@
       "China Town",
       43.208941,
       27.903943,
-      "Mağaza · Archaeological Museum ile arası yürüyerek 1,4 km."
+      "Mağaza · Varna Arkeoloji Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Candle Starion",
       43.203815,
       27.917182,
-      "Hediyelik eşya · Archaeological Museum ile arası yürüyerek 680 m."
+      "Hediyelik eşya · Varna Arkeoloji Müzesi ile arası yürüyerek 680 m."
      ],
      [
       "Helikon",
       43.20579,
       27.920079,
-      "Kitapçı · Archaeological Museum ile arası yürüyerek 570 m."
+      "Kitapçı · Varna Arkeoloji Müzesi ile arası yürüyerek 570 m."
      ]
     ]
    ]
