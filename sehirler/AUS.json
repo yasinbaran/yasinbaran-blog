@@ -223,7 +223,7 @@
       "Queensland Üniversitesi",
       -27.495407,
       153.011998,
-      "Gezi noktası · Museum of Brisbane ile arası yürüyerek 5,6 km."
+      "Gezi noktası · Wheel of Brisbane ile arası yürüyerek 4,6 km."
      ],
      [
       "Cathedral of St. Stephen",
@@ -238,7 +238,7 @@
       "Sanat galerisi · Museum of Brisbane ile arası yürüyerek 1,3 km."
      ],
      [
-      "Gallery of Modern Art",
+      "Modern Sanat Galerisi (GOMA)",
       -27.4705,
       153.01714,
       "Sanat galerisi · Museum of Brisbane ile arası yürüyerek 1,4 km."
@@ -248,6 +248,24 @@
       -27.4753,
       153.021,
       "Gezi noktası · Museum of Brisbane ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "South Bank Parkı",
+      -27.4787,
+      153.023,
+      "Gezi noktası · Wheel of Brisbane ile arası yürüyerek 490 m."
+     ],
+     [
+      "Queensland Müzesi",
+      -27.473173,
+      153.017423,
+      "Müze · Queensland Art Gallery ile arası yürüyerek 340 m."
+     ],
+     [
+      "Lone Pine Koala Barınağı",
+      -27.5329,
+      152.969,
+      "Gezi noktası · Mount Coot-tha ile arası yürüyerek 7,5 km."
      ]
     ]
    ],
@@ -313,7 +331,7 @@
       "Mount Coot-tha",
       -27.48512,
       152.95917,
-      "Seyir noktası · Museum of Brisbane ile arası yürüyerek 9,0 km."
+      "Seyir noktası · Queensland Art Gallery ile arası yürüyerek 8,6 km."
      ],
      [
       "Story Bridge view",
@@ -326,6 +344,12 @@
       -27.462186,
       153.017793,
       "Seyir noktası · Museum of Brisbane ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Story Köprüsü",
+      -27.463752,
+      153.035699,
+      "Seyir noktası · Story Bridge view ile arası yürüyerek 890 m."
      ]
     ]
    ],
@@ -334,7 +358,7 @@
     "#2E7D32",
     [
      [
-      "City Botanic Gardens",
+      "Brisbane Şehir Botanik Bahçesi",
       -27.476,
       153.03,
       "Bahçe · Museum of Brisbane ile arası yürüyerek 1,2 km."
@@ -343,7 +367,7 @@
       "Brisbane Botanic Gardens Mt Coot-tha",
       -27.478,
       152.974,
-      "Bahçe · Museum of Brisbane ile arası yürüyerek 6,4 km."
+      "Bahçe · Mount Coot-tha ile arası yürüyerek 2,3 km."
      ],
      [
       "Cathedral Square",
@@ -384,7 +408,7 @@
   "about": "Kings Park’tan Swan Nehri’ne bakan batı kıyısı kenti.",
   "tour": [
    "Central Park",
-   "Art Gallery of Western Australia"
+   "Batı Avustralya Sanat Galerisi"
   ],
   "groups": [
    [
@@ -398,7 +422,7 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Perth Mint",
+      "Perth Darphanesi",
       -31.957276,
       115.869175,
       "Gezi noktası · Central Park ile arası yürüyerek 1,4 km."
@@ -410,7 +434,7 @@
       "İbadethane · Central Park ile arası yürüyerek 650 m."
      ],
      [
-      "Art Gallery of Western Australia",
+      "Batı Avustralya Sanat Galerisi",
       -31.950588,
       115.860943,
       "Müze · Central Park ile arası yürüyerek 820 m."
@@ -422,7 +446,7 @@
       "Tiyatro · Central Park ile arası yürüyerek 2,3 km."
      ],
      [
-      "St Mary's Cathedral, Perth",
+      "Azize Meryem Katedrali",
       -31.955368,
       115.866437,
       "İbadethane · Central Park ile arası yürüyerek 1,2 km."
@@ -432,6 +456,12 @@
       -31.95985,
       115.8795,
       "Gezi noktası · Central Park ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "WA Museum Boola Bardip",
+      -31.949629,
+      115.862402,
+      "Müze · Batı Avustralya Sanat Galerisi ile arası yürüyerek 290 m."
      ]
     ]
    ],
@@ -503,7 +533,7 @@
       "Galup",
       -31.9294,
       115.8265,
-      "Seyir noktası · Central Park ile arası yürüyerek 5,2 km."
+      "Seyir noktası · Bishops Gardens ile arası yürüyerek 5,0 km."
      ],
      [
       "Herdsman Lake",
@@ -534,6 +564,12 @@
       -31.954538,
       115.851141,
       "Park · Central Park ile arası yürüyerek 630 m."
+     ],
+     [
+      "Perth Hayvanat Bahçesi",
+      -31.975561,
+      115.852216,
+      "Park · Bishops Gardens ile arası yürüyerek 3,1 km."
      ]
     ]
    ],
@@ -568,7 +604,7 @@
   "about": "Merkez Pazarı ve park halkasıyla şarap bölgesine açılan şehir.",
   "tour": [
    "Güney Avustralya Sanat Galerisi",
-   "Adelaide Botanic Garden"
+   "Adelaide Botanik Bahçesi"
   ],
   "groups": [
    [
@@ -582,7 +618,7 @@
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "South Australian Museum",
+      "Güney Avustralya Müzesi",
       -34.92049,
       138.60319,
       "Müze · Güney Avustralya Sanat Galerisi ile arası yürüyerek 80 m."
@@ -600,7 +636,7 @@
       "İbadethane · Güney Avustralya Sanat Galerisi ile arası yürüyerek 1,2 km."
      ],
      [
-      "Migration Museum",
+      "Göç Müzesi",
       -34.9198,
       138.602,
       "Müze · Güney Avustralya Sanat Galerisi ile arası yürüyerek 250 m."
@@ -612,7 +648,7 @@
       "İbadethane · Güney Avustralya Sanat Galerisi ile arası yürüyerek 2,4 km."
      ],
      [
-      "St Peter's Cathedral",
+      "Aziz Petrus Katedrali",
       -34.91278,
       138.598119,
       "İbadethane · Güney Avustralya Sanat Galerisi ile arası yürüyerek 1,2 km."
@@ -696,7 +732,7 @@
     "#2E7D32",
     [
      [
-      "Adelaide Botanic Garden",
+      "Adelaide Botanik Bahçesi",
       -34.9175,
       138.6125,
       "Bahçe · Güney Avustralya Sanat Galerisi ile arası yürüyerek 1,2 km."
@@ -712,6 +748,12 @@
       -34.927847,
       138.602008,
       "Park · Güney Avustralya Sanat Galerisi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Adelaide Hayvanat Bahçesi",
+      -34.914089,
+      138.605794,
+      "Park · Torrens Lake ile arası yürüyerek 880 m."
      ]
     ]
    ],

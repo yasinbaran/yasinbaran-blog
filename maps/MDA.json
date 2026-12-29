@@ -7,13 +7,13 @@
         "National Archaeology & History Museum",
         47.023542,
         28.826778,
-        "Gezi noktası · Ștefan cel Mare Monument ile arası yürüyerek 390 m."
+        "Gezi noktası · Büyük Ștefan Anıtı ile arası yürüyerek 390 m."
       ],
       [
-        "National Museum of Fine Arts",
+        "Moldova Ulusal Sanat Müzesi",
         47.028333,
         28.825556,
-        "Gezi noktası · Ștefan cel Mare Monument ile arası yürüyerek 510 m."
+        "Gezi noktası · Büyük Ștefan Anıtı ile arası yürüyerek 510 m."
       ],
       [
         "Pushkin Museum",
@@ -31,7 +31,7 @@
         "Parcul Dendrariu",
         47.032849,
         28.810009,
-        "Gezi noktası · National Museum of Fine Arts ile arası yürüyerek 1,7 km."
+        "Gezi noktası · Moldova Ulusal Sanat Müzesi ile arası yürüyerek 1,7 km."
       ],
       [
         "National Museum of Romanian Literature",
@@ -43,7 +43,7 @@
         "Rose Valley",
         47.004167,
         28.852222,
-        "Gezi noktası · National Archaeology & History Museum ile arası yürüyerek 3,2 km."
+        "Gezi noktası · Muzeul de Istorie al Ministerului Afacerilor Interne ile arası yürüyerek 2,5 km."
       ],
       [
         "Moldova Ulusal Tarih Müzesi",
@@ -62,6 +62,18 @@
         47.020002,
         28.838591,
         "Müze · Cathedral Park ile arası yürüyerek 840 m."
+      ],
+      [
+        "İsa’nın Doğuşu Katedrali",
+        47.026056,
+        28.834528,
+        "İbadethane · Cathedral Park ile arası yürüyerek 30 m."
+      ],
+      [
+        "Ciuflea Manastırı",
+        47.0127,
+        28.8467,
+        "İbadethane · Muzeul de Istorie al Ministerului Afacerilor Interne ile arası yürüyerek 1,2 km."
       ]
     ]
   ],
@@ -73,7 +85,7 @@
         "Gălbenuș",
         47.022046,
         28.831647,
-        "Restoran · Ștefan cel Mare Monument ile arası yürüyerek 550 m."
+        "Restoran · Büyük Ștefan Anıtı ile arası yürüyerek 550 m."
       ],
       [
         "Foișor",
@@ -109,25 +121,25 @@
         "Coffee Like",
         47.025678,
         28.831451,
-        "Kafe · Ștefan cel Mare Monument ile arası yürüyerek 140 m."
+        "Kafe · Büyük Ștefan Anıtı ile arası yürüyerek 140 m."
       ],
       [
         "Pao Pao",
         47.026062,
         28.83144,
-        "Kafe · Ștefan cel Mare Monument ile arası yürüyerek 150 m."
+        "Kafe · Büyük Ștefan Anıtı ile arası yürüyerek 150 m."
       ],
       [
         "REd Rabbit",
         47.025904,
         28.830931,
-        "Kafe · Ștefan cel Mare Monument ile arası yürüyerek 80 m."
+        "Kafe · Büyük Ștefan Anıtı ile arası yürüyerek 80 m."
       ],
       [
         "CoffeeMolka",
         47.02359,
         28.83019,
-        "Kafe · Ștefan cel Mare Monument ile arası yürüyerek 290 m."
+        "Kafe · Büyük Ștefan Anıtı ile arası yürüyerek 290 m."
       ],
       [
         "SKULL COFFEE",
@@ -142,13 +154,13 @@
     "#F57C00",
     [
       [
-        "Ștefan cel Mare Monument",
+        "Büyük Ștefan Anıtı",
         47.0255,
         28.8303,
         "Gezi noktası · Cathedral Park ile arası yürüyerek 380 m."
       ],
       [
-        "Chișinău Water Tower",
+        "Kişinev Su Kulesi",
         47.019306,
         28.822222,
         "Gezi noktası · Garden of the National Museum of Ethnography and Natural History ile arası yürüyerek 560 m."
@@ -157,7 +169,7 @@
         "Monument to the Victims of the Soviet Occupation",
         47.024317,
         28.832003,
-        "Anıt · Ștefan cel Mare Monument ile arası yürüyerek 210 m."
+        "Anıt · Büyük Ștefan Anıtı ile arası yürüyerek 210 m."
       ],
       [
         "Monumentul „Un Ban”",
@@ -175,7 +187,7 @@
         "Cathedral Park",
         47.02591,
         28.8343,
-        "Park · Ștefan cel Mare Monument ile arası yürüyerek 380 m."
+        "Park · Büyük Ștefan Anıtı ile arası yürüyerek 380 m."
       ],
       [
         "Valea Morilor Park",

@@ -240,7 +240,7 @@ def city_cover(code, guide, city):
 
 
 # Karadan gidilmeyen duraklar ve aralar: "araçla git" yerine tekne yazar.
-BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', ('Luksor Tapınağı', 'Memnon Heykelleri')}
+BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', ('Luksor Tapınağı', 'Memnon Heykelleri')}
 
 
 def city_article(code, guide, city, groups, dil):

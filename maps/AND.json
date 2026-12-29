@@ -10,7 +10,7 @@
         "Gezi noktası · Parc Central, Andorra la Vella ile arası yürüyerek 560 m."
       ],
       [
-        "Church of Saint Stephen",
+        "Sant Esteve Kilisesi",
         42.507224,
         1.521692,
         "Gezi noktası · Casa de la Vall ile arası yürüyerek 330 m."
@@ -25,7 +25,7 @@
         "Casa de la Vall",
         42.506617,
         1.518333,
-        "Gezi noktası · Church of Saint Stephen ile arası yürüyerek 330 m."
+        "Gezi noktası · Sant Esteve Kilisesi ile arası yürüyerek 330 m."
       ],
       [
         "Escaldes-Engordany Art Centre",
@@ -52,7 +52,7 @@
         "Gezi noktası · Prat del Roure ile arası yürüyerek 840 m."
       ],
       [
-        "Sant Miquel d’Engolasters",
+        "Sant Miquel d’Engolasters Kilisesi",
         42.51148,
         1.56045,
         "Gezi noktası · Prat del Roure ile arası yürüyerek 4,0 km."
@@ -62,6 +62,12 @@
         42.508386,
         1.53483,
         "Müze · Prat del Roure ile arası yürüyerek 450 m."
+      ],
+      [
+        "Santa Coloma Kilisesi",
+        42.4942,
+        1.4976,
+        "İbadethane · Casa de la Vall ile arası yürüyerek 2,5 km."
       ]
     ]
   ],
@@ -91,7 +97,7 @@
         "L'Alternativa",
         42.508195,
         1.521789,
-        "Restoran · Church of Saint Stephen ile arası yürüyerek 360 m."
+        "Restoran · Sant Esteve Kilisesi ile arası yürüyerek 360 m."
       ],
       [
         "Pizzeria La Piazza",
@@ -115,13 +121,13 @@
         "Sushi and Gong",
         42.508525,
         1.522384,
-        "Kafe · Church of Saint Stephen ile arası yürüyerek 290 m."
+        "Kafe · Sant Esteve Kilisesi ile arası yürüyerek 290 m."
       ],
       [
         "Tastic",
         42.506081,
         1.521644,
-        "Kafe · Church of Saint Stephen ile arası yürüyerek 470 m."
+        "Kafe · Sant Esteve Kilisesi ile arası yürüyerek 470 m."
       ],
       [
         "Muse",
@@ -160,7 +166,7 @@
         "Seyir noktası · Mirador del Roc dels Senders ile arası yürüyerek 2,2 km."
       ],
       [
-        "Bridge of la Margineda",
+        "Margineda Köprüsü",
         42.484221,
         1.492051,
         "Gezi noktası · Casa de la Vall ile arası yürüyerek 3,9 km."
@@ -170,6 +176,12 @@
         42.493349,
         1.510513,
         "Seyir noktası · Mirador del Roc dels Senders ile arası yürüyerek 1,6 km."
+      ],
+      [
+        "Engolasters Gölü",
+        42.5197,
+        1.56861,
+        "Su kıyısı · Sant Miquel d’Engolasters Kilisesi ile arası yürüyerek 1,3 km."
       ]
     ]
   ],
@@ -181,19 +193,19 @@
         "Parc Central, Andorra la Vella",
         42.505994,
         1.525936,
-        "Park · Church of Saint Stephen ile arası yürüyerek 610 m."
+        "Park · Sant Esteve Kilisesi ile arası yürüyerek 610 m."
       ],
       [
         "Plaça del Poble (Andorra la Vella)",
         42.506654,
         1.522277,
-        "Park · Church of Saint Stephen ile arası yürüyerek 130 m."
+        "Park · Sant Esteve Kilisesi ile arası yürüyerek 130 m."
       ],
       [
         "Plaça Lidia Armengol",
         42.506286,
         1.52115,
-        "Park · Church of Saint Stephen ile arası yürüyerek 300 m."
+        "Park · Sant Esteve Kilisesi ile arası yürüyerek 300 m."
       ],
       [
         "Plaça de l'Esglèsia",
@@ -217,7 +229,7 @@
         "Pyrenees",
         42.50788,
         1.523682,
-        "Alışveriş · Church of Saint Stephen ile arası yürüyerek 210 m."
+        "Alışveriş · Sant Esteve Kilisesi ile arası yürüyerek 210 m."
       ],
       [
         "Carrefour Andorra 2000",

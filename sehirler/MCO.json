@@ -4,7 +4,7 @@
   "about": "Kayanın üstündeki eski kent. Saray, katedral ve Oşinografi Müzesi burada.",
   "tour": [
    "Prens'in Sarayı",
-   "Cathedral of Our Lady Immaculate"
+   "Monako Katedrali"
   ],
   "groups": [
    [
@@ -18,7 +18,7 @@
       "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
-      "Cathedral of Our Lady Immaculate",
+      "Monako Katedrali",
       43.730214,
       7.422664,
       "İbadethane · Prens'in Sarayı ile arası yürüyerek 300 m."
@@ -27,7 +27,7 @@
       "Augustus Zafer Anıtı",
       43.744778,
       7.401803,
-      "Tarihî kalıntılar · Prens'in Sarayı ile arası yürüyerek 3,6 km."
+      "Tarihî kalıntılar · The Car Collection of HSH the Prince of Monaco ile arası yürüyerek 3,2 km."
      ],
      [
       "Museum of Stamps and Coins",
@@ -52,6 +52,24 @@
       43.735174,
       7.42157,
       "Müze · Prens'in Sarayı ile arası yürüyerek 920 m."
+     ],
+     [
+      "Monako Kayası",
+      43.731,
+      7.424,
+      "Gezi noktası · Carlos I de Portugal ile arası yürüyerek 290 m."
+     ],
+     [
+      "Sainte-Dévote Şapeli",
+      43.737506,
+      7.420976,
+      "İbadethane · The Car Collection of HSH the Prince of Monaco ile arası yürüyerek 350 m."
+     ],
+     [
+      "Monte Carlo Operası",
+      43.738889,
+      7.428333,
+      "Gezi noktası · Jardin d‘acclimatation ile arası yürüyerek 60 m."
      ]
     ]
    ],
@@ -114,7 +132,7 @@
     "#F57C00",
     [
      [
-      "Jardin exotique - allée louis Barral",
+      "Egzotik Bahçe",
       43.731294,
       7.414559,
       "Seyir noktası · Prens'in Sarayı ile arası yürüyerek 1,6 km."

@@ -50,6 +50,24 @@
         43.935839,
         12.448073,
         "Sanat galerisi · State Museum ile arası yürüyerek 330 m."
+      ],
+      [
+        "Özgürlük Heykeli",
+        43.936608,
+        12.446925,
+        "Gezi noktası · Museo Armi Moderne ile arası yürüyerek 40 m."
+      ],
+      [
+        "Halk Sarayı",
+        43.936786,
+        12.446436,
+        "Gezi noktası · Giardino dei Liburni ile arası yürüyerek 290 m."
+      ],
+      [
+        "San Marino Bazilikası",
+        43.937222,
+        12.446944,
+        "İbadethane · Museo Armi Moderne ile arası yürüyerek 60 m."
       ]
     ]
   ],
@@ -61,13 +79,13 @@
         "La Fratta",
         43.934967,
         12.448635,
-        "Restoran · Guaita Tower ile arası yürüyerek 320 m."
+        "Restoran · Guaita Kulesi ile arası yürüyerek 320 m."
       ],
       [
         "Pizzeria Smaller",
         43.933937,
         12.448196,
-        "Restoran · Guaita Tower ile arası yürüyerek 660 m."
+        "Restoran · Guaita Kulesi ile arası yürüyerek 660 m."
       ],
       [
         "La Bettola",
@@ -109,7 +127,7 @@
         "Chiosco di Peppi",
         43.934433,
         12.449173,
-        "Kafe · Guaita Tower ile arası yürüyerek 380 m."
+        "Kafe · Guaita Kulesi ile arası yürüyerek 380 m."
       ],
       [
         "Gelato al Naturale",
@@ -121,7 +139,7 @@
         "Bar H",
         43.929473,
         12.444372,
-        "Kafe · Montale Tower ile arası yürüyerek 2,0 km."
+        "Kafe · Montale Kulesi ile arası yürüyerek 2,0 km."
       ],
       [
         "Le Logge Caffe",
@@ -136,22 +154,22 @@
     "#F57C00",
     [
       [
-        "Guaita Tower",
+        "Guaita Kulesi",
         43.9354,
         12.4496,
         "Gezi noktası · State Museum ile arası yürüyerek 480 m."
       ],
       [
-        "Cesta Tower",
+        "Cesta Kulesi",
         43.9328,
         12.4515,
-        "Gezi noktası · Montale Tower ile arası yürüyerek 450 m."
+        "Gezi noktası · Montale Kulesi ile arası yürüyerek 450 m."
       ],
       [
-        "Montale Tower",
+        "Montale Kulesi",
         43.9301,
         12.4526,
-        "Gezi noktası · Cesta Tower ile arası yürüyerek 450 m."
+        "Gezi noktası · Cesta Kulesi ile arası yürüyerek 450 m."
       ],
       [
         "Monumento dedicato alle Vittime dei Bombardamenti",
@@ -187,7 +205,7 @@
         "Parco Pasquella",
         43.933514,
         12.44796,
-        "Park · Guaita Tower ile arası yürüyerek 810 m."
+        "Park · Guaita Kulesi ile arası yürüyerek 810 m."
       ],
       [
         "Parco don Bosco",

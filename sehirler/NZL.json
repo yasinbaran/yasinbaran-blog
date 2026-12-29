@@ -389,8 +389,8 @@
   "city": "Christchurch",
   "about": "Botanik bahçesi ve deprem sonrası yenilenen merkeziyle bilinir.",
   "tour": [
-   "Canterbury Museum",
-   "Christchurch Botanic Gardens"
+   "Canterbury Müzesi",
+   "Christchurch Botanik Bahçesi"
   ],
   "groups": [
    [
@@ -398,7 +398,7 @@
     "#1565C0",
     [
      [
-      "Canterbury Museum",
+      "Canterbury Müzesi",
       -43.5309,
       172.6271,
       "Müze · Şehir turunun başlangıcı."
@@ -407,37 +407,43 @@
       "Christchurch Katedrali",
       -43.531,
       172.637,
-      "İbadethane · Canterbury Museum ile arası yürüyerek 980 m."
+      "İbadethane · Canterbury Müzesi ile arası yürüyerek 980 m."
      ],
      [
-      "Christchurch Art Gallery",
+      "Christchurch Sanat Galerisi",
       -43.5306,
       172.631,
-      "Sanat galerisi · Canterbury Museum ile arası yürüyerek 470 m."
+      "Sanat galerisi · Canterbury Müzesi ile arası yürüyerek 470 m."
      ],
      [
       "Arts Centre",
       -43.5315,
       172.628,
-      "Gezi noktası · Canterbury Museum ile arası yürüyerek 120 m."
+      "Gezi noktası · Canterbury Müzesi ile arası yürüyerek 120 m."
      ],
      [
       "El Nur Camii",
       -43.532889,
       172.611806,
-      "İbadethane · Canterbury Museum ile arası yürüyerek 1,7 km."
+      "İbadethane · Canterbury Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Statue of James Cook",
       -43.528028,
       172.635583,
-      "Anıt · Canterbury Museum ile arası yürüyerek 1,0 km."
+      "Anıt · Canterbury Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "St Michael and All Angels Church",
       -43.5345,
       172.633,
-      "İbadethane · Canterbury Museum ile arası yürüyerek 850 m."
+      "İbadethane · Canterbury Müzesi ile arası yürüyerek 850 m."
+     ],
+     [
+      "Karton Katedral",
+      -43.5324,
+      172.643,
+      "İbadethane · High Street Triangles ile arası yürüyerek 510 m."
      ]
     ]
    ],
@@ -449,25 +455,25 @@
       "King of Snake",
       -43.52289,
       172.62916,
-      "Restoran · Canterbury Museum ile arası yürüyerek 1,2 km."
+      "Restoran · Canterbury Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Dux Dine",
       -43.52867,
       172.6083,
-      "Restoran · Canterbury Museum ile arası yürüyerek 2,0 km."
+      "Restoran · Canterbury Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Strawberry Fare",
       -43.5205,
       172.6262,
-      "Restoran · Canterbury Museum ile arası yürüyerek 1,4 km."
+      "Restoran · Canterbury Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "New World",
       -43.53883,
       172.63297,
-      "Restoran · Canterbury Museum ile arası yürüyerek 1,3 km."
+      "Restoran · Canterbury Müzesi ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -479,19 +485,19 @@
       "Addington Coffee Co-Op",
       -43.54354,
       172.61136,
-      "Kafe · Canterbury Museum ile arası yürüyerek 2,1 km."
+      "Kafe · Canterbury Müzesi ile arası yürüyerek 2,1 km."
      ],
      [
       "Lucky Duck",
       -43.528867,
       172.62017,
-      "Kafe · Canterbury Museum ile arası yürüyerek 800 m."
+      "Kafe · Canterbury Müzesi ile arası yürüyerek 800 m."
      ],
      [
       "Ilex Café",
       -43.529801,
       172.62238,
-      "Kafe · Canterbury Museum ile arası yürüyerek 540 m."
+      "Kafe · Canterbury Müzesi ile arası yürüyerek 540 m."
      ]
     ]
    ],
@@ -503,13 +509,13 @@
       "Cracroft Caverns",
       -43.574444,
       172.623056,
-      "Seyir noktası · Canterbury Museum ile arası yürüyerek 5,9 km."
+      "Seyir noktası · High Street Triangles ile arası yürüyerek 5,5 km."
      ],
      [
       "Kiosk Lake",
       -43.529194,
       172.620969,
-      "Su kıyısı · Canterbury Museum ile arası yürüyerek 670 m."
+      "Su kıyısı · Canterbury Müzesi ile arası yürüyerek 670 m."
      ]
     ]
    ],
@@ -518,22 +524,22 @@
     "#2E7D32",
     [
      [
-      "Christchurch Botanic Gardens",
+      "Christchurch Botanik Bahçesi",
       -43.530417,
       172.621153,
-      "Bahçe · Canterbury Museum ile arası yürüyerek 560 m."
+      "Bahçe · Canterbury Müzesi ile arası yürüyerek 560 m."
      ],
      [
       "Hagley Park",
       -43.53,
       172.62,
-      "Park · Canterbury Museum ile arası yürüyerek 700 m."
+      "Park · Canterbury Müzesi ile arası yürüyerek 700 m."
      ],
      [
       "High Street Triangles",
       -43.535168,
       172.640743,
-      "Bahçe · Canterbury Museum ile arası yürüyerek 1,4 km."
+      "Bahçe · Canterbury Müzesi ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -545,19 +551,19 @@
       "Ballantynes",
       -43.5337,
       172.6363,
-      "Alışveriş · Canterbury Museum ile arası yürüyerek 1,0 km."
+      "Alışveriş · Canterbury Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "Westfield Riccarton",
       -43.5309,
       172.598,
-      "Alışveriş · Canterbury Museum ile arası yürüyerek 3,0 km."
+      "Alışveriş · Canterbury Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Christchurch Farmers' Market",
       -43.5267,
       172.5993,
-      "Pazar · Canterbury Museum ile arası yürüyerek 2,9 km."
+      "Pazar · Canterbury Müzesi ile arası yürüyerek 2,9 km."
      ]
     ]
    ]

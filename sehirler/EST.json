@@ -206,7 +206,7 @@
   "about": "Geniş kumsalı ve ahşap villalarıyla Estonya’nın yazlık başkenti.",
   "tour": [
    "Seegi Maja",
-   "Tallinn Gate"
+   "Tallinn Kapısı"
   ],
   "groups": [
    [
@@ -220,25 +220,25 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "St. Catherine's Church",
+      "Azize Katerina Kilisesi",
       58.385194,
       24.497861,
       "İbadethane · Seegi Maja ile arası yürüyerek 280 m."
      ],
      [
-      "St. Elizabeth's Church",
+      "Azize Elisabeth Kilisesi",
       58.383889,
       24.500278,
       "İbadethane · Seegi Maja ile arası yürüyerek 280 m."
      ],
      [
-      "Tallinn Gate",
+      "Tallinn Kapısı",
       58.383599,
       24.494825,
       "Tarihî yapı · Seegi Maja ile arası yürüyerek 570 m."
      ],
      [
-      "Pärnu Transformation of Our Lord Church",
+      "İsa’nın Başkalaşımı Kilisesi",
       58.383984,
       24.505975,
       "İbadethane · Seegi Maja ile arası yürüyerek 400 m."
@@ -254,6 +254,12 @@
       58.39237,
       24.470945,
       "Gezi noktası · Seegi Maja ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Ammende Villası",
+      58.380492,
+      24.491956,
+      "Gezi noktası · Beach Park ile arası yürüyerek 400 m."
      ]
     ]
    ],
@@ -332,6 +338,12 @@
       58.363056,
       24.601667,
       "Seyir noktası · Seegi Maja ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Kızıl Kule",
+      58.385,
+      24.5028,
+      "Seyir noktası · Seegi Maja ile arası yürüyerek 110 m."
      ]
     ]
    ],

@@ -13534,7 +13534,15 @@
       },
       {
         "city": "Gazimağusa",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Aziz Barnabas Manastırı",
+          "Salamis Harabeleri",
+          "Othello Kulesi",
+          "Lala Mustafa Paşa Camii",
+          "Venedik Sarayı",
+          "Ganchvor Ermeni Kilisesi"
+        ]
       },
       {
         "city": "Güzelyurt",
@@ -13707,7 +13715,7 @@
       [
         "Andorra la Vella",
         "Casa de la Vall",
-        "Church of Saint Stephen",
+        "Sant Esteve Kilisesi",
         "16. yüzyıl konağı uzun süre Andorra’nın parlamentosu oldu. Eski mahallenin taş sokaklarından Romanesk izler taşıyan kiliseye in."
       ],
       [
@@ -13718,8 +13726,8 @@
       ],
       [
         "Andorra la Vella",
-        "Sant Miquel d’Engolasters",
-        "Bridge of la Margineda",
+        "Sant Miquel d’Engolasters Kilisesi",
+        "Margineda Köprüsü",
         "Yüksek çan kulesiyle tanınan küçük Romanesk kiliseye çık ve vadiye bak. Araçla aşağı inip Valira Nehri üzerindeki Orta Çağ köprüsünü gör."
       ]
     ],
@@ -13729,7 +13737,15 @@
     "maps": [
       {
         "city": "Andorra la Vella",
-        "count": 36
+        "count": 38,
+        "top": [
+          "Margineda Köprüsü",
+          "Santa Coloma Kilisesi",
+          "Casa de la Vall",
+          "Sant Esteve Kilisesi",
+          "Sant Miquel d’Engolasters Kilisesi",
+          "Engolasters Gölü"
+        ]
       },
       {
         "city": "Ordino",
@@ -14117,15 +14133,39 @@
       },
       {
         "city": "Brisbane",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Story Köprüsü",
+          "Brisbane Şehir Botanik Bahçesi",
+          "South Bank Parkı",
+          "Queensland Müzesi",
+          "Modern Sanat Galerisi (GOMA)",
+          "Lone Pine Koala Barınağı"
+        ]
       },
       {
         "city": "Perth",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Perth Darphanesi",
+          "Azize Meryem Katedrali",
+          "WA Museum Boola Bardip",
+          "Batı Avustralya Sanat Galerisi",
+          "Kings Park",
+          "Perth Hayvanat Bahçesi"
+        ]
       },
       {
         "city": "Adelaide",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Aziz Petrus Katedrali",
+          "Göç Müzesi",
+          "Güney Avustralya Müzesi",
+          "Güney Avustralya Sanat Galerisi",
+          "Adelaide Botanik Bahçesi",
+          "Adelaide Hayvanat Bahçesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -15308,7 +15348,15 @@
       },
       {
         "city": "Ottawa",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Kanada Savaş Müzesi",
+          "Parlamento Tepesi",
+          "Rideau Kanalı",
+          "Kanada Ulusal Galerisi",
+          "Kanada Tarih Müzesi",
+          "Kanada Doğa Müzesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -16100,8 +16148,8 @@
     "days": [
       [
         "Larnaka",
-        "The Church of St. Lazarus",
-        "Larnaka Medieval Museum",
+        "Aziz Lazarus Kilisesi",
+        "Larnaka Kalesi",
         "Aziz Lazarus’a adanan 9. yüzyıl kilisesinin altındaki mezar odasına in. Eski Türk mahallesinin kenarından sahildeki kaleye yürü."
       ],
       [
@@ -16112,7 +16160,7 @@
       ],
       [
         "Larnaka",
-        "Larnaca Salt Lake",
+        "Larnaka Tuz Gölü",
         "Municipal Art Gallery Larnaka",
         "Flamingolar genellikle kış aylarında göle gelir. Hala Sultan Tekkesi’ni göl kıyısından gör, sonra araçla sahildeki eski depolarda kurulan sanat galerisine dön."
       ]
@@ -16123,7 +16171,15 @@
     "maps": [
       {
         "city": "Larnaka",
-        "count": 32
+        "count": 34,
+        "top": [
+          "Larnaka Arkeoloji Müzesi",
+          "Larnaka Kalesi",
+          "Aziz Lazarus Kilisesi",
+          "Larnaka Tuz Gölü",
+          "Hala Sultan Tekkesi",
+          "Kamares Su Kemeri"
+        ]
       },
       {
         "city": "Limasol",
@@ -16131,7 +16187,15 @@
       },
       {
         "city": "Baf",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Kral Mezarları",
+          "Baf Arkeoloji Parkı",
+          "Baf Kalesi",
+          "Saranta Kolones Kalesi",
+          "Panagia Chrysopolitissa Kilisesi",
+          "Baf Arkeoloji Müzesi"
+        ]
       },
       {
         "city": "Ayia Napa",
@@ -16714,7 +16778,15 @@
       },
       {
         "city": "Pärnu",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Kızıl Kule",
+          "Azize Elisabeth Kilisesi",
+          "İsa’nın Başkalaşımı Kilisesi",
+          "Azize Katerina Kilisesi",
+          "Tallinn Kapısı",
+          "Ammende Villası"
+        ]
       },
       {
         "city": "Narva",
@@ -18019,11 +18091,27 @@
       },
       {
         "city": "Kilkenny",
-        "count": 20
+        "count": 23,
+        "top": [
+          "Kilkenny Kalesi",
+          "Rothe Evi",
+          "St.Mary Katedrali, Kilkenny",
+          "Kara Manastır",
+          "Aziz Canice Katedrali",
+          "Dunmore Mağarası"
+        ]
       },
       {
         "city": "Limerick",
-        "count": 20
+        "count": 20,
+        "top": [
+          "King John Kalesi",
+          "Azize Meryem Katedrali",
+          "Hunt Müzesi",
+          "Aziz Yuhanna Katedrali",
+          "The People's Museum of Limerick",
+          "Limerick Şehir Sanat Galerisi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -19625,19 +19713,19 @@
     "days": [
       [
         "Vaduz",
-        "Kunstmuseum Liechtenstein",
-        "Liechtensteinisches Landesmuseum",
+        "Lihtenştayn Sanat Müzesi",
+        "Lihtenştayn Ulusal Müzesi",
         "Siyah bazalt karışımlı küp binada modern sanatla başla. Aynı yaya caddesindeki ulusal müzede ülkenin tarihini gör."
       ],
       [
         "Vaduz",
-        "Vaduz Cathedral",
+        "Vaduz Katedrali",
         "Red House",
         "Neo-gotik kiliseyi ve hükûmet binalarını gör. Şehrin kuzeyine yürüyüp bağların arasındaki basamak çatılı kırmızı eve ulaş."
       ],
       [
         "Vaduz",
-        "Schloss Vaduz",
+        "Vaduz Kalesi",
         "Känzile",
         "Prens ailesinin yaşadığı şatoyu dışarıdan gör, içi ziyarete kapalı. Orman yolundan yamaçtaki seyir noktasına devam et."
       ]
@@ -19648,7 +19736,15 @@
     "maps": [
       {
         "city": "Vaduz",
-        "count": 31
+        "count": 31,
+        "top": [
+          "Vaduz Katedrali",
+          "Landtagsgebäude",
+          "Lihtenştayn Ulusal Müzesi",
+          "Lihtenştayn Sanat Müzesi",
+          "Känzile",
+          "Vaduz Kalesi"
+        ]
       },
       {
         "city": "Balzers",
@@ -20119,7 +20215,15 @@
       },
       {
         "city": "Monaco-Ville",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Egzotik Bahçe",
+          "Prens'in Sarayı",
+          "Monako Kayası",
+          "Monako Katedrali",
+          "Sainte-Dévote Şapeli",
+          "Monte Carlo Operası"
+        ]
       },
       {
         "city": "La Condamine",
@@ -20157,7 +20261,7 @@
       [
         "Kişinev",
         "Cathedral Park",
-        "Ștefan cel Mare Monument",
+        "Büyük Ștefan Anıtı",
         "Zafer Takı, katedral ve ayrı duran çan kulesiyle başla. Caddenin karşısındaki büyük parkın girişinde Boğdan prensinin heykelini gör."
       ],
       [
@@ -20179,7 +20283,15 @@
     "maps": [
       {
         "city": "Kişinev",
-        "count": 33
+        "count": 35,
+        "top": [
+          "Kişinev Su Kulesi",
+          "Büyük Ștefan Anıtı",
+          "İsa’nın Doğuşu Katedrali",
+          "Moldova Ulusal Tarih Müzesi",
+          "Moldova Ulusal Sanat Müzesi",
+          "Ciuflea Manastırı"
+        ]
       },
       {
         "city": "Tiraspol",
@@ -21362,11 +21474,27 @@
       },
       {
         "city": "Tromsø",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Arktik Katedral",
+          "Kuzey Norveç Sanat Müzesi",
+          "Tromsø Katedrali",
+          "Polaria",
+          "Tromsø Üniversitesi Müzesi",
+          "Arktik-Alp Botanik Bahçesi"
+        ]
       },
       {
         "city": "Stavanger",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Kayadaki Kılıçlar",
+          "Stavanger Müzesi",
+          "Stavanger Katedrali",
+          "Aziz Petrus Kilisesi",
+          "Norveç Petrol Müzesi",
+          "Stavanger Şehir Köprüsü"
+        ]
       }
     ],
     "atlasFile": true,
@@ -21415,11 +21543,27 @@
     "maps": [
       {
         "city": "Kathmandu",
-        "count": 28
+        "count": 34,
+        "top": [
+          "Swayambhunath",
+          "Katmandu Durbar Meydanı",
+          "Dharahara Kulesi",
+          "Narayanhiti Sarayı Müzesi",
+          "Pashupatinath Tapınağı",
+          "Boudha Stupası"
+        ]
       },
       {
         "city": "Pokhara",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Tal Barahi Tapınağı",
+          "Phewa Gölü",
+          "Dünya Barış Pagodası",
+          "Davis Şelalesi",
+          "Gupteshwor Mahadev Mağarası",
+          "Uluslararası Dağ Müzesi"
+        ]
       },
       {
         "city": "Patan",
@@ -21569,7 +21713,15 @@
       },
       {
         "city": "Christchurch",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Christchurch Botanik Bahçesi",
+          "Canterbury Müzesi",
+          "Arts Centre",
+          "Christchurch Sanat Galerisi",
+          "Christchurch Katedrali",
+          "Karton Katedral"
+        ]
       },
       {
         "city": "Rotorua",
@@ -22148,7 +22300,15 @@
       },
       {
         "city": "Poznań",
-        "count": 22
+        "count": 23,
+        "top": [
+          "İmparatorluk Şatosu",
+          "Poznań Ulusal Müzesi",
+          "Eski Pazar Meydanı",
+          "Poznań Belediye Binası",
+          "Poznań Fara Kilisesi",
+          "Poznań Katedrali"
+        ]
       }
     ],
     "atlasFile": true,
@@ -22492,7 +22652,15 @@
       },
       {
         "city": "Kazan",
-        "count": 20
+        "count": 23,
+        "top": [
+          "Süyümbike Kulesi",
+          "Kazan Kremlini",
+          "Kul Şerif Camii",
+          "Aziz Petrus ve Pavlus Katedrali",
+          "Mercani Camii",
+          "Kaban Gölleri"
+        ]
       },
       {
         "city": "Veliky Novgorod",
@@ -23044,14 +23212,14 @@
     "days": [
       [
         "San Marino",
-        "Guaita Tower",
-        "Cesta Tower",
+        "Guaita Kulesi",
+        "Cesta Kulesi",
         "11. yüzyılda yapılan ilk kuleyi gez. Uçurum kenarındaki Cadılar Geçidi’nden Titano Dağı’nın en yüksek kulesine yürü."
       ],
       [
         "San Marino",
         "State Museum",
-        "Montale Tower",
+        "Montale Kulesi",
         "Müzede ülkenin arkeoloji ve sanat koleksiyonunu gör. Orman yolunu izleyip içine girilmeyen üçüncü kuleye ulaş."
       ]
     ],
@@ -23061,7 +23229,15 @@
     "maps": [
       {
         "city": "San Marino",
-        "count": 31
+        "count": 34,
+        "top": [
+          "Özgürlük Heykeli",
+          "Halk Sarayı",
+          "San Marino Bazilikası",
+          "Guaita Kulesi",
+          "Cesta Kulesi",
+          "Montale Kulesi"
+        ]
       },
       {
         "city": "Borgo Maggiore",
@@ -23388,7 +23564,15 @@
       },
       {
         "city": "Maribor",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Maribor Kalesi",
+          "Vaftizci Yahya Katedrali, Maribor",
+          "Yargı Kulesi",
+          "Asmalı Ev, Maribor",
+          "Maribor Sinagogu",
+          "Su Kulesi"
+        ]
       },
       {
         "city": "Ptuj",
@@ -24676,7 +24860,15 @@
       },
       {
         "city": "Zanzibar (Taş Şehir)",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Christ Church Katedrali",
+          "Hamamni İran Hamamı",
+          "Aziz Yusuf Katedrali",
+          "Eski Kale",
+          "Harikalar Evi",
+          "Sultan Sarayı"
+        ]
       },
       {
         "city": "Arusha",
@@ -25248,11 +25440,27 @@
       },
       {
         "city": "Hue",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Hue Kraliyet Güzel Sanatlar Müzesi",
+          "Hue İmparatorluk Şehri",
+          "Öğle Kapısı",
+          "Thiên Mụ Tapınağı",
+          "Tự Đức’ün Mezarı",
+          "Khải Định’in Mezarı"
+        ]
       },
       {
         "city": "Da Nang",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Sơn Trà Yarımadası",
+          "Hàn Nehri Köprüsü",
+          "Ejderha Köprüsü",
+          "Çam Heykel Müzesi",
+          "Trần Thị Lý Köprüsü",
+          "Mermer Dağları"
+        ]
       }
     ],
     "atlasFile": true,

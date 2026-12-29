@@ -188,7 +188,7 @@
   "about": "Roma villalarının mozaikleri ve Kral Mezarları’yla açık hava müzesi gibi bir sahil kenti.",
   "tour": [
    "Baf Kalesi",
-   "Paphos Archaeological Park"
+   "Baf Arkeoloji Parkı"
   ],
   "groups": [
    [
@@ -202,16 +202,16 @@
       "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
-      "Paphos Archaeological Park",
+      "Baf Arkeoloji Parkı",
       34.755667,
       32.404167,
       "Tarihî kalıntılar · Baf Kalesi ile arası yürüyerek 610 m."
      ],
      [
-      "The Tombs of the Kings",
+      "Kral Mezarları",
       34.775833,
       32.405556,
-      "Gezi noktası · Baf Kalesi ile arası yürüyerek 3,3 km."
+      "Gezi noktası · Church of Panagia Theoskepasti ile arası yürüyerek 2,8 km."
      ],
      [
       "Saranta Kolones Kalesi",
@@ -220,10 +220,10 @@
       "Tarihî yapı · Baf Kalesi ile arası yürüyerek 730 m."
      ],
      [
-      "Paphos Archaeological Museum",
+      "Baf Arkeoloji Müzesi",
       34.7716,
       32.4302,
-      "Müze · Baf Kalesi ile arası yürüyerek 3,8 km."
+      "Müze · Church of Panagia Theoskepasti ile arası yürüyerek 2,8 km."
      ],
      [
       "Church of Panagia Theoskepasti",
@@ -236,6 +236,12 @@
       34.763703,
       32.413175,
       "Gezi noktası · Baf Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Panagia Chrysopolitissa Kilisesi",
+      34.757845,
+      32.414274,
+      "Gezi noktası · Church of Panagia Theoskepasti ile arası yürüyerek 260 m."
      ]
     ]
    ],
@@ -277,13 +283,13 @@
       "Omikron Brunch",
       34.773089,
       32.425144,
-      "Kafe · Baf Kalesi ile arası yürüyerek 3,4 km."
+      "Kafe · Church of Panagia Theoskepasti ile arası yürüyerek 2,5 km."
      ],
      [
       "Onlyfood BRUNCH",
       34.776905,
       32.41272,
-      "Kafe · Baf Kalesi ile arası yürüyerek 3,4 km."
+      "Kafe · Church of Panagia Theoskepasti ile arası yürüyerek 2,7 km."
      ],
      [
       "epafes",
@@ -325,19 +331,19 @@
       "Aphrodite Water Park",
       34.742283,
       32.441382,
-      "Park · Baf Kalesi ile arası yürüyerek 4,5 km."
+      "Park · Church of Panagia Theoskepasti ile arası yürüyerek 3,7 km."
      ],
      [
       "Paphos Chinese Garden",
       34.778372,
       32.426491,
-      "Park · Baf Kalesi ile arası yürüyerek 4,1 km."
+      "Park · Church of Panagia Theoskepasti ile arası yürüyerek 3,1 km."
      ],
      [
       "Ivis Maliotou Park",
       34.77401,
       32.420005,
-      "Park · Baf Kalesi ile arası yürüyerek 3,1 km."
+      "Park · Church of Panagia Theoskepasti ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -349,13 +355,13 @@
       "Municipal Open air Market",
       34.778452,
       32.418766,
-      "Pazar · Baf Kalesi ile arası yürüyerek 3,6 km."
+      "Pazar · Church of Panagia Theoskepasti ile arası yürüyerek 2,9 km."
      ],
      [
       "Titania",
       34.775588,
       32.421432,
-      "Alışveriş merkezi · Baf Kalesi ile arası yürüyerek 3,3 km."
+      "Alışveriş merkezi · Church of Panagia Theoskepasti ile arası yürüyerek 2,6 km."
      ],
      [
       "Kings Avenue Mall",

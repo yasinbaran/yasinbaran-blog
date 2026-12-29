@@ -365,8 +365,8 @@
   "city": "Hue",
   "about": "İmparatorluk kalesi ve Parfüm Nehri kıyısındaki kral mezarlarıyla bilinir.",
   "tour": [
-   "Imperial City of Hue",
-   "Hue Museum of Royal Fine Arts"
+   "Hue İmparatorluk Şehri",
+   "Hue Kraliyet Güzel Sanatlar Müzesi"
   ],
   "groups": [
    [
@@ -374,7 +374,7 @@
     "#1565C0",
     [
      [
-      "Imperial City of Hue",
+      "Hue İmparatorluk Şehri",
       16.46955,
       107.57782,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -383,37 +383,55 @@
       "Cầu Trường Tiền (Bridge)",
       16.46889,
       107.58886,
-      "Gezi noktası · Imperial City of Hue ile arası yürüyerek 1,8 km."
+      "Gezi noktası · Hue İmparatorluk Şehri ile arası yürüyerek 1,8 km."
      ],
      [
       "Nhà thờ Phủ Cam (Cathedral)",
       16.45251,
       107.58784,
-      "İbadethane · Imperial City of Hue ile arası yürüyerek 3,0 km."
+      "İbadethane · Hue İmparatorluk Şehri ile arası yürüyerek 3,0 km."
      ],
      [
       "Thiên Mụ Tapınağı",
       16.45355,
       107.54461,
-      "İbadethane · Imperial City of Hue ile arası yürüyerek 5,1 km."
+      "İbadethane · Thế Miếu ile arası yürüyerek 4,9 km."
      ],
      [
-      "Hue Museum of Royal Fine Arts",
+      "Hue Kraliyet Güzel Sanatlar Müzesi",
       16.4713,
       107.5819,
-      "Müze · Imperial City of Hue ile arası yürüyerek 540 m."
+      "Müze · Hue İmparatorluk Şehri ile arası yürüyerek 540 m."
      ],
      [
       "Hall of Supreme Harmony",
       16.468734,
       107.578388,
-      "Tarihî yapı · Imperial City of Hue ile arası yürüyerek 310 m."
+      "Tarihî yapı · Hue İmparatorluk Şehri ile arası yürüyerek 310 m."
      ],
      [
       "Thế Miếu",
       16.46716,
       107.576715,
-      "İbadethane · Imperial City of Hue ile arası yürüyerek 450 m."
+      "İbadethane · Hue İmparatorluk Şehri ile arası yürüyerek 450 m."
+     ],
+     [
+      "Öğle Kapısı",
+      16.468,
+      107.576,
+      "Gezi noktası · Thế Miếu ile arası yürüyerek 280 m."
+     ],
+     [
+      "Tự Đức’ün Mezarı",
+      16.4325,
+      107.566,
+      "Gezi noktası · Núi Bân ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Khải Định’in Mezarı",
+      16.3986,
+      107.588,
+      "Gezi noktası · Núi Bân ile arası yürüyerek 5,4 km."
      ]
     ]
    ],
@@ -425,25 +443,25 @@
       "Family Home Restaurant",
       16.464526,
       107.592838,
-      "Restoran · Imperial City of Hue ile arası yürüyerek 2,4 km."
+      "Restoran · Hue İmparatorluk Şehri ile arası yürüyerek 2,4 km."
      ],
      [
       "Banh Bao",
       16.466126,
       107.594579,
-      "Restoran · Imperial City of Hue ile arası yürüyerek 2,6 km."
+      "Restoran · Hue İmparatorluk Şehri ile arası yürüyerek 2,6 km."
      ],
      [
       "Hanh Pancake",
       16.466349,
       107.595238,
-      "Restoran · Imperial City of Hue ile arası yürüyerek 2,6 km."
+      "Restoran · Hue İmparatorluk Şehri ile arası yürüyerek 2,6 km."
      ],
      [
       "Lien Hoa",
       16.464974,
       107.597214,
-      "Restoran · Imperial City of Hue ile arası yürüyerek 2,9 km."
+      "Restoran · Hue İmparatorluk Şehri ile arası yürüyerek 2,9 km."
      ]
     ]
    ],
@@ -455,19 +473,19 @@
       "Garden river Bar coffee",
       16.47233,
       107.59555,
-      "Kafe · Imperial City of Hue ile arası yürüyerek 2,9 km."
+      "Kafe · Hue İmparatorluk Şehri ile arası yürüyerek 2,9 km."
      ],
      [
       "Nina's Cafe Restaurant",
       16.464231,
       107.592767,
-      "Kafe · Imperial City of Hue ile arası yürüyerek 2,4 km."
+      "Kafe · Hue İmparatorluk Şehri ile arası yürüyerek 2,4 km."
      ],
      [
       "Phuc Long Coffee & Tea",
       16.463445,
       107.587481,
-      "Kafe · Imperial City of Hue ile arası yürüyerek 1,8 km."
+      "Kafe · Hue İmparatorluk Şehri ile arası yürüyerek 1,8 km."
      ]
     ]
    ],
@@ -479,19 +497,19 @@
       "Bến thuyền Tòa Khâm",
       16.469608,
       107.591836,
-      "Liman · Imperial City of Hue ile arası yürüyerek 2,3 km."
+      "Liman · Hue İmparatorluk Şehri ile arası yürüyerek 2,3 km."
      ],
      [
       "The Back Lake",
       16.471579,
       107.575947,
-      "Seyir noktası · Imperial City of Hue ile arası yürüyerek 590 m."
+      "Seyir noktası · Hue İmparatorluk Şehri ile arası yürüyerek 590 m."
      ],
      [
       "Núi Bân",
       16.44209,
       107.590259,
-      "Tepe · Imperial City of Hue ile arası yürüyerek 4,5 km."
+      "Tepe · Tự Đức’ün Mezarı ile arası yürüyerek 3,5 km."
      ]
     ]
    ],
@@ -503,19 +521,19 @@
       "Thuong Bac Park",
       16.468441,
       107.585936,
-      "Park · Imperial City of Hue ile arası yürüyerek 1,3 km."
+      "Park · Hue İmparatorluk Şehri ile arası yürüyerek 1,3 km."
      ],
      [
       "Công viên Hai Bà Trưng",
       16.462092,
       107.58917,
-      "Park · Imperial City of Hue ile arası yürüyerek 2,0 km."
+      "Park · Hue İmparatorluk Şehri ile arası yürüyerek 2,0 km."
      ],
      [
       "Công viên 3 Tháng 2",
       16.468718,
       107.591498,
-      "Park · Imperial City of Hue ile arası yürüyerek 2,2 km."
+      "Park · Hue İmparatorluk Şehri ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -527,19 +545,19 @@
       "Đông Ba Market",
       16.4725,
       107.588611,
-      "Pazar · Imperial City of Hue ile arası yürüyerek 1,7 km."
+      "Pazar · Hue İmparatorluk Şehri ile arası yürüyerek 1,7 km."
      ],
      [
       "Cống Market",
       16.470128,
       107.599395,
-      "Pazar · Imperial City of Hue ile arası yürüyerek 3,4 km."
+      "Pazar · Hue İmparatorluk Şehri ile arası yürüyerek 3,4 km."
      ],
      [
       "Fruit Market",
       16.472407,
       107.589358,
-      "Pazar · Imperial City of Hue ile arası yürüyerek 1,8 km."
+      "Pazar · Hue İmparatorluk Şehri ile arası yürüyerek 1,8 km."
      ]
     ]
    ]
@@ -550,7 +568,7 @@
   "about": "Ejderha Köprüsü, Mermer Dağları ve uzun kumsalıyla kıyı kenti.",
   "tour": [
    "Ejderha Köprüsü",
-   "Museum of Cham Sculpture"
+   "Çam Heykel Müzesi"
   ],
   "groups": [
    [
@@ -564,19 +582,19 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Museum of Cham Sculpture",
+      "Çam Heykel Müzesi",
       16.06006,
       108.22307,
       "Müze · Ejderha Köprüsü ile arası yürüyerek 470 m."
      ],
      [
-      "Han River Bridge",
+      "Hàn Nehri Köprüsü",
       16.072278,
       108.226722,
       "Gezi noktası · Ejderha Köprüsü ile arası yürüyerek 2,0 km."
      ],
      [
-      "Tran Thi Ly Bridge",
+      "Trần Thị Lý Köprüsü",
       16.050278,
       108.229444,
       "Gezi noktası · Ejderha Köprüsü ile arası yürüyerek 2,2 km."
@@ -598,6 +616,18 @@
       16.0919,
       108.222,
       "Gezi noktası · Ejderha Köprüsü ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Sơn Trà Yarımadası",
+      16.123889,
+      108.278611,
+      "Gezi noktası · My Khe Beach ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "Mermer Dağları",
+      16.0,
+      108.26,
+      "Gezi noktası · Trần Thị Lý Köprüsü ile arası yürüyerek 8,3 km."
      ]
     ]
    ],
