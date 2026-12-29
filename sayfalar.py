@@ -1,10 +1,12 @@
-"""Ülke rehberi sayfalarını, paylaşım etiketlerini ve site haritasını üretir.
+"""Ülke rehberi ve şehir sayfalarını, paylaşım etiketlerini ve site haritasını üretir.
 
-Yerelde: python3 sayfalar.py  (rehber/ klasörü ve taslaklar dahil yazılar)
+Yerelde: python3 sayfalar.py  (rehber/ ve sehir/ klasörleri ve taslaklar dahil yazılar)
 Yayında: cloud/build.py bu modülü çağırır.
 """
 from html import escape, unescape
+from itertools import permutations
 from pathlib import Path
+from urllib.parse import quote
 import json
 import re
 import unicodedata
@@ -16,6 +18,8 @@ DOMAIN = 'baranlarinyasin.com'
 SITE = 'https://' + DOMAIN + '/'
 SHARE = 'paylasim.jpg'
 PROFILES = ['https://github.com/yasinbaran', 'https://www.linkedin.com/in/yasinbaran/', 'https://www.instagram.com/baranlarinyasin/', 'https://www.youtube.com/channel/UCwLr0K66ILVKxOx46y0lSNw']
+# Kendi sayfası olan şehirler: tanıtım, durak bilgileri ve bilet adresleri. Çevirileri diller/sehir.txt içinde.
+CITIES = json.loads((ROOT / 'sehir.json').read_text(encoding='utf-8'))
 PAGES = ('index', 'kesifler', 'projeler', 'about', 'gizlilik', 'gunluk', 'rehber')
 
 
@@ -26,7 +30,7 @@ def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', name).strip('-')
 
 
-def data(kind, path, title, dil=Dil(), **more):
+def data(kind, path, title, dil=Dil(), trail=(), **more):
     """Arama motorlarının okuduğu schema.org bilgisi. Yalnızca sayfada da yazan bilgiler girer."""
     folder = dil.lang + '/' if dil.base else ''
     person = {
@@ -41,12 +45,11 @@ def data(kind, path, title, dil=Dil(), **more):
         items = [{'@type': 'ProfilePage', 'url': url, 'inLanguage': dil.lang, 'mainEntity': {'@id': person['@id']}, **more}, person]
     else:
         parent, name = (('yazilar', 'Yazılar') if kind == 'BlogPosting' else ('kesifler', 'Keşifler'))
+        steps = [(dil.t(name), SITE + folder + parent + '.html'), *trail, (more['about']['name'] if 'about' in more else title, url)]
         items = [
             {'@type': kind, 'headline': title, 'url': url, 'mainEntityOfPage': url, 'inLanguage': dil.lang, 'author': {'@id': person['@id']}, **more},
             person,
-            {'@type': 'BreadcrumbList', 'itemListElement': [
-                {'@type': 'ListItem', 'position': 1, 'name': dil.t(name), 'item': SITE + folder + parent + '.html'},
-                {'@type': 'ListItem', 'position': 2, 'name': more['about']['name'] if 'about' in more else title, 'item': url}]},
+            {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i, 'name': label, 'item': item} for i, (label, item) in enumerate(steps, 1)]},
         ]
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': items}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
 
@@ -158,8 +161,9 @@ def article(code, guide, dil=Dil()):
     for city, about, groups in cities:
         places = [dil.place(name, code) for name in top.get(city) or [place[0] for group in groups if group[0] in ('Tarih ve kültür', 'Manzara', 'Parklar') for place in group[2]][:6]]
         about = about or next((day[3] for day in guide['days'] if day[0].split(',')[0] == city), '')
-        out.append('<h3>%s</h3><p>%s</p>' % (escape(dil.city(city, code)), escape(' '.join(filter(None, [
-            dil.text(about), t('Öne çıkan duraklar:') + ' %s.' % ', '.join(places) if places else ''])))))
+        more = ' <a href="../sehir/%s.html">%s</a>' % (slug(city), escape(t('{city} sayfası: durakların bilgileri ve yürüyüş sırası →', city=dil.city(city, code)))) if code + '/' + city in CITIES else ''
+        out.append('<h3>%s</h3><p>%s%s</p>' % (escape(dil.city(city, code)), escape(' '.join(filter(None, [
+            dil.text(about), t('Öne çıkan duraklar:') + ' %s.' % ', '.join(places) if places else '']))), more))
     out.append('<p>%s%s</p></section>' % (t('Bu ülkeyi henüz gezmedim.') + ' ' if planned else '', t('Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.')))
     if guide.get('routes'):
         routes = json.loads((ROOT / 'rotalar' / (code + '.json')).read_text(encoding='utf-8'))
@@ -184,6 +188,134 @@ def article(code, guide, dil=Dil()):
     return '\n'.join(out)
 
 
+def fill(template, title, summary, head, body, words, attrs):
+    """rehber.html kalıbından bir ülke veya şehir sayfası kurar. words: yabancı dilde sayfaya konan sözlük."""
+    page = nested(template, deep=words is not None)
+    if words is not None:
+        page = page.replace('</head>', '  <script type="application/json" id="metin">' + json.dumps(words, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>\n</head>', 1)
+    page = re.sub(r'\s*<meta name="robots"[^>]*>', '', page)
+    page = re.sub(r'<title>.*?</title>', lambda m: '<title>' + escape(title) + ' — Yasin Baran</title>\n  ' + head, page)
+    page = re.sub(r'<meta name="description"[^>]*>', lambda m: '<meta name="description" content="' + escape(summary) + '">', page)
+    page, count = re.subn(r'<article id="guide">.*?</article>', lambda m: '<article id="guide" %s data-root="../">\n%s\n</article>' % (attrs, body), page, flags=re.S)
+    if count != 1:
+        raise ValueError('rehber.html içinde #guide bulunamadı')
+    return page
+
+
+def walks(code, city, groups):
+    """Şehrin durakları ve iki durağın adından yürüyüş mesafesini (m) veren işlev; ölçülemeyen ara None döner."""
+    places = {place[0]: (group[0], place) for group in groups for place in group[2]}
+    names, meters = list(places), json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))[city]['m']
+
+    def far(a, b):
+        i, j = sorted((names.index(a), names.index(b)))
+        value = meters[i * len(names) - i * (i + 1) // 2 + j - i - 1]
+        return None if value < 0 else value * 10
+    return places, far
+
+
+def far_text(meters, dil):
+    if meters < 995:
+        return dil.t('{n} m', n=max(10, meters))
+    return dil.t('{n} km', n=dil.number('%.1f' % (meters / 1000 + 1e-9)) if dil.lang == 'en' else ('%.1f' % (meters / 1000 + 1e-9)).replace('.', ','))
+
+
+def time_text(meters, dil):
+    """gezi.js içindeki süreyle aynı: saatte 4,5 km."""
+    minutes = max(1, int(meters / 75 + .5))
+    return dil.t('{n} dk yürüyüş', n=minutes) if minutes < 60 else dil.t('{h} sa {n} dk yürüyüş', h=minutes // 60, n=minutes % 60)
+
+
+def city_article(code, guide, city, groups, dil):
+    from yazilar import DATES, MONTHS
+    t, root, info = dil.t, '../' + dil.base, CITIES[code + '/' + city]
+    name, country, place = dil.city(city, code), dil.country(code, guide['name']), lambda text: escape(dil.place(text, code))
+    places, far = walks(code, city, groups)
+    top = next(row['top'] for row in guide['maps'] if row['city'] == city)
+    if set(info['stops']) != set(top):
+        raise ValueError('sehir.json: %s durakları guides.json içindeki öne çıkanlarla aynı değil' % city)
+    order = min(permutations(top), key=lambda way: sum(far(a, b) or 10 ** 6 for a, b in zip(way, way[1:])))
+    if top.index(order[-1]) < top.index(order[0]):
+        order = order[::-1]
+    legs = [far(a, b) for a, b in zip(order, order[1:])]
+    if None in legs or max(legs) > 3000:
+        raise ValueError('%s: öne çıkan duraklar tek yürüyüşe sığmıyor' % city)
+    visited = any(row['name'] == city for row in guide.get('visitedPlaces', []))
+    out = ['<header><small>%s · %s</small><h1>%s</h1><p>%s</p></header>' % (
+        t('GEZDİM') + ' · ' + escape(country) if visited else escape(country), t('{n} NOKTA', n=len(places)), escape(t('{city} gezilecek yerler', city=name)), escape(dil.text(info['intro'])))]
+    if guide['city'] == city:
+        out.append('<figure><img src="%scovers/%s.webp" alt="%s"><figcaption>%s · %s · %s</figcaption></figure>' % (
+            root, code, escape(name + ' · ' + country), link(guide['photo'], t('Fotoğraf') + ' · ' + guide['author']), link(guide['licenseUrl'], guide['license']), t('Wikimedia Commons, web için boyutlandırıldı')))
+    out.append('<section id="duraklar"><h2>%s</h2><p>%s</p><ol class="city-stops">' % (
+        t('Öne çıkan {n} durak, yürüyüş sırasıyla', n=len(order)), t('Bu sırayla toplam {km}: {time}. Mesafeler gerçek yürüyüş yolundan, süreler molasız ve düz yola göredir.', km=far_text(sum(legs), dil), time=time_text(sum(legs), dil))))
+    eats = [stop for stop, (kind, _) in places.items() if kind in ('Yeme içme', 'Kahve ve tatlı')]
+    for i, stop in enumerate(order):
+        text, *site = info['stops'][stop]
+        near = sorted((away, eat) for eat in eats if (away := far(stop, eat)) is not None and away <= 600)[:2]
+        at = '%s,%s' % tuple(places[stop][1][1:3])
+        out.append('<li><h3>%s</h3><p>%s</p>%s<p class="stop-links">%s</p>%s</li>' % (
+            place(stop), escape(dil.text(text)),
+            '<p class="stop-near">%s %s</p>' % (t('Yeme içme için yakında:'), ', '.join('%s (%s)' % (place(eat), far_text(away, dil)) for away, eat in near)) if near else '',
+            ' · '.join([link('https://www.google.com/maps/search/?api=1&query=' + quote(at), t('Google Maps’te aç'))] + [link(url, t('Bilet ve saatler')) for url in site]),
+            '<p class="stop-next">↓ %s</p>' % t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil)) if i < len(legs) else ''))
+    day = [int(part) for part in info['checked'].split('-')]
+    out.append('</ol><p>%s</p><p class="stop-links">%s</p></section>' % (escape(dil.text(info['more'])), t('Durak bilgileri son kontrol: {day}. Saatler ve ücretler değişebilir.', day=DATES[dil.lang].format(d=day[2], m=t(MONTHS[day[1] - 1]), y=day[0]))))
+    out.append('<section id="haritalar"><h2>%s</h2><p>%s</p><div class="map-body"></div></section>' % (t('Harita ve otelinden rota'), t('Haritada {n} nokta var. Otelini yazarsan gezme sırası otelinden başlayarak yeniden kurulur.', n=len(places))))
+    out.append('<section id="tatlar"><h2>%s</h2>' % t('Yeme içme'))
+    for kind in ('Yeme içme', 'Kahve ve tatlı'):
+        close = {eat: min(((away, i) for i, stop in enumerate(order) if (away := far(stop, eat)) is not None), default=(9999, 0)) for eat in eats if places[eat][0] == kind}
+        rows = sorted((found, eat) for eat, found in close.items() if found[0] <= 1500)
+        if rows:
+            out.append('<ul class="city-list">%s</ul>' % ''.join('<li><strong>%s</strong><span>%s · %s</span></li>' % (place(eat), t(places[eat][1][3].split(' · ')[0]), '%s: %s' % (place(order[i]), far_text(away, dil))) for (away, i), eat in rows))
+    out.append('<p class="stop-links">%s</p></section>' % t('Yürüyüş mesafesi en yakın öne çıkan durağa göredir. Yerler açık harita verilerinden derlendi, gitmeden önce açık olduklarını kontrol et.'))
+    around = lambda row: t('merkezde') if row['near'][city] < 1 else t('merkeze {km} km', km=int(row['near'][city] + .5))
+    osm = link('https://www.openstreetmap.org/copyright', t('OpenStreetMap katkıcıları'))
+    near = lambda folder: sorted((row for row in json.loads((ROOT / folder / (code + '.json')).read_text(encoding='utf-8')) if city in row['near']), key=lambda row: row['near'][city])
+    routes = near('rotalar') if guide.get('routes') else []
+    if routes:
+        out.append('<section id="rotalar"><h2>%s</h2><ul class="city-list">%s</ul><p class="stop-links">%s © %s, ODbL 1.0</p></section>' % (t('Yakındaki rotalar'), ''.join(
+            '<li><strong>%s</strong><span>%s · %s km · %s. %s</span><a href="%srotalar/%s/%s" download>%s</a></li>' % (escape(dil.route(row['name'], code)), t(row['kind']), dil.number(str(row['km']).replace('.', ',')), around(row), escape(dil.note(row['note'], code)), root, code, row['file'], t('GPX indir ↓')) for row in routes),
+            t('Rotalar yerinde denenmedi, gitmeden önce güncel durumu kontrol et. Rota verileri'), osm))
+    camps = near('kamp') if guide.get('camps') else []
+    if camps:
+        out.append('<section id="kamp"><h2>%s</h2><ul class="city-list">%s</ul><p class="stop-links">%s © %s, ODbL 1.0</p></section>' % (t('Yakındaki kamp ve karavan alanları'), ''.join(
+            '<li><strong>%s</strong><span>%s · %s</span>%s</li>' % (escape(row['name']), t(row['kind'] + ' alanı'), around(row), link('https://www.google.com/maps/search/?api=1&query=' + quote('%s,%s' % tuple(row['at'])), t('Google Maps’te aç'))) for row in camps),
+            t('Yerler açık harita verilerinden derlendi ve yerinde denenmedi. Gitmeden önce açık olduğunu ve karavan kabul ettiğini işletmeye sorunuz. Veriler'), osm))
+    home = '../rehber/' + slug(guide['name']) + '.html'
+    others = ['<a href="%s">%s</a>' % (slug(row['city']) + '.html' if code + '/' + row['city'] in CITIES else home + '?sehir=' + quote(row['city']) + '#haritalar', escape(dil.city(row['city'], code))) for row in guide['maps'] if row['city'] != city]
+    out.append('<section id="diger"><h2>%s</h2><div class="quicklinks">%s</div></section><nav class="tools"><a href="%s">%s</a></nav>' % (t('Bu ülkedeki diğer şehirler'), ''.join(others), home, escape(t('{country} rehberinin tamamı →', country=country))))
+    return '\n'.join(out)
+
+
+def generate_cities(template, out, guides, dil=Dil()):
+    """Kendi sayfası olan şehirler, sehir/ klasörüne. Üretilen adresleri ve son kontrol günlerini döndürür."""
+    template = Path(template).read_text(encoding='utf-8')
+    folder = Path(out) / 'sehir'
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob('*.html'):
+        old.unlink()
+    made = {}
+    for key, info in CITIES.items():
+        code, city = key.split('/')
+        guide, prefix = guides[code], dil.lang + '/' if dil.base else ''
+        path = 'sehir/' + slug(city) + '.html'
+        if path in made:
+            raise ValueError('Aynı adrese düşen iki şehir var: ' + path)
+        if not all(dil.text(text) for text in [info['intro'], info['more'], *(stop[0] for stop in info['stops'].values())]):
+            raise ValueError('diller/sehir.txt içinde %s metni eksik' % city)
+        groups = next(groups for name, _, groups in city_groups(code, guide) if name == city)
+        name, country, top = dil.city(city, code), dil.country(code, guide['name']), next(row['top'] for row in guide['maps'] if row['city'] == city)
+        title = dil.t('{city} gezilecek yerler: harita, yürüyüş rotası ve yeme içme', city=name)
+        summary = dil.t('{city} gezilecek yerler: {places}. Duraklar arası gerçek yürüyüş mesafeleri, harita, yeme içme ve otelinden başlayan rota.', city=name, places=', '.join(dil.place(stop, code) for stop in top[:3]))
+        head = tags(title, summary, prefix + path, 'article', 'paylasim/' + code + '.jpg', dil.city(guide['city'], code) + ' · ' + country, lang=dil.lang)
+        head += '\n  ' + data('Article', prefix + path, title, dil, trail=[(country, SITE + prefix + 'rehber/' + slug(guide['name']) + '.html')], description=summary, image=SITE + 'paylasim/' + code + '.jpg', about={'@type': 'City', 'name': name}, dateModified=info['checked'])
+        page = fill(template, title, summary, head, city_article(code, guide, city, groups, dil), dil.guide_words(code, guide, []) if dil.base else None, 'data-code="%s" data-city="%s"' % (code, escape(city)))
+        page = page.replace('<a href="../kesifler.html#rehberler">' + dil.t('← Ülke rehberleri') + '</a>', '<a href="../rehber/%s.html">← %s</a>' % (slug(guide['name']), escape(country)), 1)
+        (Path(out) / path).write_text(page, encoding='utf-8')
+        made[path] = info['checked']
+    return made
+
+
 def generate_guides(template, out, dil=Dil()):
     """out: Türkçede sitenin kökü, diğer dillerde dil klasörü."""
     template = Path(template).read_text(encoding='utf-8')
@@ -204,16 +336,8 @@ def generate_guides(template, out, dil=Dil()):
         robots = '<meta name="robots" content="noindex, follow">' if draft(guide) or not dil.text(guide['title']) else ''
         head = tags(title, summary, (dil.lang + '/' if dil.base else '') + path, 'article', 'paylasim/' + code + '.jpg', dil.city(guide['city'], code) + ' · ' + dil.country(code, guide['name']), lang=dil.lang)
         head += '\n  ' + data('Article', (dil.lang + '/' if dil.base else '') + path, title, dil, description=summary, image=SITE + 'paylasim/' + code + '.jpg', about={'@type': 'Country', 'name': dil.country(code, guide['name'])}, **({'dateModified': guide['reviewed']} if guide.get('reviewed') else {}))
-        page = nested(template, deep=bool(dil.base))
-        if dil.base:
-            words = json.dumps(dil.guide_words(code, guide, cities), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
-            page = page.replace('</head>', '  <script type="application/json" id="metin">' + words + '</script>\n</head>', 1)
-        page = re.sub(r'\s*<meta name="robots"[^>]*>', '', page)
-        page = re.sub(r'<title>.*?</title>', lambda m: '<title>' + escape(title) + ' — Yasin Baran</title>\n  ' + head + ('\n  ' + robots if robots else ''), page)
-        page = re.sub(r'<meta name="description"[^>]*>', lambda m: '<meta name="description" content="' + escape(summary) + '">', page)
-        page, count = re.subn(r'<article id="guide">.*?</article>', lambda m: '<article id="guide" data-code="%s" data-root="../">\n%s\n</article>' % (code, article(code, guide, dil)), page, flags=re.S)
-        if count != 1:
-            raise ValueError('rehber.html içinde #guide bulunamadı')
+        page = fill(template, title, summary, head + ('\n  ' + robots if robots else ''), article(code, guide, dil), dil.guide_words(code, guide, cities) if dil.base else None,
+                    'data-code="%s"%s' % (code, ' data-pages="%s"' % escape(json.dumps({city['city']: slug(city['city']) for city in guide['maps'] if code + '/' + city['city'] in CITIES}, ensure_ascii=False)) if any(name.startswith(code + '/') for name in CITIES) else ''))
         (Path(out) / path).write_text(page, encoding='utf-8')
     return guides, paths
 
@@ -234,11 +358,11 @@ def share_images(guides, out):
             ImageOps.fit(image.convert('RGB'), (1200, 630), Image.Resampling.LANCZOS).save(folder / (code + '.jpg'), quality=76, optimize=True, progressive=True)
 
 
-def sitemap(out, guides, paths, posts, extra=()):
+def sitemap(out, guides, paths, posts, extra=(), cities={}):
     rows = [(path, None) for path in ('', 'kesifler.html', 'yazilar.html', 'projeler.html', 'about.html', 'gizlilik.html')]
     rows += [('yazi/' + post['slug'] + '.html', post['day']) for post in posts]
     rows += [(paths[code], guides[code].get('reviewed')) for code in guides if not draft(guides[code])]
-    rows += [(path, None) for path in extra]
+    rows += [*cities.items(), *((path, None) for path in extra)]
     body = '\n'.join('<url><loc>%s</loc>%s</url>' % (SITE + path, '<lastmod>%s</lastmod>' % day if day else '') for path, day in rows)
     (Path(out) / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + '\n</urlset>\n', encoding='utf-8')
     (Path(out) / 'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: ' + SITE + 'sitemap.xml\n', encoding='utf-8')
@@ -253,4 +377,5 @@ if __name__ == '__main__':
             path.write_text(shared(old), encoding='utf-8')
             print('güncellendi', path.name)
     generate(ROOT / 'projeler.html', ROOT, drafts=True)
-    print(len(generate_guides(ROOT / 'rehber.html', ROOT)[1]), 'ülke sayfası ve yazılar hazır')
+    guides, paths = generate_guides(ROOT / 'rehber.html', ROOT)
+    print(len(paths), 'ülke,', len(generate_cities(ROOT / 'rehber.html', ROOT, guides)), 'şehir sayfası ve yazılar hazır')

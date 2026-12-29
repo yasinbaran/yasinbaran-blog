@@ -12,6 +12,8 @@
     link.rel = 'noopener noreferrer';
     return link;
   };
+  // Şehir sayfasında harita adresi değiştirmez, büyük harita ülke sayfasında açılır.
+  let cityHome='';
   const standalone=new URLSearchParams(location.search).get('mod')==='harita';
   // Açık renkli iğnede beyaz sayı okunmuyor.
   const pinText=color=>color==='#F57C00'?'#1d241f':'white';
@@ -62,11 +64,11 @@
       button.onclick=()=>{
         for(const b of filters.children)b.setAttribute('aria-pressed',String(b===button));
         const full=label==='Tümü';
-        const url=new URL(location.href);
+        const url=new URL(cityHome||location.href,location.href);
         url.searchParams.set('sehir',city);
         if(full)url.searchParams.delete('kategori');
         else url.searchParams.set('kategori',slug(label));
-        history.replaceState(null,'',url);
+        if(!cityHome)history.replaceState(null,'',url);
         const title=town+' · '+t(full?'Tüm noktalar':label);
         if(standalone){
           document.title=title+' – Yasin Baran Maps';
@@ -378,6 +380,21 @@
       if(!response.ok)throw new Error('Harita verisi bulunamadı');
       g.maps[0].groups=await response.json();
     }
+    if(guide.dataset.city){
+      // Şehir sayfası hazır gelir, yalnızca harita ve okur önerileri eklenir.
+      const city=guide.dataset.city, map=g.maps.find(m=>m.city===city), read=async file=>{const r=await fetch(root+file+code+'.json');if(!r.ok)throw new Error(file);return r.json()};
+      if(!map.groups)Object.assign(map,(await read('sehirler/')).find(item=>item.city===city));
+      const ids=map.list?(await read('google/').catch(()=>({})))[city]:{};
+      cityHome=href(code);
+      cityMap(guide.querySelector('.map-body'),{...map,days:g.days.filter(day=>day[0].split(',')[0]===city).flatMap(day=>day.slice(1,3))},null,ids,tCity(city,code),code);
+      if(window.readerComments){
+        const box=document.createElement('section');
+        box.id='oneriler';
+        guide.querySelector('#diger').before(box);
+        window.readerComments(box,code)(city);
+      }
+      return;
+    }
     if(standalone)document.body.classList.add('map-only');
     if(g.planned)document.querySelector('.itinerary > a').href=pages+'kesifler.html#planlar';
     document.title=t(g.routes?'{name} gezi rehberi: gezilecek yerler ve rotalar':'{name} gezi rehberi: gezilecek yerler',{name})+' — Yasin Baran';
@@ -468,6 +485,14 @@
         const note=document.createElement('small');
         note.textContent=t('Duraklar açık harita kaynaklarından derlendi. Gitmeden önce açık olduklarını kontrol et.');
         about.replaceChildren(title,...(text?[line,day]:[day,line]),note);
+        // Kendi sayfası olan şehirler sayfaya konan listede durur.
+        const own=JSON.parse(guide.dataset.pages||'{}')[city];
+        if(own){
+          const more=document.createElement('p'),link=document.createElement('a');
+          link.href=pages+'sehir/'+own+'.html';
+          link.textContent=t('{city} sayfası: durakların bilgileri ve yürüyüş sırası →',{city:tCity(city,code)});
+          more.append(link);note.before(more);
+        }
       }
       async function select(map,initial){
         chosen=map;

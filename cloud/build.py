@@ -12,7 +12,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from sayfalar import DOMAIN, SITE, add_tags, generate_guides, share_images, shared, sitemap, visited_cards
+from sayfalar import DOMAIN, SITE, add_tags, generate_cities, generate_guides, share_images, shared, sitemap, visited_cards
 from yazilar import generate
 from diller import LANGS, OTHERS, Dil, finish, localize
 from diller import PAGES as TRANSLATED
@@ -68,13 +68,14 @@ def blog():
     redirect('gunluk.html', 'tr', 'Günlük')
     posts = generate(OUT / 'projeler.html', OUT)
     guides, paths = generate_guides(OUT / 'rehber.html', OUT)
+    cities = generate_cities(OUT / 'rehber.html', OUT, guides)
     extra = [path for lang in OTHERS for path in translated(lang, guides)]
     put('kesifler.html', (OUT / 'kesifler.html').read_text(encoding='utf-8').replace('<div id="cards"></div>', '<div id="cards">' + visited_cards(guides, paths) + '</div>'))
     for name in ('index', 'kesifler', 'projeler', 'about', 'gizlilik'):
         page = name + '.html'
         put(page, add_tags((OUT / page).read_text(encoding='utf-8'), '' if name == 'index' else page))
     share_images(guides, OUT)
-    sitemap(OUT, guides, paths, posts, extra)
+    sitemap(OUT, guides, paths, posts, extra, cities)
     not_found(guides, paths)
     (OUT / '.nojekyll').touch()
     # GitHub Pages özel alan adını bu dosyadan okur, eksik olursa site kapanır.
@@ -115,11 +116,12 @@ def translated(lang, guides):
         put(lang + '/' + name + '.html', localize((OUT / (name + '.html')).read_text(encoding='utf-8'), dil).replace(HOST + '/gunluk.html', HOST + '/' + lang + '/gunluk.html'))
     posts = generate(folder / 'projeler.html', folder, dil=dil)
     paths = generate_guides(folder / 'rehber.html', folder, dil)[1]
+    cities = generate_cities(folder / 'rehber.html', folder, guides, dil)
     for name in TRANSLATED:
         page = lang + '/' + name + '.html'
         html = (OUT / page).read_text(encoding='utf-8').replace('<div id="cards"></div>', '<div id="cards">' + visited_cards(guides, paths, dil) + '</div>')
         put(page, add_tags(html, page, dil=dil))
-    return [lang + '/' + name + '.html' for name in (*TRANSLATED, 'yazilar')] + [lang + '/yazi/' + post['slug'] + '.html' for post in posts if not post.get('original')] + [lang + '/' + path for path in paths.values() if 'name="robots"' not in (folder / path).read_text(encoding='utf-8')]
+    return [lang + '/' + name + '.html' for name in (*TRANSLATED, 'yazilar')] + [lang + '/yazi/' + post['slug'] + '.html' for post in posts if not post.get('original')] + [lang + '/' + path for path in cities] + [lang + '/' + path for path in paths.values() if 'name="robots"' not in (folder / path).read_text(encoding='utf-8')]
 
 
 def journal():

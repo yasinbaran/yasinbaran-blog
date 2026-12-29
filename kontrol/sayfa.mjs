@@ -134,6 +134,16 @@ try{
   await until('şehir değişince rotalar değişmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Atina çevresi')&&document.querySelectorAll('#rotalar path').length>1`);
   await until('şehir değişince kamp alanları değişmedi',camp('Atina'));
 
+  // Şehir sayfaları: hazır metin, harita, öneriler ve ülke sayfasından gelen bağlantı.
+  for(const file of readdirSync(join(site,'sehir')))for(const [lang,narrow] of [['',false],['',true],['en/',true],['de/',true]]){
+    await open(lang+'sehir/'+file,narrow);
+    await until('şehir sayfası eksik',`document.querySelectorAll('.city-stops li').length===6&&document.querySelectorAll('#haritalar .leaflet-marker-icon').length>5&&!!document.querySelector('.trip-open')?.checkVisibility()&&!!document.querySelector('#oneriler form')`);
+    if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
+    if(await run(`location.search!==''||document.querySelector('h1').textContent===''`))errors.push(where+': harita adresi değiştirdi');
+  }
+  await open('rehber/italya.html?sehir=Roma',true);
+  await until('ülke sayfasında şehir sayfası bağlantısı yok',`!!document.querySelector('.city-about a[href="../sehir/roma.html"]')`);
+
   // Otelden rota: arama yanıtı burada taklit edilir, dış servise gidilmez.
   const trip=`document.querySelectorAll('.trip-list li:not(.trip-home)').length`, click=(selector,text='')=>run(`[...document.querySelectorAll(${JSON.stringify(selector)})].find(b=>b.textContent.startsWith(${JSON.stringify(text)})).click()`);
   const hotel=JSON.stringify({features:[{properties:{osm_key:'tourism',name:'Hotel Artemide',street:'Via Nazionale',housenumber:'22'},geometry:{coordinates:[12.4936,41.9008]}}]});

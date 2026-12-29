@@ -3,6 +3,7 @@
 diller/arayuz.txt    düğmeler, sayfa metinleri, mekân türleri, yinelenen rota cümleleri
 diller/gunluk.txt    Günlük sayfası; diller/gizlilik/ gizlilik metninin tam çevirileri
 diller/rehber.txt    ülke rehberlerinin tanıtım metinleri
+diller/sehir.txt     şehir sayfalarının metinleri (sehir.json)
 diller/ulkeler.json  ülke adları (Unicode CLDR)
 diller/sehirler.json, diller/yerler.json  şehir ve mekân adları (Wikidata, CC0)
 diller/rotalar.json  Türkçe yazılmış rota adları; ötekiler haritadaki özgün adıyla kalır
@@ -48,7 +49,7 @@ class Dil:
         if lang != 'tr':
             pick = OTHERS.index(lang)
             self.words = {text: found[pick] for text, found in table('arayuz.txt').items()}
-            self.prose = {text: found[pick] for text, found in table('rehber.txt').items()}
+            self.prose = {text: found[pick] for name in ('rehber.txt', 'sehir.txt') for text, found in table(name).items()}
             self.words.update(('#' + code, found[pick]) for code, found in data('ulkeler.json').items())
             for key, found in data('sehirler.json').items():
                 code, city = key.split('/', 1)
