@@ -43,9 +43,18 @@
     canvas.setAttribute('role','region');
     canvas.setAttribute('aria-label',t('{city} haritası. Mekânlar yanındaki listede.',{city:town}));
     canvas.addEventListener('keydown',event=>{if(event.key==='Escape')map.closePopup()});
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
+    const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{
       maxZoom:19, attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-    }).addTo(map);
+    });
+    if(document.getElementById('cevrimdisi')){
+      // İnternetsiz açılabilen sayfada harita boş kalınca nedeni yazılır.
+      const blank=document.createElement('p');
+      blank.className='atlas-blank';blank.setAttribute('role','status');
+      actions.after(blank);
+      tiles.on('tileerror',()=>{blank.textContent=t('Harita görüntüsü şu an gelmiyor. İğneler, liste ve rotan çalışır.')});
+      tiles.on('tileload',()=>{blank.textContent=''});
+    }
+    tiles.addTo(map);
     const layer=L.featureGroup().addTo(map);
     const all=groups.flatMap(([category,color,places])=>places.map(([name,lat,lng,detail])=>({category,color,name,lat,lng,detail})));
     body.querySelector('.atlas>strong').textContent='Yasin Baran Maps · '+town;

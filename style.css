@@ -494,6 +494,13 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .reading a { overflow-wrap:anywhere }
 .flavours a { font-size:14px }
 #haritalar,#tatlar { scroll-margin-top:24px }
+#cevrimdisi:not(:empty) { margin:24px 0; padding:18px 20px; border:1px solid var(--line); border-radius:18px; background:var(--surface) }
+#cevrimdisi p { margin:4px 0 12px; font-size:15px }
+#cevrimdisi p[role] { margin:0; font-size:14px; color:var(--ink-soft) }
+#cevrimdisi p[role]:not(:empty) { margin-top:8px }
+#cevrimdisi .link { background:none; border:0; padding:0; min-height:32px; text-decoration:underline; color:var(--sage-dark); cursor:pointer }
+.atlas-blank { margin:0 0 10px; font-size:14px; color:var(--ink-soft) }
+.atlas-blank:empty { display:none }
 .city-stops { list-style:none; counter-reset:stop; padding:0; margin:24px 0 }
 .city-stops li { counter-increment:stop; position:relative; padding:0 0 26px 52px }
 .city-stops li:before { content:counter(stop); position:absolute; left:0; top:0; width:34px; height:34px; border-radius:50%; background:var(--ink); color:var(--page); display:grid; place-items:center; font-weight:600; font-size:15px }
@@ -680,8 +687,8 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 .comment-origin button { padding:0; border:0; background:none; color:var(--sage-dark); font:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer }
 
 /* Otelden gezi rotası */
-.trip-open { font:600 14px system-ui; background:none; color:var(--sage-dark); border:1px solid var(--sage-dark); border-radius:24px; padding:9px 16px; min-height:40px; cursor:pointer }
-.trip-open:hover { background:var(--sage-wash) }
+.trip-open,.save-page { font:600 14px system-ui; background:none; color:var(--sage-dark); border:1px solid var(--sage-dark); border-radius:24px; padding:9px 16px; min-height:40px; cursor:pointer }
+.trip-open:hover,.save-page:hover { background:var(--sage-wash) }
 .trip-on>.map-picks,.trip-on>.atlas-actions small,.trip-on .atlas-list { display:none }
 .trip,.trip-list { font:14px/1.5 system-ui }
 .trip { background:var(--sage-wash); border-radius:14px; padding:16px 18px; margin:14px 0 }

@@ -239,6 +239,10 @@ def city_cover(code, guide, city):
     return guide, code
 
 
+# Okurun cihazına kaydedip internetsiz açabildiği sayfalar. guides.json içinde durakları olmayan şehir için sehirler/ dosyası da gerekir.
+OFFLINE = {'ITA/Roma'}
+
+
 def city_article(code, guide, city, groups, dil):
     from yazilar import DATES, MONTHS
     t, root, info = dil.t, '../' + dil.base, CITIES[code + '/' + city]
@@ -268,6 +272,8 @@ def city_article(code, guide, city, groups, dil):
     photo, image = city_cover(code, guide, city)
     out.append('<figure><img src="%scovers/%s.webp" alt="%s"><figcaption>%s · %s · %s</figcaption></figure>' % (
         root, image, escape(name + ' · ' + country), link(photo['photo'], t('Fotoğraf') + ' · ' + photo['author']), link(photo['licenseUrl'], photo['license']), t('Wikimedia Commons, web için boyutlandırıldı')))
+    if code + '/' + city in OFFLINE:
+        out.append('<div id="cevrimdisi" data-files="guides.json yuru/%s.json"></div>' % code)
     out.append('<section id="duraklar"><h2>%s</h2><p>%s</p><ol class="city-stops">' % (
         t('Öne çıkan {n} durak, yürüyüş sırasıyla' if len(walked) == len(legs) else 'Öne çıkan {n} durak, gezi sırasıyla', n=len(order)), lead + (' ' + t('Mesafeler gerçek yürüyüş yolundan, süreler molasız ve düz yola göredir.') if walked else '')))
     eats = [stop for stop, (kind, _) in places.items() if kind in ('Yeme içme', 'Kahve ve tatlı')]
@@ -334,6 +340,8 @@ def generate_cities(template, out, guides, dil=Dil()):
         head += '\n  ' + data('Article', prefix + path, title, dil, trail=[(country, SITE + prefix + 'rehber/' + slug(guide['name']) + '.html')], description=summary, image=SITE + share, about={'@type': 'City', 'name': name}, dateModified=info['checked'])
         page = fill(template, title, summary, head, city_article(code, guide, city, groups, dil), dil.guide_words(code, guide, []) if dil.base else None, 'data-code="%s" data-city="%s"' % (code, escape(city)))
         page = page.replace('<a href="../kesifler.html#rehberler">' + dil.t('← Ülke rehberleri') + '</a>', '<a href="../rehber/%s.html">← %s</a>' % (slug(guide['name']), escape(country)), 1)
+        if key in OFFLINE:
+            page = page.replace('</main><script', '</main><script src="../' + dil.base + 'kaydet.js" defer></script><script', 1)
         (Path(out) / path).write_text(page, encoding='utf-8')
         made[path] = info['checked']
     return made

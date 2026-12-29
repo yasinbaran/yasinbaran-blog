@@ -10,7 +10,9 @@ import {fileURLToPath} from 'node:url';
 const site=fileURLToPath(new URL('../cloud/pages-dist/',import.meta.url));
 const journal=fileURLToPath(new URL('../cloud/public/',import.meta.url));
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.xml':'application/xml'};
+let down=false; // Açıkken sunucu yanıt vermeden bağlantıyı keser: internetsiz deneme.
 const server=createServer((req,res)=>{
+  if(down)return req.socket.destroy();
   const path=normalize(decodeURIComponent(new URL(req.url,'http://x').pathname));
   // Günlük ayrı adreste yayınlanır; burada /_gunluk/ altında, oturum açmamış ziyaretçi olarak denenir.
   if(path.startsWith('/api/')){res.writeHead(401,{'Content-Type':'application/json'});return res.end('{"error":"Oturum değişti. Tekrar giriş yap."}')}
@@ -186,6 +188,39 @@ try{
     await click('.trip-open','Rotama dön');
     await click('.trip-wipe');
     if(await run(`localStorage.getItem('yasinbaran-otel-rota')!=='{}'`))errors.push(where+': silinen rota tarayıcıda kaldı');
+  }
+  // İnternetsiz: Roma kaydedilir, sunucu susturulur, sayfa ve otel rotası kayıttan açılır, silinince iz kalmaz.
+  for(const lang of ['','en/']){
+    const saved=lang+'sehir/roma.html';
+    await open(saved,true);
+    await until('kaydetme düğmesi yok',`!!document.querySelector('#cevrimdisi .save-page')`);
+    if(await run(`navigator.serviceWorker.getRegistrations().then(found=>found.length)`))errors.push(where+': düğmeye basılmadan çevrimdışı kayıt kuruldu');
+    await fake();await find();
+    await until('rota altı durak değil',trip+'===6');
+    await click('#cevrimdisi button');
+    await until('sayfa kaydedilmedi',`!!document.querySelector('#cevrimdisi .link')&&caches.has('gezi:/${saved}')`);
+    await until('kayıt sayfaya bağlanmadı',`!!navigator.serviceWorker.controller`);
+    if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
+    down=true;server.closeAllConnections();
+    await send('Network.setCacheDisabled',{cacheDisabled:true});
+    await open(saved+'?kaynak=deneme',true);
+    where+=' (internetsiz)';
+    await until('duraklar veya harita iğneleri gelmedi',`document.querySelectorAll('.city-stops li').length===6&&document.querySelectorAll('#haritalar .leaflet-marker-icon').length>5&&document.querySelector('figure img').naturalWidth>0&&getComputedStyle(document.querySelector('.city-stops')).listStyleType==='none'`);
+    await until('otel rotası gelmedi',trip+`===6&&!/yüklenemedi|could not/i.test(document.querySelector('.trip-list small').textContent)`);
+    await until('boş haritanın nedeni yazmıyor',`document.querySelector('.atlas-blank').textContent!==''`);
+    const next=await run(`document.querySelectorAll('.trip-name')[1].textContent`);
+    await click('.trip-visit');
+    await until('gezilen durak düşmedi',trip+`===5&&document.querySelector('.trip-next .trip-name').textContent===${JSON.stringify(next)}`);
+    await open(lang+'sehir/floransa.html',true);
+    where+=' (internetsiz)';
+    if(!await run(`document.querySelectorAll('a').length===1&&document.querySelector('a').getAttribute('href')==='/${saved}'`))errors.push(where+': kayıtlı sayfaların listesi çıkmadı');
+    down=false;
+    await send('Network.setCacheDisabled',{cacheDisabled:false});
+    await open(saved,true);
+    await until('kayıtlı sayfada silme düğmesi yok',`!!document.querySelector('#cevrimdisi .link')`);
+    await click('#cevrimdisi button');
+    await until('kayıt silinmedi',`Promise.all([caches.keys(),navigator.serviceWorker.getRegistrations()]).then(([a,b])=>!a.length&&!b.length)`);
+    await click('.trip-wipe');
   }
   // Her ülkenin ilk ve son şehrinde rota kurulur, --hepsi ile bütün şehirlerde. Otel şehrin ortasında sayılır.
   let trips=0;
