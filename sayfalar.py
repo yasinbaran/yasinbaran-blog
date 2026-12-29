@@ -239,7 +239,8 @@ def city_cover(code, guide, city):
     return guide, code
 
 
-ISLANDS = {'Perast'}  # Yürüyüş yolu olmayan durakları ada olan şehirler.
+# Karadan gidilmeyen duraklar ve aralar: "araçla git" yerine tekne yazar.
+BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', ('Luksor Tapınağı', 'Memnon Heykelleri')}
 
 
 def city_article(code, guide, city, groups, dil):
@@ -259,12 +260,12 @@ def city_article(code, guide, city, groups, dil):
     lead = t('Bu sırayla toplam {km}: {time}.', km=far_text(sum(walked), dil), time=time_text(sum(walked), dil)) if len(walked) == len(legs) else t('Bu sırayla yürünecek bölümler toplam {km}: {time}. Uzak duraklar arasında araç gerekir.', km=far_text(sum(walked), dil), time=time_text(sum(walked), dil)) if walked else t('Duraklar birbirinden uzak, aralarında araç gerekir.')
 
     def onward(i):
+        if {order[i], order[i + 1], tuple(sorted(order[i:i + 2]))} & BOAT:
+            return t('Sonraki durağa tekneyle geçilir')
         if legs[i] and legs[i] <= WALK:
             return t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil))
         if legs[i]:
             return t('Sonraki durak {km} uzakta, araçla git', km=far_text(legs[i], dil))
-        if city in ISLANDS:
-            return t('Sonraki durağa tekneyle geçilir')
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
         return t('Sonraki durak kuş uçuşu {km} uzakta, araçla git', km=far_text(round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10, dil))
     visited = any(row['name'] == city for row in guide.get('visitedPlaces', []))

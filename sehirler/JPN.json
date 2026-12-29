@@ -21,19 +21,19 @@
       "Kyoto İmparatorluk Sarayı",
       35.025278,
       135.762222,
-      "Tarihî yapı · Kiyomizu Tapınağı ile arası yürüyerek 5,2 km."
+      "Tarihî yapı · Heian Tapınağı ile arası yürüyerek 3,3 km."
      ],
      [
       "Nijō Kalesi",
       35.014167,
       135.7475,
-      "Tarihî yapı · Kiyomizu Tapınağı ile arası yürüyerek 5,5 km."
+      "Tarihî yapı · Kyoto Kulesi ile arası yürüyerek 4,1 km."
      ],
      [
       "Honnō-ji",
       35.010294,
       135.768281,
-      "İbadethane · Kiyomizu Tapınağı ile arası yürüyerek 3,0 km."
+      "İbadethane · Heian Tapınağı ile arası yürüyerek 2,2 km."
      ],
      [
       "Kyoto Ulusal Müzesi",
@@ -52,6 +52,30 @@
       35.012389,
       135.781943,
       "Müze · Kiyomizu Tapınağı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Ginkaku-ji",
+      35.026667,
+      135.798333,
+      "İbadethane · Heian Tapınağı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Kinkaku-ji",
+      35.0395,
+      135.7285,
+      "İbadethane · Toei Kyoto Studio Park ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Tō-ji",
+      34.980556,
+      135.747778,
+      "İbadethane · Kyoto Kulesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Fushimi Inari Tapınağı",
+      34.967202,
+      135.773386,
+      "İbadethane · Kyoto Ulusal Müzesi ile arası yürüyerek 3,1 km."
      ]
     ]
    ],
@@ -63,13 +87,13 @@
       "Nowvelle vagne Kyoto",
       35.011932,
       135.767155,
-      "Restoran · Kiyomizu Tapınağı ile arası yürüyerek 3,3 km."
+      "Restoran · Heian Tapınağı ile arası yürüyerek 2,1 km."
      ],
      [
       "Oonishi",
       35.012841,
       135.767332,
-      "Restoran · Kiyomizu Tapınağı ile arası yürüyerek 3,4 km."
+      "Restoran · Heian Tapınağı ile arası yürüyerek 2,0 km."
      ],
      [
       "Osteria Italiana 7 EMBERS",
@@ -81,7 +105,7 @@
       "Le Bouchon",
       35.01332,
       135.767568,
-      "Restoran · Kiyomizu Tapınağı ile arası yürüyerek 3,4 km."
+      "Restoran · Heian Tapınağı ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -93,19 +117,19 @@
       "Tsuzure",
       35.021272,
       135.768855,
-      "Kafe · Kiyomizu Tapınağı ile arası yürüyerek 4,2 km."
+      "Kafe · Heian Tapınağı ile arası yürüyerek 2,3 km."
      ],
      [
       "BRUNBRUN",
       35.016312,
       135.760739,
-      "Şekerleme dükkânı · Kiyomizu Tapınağı ile arası yürüyerek 4,4 km."
+      "Şekerleme dükkânı · Heian Tapınağı ile arası yürüyerek 2,7 km."
      ],
      [
       "Grandir",
       35.011549,
       135.767139,
-      "Fırın · Kiyomizu Tapınağı ile arası yürüyerek 3,3 km."
+      "Fırın · Heian Tapınağı ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -117,13 +141,13 @@
       "Kyoto Kulesi",
       34.9875,
       135.759167,
-      "Seyir noktası · Kiyomizu Tapınağı ile arası yürüyerek 3,2 km."
+      "Seyir noktası · Kyoto Ulusal Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Sakura viewpoint",
       35.030453,
       135.771044,
-      "Seyir noktası · Kiyomizu Tapınağı ile arası yürüyerek 5,1 km."
+      "Seyir noktası · Heian Tapınağı ile arası yürüyerek 3,0 km."
      ],
      [
       "Historic Kyoto view",
@@ -141,7 +165,7 @@
       "Toei Kyoto Studio Park",
       35.016389,
       135.708333,
-      "Park · Kiyomizu Tapınağı ile arası yürüyerek 8,7 km."
+      "Park · Kyoto Kulesi ile arası yürüyerek 7,2 km."
      ],
      [
       "Jōkō-in Temple Precinct",
@@ -211,7 +235,7 @@
       "Shitennō-ji",
       34.6539,
       135.51645,
-      "İbadethane · National Museum of Art, Osaka ile arası yürüyerek 6,0 km."
+      "İbadethane · Tsūtenkaku ile arası yürüyerek 1,3 km."
      ],
      [
       "Kusuri Doshucho Museum",
@@ -223,7 +247,7 @@
       "Kamigata Ukiyo-e Museum",
       34.667969,
       135.502206,
-      "Müze · National Museum of Art, Osaka ile arası yürüyerek 3,4 km."
+      "Müze · Tsūtenkaku ile arası yürüyerek 2,2 km."
      ],
      [
       "Hankyu Brick Museum",
@@ -236,6 +260,24 @@
       34.693184,
       135.495393,
       "Müze · National Museum of Art, Osaka ile arası yürüyerek 420 m."
+     ],
+     [
+      "Osaka Kalesi",
+      34.687222,
+      135.525833,
+      "Tarihî yapı · Osaka Castle Park ile arası yürüyerek 20 m."
+     ],
+     [
+      "Osaka Akvaryumu Kaiyukan",
+      34.654472,
+      135.428889,
+      "Gezi noktası · Kamigata Ukiyo-e Museum ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Sumiyoshi-taisha",
+      34.612513,
+      135.492934,
+      "İbadethane · Tsūtenkaku ile arası yürüyerek 4,9 km."
      ]
     ]
    ],
@@ -301,7 +343,7 @@
       "Tsūtenkaku",
       34.652222,
       135.506111,
-      "Seyir noktası · National Museum of Art, Osaka ile arası yürüyerek 5,6 km."
+      "Seyir noktası · Kamigata Ukiyo-e Museum ile arası yürüyerek 2,2 km."
      ],
      [
       "Tenku-no-noen Farm",
@@ -313,7 +355,13 @@
       "View of Osaka Castle over the garden pond",
       34.685853,
       135.525016,
-      "Seyir noktası · National Museum of Art, Osaka ile arası yürüyerek 4,2 km."
+      "Seyir noktası · Osaka Castle Park ile arası yürüyerek 290 m."
+     ],
+     [
+      "Umeda Sky Building",
+      34.705278,
+      135.489722,
+      "Seyir noktası · Tenku-no-noen Farm ile arası yürüyerek 850 m."
      ]
     ]
    ],

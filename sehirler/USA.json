@@ -52,6 +52,18 @@
       37.798065,
       -122.406181,
       "Müze · San Francisco Modern Sanat Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Transamerica Piramidi",
+      37.795135,
+      -122.402748,
+      "Gezi noktası · Old Saint Mary's Cathedral ile arası yürüyerek 580 m."
+     ],
+     [
+      "Lombard Street",
+      37.801944,
+      -122.418889,
+      "Gezi noktası · Skyline ile arası yürüyerek 910 m."
      ]
     ]
    ],
@@ -130,6 +142,18 @@
       37.798243,
       -122.413638,
       "Seyir noktası · San Francisco Modern Sanat Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Alcatraz Adası",
+      37.82672,
+      -122.422833,
+      "Su kıyısı · Lombard Street ile kuş uçuşu yaklaşık 2,8 km mesafede."
+     ],
+     [
+      "Golden Gate Köprüsü",
+      37.819722,
+      -122.478611,
+      "Seyir noktası · Lombard Street ile arası yürüyerek 7,1 km."
      ]
     ]
    ],
@@ -313,7 +337,19 @@
       "Jane Byrne Interchange and BSB",
       41.873903,
       -87.650927,
-      "Seyir noktası · Art Institute of Chicago ile arası yürüyerek 5,5 km."
+      "Seyir noktası · Chicago Board of Trade Building Museum ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Willis Tower",
+      41.878611,
+      -87.635833,
+      "Seyir noktası · Chicago Board of Trade Building Museum ile arası yürüyerek 340 m."
+     ],
+     [
+      "Buckingham Çeşmesi",
+      41.875792,
+      -87.618944,
+      "Su kıyısı · Grant Park ile arası yürüyerek 100 m."
      ]
     ]
    ],
@@ -420,6 +456,12 @@
       38.930611,
       -77.070556,
       "İbadethane · Beyaz Saray ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Ulusal Sanat Galerisi",
+      38.891389,
+      -77.02,
+      "Müze · National Mall ile arası yürüyerek 570 m."
      ]
     ]
    ],
@@ -497,7 +539,7 @@
       "Capitol Yacht Club",
       38.878322,
       -77.025313,
-      "Liman · Beyaz Saray ile arası yürüyerek 3,2 km."
+      "Liman · National Mall ile arası yürüyerek 1,5 km."
      ]
     ]
    ],

@@ -11782,6 +11782,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Westminster Abbey",
+          "Big Ben",
+          "British Museum",
+          "St Paul’s Cathedral",
+          "Tower of London",
+          "Tower Bridge"
         ]
       },
       {
@@ -11844,6 +11852,12 @@
                 55.95236,
                 -3.193256,
                 "Anıt · Princes Street Gardens ile arası yürüyerek 630 m."
+              ],
+              [
+                "St Giles Katedrali",
+                55.949444,
+                -3.190833,
+                "İbadethane · Mercat Cross ile arası yürüyerek 80 m."
               ]
             ]
           ],
@@ -11934,6 +11948,12 @@
                 55.955,
                 -3.182,
                 "Manzara ve fotoğraf · Holyrood Palace ile aynı rotaya ekleyebilirsin."
+              ],
+              [
+                "Arthur’s Seat",
+                55.944167,
+                -3.161944,
+                "Tepe · Parade Ground ile arası yürüyerek 3,0 km."
               ]
             ]
           ],
@@ -12009,6 +12029,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Edinburgh Castle",
+          "St Giles Katedrali",
+          "İskoçya Ulusal Müzesi",
+          "Holyrood Palace",
+          "Calton Hill",
+          "Arthur’s Seat"
         ]
       },
       {
@@ -12123,6 +12151,30 @@
                 42.693918,
                 23.319592,
                 "Müze · Aziz Georgi Rotondası ile arası yürüyerek 640 m."
+              ],
+              [
+                "Ayasofya Kilisesi",
+                42.696515,
+                23.33152,
+                "İbadethane · „St. Sofia“ Garden ile arası yürüyerek 120 m."
+              ],
+              [
+                "Sveta Nedelya Katedrali",
+                42.696778,
+                23.321551,
+                "İbadethane · Aziz Georgi Rotondası ile arası yürüyerek 220 m."
+              ],
+              [
+                "Banyabaşı Camii",
+                42.699511,
+                23.322575,
+                "İbadethane · Sofia History Museum ile arası yürüyerek 130 m."
+              ],
+              [
+                "Boyana Kilisesi",
+                42.644672,
+                23.266172,
+                "İbadethane · Ulusal Kültür Sarayı meydanı ile arası yürüyerek 7,2 km."
               ]
             ]
           ],
@@ -12294,6 +12346,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Aleksandr Nevski Katedrali",
+          "Ayasofya Kilisesi",
+          "Ulusal Arkeoloji Müzesi (Sofya)",
+          "Sveta Nedelya Katedrali",
+          "Banyabaşı Camii",
+          "Boyana Kilisesi"
         ]
       },
       {
@@ -12499,7 +12559,15 @@
       },
       {
         "city": "Helsinki",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Temppeliaukio Kilisesi",
+          "Ateneum",
+          "Senato Meydanı",
+          "Helsinki Katedrali",
+          "Uspenski Katedrali",
+          "Suomenlinna"
+        ]
       },
       {
         "city": "Turku",
@@ -12619,6 +12687,30 @@
                 41.69036,
                 44.801393,
                 "Müze · Özgürlük Meydanı ile arası yürüyerek 340 m."
+              ],
+              [
+                "Tiflis Opera ve Bale Tiyatrosu",
+                41.701078,
+                44.796285,
+                "Tiyatro · Gürcistan Ulusal Müzesi ile arası yürüyerek 680 m."
+              ],
+              [
+                "Sioni Katedrali",
+                41.691336,
+                44.807492,
+                "İbadethane · Tiflis Tarih Müzesi ile arası yürüyerek 80 m."
+              ],
+              [
+                "Kartlis Deda",
+                41.688056,
+                44.804722,
+                "Gezi noktası · Holoseum ile arası yürüyerek 520 m."
+              ],
+              [
+                "Kutsal Üçlü Katedrali (Sameba)",
+                41.6975,
+                44.816667,
+                "İbadethane · Gedevanishvili park ile arası yürüyerek 830 m."
               ]
             ]
           ],
@@ -12796,6 +12888,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Tiflis Opera ve Bale Tiyatrosu",
+          "Özgürlük Meydanı",
+          "Sioni Katedrali",
+          "Narikala",
+          "Kartlis Deda",
+          "Kutsal Üçlü Katedrali (Sameba)"
         ]
       },
       {
@@ -12858,6 +12958,18 @@
                 41.64555,
                 41.621956,
                 "Müze · 6 Mayıs Parkı ile arası yürüyerek 680 m."
+              ],
+              [
+                "Batum Meryem Ana Katedrali",
+                41.6464,
+                41.6386,
+                "İbadethane · მარიონეტების თეატრი ile arası yürüyerek 490 m."
+              ],
+              [
+                "Medea Heykeli",
+                41.651111,
+                41.636889,
+                "Anıt · Avrupa Meydanı ile arası yürüyerek 110 m."
               ]
             ]
           ],
@@ -12948,6 +13060,12 @@
                 41.6568,
                 41.642,
                 "Tiflis’ten Batum’a geçişi ayrıca planla. Astronomik saati gördükten sonra bulvar boyunca kıyıyı izle."
+              ],
+              [
+                "Alfabe Kulesi",
+                41.6559,
+                41.6394,
+                "Seyir noktası · Ali ve Nino Heykeli ile arası yürüyerek 550 m."
               ]
             ]
           ],
@@ -12972,6 +13090,12 @@
                 41.642736,
                 41.622922,
                 "Park · 6 Mayıs Parkı ile arası yürüyerek 840 m."
+              ],
+              [
+                "Batum Botanik Bahçesi",
+                41.692717,
+                41.719783,
+                "Bahçe · მარიონეტების თეატრი ile arası yürüyerek 10,6 km."
               ]
             ]
           ],
@@ -13017,6 +13141,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Acara Devlet Müzesi",
+          "Batum Meryem Ana Katedrali",
+          "Medea Heykeli",
+          "Ali ve Nino Heykeli",
+          "Alfabe Kulesi",
+          "Batum Botanik Bahçesi"
         ]
       },
       {
@@ -13596,7 +13728,15 @@
     "maps": [
       {
         "city": "Dubai",
-        "count": 33
+        "count": 37,
+        "top": [
+          "Dubai Museum",
+          "Bur Dubai Abra İskelesi",
+          "Dubai Halici",
+          "Gelecek Müzesi",
+          "Burç Halife",
+          "Dubai Çeşmesi"
+        ]
       },
       {
         "city": "Abu Dabi",
@@ -13930,7 +14070,15 @@
     "maps": [
       {
         "city": "Bakü",
-        "count": 33
+        "count": 36,
+        "top": [
+          "İçerişehir",
+          "Şirvanşahlar Sarayı",
+          "Kız Kulesi",
+          "Azerbaycan Halı Müzesi",
+          "Flame Towers",
+          "Bibi Heybet Camii"
+        ]
       },
       {
         "city": "Gence",
@@ -16170,11 +16318,27 @@
     "maps": [
       {
         "city": "Kahire",
-        "count": 30
+        "count": 35,
+        "top": [
+          "Tahrir Meydanı",
+          "Mısır Müzesi",
+          "El-Ezher Camii",
+          "Tolunoğlu Camii",
+          "Kahire Kalesi",
+          "Kavalalı Mehmet Ali Paşa Camii"
+        ]
       },
       {
         "city": "Luksor",
-        "count": 19
+        "count": 22,
+        "top": [
+          "Krallar Vadisi",
+          "Deir el-Bahari",
+          "Medinet Habu",
+          "Memnon Heykelleri",
+          "Karnak tapınak kompleksi",
+          "Luksor Tapınağı"
+        ]
       },
       {
         "city": "Asvan",
@@ -17213,15 +17377,39 @@
     "maps": [
       {
         "city": "Zagreb",
-        "count": 36
+        "count": 40,
+        "top": [
+          "Hırvat Ulusal Tiyatrosu",
+          "Ban Jelačić Meydanı",
+          "Zagreb Cathedral",
+          "Kırık İlişkiler Müzesi",
+          "Aziz Mark Kilisesi",
+          "Mirogoj Mezarlığı"
+        ]
       },
       {
         "city": "Dubrovnik",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Fort Lovrijenac",
+          "Dubrovnik Surları",
+          "Sponza Palace",
+          "Rektör'ün Sarayı",
+          "Dubrovnik Katedrali",
+          "Lokrum Adası"
+        ]
       },
       {
         "city": "Split",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Diocletianus Sarayı",
+          "Jüpiter Tapınağı, Split",
+          "Saint Domnius Katedrali",
+          "Archaeological Museum",
+          "Hırvat Arkeolojik Anıtları Müzesi",
+          "Marjan"
+        ]
       },
       {
         "city": "Zadar",
@@ -17483,7 +17671,15 @@
     "maps": [
       {
         "city": "Dublin",
-        "count": 33
+        "count": 36,
+        "top": [
+          "Christ Church Cathedral",
+          "St Patrick Katedrali",
+          "Dublin Kalesi",
+          "St Stephens Green",
+          "National Museum of Ireland - Archaeology",
+          "İrlanda Ulusal Galerisi"
+        ]
       },
       {
         "city": "Galway",
@@ -17962,15 +18158,39 @@
     "maps": [
       {
         "city": "Tokyo",
-        "count": 34
+        "count": 37,
+        "top": [
+          "Tokyo Skytree",
+          "Ueno Parkı",
+          "Tokyo Ulusal Müzesi",
+          "Yasukuni Tapınağı",
+          "Meiji Tapınağı",
+          "Tokyo Kulesi"
+        ]
       },
       {
         "city": "Kyoto",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Kiyomizu Tapınağı",
+          "Ginkaku-ji",
+          "Nijō Kalesi",
+          "Kinkaku-ji",
+          "Tō-ji",
+          "Fushimi Inari Tapınağı"
+        ]
       },
       {
         "city": "Osaka",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Umeda Sky Building",
+          "Osaka Kalesi",
+          "Shitennō-ji",
+          "Tsūtenkaku",
+          "Osaka Akvaryumu Kaiyukan",
+          "Sumiyoshi-taisha"
+        ]
       },
       {
         "city": "Hiroşima",
@@ -19290,7 +19510,15 @@
     "maps": [
       {
         "city": "Marakeş",
-        "count": 30
+        "count": 31,
+        "top": [
+          "Majorelle Bahçesi",
+          "Ben Yusuf Medresesi",
+          "Jemaa el-Fna",
+          "Koutoubia Mosque",
+          "El Badi Palace",
+          "El Bahia Palace"
+        ]
       },
       {
         "city": "Fes",
@@ -20538,7 +20766,15 @@
     "maps": [
       {
         "city": "Oslo",
-        "count": 33
+        "count": 37,
+        "top": [
+          "Munch Müzesi",
+          "Oslo Opera Binası",
+          "Akershus Kalesi",
+          "Oslo Belediye Binası",
+          "Vigeland Heykel Parkı",
+          "Fram Müzesi"
+        ]
       },
       {
         "city": "Bergen",
@@ -21256,11 +21492,27 @@
     "maps": [
       {
         "city": "Varşova",
-        "count": 35
+        "count": 38,
+        "top": [
+          "Eski Şehir Pazar Meydanı",
+          "Aziz Yuhanna Katedrali",
+          "Varşova Kraliyet Sarayı",
+          "POLIN Polonya Yahudileri Tarihi Müzesi",
+          "Palace of Culture and Science",
+          "Łazienki Parkı"
+        ]
       },
       {
         "city": "Krakov",
-        "count": 23
+        "count": 24,
+        "top": [
+          "National Museum",
+          "Czartoryski Müzesi",
+          "Azize Meryem Bazilikası",
+          "Sukiennice",
+          "Wawel Katedrali",
+          "Wawel Kalesi"
+        ]
       },
       {
         "city": "Gdańsk",
@@ -21913,7 +22165,15 @@
     "maps": [
       {
         "city": "Singapur",
-        "count": 34
+        "count": 37,
+        "top": [
+          "Singapur Botanik Bahçeleri",
+          "National Museum of Singapore",
+          "Merlion Park",
+          "Helix Köprüsü",
+          "Marina Bay Sands",
+          "Gardens by the Bay"
+        ]
       },
       {
         "city": "Chinatown",
@@ -22857,7 +23117,15 @@
     "maps": [
       {
         "city": "Bangkok",
-        "count": 33
+        "count": 38,
+        "top": [
+          "Büyük Saray",
+          "Zümrüt Buda Tapınağı",
+          "Bangkok Ulusal Müzesi",
+          "Khaosan Road",
+          "Demokrasi Anıtı",
+          "Yaowarat Caddesi"
+        ]
       },
       {
         "city": "Chiang Mai",
@@ -23914,19 +24182,51 @@
     "maps": [
       {
         "city": "New York",
-        "count": 31
+        "count": 34,
+        "top": [
+          "Empire State Building",
+          "Chrysler Binası",
+          "Times Square",
+          "MoMA",
+          "Central Park",
+          "Brooklyn Köprüsü"
+        ]
       },
       {
         "city": "San Francisco",
-        "count": 23
+        "count": 27,
+        "top": [
+          "San Francisco Modern Sanat Müzesi",
+          "Transamerica Piramidi",
+          "Lombard Street",
+          "Alcatraz Adası",
+          "California Academy of Sciences",
+          "Golden Gate Köprüsü"
+        ]
       },
       {
         "city": "Chicago",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Willis Tower",
+          "Millennium Park",
+          "Cloud Gate",
+          "Art Institute of Chicago",
+          "Buckingham Çeşmesi",
+          "Field Museum of Natural History"
+        ]
       },
       {
         "city": "Washington",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Ulusal Sanat Galerisi",
+          "National Museum of Natural History",
+          "Beyaz Saray",
+          "Washington Anıtı",
+          "Lincoln Anıtı",
+          "Thomas Jefferson Anıtı"
+        ]
       },
       {
         "city": "New Orleans",
@@ -23983,7 +24283,15 @@
       },
       {
         "city": "Semerkant",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Gur-i Emir",
+          "Registan",
+          "Bibi Hanım Camii",
+          "Siyob Bazaar",
+          "Şah-ı Zinde",
+          "Uluğ Bey Rasathanesi"
+        ]
       },
       {
         "city": "Buhara",
