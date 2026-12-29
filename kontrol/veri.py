@@ -71,6 +71,11 @@ def guides():
         if guide.get('camps'):
             camps(code, where, {city['city'] for city in guide['maps']})
         cities(code, guide, where)
+    covers = json.loads((ROOT / 'covers' / 'sehir.json').read_text(encoding='utf-8'))
+    for key, photo in covers.items():
+        check(all(photo.get(name) for name in ('photo', 'author', 'license', 'licenseUrl')), 'covers/sehir.json: %s kaynağı eksik' % key)
+        check(key.split('/')[1] in {city['city'] for city in data[key.split('/')[0]]['maps']}, 'covers/sehir.json: bilinmeyen şehir ' + key)
+    check({path.stem for path in (ROOT / 'covers' / 'sehir').glob('*')} == {slug(key.split('/')[1]) for key in covers}, 'covers/sehir ile covers/sehir.json uyuşmuyor')
     return data
 
 

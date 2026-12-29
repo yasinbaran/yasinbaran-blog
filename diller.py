@@ -3,7 +3,7 @@
 diller/arayuz.txt    düğmeler, sayfa metinleri, mekân türleri, yinelenen rota cümleleri
 diller/gunluk.txt    Günlük sayfası; diller/gizlilik/ gizlilik metninin tam çevirileri
 diller/rehber.txt    ülke rehberlerinin tanıtım metinleri
-diller/sehir.txt     şehir sayfalarının metinleri (sehir.json)
+sehir.txt            şehir sayfalarının metinleri, Türkçesiyle birlikte
 diller/ulkeler.json  ülke adları (Unicode CLDR)
 diller/sehirler.json, diller/yerler.json  şehir ve mekân adları (Wikidata, CC0)
 diller/rotalar.json  Türkçe yazılmış rota adları; ötekiler haritadaki özgün adıyla kalır
@@ -40,6 +40,34 @@ def data(name):
     return json.loads((ROOT / 'diller' / name).read_text(encoding='utf-8'))
 
 
+def cities():
+    """sehir.txt: {'ITA/Roma': {checked, intro, more, stops: {durak: (metin, resmî adres)}}}. Her metin dil sırasıyla altı parçadır."""
+    found, city, stop = {}, None, None
+    for number, line in enumerate((ROOT / 'sehir.txt').read_text(encoding='utf-8').splitlines(), 1):
+        if line.startswith('## '):
+            key, day = line[3:].rsplit(' ', 1)
+            if key in found:
+                raise ValueError('sehir.txt: %s iki kez var' % key)
+            city = found[key] = {'checked': day, 'intro': None, 'more': None, 'stops': {}}
+            stop = None
+        elif line.startswith('@'):
+            name, _, url = line[1:].partition(' https://')
+            stop = name
+            city['stops'][name] = [None, 'https://' + url if url else '']
+        elif line and not line.startswith('#'):
+            parts = line.removeprefix('+ ').split(' | ')
+            if len(parts) != len(LANGS) or not all(part.strip() for part in parts):
+                raise ValueError('sehir.txt satır %d: %d dil olmalı' % (number, len(LANGS)))
+            texts = dict(zip(LANGS, parts))
+            if line.startswith('+ '):
+                city['more'] = texts
+            elif stop:
+                city['stops'][stop][0] = texts
+            else:
+                city['intro'] = texts
+    return found
+
+
 class Dil:
     """app.js içindeki t, tText, tCountry, tCity, tNote ve tArea ile aynı sonucu vermelidir."""
 
@@ -49,7 +77,7 @@ class Dil:
         if lang != 'tr':
             pick = OTHERS.index(lang)
             self.words = {text: found[pick] for text, found in table('arayuz.txt').items()}
-            self.prose = {text: found[pick] for name in ('rehber.txt', 'sehir.txt') for text, found in table(name).items()}
+            self.prose = {text: found[pick] for text, found in table('rehber.txt').items()}
             self.words.update(('#' + code, found[pick]) for code, found in data('ulkeler.json').items())
             for key, found in data('sehirler.json').items():
                 code, city = key.split('/', 1)
