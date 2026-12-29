@@ -18,7 +18,7 @@
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Ryūtōsan Shrine",
+      "Yongdusan Parkı",
       35.1008,
       129.0325,
       "İbadethane · Busan Modern History Museum ile arası yürüyerek 450 m."
@@ -27,7 +27,7 @@
       "Busanjinseong",
       35.135917,
       129.061167,
-      "Tarihî yapı · Busan Modern History Museum ile arası yürüyerek 5,6 km."
+      "Tarihî yapı · Hwangnyeongsan ile arası yürüyerek 4,3 km."
      ],
      [
       "Provisional Capital Memorial Hall",
@@ -45,13 +45,25 @@
       "Busan Museum",
       35.12959,
       129.09405,
-      "Müze · Busan Modern History Museum ile arası yürüyerek 9,7 km."
+      "Müze · Hwangnyeongsan ile arası yürüyerek 5,4 km."
      ],
      [
       "Choryang Modern History Gallery",
       35.114231,
       129.038356,
       "Müze · Busan Modern History Museum ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Taejongdae",
+      35.05,
+      129.083,
+      "Gezi noktası · Pusan Perimeter ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "BM Anıt Mezarlığı",
+      35.12845,
+      129.09623,
+      "Anıt · Busan Museum ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -81,7 +93,7 @@
       "Eobin Fish Restaurant",
       35.129996,
       129.043103,
-      "Restoran · Busan Modern History Museum ile arası yürüyerek 3,9 km."
+      "Restoran · Pusan Perimeter ile arası yürüyerek 3,9 km."
      ]
     ]
    ],
@@ -93,7 +105,7 @@
       "DROPTOP",
       35.116613,
       129.048548,
-      "Kafe · Busan Modern History Museum ile arası yürüyerek 3,0 km."
+      "Kafe · Pusan Perimeter ile arası yürüyerek 2,7 km."
      ],
      [
       "Victoria Bakery Garden",
@@ -117,7 +129,7 @@
       "Hwangnyeongsan",
       35.1575,
       129.0825,
-      "Tepe · Busan Modern History Museum ile arası yürüyerek 9,3 km."
+      "Tepe · Busan Museum ile arası yürüyerek 5,4 km."
      ],
      [
       "Cruise Ship",
@@ -130,6 +142,12 @@
       35.098664,
       129.036704,
       "Seyir noktası · Busan Modern History Museum ile arası yürüyerek 990 m."
+     ],
+     [
+      "Gwangalli Plajı",
+      35.154167,
+      129.120556,
+      "Su kıyısı · Hwangnyeongsan ile arası yürüyerek 6,0 km."
      ]
     ]
    ],
@@ -141,7 +159,7 @@
       "Busan Citizens Park",
       35.166247,
       129.056664,
-      "Park · Busan Modern History Museum ile arası yürüyerek 9,8 km."
+      "Park · Hwangnyeongsan ile arası yürüyerek 3,3 km."
      ],
      [
       "Arboretum",
@@ -162,13 +180,13 @@
     "#D81B60",
     [
      [
-      "Gukje Market",
+      "Gukje Pazarı",
       35.101,
       129.028,
       "Pazar · Busan Modern History Museum ile arası yürüyerek 500 m."
      ],
      [
-      "Jagalchi Market",
+      "Jagalchi Balık Pazarı",
       35.09665,
       129.029661,
       "Pazar · Busan Modern History Museum ile arası yürüyerek 930 m."

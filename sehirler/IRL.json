@@ -4,7 +4,7 @@
   "about": "Sokak müzisyenleri ve Atlantik rüzgârıyla batı kıyısının en canlı kenti.",
   "tour": [
    "Galway Katedrali",
-   "Galway City Museum"
+   "Galway Şehir Müzesi"
   ],
   "groups": [
    [
@@ -18,7 +18,7 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Galway City Museum",
+      "Galway Şehir Müzesi",
       53.26989,
       -9.05355,
       "Müze · Galway Katedrali ile arası yürüyerek 930 m."
@@ -52,6 +52,24 @@
       53.27198,
       -9.05255,
       "Tiyatro · Galway Katedrali ile arası yürüyerek 790 m."
+     ],
+     [
+      "Shop Street",
+      53.27286,
+      -9.05242,
+      "Gezi noktası · Lynch's Castle ile arası yürüyerek 70 m."
+     ],
+     [
+      "Aziz Nikola Kilisesi",
+      53.27277,
+      -9.05366,
+      "İbadethane · Legend of the Claddagh Ring ile arası yürüyerek 140 m."
+     ],
+     [
+      "Menlo Kalesi",
+      53.296355,
+      -9.075705,
+      "Tarihî yapı · Millennium Park ile arası yürüyerek 2,9 km."
      ]
     ]
    ],
@@ -129,7 +147,7 @@
       "Rusheen Bay",
       53.257,
       -9.118,
-      "Seyir noktası · Galway Katedrali ile arası yürüyerek 5,6 km."
+      "Seyir noktası · Millennium Park ile arası yürüyerek 5,4 km."
      ]
     ]
    ],
@@ -138,7 +156,7 @@
     "#2E7D32",
     [
      [
-      "Eyre Square",
+      "Eyre Meydanı",
       53.2745,
       -9.049,
       "Park · Galway Katedrali ile arası yürüyerek 840 m."
@@ -187,7 +205,7 @@
   "city": "Cork",
   "about": "Lee Nehri’nin kolları arasında, English Market’iyle bilinen güney şehri.",
   "tour": [
-   "St Fin Barre's Cathedral",
+   "Aziz Fin Barre Katedrali",
    "The Glucksman"
   ],
   "groups": [
@@ -196,46 +214,58 @@
     "#1565C0",
     [
      [
-      "St Fin Barre's Cathedral",
+      "Aziz Fin Barre Katedrali",
       51.8944,
       -8.4806,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Church of St Anne, Shandon",
+      "Shandon Azize Anna Kilisesi",
       51.9032,
       -8.4762,
-      "İbadethane · St Fin Barre's Cathedral ile arası yürüyerek 1,4 km."
+      "İbadethane · Aziz Fin Barre Katedrali ile arası yürüyerek 1,4 km."
      ],
      [
       "The Glucksman",
       51.8947,
       -8.4903,
-      "Gezi noktası · St Fin Barre's Cathedral ile arası yürüyerek 880 m."
+      "Gezi noktası · Aziz Fin Barre Katedrali ile arası yürüyerek 880 m."
      ],
      [
       "Elizabeth Fort",
       51.8945,
       -8.4775,
-      "Tarihî yapı · St Fin Barre's Cathedral ile arası yürüyerek 330 m."
+      "Tarihî yapı · Aziz Fin Barre Katedrali ile arası yürüyerek 330 m."
      ],
      [
-      "Cathedral of St Mary and St Anne",
+      "Azize Meryem ve Azize Anna Katedrali",
       51.9047,
       -8.4763,
-      "İbadethane · St Fin Barre's Cathedral ile arası yürüyerek 1,6 km."
+      "İbadethane · Aziz Fin Barre Katedrali ile arası yürüyerek 1,6 km."
      ],
      [
       "Nano Nagle Place",
       51.8938,
       -8.4733,
-      "Gezi noktası · St Fin Barre's Cathedral ile arası yürüyerek 650 m."
+      "Gezi noktası · Aziz Fin Barre Katedrali ile arası yürüyerek 650 m."
      ],
      [
       "Crawford Art Gallery",
       51.901,
       -8.4734,
-      "Sanat galerisi · St Fin Barre's Cathedral ile arası yürüyerek 1,3 km."
+      "Sanat galerisi · Aziz Fin Barre Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Blarney Kalesi",
+      51.928889,
+      -8.570833,
+      "Tarihî yapı · Fitzgerald's Park ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Blackrock Kalesi",
+      51.9,
+      -8.4025,
+      "Tarihî yapı · Aziz Fin Barre Katedrali ile arası yürüyerek 6,2 km."
      ]
     ]
    ],
@@ -247,25 +277,25 @@
       "Jacques Restaurant",
       51.898,
       -8.4698,
-      "Restoran · St Fin Barre's Cathedral ile arası yürüyerek 990 m."
+      "Restoran · Aziz Fin Barre Katedrali ile arası yürüyerek 990 m."
      ],
      [
       "Scoozi",
       51.89855,
       -8.46993,
-      "Restoran · St Fin Barre's Cathedral ile arası yürüyerek 1,1 km."
+      "Restoran · Aziz Fin Barre Katedrali ile arası yürüyerek 1,1 km."
      ],
      [
       "Market Lane",
       51.8984,
       -8.4681,
-      "Restoran · St Fin Barre's Cathedral ile arası yürüyerek 1,1 km."
+      "Restoran · Aziz Fin Barre Katedrali ile arası yürüyerek 1,1 km."
      ],
      [
       "Clancys",
       51.8971,
       -8.473,
-      "Restoran · St Fin Barre's Cathedral ile arası yürüyerek 720 m."
+      "Restoran · Aziz Fin Barre Katedrali ile arası yürüyerek 720 m."
      ]
     ]
    ],
@@ -277,19 +307,19 @@
       "Dukes Coffee Company",
       51.8991,
       -8.4742,
-      "Kafe · St Fin Barre's Cathedral ile arası yürüyerek 980 m."
+      "Kafe · Aziz Fin Barre Katedrali ile arası yürüyerek 980 m."
      ],
      [
       "Café Gusto",
       51.8987,
       -8.464,
-      "Kafe · St Fin Barre's Cathedral ile arası yürüyerek 1,3 km."
+      "Kafe · Aziz Fin Barre Katedrali ile arası yürüyerek 1,3 km."
      ],
      [
       "Café Paradiso",
       51.8971,
       -8.4825,
-      "Kafe · St Fin Barre's Cathedral ile arası yürüyerek 470 m."
+      "Kafe · Aziz Fin Barre Katedrali ile arası yürüyerek 470 m."
      ]
     ]
    ],
@@ -301,13 +331,13 @@
       "Dublin Hill",
       51.918865,
       -8.467417,
-      "Seyir noktası · St Fin Barre's Cathedral ile arası yürüyerek 3,5 km."
+      "Seyir noktası · Bell's Field (Audley Place) ile arası yürüyerek 2,0 km."
      ],
      [
       "Bell's Field (Audley Place)",
       51.904937,
       -8.470287,
-      "Seyir noktası · St Fin Barre's Cathedral ile arası yürüyerek 1,9 km."
+      "Seyir noktası · Aziz Fin Barre Katedrali ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -319,19 +349,19 @@
       "Bishop Lucey Park",
       51.897222,
       -8.475556,
-      "Park · St Fin Barre's Cathedral ile arası yürüyerek 630 m."
+      "Park · Aziz Fin Barre Katedrali ile arası yürüyerek 630 m."
      ],
      [
       "Fitzgerald's Park",
       51.895833,
       -8.496111,
-      "Park · St Fin Barre's Cathedral ile arası yürüyerek 1,5 km."
+      "Park · Aziz Fin Barre Katedrali ile arası yürüyerek 1,5 km."
      ],
      [
       "Lough park",
       51.88735,
       -8.48677,
-      "Park · St Fin Barre's Cathedral ile arası yürüyerek 1,2 km."
+      "Park · Aziz Fin Barre Katedrali ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -340,22 +370,22 @@
     "#D81B60",
     [
      [
-      "English Market",
+      "İngiliz Pazarı",
       51.898,
       -8.474,
-      "Pazar · St Fin Barre's Cathedral ile arası yürüyerek 800 m."
+      "Pazar · Aziz Fin Barre Katedrali ile arası yürüyerek 800 m."
      ],
      [
       "Guineys",
       51.897691,
       -8.471226,
-      "Mağaza · St Fin Barre's Cathedral ile arası yürüyerek 890 m."
+      "Mağaza · Aziz Fin Barre Katedrali ile arası yürüyerek 890 m."
      ],
      [
       "Brown Thomas",
       51.89881,
       -8.470293,
-      "Mağaza · St Fin Barre's Cathedral ile arası yürüyerek 1,1 km."
+      "Mağaza · Aziz Fin Barre Katedrali ile arası yürüyerek 1,1 km."
      ]
     ]
    ]

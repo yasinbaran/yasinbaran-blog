@@ -396,7 +396,7 @@
   "about": "Dalgaların çaldığı Deniz Orgu ve Roma forumuyla bilinen yarımada kenti.",
   "tour": [
    "Aziz Donat Kilisesi",
-   "Morske orgulje"
+   "Deniz Orgu"
   ],
   "groups": [
    [
@@ -410,13 +410,13 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Morske orgulje",
+      "Deniz Orgu",
       44.117222,
       15.22,
       "Gezi noktası · Aziz Donat Kilisesi ile arası yürüyerek 640 m."
      ],
      [
-      "Crkva Svetog Krševana",
+      "Aziz Krševan Kilisesi",
       44.1161,
       15.2264,
       "Gezi noktası · Aziz Donat Kilisesi ile arası yürüyerek 220 m."
@@ -434,7 +434,7 @@
       "Gezi noktası · Aziz Donat Kilisesi ile arası yürüyerek 490 m."
      ],
      [
-      "Sveta Marija",
+      "Azize Meryem Kilisesi",
       44.1152,
       15.2248,
       "Gezi noktası · Aziz Donat Kilisesi ile arası yürüyerek 200 m."
@@ -444,6 +444,18 @@
       44.114252,
       15.227631,
       "Gezi noktası · Aziz Donat Kilisesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Aziz Anastasia Katedrali",
+      44.116111,
+      15.224444,
+      "İbadethane · Aziz Donat Kilisesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Güneşe Selam",
+      44.11756,
+      15.2198,
+      "Anıt · Deniz Orgu ile arası yürüyerek 110 m."
      ]
     ]
    ],
@@ -515,7 +527,7 @@
       "Oštri rat Lighthouse",
       44.13,
       15.204167,
-      "Deniz feneri · Aziz Donat Kilisesi ile arası yürüyerek 3,8 km."
+      "Deniz feneri · Deniz Orgu ile arası yürüyerek 3,7 km."
      ],
      [
       "Uvala Sveta Jelena",

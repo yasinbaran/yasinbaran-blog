@@ -3,8 +3,8 @@
   "city": "Luang Prabang",
   "about": "Mekong kıyısında, altın çatılı tapınakları ve sabah sadaka alayıyla bilinen eski başkent.",
   "tour": [
-   "Royal Palace National Museum",
-   "Wat Sensoukharam"
+   "Kraliyet Sarayı Müzesi",
+   "Wat Sen"
   ],
   "groups": [
    [
@@ -12,7 +12,7 @@
     "#1565C0",
     [
      [
-      "Royal Palace National Museum",
+      "Kraliyet Sarayı Müzesi",
       19.8921,
       102.1356,
       "Müze · Şehir turunun başlangıcı."
@@ -21,37 +21,37 @@
       "Wat Xieng Thong",
       19.8975,
       102.143056,
-      "İbadethane · Royal Palace National Museum ile arası yürüyerek 1,3 km."
+      "İbadethane · Kraliyet Sarayı Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
-      "Wat Sensoukharam",
+      "Wat Sen",
       19.89537,
       102.14161,
-      "İbadethane · Royal Palace National Museum ile arası yürüyerek 880 m."
+      "İbadethane · Kraliyet Sarayı Müzesi ile arası yürüyerek 880 m."
      ],
      [
       "Wat Mahathat",
       19.887473,
       102.132437,
-      "İbadethane · Royal Palace National Museum ile arası yürüyerek 770 m."
+      "İbadethane · Kraliyet Sarayı Müzesi ile arası yürüyerek 770 m."
      ],
      [
       "Traditional Arts and Ethnology Centre",
       19.8886,
       102.1353,
-      "Gezi noktası · Royal Palace National Museum ile arası yürüyerek 600 m."
+      "Gezi noktası · Kraliyet Sarayı Müzesi ile arası yürüyerek 600 m."
      ],
      [
       "Haw Pha Bang",
       19.89175,
       102.13644,
-      "Gezi noktası · Royal Palace National Museum ile arası yürüyerek 100 m."
+      "Gezi noktası · Kraliyet Sarayı Müzesi ile arası yürüyerek 100 m."
      ],
      [
       "Heuan Chan Heritage House",
       19.89288,
       102.13664,
-      "Gezi noktası · Royal Palace National Museum ile arası yürüyerek 350 m."
+      "Gezi noktası · Kraliyet Sarayı Müzesi ile arası yürüyerek 350 m."
      ]
     ]
    ],
@@ -63,25 +63,25 @@
       "Nisha Restaurant",
       19.88597,
       102.13402,
-      "Restoran · Royal Palace National Museum ile arası yürüyerek 960 m."
+      "Restoran · Kraliyet Sarayı Müzesi ile arası yürüyerek 960 m."
      ],
      [
       "Khao Soi Street Stall",
       19.889222,
       102.13359,
-      "Restoran · Royal Palace National Museum ile arası yürüyerek 500 m."
+      "Restoran · Kraliyet Sarayı Müzesi ile arası yürüyerek 500 m."
      ],
      [
       "Bamboo Garden Restaurant",
       19.88665,
       102.13869,
-      "Restoran · Royal Palace National Museum ile arası yürüyerek 1,0 km."
+      "Restoran · Kraliyet Sarayı Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "La Silapa Italian & Lao Restaurant",
       19.888441,
       102.138592,
-      "Restoran · Royal Palace National Museum ile arası yürüyerek 950 m."
+      "Restoran · Kraliyet Sarayı Müzesi ile arası yürüyerek 950 m."
      ]
     ]
    ],
@@ -93,19 +93,19 @@
       "Joma Bakery Cafe",
       19.8886,
       102.1327,
-      "Kafe · Royal Palace National Museum ile arası yürüyerek 610 m."
+      "Kafe · Kraliyet Sarayı Müzesi ile arası yürüyerek 610 m."
      ],
      [
       "U.Like",
       19.879348,
       102.136036,
-      "Dondurmacı · Royal Palace National Museum ile arası yürüyerek 1,9 km."
+      "Dondurmacı · Kraliyet Sarayı Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "Ban Pongkham Bakery",
       19.879161,
       102.135585,
-      "Fırın · Royal Palace National Museum ile arası yürüyerek 2,0 km."
+      "Fırın · Kraliyet Sarayı Müzesi ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -114,22 +114,22 @@
     "#F57C00",
     [
      [
-      "Phou Si Hill",
+      "Phousi Tepesi",
       19.8904,
       102.1369,
-      "Seyir noktası · Royal Palace National Museum ile arası yürüyerek 330 m."
+      "Seyir noktası · Kraliyet Sarayı Müzesi ile arası yürüyerek 330 m."
      ],
      [
       "Phou Phachik",
       19.86522,
       102.07375,
-      "Tepe · Royal Palace National Museum ile kuş uçuşu yaklaşık 7,1 km mesafede."
+      "Tepe · Kraliyet Sarayı Müzesi ile kuş uçuşu yaklaşık 7,1 km mesafede."
      ],
      [
       "Sunset viewpoint",
       19.883091,
       102.124615,
-      "Seyir noktası · Royal Palace National Museum ile arası yürüyerek 1,9 km."
+      "Seyir noktası · Kraliyet Sarayı Müzesi ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -138,10 +138,10 @@
     "#2E7D32",
     [
      [
-      "Vipassana Temple and Park",
+      "Wat Pa Phon Phao",
       19.878889,
       102.145833,
-      "Park · Royal Palace National Museum ile arası yürüyerek 2,7 km."
+      "Park · Kraliyet Sarayı Müzesi ile arası yürüyerek 2,7 km."
      ]
     ]
    ],
@@ -153,19 +153,19 @@
       "D&T Supermarket",
       19.8877,
       102.136,
-      "Alışveriş · Royal Palace National Museum ile arası yürüyerek 700 m."
+      "Alışveriş · Kraliyet Sarayı Müzesi ile arası yürüyerek 700 m."
      ],
      [
       "Minipost Money Exchanger",
       19.88888,
       102.13311,
-      "Alışveriş · Royal Palace National Museum ile arası yürüyerek 570 m."
+      "Alışveriş · Kraliyet Sarayı Müzesi ile arası yürüyerek 570 m."
      ],
      [
       "Night Market",
       19.890395,
       102.135172,
-      "Pazar · Royal Palace National Museum ile arası yürüyerek 250 m."
+      "Pazar · Kraliyet Sarayı Müzesi ile arası yürüyerek 250 m."
      ]
     ]
    ]

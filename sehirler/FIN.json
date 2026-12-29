@@ -244,7 +244,7 @@
       "İbadethane · Turku Katedrali ile arası yürüyerek 980 m."
      ],
      [
-      "Sibelius Museum",
+      "Sibelius Müzesi",
       60.4537,
       22.27748,
       "Müze · Turku Katedrali ile arası yürüyerek 260 m."
@@ -253,7 +253,25 @@
       "Turku Kalesi",
       60.4353,
       22.2287,
-      "Tarihî yapı · Turku Katedrali ile arası yürüyerek 3,6 km."
+      "Tarihî yapı · Vartiovuorenmäki ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Luostarinmäki El Sanatları Müzesi",
+      60.446944,
+      22.2775,
+      "Gezi noktası · Vartiovuorenmäki ile arası yürüyerek 220 m."
+     ],
+     [
+      "Forum Marinum",
+      60.4367,
+      22.2342,
+      "Gezi noktası · Turku Kalesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Ruissalo Adası",
+      60.433333,
+      22.166667,
+      "Gezi noktası · Turku Kalesi ile arası yürüyerek 6,6 km."
      ]
     ]
    ],
@@ -325,13 +343,13 @@
       "Moikoinen beach",
       60.4167,
       22.2506,
-      "Plaj · Turku Katedrali ile arası yürüyerek 6,0 km."
+      "Plaj · Turku Kalesi ile arası yürüyerek 3,9 km."
      ],
      [
       "Ispoinen Beach",
       60.41441,
       22.25957,
-      "Plaj · Turku Katedrali ile arası yürüyerek 5,4 km."
+      "Plaj · Turku Kalesi ile arası yürüyerek 4,2 km."
      ]
     ]
    ],
@@ -389,8 +407,8 @@
   "city": "Tampere",
   "about": "İki göl arasındaki çağlayanın çevresinde, eski tuğla fabrikaları ve saunalarıyla bilinir.",
   "tour": [
-   "Moomin Museum",
-   "Tampere Orthodox Church"
+   "Mumin Müzesi",
+   "Tampere Ortodoks Kilisesi"
   ],
   "groups": [
    [
@@ -398,46 +416,58 @@
     "#1565C0",
     [
      [
-      "Moomin Museum",
+      "Mumin Müzesi",
       61.496018,
       23.782034,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Tampere Cathedral",
+      "Tampere Katedrali",
       61.5025,
       23.7698,
-      "İbadethane · Moomin Museum ile arası yürüyerek 1,4 km."
+      "İbadethane · Mumin Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Tampere Mineral Museum",
       61.49823,
       23.75105,
-      "Müze · Moomin Museum ile arası yürüyerek 2,1 km."
+      "Müze · Mumin Müzesi ile arası yürüyerek 2,1 km."
      ],
      [
       "Spy Museum",
       61.501,
       23.7608,
-      "Müze · Moomin Museum ile arası yürüyerek 1,7 km."
+      "Müze · Mumin Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Finnish Labour Museum Werstas",
       61.501586,
       23.7596,
-      "Müze · Moomin Museum ile arası yürüyerek 2,0 km."
+      "Müze · Mumin Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Vapriikki",
       61.50304,
       23.76051,
-      "Gezi noktası · Moomin Museum ile arası yürüyerek 1,8 km."
+      "Gezi noktası · Mumin Müzesi ile arası yürüyerek 1,8 km."
      ],
      [
-      "Tampere Orthodox Church",
+      "Tampere Ortodoks Kilisesi",
       61.4952,
       23.772,
-      "İbadethane · Moomin Museum ile arası yürüyerek 750 m."
+      "İbadethane · Mumin Müzesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Kaleva Kilisesi",
+      61.499135,
+      23.794033,
+      "İbadethane · Mumin Müzesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Näsinneula Kulesi",
+      61.50479,
+      23.742659,
+      "Gezi noktası · Särkänniemi ile arası yürüyerek 10 m."
      ]
     ]
    ],
@@ -449,25 +479,25 @@
       "Näsinneula kulesi",
       61.50495,
       23.7433,
-      "Restoran · Moomin Museum ile arası yürüyerek 3,0 km."
+      "Restoran · Mumin Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Subham",
       61.499,
       23.766,
-      "Restoran · Moomin Museum ile arası yürüyerek 1,4 km."
+      "Restoran · Mumin Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Pancho Villa",
       61.49813,
       23.76904,
-      "Restoran · Moomin Museum ile arası yürüyerek 1,2 km."
+      "Restoran · Mumin Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Rioni",
       61.49931,
       23.77122,
-      "Restoran · Moomin Museum ile arası yürüyerek 1,2 km."
+      "Restoran · Mumin Müzesi ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -479,19 +509,19 @@
       "Board game café Taverna",
       61.500108,
       23.770996,
-      "Kafe · Moomin Museum ile arası yürüyerek 1,1 km."
+      "Kafe · Mumin Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Cafe Europa",
       61.4976,
       23.7674,
-      "Kafe · Moomin Museum ile arası yürüyerek 1,2 km."
+      "Kafe · Mumin Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Tallipihan Suklaapuoti",
       61.503459,
       23.75412,
-      "Çikolata dükkânı · Moomin Museum ile arası yürüyerek 2,3 km."
+      "Çikolata dükkânı · Mumin Müzesi ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -503,19 +533,19 @@
       "The Pyynikki observation tower",
       61.49639,
       23.73195,
-      "Seyir noktası · Moomin Museum ile arası yürüyerek 3,2 km."
+      "Seyir noktası · Särkänniemi ile arası yürüyerek 1,4 km."
      ],
      [
       "Pyhäjärvi",
       61.483333,
       23.666667,
-      "Seyir noktası · Moomin Museum ile kuş uçuşu yaklaşık 6,3 km mesafede."
+      "Seyir noktası · Mumin Müzesi ile kuş uçuşu yaklaşık 6,3 km mesafede."
      ],
      [
       "Iidesjärvi",
       61.484028,
       23.809963,
-      "Seyir noktası · Moomin Museum ile arası yürüyerek 2,7 km."
+      "Seyir noktası · Mumin Müzesi ile arası yürüyerek 2,7 km."
      ]
     ]
    ],
@@ -527,19 +557,19 @@
       "Särkänniemi",
       61.5048,
       23.7427,
-      "Park · Moomin Museum ile arası yürüyerek 3,0 km."
+      "Park · Mumin Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Koskipuisto Park",
       61.4997,
       23.765,
-      "Park · Moomin Museum ile arası yürüyerek 1,4 km."
+      "Park · Mumin Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Southern Park",
       61.4903,
       23.7534,
-      "Park · Moomin Museum ile arası yürüyerek 2,0 km."
+      "Park · Mumin Müzesi ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -551,19 +581,19 @@
       "Market Hall",
       61.49715,
       23.75881,
-      "Pazar · Moomin Museum ile arası yürüyerek 1,6 km."
+      "Pazar · Mumin Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Laukontori",
       61.4952,
       23.7611,
-      "Alışveriş · Moomin Museum ile arası yürüyerek 1,4 km."
+      "Alışveriş · Mumin Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Akateeminen kirjakauppa",
       61.49852,
       23.76955,
-      "Alışveriş · Moomin Museum ile arası yürüyerek 1,2 km."
+      "Alışveriş · Mumin Müzesi ile arası yürüyerek 1,2 km."
      ]
     ]
    ]

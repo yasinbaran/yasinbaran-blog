@@ -24,7 +24,7 @@
       "İbadethane · Samtavro Manastırı ile arası yürüyerek 750 m."
      ],
      [
-      "jvari",
+      "Cvari Manastırı",
       41.838611,
       44.733889,
       "İbadethane · Samtavro Manastırı ile arası yürüyerek 4,5 km."
@@ -39,7 +39,7 @@
       "Armazi",
       41.83763,
       44.72166,
-      "Tarihî kalıntılar · Samtavro Manastırı ile arası yürüyerek 3,9 km."
+      "Tarihî kalıntılar · Mtskheta Köprüsü ile arası yürüyerek 2,3 km."
      ],
      [
       "Mtskheta Köprüsü",
@@ -52,6 +52,12 @@
       41.8452,
       44.7195,
       "Tarihî yapı · Samtavro Manastırı ile arası yürüyerek 310 m."
+     ],
+     [
+      "Şio-Mgvime Manastırı",
+      41.862361,
+      44.64025,
+      "İbadethane · Mtskheta Köprüsü ile arası yürüyerek 10,2 km."
      ]
     ]
    ],
@@ -123,13 +129,13 @@
       "Tshili Gölü",
       41.81822,
       44.69783,
-      "Seyir noktası · Samtavro Manastırı ile arası yürüyerek 11,6 km."
+      "Seyir noktası · Mtskheta Köprüsü ile arası yürüyerek 10,0 km."
      ],
      [
       "Mukhatgverdi Gölü",
       41.808611,
       44.736111,
-      "Seyir noktası · Samtavro Manastırı ile arası yürüyerek 12,0 km."
+      "Seyir noktası · Mtskheta Köprüsü ile arası yürüyerek 10,5 km."
      ]
     ]
    ],
@@ -217,7 +223,7 @@
       "Gelati Manastırı",
       42.294444,
       42.768056,
-      "İbadethane · Bagrati Katedrali ile arası yürüyerek 10,3 km."
+      "İbadethane · Sakajia Mağarası Tabiat Anıtı ile arası yürüyerek 4,1 km."
      ],
      [
       "Lado Meskhisvili Theater",
@@ -226,10 +232,16 @@
       "Tiyatro · Bagrati Katedrali ile arası yürüyerek 1,0 km."
      ],
      [
-      "Kutaisi State Historical Museum",
+      "Kutaisi Devlet Tarih Müzesi",
       42.26875,
       42.70408,
       "Müze · Bagrati Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Motsameta Manastırı",
+      42.28219,
+      42.758916,
+      "İbadethane · Sakajia Mağarası Tabiat Anıtı ile arası yürüyerek 2,3 km."
      ]
     ]
    ],

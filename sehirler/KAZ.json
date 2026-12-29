@@ -3,8 +3,8 @@
   "city": "Almatı",
   "about": "Dağların eteğinde, Zenkov Katedrali ve Kök Töbe teleferiğiyle ülkenin en büyük şehri.",
   "tour": [
-   "Voznesensk Katedrali",
-   "Museum of Musical Instruments"
+   "Yükseliş Katedrali",
+   "Halk Çalgıları Müzesi"
   ],
   "groups": [
    [
@@ -12,46 +12,52 @@
     "#1565C0",
     [
      [
-      "Voznesensk Katedrali",
+      "Yükseliş Katedrali",
       43.2586,
       76.9533,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Central State Museum",
+      "Kazakistan Devlet Merkez Müzesi",
       43.2358,
       76.9507,
-      "Müze · Voznesensk Katedrali ile arası yürüyerek 3,1 km."
+      "Müze · Yükseliş Katedrali ile arası yürüyerek 3,1 km."
      ],
      [
-      "Museum of Musical Instruments",
+      "Halk Çalgıları Müzesi",
       43.2594,
       76.9569,
-      "Müze · Voznesensk Katedrali ile arası yürüyerek 400 m."
+      "Müze · Yükseliş Katedrali ile arası yürüyerek 400 m."
      ],
      [
       "St Nicholas Cathedral",
       43.2484,
       76.9281,
-      "İbadethane · Voznesensk Katedrali ile arası yürüyerek 3,0 km."
+      "İbadethane · Yükseliş Katedrali ile arası yürüyerek 3,0 km."
      ],
      [
       "M Auezov Literature Memorial House",
       43.2434,
       76.9496,
-      "Anıt · Voznesensk Katedrali ile arası yürüyerek 2,0 km."
+      "Anıt · Yükseliş Katedrali ile arası yürüyerek 2,0 km."
      ],
      [
       "Independence Square",
       43.2385,
       76.9455,
-      "Gezi noktası · Voznesensk Katedrali ile arası yürüyerek 2,9 km."
+      "Gezi noktası · Yükseliş Katedrali ile arası yürüyerek 2,9 km."
      ],
      [
-      "Kasteyev Art Museum",
+      "Kasteyev Sanat Müzesi",
       43.2356,
       76.9195,
-      "Müze · Voznesensk Katedrali ile arası yürüyerek 5,0 km."
+      "Müze · Yükseliş Katedrali ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Almatı Merkez Camii",
+      43.2683,
+      76.952919,
+      "İbadethane · Halk Çalgıları Müzesi ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "MiMi",
       43.24984,
       76.958021,
-      "Restoran · Voznesensk Katedrali ile arası yürüyerek 1,2 km."
+      "Restoran · Yükseliş Katedrali ile arası yürüyerek 1,2 km."
      ],
      [
       "Shashlichny dvor",
       43.250798,
       76.962753,
-      "Restoran · Voznesensk Katedrali ile arası yürüyerek 1,6 km."
+      "Restoran · Yükseliş Katedrali ile arası yürüyerek 1,6 km."
      ],
      [
       "Tarhun",
       43.244824,
       76.960162,
-      "Restoran · Voznesensk Katedrali ile arası yürüyerek 2,0 km."
+      "Restoran · Yükseliş Katedrali ile arası yürüyerek 2,0 km."
      ],
      [
       "Marina Roscha",
       43.256674,
       76.950318,
-      "Restoran · Voznesensk Katedrali ile arası yürüyerek 390 m."
+      "Restoran · Yükseliş Katedrali ile arası yürüyerek 390 m."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Sketo",
       43.246813,
       76.960521,
-      "Kafe · Voznesensk Katedrali ile arası yürüyerek 1,8 km."
+      "Kafe · Yükseliş Katedrali ile arası yürüyerek 1,8 km."
      ],
      [
       "Veloura",
       43.259917,
       76.949304,
-      "Şekerleme dükkânı · Voznesensk Katedrali ile arası yürüyerek 430 m."
+      "Şekerleme dükkânı · Yükseliş Katedrali ile arası yürüyerek 430 m."
      ],
      [
       "Leonidas",
       43.247829,
       76.947368,
-      "Çikolata dükkânı · Voznesensk Katedrali ile arası yürüyerek 1,8 km."
+      "Çikolata dükkânı · Yükseliş Katedrali ile arası yürüyerek 1,8 km."
      ]
     ]
    ],
@@ -114,10 +120,10 @@
     "#F57C00",
     [
      [
-      "Kök Töbe",
+      "Köktöbe",
       43.233056,
       76.976111,
-      "Seyir noktası · Voznesensk Katedrali ile arası yürüyerek 6,8 km."
+      "Seyir noktası · Yükseliş Katedrali ile arası yürüyerek 6,8 km."
      ]
     ]
    ],
@@ -129,19 +135,19 @@
       "Central Park",
       43.262143,
       76.96927,
-      "Park · Voznesensk Katedrali ile arası yürüyerek 1,5 km."
+      "Park · Yükseliş Katedrali ile arası yürüyerek 1,5 km."
      ],
      [
       "Almaty Botanical Garden",
       43.225,
       76.915,
-      "Bahçe · Voznesensk Katedrali ile arası yürüyerek 8,0 km."
+      "Bahçe · Yükseliş Katedrali ile arası yürüyerek 8,0 km."
      ],
      [
       "Heroes Memorial Park",
       43.258956,
       76.955623,
-      "Park · Voznesensk Katedrali ile arası yürüyerek 210 m."
+      "Park · Yükseliş Katedrali ile arası yürüyerek 210 m."
      ]
     ]
    ],
@@ -153,19 +159,19 @@
       "Kök Bazaar",
       43.263715,
       76.953498,
-      "Pazar · Voznesensk Katedrali ile arası yürüyerek 650 m."
+      "Pazar · Yükseliş Katedrali ile arası yürüyerek 650 m."
      ],
      [
       "Green Bazaar",
       43.2637,
       76.9546,
-      "Pazar · Voznesensk Katedrali ile arası yürüyerek 710 m."
+      "Pazar · Yükseliş Katedrali ile arası yürüyerek 710 m."
      ],
      [
       "Trading House Passage",
       43.2622,
       76.9481,
-      "Alışveriş · Voznesensk Katedrali ile arası yürüyerek 710 m."
+      "Alışveriş · Yükseliş Katedrali ile arası yürüyerek 710 m."
      ]
     ]
    ]

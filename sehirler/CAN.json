@@ -3,7 +3,7 @@
   "city": "Vancouver",
   "about": "Stanley Parkı, Granville Adası ve dağ manzarasıyla Pasifik kenti.",
   "tour": [
-   "Vancouver Art Gallery",
+   "Vancouver Sanat Galerisi",
    "Cathedral of Our Lady of the Rosary, Vancouver"
   ],
   "groups": [
@@ -12,7 +12,7 @@
     "#1565C0",
     [
      [
-      "Vancouver Art Gallery",
+      "Vancouver Sanat Galerisi",
       49.2829,
       -123.12,
       "Müze · Şehir turunun başlangıcı."
@@ -21,37 +21,37 @@
       "Cathedral of Our Lady of the Rosary, Vancouver",
       49.281944,
       -123.114722,
-      "İbadethane · Vancouver Art Gallery ile arası yürüyerek 540 m."
+      "İbadethane · Vancouver Sanat Galerisi ile arası yürüyerek 540 m."
      ],
      [
       "Christ Church Cathedral",
       49.284167,
       -123.120278,
-      "İbadethane · Vancouver Art Gallery ile arası yürüyerek 220 m."
+      "İbadethane · Vancouver Sanat Galerisi ile arası yürüyerek 220 m."
      ],
      [
-      "Vancouver Maritime Museum",
+      "Vancouver Denizcilik Müzesi",
       49.2775,
       -123.147,
-      "Müze · Vancouver Art Gallery ile arası yürüyerek 2,9 km."
+      "Müze · Vancouver Sanat Galerisi ile arası yürüyerek 2,9 km."
      ],
      [
       "Holy Trinity Ukrainian Orthodox Cathedral",
       49.261759,
       -123.102016,
-      "İbadethane · Vancouver Art Gallery ile arası yürüyerek 3,4 km."
+      "İbadethane · Vancouver Sanat Galerisi ile arası yürüyerek 3,4 km."
      ],
      [
       "Mount Pleasant Brewery Creek",
       49.263583,
       -123.099902,
-      "Anıt · Vancouver Art Gallery ile arası yürüyerek 3,2 km."
+      "Anıt · Vancouver Sanat Galerisi ile arası yürüyerek 3,2 km."
      ],
      [
       "Chinese Cultural Centre Museum",
       49.279761,
       -123.102542,
-      "Müze · Vancouver Art Gallery ile arası yürüyerek 1,7 km."
+      "Müze · Vancouver Sanat Galerisi ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -63,25 +63,25 @@
       "Bae Side",
       49.269124,
       -123.118587,
-      "Restoran · Vancouver Art Gallery ile arası yürüyerek 2,2 km."
+      "Restoran · Vancouver Sanat Galerisi ile arası yürüyerek 2,2 km."
      ],
      [
       "Riviera Cafe & Restaurant",
       49.268526,
       -123.118624,
-      "Restoran · Vancouver Art Gallery ile arası yürüyerek 2,2 km."
+      "Restoran · Vancouver Sanat Galerisi ile arası yürüyerek 2,2 km."
      ],
      [
       "Toshi",
       49.256746,
       -123.101898,
-      "Restoran · Vancouver Art Gallery ile arası yürüyerek 3,9 km."
+      "Restoran · Vancouver Sanat Galerisi ile arası yürüyerek 3,9 km."
      ],
      [
       "Hachibei",
       49.256914,
       -123.121569,
-      "Restoran · Vancouver Art Gallery ile arası yürüyerek 3,7 km."
+      "Restoran · Vancouver Sanat Galerisi ile arası yürüyerek 3,7 km."
      ]
     ]
    ],
@@ -93,19 +93,19 @@
       "Drunken Chocolatier",
       49.263275,
       -123.110057,
-      "Çikolata dükkânı · Vancouver Art Gallery ile arası yürüyerek 3,0 km."
+      "Çikolata dükkânı · Vancouver Sanat Galerisi ile arası yürüyerek 3,0 km."
      ],
      [
       "Solly's Bagelry",
       49.264668,
       -123.112594,
-      "Fırın · Vancouver Art Gallery ile arası yürüyerek 2,6 km."
+      "Fırın · Vancouver Sanat Galerisi ile arası yürüyerek 2,6 km."
      ],
      [
       "The Mighy Oak",
       49.254624,
       -123.109623,
-      "Kafe · Vancouver Art Gallery ile arası yürüyerek 4,0 km."
+      "Kafe · Vancouver Sanat Galerisi ile arası yürüyerek 4,0 km."
      ]
     ]
    ],
@@ -117,19 +117,31 @@
       "Jericho Beach",
       49.272,
       -123.192,
-      "Plaj · Vancouver Art Gallery ile arası yürüyerek 5,9 km."
+      "Plaj · Vancouver Sanat Galerisi ile arası yürüyerek 5,9 km."
      ],
      [
       "Vancouver Lookout",
       49.284611,
       -123.112316,
-      "Seyir noktası · Vancouver Art Gallery ile arası yürüyerek 780 m."
+      "Seyir noktası · Vancouver Sanat Galerisi ile arası yürüyerek 780 m."
      ],
      [
       "False Creek Yacht Club",
       49.272992,
       -123.13284,
-      "Liman · Vancouver Art Gallery ile arası yürüyerek 1,5 km."
+      "Liman · Vancouver Sanat Galerisi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Capilano Asma Köprüsü",
+      49.3428,
+      -123.112,
+      "Seyir noktası · Stanley Park ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Lions Gate Köprüsü",
+      49.315278,
+      -123.138333,
+      "Seyir noktası · Stanley Park ile arası yürüyerek 2,1 km."
      ]
     ]
    ],
@@ -141,19 +153,19 @@
       "Stanley Park",
       49.3,
       -123.14,
-      "Park · Vancouver Art Gallery ile arası yürüyerek 2,6 km."
+      "Park · Vancouver Sanat Galerisi ile arası yürüyerek 2,6 km."
      ],
      [
-      "Queen Elizabeth Park",
+      "Queen Elizabeth Parkı",
       49.2422,
       -123.115,
-      "Park · Vancouver Art Gallery ile arası yürüyerek 5,3 km."
+      "Park · Vancouver Sanat Galerisi ile arası yürüyerek 5,3 km."
      ],
      [
       "Cathedral Square",
       49.282494,
       -123.11371,
-      "Park · Vancouver Art Gallery ile arası yürüyerek 670 m."
+      "Park · Vancouver Sanat Galerisi ile arası yürüyerek 670 m."
      ]
     ]
    ],
@@ -165,19 +177,19 @@
       "Main St. Station Farmers Market",
       49.273776,
       -123.098711,
-      "Pazar · Vancouver Art Gallery ile arası yürüyerek 2,1 km."
+      "Pazar · Vancouver Sanat Galerisi ile arası yürüyerek 2,1 km."
      ],
      [
       "Canadian Tire",
       49.265134,
       -123.1143,
-      "Mağaza · Vancouver Art Gallery ile arası yürüyerek 2,5 km."
+      "Mağaza · Vancouver Sanat Galerisi ile arası yürüyerek 2,5 km."
      ],
      [
       "Mount Pleasant Farmers Market",
       49.263964,
       -123.094897,
-      "Pazar · Vancouver Art Gallery ile arası yürüyerek 3,3 km."
+      "Pazar · Vancouver Sanat Galerisi ile arası yürüyerek 3,3 km."
      ]
     ]
    ]
@@ -236,6 +248,18 @@
       45.50111,
       -73.560027,
       "Anıt · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Eski Montreal",
+      45.505,
+      -73.555,
+      "Gezi noktası · Notre-Dame de Montréal Bazilikası ile arası yürüyerek 120 m."
+     ],
+     [
+      "Aziz Yusuf Oratoryumu",
+      45.491667,
+      -73.616667,
+      "Gezi noktası · Mount Royal ile arası yürüyerek 3,6 km."
      ]
     ]
    ],
@@ -253,7 +277,7 @@
       "Terrasses Bonsecours",
       45.508486,
       -73.547426,
-      "Restoran · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 3,7 km."
+      "Restoran · Notre-Dame de Montréal Bazilikası ile arası yürüyerek 1,0 km."
      ],
      [
       "East",
@@ -301,19 +325,25 @@
       "Belvédère Léo-Ayotte",
       45.523221,
       -73.568745,
-      "Seyir noktası · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 3,1 km."
+      "Seyir noktası · Notre-Dame de Montréal Bazilikası ile arası yürüyerek 2,8 km."
      ],
      [
       "Du chemin qui marche",
       45.513008,
       -73.548751,
-      "Seyir noktası · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 3,7 km."
+      "Seyir noktası · Notre-Dame de Montréal Bazilikası ile arası yürüyerek 1,3 km."
      ],
      [
       "Port d'escale du Vieux Port, quai Jacques-Cartier",
       45.506118,
       -73.550699,
-      "Liman · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 4,0 km."
+      "Liman · Notre-Dame de Montréal Bazilikası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Mount Royal",
+      45.506389,
+      -73.588889,
+      "Tepe · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -325,7 +355,7 @@
       "Jardin Communautaire Rivard",
       45.525468,
       -73.584881,
-      "Bahçe · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 3,9 km."
+      "Bahçe · Belvédère Léo-Ayotte ile arası yürüyerek 1,7 km."
      ],
      [
       "Le Jardin d'art de la Grande Bibliothèque",
@@ -337,7 +367,13 @@
       "Jardin du Gouverneur",
       45.508648,
       -73.552925,
-      "Bahçe · Montréal Güzel Sanatlar Müzesi ile arası yürüyerek 3,2 km."
+      "Bahçe · Notre-Dame de Montréal Bazilikası ile arası yürüyerek 670 m."
+     ],
+     [
+      "Montreal Botanik Bahçesi",
+      45.55987,
+      -73.56396,
+      "Bahçe · Belvédère Léo-Ayotte ile arası yürüyerek 5,0 km."
      ]
     ]
    ],
@@ -372,7 +408,7 @@
   "about": "Surları ve Château Frontenac’ıyla Kuzey Amerika’nın eski kenti.",
   "tour": [
    "Château Frontenac",
-   "The Citadel"
+   "Quebec Kalesi"
   ],
   "groups": [
    [
@@ -386,7 +422,7 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Basilique-cathédrale Notre-Dame de Québec",
+      "Notre-Dame de Québec Katedrali",
       46.813751,
       -71.20599,
       "Gezi noktası · Château Frontenac ile arası yürüyerek 330 m."
@@ -398,19 +434,19 @@
       "Gezi noktası · Château Frontenac ile arası yürüyerek 240 m."
      ],
      [
-      "The Citadel",
+      "Quebec Kalesi",
       46.80723,
       -71.20739,
       "Tarihî yapı · Château Frontenac ile arası yürüyerek 1,2 km."
      ],
      [
-      "Musée de la civilisation",
+      "Medeniyet Müzesi",
       46.81511,
       -71.20249,
       "Müze · Château Frontenac ile arası yürüyerek 650 m."
      ],
      [
-      "Musée national des Beaux-arts du Québec",
+      "Quebec Ulusal Güzel Sanatlar Müzesi",
       46.79935,
       -71.22428,
       "Müze · Château Frontenac ile arası yürüyerek 2,4 km."
@@ -420,6 +456,12 @@
       46.81214,
       -71.208013,
       "İbadethane · Château Frontenac ile arası yürüyerek 330 m."
+     ],
+     [
+      "Place Royale",
+      46.8131,
+      -71.2028,
+      "Gezi noktası · Château Frontenac ile arası yürüyerek 390 m."
      ]
     ]
    ],
@@ -518,7 +560,7 @@
       "Park · Château Frontenac ile arası yürüyerek 920 m."
      ],
      [
-      "Plains of Abraham",
+      "Abraham Ovası",
       46.799722,
       -71.220833,
       "Park · Château Frontenac ile arası yürüyerek 2,2 km."

@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "The National Museum of Cambodia",
+        "Kamboçya Ulusal Müzesi",
         11.5658,
         104.929,
         "Gezi noktası · Wat Ounalom ile arası yürüyerek 510 m."
@@ -13,13 +13,13 @@
         "Wat Ounalom",
         11.5678,
         104.93,
-        "Gezi noktası · The National Museum of Cambodia ile arası yürüyerek 510 m."
+        "Gezi noktası · Kamboçya Ulusal Müzesi ile arası yürüyerek 510 m."
       ],
       [
         "Wat Langka",
         11.565833,
         104.926667,
-        "Gezi noktası · The National Museum of Cambodia ile arası yürüyerek 350 m."
+        "Gezi noktası · Kamboçya Ulusal Müzesi ile arası yürüyerek 350 m."
       ],
       [
         "Sisowath Quay",
@@ -28,7 +28,7 @@
         "Gezi noktası · Royal Palace Park ile arası yürüyerek 230 m."
       ],
       [
-        "The Royal Palace and Silver Pagoda",
+        "Kraliyet Sarayı",
         11.563681,
         104.931119,
         "Gezi noktası · Royal Palace Park ile arası yürüyerek 520 m."
@@ -61,7 +61,19 @@
         "Khemarin Palace",
         11.563873,
         104.929819,
-        "Tarihî yapı · The National Museum of Cambodia ile arası yürüyerek 280 m."
+        "Tarihî yapı · Kamboçya Ulusal Müzesi ile arası yürüyerek 280 m."
+      ],
+      [
+        "Gümüş Pagoda",
+        11.562481,
+        104.931665,
+        "İbadethane · Kantha Bopha Memorial ile arası yürüyerek 50 m."
+      ],
+      [
+        "Tuol Sleng Soykırım Müzesi",
+        11.549444,
+        104.917778,
+        "Müze · Bağımsızlık Anıtı ile arası yürüyerek 2,2 km."
       ]
     ]
   ],
@@ -79,13 +91,13 @@
         "Sony Side Up",
         11.566682,
         104.9273,
-        "Restoran · The National Museum of Cambodia ile arası yürüyerek 400 m."
+        "Restoran · Kamboçya Ulusal Müzesi ile arası yürüyerek 400 m."
       ],
       [
         "Surn Yi Vegetarian Restaurant",
         11.563907,
         104.927035,
-        "Restoran · The National Museum of Cambodia ile arası yürüyerek 500 m."
+        "Restoran · Kamboçya Ulusal Müzesi ile arası yürüyerek 500 m."
       ],
       [
         "The Shop",
@@ -121,7 +133,7 @@
         "Museum Cafe",
         11.56586,
         104.928591,
-        "Kafe · The National Museum of Cambodia ile arası yürüyerek 120 m."
+        "Kafe · Kamboçya Ulusal Müzesi ile arası yürüyerek 120 m."
       ],
       [
         "Krama Coffee",
@@ -133,13 +145,13 @@
         "Cafe Bora",
         11.564204,
         104.927593,
-        "Kafe · The National Museum of Cambodia ile arası yürüyerek 430 m."
+        "Kafe · Kamboçya Ulusal Müzesi ile arası yürüyerek 430 m."
       ],
       [
         "P Cafe",
         11.565193,
         104.926718,
-        "Kafe · The National Museum of Cambodia ile arası yürüyerek 310 m."
+        "Kafe · Kamboçya Ulusal Müzesi ile arası yürüyerek 310 m."
       ]
     ]
   ],
@@ -166,7 +178,7 @@
         "Anıt · Monument to the victims of the 1997 grenade attack ile arası yürüyerek 430 m."
       ],
       [
-        "Independence Monument",
+        "Bağımsızlık Anıtı",
         11.556437,
         104.928188,
         "Anıt · Monument to the victims of the 1997 grenade attack ile arası yürüyerek 1,2 km."
@@ -181,7 +193,7 @@
         "Royal Palace Park",
         11.565003,
         104.932324,
-        "Park · The National Museum of Cambodia ile arası yürüyerek 540 m."
+        "Park · Kamboçya Ulusal Müzesi ile arası yürüyerek 540 m."
       ],
       [
         "Samdech Techo Hun Sen Park",
@@ -214,16 +226,16 @@
     "#D81B60",
     [
       [
-        "Central Market",
+        "Merkez Pazarı",
         11.56957,
         104.92139,
-        "Alışveriş · The National Museum of Cambodia ile arası yürüyerek 1,3 km."
+        "Alışveriş · Kamboçya Ulusal Müzesi ile arası yürüyerek 1,3 km."
       ],
       [
         "Sorya Centre Point",
         11.56786,
         104.92101,
-        "Alışveriş · The National Museum of Cambodia ile arası yürüyerek 1,2 km."
+        "Alışveriş · Kamboçya Ulusal Müzesi ile arası yürüyerek 1,2 km."
       ],
       [
         "Night Market",
@@ -241,13 +253,13 @@
         "Thai Huot Market",
         11.57,
         104.9182,
-        "Alışveriş · The National Museum of Cambodia ile arası yürüyerek 1,8 km."
+        "Alışveriş · Kamboçya Ulusal Müzesi ile arası yürüyerek 1,8 km."
       ],
       [
         "Orussey Market",
         11.563,
         104.916548,
-        "Alışveriş · The National Museum of Cambodia ile arası yürüyerek 1,7 km."
+        "Alışveriş · Kamboçya Ulusal Müzesi ile arası yürüyerek 1,7 km."
       ]
     ]
   ]

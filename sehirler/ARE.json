@@ -36,10 +36,10 @@
       "İbadethane · Qasr al-Hosn ile arası yürüyerek 6,0 km."
      ],
      [
-      "Mary, Mother of Jesus Mosque",
+      "Hz. İsa’nın Annesi Meryem Camii",
       24.449917,
       54.385806,
-      "İbadethane · Qasr al-Hosn ile arası yürüyerek 6,0 km."
+      "İbadethane · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 100 m."
      ],
      [
       "Abu Dhabi Investment Authority Tower",
@@ -52,6 +52,30 @@
       24.500497,
       54.389372,
       "Gezi noktası · Qasr al-Hosn ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Zayed Ulusal Müzesi",
+      24.53456,
+      54.4188,
+      "Müze · Saadiyat Adası ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Louvre Abu Dabi",
+      24.533,
+      54.40001,
+      "Gezi noktası · Zayed Ulusal Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Capital Gate",
+      24.418636,
+      54.434692,
+      "Gezi noktası · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Şeyh Zayed Büyük Camii",
+      24.412,
+      54.474,
+      "İbadethane · Capital Gate ile arası yürüyerek 5,4 km."
      ]
     ]
    ],
@@ -69,13 +93,13 @@
       "NOOG Burger",
       24.453427,
       54.387211,
-      "Restoran · Qasr al-Hosn ile arası yürüyerek 5,5 km."
+      "Restoran · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 670 m."
      ],
      [
       "Al Akkawi Cafeteria",
       24.453054,
       54.385933,
-      "Restoran · Qasr al-Hosn ile arası yürüyerek 5,5 km."
+      "Restoran · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 580 m."
      ],
      [
       "Philippine House Restaurant",
@@ -99,13 +123,13 @@
       "Amani SWEETS",
       24.470896,
       54.379803,
-      "Şekerleme dükkânı · Qasr al-Hosn ile arası yürüyerek 3,7 km."
+      "Şekerleme dükkânı · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 3,3 km."
      ],
      [
       "La Bouchee",
       24.469621,
       54.380956,
-      "Şekerleme dükkânı · Qasr al-Hosn ile arası yürüyerek 3,9 km."
+      "Şekerleme dükkânı · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 3,1 km."
      ]
     ]
    ],
@@ -130,6 +154,12 @@
       24.45321,
       54.336469,
       "Liman · Qasr al-Hosn ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Saadiyat Adası",
+      24.531667,
+      54.443056,
+      "Su kıyısı · Zayed Ulusal Müzesi ile arası yürüyerek 3,3 km."
      ]
     ]
    ],
@@ -141,7 +171,7 @@
       "Umm Al Emarat Park",
       24.452269,
       54.381705,
-      "Park · Qasr al-Hosn ile arası yürüyerek 5,5 km."
+      "Park · St. Joseph's Cathedral, Abu Dhabi ile arası yürüyerek 850 m."
      ],
      [
       "Capital Park",

@@ -7,7 +7,7 @@
         "National archives",
         51.128001,
         71.427101,
-        "Gezi noktası · Bayterek Tower ile arası yürüyerek 420 m."
+        "Gezi noktası · Bayterek Kulesi ile arası yürüyerek 420 m."
       ],
       [
         "KazMunayGas Palace",
@@ -16,7 +16,7 @@
         "Gezi noktası · Asia Park Mall ile arası yürüyerek 500 m."
       ],
       [
-        "National Museum of the Republic of Kazakhstan",
+        "Kazakistan Ulusal Müzesi",
         51.1178,
         71.4701,
         "Gezi noktası · Kazakh Eli monument ile arası yürüyerek 830 m."
@@ -40,7 +40,7 @@
         "Gezi noktası · Emerald towers ile arası yürüyerek 2,3 km."
       ],
       [
-        "Palace of Peace and Reconciliation",
+        "Barış ve Uzlaşma Sarayı",
         51.123056,
         71.463611,
         "Gezi noktası · Kazakh Eli monument ile arası yürüyerek 930 m."
@@ -50,6 +50,18 @@
         51.149341,
         71.418531,
         "Gezi noktası · Emerald towers ile arası yürüyerek 2,9 km."
+      ],
+      [
+        "Astana Operası",
+        51.135556,
+        71.410917,
+        "Tiyatro · Giant lizards sculptures ile arası yürüyerek 710 m."
+      ],
+      [
+        "Hazret Sultan Camii",
+        51.125,
+        71.472222,
+        "İbadethane · Kazakh Eli monument ile arası yürüyerek 590 m."
       ]
     ]
   ],
@@ -61,7 +73,7 @@
         "Saksaul",
         51.128242,
         71.422894,
-        "Restoran · Bayterek Tower ile arası yürüyerek 1,3 km."
+        "Restoran · Bayterek Kulesi ile arası yürüyerek 1,3 km."
       ],
       [
         "Sattj",
@@ -73,7 +85,7 @@
         "Sunduk",
         51.114806,
         71.418195,
-        "Restoran · Botanical Garden ile arası yürüyerek 980 m."
+        "Restoran · Astana Botanik Bahçesi ile arası yürüyerek 980 m."
       ],
       [
         "Melnitsa",
@@ -91,13 +103,13 @@
         "Dodo Pizza",
         51.130327,
         71.429023,
-        "Hızlı yemek · Bayterek Tower ile arası yürüyerek 430 m."
+        "Hızlı yemek · Bayterek Kulesi ile arası yürüyerek 430 m."
       ],
       [
         "Fattoush",
         51.127761,
         71.425177,
-        "Restoran · Bayterek Tower ile arası yürüyerek 550 m."
+        "Restoran · Bayterek Kulesi ile arası yürüyerek 550 m."
       ]
     ]
   ],
@@ -109,25 +121,25 @@
         "Degirmen",
         51.128566,
         71.433325,
-        "Kafe · Bayterek Tower ile arası yürüyerek 350 m."
+        "Kafe · Bayterek Kulesi ile arası yürüyerek 350 m."
       ],
       [
         "Mado",
         51.128347,
         71.434822,
-        "Kafe · Bayterek Tower ile arası yürüyerek 460 m."
+        "Kafe · Bayterek Kulesi ile arası yürüyerek 460 m."
       ],
       [
         "marrone rosso",
         51.128404,
         71.425064,
-        "Kafe · Bayterek Tower ile arası yürüyerek 550 m."
+        "Kafe · Bayterek Kulesi ile arası yürüyerek 550 m."
       ],
       [
         "MÖKKi",
         51.125125,
         71.431813,
-        "Kafe · Bayterek Tower ile arası yürüyerek 480 m."
+        "Kafe · Bayterek Kulesi ile arası yürüyerek 480 m."
       ]
     ]
   ],
@@ -136,7 +148,7 @@
     "#F57C00",
     [
       [
-        "Bayterek Tower",
+        "Bayterek Kulesi",
         51.12825,
         71.430472,
         "Gezi noktası · National archives ile arası yürüyerek 420 m."
@@ -145,19 +157,19 @@
         "Emerald towers",
         51.130719,
         71.422394,
-        "Gezi noktası · Bayterek Tower ile arası yürüyerek 890 m."
+        "Gezi noktası · Bayterek Kulesi ile arası yürüyerek 890 m."
       ],
       [
         "Ramstore Bridge",
         51.15185,
         71.428037,
-        "Gezi noktası · Emerald towers ile arası yürüyerek 3,1 km."
+        "Gezi noktası · Giant lizards sculptures ile arası yürüyerek 2,2 km."
       ],
       [
         "Kazakh Eli monument",
         51.122056,
         71.469922,
-        "Gezi noktası · Palace of Peace and Reconciliation ile arası yürüyerek 930 m."
+        "Gezi noktası · Barış ve Uzlaşma Sarayı ile arası yürüyerek 930 m."
       ]
     ]
   ],
@@ -181,13 +193,13 @@
         "Zhetysu Park",
         51.135992,
         71.438642,
-        "Park · Bayterek Tower ile arası yürüyerek 1,3 km."
+        "Park · Bayterek Kulesi ile arası yürüyerek 1,3 km."
       ],
       [
-        "Botanical Garden",
+        "Astana Botanik Bahçesi",
         51.107547,
         71.417093,
-        "Park · Bayterek Tower ile arası yürüyerek 2,8 km."
+        "Park · Bayterek Kulesi ile arası yürüyerek 2,8 km."
       ]
     ]
   ],
@@ -199,7 +211,7 @@
         "Talisman",
         51.122338,
         71.431384,
-        "Alışveriş · Bayterek Tower ile arası yürüyerek 860 m."
+        "Alışveriş · Bayterek Kulesi ile arası yürüyerek 860 m."
       ],
       [
         "Khan Shatyr",
@@ -217,7 +229,7 @@
         "Korkem Center",
         51.116512,
         71.432649,
-        "Mağaza · Bayterek Tower ile arası yürüyerek 1,9 km."
+        "Mağaza · Bayterek Kulesi ile arası yürüyerek 1,9 km."
       ],
       [
         "Abu Dhabi Plaza",

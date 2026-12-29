@@ -16,13 +16,13 @@
         "Müze · Chilean National History Museum ile arası yürüyerek 230 m."
       ],
       [
-        "Museum of Precolombian Art",
+        "Kolomb Öncesi Sanat Müzesi",
         -33.439025,
         -70.652196,
         "Müze · Chilean National History Museum ile arası yürüyerek 370 m."
       ],
       [
-        "Museo de la Catedral Metropolitana de Santiago",
+        "Santiago Metropolitan Katedrali",
         -33.437825,
         -70.651601,
         "Müze · Chilean National History Museum ile arası yürüyerek 120 m."
@@ -62,6 +62,18 @@
         -33.435596,
         -70.647293,
         "Müze · Plazoleta de La Merced ile arası yürüyerek 300 m."
+      ],
+      [
+        "Bellek ve İnsan Hakları Müzesi",
+        -33.439839,
+        -70.679375,
+        "Müze · Plaza de la Constitución ile arası yürüyerek 2,8 km."
+      ],
+      [
+        "Ulusal Güzel Sanatlar Müzesi",
+        -33.435322,
+        -70.643569,
+        "Müze · Casa de Velasco ile arası yürüyerek 550 m."
       ]
     ]
   ],
@@ -164,6 +176,18 @@
         -33.437825,
         -70.650501,
         "Anıt · Chilean National History Museum ile arası yürüyerek 190 m."
+      ],
+      [
+        "Santa Lucía Tepesi",
+        -33.440278,
+        -70.644167,
+        "Tepe · Terraza Pedro de Valdivia ile arası yürüyerek 260 m."
+      ],
+      [
+        "San Cristóbal Tepesi",
+        -33.425278,
+        -70.633333,
+        "Tepe · Casa de Velasco ile arası yürüyerek 4,4 km."
       ]
     ]
   ],

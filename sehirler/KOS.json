@@ -3,7 +3,7 @@
   "city": "Prizren",
   "about": "Bistriça kıyısındaki Sinan Paşa Camii ve kale manzarasıyla ülkenin en sevilen kenti.",
   "tour": [
-   "Cuma Camii, Prizren",
+   "Ljeviš Meryem Ana Kilisesi",
    "Sinan Paşa Camii"
   ],
   "groups": [
@@ -12,7 +12,7 @@
     "#1565C0",
     [
      [
-      "Cuma Camii, Prizren",
+      "Ljeviš Meryem Ana Kilisesi",
       42.211389,
       20.735833,
       "İbadethane · Şehir turunun başlangıcı."
@@ -21,37 +21,49 @@
       "Sinan Paşa Camii",
       42.208889,
       20.741389,
-      "İbadethane · Cuma Camii, Prizren ile arası yürüyerek 670 m."
+      "İbadethane · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 670 m."
      ],
      [
       "Prizren Kalesi",
       42.209577,
       20.745537,
-      "Tarihî yapı · Cuma Camii, Prizren ile arası yürüyerek 1,3 km."
+      "Tarihî yapı · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Meryem Ana Ebedi Yardım Katedrali",
       42.20775,
       20.73831,
-      "İbadethane · Cuma Camii, Prizren ile arası yürüyerek 510 m."
+      "İbadethane · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 510 m."
      ],
      [
       "Gazi Mehmet Paşa Hamamı",
       42.210858,
       20.741596,
-      "Gezi noktası · Cuma Camii, Prizren ile arası yürüyerek 550 m."
+      "Gezi noktası · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 550 m."
      ],
      [
       "Marash Maple",
       42.212188,
       20.745571,
-      "Gezi noktası · Cuma Camii, Prizren ile arası yürüyerek 920 m."
+      "Gezi noktası · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 920 m."
      ],
      [
       "Halveti Teqe",
       42.210349,
       20.741001,
-      "Gezi noktası · Cuma Camii, Prizren ile arası yürüyerek 470 m."
+      "Gezi noktası · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Kutsal Kurtarıcı Kilisesi",
+      42.20812,
+      20.743328,
+      "İbadethane · Sinan Paşa Camii ile arası yürüyerek 250 m."
+     ],
+     [
+      "Kutsal Başmelekler Manastırı",
+      42.200278,
+      20.7625,
+      "İbadethane · Prizren Kalesi ile arası yürüyerek 3,0 km."
      ]
     ]
    ],
@@ -63,25 +75,25 @@
       "Qebaptore \"Ura e gurit\"",
       42.209897,
       20.740663,
-      "Restoran · Cuma Camii, Prizren ile arası yürüyerek 520 m."
+      "Restoran · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 520 m."
      ],
      [
       "Te Syla",
       42.209373,
       20.739584,
-      "Restoran · Cuma Camii, Prizren ile arası yürüyerek 490 m."
+      "Restoran · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 490 m."
      ],
      [
       "Restaurant Ambienti",
       42.20973,
       20.74311,
-      "Restoran · Cuma Camii, Prizren ile arası yürüyerek 830 m."
+      "Restoran · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 830 m."
      ],
      [
       "Çigköfte Evi",
       42.207904,
       20.739121,
-      "Restoran · Cuma Camii, Prizren ile arası yürüyerek 550 m."
+      "Restoran · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 550 m."
      ]
     ]
    ],
@@ -93,19 +105,19 @@
       "Prince coffee shop",
       42.209273,
       20.740181,
-      "Şekerleme dükkânı · Cuma Camii, Prizren ile arası yürüyerek 530 m."
+      "Şekerleme dükkânı · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 530 m."
      ],
      [
       "Sorelle",
       42.210131,
       20.736646,
-      "Şekerleme dükkânı · Cuma Camii, Prizren ile arası yürüyerek 160 m."
+      "Şekerleme dükkânı · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 160 m."
      ],
      [
       "RR Cakes",
       42.213024,
       20.747042,
-      "Şekerleme dükkânı · Cuma Camii, Prizren ile arası yürüyerek 1,1 km."
+      "Şekerleme dükkânı · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -117,7 +129,13 @@
       "Čuka",
       42.221005,
       20.766923,
-      "Tepe · Cuma Camii, Prizren ile arası yürüyerek 5,5 km."
+      "Tepe · Sinan Paşa Camii ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Taş Köprü",
+      42.209667,
+      20.740667,
+      "Seyir noktası · Halveti Teqe ile arası yürüyerek 80 m."
      ]
     ]
    ],
@@ -129,19 +147,19 @@
       "Mishtore \"Çono\"",
       42.206202,
       20.733529,
-      "Park · Cuma Camii, Prizren ile arası yürüyerek 820 m."
+      "Park · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 820 m."
      ],
      [
       "Namazxhah",
       42.214005,
       20.730895,
-      "Park · Cuma Camii, Prizren ile arası yürüyerek 620 m."
+      "Park · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 620 m."
      ],
      [
       "Parku i Xhamisë",
       42.213823,
       20.742048,
-      "Park · Cuma Camii, Prizren ile arası yürüyerek 760 m."
+      "Park · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 760 m."
      ]
     ]
    ],
@@ -153,19 +171,19 @@
       "Market Moni",
       42.210541,
       20.739945,
-      "Pazar · Cuma Camii, Prizren ile arası yürüyerek 380 m."
+      "Pazar · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 380 m."
      ],
      [
       "Optimum Shpk",
       42.211383,
       20.73796,
-      "Mağaza · Cuma Camii, Prizren ile arası yürüyerek 230 m."
+      "Mağaza · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 230 m."
      ],
      [
       "Bingo market",
       42.206269,
       20.734865,
-      "Pazar · Cuma Camii, Prizren ile arası yürüyerek 780 m."
+      "Pazar · Ljeviš Meryem Ana Kilisesi ile arası yürüyerek 780 m."
      ]
     ]
    ]

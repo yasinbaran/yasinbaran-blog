@@ -7,10 +7,10 @@
         "Metropolitan Cultural Center",
         -0.22028,
         -78.51306,
-        "Gezi noktası · Iglesia de la Compañia de Jesus ile arası yürüyerek 170 m."
+        "Gezi noktası · La Compañía Kilisesi ile arası yürüyerek 170 m."
       ],
       [
-        "Iglesia de la Compañia de Jesus",
+        "La Compañía Kilisesi",
         -0.220833,
         -78.513889,
         "Gezi noktası · Metropolitan Cultural Center ile arası yürüyerek 170 m."
@@ -25,7 +25,7 @@
         "Museo Casa del Alabado",
         -0.22142,
         -78.5159,
-        "Gezi noktası · Conjunto monumental San Francisco ile arası yürüyerek 260 m."
+        "Gezi noktası · San Francisco Bazilikası ve Manastırı ile arası yürüyerek 260 m."
       ],
       [
         "Museo de la Ciudad",
@@ -37,16 +37,16 @@
         "Calle de la Ronda",
         -0.2245,
         -78.51373,
-        "Gezi noktası · Iglesia de la Compañia de Jesus ile arası yürüyerek 530 m."
+        "Gezi noktası · La Compañía Kilisesi ile arası yürüyerek 530 m."
       ],
       [
         "Yaku Water Museum",
         -0.21755,
         -78.51895,
-        "Gezi noktası · Conjunto monumental San Francisco ile arası yürüyerek 1,2 km."
+        "Gezi noktası · San Francisco Bazilikası ve Manastırı ile arası yürüyerek 1,2 km."
       ],
       [
-        "Basílica del Voto Nacional",
+        "Ulusal Yemin Bazilikası",
         -0.21484,
         -78.50739,
         "Gezi noktası · Mirador de San Juan ile arası yürüyerek 910 m."
@@ -62,6 +62,12 @@
         -0.19897,
         -78.48766,
         "Gezi noktası · Plaza Huerto San Agustín ile arası yürüyerek 3,9 km."
+      ],
+      [
+        "Quito Metropolitan Katedrali",
+        -0.220278,
+        -78.514167,
+        "İbadethane · La Compañía Kilisesi ile arası yürüyerek 90 m."
       ]
     ]
   ],
@@ -91,7 +97,7 @@
         "Restaurante Cafetería el Cisne",
         -0.220144,
         -78.513966,
-        "Restoran · Iglesia de la Compañia de Jesus ile arası yürüyerek 120 m."
+        "Restoran · La Compañía Kilisesi ile arası yürüyerek 120 m."
       ],
       [
         "Los Sanduches De La Grande",
@@ -103,7 +109,7 @@
         "Ananke",
         -0.22037,
         -78.514395,
-        "Restoran · Iglesia de la Compañia de Jesus ile arası yürüyerek 80 m."
+        "Restoran · La Compañía Kilisesi ile arası yürüyerek 80 m."
       ]
     ]
   ],
@@ -127,19 +133,19 @@
         "Cafetería Modelo",
         -0.221421,
         -78.513654,
-        "Kafe · Iglesia de la Compañia de Jesus ile arası yürüyerek 70 m."
+        "Kafe · La Compañía Kilisesi ile arası yürüyerek 70 m."
       ],
       [
         "Cafe Niza",
         -0.221802,
         -78.51285,
-        "Kafe · Iglesia de la Compañia de Jesus ile arası yürüyerek 170 m."
+        "Kafe · La Compañía Kilisesi ile arası yürüyerek 170 m."
       ],
       [
         "Los Jugos de la Sucre",
         -0.221604,
         -78.513939,
-        "Kafe · Iglesia de la Compañia de Jesus ile arası yürüyerek 100 m."
+        "Kafe · La Compañía Kilisesi ile arası yürüyerek 100 m."
       ]
     ]
   ],
@@ -148,10 +154,10 @@
     "#F57C00",
     [
       [
-        "Conjunto monumental San Francisco",
+        "San Francisco Bazilikası ve Manastırı",
         -0.22017,
         -78.51525,
-        "Gezi noktası · Iglesia de la Compañia de Jesus ile arası yürüyerek 170 m."
+        "Gezi noktası · La Compañía Kilisesi ile arası yürüyerek 170 m."
       ],
       [
         "Mirador de San Juan",
@@ -160,7 +166,7 @@
         "Seyir noktası · Metropolitan Cultural Center ile arası yürüyerek 1,0 km."
       ],
       [
-        "Panecillo",
+        "El Panecillo",
         -0.22913,
         -78.518091,
         "Seyir noktası · Calle de la Ronda ile arası yürüyerek 1,2 km."
@@ -184,7 +190,7 @@
         "Park · Plaza Huerto San Agustín ile arası yürüyerek 1,7 km."
       ],
       [
-        "Plaza de la Independencia",
+        "Bağımsızlık Meydanı",
         -0.220112,
         -78.512099,
         "Park · Metropolitan Cultural Center ile arası yürüyerek 120 m."
@@ -223,7 +229,7 @@
         "San Francisco",
         -0.219989,
         -78.519014,
-        "Pazar · Conjunto monumental San Francisco ile arası yürüyerek 660 m."
+        "Pazar · San Francisco Bazilikası ve Manastırı ile arası yürüyerek 660 m."
       ],
       [
         "Mercado Central",

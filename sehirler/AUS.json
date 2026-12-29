@@ -18,10 +18,10 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "National Gallery",
+      "Victoria Ulusal Galerisi",
       -37.8225,
       144.968889,
-      "Müze · Eureka Kulesi ile arası yürüyerek 750 m."
+      "Müze · Eureka Kulesi ile arası yürüyerek 740 m."
      ],
      [
       "Melbourne Müzesi",
@@ -30,7 +30,7 @@
       "Müze · Eureka Kulesi ile arası yürüyerek 2,8 km."
      ],
      [
-      "St Patrick's Cathedral",
+      "St Patrick Katedrali",
       -37.8101,
       144.976,
       "İbadethane · Eureka Kulesi ile arası yürüyerek 2,1 km."
@@ -51,7 +51,19 @@
       "Museo Italiano",
       -37.798904,
       144.968044,
-      "Müze · Eureka Kulesi ile arası yürüyerek 3,1 km."
+      "Müze · St Paul's Cathedral ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Federation Square",
+      -37.817798,
+      144.968714,
+      "Gezi noktası · St Paul's Cathedral ile arası yürüyerek 250 m."
+     ],
+     [
+      "Shrine of Remembrance",
+      -37.830556,
+      144.973444,
+      "İbadethane · Victoria Ulusal Galerisi ile arası yürüyerek 1,2 km."
      ]
     ]
    ],

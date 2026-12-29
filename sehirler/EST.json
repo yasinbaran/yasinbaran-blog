@@ -30,7 +30,7 @@
       "Müze · Tartu Üniversitesi ile arası yürüyerek 350 m."
      ],
      [
-      "St. John's Church",
+      "Aziz Yuhanna Kilisesi",
       58.382642,
       26.720167,
       "İbadethane · Tartu Üniversitesi ile arası yürüyerek 260 m."
@@ -48,10 +48,22 @@
       "Gezi noktası · Tartu Üniversitesi ile arası yürüyerek 440 m."
      ],
      [
-      "Town Hall Square",
+      "Belediye Meydanı",
       58.38014,
       26.722258,
       "Gezi noktası · Tartu Üniversitesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Eski Gözlemevi",
+      58.3788,
+      26.720111,
+      "Tarihî yapı · Pirogov park ile arası yürüyerek 250 m."
+     ],
+     [
+      "Aziz Pavlus Kilisesi",
+      58.371944,
+      26.715556,
+      "İbadethane · Devil's Bridge ile arası yürüyerek 940 m."
      ]
     ]
    ],
@@ -114,7 +126,7 @@
     "#F57C00",
     [
      [
-      "Toome Hill",
+      "Toome Tepesi",
       58.380178,
       26.716875,
       "Seyir noktası · Tartu Üniversitesi ile arası yürüyerek 290 m."
@@ -154,6 +166,12 @@
       58.381667,
       26.727222,
       "Park · Tartu Üniversitesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "Tartu Üniversitesi Botanik Bahçesi",
+      58.384663,
+      26.721153,
+      "Bahçe · Aziz Yuhanna Kilisesi ile arası yürüyerek 340 m."
      ]
     ]
    ],

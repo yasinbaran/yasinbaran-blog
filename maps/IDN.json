@@ -25,10 +25,10 @@
         "National Awakening Museum",
         -6.178673,
         106.838028,
-        "Müze · Jakarta Cathedral ile arası yürüyerek 1,8 km."
+        "Müze · Cakarta Katedrali ile arası yürüyerek 1,8 km."
       ],
       [
-        "Jakarta Cathedral",
+        "Cakarta Katedrali",
         -6.169206,
         106.833238,
         "İbadethane · Monas ile arası yürüyerek 1,4 km."
@@ -62,6 +62,24 @@
         -6.182721,
         106.834826,
         "Anıt · National Awakening Museum ile arası yürüyerek 870 m."
+      ],
+      [
+        "Cakarta Tarih Müzesi",
+        -6.13506,
+        106.81329,
+        "Müze · Taman Prasasti Museum ile arası yürüyerek 5,2 km."
+      ],
+      [
+        "Wayang Müzesi",
+        -6.134873,
+        106.812443,
+        "Müze · Cakarta Tarih Müzesi ile arası yürüyerek 120 m."
+      ],
+      [
+        "İstiklal Camii",
+        -6.169722,
+        106.830833,
+        "İbadethane · Cakarta Katedrali ile arası yürüyerek 650 m."
       ]
     ]
   ],

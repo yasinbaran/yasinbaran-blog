@@ -420,7 +420,7 @@
   "about": "Barış Parkı ve Miyajima’ya geçilen feribotuyla bilinen kent.",
   "tour": [
    "Hiroşima Barış Anıtı",
-   "Hiroshima Museum of Art"
+   "Hiroşima Sanat Müzesi"
   ],
   "groups": [
    [
@@ -434,7 +434,7 @@
       "Anıt · Şehir turunun başlangıcı."
      ],
      [
-      "Hiroshima Museum of Art",
+      "Hiroşima Sanat Müzesi",
       34.398669,
       132.458061,
       "Müze · Hiroşima Barış Anıtı ile arası yürüyerek 700 m."
@@ -446,7 +446,7 @@
       "Müze · Hiroşima Barış Anıtı ile arası yürüyerek 2,8 km."
      ],
      [
-      "Shukkei-en",
+      "Shukkei-en Bahçesi",
       34.400278,
       132.4675,
       "Gezi noktası · Hiroşima Barış Anıtı ile arası yürüyerek 2,0 km."
@@ -468,6 +468,12 @@
       34.401167,
       132.45875,
       "İbadethane · Hiroşima Barış Anıtı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Hiroşima Barış Anıtı Müzesi",
+      34.391472,
+      132.453056,
+      "Müze · Kokutai-ji Temple ile arası yürüyerek 490 m."
      ]
     ]
    ],
@@ -564,6 +570,12 @@
       34.389974,
       132.456644,
       "Bahçe · Hiroşima Barış Anıtı ile arası yürüyerek 820 m."
+     ],
+     [
+      "Hiroşima Barış Parkı",
+      34.392728,
+      132.452374,
+      "Park · Hiroşima Barış Anıtı Müzesi ile arası yürüyerek 270 m."
      ]
     ]
    ],
@@ -597,7 +609,7 @@
   "city": "Nara",
   "about": "Büyük Buda’nın tapınağı ve parkta dolaşan geyikleriyle tanınır.",
   "tour": [
-   "Tōdai-ji",
+   "Tōdai-ji Tapınağı",
    "Nara Ulusal Müzesi"
   ],
   "groups": [
@@ -606,46 +618,46 @@
     "#1565C0",
     [
      [
-      "Tōdai-ji",
+      "Tōdai-ji Tapınağı",
       34.688985,
       135.839816,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Kōfuku-ji",
+      "Kōfuku-ji Tapınağı",
       34.682883,
       135.832227,
-      "Gezi noktası · Tōdai-ji ile arası yürüyerek 1,5 km."
+      "Gezi noktası · Tōdai-ji Tapınağı ile arası yürüyerek 1,5 km."
      ],
      [
       "Nara Ulusal Müzesi",
       34.6837,
       135.8364,
-      "Müze · Tōdai-ji ile arası yürüyerek 1,1 km."
+      "Müze · Tōdai-ji Tapınağı ile arası yürüyerek 1,1 km."
      ],
      [
       "Shin-Yakushi-ji",
       34.675866,
       135.846177,
-      "Gezi noktası · Tōdai-ji ile arası yürüyerek 2,2 km."
+      "Gezi noktası · Tōdai-ji Tapınağı ile arası yürüyerek 2,2 km."
      ],
      [
-      "Kasuga Taisha",
+      "Kasuga Taisha Tapınağı",
       34.68138,
       135.848386,
-      "Gezi noktası · Tōdai-ji ile arası yürüyerek 1,6 km."
+      "Gezi noktası · Tōdai-ji Tapınağı ile arası yürüyerek 1,6 km."
      ],
      [
-      "Gangō-ji",
+      "Gangō-ji Tapınağı",
       34.677799,
       135.831298,
-      "Gezi noktası · Tōdai-ji ile arası yürüyerek 2,3 km."
+      "Gezi noktası · Tōdai-ji Tapınağı ile arası yürüyerek 2,3 km."
      ],
      [
       "Yakushi-ji",
       34.668647,
       135.784567,
-      "Gezi noktası · Tōdai-ji ile arası yürüyerek 7,1 km."
+      "Gezi noktası · Tōdai-ji Tapınağı ile arası yürüyerek 7,1 km."
      ]
     ]
    ],
@@ -657,25 +669,25 @@
       "Totogin",
       34.68398,
       135.82901,
-      "Restoran · Tōdai-ji ile arası yürüyerek 1,5 km."
+      "Restoran · Tōdai-ji Tapınağı ile arası yürüyerek 1,5 km."
      ],
      [
       "Hiraso",
       34.6801,
       135.83046,
-      "Restoran · Tōdai-ji ile arası yürüyerek 1,8 km."
+      "Restoran · Tōdai-ji Tapınağı ile arası yürüyerek 1,8 km."
      ],
      [
       "Maguro Koya",
       34.68546,
       135.82899,
-      "Restoran · Tōdai-ji ile arası yürüyerek 1,4 km."
+      "Restoran · Tōdai-ji Tapınağı ile arası yürüyerek 1,4 km."
      ],
      [
       "Yatagarasu",
       34.68239,
       135.82621,
-      "Restoran · Tōdai-ji ile arası yürüyerek 1,9 km."
+      "Restoran · Tōdai-ji Tapınağı ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -687,19 +699,19 @@
       "Kashiya",
       34.678579,
       135.830525,
-      "Şekerleme dükkânı · Tōdai-ji ile arası yürüyerek 2,0 km."
+      "Şekerleme dükkânı · Tōdai-ji Tapınağı ile arası yürüyerek 2,0 km."
      ],
      [
       "Kojoato",
       34.689501,
       135.835825,
-      "Kafe · Tōdai-ji ile arası yürüyerek 630 m."
+      "Kafe · Tōdai-ji Tapınağı ile arası yürüyerek 630 m."
      ],
      [
       "Nakanishi Yosaburo",
       34.6782,
       135.82891,
-      "Şekerleme dükkânı · Tōdai-ji ile arası yürüyerek 2,2 km."
+      "Şekerleme dükkânı · Tōdai-ji Tapınağı ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -711,19 +723,19 @@
       "Wakakusa Dağı",
       34.691111,
       135.854444,
-      "Tepe · Tōdai-ji ile arası yürüyerek 2,4 km."
+      "Tepe · Tōdai-ji Tapınağı ile arası yürüyerek 2,4 km."
      ],
      [
       "Garden of tea flowers",
       34.684803,
       135.837402,
-      "Seyir noktası · Tōdai-ji ile arası yürüyerek 820 m."
+      "Seyir noktası · Tōdai-ji Tapınağı ile arası yürüyerek 820 m."
      ],
      [
       "Pond Garden",
       34.685465,
       135.836619,
-      "Seyir noktası · Tōdai-ji ile arası yürüyerek 730 m."
+      "Seyir noktası · Tōdai-ji Tapınağı ile arası yürüyerek 730 m."
      ]
     ]
    ],
@@ -735,19 +747,19 @@
       "Nara Parkı",
       34.685453,
       135.843411,
-      "Park · Tōdai-ji ile arası yürüyerek 700 m."
+      "Park · Tōdai-ji Tapınağı ile arası yürüyerek 700 m."
      ],
      [
       "Isui-en Garden",
       34.685697,
       135.83767,
-      "Bahçe · Tōdai-ji ile arası yürüyerek 840 m."
+      "Bahçe · Tōdai-ji Tapınağı ile arası yürüyerek 840 m."
      ],
      [
       "Man'yō Botanical Garden",
       34.682306,
       135.8445,
-      "Bahçe · Tōdai-ji ile arası yürüyerek 1,2 km."
+      "Bahçe · Tōdai-ji Tapınağı ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -759,19 +771,19 @@
       "je êt nous",
       34.68655,
       135.83661,
-      "Alışveriş · Tōdai-ji ile arası yürüyerek 570 m."
+      "Alışveriş · Tōdai-ji Tapınağı ile arası yürüyerek 570 m."
      ],
      [
       "Yamazaki-ya",
       34.68242,
       135.82882,
-      "Alışveriş · Tōdai-ji ile arası yürüyerek 1,7 km."
+      "Alışveriş · Tōdai-ji Tapınağı ile arası yürüyerek 1,7 km."
      ],
      [
       "Higashimuki Shopping Street",
       34.68318,
       135.82876,
-      "Alışveriş merkezi · Tōdai-ji ile arası yürüyerek 1,6 km."
+      "Alışveriş merkezi · Tōdai-ji Tapınağı ile arası yürüyerek 1,6 km."
      ]
     ]
    ]

@@ -24,13 +24,13 @@
       "İbadethane · Devils' Museum ile arası yürüyerek 2,0 km."
      ],
      [
-      "M K Čiurlionis Museum of Art",
+      "Čiurlionis Ulusal Sanat Müzesi",
       54.9003,
       23.9121,
       "Müze · Devils' Museum ile arası yürüyerek 170 m."
      ],
      [
-      "Cathedral of Sts Peter & Paul",
+      "Kaunas Katedrali",
       54.8972,
       23.8888,
       "İbadethane · Devils' Museum ile arası yürüyerek 1,7 km."
@@ -52,6 +52,24 @@
       54.8981,
       23.9039,
       "Müze · Devils' Museum ile arası yürüyerek 640 m."
+     ],
+     [
+      "Dokuzuncu Kale",
+      54.944722,
+      23.870556,
+      "Tarihî yapı · Lampedžiai Lake Beach ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Kaunas Kalesi",
+      54.898889,
+      23.885,
+      "Tarihî yapı · Kaunas Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "Pažaislis Manastırı",
+      54.876,
+      24.022,
+      "İbadethane · Lithuanian Zoo ile arası yürüyerek 7,4 km."
      ]
     ]
    ],
@@ -123,10 +141,10 @@
       "Lampedžiai Lake Beach",
       54.9123,
       23.8265,
-      "Plaj · Devils' Museum ile arası yürüyerek 7,1 km."
+      "Plaj · Kaunas Katedrali ile arası yürüyerek 5,9 km."
      ],
      [
-      "Roof Terrace Of Church",
+      "Diriliş Bazilikası",
       54.902647,
       23.917038,
       "Seyir noktası · Devils' Museum ile arası yürüyerek 740 m."
@@ -153,7 +171,7 @@
       "Kaunas Botanical Garden",
       54.8717,
       23.9108,
-      "Bahçe · Devils' Museum ile arası yürüyerek 4,7 km."
+      "Bahçe · Kaunas Katedrali ile arası yürüyerek 4,2 km."
      ]
     ]
    ],
@@ -371,8 +389,8 @@
   "city": "Trakai",
   "about": "Göldeki adacığın üstünde duran kırmızı tuğlalı kalesiyle tanınan kasaba.",
   "tour": [
-   "Trakai Island Castle",
-   "Peninsula Castle"
+   "Trakai Ada Kalesi",
+   "Yarımada Kalesi"
   ],
   "groups": [
    [
@@ -380,46 +398,46 @@
     "#1565C0",
     [
      [
-      "Trakai Island Castle",
+      "Trakai Ada Kalesi",
       54.6525,
       24.9331,
       "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
-      "Peninsula Castle",
+      "Yarımada Kalesi",
       54.646,
       24.937,
-      "Tarihî yapı · Trakai Island Castle ile arası yürüyerek 1,1 km."
+      "Tarihî yapı · Trakai Ada Kalesi ile arası yürüyerek 1,1 km."
      ],
      [
-      "Užutrakis Manor",
+      "Užutrakis Malikânesi",
       54.6597,
       24.9437,
-      "Gezi noktası · Trakai Island Castle ile arası yürüyerek 7,3 km."
+      "Gezi noktası · Trakai Ada Kalesi ile arası yürüyerek 7,3 km."
      ],
      [
-      "Trakai Kenesa",
+      "Trakai Kenesası",
       54.647778,
       24.932778,
-      "İbadethane · Trakai Island Castle ile arası yürüyerek 610 m."
+      "İbadethane · Trakai Ada Kalesi ile arası yürüyerek 610 m."
      ],
      [
-      "Church of the Visitation, Trakai",
+      "Meryem Ana Ziyaret Bazilikası",
       54.6429,
       24.9344,
-      "İbadethane · Trakai Island Castle ile arası yürüyerek 1,2 km."
+      "İbadethane · Trakai Ada Kalesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Orthodox Church of the Nativity of the Theotokos",
       54.6408,
       24.9332,
-      "İbadethane · Trakai Island Castle ile arası yürüyerek 1,6 km."
+      "İbadethane · Trakai Ada Kalesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Karaite Bridge",
       54.649985,
       24.926985,
-      "Gezi noktası · Trakai Island Castle ile arası yürüyerek 830 m."
+      "Gezi noktası · Trakai Ada Kalesi ile arası yürüyerek 830 m."
      ]
     ]
    ],
@@ -431,25 +449,25 @@
       "Blynų namai",
       54.646916,
       24.933048,
-      "Restoran · Trakai Island Castle ile arası yürüyerek 840 m."
+      "Restoran · Trakai Ada Kalesi ile arası yürüyerek 840 m."
      ],
      [
       "Kybynlar",
       54.64782,
       24.93418,
-      "Restoran · Trakai Island Castle ile arası yürüyerek 590 m."
+      "Restoran · Trakai Ada Kalesi ile arası yürüyerek 590 m."
      ],
      [
       "Markizas",
       54.647435,
       24.934754,
-      "Restoran · Trakai Island Castle ile arası yürüyerek 730 m."
+      "Restoran · Trakai Ada Kalesi ile arası yürüyerek 730 m."
      ],
      [
       "Salos",
       54.644393,
       24.932925,
-      "Restoran · Trakai Island Castle ile arası yürüyerek 1,1 km."
+      "Restoran · Trakai Ada Kalesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -461,19 +479,19 @@
       "AJ šokoladas",
       54.643757,
       24.934625,
-      "Kafe · Trakai Island Castle ile arası yürüyerek 1,1 km."
+      "Kafe · Trakai Ada Kalesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Snapas",
       54.642049,
       24.932136,
-      "Kafe · Trakai Island Castle ile arası yürüyerek 1,4 km."
+      "Kafe · Trakai Ada Kalesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Buritos",
       54.637476,
       24.933783,
-      "Kafe · Trakai Island Castle ile arası yürüyerek 2,0 km."
+      "Kafe · Trakai Ada Kalesi ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -482,22 +500,22 @@
     "#F57C00",
     [
      [
-      "Galvė",
-      54.661111,
-      24.933333,
-      "Seyir noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 960 m mesafede."
+      "Galvė Gölü",
+      54.649621,
+      24.931181,
+      "Seyir noktası · Trakai Ada Kalesi ile arası yürüyerek 530 m."
      ],
      [
       "Akmena",
       54.662514,
       24.887208,
-      "Seyir noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 3,2 km mesafede."
+      "Seyir noktası · Trakai Ada Kalesi ile kuş uçuşu yaklaşık 3,2 km mesafede."
      ],
      [
       "Skaistis",
       54.664997,
       24.975528,
-      "Seyir noktası · Trakai Island Castle ile kuş uçuşu yaklaşık 3,1 km mesafede."
+      "Seyir noktası · Trakai Ada Kalesi ile kuş uçuşu yaklaşık 3,1 km mesafede."
      ]
     ]
    ],
@@ -509,19 +527,19 @@
       "Trakai Tarihi Millî Parkı",
       54.639,
       24.9361,
-      "Milli park · Trakai Island Castle ile arası yürüyerek 1,8 km."
+      "Milli park · Trakai Ada Kalesi ile arası yürüyerek 1,8 km."
      ],
      [
       "Užutrakio dvaro parkas",
       54.658651,
       24.948481,
-      "Park · Trakai Island Castle ile arası yürüyerek 7,4 km."
+      "Park · Trakai Ada Kalesi ile arası yürüyerek 7,4 km."
      ],
      [
       "Trakų istorinis nacionalinis parkas",
       54.656079,
       24.925713,
-      "Milli park · Trakai Island Castle ile arası yürüyerek 1,5 km."
+      "Milli park · Trakai Ada Kalesi ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -533,19 +551,19 @@
       "Trakai town bazaar",
       54.632512,
       24.935676,
-      "Pazar · Trakai Island Castle ile arası yürüyerek 2,6 km."
+      "Pazar · Trakai Ada Kalesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Senojo Namo Knygynas",
       54.643412,
       24.933804,
-      "Kitapçı · Trakai Island Castle ile arası yürüyerek 1,2 km."
+      "Kitapçı · Trakai Ada Kalesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Suvenyrų parduotuvė",
       54.648717,
       24.932495,
-      "Hediyelik eşya · Trakai Island Castle ile arası yürüyerek 460 m."
+      "Hediyelik eşya · Trakai Ada Kalesi ile arası yürüyerek 460 m."
      ]
     ]
    ]

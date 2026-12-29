@@ -240,7 +240,7 @@ def city_cover(code, guide, city):
 
 
 # Karadan gidilmeyen duraklar ve aralar: "araçla git" yerine tekne yazar.
-BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', ('Luksor Tapınağı', 'Memnon Heykelleri')}
+BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', ('Luksor Tapınağı', 'Memnon Heykelleri')}
 
 
 def city_article(code, guide, city, groups, dil):
@@ -251,18 +251,18 @@ def city_article(code, guide, city, groups, dil):
     top = next(row['top'] for row in guide['maps'] if row['city'] == city)
     if set(info['stops']) != set(top):
         raise ValueError('sehir.txt: %s durakları guides.json içindeki öne çıkanlarla aynı değil' % city)
-    order = min(permutations(top), key=lambda way: sum(far(a, b) or 10 ** 6 for a, b in zip(way, way[1:])))
+    order = min(permutations(top), key=lambda way: sum(10 ** 6 if (leg := far(a, b)) is None else leg for a, b in zip(way, way[1:])))
     if top.index(order[-1]) < top.index(order[0]):
         order = order[::-1]
     legs = [far(a, b) for a, b in zip(order, order[1:])]
     # Uzun araları kimse yürümez, toplam yalnızca yürünen bölümleri sayar.
-    walked = [leg for leg in legs if leg and leg <= WALK]
+    walked = [leg for leg in legs if leg is not None and leg <= WALK]
     lead = t('Bu sırayla toplam {km}: {time}.', km=far_text(sum(walked), dil), time=time_text(sum(walked), dil)) if len(walked) == len(legs) else t('Bu sırayla yürünecek bölümler toplam {km}: {time}. Uzak duraklar arasında araç gerekir.', km=far_text(sum(walked), dil), time=time_text(sum(walked), dil)) if walked else t('Duraklar birbirinden uzak, aralarında araç gerekir.')
 
     def onward(i):
         if {order[i], order[i + 1], tuple(sorted(order[i:i + 2]))} & BOAT:
             return t('Sonraki durağa tekneyle geçilir')
-        if legs[i] and legs[i] <= WALK:
+        if legs[i] is not None and legs[i] <= WALK:
             return t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil))
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
         bird = round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10

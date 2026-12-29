@@ -52,6 +52,18 @@
       32.636884,
       51.683334,
       "Gezi noktası · Nakş-ı Cihan Meydanı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Çehel Sütun",
+      32.657361,
+      51.671806,
+      "Gezi noktası · Âli Kapı ile arası yürüyerek 830 m."
+     ],
+     [
+      "Siosepol Köprüsü",
+      32.644869,
+      51.667594,
+      "Gezi noktası · Heşt Behişt Sarayı ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -123,7 +135,7 @@
       "Building No. 29",
       32.622488,
       51.632025,
-      "Seyir noktası · Nakş-ı Cihan Meydanı ile arası yürüyerek 7,7 km."
+      "Seyir noktası · Heşt Behişt Sarayı ile arası yürüyerek 6,4 km."
      ]
     ]
    ],
@@ -135,19 +147,19 @@
       "Flowers Garden",
       32.639691,
       51.696492,
-      "Bahçe · Nakş-ı Cihan Meydanı ile arası yürüyerek 3,8 km."
+      "Bahçe · Âli Kapı ile arası yürüyerek 3,8 km."
      ],
      [
       "Isfahan Flower Garden",
       32.639444,
       51.697222,
-      "Bahçe · Nakş-ı Cihan Meydanı ile arası yürüyerek 3,8 km."
+      "Bahçe · Âli Kapı ile arası yürüyerek 3,8 km."
      ],
      [
       "Birds Garden",
       32.640477,
       51.611219,
-      "Bahçe · Nakş-ı Cihan Meydanı ile arası yürüyerek 8,3 km."
+      "Bahçe · Heşt Behişt Sarayı ile arası yürüyerek 7,0 km."
      ]
     ]
    ],
@@ -328,7 +340,7 @@
     "#D81B60",
     [
      [
-      "Bazaar-e Vakil",
+      "Vekil Çarşısı",
       29.61486,
       52.54636,
       "Pazar · Kerim Han Kalesi ile arası yürüyerek 390 m."
