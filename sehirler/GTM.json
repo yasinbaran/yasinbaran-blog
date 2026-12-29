@@ -4,7 +4,7 @@
   "about": "Arkeoloji ve dokuma müzeleriyle ülkenin başkenti.",
   "tour": [
    "Guatemala City Railway Museum",
-   "Catedral Metropolitana de Santiago de Guatemala"
+   "Guatemala Metropolitan Katedrali"
   ],
   "groups": [
    [
@@ -18,7 +18,7 @@
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Catedral Metropolitana de Santiago de Guatemala",
+      "Guatemala Metropolitan Katedrali",
       14.641601,
       -90.512516,
       "Gezi noktası · Guatemala City Railway Museum ile arası yürüyerek 1,5 km."
@@ -36,10 +36,10 @@
       "Tarihî yapı · Guatemala City Railway Museum ile arası yürüyerek 1,9 km."
      ],
      [
-      "Kaminaljuyu",
+      "Kaminaljuyú",
       14.6328,
       -90.5491,
-      "Tarihî kalıntılar · Guatemala City Railway Museum ile arası yürüyerek 6,1 km."
+      "Tarihî kalıntılar · Museum of Modern Art ile arası yürüyerek 5,4 km."
      ],
      [
       "Museum of Modern Art",
@@ -51,7 +51,7 @@
       "Miraflores Museum",
       14.620443,
       -90.554226,
-      "Müze · Guatemala City Railway Museum ile arası yürüyerek 6,7 km."
+      "Müze · Museum of Modern Art ile arası yürüyerek 4,1 km."
      ]
     ]
    ],
@@ -117,7 +117,7 @@
       "Lago Biblioteca Ludwig von Mises",
       14.605486,
       -90.505478,
-      "Su kıyısı · Guatemala City Railway Museum ile arası yürüyerek 4,4 km."
+      "Su kıyısı · Museum of Modern Art ile arası yürüyerek 3,9 km."
      ]
     ]
    ],
@@ -141,7 +141,13 @@
       "Kaminal Juyu Parque Arqueologico",
       14.63313,
       -90.548583,
-      "Park · Guatemala City Railway Museum ile arası yürüyerek 6,2 km."
+      "Park · Museum of Modern Art ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "La Aurora Hayvanat Bahçesi",
+      14.600008,
+      -90.526657,
+      "Park · Museum of Modern Art ile arası yürüyerek 1,0 km."
      ]
     ]
    ],
@@ -159,7 +165,7 @@
       "Librería SOPHOS",
       14.60002,
       -90.51234,
-      "Alışveriş · Guatemala City Railway Museum ile arası yürüyerek 3,9 km."
+      "Alışveriş · Museum of Modern Art ile arası yürüyerek 2,5 km."
      ],
      [
       "Plaza del Comercio Popular",

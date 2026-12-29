@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "St. Peter and Paul Cathedral",
+        "Aziz Petrus ve Pavlus Katedrali",
         5.82853,
         -55.15406,
         "Gezi noktası · Numismatic Museum ile arası yürüyerek 360 m."
@@ -13,7 +13,7 @@
         "Numismatic Museum",
         5.82665,
         -55.15296,
-        "Gezi noktası · St. Peter and Paul Cathedral ile arası yürüyerek 360 m."
+        "Gezi noktası · Aziz Petrus ve Pavlus Katedrali ile arası yürüyerek 360 m."
       ],
       [
         "Paramaribo Zoo",
@@ -25,25 +25,43 @@
         "Koto Museum",
         5.833421,
         -55.157418,
-        "Müze · St. Peter and Paul Cathedral ile arası yürüyerek 890 m."
+        "Müze · Aziz Petrus ve Pavlus Katedrali ile arası yürüyerek 890 m."
       ],
       [
         "Simon Bolivar",
         5.826777,
         -55.155664,
-        "Anıt · St. Peter and Paul Cathedral ile arası yürüyerek 320 m."
+        "Anıt · Aziz Petrus ve Pavlus Katedrali ile arası yürüyerek 320 m."
       ],
       [
         "On Stage Theater",
         5.829013,
         -55.153475,
-        "Tiyatro · St. Peter and Paul Cathedral ile arası yürüyerek 160 m."
+        "Tiyatro · Aziz Petrus ve Pavlus Katedrali ile arası yürüyerek 160 m."
       ],
       [
         "Thalia",
         5.8304,
         -55.159999,
         "Tiyatro · Koto Museum ile arası yürüyerek 590 m."
+      ],
+      [
+        "Zeelandia Kalesi",
+        5.825278,
+        -55.15,
+        "Tarihî yapı · Statue of Queen Wilhelmina ile arası yürüyerek 20 m."
+      ],
+      [
+        "Keizerstraat Camii",
+        5.828556,
+        -55.159861,
+        "İbadethane · Thalia ile arası yürüyerek 280 m."
+      ],
+      [
+        "Neveh Şalom Sinagogu",
+        5.828389,
+        -55.159222,
+        "İbadethane · Keizerstraat Camii ile arası yürüyerek 120 m."
       ]
     ]
   ],
@@ -67,7 +85,7 @@
         "Simi's Eethuis",
         5.82889,
         -55.155358,
-        "Restoran · St. Peter and Paul Cathedral ile arası yürüyerek 160 m."
+        "Restoran · Aziz Petrus ve Pavlus Katedrali ile arası yürüyerek 160 m."
       ],
       [
         "River Side",
@@ -79,7 +97,7 @@
         "Zus & Zo",
         5.828564,
         -55.15141,
-        "Restoran · Palmentuin (Palm Gardens) ile arası yürüyerek 190 m."
+        "Restoran · Palmiye Bahçesi ile arası yürüyerek 190 m."
       ],
       [
         "De Waag Bar & Grill",
@@ -103,13 +121,13 @@
         "Jomax Place",
         5.830897,
         -55.155358,
-        "Kafe · St. Peter and Paul Cathedral ile arası yürüyerek 460 m."
+        "Kafe · Aziz Petrus ve Pavlus Katedrali ile arası yürüyerek 460 m."
       ],
       [
         "Tangelo",
         5.827993,
         -55.147188,
-        "Kafe · Palmentuin (Palm Gardens) ile arası yürüyerek 380 m."
+        "Kafe · Palmiye Bahçesi ile arası yürüyerek 380 m."
       ],
       [
         "SMG Schaafijs and More",
@@ -133,7 +151,7 @@
         "Statue of Queen Wilhelmina",
         5.825074,
         -55.15001,
-        "Anıt · Palmentuin (Palm Gardens) ile arası yürüyerek 470 m."
+        "Anıt · Palmiye Bahçesi ile arası yürüyerek 470 m."
       ],
       [
         "Clock Tower",
@@ -148,13 +166,13 @@
     "#2E7D32",
     [
       [
-        "Palmentuin (Palm Gardens)",
+        "Palmiye Bahçesi",
         5.82827,
         -55.15002,
         "Park · Statue of Queen Wilhelmina ile arası yürüyerek 470 m."
       ],
       [
-        "Independence Plaza",
+        "Bağımsızlık Meydanı",
         5.826451,
         -55.15185,
         "Park · Numismatic Museum ile arası yürüyerek 220 m."

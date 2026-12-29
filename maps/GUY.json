@@ -4,13 +4,13 @@
     "#1565C0",
     [
       [
-        "St George's Cathedral",
+        "Aziz George Katedrali",
         6.8127,
         -58.1637,
         "Gezi noktası · Non-Aligned Monument ile arası yürüyerek 230 m."
       ],
       [
-        "Cathedral of the Immaculate Conception",
+        "Brickdam Katedrali",
         6.80741,
         -58.16202,
         "Gezi noktası · Regent Street ile arası yürüyerek 470 m."
@@ -19,13 +19,13 @@
         "Georgetown City Hall",
         6.81109,
         -58.16496,
-        "Gezi noktası · St George's Cathedral ile arası yürüyerek 250 m."
+        "Gezi noktası · Aziz George Katedrali ile arası yürüyerek 250 m."
       ],
       [
         "St. Andrew's Kirk",
         6.80932,
         -58.16628,
-        "Gezi noktası · St George's Cathedral ile arası yürüyerek 630 m."
+        "Gezi noktası · Aziz George Katedrali ile arası yürüyerek 630 m."
       ],
       [
         "Cheddi Jagan Research Center",
@@ -43,10 +43,10 @@
         "Independence Arch",
         6.80515,
         -58.15173,
-        "Gezi noktası · Cathedral of the Immaculate Conception ile arası yürüyerek 1,3 km."
+        "Gezi noktası · Brickdam Katedrali ile arası yürüyerek 1,3 km."
       ],
       [
-        "Castellani house",
+        "Castellani Evi",
         6.80593,
         -58.14957,
         "Gezi noktası · Regent Street ile arası yürüyerek 1,6 km."
@@ -56,6 +56,12 @@
         6.81086,
         -58.14588,
         "Gezi noktası · Regent Street ile arası yürüyerek 2,1 km."
+      ],
+      [
+        "Guyana Ulusal Müzesi",
+        6.8135,
+        -58.1658,
+        "Müze · Non-Aligned Monument ile arası yürüyerek 80 m."
       ]
     ]
   ],
@@ -115,7 +121,7 @@
         "The Coffee Bean Cafe",
         6.81307,
         -58.162876,
-        "Kafe · St George's Cathedral ile arası yürüyerek 190 m."
+        "Kafe · Aziz George Katedrali ile arası yürüyerek 190 m."
       ],
       [
         "Beacon Café",
@@ -145,7 +151,7 @@
         "Non-Aligned Monument",
         6.81361,
         -58.16513,
-        "Gezi noktası · St George's Cathedral ile arası yürüyerek 230 m."
+        "Gezi noktası · Aziz George Katedrali ile arası yürüyerek 230 m."
       ],
       [
         "Georgetown Lighthouse",
@@ -157,7 +163,7 @@
         "1763 Monument",
         6.80487,
         -58.15063,
-        "Gezi noktası · Cathedral of the Immaculate Conception ile arası yürüyerek 1,5 km."
+        "Gezi noktası · Brickdam Katedrali ile arası yürüyerek 1,5 km."
       ]
     ]
   ],
@@ -187,7 +193,7 @@
         "Waterloo Street Park",
         6.813496,
         -58.161648,
-        "Park · St George's Cathedral ile arası yürüyerek 360 m."
+        "Park · Aziz George Katedrali ile arası yürüyerek 360 m."
       ],
       [
         "Main Street Park",
@@ -202,7 +208,7 @@
     "#D81B60",
     [
       [
-        "Stabroek Market",
+        "Stabroek Pazarı",
         6.80987,
         -58.16782,
         "Gezi noktası · Non-Aligned Monument ile arası yürüyerek 620 m."
@@ -241,7 +247,7 @@
         "Regent Street",
         6.8103,
         -58.1612,
-        "Alışveriş · Cathedral of the Immaculate Conception ile arası yürüyerek 470 m."
+        "Alışveriş · Brickdam Katedrali ile arası yürüyerek 470 m."
       ]
     ]
   ]

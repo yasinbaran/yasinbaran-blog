@@ -4,16 +4,16 @@
     "#1565C0",
     [
       [
-        "National Museum of Mongolia",
+        "Moğolistan Ulusal Müzesi",
         47.92036,
         106.91538,
-        "Gezi noktası · Sükhbaatar Square ile arası yürüyerek 640 m."
+        "Gezi noktası · Sühbatur Meydanı ile arası yürüyerek 640 m."
       ],
       [
         "Chinggis Khaan National Museum",
         47.922528,
         106.914917,
-        "Gezi noktası · National Museum of Mongolia ile arası yürüyerek 280 m."
+        "Gezi noktası · Moğolistan Ulusal Müzesi ile arası yürüyerek 280 m."
       ],
       [
         "Natural History Museum",
@@ -25,16 +25,16 @@
         "Ulaanbaatar City Museum",
         47.91806,
         106.93583,
-        "Gezi noktası · Sükhbaatar Square ile arası yürüyerek 1,5 km."
+        "Gezi noktası · Sühbatur Meydanı ile arası yürüyerek 1,5 km."
       ],
       [
         "National Art Gallery of Mongolia",
         47.91961,
         106.92109,
-        "Gezi noktası · Sükhbaatar Square ile arası yürüyerek 370 m."
+        "Gezi noktası · Sühbatur Meydanı ile arası yürüyerek 370 m."
       ],
       [
-        "Choijin Lama Monastery",
+        "Çoycin Lama Tapınağı",
         47.91475,
         106.91843,
         "Gezi noktası · SocialPay Park ile arası yürüyerek 520 m."
@@ -61,13 +61,25 @@
         "Russian Science and Culture Center",
         47.92625,
         106.935278,
-        "Gezi noktası · Sükhbaatar Square ile arası yürüyerek 1,9 km."
+        "Gezi noktası · Sühbatur Meydanı ile arası yürüyerek 1,9 km."
       ],
       [
-        "The Fine Arts Zanabazar Museum",
+        "Zanabazar Güzel Sanatlar Müzesi",
         47.92013,
         106.90911,
         "Gezi noktası · Park of B.Yavuukhulan ile arası yürüyerek 300 m."
+      ],
+      [
+        "Gandan Manastırı",
+        47.923056,
+        106.895,
+        "İbadethane · Natural History Museum ile arası yürüyerek 1,1 km."
+      ],
+      [
+        "Zaisan Anıtı",
+        47.884167,
+        106.915833,
+        "Anıt · Ulaanbaatar Park ile arası yürüyerek 3,7 km."
       ]
     ]
   ],
@@ -79,7 +91,7 @@
         "Luna Blanca",
         47.91981,
         106.91393,
-        "Restoran · National Museum of Mongolia ile arası yürüyerek 210 m."
+        "Restoran · Moğolistan Ulusal Müzesi ile arası yürüyerek 210 m."
       ],
       [
         "Millie's Espresso",
@@ -133,13 +145,13 @@
         "Papa Cafe",
         47.91908,
         106.93987,
-        "Kafe · Sükhbaatar Square ile arası yürüyerek 1,8 km."
+        "Kafe · Sühbatur Meydanı ile arası yürüyerek 1,8 km."
       ],
       [
         "Nitro-b coffee",
         47.915867,
         106.917835,
-        "Kafe · Sükhbaatar Square ile arası yürüyerek 560 m."
+        "Kafe · Sühbatur Meydanı ile arası yürüyerek 560 m."
       ]
     ]
   ],
@@ -148,16 +160,16 @@
     "#F57C00",
     [
       [
-        "Sükhbaatar Square",
+        "Sühbatur Meydanı",
         47.91898,
         106.91777,
-        "Gezi noktası · National Museum of Mongolia ile arası yürüyerek 640 m."
+        "Gezi noktası · Moğolistan Ulusal Müzesi ile arası yürüyerek 640 m."
       ],
       [
         "Monument to Marshal Georgy Zhukov",
         47.918167,
         106.952444,
-        "Gezi noktası · Sükhbaatar Square ile arası yürüyerek 2,9 km."
+        "Gezi noktası · Sühbatur Meydanı ile arası yürüyerek 2,9 km."
       ]
     ]
   ],
@@ -175,13 +187,13 @@
         "SocialPay Park",
         47.912283,
         106.919235,
-        "Park · Sükhbaatar Square ile arası yürüyerek 1,1 km."
+        "Park · Sühbatur Meydanı ile arası yürüyerek 1,1 km."
       ],
       [
         "Park of B.Yavuukhulan",
         47.918334,
         106.909155,
-        "Park · National Museum of Mongolia ile arası yürüyerek 690 m."
+        "Park · Moğolistan Ulusal Müzesi ile arası yürüyerek 690 m."
       ],
       [
         "Fountain Square",
@@ -199,7 +211,7 @@
         "Galleria Ulaanbaatar",
         47.920583,
         106.919111,
-        "Alışveriş · Sükhbaatar Square ile arası yürüyerek 380 m."
+        "Alışveriş · Sühbatur Meydanı ile arası yürüyerek 380 m."
       ],
       [
         "Flower Center",

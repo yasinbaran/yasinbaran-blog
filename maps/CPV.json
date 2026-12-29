@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Praia Cathedral",
+        "Praia Katedrali",
         14.917389,
         -23.508751,
         "Gezi noktası · Fundação Amílcar Cabral ile arası yürüyerek 140 m."
@@ -13,7 +13,7 @@
         "Fundação Amílcar Cabral",
         14.91714,
         -23.50793,
-        "Gezi noktası · Praia Cathedral ile arası yürüyerek 140 m."
+        "Gezi noktası · Praia Katedrali ile arası yürüyerek 140 m."
       ],
       [
         "Quartel Jaime Mota",
@@ -22,7 +22,7 @@
         "Gezi noktası · Fundação Amílcar Cabral ile arası yürüyerek 130 m."
       ],
       [
-        "Museu Etnográfico",
+        "Praia Etnografya Müzesi",
         14.921,
         -23.5073,
         "Gezi noktası · Mercado de Sucupira ile arası yürüyerek 250 m."
@@ -50,6 +50,24 @@
         14.90282,
         -23.51341,
         "Gezi noktası · Praia de Gamboa ile arası yürüyerek 1,0 km."
+      ],
+      [
+        "Alexandre Albuquerque Meydanı",
+        14.9177,
+        -23.5091,
+        "Gezi noktası · Praia Katedrali ile arası yürüyerek 50 m."
+      ],
+      [
+        "Cumhurbaşkanlığı Sarayı",
+        14.9164,
+        -23.5092,
+        "Tarihî yapı · Diogo Gomes monument ile arası yürüyerek 90 m."
+      ],
+      [
+        "Maria Pia Feneri",
+        14.900431,
+        -23.509142,
+        "Gezi noktası · Cruz do Papa ile arası yürüyerek 640 m."
       ]
     ]
   ],
@@ -61,13 +79,13 @@
         "Restaurante Panorama",
         14.91863,
         -23.50798,
-        "Restoran · Praia Cathedral ile arası yürüyerek 160 m."
+        "Restoran · Praia Katedrali ile arası yürüyerek 160 m."
       ],
       [
         "Restaurante Flor de Liz",
         14.91907,
         -23.50831,
-        "Restoran · Praia Cathedral ile arası yürüyerek 220 m."
+        "Restoran · Praia Katedrali ile arası yürüyerek 220 m."
       ],
       [
         "Restaurante Avis",
@@ -103,13 +121,13 @@
         "Gelato Arsanal",
         14.918029,
         -23.508645,
-        "Dondurmacı · Praia Cathedral ile arası yürüyerek 70 m."
+        "Dondurmacı · Praia Katedrali ile arası yürüyerek 70 m."
       ],
       [
         "Kero",
         14.918262,
         -23.509374,
-        "Fırın · Praia Cathedral ile arası yürüyerek 120 m."
+        "Fırın · Praia Katedrali ile arası yürüyerek 120 m."
       ],
       [
         "Artica",
@@ -181,7 +199,7 @@
         "Mercado de Sucupira",
         14.92195,
         -23.50888,
-        "Alışveriş · Praia Cathedral ile arası yürüyerek 660 m."
+        "Alışveriş · Praia Katedrali ile arası yürüyerek 660 m."
       ],
       [
         "Ponta Belém",

@@ -377,7 +377,7 @@
   "city": "Veliky Novgorod",
   "about": "Volhov kıyısında, eski kremlini ve freskli küçük kiliseleriyle bilinen kent.",
   "tour": [
-   "St. Sophia Cathedral",
+   "Aziz Sofya Katedrali",
    "St. Nicholas Cathedral"
   ],
   "groups": [
@@ -386,46 +386,70 @@
     "#1565C0",
     [
      [
-      "St. Sophia Cathedral",
+      "Aziz Sofya Katedrali",
       58.522222,
       31.276667,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Novgorod Detinetleri",
+      "Novgorod Kremlini",
       58.520972,
       31.275556,
-      "Gezi noktası · St. Sophia Cathedral ile arası yürüyerek 190 m."
+      "Gezi noktası · Aziz Sofya Katedrali ile arası yürüyerek 190 m."
      ],
      [
       "St. Nicholas Cathedral",
       58.517778,
       31.285278,
-      "İbadethane · St. Sophia Cathedral ile arası yürüyerek 880 m."
+      "İbadethane · Aziz Sofya Katedrali ile arası yürüyerek 880 m."
      ],
      [
       "Church of Andrew Stratilat",
       58.519444,
       31.275833,
-      "İbadethane · St. Sophia Cathedral ile arası yürüyerek 420 m."
+      "İbadethane · Aziz Sofya Katedrali ile arası yürüyerek 420 m."
      ],
      [
       "Novgorod Drama Theater",
       58.529794,
       31.281879,
-      "Tiyatro · St. Sophia Cathedral ile arası yürüyerek 1,3 km."
+      "Tiyatro · Aziz Sofya Katedrali ile arası yürüyerek 1,3 km."
      ],
      [
       "Kokui Tower",
       58.519722,
       31.272778,
-      "Gezi noktası · St. Sophia Cathedral ile arası yürüyerek 430 m."
+      "Gezi noktası · Aziz Sofya Katedrali ile arası yürüyerek 430 m."
      ],
      [
       "Dvortsovaya Tower of Veliky Novgorod Detinets",
       58.518611,
       31.275833,
-      "Gezi noktası · St. Sophia Cathedral ile arası yürüyerek 500 m."
+      "Gezi noktası · Aziz Sofya Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "Rusya’nın Bininci Yılı Anıtı",
+      58.521154,
+      31.275232,
+      "Gezi noktası · Novgorod Kremlini ile arası yürüyerek 50 m."
+     ],
+     [
+      "Yaroslav Avlusu",
+      58.518889,
+      31.283333,
+      "Gezi noktası · St. Nicholas Cathedral ile arası yürüyerek 200 m."
+     ],
+     [
+      "Ilyina Sokağı Tecelli Kilisesi",
+      58.517442,
+      31.295477,
+      "İbadethane · St. Nicholas Cathedral ile arası yürüyerek 770 m."
+     ],
+     [
+      "Yuriev Manastırı",
+      58.486389,
+      31.284722,
+      "İbadethane · Novgorod Kremlini ile arası yürüyerek 6,5 km."
      ]
     ]
    ],
@@ -437,25 +461,25 @@
       "Fregat Flagman",
       58.520257,
       31.282637,
-      "Restoran · St. Sophia Cathedral ile arası yürüyerek 590 m."
+      "Restoran · Aziz Sofya Katedrali ile arası yürüyerek 590 m."
      ],
      [
       "\"The central cooking\", dining room",
       58.523257,
       31.287853,
-      "Restoran · St. Sophia Cathedral ile arası yürüyerek 1,1 km."
+      "Restoran · Aziz Sofya Katedrali ile arası yürüyerek 1,1 km."
      ],
      [
       "Mbur",
       58.528699,
       31.266301,
-      "Restoran · St. Sophia Cathedral ile arası yürüyerek 1,2 km."
+      "Restoran · Aziz Sofya Katedrali ile arası yürüyerek 1,2 km."
      ],
      [
       "Hurma",
       58.530825,
       31.280887,
-      "Restoran · St. Sophia Cathedral ile arası yürüyerek 1,4 km."
+      "Restoran · Aziz Sofya Katedrali ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -467,19 +491,19 @@
       "Gioia",
       58.529271,
       31.279857,
-      "Kafe · St. Sophia Cathedral ile arası yürüyerek 1,2 km."
+      "Kafe · Aziz Sofya Katedrali ile arası yürüyerek 1,2 km."
      ],
      [
       "Brand ice",
       58.524761,
       31.272079,
-      "Dondurmacı · St. Sophia Cathedral ile arası yürüyerek 630 m."
+      "Dondurmacı · Aziz Sofya Katedrali ile arası yürüyerek 630 m."
      ],
      [
       "My cake",
       58.5251,
       31.274021,
-      "Kafe · St. Sophia Cathedral ile arası yürüyerek 720 m."
+      "Kafe · Aziz Sofya Katedrali ile arası yürüyerek 720 m."
      ]
     ]
    ],
@@ -491,7 +515,7 @@
       "Sight at Yaroslav's courtyard and Volkhov river",
       58.520652,
       31.278457,
-      "Seyir noktası · St. Sophia Cathedral ile arası yürüyerek 290 m."
+      "Seyir noktası · Aziz Sofya Katedrali ile arası yürüyerek 290 m."
      ]
     ]
    ],
@@ -503,19 +527,19 @@
       "Kremliovskiy Park",
       58.522222,
       31.2725,
-      "Park · St. Sophia Cathedral ile arası yürüyerek 290 m."
+      "Park · Aziz Sofya Katedrali ile arası yürüyerek 290 m."
      ],
      [
       "Hystorical Centre of Veliky Novgorod",
       58.52114,
       31.279557,
-      "Doğa alanı · St. Sophia Cathedral ile arası yürüyerek 380 m."
+      "Doğa alanı · Aziz Sofya Katedrali ile arası yürüyerek 380 m."
      ],
      [
       "Zagorodsky End",
       58.522056,
       31.266795,
-      "Doğa alanı · St. Sophia Cathedral ile arası yürüyerek 710 m."
+      "Doğa alanı · Aziz Sofya Katedrali ile arası yürüyerek 710 m."
      ]
     ]
    ],
@@ -527,13 +551,13 @@
       "Paraskeva Church at the Marketplace",
       58.518333,
       31.285556,
-      "Pazar · St. Sophia Cathedral ile arası yürüyerek 830 m."
+      "Pazar · Aziz Sofya Katedrali ile arası yürüyerek 830 m."
      ],
      [
       "Church of St. George at the Marketplace",
       58.519406,
       31.286583,
-      "Pazar · St. Sophia Cathedral ile arası yürüyerek 780 m."
+      "Pazar · Aziz Sofya Katedrali ile arası yürüyerek 780 m."
      ]
     ]
    ]

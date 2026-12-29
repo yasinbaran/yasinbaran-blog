@@ -245,7 +245,7 @@ PATIKA = {'Güneş Kapısı'}
 # Yürüyerek gidilen ama yol verisinde bağlantısı eksik aralar.
 YAKIN = {('Ayla', 'Sharif Hussein bin Ali Mosque, Aqaba')}
 
-BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri')}
+BOAT = {'Kampong Ayer', 'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri'), ('Gorée Adası', 'Théodore Monod Afrika Sanatı Müzesi'), ('Gorée Adası', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Gorée Adası'), ('Afrika Rönesansı Anıtı', 'Gorée Adası'), ('Köle Evi', 'Théodore Monod Afrika Sanatı Müzesi'), ('Köle Evi', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Köle Evi'), ('Afrika Rönesansı Anıtı', 'Köle Evi')}
 
 
 def city_article(code, guide, city, groups, dil):

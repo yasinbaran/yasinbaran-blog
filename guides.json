@@ -15112,19 +15112,19 @@
     "days": [
       [
         "Bandar Seri Begawan",
-        "Omar Ali Saifuddien Mosque",
+        "Ömer Ali Seyfeddin Camii",
         "Kampong Ayer",
         "Altın kubbeli 1958 tarihli camiyi yapay gölün kenarından gör. Nehri tekneyle geçip kazıklar üzerindeki mahallede yürü."
       ],
       [
         "Bandar Seri Begawan",
-        "Royal Regalia Museum",
+        "Kraliyet Hazineleri Müzesi",
         "Tasek Lama Recreational Park",
         "Taç giyme törenlerinde kullanılan araba ve hediyeleri incele. Serinlikte parktaki şelaleye ve orman patikasına git."
       ],
       [
         "Bandar Seri Begawan",
-        "Jame'Asr Hassanal Bolkiah Mosque",
+        "Hassanal Bolkiah Camii",
         "Night Market",
         "29 altın kubbeli camiyi ziyaret saatinde gez. Akşam gece pazarında küçük porsiyonlarla yerel yemekleri dene."
       ]
@@ -15135,7 +15135,15 @@
     "maps": [
       {
         "city": "Bandar Seri Begawan",
-        "count": 33
+        "count": 34,
+        "top": [
+          "Ömer Ali Seyfeddin Camii",
+          "Kraliyet Hazineleri Müzesi",
+          "Kampong Ayer",
+          "Nurul İman Sarayı",
+          "Hassanal Bolkiah Camii",
+          "Brunei Denizcilik Müzesi"
+        ]
       },
       {
         "city": "Kuala Belait",
@@ -15180,7 +15188,7 @@
     "days": [
       [
         "Thimphu",
-        "The National Memorial Chorten",
+        "Ulusal Anıt Stupası",
         "Clock Tower Square",
         "Dua silindirlerini çeviren ziyaretçilerle birlikte beyaz stupanın çevresinde saat yönünde yürü. Ardından merkezdeki saat kulesi meydanına geç."
       ],
@@ -15193,7 +15201,7 @@
       [
         "Thimphu",
         "Changangkha Lhakhang",
-        "Statue of Dordenna Buddha",
+        "Buddha Dordenma Heykeli",
         "Ailelerin çocukları için dua etmeye geldiği yamaç tapınağına çık. Sonra araçla vadinin üstündeki 54 metrelik Buda heykeline git."
       ]
     ],
@@ -15203,7 +15211,15 @@
     "maps": [
       {
         "city": "Thimphu",
-        "count": 35
+        "count": 36,
+        "top": [
+          "Takin Preserve",
+          "Tashichho Dzong",
+          "Halk Mirası Müzesi",
+          "Changangkha Lhakhang",
+          "Ulusal Anıt Stupası",
+          "Buddha Dordenma Heykeli"
+        ]
       },
       {
         "city": "Paro",
@@ -16043,13 +16059,13 @@
     "days": [
       [
         "Praia",
-        "Praia Cathedral",
+        "Praia Katedrali",
         "Quartel Jaime Mota",
         "Plateau’nun meydanındaki kiliseden başla. Pastel cepheli sokaklardan eski kışlaya yürü ve platonun ucundan limana bak."
       ],
       [
         "Praia",
-        "Museu Etnográfico",
+        "Praia Etnografya Müzesi",
         "Mercado de Sucupira",
         "Ana caddedeki müzede dokuma ve ada yaşamına ait eşyaları gör. Platodan aşağı inip Afrika kumaşlarıyla dolu büyük pazara gir."
       ],
@@ -16066,7 +16082,15 @@
     "maps": [
       {
         "city": "Praia",
-        "count": 29
+        "count": 32,
+        "top": [
+          "Praia Etnografya Müzesi",
+          "Fundação Amílcar Cabral",
+          "Praia Katedrali",
+          "Alexandre Albuquerque Meydanı",
+          "Cumhurbaşkanlığı Sarayı",
+          "Maria Pia Feneri"
+        ]
       },
       {
         "city": "Mindelo",
@@ -17630,7 +17654,15 @@
       },
       {
         "city": "Guatemala",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Guatemala Metropolitan Katedrali",
+          "National Palace of Culture",
+          "Miraflores Museum",
+          "Kaminaljuyú",
+          "Ixchel Museum of Indigenous Textiles and Clothing",
+          "La Aurora Hayvanat Bahçesi"
+        ]
       },
       {
         "city": "Quetzaltenango",
@@ -17672,8 +17704,8 @@
     "days": [
       [
         "Georgetown",
-        "St George's Cathedral",
-        "Stabroek Market",
+        "Aziz George Katedrali",
+        "Stabroek Pazarı",
         "Dünyanın en yüksek ahşap kiliselerinden birini gör. Demir saat kuleli 1881 tarihli pazara yürü. Kalabalıkta eşyalarına dikkat et."
       ],
       [
@@ -17695,7 +17727,15 @@
     "maps": [
       {
         "city": "Georgetown",
-        "count": 35
+        "count": 36,
+        "top": [
+          "Aziz George Katedrali",
+          "Guyana Ulusal Müzesi",
+          "Georgetown City Hall",
+          "Stabroek Pazarı",
+          "Brickdam Katedrali",
+          "Castellani Evi"
+        ]
       },
       {
         "city": "Linden",
@@ -18633,7 +18673,15 @@
     "maps": [
       {
         "city": "Kingston",
-        "count": 32
+        "count": 37,
+        "top": [
+          "Jamaika Ulusal Galerisi",
+          "Liberty Hall, Marcus Garvey Museum",
+          "Shaare Shalom Sinagogu",
+          "Ulusal Kahramanlar Parkı",
+          "Devon House",
+          "Bob Marley Müzesi"
+        ]
       },
       {
         "city": "Montego Bay",
@@ -20297,7 +20345,15 @@
       },
       {
         "city": "Liepāja",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Liepāja Müzesi",
+          "Aziz Yusuf Katedrali",
+          "Kutsal Üçlü Katedrali",
+          "Liepāja Tiyatrosu",
+          "Liepāja Deniz Feneri",
+          "Aziz Nikola Deniz Katedrali"
+        ]
       },
       {
         "city": "Kuldīga",
@@ -21004,20 +21060,20 @@
     "days": [
       [
         "Ulan Bator",
-        "Sükhbaatar Square",
-        "National Museum of Mongolia",
+        "Sühbatur Meydanı",
+        "Moğolistan Ulusal Müzesi",
         "Cengiz Han heykelinin bulunduğu meydandan başla. Hemen yakındaki müzede bozkır giysilerini ve imparatorluk dönemini gör."
       ],
       [
         "Ulan Bator",
-        "Choijin Lama Monastery",
+        "Çoycin Lama Tapınağı",
         "State Department Store",
         "20. yüzyıl başından kalan tapınakta çam dansı maskelerini incele. Barış Caddesi’ni izleyip kaşmir ve hediyelik için büyük mağazaya yürü."
       ],
       [
         "Ulan Bator",
         "Chinggis Khaan National Museum",
-        "The Fine Arts Zanabazar Museum",
+        "Zanabazar Güzel Sanatlar Müzesi",
         "Yeni müzede Hunlardan Moğol İmparatorluğu’na uzanan katları gez. Ardından Zanabazar’ın bronz heykellerini ve thangkaları gör."
       ]
     ],
@@ -21027,7 +21083,15 @@
     "maps": [
       {
         "city": "Ulan Bator",
-        "count": 32
+        "count": 34,
+        "top": [
+          "Gandan Manastırı",
+          "Sühbatur Meydanı",
+          "Çoycin Lama Tapınağı",
+          "Moğolistan Ulusal Müzesi",
+          "Zanabazar Güzel Sanatlar Müzesi",
+          "Zaisan Anıtı"
+        ]
       },
       {
         "city": "Karakurum",
@@ -21460,8 +21524,8 @@
     "days": [
       [
         "Windhoek",
-        "Christuskirche",
-        "Independence Memorial Museum",
+        "Windhoek İsa Kilisesi",
+        "Bağımsızlık Anıt Müzesi",
         "1910’da açılan kumtaşı kiliseyi gör. Hemen yanındaki müzede bağımsızlık savaşını izleyip üst kattan şehre bak."
       ],
       [
@@ -21483,7 +21547,15 @@
     "maps": [
       {
         "city": "Windhoek",
-        "count": 33
+        "count": 33,
+        "top": [
+          "Windhoek İsa Kilisesi",
+          "Alte Feste",
+          "Bağımsızlık Anıt Müzesi",
+          "Parlamento Bahçeleri",
+          "Azize Meryem Katedrali",
+          "Zoo Park"
+        ]
       },
       {
         "city": "Swakopmund",
@@ -23008,7 +23080,15 @@
       },
       {
         "city": "Veliky Novgorod",
-        "count": 20
+        "count": 24,
+        "top": [
+          "Novgorod Kremlini",
+          "Aziz Sofya Katedrali",
+          "Rusya’nın Bininci Yılı Anıtı",
+          "Yaroslav Avlusu",
+          "Ilyina Sokağı Tecelli Kilisesi",
+          "Yuriev Manastırı"
+        ]
       },
       {
         "city": "Soçi",
@@ -23037,13 +23117,13 @@
     "days": [
       [
         "Kigali",
-        "The Kigali Genocide Memorial Centre",
+        "Kigali Soykırım Anıtı",
         "Belgian Peacekeepers Memorial",
         "1994 soykırımını anlatan merkeze sessiz bir sabah ayır. Araçla öldürülen on Belçikalı barış gücü askerinin anıtına geç."
       ],
       [
         "Kigali",
-        "Kandt House Museum",
+        "Kandt Evi Müzesi",
         "Nyarugenge Market",
         "Şehrin kurucusu sayılan Richard Kandt’ın evinde sömürge dönemini öğren. Merkezdeki pazarda meyve ve kumaş tezgâhlarına bak."
       ],
@@ -23060,7 +23140,15 @@
     "maps": [
       {
         "city": "Kigali",
-        "count": 25
+        "count": 27,
+        "top": [
+          "Kigali Soykırım Anıtı",
+          "Kandt Evi Müzesi",
+          "Sainte-Famille Kilisesi",
+          "Inema Arts Centre",
+          "Kigali Kongre Merkezi",
+          "Nyandungu Sulak Alan Parkı"
+        ]
       },
       {
         "city": "Gisenyi",
@@ -23232,13 +23320,13 @@
       ],
       [
         "Dakar",
-        "IFAN Museum of African Arts",
-        "Musée Civilisations noires",
+        "Théodore Monod Afrika Sanatı Müzesi",
+        "Siyah Medeniyetler Müzesi",
         "Batı Afrika maskeleri ve müzik aletlerini gör. Araçla, 2018’de açılan büyük müzeye geçip Afrika diasporasına ayrılan salonlara bak."
       ],
       [
         "Dakar",
-        "Ile de Gorée",
+        "Gorée Adası",
         "place de indépendance",
         "Limandan feribotla araçsız adaya geç. Köle Evi’ni ve pastel cepheli sokakları gezip akşam merkezdeki meydana dön."
       ]
@@ -23249,7 +23337,15 @@
     "maps": [
       {
         "city": "Dakar",
-        "count": 30
+        "count": 32,
+        "top": [
+          "Gorée Adası",
+          "Köle Evi",
+          "Théodore Monod Afrika Sanatı Müzesi",
+          "Siyah Medeniyetler Müzesi",
+          "Dakar Ulu Camii",
+          "Afrika Rönesansı Anıtı"
+        ]
       },
       {
         "city": "Saint-Louis",
@@ -23801,13 +23897,13 @@
     "days": [
       [
         "Paramaribo",
-        "St. Peter and Paul Cathedral",
-        "Independence Plaza",
+        "Aziz Petrus ve Pavlus Katedrali",
+        "Bağımsızlık Meydanı",
         "1885’te açılan, boyasız sedir iç mekânlı ahşap katedrali gör. UNESCO listesindeki merkezin beyaz evleri arasından meydana yürü."
       ],
       [
         "Paramaribo",
-        "Palmentuin (Palm Gardens)",
+        "Palmiye Bahçesi",
         "The Central Market",
         "Eski vali sarayının arkasındaki yüksek palmiyeler arasında dolaş. Nehir kıyısını izleyip kalabalık pazara ulaş."
       ],
@@ -23824,7 +23920,15 @@
     "maps": [
       {
         "city": "Paramaribo",
-        "count": 28
+        "count": 31,
+        "top": [
+          "Zeelandia Kalesi",
+          "Bağımsızlık Meydanı",
+          "Palmiye Bahçesi",
+          "Aziz Petrus ve Pavlus Katedrali",
+          "Keizerstraat Camii",
+          "Neveh Şalom Sinagogu"
+        ]
       },
       {
         "city": "Nieuw Nickerie",
@@ -25272,13 +25376,13 @@
       ],
       [
         "Kampala",
-        "Kasubi Tombs",
+        "Kasubi Mezarları",
         "Uganda Crafts 2000 Ltd.",
         "2010 yangınından sonra yeniden yapılan Buganda krallarının mezarlarını gör. 2026’da ziyarete açıldı, saatini önceden sor. Araçla merkeze dönüp ağaç kabuğu kumaşı ve sepetlere bak."
       ],
       [
         "Kampala",
-        "Namirembe Cathedral",
+        "Namirembe Katedrali",
         "Nakasero market",
         "Kızıl tuğlalı, kubbeli Anglikan katedraline çık. Araçla merkeze inip meyve, baharat ve mevsimindeyse kızarmış çekirge tezgâhlarını gez."
       ]
@@ -25289,7 +25393,15 @@
     "maps": [
       {
         "city": "Kampala",
-        "count": 33
+        "count": 34,
+        "top": [
+          "Kasubi Mezarları",
+          "Uganda National Mosque",
+          "Namirembe Katedrali",
+          "Lubaga Katedrali",
+          "Nakasero Pazarı",
+          "Independence Monument"
+        ]
       },
       {
         "city": "Entebbe",

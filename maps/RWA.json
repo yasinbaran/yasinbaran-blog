@@ -10,19 +10,19 @@
         "Gezi noktası · Kigali Park ile arası yürüyerek 1,1 km."
       ],
       [
-        "The Kigali Genocide Memorial Centre",
+        "Kigali Soykırım Anıtı",
         -1.930886,
         30.060713,
         "Gezi noktası · Place de l'Unité Nationale ile arası yürüyerek 3,3 km."
       ],
       [
-        "Sainte-Famille Church",
+        "Sainte-Famille Kilisesi",
         -1.944722,
         30.063611,
         "Gezi noktası · Nyarugenge Market ile arası yürüyerek 1,0 km."
       ],
       [
-        "Kandt House Museum",
+        "Kandt Evi Müzesi",
         -1.94664,
         30.05324,
         "Gezi noktası · Gorilla Statue ile arası yürüyerek 1,3 km."
@@ -31,7 +31,7 @@
         "Inema Arts Centre",
         -1.94431,
         30.0908,
-        "Gezi noktası · Place de l'Unité Nationale ile arası yürüyerek 4,7 km."
+        "Gezi noktası · Campaign Against Genocide Museum ile arası yürüyerek 1,8 km."
       ],
       [
         "Cathedral Saint Michel",
@@ -44,6 +44,12 @@
         -1.952621,
         30.098911,
         "Gezi noktası · Inema Arts Centre ile arası yürüyerek 1,8 km."
+      ],
+      [
+        "Kigali Kongre Merkezi",
+        -1.954722,
+        30.093889,
+        "İbadethane · Campaign Against Genocide Museum ile arası yürüyerek 1,6 km."
       ]
     ]
   ],
@@ -146,6 +152,12 @@
         -1.962746,
         30.061614,
         "Park · Belgian Peacekeepers Memorial ile arası yürüyerek 1,1 km."
+      ],
+      [
+        "Nyandungu Sulak Alan Parkı",
+        -1.954,
+        30.147,
+        "Park · Campaign Against Genocide Museum ile arası yürüyerek 6,7 km."
       ]
     ]
   ],

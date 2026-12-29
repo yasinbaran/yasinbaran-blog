@@ -543,8 +543,8 @@
   "city": "Liepāja",
   "about": "Rüzgârlı kumsalı ve eski askerî bölgesi Karosta’yla batı kıyısının kenti.",
   "tour": [
-   "Holy Trinity Cathedral",
-   "St. Joseph's Cathedral"
+   "Kutsal Üçlü Katedrali",
+   "Aziz Yusuf Katedrali"
   ],
   "groups": [
    [
@@ -552,46 +552,52 @@
     "#1565C0",
     [
      [
-      "Holy Trinity Cathedral",
+      "Kutsal Üçlü Katedrali",
       56.50984,
       21.013371,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Liepāja Theatre",
+      "Liepāja Tiyatrosu",
       56.510583,
       21.014972,
-      "Tiyatro · Holy Trinity Cathedral ile arası yürüyerek 350 m."
+      "Tiyatro · Kutsal Üçlü Katedrali ile arası yürüyerek 350 m."
      ],
      [
-      "St. Joseph's Cathedral",
+      "Aziz Yusuf Katedrali",
       56.504946,
       21.007542,
-      "İbadethane · Holy Trinity Cathedral ile arası yürüyerek 830 m."
+      "İbadethane · Kutsal Üçlü Katedrali ile arası yürüyerek 830 m."
      ],
      [
-      "Liepāja Museum",
+      "Liepāja Müzesi",
       56.510835,
       21.002299,
-      "Müze · Holy Trinity Cathedral ile arası yürüyerek 940 m."
+      "Müze · Kutsal Üçlü Katedrali ile arası yürüyerek 940 m."
      ],
      [
       "Saint Anne's Church",
       56.5045,
       21.0119,
-      "İbadethane · Holy Trinity Cathedral ile arası yürüyerek 840 m."
+      "İbadethane · Kutsal Üçlü Katedrali ile arası yürüyerek 840 m."
      ],
      [
       "The Oskars Kalpaks Bridge",
       56.545081,
       21.004554,
-      "Gezi noktası · Holy Trinity Cathedral ile arası yürüyerek 4,4 km."
+      "Gezi noktası · Karosta beach ile arası yürüyerek 1,3 km."
      ],
      [
       "Monument to the sailors and fishermen perished in the sea",
       56.509265,
       20.991182,
-      "Anıt · Holy Trinity Cathedral ile arası yürüyerek 1,7 km."
+      "Anıt · Kutsal Üçlü Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Aziz Nikola Deniz Katedrali",
+      56.552934,
+      21.012376,
+      "İbadethane · Karosta beach ile arası yürüyerek 1,8 km."
      ]
     ]
    ],
@@ -603,25 +609,25 @@
       "Restaurant Piano",
       56.51236,
       21.0112,
-      "Restoran · Holy Trinity Cathedral ile arası yürüyerek 470 m."
+      "Restoran · Kutsal Üçlü Katedrali ile arası yürüyerek 470 m."
      ],
      [
       "Upe",
       56.50918,
       21.012452,
-      "Restoran · Holy Trinity Cathedral ile arası yürüyerek 260 m."
+      "Restoran · Kutsal Üçlü Katedrali ile arası yürüyerek 260 m."
      ],
      [
       "Doka Pica",
       56.509603,
       21.009619,
-      "Restoran · Holy Trinity Cathedral ile arası yürüyerek 350 m."
+      "Restoran · Kutsal Üçlü Katedrali ile arası yürüyerek 350 m."
      ],
      [
       "Serenāde",
       56.509834,
       21.0073,
-      "Restoran · Holy Trinity Cathedral ile arası yürüyerek 490 m."
+      "Restoran · Kutsal Üçlü Katedrali ile arası yürüyerek 490 m."
      ]
     ]
    ],
@@ -633,19 +639,19 @@
       "Valhalla Wine & Coffee",
       56.51157,
       21.00894,
-      "Kafe · Holy Trinity Cathedral ile arası yürüyerek 470 m."
+      "Kafe · Kutsal Üçlü Katedrali ile arası yürüyerek 470 m."
      ],
      [
       "Street burger",
       56.514682,
       21.015338,
-      "Kafe · Holy Trinity Cathedral ile arası yürüyerek 720 m."
+      "Kafe · Kutsal Üçlü Katedrali ile arası yürüyerek 720 m."
      ],
      [
       "Kubs",
       56.516449,
       21.03192,
-      "Kafe · Holy Trinity Cathedral ile arası yürüyerek 1,8 km."
+      "Kafe · Kutsal Üçlü Katedrali ile arası yürüyerek 1,8 km."
      ]
     ]
    ],
@@ -657,19 +663,19 @@
       "Liepāja Lake",
       56.466667,
       21.066667,
-      "Seyir noktası · Holy Trinity Cathedral ile arası yürüyerek 17,0 km."
+      "Seyir noktası · Kutsal Üçlü Katedrali ile arası yürüyerek 17,0 km."
      ],
      [
-      "Liepāja lighthouse",
+      "Liepāja Deniz Feneri",
       56.516779,
       20.99228,
-      "Deniz feneri · Holy Trinity Cathedral ile arası yürüyerek 2,0 km."
+      "Deniz feneri · Kutsal Üçlü Katedrali ile arası yürüyerek 2,0 km."
      ],
      [
       "Karosta beach",
       56.55335,
       20.999174,
-      "Plaj · Holy Trinity Cathedral ile arası yürüyerek 5,6 km."
+      "Plaj · Kutsal Üçlü Katedrali ile arası yürüyerek 5,6 km."
      ]
     ]
    ],
@@ -681,19 +687,19 @@
       "Seaside Park",
       56.503027,
       20.997432,
-      "Park · Holy Trinity Cathedral ile arası yürüyerek 1,6 km."
+      "Park · Kutsal Üçlü Katedrali ile arası yürüyerek 1,6 km."
      ],
      [
       "Kopienas dārzs",
       56.512512,
       21.006643,
-      "Bahçe · Holy Trinity Cathedral ile arası yürüyerek 760 m."
+      "Bahçe · Kutsal Üçlü Katedrali ile arası yürüyerek 760 m."
      ],
      [
       "Raiņa parks",
       56.519621,
       21.021218,
-      "Park · Holy Trinity Cathedral ile arası yürüyerek 1,5 km."
+      "Park · Kutsal Üçlü Katedrali ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -705,19 +711,19 @@
       "Peter’s market",
       56.504698,
       21.009396,
-      "Pazar · Holy Trinity Cathedral ile arası yürüyerek 790 m."
+      "Pazar · Kutsal Üçlü Katedrali ile arası yürüyerek 790 m."
      ],
      [
       "Anne’s market / Jaunliepājas market",
       56.519818,
       21.014268,
-      "Pazar · Holy Trinity Cathedral ile arası yürüyerek 1,3 km."
+      "Pazar · Kutsal Üçlü Katedrali ile arası yürüyerek 1,3 km."
      ],
      [
       "Annas tirgus",
       56.519145,
       21.014206,
-      "Pazar · Holy Trinity Cathedral ile arası yürüyerek 1,3 km."
+      "Pazar · Kutsal Üçlü Katedrali ile arası yürüyerek 1,3 km."
      ]
     ]
    ]
