@@ -401,7 +401,7 @@
   "city": "Ipoh",
   "about": "Eski dükkân evleri, beyaz kahvesi ve mağara tapınaklarıyla bilinir.",
   "tour": [
-   "Muzium Darul Ridzuan",
+   "Darul Ridzuan Müzesi",
    "Padang Ipoh"
   ],
   "groups": [
@@ -410,7 +410,7 @@
     "#1565C0",
     [
      [
-      "Muzium Darul Ridzuan",
+      "Darul Ridzuan Müzesi",
       4.6044,
       101.078,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -419,37 +419,49 @@
       "Mural Art’s Lane",
       4.593819,
       101.081094,
-      "Gezi noktası · Muzium Darul Ridzuan ile arası yürüyerek 2,1 km."
+      "Gezi noktası · Darul Ridzuan Müzesi ile arası yürüyerek 2,1 km."
      ],
      [
-      "Sultan Idris Shah Mosque",
+      "Sultan İdris Şah Camii",
       4.596167,
       101.075833,
-      "İbadethane · Muzium Darul Ridzuan ile arası yürüyerek 1,7 km."
+      "İbadethane · Darul Ridzuan Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Padang Ipoh",
       4.5991,
       101.0765,
-      "Gezi noktası · Muzium Darul Ridzuan ile arası yürüyerek 1,6 km."
+      "Gezi noktası · Darul Ridzuan Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Birch Memorial Clocktower",
       4.59688,
       101.07631,
-      "Anıt · Muzium Darul Ridzuan ile arası yürüyerek 1,6 km."
+      "Anıt · Darul Ridzuan Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Han Chin Pet Soo",
       4.5963,
       101.0791,
-      "Gezi noktası · Muzium Darul Ridzuan ile arası yürüyerek 1,5 km."
+      "Gezi noktası · Darul Ridzuan Müzesi ile arası yürüyerek 1,5 km."
      ],
      [
       "Masjid Jalan Paloh, Ipoh",
       4.589944,
       101.077028,
-      "İbadethane · Muzium Darul Ridzuan ile arası yürüyerek 2,3 km."
+      "İbadethane · Darul Ridzuan Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Panglima Kinta Camii",
+      4.593409,
+      101.080703,
+      "İbadethane · Mural Art’s Lane ile arası yürüyerek 130 m."
+     ],
+     [
+      "Tambun Kaya Resimleri",
+      4.603056,
+      101.13,
+      "Gezi noktası · Dataran Ipoh ile arası yürüyerek 5,3 km."
      ]
     ]
    ],
@@ -461,25 +473,25 @@
       "Sin Meng Kee Products",
       4.59651,
       101.08304,
-      "Restoran · Muzium Darul Ridzuan ile arası yürüyerek 2,0 km."
+      "Restoran · Darul Ridzuan Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Aun Kheng Lim",
       4.5946,
       101.0834,
-      "Restoran · Muzium Darul Ridzuan ile arası yürüyerek 2,2 km."
+      "Restoran · Darul Ridzuan Müzesi ile arası yürüyerek 2,2 km."
      ],
      [
       "Funny Mountain Soybean and Traditional Tau Fu Fah",
       4.59476,
       101.08439,
-      "Restoran · Muzium Darul Ridzuan ile arası yürüyerek 2,3 km."
+      "Restoran · Darul Ridzuan Müzesi ile arası yürüyerek 2,3 km."
      ],
      [
       "Restoran Tauge Ayam Lou Wong",
       4.5939,
       101.0842,
-      "Restoran · Muzium Darul Ridzuan ile arası yürüyerek 2,3 km."
+      "Restoran · Darul Ridzuan Müzesi ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -491,19 +503,19 @@
       "Sin Yoon Loong Coffee Shop",
       4.59328,
       101.07698,
-      "Kafe · Muzium Darul Ridzuan ile arası yürüyerek 1,9 km."
+      "Kafe · Darul Ridzuan Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "OldTown White Coffee",
       4.59799,
       101.07628,
-      "Kafe · Muzium Darul Ridzuan ile arası yürüyerek 1,5 km."
+      "Kafe · Darul Ridzuan Müzesi ile arası yürüyerek 1,5 km."
      ],
      [
       "Nam Heong Coffee Shop",
       4.59318,
       101.07726,
-      "Kafe · Muzium Darul Ridzuan ile arası yürüyerek 1,9 km."
+      "Kafe · Darul Ridzuan Müzesi ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -515,13 +527,13 @@
       "F.M.S Bar and Restaurant",
       4.598621,
       101.077877,
-      "Seyir noktası · Muzium Darul Ridzuan ile arası yürüyerek 1,2 km."
+      "Seyir noktası · Darul Ridzuan Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Gunung Tunggal",
       4.634167,
       101.097778,
-      "Tepe · Muzium Darul Ridzuan ile arası yürüyerek 11,4 km."
+      "Tepe · Dataran Ipoh ile arası yürüyerek 10,0 km."
      ]
     ]
    ],
@@ -533,19 +545,19 @@
       "Laman Local Agenda 21",
       4.593552,
       101.076214,
-      "Bahçe · Muzium Darul Ridzuan ile arası yürüyerek 2,0 km."
+      "Bahçe · Darul Ridzuan Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "People's Park",
       4.594049,
       101.079251,
-      "Park · Muzium Darul Ridzuan ile arası yürüyerek 1,8 km."
+      "Park · Darul Ridzuan Müzesi ile arası yürüyerek 1,8 km."
      ],
      [
       "Dataran Ipoh",
       4.598814,
       101.091127,
-      "Park · Muzium Darul Ridzuan ile arası yürüyerek 2,5 km."
+      "Park · Darul Ridzuan Müzesi ile arası yürüyerek 2,5 km."
      ]
     ]
    ],
@@ -557,19 +569,19 @@
       "Gerbang Malam",
       4.594377,
       101.084218,
-      "Alışveriş · Muzium Darul Ridzuan ile arası yürüyerek 2,3 km."
+      "Alışveriş · Darul Ridzuan Müzesi ile arası yürüyerek 2,3 km."
      ],
      [
       "Ipoh Parade",
       4.59692,
       101.08973,
-      "Alışveriş · Muzium Darul Ridzuan ile arası yürüyerek 2,4 km."
+      "Alışveriş · Darul Ridzuan Müzesi ile arası yürüyerek 2,4 km."
      ],
      [
       "Yee Hup",
       4.59349,
       101.08381,
-      "Alışveriş · Muzium Darul Ridzuan ile arası yürüyerek 2,3 km."
+      "Alışveriş · Darul Ridzuan Müzesi ile arası yürüyerek 2,3 km."
      ]
     ]
    ]
@@ -579,7 +591,7 @@
   "city": "Kota Kinabalu",
   "about": "Gün batımı kıyısı ve Kinabalu Dağı’na yakınlığıyla Sabah’ın merkezi.",
   "tour": [
-   "Atkinson Tower",
+   "Atkinson Saat Kulesi",
    "Signal Hill Observatory"
   ],
   "groups": [
@@ -588,46 +600,52 @@
     "#1565C0",
     [
      [
-      "Atkinson Tower",
+      "Atkinson Saat Kulesi",
       5.982186,
       116.077333,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Sabah State Museum",
+      "Sabah Müzesi",
       5.960407,
       116.071524,
-      "Müze · Atkinson Tower ile arası yürüyerek 3,1 km."
+      "Müze · Atkinson Saat Kulesi ile arası yürüyerek 3,1 km."
      ],
      [
-      "Kota Kinabalu City Mosque",
+      "Kota Kinabalu Şehir Camii",
       5.995495,
       116.107608,
-      "İbadethane · Atkinson Tower ile arası yürüyerek 5,2 km."
+      "İbadethane · Atkinson Saat Kulesi ile arası yürüyerek 5,2 km."
      ],
      [
       "Merdeka Square, Kota Kinabalu",
       5.980831,
       116.076959,
-      "Gezi noktası · Atkinson Tower ile arası yürüyerek 360 m."
+      "Gezi noktası · Atkinson Saat Kulesi ile arası yürüyerek 360 m."
      ],
      [
-      "Sacred Heart Cathedral",
+      "Kutsal Yürek Katedrali",
       5.964654,
       116.072318,
-      "İbadethane · Atkinson Tower ile arası yürüyerek 2,6 km."
+      "İbadethane · Atkinson Saat Kulesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Chinatown",
       5.98431,
       116.07742,
-      "Gezi noktası · Atkinson Tower ile arası yürüyerek 320 m."
+      "Gezi noktası · Atkinson Saat Kulesi ile arası yürüyerek 320 m."
      ],
      [
       "Double Six Monument",
       5.962233,
       116.061776,
-      "Anıt · Atkinson Tower ile arası yürüyerek 3,7 km."
+      "Anıt · Sabah Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Sabah Eyalet Camii",
+      5.96,
+      116.067222,
+      "İbadethane · Sabah Müzesi ile arası yürüyerek 790 m."
      ]
     ]
    ],
@@ -639,25 +657,25 @@
       "Night Market",
       5.982029,
       116.076179,
-      "Restoran · Atkinson Tower ile arası yürüyerek 330 m."
+      "Restoran · Atkinson Saat Kulesi ile arası yürüyerek 330 m."
      ],
      [
       "El Centro",
       5.98456,
       116.07636,
-      "Restoran · Atkinson Tower ile arası yürüyerek 420 m."
+      "Restoran · Atkinson Saat Kulesi ile arası yürüyerek 420 m."
      ],
      [
       "Gaya Vegetarian",
       5.987087,
       116.078838,
-      "Restoran · Atkinson Tower ile arası yürüyerek 650 m."
+      "Restoran · Atkinson Saat Kulesi ile arası yürüyerek 650 m."
      ],
      [
       "Usagi (vegetarian buffet)",
       5.975592,
       116.077718,
-      "Restoran · Atkinson Tower ile arası yürüyerek 930 m."
+      "Restoran · Atkinson Saat Kulesi ile arası yürüyerek 930 m."
      ]
     ]
    ],
@@ -669,19 +687,19 @@
       "October coffee house",
       5.98365,
       116.0782,
-      "Kafe · Atkinson Tower ile arası yürüyerek 200 m."
+      "Kafe · Atkinson Saat Kulesi ile arası yürüyerek 200 m."
      ],
      [
       "Durian shop",
       5.982725,
       116.076688,
-      "Şekerleme dükkânı · Atkinson Tower ile arası yürüyerek 330 m."
+      "Şekerleme dükkânı · Atkinson Saat Kulesi ile arası yürüyerek 330 m."
      ],
      [
       "Green Garden Cafe",
       5.978068,
       116.088061,
-      "Kafe · Atkinson Tower ile arası yürüyerek 3,9 km."
+      "Kafe · Sabah Müzesi ile arası yürüyerek 3,7 km."
      ]
     ]
    ],
@@ -693,19 +711,19 @@
       "Signal Hill Observatory",
       5.985801,
       116.079724,
-      "Seyir noktası · Atkinson Tower ile arası yürüyerek 740 m."
+      "Seyir noktası · Atkinson Saat Kulesi ile arası yürüyerek 740 m."
      ],
      [
       "Likas Bay promenade",
       5.992993,
       116.101007,
-      "Seyir noktası · Atkinson Tower ile arası yürüyerek 4,6 km."
+      "Seyir noktası · Atkinson Saat Kulesi ile arası yürüyerek 4,6 km."
      ],
      [
       "Tanjung Aru Beach",
       5.947264,
       116.045917,
-      "Plaj · Atkinson Tower ile arası yürüyerek 6,0 km."
+      "Plaj · Sabah Müzesi ile arası yürüyerek 3,6 km."
      ]
     ]
    ],
@@ -717,19 +735,25 @@
       "City Park",
       5.981511,
       116.074647,
-      "Park · Atkinson Tower ile arası yürüyerek 550 m."
+      "Park · Atkinson Saat Kulesi ile arası yürüyerek 550 m."
      ],
      [
       "Perdana Park",
       5.949546,
       116.04854,
-      "Park · Atkinson Tower ile arası yürüyerek 5,7 km."
+      "Park · Tanjung Aru Beach ile arası yürüyerek 470 m."
      ],
      [
       "Botanical Garden",
       5.953872,
       116.050225,
-      "Bahçe · Atkinson Tower ile arası yürüyerek 5,4 km."
+      "Bahçe · Tanjung Aru Beach ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Tunku Abdul Rahman Deniz Parkı",
+      5.96667,
+      116.0,
+      "Park · Tanjung Aru Beach ile kuş uçuşu yaklaşık 5,5 km mesafede."
      ]
     ]
    ],
@@ -741,19 +765,19 @@
       "Centre Point Sabah",
       5.97824,
       116.07184,
-      "Alışveriş · Atkinson Tower ile arası yürüyerek 1,1 km."
+      "Alışveriş · Atkinson Saat Kulesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Filipino Market",
       5.98125,
       116.071733,
-      "Pazar · Atkinson Tower ile arası yürüyerek 1,0 km."
+      "Pazar · Atkinson Saat Kulesi ile arası yürüyerek 1,0 km."
      ],
      [
       "Night Food Market",
       5.98054,
       116.07121,
-      "Pazar · Atkinson Tower ile arası yürüyerek 1,1 km."
+      "Pazar · Atkinson Saat Kulesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ]
@@ -763,7 +787,7 @@
   "city": "Kuching",
   "about": "Sarawak Nehri kıyısında, müzeleri ve kedi heykelleriyle Borneo kenti.",
   "tour": [
-   "Fort Margherita",
+   "Margherita Kalesi",
    "St Thomas's Cathedral, Kuching"
   ],
   "groups": [
@@ -772,7 +796,7 @@
     "#1565C0",
     [
      [
-      "Fort Margherita",
+      "Margherita Kalesi",
       1.560556,
       110.349444,
       "Tarihî yapı · Şehir turunun başlangıcı."
@@ -781,37 +805,49 @@
       "Sarawak Museum",
       1.55493,
       110.34353,
-      "Müze · Fort Margherita ile arası yürüyerek 2,1 km."
+      "Müze · Margherita Kalesi ile arası yürüyerek 2,1 km."
      ],
      [
-      "The Cat Museum",
+      "Kuching Kedi Müzesi",
       1.58661,
       110.334,
-      "Müze · Fort Margherita ile arası yürüyerek 12,4 km."
+      "Müze · Margherita Kalesi ile arası yürüyerek 12,4 km."
      ],
      [
       "Tua Pek Kong Temple",
       1.557134,
       110.34902,
-      "İbadethane · Fort Margherita ile arası yürüyerek 1,8 km."
+      "İbadethane · Margherita Kalesi ile arası yürüyerek 1,8 km."
      ],
      [
-      "The Astana",
+      "Astana Sarayı",
       1.563611,
       110.345556,
-      "Tarihî yapı · Fort Margherita ile arası yürüyerek 810 m."
+      "Tarihî yapı · Margherita Kalesi ile arası yürüyerek 810 m."
      ],
      [
-      "Borneo Cultures Museum",
+      "Borneo Kültürleri Müzesi",
       1.5556,
       110.3427,
-      "Müze · Fort Margherita ile arası yürüyerek 2,0 km."
+      "Müze · Margherita Kalesi ile arası yürüyerek 2,0 km."
      ],
      [
       "St Thomas's Cathedral, Kuching",
       1.557417,
       110.345315,
-      "İbadethane · Fort Margherita ile arası yürüyerek 1,9 km."
+      "İbadethane · Margherita Kalesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Kuching Aziz Yusuf Katedrali",
+      1.55068,
+      110.3423,
+      "İbadethane · civic center tower ile arası yürüyerek 540 m."
+     ],
+     [
+      "Hong San Si Tapınağı",
+      1.557496,
+      110.347742,
+      "İbadethane · Tua Pek Kong Temple ile arası yürüyerek 240 m."
      ]
     ]
    ],
@@ -823,25 +859,25 @@
       "The Junk",
       1.555889,
       110.347937,
-      "Restoran · Fort Margherita ile arası yürüyerek 2,0 km."
+      "Restoran · Margherita Kalesi ile arası yürüyerek 2,0 km."
      ],
      [
       "See Good Food Centre",
       1.553207,
       110.351264,
-      "Restoran · Fort Margherita ile arası yürüyerek 2,7 km."
+      "Restoran · Margherita Kalesi ile arası yürüyerek 2,7 km."
      ],
      [
       "Lepau",
       1.5536,
       110.35186,
-      "Restoran · Fort Margherita ile arası yürüyerek 2,8 km."
+      "Restoran · Margherita Kalesi ile arası yürüyerek 2,8 km."
      ],
      [
       "Magenta",
       1.560204,
       110.345585,
-      "Restoran · Fort Margherita ile arası yürüyerek 1,2 km."
+      "Restoran · Margherita Kalesi ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -853,19 +889,19 @@
       "Chong Choon Cafe",
       1.55715,
       110.355491,
-      "Kafe · Fort Margherita ile arası yürüyerek 2,6 km."
+      "Kafe · Margherita Kalesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Bismillah Cafe",
       1.558539,
       110.342689,
-      "Kafe · Fort Margherita ile arası yürüyerek 1,7 km."
+      "Kafe · Margherita Kalesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Choon Hui Cafe",
       1.552788,
       110.354334,
-      "Kafe · Fort Margherita ile arası yürüyerek 2,9 km."
+      "Kafe · Margherita Kalesi ile arası yürüyerek 2,9 km."
      ]
     ]
    ],
@@ -877,19 +913,19 @@
       "Sunset Point",
       1.560434,
       110.341648,
-      "Seyir noktası · Fort Margherita ile arası yürüyerek 1,6 km."
+      "Seyir noktası · Margherita Kalesi ile arası yürüyerek 1,6 km."
      ],
      [
       "civic center tower",
       1.548953,
       110.343032,
-      "Seyir noktası · Fort Margherita ile arası yürüyerek 3,0 km."
+      "Seyir noktası · Margherita Kalesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Kuching Waterfront",
       1.560456,
       110.342308,
-      "Seyir noktası · Fort Margherita ile arası yürüyerek 1,5 km."
+      "Seyir noktası · Margherita Kalesi ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -901,19 +937,19 @@
       "Orchid Garden",
       1.566,
       110.3479,
-      "Bahçe · Fort Margherita ile arası yürüyerek 1,2 km."
+      "Bahçe · Margherita Kalesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Padang Merdeka",
       1.557099,
       110.343654,
-      "Park · Fort Margherita ile arası yürüyerek 1,7 km."
+      "Park · Margherita Kalesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Malaysia-China Friendship Park, Kuching",
       1.516001,
       110.365479,
-      "Park · Fort Margherita ile arası yürüyerek 7,8 km."
+      "Park · civic center tower ile arası yürüyerek 5,8 km."
      ]
     ]
    ],
@@ -925,19 +961,19 @@
       "Kuching Waterfront Bazaar",
       1.559753,
       110.345902,
-      "Pazar · Fort Margherita ile arası yürüyerek 1,3 km."
+      "Pazar · Margherita Kalesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Plaza Merdeka",
       1.558504,
       110.344105,
-      "Alışveriş merkezi · Fort Margherita ile arası yürüyerek 1,7 km."
+      "Alışveriş merkezi · Margherita Kalesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Electra House",
       1.559196,
       110.342731,
-      "Alışveriş merkezi · Fort Margherita ile arası yürüyerek 1,7 km."
+      "Alışveriş merkezi · Margherita Kalesi ile arası yürüyerek 1,7 km."
      ]
     ]
    ]

@@ -383,8 +383,8 @@
   "city": "Machu Picchu (Aguas Calientes)",
   "about": "İnka kentine çıkılan vadi dibindeki tren kasabası.",
   "tour": [
-   "Sun Gate",
-   "Inca Bridge"
+   "Güneş Kapısı",
+   "İnka Köprüsü"
   ],
   "groups": [
    [
@@ -392,46 +392,52 @@
     "#1565C0",
     [
      [
-      "Sun Gate",
+      "Güneş Kapısı",
       -13.169637,
       -72.533929,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Moon Temple",
+      "Ay Tapınağı",
       -13.152142,
       -72.546479,
-      "İbadethane · Sun Gate ile kuş uçuşu yaklaşık 2,4 km mesafede."
+      "İbadethane · Intihuatana ile arası yürüyerek 1,7 km."
      ],
      [
       "Wiñay Wayna",
       -13.192778,
       -72.536389,
-      "Tarihî kalıntılar · Sun Gate ile kuş uçuşu yaklaşık 2,6 km mesafede."
+      "Tarihî kalıntılar · Güneş Kapısı ile kuş uçuşu yaklaşık 2,6 km mesafede."
      ],
      [
       "Intihuatana",
       -13.16307,
       -72.545579,
-      "Gezi noktası · Sun Gate ile kuş uçuşu yaklaşık 1,5 km mesafede."
+      "Gezi noktası · Güneş Kapısı ile kuş uçuşu yaklaşık 1,5 km mesafede."
      ],
      [
-      "Inca Bridge",
+      "İnka Köprüsü",
       -13.170777,
       -72.543829,
-      "Tarihî kalıntılar · Sun Gate ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      "Tarihî kalıntılar · Intihuatana ile arası yürüyerek 1,1 km."
      ],
      [
       "Temple of the Condor",
       -13.163577,
       -72.544544,
-      "İbadethane · Sun Gate ile kuş uçuşu yaklaşık 1,3 km mesafede."
+      "İbadethane · Intihuatana ile arası yürüyerek 180 m."
      ],
      [
       "Puente Pantigoso",
       -13.1549,
       -72.5235,
-      "Gezi noktası · Sun Gate ile kuş uçuşu yaklaşık 2,0 km mesafede."
+      "Gezi noktası · Intihuatana ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Machu Picchu",
+      -13.163333,
+      -72.545556,
+      "Gezi noktası · Intihuatana ile arası yürüyerek 40 m."
      ]
     ]
    ],
@@ -443,25 +449,25 @@
       "Inka Tambo",
       -13.154543,
       -72.526685,
-      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Restoran · Intihuatana ile arası yürüyerek 4,3 km."
      ],
      [
       "Concession stand",
       -13.16573,
       -72.54311,
-      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,1 km mesafede."
+      "Restoran · Intihuatana ile arası yürüyerek 490 m."
      ],
      [
       "Extraterrestres",
       -13.154298,
       -72.527103,
-      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Restoran · Intihuatana ile arası yürüyerek 4,3 km."
      ],
      [
       "Pizzería La Roca Sagrada",
       -13.154298,
       -72.528396,
-      "Restoran · Sun Gate ile kuş uçuşu yaklaşık 1,8 km mesafede."
+      "Restoran · Intihuatana ile arası yürüyerek 4,4 km."
      ]
     ]
    ],
@@ -473,19 +479,19 @@
       "TAO Dulce Salado",
       -13.154501,
       -72.526288,
-      "Kafe · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Kafe · Intihuatana ile arası yürüyerek 4,4 km."
      ],
      [
       "La casa de la empanadas",
       -13.158623,
       -72.539801,
-      "Kafe · Sun Gate ile kuş uçuşu yaklaşık 1,4 km mesafede."
+      "Kafe · Intihuatana ile arası yürüyerek 3,3 km."
      ],
      [
       "Cafe Latino",
       -13.154131,
       -72.525585,
-      "Kafe · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Kafe · Intihuatana ile arası yürüyerek 4,5 km."
      ]
     ]
    ],
@@ -497,7 +503,7 @@
       "Huayna Picchu",
       -13.1575,
       -72.547222,
-      "Tepe · Sun Gate ile kuş uçuşu yaklaşık 2,0 km mesafede."
+      "Tepe · Intihuatana ile arası yürüyerek 820 m."
      ]
     ]
    ],
@@ -509,13 +515,13 @@
       "Plaza Del Amauta",
       -13.156424,
       -72.522951,
-      "Park · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Park · Intihuatana ile arası yürüyerek 4,9 km."
      ],
      [
       "Mandor",
       -13.144362,
       -72.537564,
-      "Park · Sun Gate ile kuş uçuşu yaklaşık 2,8 km mesafede."
+      "Park · Intihuatana ile arası yürüyerek 5,8 km."
      ]
     ]
    ],
@@ -527,13 +533,13 @@
       "Central Market",
       -13.154851,
       -72.52558,
-      "Pazar · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Pazar · Intihuatana ile arası yürüyerek 4,5 km."
      ],
      [
       "Mercado Artesanal",
       -13.155431,
       -72.524571,
-      "Pazar · Sun Gate ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Pazar · Intihuatana ile arası yürüyerek 4,7 km."
      ]
     ]
    ]
@@ -727,7 +733,7 @@
   "city": "Trujillo",
   "about": "Kerpiç Chan Chan kentine ve Huanchaco kıyısına yakın şehir.",
   "tour": [
-   "Trujillo Cathedral",
+   "Trujillo Katedrali",
    "Plazuela El Recreo"
   ],
   "groups": [
@@ -736,7 +742,7 @@
     "#1565C0",
     [
      [
-      "Trujillo Cathedral",
+      "Trujillo Katedrali",
       -8.110722,
       -79.028167,
       "İbadethane · Şehir turunun başlangıcı."
@@ -745,37 +751,55 @@
       "Chan Chan",
       -8.110556,
       -79.075,
-      "Tarihî kalıntılar · Trujillo Cathedral ile arası yürüyerek 7,4 km."
+      "Tarihî kalıntılar · Paseo Las Letras ile arası yürüyerek 7,2 km."
      ],
      [
       "Museo de Juguete",
       -8.108283,
       -79.026707,
-      "Müze · Trujillo Cathedral ile arası yürüyerek 320 m."
+      "Müze · Trujillo Katedrali ile arası yürüyerek 320 m."
      ],
      [
       "Museo de Zoología Juan Ormea Rodríguez",
       -8.111443,
       -79.030591,
-      "Müze · Trujillo Cathedral ile arası yürüyerek 390 m."
+      "Müze · Trujillo Katedrali ile arası yürüyerek 390 m."
      ],
      [
-      "Statua antropofica",
+      "Özgürlük Anıtı",
       -8.111825,
       -79.02866,
-      "Anıt · Trujillo Cathedral ile arası yürüyerek 210 m."
+      "Anıt · Trujillo Katedrali ile arası yürüyerek 210 m."
      ],
      [
       "Museo Arqueologico",
       -8.110885,
       -79.024283,
-      "Müze · Trujillo Cathedral ile arası yürüyerek 670 m."
+      "Müze · Trujillo Katedrali ile arası yürüyerek 670 m."
      ],
      [
       "Plazuela El Recreo",
       -8.107196,
       -79.023851,
-      "Gezi noktası · Trujillo Cathedral ile arası yürüyerek 770 m."
+      "Gezi noktası · Trujillo Katedrali ile arası yürüyerek 770 m."
+     ],
+     [
+      "Huaca del Dragón",
+      -8.076438,
+      -79.049145,
+      "Gezi noktası · Paseo Las Letras ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Huaca de la Luna",
+      -8.135,
+      -78.991389,
+      "Gezi noktası · Cerro Blanco ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Huaca del Sol",
+      -8.132222,
+      -78.994722,
+      "Gezi noktası · Huaca de la Luna ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -787,25 +811,25 @@
       "La Llave Café",
       -8.111326,
       -79.028091,
-      "Restoran · Trujillo Cathedral ile arası yürüyerek 130 m."
+      "Restoran · Trujillo Katedrali ile arası yürüyerek 130 m."
      ],
      [
       "Plaza Chicken Grill",
       -8.111624,
       -79.027786,
-      "Restoran · Trujillo Cathedral ile arası yürüyerek 220 m."
+      "Restoran · Trujillo Katedrali ile arası yürüyerek 220 m."
      ],
      [
       "Olé",
       -8.111353,
       -79.029915,
-      "Restoran · Trujillo Cathedral ile arası yürüyerek 270 m."
+      "Restoran · Trujillo Katedrali ile arası yürüyerek 270 m."
      ],
      [
       "Palacio Royal",
       -8.112893,
       -79.028639,
-      "Restoran · Trujillo Cathedral ile arası yürüyerek 310 m."
+      "Restoran · Trujillo Katedrali ile arası yürüyerek 310 m."
      ]
     ]
    ],
@@ -817,19 +841,19 @@
       "Damasco Café",
       -8.112022,
       -79.027952,
-      "Kafe · Trujillo Cathedral ile arası yürüyerek 220 m."
+      "Kafe · Trujillo Katedrali ile arası yürüyerek 220 m."
      ],
      [
       "Van Gogh Café",
       -8.110519,
       -79.028537,
-      "Kafe · Trujillo Cathedral ile arası yürüyerek 50 m."
+      "Kafe · Trujillo Katedrali ile arası yürüyerek 50 m."
      ],
      [
       "Bajo Cero Ice Cream",
       -8.111411,
       -79.027437,
-      "Kafe · Trujillo Cathedral ile arası yürüyerek 260 m."
+      "Kafe · Trujillo Katedrali ile arası yürüyerek 260 m."
      ]
     ]
    ],
@@ -841,7 +865,7 @@
       "Cerro Blanco",
       -8.13705,
       -78.98432,
-      "Tepe · Trujillo Cathedral ile arası yürüyerek 7,7 km."
+      "Tepe · Huaca de la Luna ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -853,19 +877,19 @@
       "Alameda de Los Héroes",
       -8.118028,
       -79.032758,
-      "Park · Trujillo Cathedral ile arası yürüyerek 1,1 km."
+      "Park · Trujillo Katedrali ile arası yürüyerek 1,1 km."
      ],
      [
       "Paseo Las Letras",
       -8.107651,
       -79.02961,
-      "Park · Trujillo Cathedral ile arası yürüyerek 450 m."
+      "Park · Trujillo Katedrali ile arası yürüyerek 450 m."
      ],
      [
       "Plazuela Pinillos",
       -8.116802,
       -79.025023,
-      "Park · Trujillo Cathedral ile arası yürüyerek 900 m."
+      "Park · Trujillo Katedrali ile arası yürüyerek 900 m."
      ]
     ]
    ],
@@ -877,19 +901,19 @@
       "Mercado Central de Trujillo",
       -8.112286,
       -79.02575,
-      "Pazar · Trujillo Cathedral ile arası yürüyerek 500 m."
+      "Pazar · Trujillo Katedrali ile arası yürüyerek 500 m."
      ],
      [
       "Los conquistadores",
       -8.114603,
       -79.027045,
-      "Mağaza · Trujillo Cathedral ile arası yürüyerek 570 m."
+      "Mağaza · Trujillo Katedrali ile arası yürüyerek 570 m."
      ],
      [
       "Mercado Bufalo Barreto",
       -8.105458,
       -79.021987,
-      "Pazar · Trujillo Cathedral ile arası yürüyerek 1,1 km."
+      "Pazar · Trujillo Katedrali ile arası yürüyerek 1,1 km."
      ]
     ]
    ]

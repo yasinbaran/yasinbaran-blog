@@ -193,7 +193,7 @@
   "city": "Kaohsiung",
   "about": "Limandaki sanat depoları ve Lotus Gölü’yle güneyin büyük şehri.",
   "tour": [
-   "Kaohsiung Museum of History",
+   "Kaohsiung Tarih Müzesi",
    "Holy Rosary Cathedral"
   ],
   "groups": [
@@ -202,7 +202,7 @@
     "#1565C0",
     [
      [
-      "Kaohsiung Museum of History",
+      "Kaohsiung Tarih Müzesi",
       22.626688,
       120.287697,
       "Müze · Şehir turunun başlangıcı."
@@ -211,37 +211,55 @@
       "The Kaohsiung Museum of Fine Arts",
       22.6565,
       120.2863,
-      "Müze · Kaohsiung Museum of History ile arası yürüyerek 4,1 km."
+      "Müze · Kaohsiung Tarih Müzesi ile arası yürüyerek 4,1 km."
      ],
      [
       "The Takao Railway Museum",
       22.621717,
       120.275564,
-      "Müze · Kaohsiung Museum of History ile arası yürüyerek 1,9 km."
+      "Müze · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "Kaohsiung Camii",
       22.628006,
       120.34191,
-      "İbadethane · Kaohsiung Museum of History ile arası yürüyerek 6,0 km."
+      "İbadethane · Kaohsiung Tarih Müzesi ile arası yürüyerek 6,0 km."
      ],
      [
       "Holy Rosary Cathedral",
       22.62022,
       120.29165,
-      "İbadethane · Kaohsiung Museum of History ile arası yürüyerek 990 m."
+      "İbadethane · Kaohsiung Tarih Müzesi ile arası yürüyerek 990 m."
      ],
      [
-      "Cihou Fort",
+      "Cihou Kalesi",
       22.613056,
       120.264167,
-      "Tarihî yapı · Kaohsiung Museum of History ile arası yürüyerek 3,7 km."
+      "Tarihî yapı · Kaohsiung Tarih Müzesi ile arası yürüyerek 3,7 km."
      ],
      [
       "Kaohsiung Hakka Cultural Museum",
       22.65032,
       120.29579,
-      "Müze · Kaohsiung Museum of History ile arası yürüyerek 3,7 km."
+      "Müze · The Kaohsiung Museum of Fine Arts ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Kaohsiung Konfüçyüs Tapınağı",
+      22.689306,
+      120.299028,
+      "İbadethane · The Kaohsiung Museum of Fine Arts ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Lotus Gölü",
+      22.685061,
+      120.297397,
+      "Gezi noktası · Kaohsiung Konfüçyüs Tapınağı ile arası yürüyerek 780 m."
+     ],
+     [
+      "Shoushan (Maymun Dağı)",
+      22.645541,
+      120.262606,
+      "Gezi noktası · Kaohsiung Tarih Müzesi ile arası yürüyerek 4,4 km."
      ]
     ]
    ],
@@ -253,25 +271,25 @@
       "Smokey Joes",
       22.622366,
       120.285578,
-      "Restoran · Kaohsiung Museum of History ile arası yürüyerek 760 m."
+      "Restoran · Kaohsiung Tarih Müzesi ile arası yürüyerek 760 m."
      ],
      [
       "Sushi Express",
       22.6342,
       120.2859,
-      "Restoran · Kaohsiung Museum of History ile arası yürüyerek 1,0 km."
+      "Restoran · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "Michino Diner",
       22.62879,
       120.304591,
-      "Restoran · Kaohsiung Museum of History ile arası yürüyerek 2,0 km."
+      "Restoran · Kaohsiung Tarih Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Liouhe Night Market",
       22.631902,
       120.299073,
-      "Restoran · Kaohsiung Museum of History ile arası yürüyerek 1,5 km."
+      "Restoran · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -283,19 +301,19 @@
       "Louisa Coffee",
       22.618676,
       120.277779,
-      "Kafe · Kaohsiung Museum of History ile arası yürüyerek 1,7 km."
+      "Kafe · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Acc Café de Coeur真心豆行",
       22.630658,
       120.288636,
-      "Kafe · Kaohsiung Museum of History ile arası yürüyerek 700 m."
+      "Kafe · Kaohsiung Tarih Müzesi ile arası yürüyerek 700 m."
      ],
      [
       "Tomoedo",
       22.625865,
       120.28487,
-      "Fırın · Kaohsiung Museum of History ile arası yürüyerek 350 m."
+      "Fırın · Kaohsiung Tarih Müzesi ile arası yürüyerek 350 m."
      ]
     ]
    ],
@@ -304,22 +322,22 @@
     "#F57C00",
     [
      [
-      "Chihou Lighthouse",
+      "Kaohsiung Feneri",
       22.6154,
       120.265,
-      "Deniz feneri · Kaohsiung Museum of History ile arası yürüyerek 3,5 km."
+      "Deniz feneri · Kaohsiung Tarih Müzesi ile arası yürüyerek 3,5 km."
      ],
      [
       "Pier 2 Art Center",
       22.619898,
       120.281532,
-      "Seyir noktası · Kaohsiung Museum of History ile arası yürüyerek 1,1 km."
+      "Seyir noktası · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Fishermen's Wharf / Banana Pier",
       22.617727,
       120.281173,
-      "Seyir noktası · Kaohsiung Museum of History ile arası yürüyerek 1,7 km."
+      "Seyir noktası · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -331,19 +349,19 @@
       "Central Park",
       22.624669,
       120.299415,
-      "Park · Kaohsiung Museum of History ile arası yürüyerek 1,7 km."
+      "Park · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
       "Taroko Park",
       22.5835,
       120.329667,
-      "Park · Kaohsiung Museum of History ile arası yürüyerek 8,1 km."
+      "Park · Kaohsiung Tarih Müzesi ile arası yürüyerek 8,1 km."
      ],
      [
       "Fubei Park",
       22.628747,
       120.28531,
-      "Park · Kaohsiung Museum of History ile arası yürüyerek 400 m."
+      "Park · Kaohsiung Tarih Müzesi ile arası yürüyerek 400 m."
      ]
     ]
    ],
@@ -355,19 +373,19 @@
       "Liuhe Night Market",
       22.633,
       120.302194,
-      "Pazar · Kaohsiung Museum of History ile arası yürüyerek 1,8 km."
+      "Pazar · Kaohsiung Tarih Müzesi ile arası yürüyerek 1,8 km."
      ],
      [
       "Yancheng Public Market",
       22.626271,
       120.281802,
-      "Pazar · Kaohsiung Museum of History ile arası yürüyerek 790 m."
+      "Pazar · Kaohsiung Tarih Müzesi ile arası yürüyerek 790 m."
      ],
      [
       "Ruifeng Night Market",
       22.666,
       120.3,
-      "Pazar · Kaohsiung Museum of History ile arası yürüyerek 5,7 km."
+      "Pazar · The Kaohsiung Museum of Fine Arts ile arası yürüyerek 2,4 km."
      ]
     ]
    ]
@@ -377,7 +395,7 @@
   "city": "Taichung",
   "about": "Gökkuşağı Köyü, gece pazarları ve tiyatro binasıyla bilinir.",
   "tour": [
-   "National Taiwan Museum of Fine Arts",
+   "Ulusal Tayvan Güzel Sanatlar Müzesi",
    "Shr-Hwa International Tower"
   ],
   "groups": [
@@ -386,46 +404,52 @@
     "#1565C0",
     [
      [
-      "National Taiwan Museum of Fine Arts",
+      "Ulusal Tayvan Güzel Sanatlar Müzesi",
       24.141389,
       120.663611,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "National Museum of Natural Science",
+      "Ulusal Doğa Bilimleri Müzesi",
       24.1575,
       120.666389,
-      "Müze · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,2 km."
+      "Müze · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,2 km."
      ],
      [
       "Taichung Mosque",
       24.136139,
       120.6495,
-      "İbadethane · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,4 km."
+      "İbadethane · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,4 km."
      ],
      [
       "Shr-Hwa International Tower",
       24.149883,
       120.664914,
-      "Gezi noktası · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,1 km."
+      "Gezi noktası · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Taichung Literature Museum",
       24.139556,
       120.672778,
-      "Müze · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,4 km."
+      "Müze · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Catholic Church Cathedral of Christ the Saviour",
       24.142704,
       120.68009,
-      "İbadethane · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,3 km."
+      "İbadethane · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,3 km."
      ],
      [
-      "Taichung Metropolitan Opera House",
+      "Ulusal Taichung Tiyatrosu",
       24.1628,
       120.641,
-      "Tiyatro · National Taiwan Museum of Fine Arts ile arası yürüyerek 4,4 km."
+      "Tiyatro · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Luce Anma Şapeli",
+      24.178792,
+      120.600518,
+      "İbadethane · Ulusal Taichung Tiyatrosu ile arası yürüyerek 6,1 km."
      ]
     ]
    ],
@@ -437,25 +461,25 @@
       "OKTW Cafe 咖啡館",
       24.14948,
       120.667284,
-      "Restoran · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,3 km."
+      "Restoran · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Le Gourmet",
       24.150263,
       120.667477,
-      "Restoran · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,4 km."
+      "Restoran · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "園Sono",
       24.148824,
       120.66797,
-      "Restoran · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,3 km."
+      "Restoran · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Cha Cha Diner",
       24.148814,
       120.668319,
-      "Restoran · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,3 km."
+      "Restoran · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -467,19 +491,19 @@
       "Sleepy Tofu",
       24.14997,
       120.66752,
-      "Kafe · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,4 km."
+      "Kafe · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "I’m Talato",
       24.14948,
       120.66546,
-      "Dondurmacı · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,1 km."
+      "Dondurmacı · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Daming",
       24.148951,
       120.665486,
-      "Kafe · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,1 km."
+      "Kafe · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -491,7 +515,7 @@
       "Riyue Lake (Taichung Park)",
       24.143772,
       120.684063,
-      "Su kıyısı · National Taiwan Museum of Fine Arts ile arası yürüyerek 3,0 km."
+      "Su kıyısı · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 3,0 km."
      ]
     ]
    ],
@@ -500,22 +524,22 @@
     "#2E7D32",
     [
      [
-      "Taichung Park",
+      "Taichung Parkı",
       24.144722,
       120.684444,
-      "Park · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,9 km."
+      "Park · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Taichung Botanical Garden",
       24.158083,
       120.668167,
-      "Bahçe · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,2 km."
+      "Bahçe · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,2 km."
      ],
      [
       "Wenshin Forest Park",
       24.145,
       120.645,
-      "Park · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,5 km."
+      "Park · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,5 km."
      ]
     ]
    ],
@@ -527,19 +551,19 @@
       "Taichung City Second Market",
       24.1423,
       120.6787,
-      "Pazar · National Taiwan Museum of Fine Arts ile arası yürüyerek 2,1 km."
+      "Pazar · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 2,1 km."
      ],
      [
-      "Fengjia Night Market",
+      "Fengjia Gece Pazarı",
       24.17729,
       120.646593,
-      "Pazar · National Taiwan Museum of Fine Arts ile arası yürüyerek 5,5 km."
+      "Pazar · Ulusal Taichung Tiyatrosu ile arası yürüyerek 2,2 km."
      ],
      [
       "Park Lane by Splendor",
       24.155706,
       120.663056,
-      "Mağaza · National Taiwan Museum of Fine Arts ile arası yürüyerek 1,8 km."
+      "Mağaza · Ulusal Tayvan Güzel Sanatlar Müzesi ile arası yürüyerek 1,8 km."
      ]
     ]
    ]

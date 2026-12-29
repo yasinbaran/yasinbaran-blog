@@ -359,7 +359,7 @@
   "city": "Chengdu",
   "about": "Çayevleri, acı biberli mutfağı ve panda üretim merkeziyle bilinen Siçuan başkenti.",
   "tour": [
-   "Jinli Ancient Street",
+   "Jinli Sokağı",
    "People's Park"
   ],
   "groups": [
@@ -368,7 +368,7 @@
     "#1565C0",
     [
      [
-      "Jinli Ancient Street",
+      "Jinli Sokağı",
       30.648473,
       104.047503,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -377,37 +377,49 @@
       "Tianfu Square",
       30.657349,
       104.065837,
-      "Gezi noktası · Jinli Ancient Street ile arası yürüyerek 2,4 km."
+      "Gezi noktası · Jinli Sokağı ile arası yürüyerek 2,4 km."
      ],
      [
-      "Du Fu's Thatched Cottage",
+      "Du Fu’nun Sazdan Evi",
       30.66272,
       104.02603,
-      "Gezi noktası · Jinli Ancient Street ile arası yürüyerek 3,7 km."
+      "Gezi noktası · Jinli Sokağı ile arası yürüyerek 3,7 km."
      ],
      [
       "Sichuan Art Museum",
       30.661044,
       104.059054,
-      "Müze · Jinli Ancient Street ile arası yürüyerek 2,2 km."
+      "Müze · Jinli Sokağı ile arası yürüyerek 2,2 km."
      ],
      [
-      "Yongling Mausoleum",
+      "Yongling Mezarı",
       30.67698,
       104.04478,
-      "Gezi noktası · Jinli Ancient Street ile arası yürüyerek 4,4 km."
+      "Gezi noktası · Babao Square ile arası yürüyerek 1,9 km."
      ],
      [
       "Anshun Bridge",
       30.644056,
       104.083444,
-      "Gezi noktası · Jinli Ancient Street ile arası yürüyerek 4,1 km."
+      "Gezi noktası · Jinli Sokağı ile arası yürüyerek 4,1 km."
      ],
      [
-      "Jinsha Archaeological Site",
+      "Jinsha Arkeoloji Müzesi",
       30.68362,
       104.01106,
-      "Tarihî kalıntılar · Jinli Ancient Street ile arası yürüyerek 7,3 km."
+      "Tarihî kalıntılar · Babao Square ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Wuhou Tapınağı",
+      30.648306,
+      104.047028,
+      "İbadethane · Jinli Sokağı ile arası yürüyerek 190 m."
+     ],
+     [
+      "Wenshu Manastırı",
+      30.681333,
+      104.078992,
+      "İbadethane · Babao Square ile arası yürüyerek 3,1 km."
      ]
     ]
    ],
@@ -419,25 +431,25 @@
       "Lao Ma Ti Hua",
       30.6639,
       104.0613,
-      "Restoran · Jinli Ancient Street ile arası yürüyerek 2,9 km."
+      "Restoran · Jinli Sokağı ile arası yürüyerek 2,9 km."
      ],
      [
       "Pansunshi",
       30.659712,
       104.079623,
-      "Restoran · Jinli Ancient Street ile arası yürüyerek 4,2 km."
+      "Restoran · Babao Square ile arası yürüyerek 3,5 km."
      ],
      [
       "Taolin Restaurant (Wuhouci Branch)",
       30.64468,
       104.058466,
-      "Restoran · Jinli Ancient Street ile arası yürüyerek 1,6 km."
+      "Restoran · Jinli Sokağı ile arası yürüyerek 1,6 km."
      ],
      [
       "Lao Chengdu Yi Cheng Xian San Yang Mian",
       30.6722,
       104.0565,
-      "Restoran · Jinli Ancient Street ile arası yürüyerek 3,5 km."
+      "Restoran · Babao Square ile arası yürüyerek 370 m."
      ]
     ]
    ],
@@ -449,19 +461,19 @@
       "Maan Coffee",
       30.648453,
       104.064758,
-      "Kafe · Jinli Ancient Street ile arası yürüyerek 2,0 km."
+      "Kafe · Jinli Sokağı ile arası yürüyerek 2,0 km."
      ],
      [
       "M Stand",
       30.658615,
       104.064329,
-      "Kafe · Jinli Ancient Street ile arası yürüyerek 2,5 km."
+      "Kafe · Jinli Sokağı ile arası yürüyerek 2,5 km."
      ],
      [
       "Youth Zone 88 Cafe and Vegetative Lifestyle Store",
       30.649335,
       104.075369,
-      "Kafe · Jinli Ancient Street ile arası yürüyerek 3,3 km."
+      "Kafe · Jinli Sokağı ile arası yürüyerek 3,3 km."
      ]
     ]
    ],
@@ -473,7 +485,7 @@
       "Tianfu Panda Tower",
       30.66444,
       104.09222,
-      "Seyir noktası · Jinli Ancient Street ile arası yürüyerek 6,1 km."
+      "Seyir noktası · Babao Square ile arası yürüyerek 4,1 km."
      ]
     ]
    ],
@@ -485,19 +497,19 @@
       "People's Park",
       30.65926,
       104.05494,
-      "Park · Jinli Ancient Street ile arası yürüyerek 2,4 km."
+      "Park · Jinli Sokağı ile arası yürüyerek 2,4 km."
      ],
      [
       "Chengdu Culture Park",
       30.66293,
       104.04168,
-      "Park · Jinli Ancient Street ile arası yürüyerek 2,8 km."
+      "Park · Jinli Sokağı ile arası yürüyerek 2,8 km."
      ],
      [
       "Babao Square",
       30.674747,
       104.058273,
-      "Park · Jinli Ancient Street ile arası yürüyerek 4,1 km."
+      "Park · Jinli Sokağı ile arası yürüyerek 4,1 km."
      ]
     ]
    ],
@@ -509,19 +521,19 @@
       "Taikoo Li Chengdu",
       30.654826,
       104.083441,
-      "Alışveriş · Jinli Ancient Street ile arası yürüyerek 4,5 km."
+      "Alışveriş · Babao Square ile arası yürüyerek 4,4 km."
      ],
      [
       "Chunxi Road area",
       30.65876,
       104.07415,
-      "Alışveriş · Jinli Ancient Street ile arası yürüyerek 3,5 km."
+      "Alışveriş · Babao Square ile arası yürüyerek 3,4 km."
      ],
      [
       "Lotus Wholesale Market",
       30.639116,
       104.069396,
-      "Pazar · Jinli Ancient Street ile arası yürüyerek 3,0 km."
+      "Pazar · Jinli Sokağı ile arası yürüyerek 3,0 km."
      ]
     ]
    ]
@@ -543,19 +555,19 @@
       "Spring Dawn at Su Causeway",
       30.2484,
       120.1327,
-      "Gezi noktası · Batı Gölü ile arası yürüyerek 3,6 km."
+      "Gezi noktası · Yue Fei Tapınağı ile arası yürüyerek 710 m."
      ],
      [
-      "Zhejiang Provincial Museum",
+      "Zhejiang Eyalet Müzesi",
       30.253472,
       120.138611,
-      "Müze · Batı Gölü ile arası yürüyerek 5,2 km."
+      "Müze · Yue Fei Tapınağı ile arası yürüyerek 1,2 km."
      ],
      [
       "Lingering Snow on Broken Bridge",
       30.2609,
       120.14694,
-      "Gezi noktası · Batı Gölü ile arası yürüyerek 5,6 km."
+      "Gezi noktası · Yue Fei Tapınağı ile arası yürüyerek 2,2 km."
      ],
      [
       "Three Ponds Mirroring the Moon",
@@ -573,13 +585,37 @@
       "Zhejiang Museum of Natural History",
       30.278754,
       120.160202,
-      "Müze · Batı Gölü ile arası yürüyerek 7,1 km."
+      "Müze · Yue Fei Tapınağı ile arası yürüyerek 5,2 km."
      ],
      [
       "Wenlan Pavilion",
       30.253302,
       120.137856,
-      "Gezi noktası · Batı Gölü ile arası yürüyerek 5,3 km."
+      "Gezi noktası · Yue Fei Tapınağı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Liuhe Pagodası",
+      30.198333,
+      120.126667,
+      "İbadethane · Hupao Spring ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Leifeng Pagodası",
+      30.233889,
+      120.145,
+      "İbadethane · Batı Gölü ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Yue Fei Tapınağı",
+      30.25414,
+      120.13016,
+      "İbadethane · Spring Dawn at Su Causeway ile arası yürüyerek 710 m."
+     ],
+     [
+      "Lingyin Tapınağı",
+      30.242778,
+      120.096667,
+      "İbadethane · Yue Fei Tapınağı ile arası yürüyerek 4,2 km."
      ]
     ]
    ],
@@ -591,7 +627,7 @@
       "Lou Wai Lou",
       30.2528,
       120.1377,
-      "Restoran · Batı Gölü ile arası yürüyerek 5,0 km."
+      "Restoran · Yue Fei Tapınağı ile arası yürüyerek 970 m."
      ],
      [
       "Qiantang Chongjin Noodle Restaurant",
@@ -621,7 +657,7 @@
       "Forget cafe and chocolat",
       30.261801,
       120.145438,
-      "Kafe · Batı Gölü ile arası yürüyerek 5,7 km."
+      "Kafe · Yue Fei Tapınağı ile arası yürüyerek 1,9 km."
      ],
      [
       "IW COFFEE",
@@ -651,7 +687,7 @@
       "Autumn Moon over the Calm Lake",
       30.254202,
       120.141613,
-      "Seyir noktası · Batı Gölü ile arası yürüyerek 5,5 km."
+      "Seyir noktası · Yue Fei Tapınağı ile arası yürüyerek 1,4 km."
      ],
      [
       "Mid-Lake Pavilion",
@@ -669,7 +705,7 @@
       "Solidary Hill And Zhongshan Park",
       30.25492,
       120.13763,
-      "Park · Batı Gölü ile arası yürüyerek 5,0 km."
+      "Park · Yue Fei Tapınağı ile arası yürüyerek 1,0 km."
      ],
      [
       "Hupao Spring",
@@ -681,7 +717,7 @@
       "Hangzhou Botanical Garden",
       30.2722,
       120.171,
-      "Bahçe · Batı Gölü ile arası yürüyerek 7,0 km."
+      "Bahçe · Yue Fei Tapınağı ile arası yürüyerek 5,3 km."
      ]
     ]
    ],
@@ -693,19 +729,19 @@
       "Gonglian City Centre",
       30.25701,
       120.159965,
-      "Alışveriş merkezi · Batı Gölü ile arası yürüyerek 4,4 km."
+      "Alışveriş merkezi · Yue Fei Tapınağı ile arası yürüyerek 3,9 km."
      ],
      [
       "Hangzhou Tower",
       30.274913,
       120.156806,
-      "Mağaza · Batı Gölü ile arası yürüyerek 7,0 km."
+      "Mağaza · Yue Fei Tapınağı ile arası yürüyerek 5,0 km."
      ],
      [
       "Intime",
       30.271341,
       120.159311,
-      "Mağaza · Batı Gölü ile arası yürüyerek 6,0 km."
+      "Mağaza · Yue Fei Tapınağı ile arası yürüyerek 4,1 km."
      ]
     ]
    ]

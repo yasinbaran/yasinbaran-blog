@@ -13840,11 +13840,27 @@
       },
       {
         "city": "Şarika",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Aziz Filipus Rus Kilisesi",
+          "Sharjah Science Museum",
+          "Kral Faysal Camii",
+          "Şarika Sanat Müzesi",
+          "Şarika İslam Medeniyeti Müzesi",
+          "Nur Camii"
+        ]
       },
       {
         "city": "El Ayn",
-        "count": 22
+        "count": 25,
+        "top": [
+          "Al Ain Oasis",
+          "El Ayn Müzesi",
+          "Cahili Kalesi",
+          "Muveyci Kalesi",
+          "Hili Arkeoloji Parkı",
+          "El Ayn Hayvanat Bahçesi"
+        ]
       },
       {
         "city": "Resülhayme",
@@ -14226,11 +14242,27 @@
       },
       {
         "city": "Gence",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Nizami Gencevi Gence Devlet Tarih ve Etnografya Müzesi",
+          "Aleksandr Nevski Kilisesi",
+          "Gence Cuma Camii",
+          "Çökek Hamam",
+          "Nizami Türbesi",
+          "İmamzade Külliyesi"
+        ]
       },
       {
         "city": "Şeki",
-        "count": 22
+        "count": 26,
+        "top": [
+          "Şeki Cuma Camii",
+          "Yukarı Kervansaray",
+          "Şeki Tarih ve Yerel Kültür Müzesi",
+          "Şeki Kalesi",
+          "Şeki Hanları Sarayı",
+          "Kiş Kilisesi"
+        ]
       },
       {
         "city": "Kebele",
@@ -14242,7 +14274,15 @@
       },
       {
         "city": "Guba",
-        "count": 20
+        "count": 22,
+        "top": [
+          "Kubbeli Hamam",
+          "Hacı Cafer Camii",
+          "Sekinehanım Camii",
+          "Kuba Ulu Camii",
+          "Altı Kubbeli Sinagog",
+          "Dağ Yahudileri Müzesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -14529,18 +14569,18 @@
       [
         "Manama",
         "Bab Al Bahrain",
-        "Manama Souq",
+        "Manama Çarşısı",
         "Eski gümrük meydanındaki kemerli kapıdan geç. Arkasında başlayan çarşıda baharat, kumaş ve inci satan dükkânları dolaş."
       ],
       [
         "Manama",
-        "Al Fateh Grand Mosque",
+        "El Fatih Ulu Camii",
         "National Theatre of Bahrain",
         "Ülkenin en büyük camisini uygun kıyafetle ve ziyaret saatlerinde gez. Akşamüstü araçla su kıyısındaki tiyatro binasının çevresine geç."
       ],
       [
         "Manama",
-        "Bait al Quran",
+        "Beyt el-Kur’an",
         "Bahrain World Trade Center",
         "Farklı dönemlerden Kur’an nüshalarını sergileyen müzeyle başla. Kuleleri arasına rüzgâr türbinleri yerleştirilmiş gökdelene doğru ilerle."
       ]
@@ -14551,7 +14591,15 @@
     "maps": [
       {
         "city": "Manama",
-        "count": 34
+        "count": 37,
+        "top": [
+          "Manama Çarşısı",
+          "Beyt el-Kur’an",
+          "Bahreyn Ulusal Müzesi",
+          "El Fatih Ulu Camii",
+          "Hamis Camii",
+          "Bahreyn Kalesi"
+        ]
       },
       {
         "city": "Muharrak",
@@ -14602,12 +14650,12 @@
       [
         "Nassau",
         "Fort Fincastle",
-        "National Art Gallery of the Bahamas",
+        "Bahamalar Ulusal Sanat Galerisi",
         "1793 tarihli, gemi burnuna benzeyen kaleden limana bak. Kayaya oyulan Queen’s Staircase’ten inip tarihî villadaki sanat galerisine geç."
       ],
       [
         "Nassau",
-        "Ardastra Gardens, Zoo & Conservation Center",
+        "Ardastra Bahçeleri",
         "Nassau Botanical Gardens",
         "Flamingolarıyla bilinen koruma merkezinde sabahı geçir. Yanındaki botanik bahçesinin açık olup olmadığını önceden kontrol et."
       ]
@@ -14618,7 +14666,15 @@
     "maps": [
       {
         "city": "Nassau",
-        "count": 33
+        "count": 36,
+        "top": [
+          "Bahamalar Ulusal Sanat Galerisi",
+          "Fort Fincastle",
+          "Montagu Kalesi",
+          "Paradise Adası",
+          "Ardastra Bahçeleri",
+          "Cable Beach"
+        ]
       },
       {
         "city": "Freeport",
@@ -14829,7 +14885,15 @@
       },
       {
         "city": "La Paz",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Cadılar Çarşısı",
+          "San Francisco Bazilikası",
+          "Bolivya Ulusal Sanat Müzesi",
+          "Murillo Meydanı",
+          "La Paz Katedrali",
+          "Ay Vadisi"
+        ]
       },
       {
         "city": "Potosí",
@@ -14918,11 +14982,27 @@
       },
       {
         "city": "Salvador",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Salvador Katedrali",
+          "Largo do Pelourinho",
+          "Elevador Lacerda",
+          "Bahia Sanat Müzesi",
+          "Barra Feneri",
+          "Bonfim Kilisesi"
+        ]
       },
       {
         "city": "Brasília",
-        "count": 23
+        "count": 26,
+        "top": [
+          "JK Anıtı",
+          "Brasilia Katedrali",
+          "Üç Erk Meydanı",
+          "Palácio do Planalto",
+          "Palácio da Alvorada",
+          "JK Köprüsü"
+        ]
       },
       {
         "city": "Foz do Iguaçu",
@@ -14962,7 +15042,7 @@
       ],
       [
         "Bridgetown",
-        "Barbados Museum",
+        "Barbados Müzesi",
         "George Washington House",
         "Eski askerî hapishanedeki müzede ada tarihini izle. Garrison bölgesinde George Washington’ın 1751’de kaldığı eve geç."
       ],
@@ -14979,7 +15059,15 @@
     "maps": [
       {
         "city": "Bridgetown",
-        "count": 31
+        "count": 35,
+        "top": [
+          "Nidhe Israel Sinagogu",
+          "Aziz Patrick Katedrali",
+          "Carlisle Körfezi",
+          "Needham’s Point Feneri",
+          "Garrison Savannah",
+          "Barbados Müzesi"
+        ]
       },
       {
         "city": "Speightstown",
@@ -15515,11 +15603,27 @@
       },
       {
         "city": "Chengdu",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Jinsha Arkeoloji Müzesi",
+          "Du Fu’nun Sazdan Evi",
+          "Wuhou Tapınağı",
+          "Jinli Sokağı",
+          "Yongling Mezarı",
+          "Wenshu Manastırı"
+        ]
       },
       {
         "city": "Hangzhou",
-        "count": 23
+        "count": 27,
+        "top": [
+          "Liuhe Pagodası",
+          "Leifeng Pagodası",
+          "Batı Gölü",
+          "Zhejiang Eyalet Müzesi",
+          "Yue Fei Tapınağı",
+          "Lingyin Tapınağı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -15831,7 +15935,15 @@
       },
       {
         "city": "Medellín",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Medellín Botanik Bahçesi",
+          "Parque Explora",
+          "Medellín Metropolitan Katedrali",
+          "Antioquia Müzesi",
+          "Nutibara Tepesi",
+          "Medellín Modern Sanat Müzesi"
+        ]
       },
       {
         "city": "Cartagena",
@@ -16003,19 +16115,19 @@
     "days": [
       [
         "San José",
-        "Museo Nacional",
+        "Kosta Rika Ulusal Müzesi",
         "Museo del Jade",
         "1948 iç savaşının kurşun izlerini taşıyan eski kışladaki müzeyle başla. Karşı meydandan geçip Kolomb öncesi yeşim koleksiyonuna ulaş."
       ],
       [
         "San José",
-        "Museo de Oro Precolombino",
-        "Mercado Central",
+        "Kolomb Öncesi Altın Müzesi",
+        "Merkez Çarşısı",
         "Kültür Meydanı’nın altındaki altın koleksiyonunu ve yanındaki Ulusal Tiyatro’yu gör. Yaya caddesinden 1880’de kurulan pazara yürü."
       ],
       [
         "San José",
-        "Costa Rican Museum of Art",
+        "Kosta Rika Sanat Müzesi",
         "Museo de los Niños",
         "La Sabana Parkı’ndaki eski havalimanı terminalinde sanat koleksiyonunu gez. Taksiyle eski hapishane binasındaki çocuk müzesine geç."
       ]
@@ -16026,7 +16138,15 @@
     "maps": [
       {
         "city": "San José",
-        "count": 33
+        "count": 34,
+        "top": [
+          "Kosta Rika Sanat Müzesi",
+          "Merkez Çarşısı",
+          "Kosta Rika Ulusal Tiyatrosu",
+          "Kolomb Öncesi Altın Müzesi",
+          "San José Metropolitan Katedrali",
+          "Kosta Rika Ulusal Müzesi"
+        ]
       },
       {
         "city": "Alajuela",
@@ -16359,7 +16479,7 @@
       ],
       [
         "Santo Domingo",
-        "Fortaleza Ozama",
+        "Ozama Kalesi",
         "Museo Memorial de la Resistencia Dominicana",
         "Nehir ağzını koruyan kalenin kulesine çık. Yakındaki müzede Trujillo diktatörlüğüne karşı direnişi öğren."
       ],
@@ -16376,7 +16496,15 @@
     "maps": [
       {
         "city": "Santo Domingo",
-        "count": 33
+        "count": 36,
+        "top": [
+          "San Francisco Manastırı",
+          "Alcázar de Colón",
+          "Ulusal Panteon",
+          "Santo Domingo Katedrali",
+          "Ozama Kalesi",
+          "Kolomb Feneri"
+        ]
       },
       {
         "city": "Punta Cana",
@@ -17468,18 +17596,18 @@
       [
         "Antigua Guatemala",
         "Plaza Mayor",
-        "Arco de Santa Catalina",
+        "Santa Catalina Kemeri",
         "Çeşmeli meydandan başla. Taş sokağı izleyip sarı kemerin altından Agua Yanardağı’nı gör. Sabah hava daha açık olur."
       ],
       [
         "Antigua Guatemala",
-        "Convento de las Capuchinas",
-        "Iglesia de La Merced",
+        "Capuchinas Manastırı",
+        "La Merced Kilisesi",
         "18. yüzyıl manastırının daire biçimli hücre kulesini gez. Sarı beyaz kabartmalı kiliseye ve avlusundaki büyük çeşmeye geç."
       ],
       [
         "Antigua Guatemala",
-        "Iglesia de San Francisco el Grande",
+        "San Francisco Kilisesi",
         "El Mirador de La Cruz",
         "Aziz Hermano Pedro’nun mezarını ve depremde yıkılan manastırı gör. Haç tepesine gündüz çıkıp şehrin ızgara planına bak."
       ]
@@ -17490,7 +17618,15 @@
     "maps": [
       {
         "city": "Antigua Guatemala",
-        "count": 33
+        "count": 34,
+        "top": [
+          "La Merced Kilisesi",
+          "Santa Catalina Kemeri",
+          "Capuchinas Manastırı",
+          "Antigua Guatemala Katedrali",
+          "Guatemala Ulusal Sanat Müzesi",
+          "San Francisco Kilisesi"
+        ]
       },
       {
         "city": "Guatemala",
@@ -17885,19 +18021,51 @@
       },
       {
         "city": "Ubud",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Neka Sanat Müzesi",
+          "Puri Lukisan Müzesi",
+          "Agung Rai Museum of Art",
+          "Ubud Sarayı",
+          "Ubud Maymun Ormanı",
+          "Goa Gajah (Fil Mağarası)"
+        ]
       },
       {
         "city": "Bandung",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Bandung Jeoloji Müzesi",
+          "Gedung Sate",
+          "Bandung Katedrali",
+          "Merdeka Binası",
+          "Bandung Ulu Camii",
+          "Sri Baduga Müzesi"
+        ]
       },
       {
         "city": "Surabaya",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Ampel Camii",
+          "Kahramanlar Anıtı",
+          "Cheng Ho Camii",
+          "Monumen Kapal Selam (KRI Pasopati (410))",
+          "Surabaya Cathedral (Katedral Hati Kudus Yesus)",
+          "Surabaya Hayvanat Bahçesi"
+        ]
       },
       {
         "city": "Denpasar",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Pura Maospahit",
+          "Bali Müzesi",
+          "Bajra Sandhi Anıtı",
+          "Kutsal Ruh Katedrali",
+          "Le Mayeur Müzesi",
+          "Sakenan Tapınağı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -18550,7 +18718,15 @@
       },
       {
         "city": "Akabe",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Akabe Kilisesi",
+          "Ayla",
+          "Sharif Hussein bin Ali Mosque, Aqaba",
+          "Akabe Arkeoloji Müzesi",
+          "Akabe Kalesi",
+          "Hujayrat Al-Ghuzlan Höyüğü"
+        ]
       },
       {
         "city": "Ceraş",
@@ -18816,7 +18992,15 @@
       },
       {
         "city": "Mombasa",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Mbaraki Pillar",
+          "Kutsal Ruh Katedrali",
+          "Fort Jesus",
+          "Mandhry Camii",
+          "Krapf Memorial",
+          "Haller Parkı"
+        ]
       },
       {
         "city": "Lamu",
@@ -18858,7 +19042,7 @@
     "days": [
       [
         "Bişkek",
-        "Ala-Too Square",
+        "Ala-Too Meydanı",
         "Panfilov Park",
         "Manas heykelinin bulunduğu meydanda nöbet değişimini izle. Tarih müzesine uğrayıp ağaçlıklı parktaki eski lunaparka geç."
       ],
@@ -18871,7 +19055,7 @@
       [
         "Bişkek",
         "Russian Orthodox Cathedral",
-        "Osh Bazaar",
+        "Oş Pazarı",
         "Mavi kubbeli kiliseyle başla. Batı yönünde araçla pazara geçip kuru meyve, tandır ekmeği ve kalpak tezgâhlarını gez."
       ]
     ],
@@ -18881,7 +19065,15 @@
     "maps": [
       {
         "city": "Bişkek",
-        "count": 29
+        "count": 30,
+        "top": [
+          "Oş Pazarı",
+          "Frunze Müzesi",
+          "Kırgızistan Ulusal Tarih Müzesi",
+          "Ala-Too Meydanı",
+          "Fine Arts Museum \"Gapar Aitiev\"",
+          "Bişkek Merkez Camii"
+        ]
       },
       {
         "city": "Oş",
@@ -19187,7 +19379,15 @@
       },
       {
         "city": "Gyeongju",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Cheonmachong Mezarı",
+          "Daereungwon Tümülüsleri",
+          "Wolseong Sarayı Alanı",
+          "Gyeongju Ulusal Müzesi",
+          "Hwangnyongsa Tarih ve Kültür Merkezi",
+          "Bunhwangsa Tapınağı"
+        ]
       },
       {
         "city": "Jeonju",
@@ -19376,7 +19576,7 @@
       [
         "Vientiane",
         "Patuxay Park",
-        "Black Stupa",
+        "That Dam (Kara Stupa)",
         "Zafer kapısının tepesine çıkıp bulvara bak. Şehir merkezine yürürken otlarla kaplı eski stupayı gör."
       ],
       [
@@ -19392,7 +19592,15 @@
     "maps": [
       {
         "city": "Vientiane",
-        "count": 31
+        "count": 33,
+        "top": [
+          "That Dam (Kara Stupa)",
+          "Wat Si Saket",
+          "Hophakaew Museum",
+          "Başkanlık Sarayı",
+          "COPE Visitor Centre",
+          "Pha That Luang"
+        ]
       },
       {
         "city": "Luang Prabang",
@@ -19786,13 +19994,13 @@
     "days": [
       [
         "Colombo",
-        "Jami-Ul-Alfar Mosque",
+        "Jami Ul-Alfar Camii",
         "The Dutch Period Museum",
         "Kırmızı beyaz çizgili 1909 tarihli camiyi gör. Pettah’ın toptancı sokaklarından 17. yüzyıl Hollanda evindeki müzeye geç."
       ],
       [
         "Colombo",
-        "Gangaramaya Temple",
+        "Gangaramaya Tapınağı",
         "Galle Face Green",
         "Beira Gölü yanındaki tapınakta bağışlarla oluşan ilginç koleksiyonu gez. Gün batımında okyanus kıyısındaki çimenliğe git."
       ],
@@ -19809,19 +20017,51 @@
     "maps": [
       {
         "city": "Colombo",
-        "count": 34
+        "count": 36,
+        "top": [
+          "Jami Ul-Alfar Camii",
+          "Lotus Kulesi",
+          "Galle Face Green",
+          "Seema Malaka",
+          "Gangaramaya Tapınağı",
+          "Colombo Ulusal Müzesi"
+        ]
       },
       {
         "city": "Kandy",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Kutsal Diş Tapınağı",
+          "Kandy Ulusal Müzesi",
+          "Kandy Kraliyet Sarayı",
+          "Degaldoruwa Mağara Tapınağı",
+          "Ceylon Tea Museum",
+          "Peradeniya Botanik Bahçesi"
+        ]
       },
       {
         "city": "Galle",
-        "count": 22
+        "count": 22,
+        "top": [
+          "Galle Meryem Ana Katedrali",
+          "Galle Ulusal Müzesi",
+          "Galle Denizcilik Müzesi",
+          "Galle Deniz Feneri",
+          "Meeran Camii",
+          "Galle Kalesi Surları"
+        ]
       },
       {
         "city": "Anuradhapura",
-        "count": 22
+        "count": 22,
+        "top": [
+          "Ranmasu Uyana Kraliyet Bahçeleri",
+          "Dakkhina Stupası",
+          "Ruwanweliseya Stupası",
+          "Thuparamaya Stupası",
+          "Jetavana Stupası",
+          "Samadhi Buda Heykeli"
+        ]
       },
       {
         "city": "Ella",
@@ -20162,7 +20402,15 @@
       },
       {
         "city": "Essaouira",
-        "count": 22
+        "count": 25,
+        "top": [
+          "Haim Pinto Sinagogu",
+          "Bayt Dakira",
+          "Essaouira Ramparts",
+          "Sidi Muhammed bin Abdullah Müzesi",
+          "Essaouira Medinası",
+          "Port of Essaouira"
+        ]
       }
     ],
     "atlasFile": true,
@@ -20411,12 +20659,12 @@
       [
         "Malé",
         "Medhu Ziyaaraiy",
-        "Islamic Centre",
+        "İslam Merkezi",
         "Adaları 12. yüzyılda İslam’la tanıştırdığı anlatılan kişinin türbesini dışarıdan gör. Altın kubbeli merkezin caddesine geç."
       ],
       [
         "Malé",
-        "Sultan Park and National Museum",
+        "Maldivler Ulusal Müzesi",
         "Republic Square",
         "Eski saray bahçesindeki müzede sultanlık dönemi eşyalarına bak. Park ve meydanda 2026’da yenileme vardı, açık bölümleri sor. Kıyıda balık pazarının çevresini gör."
       ]
@@ -20427,7 +20675,15 @@
     "maps": [
       {
         "city": "Malé",
-        "count": 27
+        "count": 31,
+        "top": [
+          "İslam Merkezi",
+          "Maldivler Ulusal Müzesi",
+          "Eski Cuma Camii",
+          "Kral Selman Camii",
+          "Sinamalé Köprüsü",
+          "Hulhumalé"
+        ]
       },
       {
         "city": "Hulhumalé",
@@ -20507,11 +20763,27 @@
       },
       {
         "city": "Oaxaca",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Monte Albán",
+          "Soledad Bazilikası",
+          "Oaxaca Katedrali",
+          "Oaxaca Grafik Sanatlar Enstitüsü",
+          "Santo Domingo de Guzmán Kilisesi",
+          "Museo de las Culturas de Oaxaca"
+        ]
       },
       {
         "city": "Guadalajara",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Zapopan Bazilikası",
+          "Minerva Çeşmesi",
+          "Guadalajara Katedrali",
+          "Degollado Tiyatrosu",
+          "Hospicio Cabañas",
+          "Plaza de los Mariachis"
+        ]
       },
       {
         "city": "Mérida",
@@ -20523,7 +20795,15 @@
       },
       {
         "city": "Puebla",
-        "count": 21
+        "count": 24,
+        "top": [
+          "San Francisco Kilisesi",
+          "Rosario Şapeli",
+          "Puebla Katedrali",
+          "Biblioteca Palafoxiana",
+          "Amparo Müzesi",
+          "Uluslararası Barok Müzesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -20925,7 +21205,7 @@
       [
         "Port Louis",
         "Aapravasi Ghat",
-        "Blue Penny Museum",
+        "Blue Penny Müzesi",
         "Sözleşmeli işçilerin 19. yüzyılda karaya çıktığı UNESCO alanını gez. Kıyıdan yürüyüp ünlü 1847 Mauritius pullarını gör."
       ],
       [
@@ -20947,7 +21227,15 @@
     "maps": [
       {
         "city": "Port Louis",
-        "count": 35
+        "count": 37,
+        "top": [
+          "Aapravasi Ghat",
+          "Mauritius Posta Müzesi",
+          "Blue Penny Müzesi",
+          "Aziz Louis Katedrali",
+          "Citadelle",
+          "Pamplemousses Botanik Bahçesi"
+        ]
       },
       {
         "city": "Curepipe",
@@ -21114,15 +21402,39 @@
       },
       {
         "city": "Ipoh",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Darul Ridzuan Müzesi",
+          "Sultan İdris Şah Camii",
+          "Birch Memorial Clocktower",
+          "Han Chin Pet Soo",
+          "Panglima Kinta Camii",
+          "Tambun Kaya Resimleri"
+        ]
       },
       {
         "city": "Kota Kinabalu",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Kota Kinabalu Şehir Camii",
+          "Atkinson Saat Kulesi",
+          "Kutsal Yürek Katedrali",
+          "Sabah Müzesi",
+          "Sabah Eyalet Camii",
+          "Tunku Abdul Rahman Deniz Parkı"
+        ]
       },
       {
         "city": "Kuching",
-        "count": 23
+        "count": 25,
+        "top": [
+          "Kuching Aziz Yusuf Katedrali",
+          "Borneo Kültürleri Müzesi",
+          "Hong San Si Tapınağı",
+          "Margherita Kalesi",
+          "Astana Sarayı",
+          "Kuching Kedi Müzesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -21898,7 +22210,7 @@
       ],
       [
         "Panama City",
-        "Mirador Cerro Ancón",
+        "Ancón Tepesi",
         "Mi Pueblito",
         "Sabah serinliğinde tepeye çıkıp kanal, eski kent ve gökdelenleri birlikte gör. Aşağıda geleneksel evlerin canlandırıldığı alana uğra, açılış saatleri değişebildiği için önceden sor."
       ]
@@ -21909,7 +22221,15 @@
     "maps": [
       {
         "city": "Panama City",
-        "count": 35
+        "count": 37,
+        "top": [
+          "Panamá Viejo",
+          "Plaza de Francia - Las Bovedas",
+          "Panama Metropolitan Katedrali",
+          "Panama Kanalı Müzesi",
+          "Ancón Tepesi",
+          "Biomuseo"
+        ]
       },
       {
         "city": "Boquete",
@@ -22006,7 +22326,15 @@
       },
       {
         "city": "Machu Picchu (Aguas Calientes)",
-        "count": 19
+        "count": 20,
+        "top": [
+          "Ay Tapınağı",
+          "Huayna Picchu",
+          "Machu Picchu",
+          "Temple of the Condor",
+          "İnka Köprüsü",
+          "Güneş Kapısı"
+        ]
       },
       {
         "city": "Puno",
@@ -22014,7 +22342,15 @@
       },
       {
         "city": "Trujillo",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Huaca del Dragón",
+          "Chan Chan",
+          "Trujillo Katedrali",
+          "Özgürlük Anıtı",
+          "Huaca de la Luna",
+          "Huaca del Sol"
+        ]
       }
     ],
     "atlasFile": true,
@@ -22402,8 +22738,8 @@
     "days": [
       [
         "Asunción",
-        "Casa de la Independencia",
-        "Palacio de López",
+        "Bağımsızlık Evi",
+        "López Sarayı",
         "1811’de bağımsızlığın planlandığı kerpiç evi gez. Nehir yönüne yürüyüp hükûmet sarayının pembe beyaz cephesini gör."
       ],
       [
@@ -22415,7 +22751,7 @@
       [
         "Asunción",
         "Loma San Jerónimo",
-        "Centro Cultural El Cabildo",
+        "Cumhuriyet Kültür Merkezi",
         "Boyalı merdivenleri olan küçük mahallede gündüz dolaş. Eski kongre binasındaki kültür merkezinde yerel sanat ve müziğe bak."
       ]
     ],
@@ -22425,7 +22761,15 @@
     "maps": [
       {
         "city": "Asunción",
-        "count": 33
+        "count": 35,
+        "top": [
+          "López Sarayı",
+          "Cumhuriyet Kültür Merkezi",
+          "Asunción Katedrali",
+          "Bağımsızlık Evi",
+          "Ulusal Kahramanlar Panteonu",
+          "Asunción Ulusal Güzel Sanatlar Müzesi"
+        ]
       },
       {
         "city": "Encarnación",
@@ -24802,11 +25146,27 @@
       },
       {
         "city": "Kaohsiung",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Kaohsiung Konfüçyüs Tapınağı",
+          "Lotus Gölü",
+          "Shoushan (Maymun Dağı)",
+          "Kaohsiung Tarih Müzesi",
+          "Kaohsiung Feneri",
+          "Cihou Kalesi"
+        ]
       },
       {
         "city": "Taichung",
-        "count": 21
+        "count": 22,
+        "top": [
+          "Luce Anma Şapeli",
+          "Fengjia Gece Pazarı",
+          "Ulusal Taichung Tiyatrosu",
+          "Ulusal Tayvan Güzel Sanatlar Müzesi",
+          "Ulusal Doğa Bilimleri Müzesi",
+          "Taichung Parkı"
+        ]
       },
       {
         "city": "Hualien",

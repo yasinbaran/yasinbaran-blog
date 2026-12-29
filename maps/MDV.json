@@ -16,10 +16,28 @@
         "Gezi noktası · Dharumavantha Mosque ile arası yürüyerek 140 m."
       ],
       [
-        "Islamic Centre",
+        "İslam Merkezi",
         4.178505,
         73.510513,
         "Gezi noktası · Republic Square ile arası yürüyerek 120 m."
+      ],
+      [
+        "Eski Cuma Camii",
+        4.178056,
+        73.5125,
+        "İbadethane · Medhu Ziyaaraiy ile arası yürüyerek 100 m."
+      ],
+      [
+        "Kral Selman Camii",
+        4.175667,
+        73.5185,
+        "İbadethane · Bridge View ile arası yürüyerek 550 m."
+      ],
+      [
+        "Hulhumalé",
+        4.2125,
+        73.54,
+        "Gezi noktası · Kral Selman Camii ile arası yürüyerek 7,1 km."
       ]
     ]
   ],
@@ -116,6 +134,12 @@
         4.180698,
         73.509859,
         "Seyir noktası · Republic Square ile arası yürüyerek 260 m."
+      ],
+      [
+        "Sinamalé Köprüsü",
+        4.17328,
+        73.524469,
+        "Seyir noktası · Kral Selman Camii ile arası yürüyerek 1,6 km."
       ]
     ]
   ],
@@ -124,7 +148,7 @@
     "#2E7D32",
     [
       [
-        "Sultan Park and National Museum",
+        "Maldivler Ulusal Müzesi",
         4.17726,
         73.510162,
         "Park · Dharumavantha Mosque ile arası yürüyerek 210 m."
@@ -139,7 +163,7 @@
         "West Park",
         4.177546,
         73.50265,
-        "Park · Sultan Park and National Museum ile arası yürüyerek 1,1 km."
+        "Park · Maldivler Ulusal Müzesi ile arası yürüyerek 1,1 km."
       ],
       [
         "rehendhi maizaan",
@@ -163,13 +187,13 @@
         "South West Harbour Area",
         4.171975,
         73.503301,
-        "Alışveriş · Sultan Park and National Museum ile arası yürüyerek 1,2 km."
+        "Alışveriş · Maldivler Ulusal Müzesi ile arası yürüyerek 1,2 km."
       ],
       [
         "Travellers' Market",
         4.179708,
         73.508577,
-        "Pazar · Islamic Centre ile arası yürüyerek 350 m."
+        "Pazar · İslam Merkezi ile arası yürüyerek 350 m."
       ],
       [
         "Souvenir Boutique",

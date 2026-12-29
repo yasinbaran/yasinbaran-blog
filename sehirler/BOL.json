@@ -24,7 +24,7 @@
       "Müze · Museo de Arte Contemporaneo Plaza La Paz ile arası yürüyerek 550 m."
      ],
      [
-      "Plaza Murillo",
+      "Murillo Meydanı",
       -16.495716,
       -68.133582,
       "Gezi noktası · Museo de Arte Contemporaneo Plaza La Paz ile arası yürüyerek 970 m."
@@ -52,6 +52,36 @@
       -16.49359,
       -68.138078,
       "Müze · Museo de Arte Contemporaneo Plaza La Paz ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Cadılar Çarşısı",
+      -16.4964,
+      -68.1389,
+      "Gezi noktası · Museo San Francisco ile arası yürüyerek 330 m."
+     ],
+     [
+      "San Francisco Bazilikası",
+      -16.4965,
+      -68.1373,
+      "İbadethane · Museo San Francisco ile arası yürüyerek 80 m."
+     ],
+     [
+      "Bolivya Ulusal Sanat Müzesi",
+      -16.495775,
+      -68.134189,
+      "Müze · Murillo Meydanı ile arası yürüyerek 90 m."
+     ],
+     [
+      "La Paz Katedrali",
+      -16.496467,
+      -68.134167,
+      "İbadethane · Bolivya Ulusal Sanat Müzesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Ay Vadisi",
+      -16.5672,
+      -68.0944,
+      "Gezi noktası · Mirador Memorial ile arası yürüyerek 10,9 km."
      ]
     ]
    ],
@@ -161,12 +191,6 @@
     "Alışveriş",
     "#D81B60",
     [
-     [
-      "The Witches' Market",
-      -16.496238,
-      -68.139201,
-      "Pazar · Museo de Arte Contemporaneo Plaza La Paz ile arası yürüyerek 1,2 km."
-     ],
      [
       "Mercado Rodríguez",
       -16.500278,

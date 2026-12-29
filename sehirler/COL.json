@@ -4,7 +4,7 @@
   "about": "Metrokabloları, Botero heykelleri ve Comuna 13’üyle dönüşen şehir.",
   "tour": [
    "Museo de la Vida",
-   "Metropolitan Cathedral of Medellín"
+   "Medellín Metropolitan Katedrali"
   ],
   "groups": [
    [
@@ -18,19 +18,19 @@
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Museum of Antioquia",
+      "Antioquia Müzesi",
       6.2525,
       -75.569167,
       "Müze · Museo de la Vida ile arası yürüyerek 360 m."
      ],
      [
-      "Metropolitan Cathedral of Medellín",
+      "Medellín Metropolitan Katedrali",
       6.25398,
       -75.56394,
       "İbadethane · Museo de la Vida ile arası yürüyerek 660 m."
      ],
      [
-      "Medellín Museum of Modern Art",
+      "Medellín Modern Sanat Müzesi",
       6.223611,
       -75.574167,
       "Müze · Museo de la Vida ile arası yürüyerek 3,6 km."
@@ -52,6 +52,12 @@
       6.2524,
       -75.5645,
       "Tiyatro · Museo de la Vida ile arası yürüyerek 470 m."
+     ],
+     [
+      "Parque Explora",
+      6.270556,
+      -75.565556,
+      "Gezi noktası · Medellín Botanik Bahçesi ile arası yürüyerek 520 m."
      ]
     ]
    ],
@@ -114,7 +120,7 @@
     "#F57C00",
     [
      [
-      "Cerro Nutibara",
+      "Nutibara Tepesi",
       6.236667,
       -75.580278,
       "Tepe · Museo de la Vida ile arası yürüyerek 3,2 km."
@@ -154,6 +160,12 @@
       6.268333,
       -75.566111,
       "Park · Museo de la Vida ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Medellín Botanik Bahçesi",
+      6.270833,
+      -75.564167,
+      "Bahçe · Parque de Los Deseos ile arası yürüyerek 520 m."
      ]
     ]
    ],

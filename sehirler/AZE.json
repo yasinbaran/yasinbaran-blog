@@ -52,6 +52,24 @@
       40.68104,
       46.35738,
       "İbadethane · Çökek Hamam ile arası yürüyerek 560 m."
+     ],
+     [
+      "Gence Cuma Camii",
+      40.677511,
+      46.358939,
+      "İbadethane · Çökek Hamam ile arası yürüyerek 170 m."
+     ],
+     [
+      "Nizami Türbesi",
+      40.685503,
+      46.432709,
+      "Gezi noktası · CinemaPlus \"Khamsa Park\" ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "İmamzade Külliyesi",
+      40.714752,
+      46.424672,
+      "Gezi noktası · CinemaPlus \"Khamsa Park\" ile arası yürüyerek 9,3 km."
      ]
     ]
    ],
@@ -141,7 +159,7 @@
       "Aura Park",
       40.6979,
       46.3684,
-      "Park · Çökek Hamam ile arası yürüyerek 3,1 km."
+      "Park · CinemaPlus \"Khamsa Park\" ile arası yürüyerek 2,8 km."
      ]
     ]
    ],
@@ -175,7 +193,7 @@
   "city": "Şeki",
   "about": "Vitray pencereli Han Sarayı ve kervansaraylarıyla ipek yolu kasabası.",
   "tour": [
-   "Juma Mosque",
+   "Şeki Cuma Camii",
    "Ömer Efendi Camii"
   ],
   "groups": [
@@ -184,7 +202,7 @@
     "#1565C0",
     [
      [
-      "Juma Mosque",
+      "Şeki Cuma Camii",
       41.20252,
       47.18118,
       "İbadethane · Şehir turunun başlangıcı."
@@ -193,37 +211,61 @@
       "Şeki Hanları Sarayı",
       41.204409,
       47.197604,
-      "Tarihî yapı · Juma Mosque ile arası yürüyerek 1,9 km."
+      "Tarihî yapı · Şeki Cuma Camii ile arası yürüyerek 1,9 km."
      ],
      [
       "Sheki State Art Gallery",
       41.2034,
       47.1956,
-      "Sanat galerisi · Juma Mosque ile arası yürüyerek 1,8 km."
+      "Sanat galerisi · Şeki Cuma Camii ile arası yürüyerek 1,8 km."
      ],
      [
       "İmam Ali Camii",
       41.201389,
       47.193889,
-      "İbadethane · Juma Mosque ile arası yürüyerek 1,4 km."
+      "İbadethane · Şeki Cuma Camii ile arası yürüyerek 1,4 km."
      ],
      [
       "Ömer Efendi Camii",
       41.200452,
       47.187641,
-      "İbadethane · Juma Mosque ile arası yürüyerek 770 m."
+      "İbadethane · Şeki Cuma Camii ile arası yürüyerek 770 m."
      ],
      [
       "Sabit Rehmanın Ev Müzesi",
       41.201613,
       47.188995,
-      "Müze · Juma Mosque ile arası yürüyerek 1,1 km."
+      "Müze · Şeki Cuma Camii ile arası yürüyerek 1,1 km."
      ],
      [
       "Rashid Bey Afandiyev house house museum",
       41.1992,
       47.192,
-      "Müze · Juma Mosque ile arası yürüyerek 1,2 km."
+      "Müze · Şeki Cuma Camii ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Yukarı Kervansaray",
+      41.201111,
+      47.193611,
+      "Gezi noktası · İmam Ali Camii ile arası yürüyerek 110 m."
+     ],
+     [
+      "Şeki Tarih ve Yerel Kültür Müzesi",
+      41.20361,
+      47.19556,
+      "Müze · Sheki State Art Gallery ile arası yürüyerek 20 m."
+     ],
+     [
+      "Şeki Kalesi",
+      41.203971,
+      47.19671,
+      "Tarihî yapı · Şeki Hanları Sarayı ile arası yürüyerek 170 m."
+     ],
+     [
+      "Kiş Kilisesi",
+      41.248933,
+      47.193067,
+      "İbadethane · Şeki Cuma Camii ile arası yürüyerek 6,3 km."
      ]
     ]
    ],
@@ -235,25 +277,25 @@
       "MinAli",
       41.201922,
       47.182513,
-      "Restoran · Juma Mosque ile arası yürüyerek 250 m."
+      "Restoran · Şeki Cuma Camii ile arası yürüyerek 250 m."
      ],
      [
       "Qafqaz Restoranı",
       41.205196,
       47.18202,
-      "Restoran · Juma Mosque ile arası yürüyerek 410 m."
+      "Restoran · Şeki Cuma Camii ile arası yürüyerek 410 m."
      ],
      [
       "Restaurant with local food",
       41.201422,
       47.182251,
-      "Restoran · Juma Mosque ile arası yürüyerek 260 m."
+      "Restoran · Şeki Cuma Camii ile arası yürüyerek 260 m."
      ],
      [
       "Ali Mammadin Piti House",
       41.204187,
       47.176865,
-      "Restoran · Juma Mosque ile arası yürüyerek 510 m."
+      "Restoran · Şeki Cuma Camii ile arası yürüyerek 510 m."
      ]
     ]
    ],
@@ -265,19 +307,19 @@
       "Xalidin Şəki Halvası",
       41.204372,
       47.178243,
-      "Şekerleme dükkânı · Juma Mosque ile arası yürüyerek 410 m."
+      "Şekerleme dükkânı · Şeki Cuma Camii ile arası yürüyerek 410 m."
      ],
      [
       "Sehirli təndir",
       41.203234,
       47.178957,
-      "Şekerleme dükkânı · Juma Mosque ile arası yürüyerek 290 m."
+      "Şekerleme dükkânı · Şeki Cuma Camii ile arası yürüyerek 290 m."
      ],
      [
       "Local cafe",
       41.202375,
       47.175041,
-      "Kafe · Juma Mosque ile arası yürüyerek 580 m."
+      "Kafe · Şeki Cuma Camii ile arası yürüyerek 580 m."
      ]
     ]
    ],
@@ -289,13 +331,13 @@
       "Ağcaqayın Dağı",
       41.1703,
       47.1968,
-      "Tepe · Juma Mosque ile kuş uçuşu yaklaşık 3,8 km mesafede."
+      "Tepe · Şeki Cuma Camii ile kuş uçuşu yaklaşık 3,8 km mesafede."
      ],
      [
       "Bala Təpə",
       41.175658,
       47.18585,
-      "Seyir noktası · Juma Mosque ile arası yürüyerek 3,5 km."
+      "Seyir noktası · Şeki Cuma Camii ile arası yürüyerek 3,5 km."
      ]
     ]
    ],
@@ -307,19 +349,19 @@
       "Vahabzadə Parkı",
       41.203222,
       47.180148,
-      "Park · Juma Mosque ile arası yürüyerek 220 m."
+      "Park · Şeki Cuma Camii ile arası yürüyerek 220 m."
      ],
      [
       "Füzuli Parkı",
       41.201688,
       47.176167,
-      "Park · Juma Mosque ile arası yürüyerek 550 m."
+      "Park · Şeki Cuma Camii ile arası yürüyerek 550 m."
      ],
      [
       "Axundov Bağı",
       41.203626,
       47.178485,
-      "Park · Juma Mosque ile arası yürüyerek 370 m."
+      "Park · Şeki Cuma Camii ile arası yürüyerek 370 m."
      ]
     ]
    ],
@@ -331,19 +373,19 @@
       "Taza Bazar",
       41.200845,
       47.166324,
-      "Pazar · Juma Mosque ile arası yürüyerek 1,7 km."
+      "Pazar · Şeki Cuma Camii ile arası yürüyerek 1,7 km."
      ],
      [
       "Şəki Təzə Bazar",
       41.201402,
       47.166082,
-      "Pazar · Juma Mosque ile arası yürüyerek 1,5 km."
+      "Pazar · Şeki Cuma Camii ile arası yürüyerek 1,5 km."
      ],
      [
       "Magna Şəki Mərkəzi",
       41.204889,
       47.16538,
-      "Mağaza · Juma Mosque ile arası yürüyerek 1,6 km."
+      "Mağaza · Şeki Cuma Camii ile arası yürüyerek 1,6 km."
      ]
     ]
    ]
@@ -688,13 +730,13 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Sekinehanım Camisi",
+      "Sekinehanım Camii",
       41.361215,
       48.511642,
       "İbadethane · Kuba Ulu Camii ile arası yürüyerek 330 m."
      ],
      [
-      "Haji Jeffer Mosque",
+      "Hacı Cafer Camii",
       41.36288,
       48.509679,
       "İbadethane · Kuba Ulu Camii ile arası yürüyerek 300 m."
@@ -722,6 +764,18 @@
       41.362119,
       48.492997,
       "Müze · Kuba Ulu Camii ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Kubbeli Hamam",
+      41.362388,
+      48.507441,
+      "Gezi noktası · Nizami park ile arası yürüyerek 260 m."
+     ],
+     [
+      "Altı Kubbeli Sinagog",
+      41.366831,
+      48.506839,
+      "İbadethane · Tağ Köprüsü ile arası yürüyerek 250 m."
      ]
     ]
    ],

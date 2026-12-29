@@ -242,6 +242,30 @@
       -12.97315,
       -38.50988,
       "Gezi noktası · Museu Afro-Brasileiro ile arası yürüyerek 70 m."
+     ],
+     [
+      "Salvador Katedrali",
+      -12.972833,
+      -38.510333,
+      "İbadethane · Museu Afro-Brasileiro ile arası yürüyerek 50 m."
+     ],
+     [
+      "Bahia Sanat Müzesi",
+      -12.993579,
+      -38.525936,
+      "Müze · Largo do Campo Grande ile arası yürüyerek 830 m."
+     ],
+     [
+      "Barra Feneri",
+      -13.010306,
+      -38.532889,
+      "Gezi noktası · Porto da Barra Beach ile arası yürüyerek 850 m."
+     ],
+     [
+      "Bonfim Kilisesi",
+      -12.9237,
+      -38.5081,
+      "İbadethane · Largo do Pelourinho ile arası yürüyerek 6,4 km."
      ]
     ]
    ],
@@ -283,7 +307,7 @@
       "Café no Porto",
       -12.969745,
       -38.513201,
-      "Kafe · Museu Afro-Brasileiro ile arası yürüyerek 3,3 km."
+      "Kafe · Largo do Pelourinho ile arası yürüyerek 3,1 km."
      ],
      [
       "Chocolat du Jour",
@@ -313,7 +337,7 @@
       "Porto da Barra Beach",
       -13.00327,
       -38.5333,
-      "Plaj · Museu Afro-Brasileiro ile arası yürüyerek 4,7 km."
+      "Plaj · Largo do Campo Grande ile arası yürüyerek 2,2 km."
      ],
      [
       "Porto Salvador Marina",
@@ -393,9 +417,9 @@
      ],
      [
       "Üç Erk Meydanı",
-      -15.80075,
-      -47.861316,
-      "Gezi noktası · Brasilia Katedrali ile arası yürüyerek 2,0 km."
+      -15.8003,
+      -47.8615,
+      "Gezi noktası · Brasilia Katedrali ile arası yürüyerek 1,7 km."
      ],
      [
       "Palácio do Planalto",
@@ -426,6 +450,18 @@
       -15.801,
       -47.867,
       "Tarihî yapı · Brasilia Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "JK Anıtı",
+      -15.784358,
+      -47.913081,
+      "Anıt · City Park ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Palácio da Alvorada",
+      -15.792772,
+      -47.822175,
+      "Gezi noktası · Brasilia Katedrali ile arası yürüyerek 6,4 km."
      ]
     ]
    ],
@@ -479,7 +515,7 @@
       "Rafaela Brandão Doceria",
       -15.801519,
       -47.896786,
-      "Kafe · Brasilia Katedrali ile arası yürüyerek 3,2 km."
+      "Kafe · City Park ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -491,7 +527,7 @@
       "Centrejufe",
       -15.820668,
       -47.848366,
-      "Liman · Brasilia Katedrali ile arası yürüyerek 7,0 km."
+      "Liman · Orla da Ponte JK ile arası yürüyerek 2,5 km."
      ],
      [
       "Orla da Ponte JK",
@@ -504,6 +540,12 @@
       -15.75215,
       -47.861196,
       "Su kıyısı · Brasilia Katedrali ile kuş uçuşu yaklaşık 5,4 km mesafede."
+     ],
+     [
+      "JK Köprüsü",
+      -15.823611,
+      -47.829444,
+      "Seyir noktası · Orla da Ponte JK ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -527,7 +569,7 @@
       "Horta comunitária 307 sul",
       -15.811822,
       -47.903979,
-      "Bahçe · Brasilia Katedrali ile arası yürüyerek 4,7 km."
+      "Bahçe · City Park ile arası yürüyerek 1,8 km."
      ]
     ]
    ],
@@ -539,7 +581,7 @@
       "Leal",
       -15.802107,
       -47.894828,
-      "Pazar · Brasilia Katedrali ile arası yürüyerek 3,0 km."
+      "Pazar · City Park ile arası yürüyerek 1,9 km."
      ],
      [
       "Casas Bahia",

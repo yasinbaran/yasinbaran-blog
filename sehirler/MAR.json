@@ -769,37 +769,55 @@
       "Bayt Dakira",
       31.513452,
       -9.771118,
-      "Müze · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+      "Müze · Simon Attias Synagogue ile arası yürüyerek 410 m."
      ],
      [
       "Essaouira Ramparts",
       31.51434,
       -9.77242,
-      "Gezi noktası · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+      "Gezi noktası · Bayt Dakira ile arası yürüyerek 320 m."
      ],
      [
       "Castelo Real",
       31.509444,
       -9.775,
-      "Tarihî yapı · Mogador island ile kuş uçuşu yaklaşık 1,9 km mesafede."
+      "Tarihî yapı · Bayt Dakira ile arası yürüyerek 770 m."
      ],
      [
       "Essaouira Citadel",
       31.51016,
       -9.77382,
-      "Tarihî yapı · Mogador island ile kuş uçuşu yaklaşık 2,0 km mesafede."
+      "Tarihî yapı · Bayt Dakira ile arası yürüyerek 530 m."
      ],
      [
       "Simon Attias Synagogue",
       31.515718,
       -9.768001,
-      "İbadethane · Mogador island ile kuş uçuşu yaklaşık 2,8 km mesafede."
+      "İbadethane · Bayt Dakira ile arası yürüyerek 410 m."
      ],
      [
       "Bab Doukkala",
       31.516098,
       -9.765754,
-      "Tarihî yapı · Mogador island ile kuş uçuşu yaklaşık 3,0 km mesafede."
+      "Tarihî yapı · Simon Attias Synagogue ile arası yürüyerek 290 m."
+     ],
+     [
+      "Haim Pinto Sinagogu",
+      31.515953,
+      -9.767328,
+      "İbadethane · Simon Attias Synagogue ile arası yürüyerek 90 m."
+     ],
+     [
+      "Sidi Muhammed bin Abdullah Müzesi",
+      31.513881,
+      -9.77145,
+      "Müze · Bayt Dakira ile arası yürüyerek 80 m."
+     ],
+     [
+      "Essaouira Medinası",
+      31.51441,
+      -9.768904,
+      "Gezi noktası · Simon Attias Synagogue ile arası yürüyerek 220 m."
      ]
     ]
    ],
@@ -811,25 +829,25 @@
       "La Decouverte",
       31.51295,
       -9.77086,
-      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,4 km mesafede."
+      "Restoran · Bayt Dakira ile arası yürüyerek 70 m."
      ],
      [
       "Shyadma's Vegan Food",
       31.51386,
       -9.77103,
-      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+      "Restoran · Bayt Dakira ile arası yürüyerek 60 m."
      ],
      [
       "Taros",
       31.51227,
       -9.77207,
-      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,3 km mesafede."
+      "Restoran · Bayt Dakira ile arası yürüyerek 210 m."
      ],
      [
       "La Licorne",
       31.51334,
       -9.77248,
-      "Restoran · Mogador island ile kuş uçuşu yaklaşık 2,4 km mesafede."
+      "Restoran · Bayt Dakira ile arası yürüyerek 260 m."
      ]
     ]
    ],
@@ -841,19 +859,19 @@
       "Patisserie Driss",
       31.512816,
       -9.771485,
-      "Kafe · Mogador island ile kuş uçuşu yaklaşık 2,4 km mesafede."
+      "Kafe · Bayt Dakira ile arası yürüyerek 110 m."
      ],
      [
       "Ch`Rif cofe resturant popolar",
       31.50351,
       -9.762168,
-      "Kafe · Mogador island ile kuş uçuşu yaklaşık 2,5 km mesafede."
+      "Kafe · Bayt Dakira ile arası yürüyerek 1,6 km."
      ],
      [
       "Street food",
       31.516476,
       -9.75984,
-      "Kafe · Mogador island ile kuş uçuşu yaklaşık 3,4 km mesafede."
+      "Kafe · Simon Attias Synagogue ile arası yürüyerek 910 m."
      ]
     ]
    ],
@@ -865,13 +883,13 @@
       "Sidi Megdoul Lighthouse",
       31.492222,
       -9.764444,
-      "Deniz feneri · Mogador island ile kuş uçuşu yaklaşık 2,2 km mesafede."
+      "Deniz feneri · Bayt Dakira ile arası yürüyerek 2,8 km."
      ],
      [
       "Port of Essaouira",
       31.508436,
       -9.774619,
-      "Liman · Mogador island ile kuş uçuşu yaklaşık 1,8 km mesafede."
+      "Liman · Bayt Dakira ile arası yürüyerek 820 m."
      ]
     ]
    ],
@@ -883,19 +901,19 @@
       "Othello Garden",
       31.510856,
       -9.76985,
-      "Park · Mogador island ile kuş uçuşu yaklaşık 2,3 km mesafede."
+      "Park · Bayt Dakira ile arası yürüyerek 400 m."
      ],
      [
       "Square Orson Welles",
       31.510878,
       -9.771041,
-      "Park · Mogador island ile kuş uçuşu yaklaşık 2,2 km mesafede."
+      "Park · Bayt Dakira ile arası yürüyerek 410 m."
      ],
      [
       "Place 11 Janvier",
       31.503684,
       -9.757892,
-      "Park · Mogador island ile kuş uçuşu yaklaşık 2,9 km mesafede."
+      "Park · Simon Attias Synagogue ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -907,19 +925,19 @@
       "Baguette+",
       31.51407,
       -9.76702,
-      "Alışveriş · Mogador island ile kuş uçuşu yaklaşık 2,8 km mesafede."
+      "Alışveriş · Simon Attias Synagogue ile arası yürüyerek 270 m."
      ],
      [
       "Yatout(tout a 10 DH)",
       31.503684,
       -9.759094,
-      "Mağaza · Mogador island ile kuş uçuşu yaklaşık 2,8 km mesafede."
+      "Mağaza · Simon Attias Synagogue ile arası yürüyerek 1,9 km."
      ],
      [
       "Librairie La Fibule",
       31.512342,
       -9.771738,
-      "Kitapçı · Mogador island ile kuş uçuşu yaklaşık 2,3 km mesafede."
+      "Kitapçı · Bayt Dakira ile arası yürüyerek 170 m."
      ]
     ]
    ]

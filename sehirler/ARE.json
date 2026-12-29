@@ -217,7 +217,7 @@
   "city": "Şarika",
   "about": "İslam sanatı müzesi ve restore edilmiş çarşılarıyla kültür odaklı emirlik.",
   "tour": [
-   "Sharjah, Rus Ortodoks Kilisesi",
+   "Aziz Filipus Rus Kilisesi",
    "St. Michael's Catholic Church"
   ],
   "groups": [
@@ -226,7 +226,7 @@
     "#1565C0",
     [
      [
-      "Sharjah, Rus Ortodoks Kilisesi",
+      "Aziz Filipus Rus Kilisesi",
       25.350064,
       55.404167,
       "İbadethane · Şehir turunun başlangıcı."
@@ -235,37 +235,43 @@
       "St. Michael's Catholic Church",
       25.35001,
       55.40293,
-      "İbadethane · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 260 m."
+      "İbadethane · Aziz Filipus Rus Kilisesi ile arası yürüyerek 260 m."
      ],
      [
-      "Sharjah Art Museum",
+      "Şarika Sanat Müzesi",
       25.3614,
       55.387,
-      "Müze · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 2,9 km."
+      "Müze · Aziz Filipus Rus Kilisesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Matḥaf al-Shāriqah lil-Āthār",
       25.3482,
       55.4238,
-      "Müze · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,0 km."
+      "Müze · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,0 km."
      ],
      [
       "Sharjah Science Museum",
       25.34965,
       55.42465,
-      "Müze · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,0 km."
+      "Müze · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,0 km."
      ],
      [
-      "Sharjah Museum of Islamic Civilization",
+      "Şarika İslam Medeniyeti Müzesi",
       25.364916,
       55.389221,
-      "Müze · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 3,4 km."
+      "Müze · Kral Faysal Camii ile arası yürüyerek 2,6 km."
      ],
      [
-      "King Faisal Mosque, Sharjah",
+      "Kral Faysal Camii",
       25.349444,
       55.3875,
-      "İbadethane · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 2,4 km."
+      "İbadethane · Aziz Filipus Rus Kilisesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Nur Camii",
+      25.334999,
+      55.387208,
+      "İbadethane · Kral Faysal Camii ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -277,25 +283,25 @@
       "Gazebo",
       25.340681,
       55.417609,
-      "Restoran · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 2,8 km."
+      "Restoran · Aziz Filipus Rus Kilisesi ile arası yürüyerek 2,8 km."
      ],
      [
       "Burj Al Sabah",
       25.360412,
       55.415189,
-      "Restoran · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 3,6 km."
+      "Restoran · Aziz Filipus Rus Kilisesi ile arası yürüyerek 3,6 km."
      ],
      [
       "Hong Kong",
       25.34916,
       55.409782,
-      "Restoran · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 1,9 km."
+      "Restoran · Aziz Filipus Rus Kilisesi ile arası yürüyerek 1,9 km."
      ],
      [
       "Al Miqat",
       25.334262,
       55.424904,
-      "Restoran · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,0 km."
+      "Restoran · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,0 km."
      ]
     ]
    ],
@@ -307,19 +313,19 @@
       "Plateau",
       25.344802,
       55.43154,
-      "Çikolata dükkânı · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,9 km."
+      "Çikolata dükkânı · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,9 km."
      ],
      [
       "Al Manlaka Al Suwaisri Chocolate",
       25.346983,
       55.433085,
-      "Çikolata dükkânı · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 5,1 km."
+      "Çikolata dükkânı · Aziz Filipus Rus Kilisesi ile arası yürüyerek 5,1 km."
      ],
      [
       "Tulip cafe",
       25.335406,
       55.41593,
-      "Kafe · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 2,8 km."
+      "Kafe · Aziz Filipus Rus Kilisesi ile arası yürüyerek 2,8 km."
      ]
     ]
    ],
@@ -331,13 +337,13 @@
       "Al Heera Beach Sharjah",
       25.3927,
       55.4192,
-      "Plaj · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 7,3 km."
+      "Plaj · Kral Faysal Camii ile arası yürüyerek 7,1 km."
      ],
      [
       "Tall Ţālib",
       25.3625,
       55.4706,
-      "Tepe · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 12,0 km."
+      "Tepe · Aziz Filipus Rus Kilisesi ile arası yürüyerek 12,0 km."
      ]
     ]
    ],
@@ -349,19 +355,19 @@
       "Green Belt Park",
       25.360278,
       55.4325,
-      "Park · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,9 km."
+      "Park · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,9 km."
      ],
      [
       "Al Jazzat Park",
       25.363611,
       55.426944,
-      "Park · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 5,1 km."
+      "Park · Aziz Filipus Rus Kilisesi ile arası yürüyerek 5,1 km."
      ],
      [
       "Al Mansoora Park",
       25.364167,
       55.414722,
-      "Park · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 3,8 km."
+      "Park · Aziz Filipus Rus Kilisesi ile arası yürüyerek 3,8 km."
      ]
     ]
    ],
@@ -373,19 +379,19 @@
       "Magnum Plaza",
       25.338984,
       55.428289,
-      "Mağaza · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,7 km."
+      "Mağaza · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,7 km."
      ],
      [
       "Dana Plaza Ash-Shariqa",
       25.338257,
       55.427769,
-      "Mağaza · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 4,6 km."
+      "Mağaza · Aziz Filipus Rus Kilisesi ile arası yürüyerek 4,6 km."
      ],
      [
       "KM Trading abu shaghara",
       25.340947,
       55.400056,
-      "Mağaza · Sharjah, Rus Ortodoks Kilisesi ile arası yürüyerek 1,7 km."
+      "Mağaza · Aziz Filipus Rus Kilisesi ile arası yürüyerek 1,7 km."
      ]
     ]
    ]
@@ -395,7 +401,7 @@
   "city": "El Ayn",
   "about": "Vahası, falaj su kanalları ve Cebel Hafit manzarasıyla iç kesim kenti.",
   "tour": [
-   "Al Ain Museum and Fort",
+   "El Ayn Müzesi",
    "Al-Murabba Fort"
   ],
   "groups": [
@@ -404,46 +410,52 @@
     "#1565C0",
     [
      [
-      "Al Ain Museum and Fort",
+      "El Ayn Müzesi",
       24.216298,
       55.774192,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Al-Jahili Fort",
+      "Cahili Kalesi",
       24.216111,
       55.7525,
-      "Tarihî yapı · Al Ain Museum and Fort ile arası yürüyerek 3,1 km."
+      "Tarihî yapı · Al Baladiya Park ile arası yürüyerek 2,4 km."
      ],
      [
       "Sheikh Zayed Palace Museum",
       24.215,
       55.761,
-      "Müze · Al Ain Museum and Fort ile arası yürüyerek 2,0 km."
+      "Müze · El Ayn Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Al-Murabba Fort",
       24.220833,
       55.775,
-      "Tarihî yapı · Al Ain Museum and Fort ile arası yürüyerek 860 m."
+      "Tarihî yapı · El Ayn Müzesi ile arası yürüyerek 860 m."
      ],
      [
       "Sheikh Khalifa Bin Zayed Al Nahyan Mosque",
       24.226,
       55.747,
-      "İbadethane · Al Ain Museum and Fort ile arası yürüyerek 3,9 km."
+      "İbadethane · Al Baladiya Park ile arası yürüyerek 1,2 km."
      ],
      [
       "Sheikha Salama mosque",
       24.2228,
       55.7664,
-      "İbadethane · Al Ain Museum and Fort ile arası yürüyerek 1,4 km."
+      "İbadethane · El Ayn Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Al Ain Oasis",
       24.21647,
       55.77127,
-      "Gezi noktası · Al Ain Museum and Fort ile arası yürüyerek 1,3 km."
+      "Gezi noktası · El Ayn Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Muveyci Kalesi",
+      24.225,
+      55.726944,
+      "Gezi noktası · Al Baladiya Park ile arası yürüyerek 2,4 km."
      ]
     ]
    ],
@@ -455,25 +467,25 @@
       "Golden Fork",
       24.220691,
       55.777856,
-      "Restoran · Al Ain Museum and Fort ile arası yürüyerek 920 m."
+      "Restoran · El Ayn Müzesi ile arası yürüyerek 920 m."
      ],
      [
       "Al Taawon",
       24.218323,
       55.775244,
-      "Restoran · Al Ain Museum and Fort ile arası yürüyerek 480 m."
+      "Restoran · El Ayn Müzesi ile arası yürüyerek 480 m."
      ],
      [
       "Al Ain Khadra Restaurant",
       24.217531,
       55.776676,
-      "Restoran · Al Ain Museum and Fort ile arası yürüyerek 400 m."
+      "Restoran · El Ayn Müzesi ile arası yürüyerek 400 m."
      ],
      [
       "Aleddin Restaurant",
       24.219737,
       55.77673,
-      "Restoran · Al Ain Museum and Fort ile arası yürüyerek 730 m."
+      "Restoran · El Ayn Müzesi ile arası yürüyerek 730 m."
      ]
     ]
    ],
@@ -485,19 +497,19 @@
       "Ethr - Al Ain Oasis",
       24.216763,
       55.766805,
-      "Kafe · Al Ain Museum and Fort ile arası yürüyerek 1,1 km."
+      "Kafe · El Ayn Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Orange Tree Cafeteria",
       24.212658,
       55.75318,
-      "Kafe · Al Ain Museum and Fort ile arası yürüyerek 2,7 km."
+      "Kafe · El Ayn Müzesi ile arası yürüyerek 2,7 km."
      ],
      [
       "Panaderia Bakery",
       24.223808,
       55.768812,
-      "Fırın · Al Ain Museum and Fort ile arası yürüyerek 1,4 km."
+      "Fırın · El Ayn Müzesi ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -509,13 +521,13 @@
       "Naqfa Ridge",
       24.165556,
       55.771944,
-      "Tepe · Al Ain Museum and Fort ile arası yürüyerek 8,1 km."
+      "Tepe · Golden Tools Trading ile arası yürüyerek 3,7 km."
      ],
      [
       "Clock Tower",
       24.221078,
       55.757992,
-      "Seyir noktası · Al Ain Museum and Fort ile arası yürüyerek 2,4 km."
+      "Seyir noktası · El Ayn Müzesi ile arası yürüyerek 2,4 km."
      ]
     ]
    ],
@@ -527,19 +539,31 @@
       "Golden Tools Trading",
       24.192475,
       55.761505,
-      "Bahçe · Al Ain Museum and Fort ile arası yürüyerek 4,5 km."
+      "Bahçe · El Ayn Müzesi ile arası yürüyerek 4,5 km."
      ],
      [
       "Al Baladiya Park",
       24.231287,
       55.743969,
-      "Park · Al Ain Museum and Fort ile arası yürüyerek 4,5 km."
+      "Park · Al Sellimy Park ile arası yürüyerek 1,4 km."
      ],
      [
       "Al Sellimy Park",
       24.235763,
       55.752359,
-      "Park · Al Ain Museum and Fort ile arası yürüyerek 4,2 km."
+      "Park · Al Baladiya Park ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Hili Arkeoloji Parkı",
+      24.294722,
+      55.793889,
+      "Park · Al Sellimy Park ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "El Ayn Hayvanat Bahçesi",
+      24.176081,
+      55.738492,
+      "Park · Golden Tools Trading ile arası yürüyerek 3,7 km."
      ]
     ]
    ],
@@ -551,19 +575,19 @@
       "Al Ain Mall",
       24.22171,
       55.78234,
-      "Alışveriş merkezi · Al Ain Museum and Fort ile arası yürüyerek 1,4 km."
+      "Alışveriş merkezi · El Ayn Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Al Falah Plaza",
       24.224385,
       55.762455,
-      "Mağaza · Al Ain Museum and Fort ile arası yürüyerek 2,2 km."
+      "Mağaza · El Ayn Müzesi ile arası yürüyerek 2,2 km."
      ],
      [
       "Al Jimi Mall",
       24.24408,
       55.727,
-      "Alışveriş merkezi · Al Ain Museum and Fort ile arası yürüyerek 7,9 km."
+      "Alışveriş merkezi · Al Baladiya Park ile arası yürüyerek 3,3 km."
      ]
     ]
    ]

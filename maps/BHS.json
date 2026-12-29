@@ -16,7 +16,7 @@
         "Gezi noktası · Parliament Square ile arası yürüyerek 820 m."
       ],
       [
-        "National Art Gallery of the Bahamas",
+        "Bahamalar Ulusal Sanat Galerisi",
         25.0754,
         -77.3473,
         "Gezi noktası · Pirates of Nassau Museum ile arası yürüyerek 1,3 km."
@@ -56,6 +56,12 @@
         25.074375,
         -77.348975,
         "Tarih ve kültür · Pirates of Nassau Museum ile arası yürüyerek 1,4 km."
+      ],
+      [
+        "Montagu Kalesi",
+        25.073658,
+        -77.306578,
+        "Tarihî yapı · Atlantis Marina ile arası yürüyerek 5,0 km."
       ]
     ]
   ],
@@ -157,7 +163,19 @@
         "Atlantis Marina",
         25.08297,
         -77.320935,
-        "Liman · Fort Fincastle ile arası yürüyerek 3,7 km."
+        "Liman · Om Garden ile arası yürüyerek 1,7 km."
+      ],
+      [
+        "Paradise Adası",
+        25.083333,
+        -77.333333,
+        "Su kıyısı · Om Garden ile arası yürüyerek 150 m."
+      ],
+      [
+        "Cable Beach",
+        25.0745,
+        -77.393,
+        "Su kıyısı · Atlantis Marina ile arası yürüyerek 40,2 km."
       ]
     ]
   ],
@@ -166,7 +184,7 @@
     "#2E7D32",
     [
       [
-        "Ardastra Gardens, Zoo & Conservation Center",
+        "Ardastra Bahçeleri",
         25.0759,
         -77.3617,
         "Park · Clifford Park ile arası yürüyerek 1,3 km."
@@ -181,13 +199,13 @@
         "Clifford Park",
         25.077611,
         -77.35545,
-        "Park · Ardastra Gardens, Zoo & Conservation Center ile arası yürüyerek 1,3 km."
+        "Park · Ardastra Bahçeleri ile arası yürüyerek 1,3 km."
       ],
       [
         "Om Garden",
         25.083403,
         -77.334486,
-        "Bahçe · Fort Fincastle ile arası yürüyerek 4,7 km."
+        "Bahçe · Atlantis Marina ile arası yürüyerek 1,7 km."
       ],
       [
         "Father Marshall Cooper Community Park",
@@ -217,7 +235,7 @@
         "Mini Straw Market",
         25.080838,
         -77.318795,
-        "Pazar · Fort Fincastle ile arası yürüyerek 3,6 km."
+        "Pazar · Atlantis Marina ile arası yürüyerek 450 m."
       ],
       [
         "Shayne's Department Store",

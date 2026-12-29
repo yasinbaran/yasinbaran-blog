@@ -7,13 +7,13 @@
         "Bab Al Bahrain",
         26.23403,
         50.57561,
-        "Gezi noktası · Manama Souq ile arası yürüyerek 340 m."
+        "Gezi noktası · Manama Çarşısı ile arası yürüyerek 340 m."
       ],
       [
         "Manama Synagogue",
         26.2305,
         50.5744,
-        "Gezi noktası · Manama Souq ile arası yürüyerek 320 m."
+        "Gezi noktası · Manama Çarşısı ile arası yürüyerek 320 m."
       ],
       [
         "Bahrain World Trade Center",
@@ -22,13 +22,13 @@
         "Gezi noktası · Bab Al Bahrain ile arası yürüyerek 1,1 km."
       ],
       [
-        "Al Fateh Grand Mosque",
+        "El Fatih Ulu Camii",
         26.218889,
         50.598056,
         "Gezi noktası · Awal Square ile arası yürüyerek 3,0 km."
       ],
       [
-        "Bait al Quran",
+        "Beyt el-Kur’an",
         26.2398,
         50.5915,
         "Gezi noktası · Awal Square ile arası yürüyerek 2,1 km."
@@ -55,13 +55,31 @@
         "Council of Representatives Building",
         26.226615,
         50.602759,
-        "Gezi noktası · Awal Square ile arası yürüyerek 3,4 km."
+        "Gezi noktası · National Theatre of Bahrain ile arası yürüyerek 2,1 km."
       ],
       [
         "St Christopher's Cathedral",
         26.224192,
         50.578335,
         "İbadethane · Awal Square ile arası yürüyerek 680 m."
+      ],
+      [
+        "Bahreyn Ulusal Müzesi",
+        26.241389,
+        50.5975,
+        "Müze · National Theatre of Bahrain ile arası yürüyerek 210 m."
+      ],
+      [
+        "Hamis Camii",
+        26.2082,
+        50.5483,
+        "İbadethane · Manama Synagogue ile arası yürüyerek 4,2 km."
+      ],
+      [
+        "Bahreyn Kalesi",
+        26.233611,
+        50.520556,
+        "Gezi noktası · Hamis Camii ile arası yürüyerek 5,4 km."
       ]
     ]
   ],
@@ -133,7 +151,7 @@
         "Cafe Corner",
         26.232724,
         50.582256,
-        "Kafe · Manama Souq ile arası yürüyerek 580 m."
+        "Kafe · Manama Çarşısı ile arası yürüyerek 580 m."
       ]
     ]
   ],
@@ -202,7 +220,7 @@
     "#D81B60",
     [
       [
-        "Manama Souq",
+        "Manama Çarşısı",
         26.231252,
         50.576961,
         "Gezi noktası · Manama Synagogue ile arası yürüyerek 320 m."

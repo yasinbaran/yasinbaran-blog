@@ -10,7 +10,7 @@
         "Gezi noktası · Parque Colon ile arası yürüyerek 500 m."
       ],
       [
-        "Fortaleza Ozama",
+        "Ozama Kalesi",
         18.4732,
         -69.88171,
         "Gezi noktası · Parque Colon ile arası yürüyerek 290 m."
@@ -62,6 +62,24 @@
         18.471636,
         -69.909731,
         "Gezi noktası · Museo Memorial de la Resistencia Dominicana ile arası yürüyerek 2,9 km."
+      ],
+      [
+        "San Francisco Manastırı",
+        18.47694,
+        -69.88567,
+        "İbadethane · World of Ambar Museum ile arası yürüyerek 130 m."
+      ],
+      [
+        "Ulusal Panteon",
+        18.475131,
+        -69.883158,
+        "Gezi noktası · Parque Colon ile arası yürüyerek 270 m."
+      ],
+      [
+        "Santo Domingo Katedrali",
+        18.47303,
+        -69.88394,
+        "İbadethane · Parque Colon ile arası yürüyerek 40 m."
       ]
     ]
   ],
@@ -151,7 +169,7 @@
         "Puerto Sans Souci",
         18.471229,
         -69.876233,
-        "Liman · Fortaleza Ozama ile arası yürüyerek 2,2 km."
+        "Liman · Ozama Kalesi ile arası yürüyerek 2,2 km."
       ],
       [
         "Monumento a Fray Antonio de Montesinos",
@@ -160,7 +178,7 @@
         "Manzara · Plaza Pellerano Castro ile arası yürüyerek 500 m."
       ],
       [
-        "Columbus Lighthouse",
+        "Kolomb Feneri",
         18.478561,
         -69.868042,
         "Anıt · Puerto Sans Souci ile arası yürüyerek 1,6 km."
@@ -175,7 +193,7 @@
         "Parque Colon",
         18.473427,
         -69.884017,
-        "Park · Fortaleza Ozama ile arası yürüyerek 290 m."
+        "Park · Ozama Kalesi ile arası yürüyerek 290 m."
       ],
       [
         "Parque Juan Pablo Duarte",
@@ -187,7 +205,7 @@
         "Plaza Pellerano Castro",
         18.471112,
         -69.882821,
-        "Park · Fortaleza Ozama ile arası yürüyerek 350 m."
+        "Park · Ozama Kalesi ile arası yürüyerek 350 m."
       ],
       [
         "Parque Carlos Gardel",

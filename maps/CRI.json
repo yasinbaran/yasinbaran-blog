@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Museo de Oro Precolombino",
+        "Kolomb Öncesi Altın Müzesi",
         9.933333,
         -84.076389,
         "Gezi noktası · Monumento Dinastía Tang ile arası yürüyerek 270 m."
@@ -22,13 +22,13 @@
         "Gezi noktası · Museo del Jade ile arası yürüyerek 340 m."
       ],
       [
-        "Museo Nacional",
+        "Kosta Rika Ulusal Müzesi",
         9.932736,
         -84.071439,
         "Gezi noktası · Monumento Dinastía Tang ile arası yürüyerek 510 m."
       ],
       [
-        "Costa Rican Museum of Art",
+        "Kosta Rika Sanat Müzesi",
         9.935389,
         -84.099055,
         "Gezi noktası · Museo Postal, Telegráfico y Filatélico ile arası yürüyerek 3,2 km."
@@ -43,7 +43,7 @@
         "Museo Postal, Telegráfico y Filatélico",
         9.935162,
         -84.080021,
-        "Müze · Museo de Oro Precolombino ile arası yürüyerek 540 m."
+        "Müze · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 540 m."
       ],
       [
         "Talentum",
@@ -52,10 +52,22 @@
         "Müze · Museo del Jade ile arası yürüyerek 430 m."
       ],
       [
-        "Metropolitan Cathedral of San José",
+        "San José Metropolitan Katedrali",
         9.932752,
         -84.078761,
-        "İbadethane · Museo de Oro Precolombino ile arası yürüyerek 290 m."
+        "İbadethane · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 290 m."
+      ],
+      [
+        "Merkez Çarşısı",
+        9.934706,
+        -84.082022,
+        "Gezi noktası · Museo Postal, Telegráfico y Filatélico ile arası yürüyerek 350 m."
+      ],
+      [
+        "Kosta Rika Ulusal Tiyatrosu",
+        9.933169,
+        -84.076969,
+        "Tiyatro · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 100 m."
       ]
     ]
   ],
@@ -92,12 +104,6 @@
         9.9385,
         -84.0764,
         "Restoran · Museo del Jade ile arası yürüyerek 460 m."
-      ],
-      [
-        "Mercado Central",
-        9.934883,
-        -84.081768,
-        "Restoran · Museo Postal, Telegráfico y Filatélico ile arası yürüyerek 230 m."
       ]
     ]
   ],
@@ -121,19 +127,19 @@
         "Trigo Miel",
         9.934306,
         -84.077302,
-        "Kafe · Museo de Oro Precolombino ile arası yürüyerek 200 m."
+        "Kafe · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 200 m."
       ],
       [
         "Sabor Cultura",
         9.934216,
         -84.07647,
-        "Kafe · Museo de Oro Precolombino ile arası yürüyerek 100 m."
+        "Kafe · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 100 m."
       ],
       [
         "Alma de Café",
         9.933275,
         -84.077227,
-        "Kafe · Museo de Oro Precolombino ile arası yürüyerek 210 m."
+        "Kafe · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 210 m."
       ]
     ]
   ],
@@ -145,13 +151,13 @@
         "Monumento Dinastía Tang",
         9.932504,
         -84.074872,
-        "Anıt · Museo de Oro Precolombino ile arası yürüyerek 270 m."
+        "Anıt · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 270 m."
       ],
       [
         "Monumento a Los Bomberos de Costa Rica",
         9.926195,
         -84.080676,
-        "Anıt · Museo de Oro Precolombino ile arası yürüyerek 1,2 km."
+        "Anıt · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 1,2 km."
       ],
       [
         "Monumento al Ferocarril",
@@ -181,7 +187,7 @@
         "Plaza Juan Mora",
         9.933238,
         -84.07765,
-        "Park · Museo de Oro Precolombino ile arası yürüyerek 220 m."
+        "Park · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 220 m."
       ],
       [
         "Plaza de la Orden Soberana y Militar de Malta",
@@ -193,7 +199,7 @@
         "Parque de Las Garantías Sociales",
         9.931637,
         -84.076384,
-        "Park · Museo de Oro Precolombino ile arası yürüyerek 280 m."
+        "Park · Kolomb Öncesi Altın Müzesi ile arası yürüyerek 280 m."
       ],
       [
         "Plazoleta Tiradentes",

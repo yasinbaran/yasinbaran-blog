@@ -52,6 +52,24 @@
       17.06439,
       -96.726937,
       "Müze · Oaxaca Katedrali ile arası yürüyerek 600 m."
+     ],
+     [
+      "Monte Albán",
+      17.043889,
+      -96.767778,
+      "Gezi noktası · Área de descanso de la panorámica del fortín ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Soledad Bazilikası",
+      17.063611,
+      -96.730278,
+      "İbadethane · Museo de Arte Prehispánico de México Rufino Tamayo ile arası yürüyerek 450 m."
+     ],
+     [
+      "Oaxaca Grafik Sanatlar Enstitüsü",
+      17.066563,
+      -96.723775,
+      "Gezi noktası · Museo de las Culturas de Oaxaca ile arası yürüyerek 80 m."
      ]
     ]
    ],
@@ -117,7 +135,7 @@
       "Escarpada",
       17.080395,
       -96.734056,
-      "Seyir noktası · Oaxaca Katedrali ile arası yürüyerek 3,1 km."
+      "Seyir noktası · Área de descanso de la panorámica del fortín ile arası yürüyerek 2,4 km."
      ]
     ]
    ],
@@ -175,7 +193,7 @@
   "city": "Guadalajara",
   "about": "Mariachi, Orozco freskleri ve Tlaquepaque atölyeleriyle bilinir.",
   "tour": [
-   "Guadalajara Cathedral",
+   "Guadalajara Katedrali",
    "Plaza de los Mariachis"
   ],
   "groups": [
@@ -184,7 +202,7 @@
     "#1565C0",
     [
      [
-      "Guadalajara Cathedral",
+      "Guadalajara Katedrali",
       20.67697,
       -103.347,
       "İbadethane · Şehir turunun başlangıcı."
@@ -193,37 +211,55 @@
       "Museum of Paleontology of Guadalajara",
       20.6591,
       -103.34628,
-      "Müze · Guadalajara Cathedral ile arası yürüyerek 2,3 km."
+      "Müze · Guadalajara Katedrali ile arası yürüyerek 2,3 km."
      ],
      [
       "Plaza Guadalajara",
       20.67704,
       -103.34783,
-      "Gezi noktası · Guadalajara Cathedral ile arası yürüyerek 90 m."
+      "Gezi noktası · Guadalajara Katedrali ile arası yürüyerek 90 m."
      ],
      [
       "Plaza de Armas",
       20.67619,
       -103.34694,
-      "Gezi noktası · Guadalajara Cathedral ile arası yürüyerek 200 m."
+      "Gezi noktası · Guadalajara Katedrali ile arası yürüyerek 200 m."
      ],
      [
       "Plaza de la Liberación",
       20.67703,
       -103.34591,
-      "Gezi noktası · Guadalajara Cathedral ile arası yürüyerek 220 m."
+      "Gezi noktası · Guadalajara Katedrali ile arası yürüyerek 220 m."
      ],
      [
-      "Minerva Roundabout",
+      "Minerva Çeşmesi",
       20.674167,
       -103.387222,
-      "Gezi noktası · Guadalajara Cathedral ile arası yürüyerek 4,4 km."
+      "Gezi noktası · Guadalajara Katedrali ile arası yürüyerek 4,5 km."
      ],
      [
       "Plaza de los Mariachis",
       20.67495,
       -103.3414,
-      "Gezi noktası · Guadalajara Cathedral ile arası yürüyerek 900 m."
+      "Gezi noktası · Guadalajara Katedrali ile arası yürüyerek 900 m."
+     ],
+     [
+      "Zapopan Bazilikası",
+      20.721278,
+      -103.392306,
+      "İbadethane · Minerva Çeşmesi ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Degollado Tiyatrosu",
+      20.677028,
+      -103.344444,
+      "Gezi noktası · Plaza de la Liberación ile arası yürüyerek 210 m."
+     ],
+     [
+      "Hospicio Cabañas",
+      20.6767,
+      -103.3372,
+      "Gezi noktası · Plaza de los Mariachis ile arası yürüyerek 760 m."
      ]
     ]
    ],
@@ -235,25 +271,25 @@
       "Birrería Las Nueve Esquinas",
       20.67067,
       -103.34847,
-      "Restoran · Guadalajara Cathedral ile arası yürüyerek 900 m."
+      "Restoran · Guadalajara Katedrali ile arası yürüyerek 900 m."
      ],
      [
       "La Chata",
       20.67469,
       -103.34665,
-      "Restoran · Guadalajara Cathedral ile arası yürüyerek 340 m."
+      "Restoran · Guadalajara Katedrali ile arası yürüyerek 340 m."
      ],
      [
       "Taquería Reforma",
       20.67576,
       -103.358617,
-      "Restoran · Guadalajara Cathedral ile arası yürüyerek 1,4 km."
+      "Restoran · Guadalajara Katedrali ile arası yürüyerek 1,4 km."
      ],
      [
       "El Vegano Urbano",
       20.676445,
       -103.358445,
-      "Restoran · Guadalajara Cathedral ile arası yürüyerek 1,3 km."
+      "Restoran · Guadalajara Katedrali ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -265,19 +301,19 @@
       "Paletería",
       20.663591,
       -103.347777,
-      "Şekerleme dükkânı · Guadalajara Cathedral ile arası yürüyerek 1,8 km."
+      "Şekerleme dükkânı · Guadalajara Katedrali ile arası yürüyerek 1,8 km."
      ],
      [
       "David y barreto",
       20.666226,
       -103.350331,
-      "Fırın · Guadalajara Cathedral ile arası yürüyerek 1,5 km."
+      "Fırın · Guadalajara Katedrali ile arası yürüyerek 1,5 km."
      ],
      [
       "Café Galeano",
       20.666944,
       -103.351285,
-      "Kafe · Guadalajara Cathedral ile arası yürüyerek 1,4 km."
+      "Kafe · Guadalajara Katedrali ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -289,7 +325,7 @@
       "Lago Parque Alcalde",
       20.689784,
       -103.350636,
-      "Su kıyısı · Guadalajara Cathedral ile arası yürüyerek 1,9 km."
+      "Su kıyısı · Guadalajara Katedrali ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -301,19 +337,19 @@
       "Parque Revolución",
       20.675,
       -103.355833,
-      "Park · Guadalajara Cathedral ile arası yürüyerek 1,2 km."
+      "Park · Guadalajara Katedrali ile arası yürüyerek 1,2 km."
      ],
      [
       "Parque Morelos",
       20.680278,
       -103.340556,
-      "Park · Guadalajara Cathedral ile arası yürüyerek 920 m."
+      "Park · Guadalajara Katedrali ile arası yürüyerek 920 m."
      ],
      [
       "Blue Water Park",
       20.6596,
       -103.3482,
-      "Park · Guadalajara Cathedral ile arası yürüyerek 2,3 km."
+      "Park · Guadalajara Katedrali ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -325,19 +361,19 @@
       "San Juan de Dios Market",
       20.675556,
       -103.34,
-      "Pazar · Guadalajara Cathedral ile arası yürüyerek 970 m."
+      "Pazar · Guadalajara Katedrali ile arası yürüyerek 970 m."
      ],
      [
       "big supermarket Soriana Súper",
       20.674889,
       -103.351708,
-      "Alışveriş · Guadalajara Cathedral ile arası yürüyerek 730 m."
+      "Alışveriş · Guadalajara Katedrali ile arası yürüyerek 730 m."
      ],
      [
       "Mercado Corona",
       20.67771,
       -103.349226,
-      "Pazar · Guadalajara Cathedral ile arası yürüyerek 260 m."
+      "Pazar · Guadalajara Katedrali ile arası yürüyerek 260 m."
      ]
     ]
    ]
@@ -698,7 +734,7 @@
   "about": "Talavera çinili cepheleri ve mole poblano’suyla tanınır.",
   "tour": [
    "Biblioteca Palafoxiana",
-   "Capilla del Rosario"
+   "Rosario Şapeli"
   ],
   "groups": [
    [
@@ -712,7 +748,7 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Capilla del Rosario",
+      "Rosario Şapeli",
       19.046777,
       -98.198395,
       "Gezi noktası · Biblioteca Palafoxiana ile arası yürüyerek 570 m."
@@ -736,7 +772,7 @@
       "Gezi noktası · Biblioteca Palafoxiana ile arası yürüyerek 2,5 km."
      ],
      [
-      "Amparo Museum",
+      "Amparo Müzesi",
       19.0408,
       -98.1985,
       "Müze · Biblioteca Palafoxiana ile arası yürüyerek 260 m."
@@ -746,6 +782,24 @@
       19.053109,
       -98.203826,
       "Müze · Biblioteca Palafoxiana ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "San Francisco Kilisesi",
+      19.044722,
+      -98.189444,
+      "İbadethane · Puente de Ovando ile arası yürüyerek 920 m."
+     ],
+     [
+      "Puebla Katedrali",
+      19.042833,
+      -98.198361,
+      "İbadethane · Biblioteca Palafoxiana ile arası yürüyerek 270 m."
+     ],
+     [
+      "Uluslararası Barok Müzesi",
+      19.01931,
+      -98.24661,
+      "Müze · Cerro de San Juan ile arası yürüyerek 6,2 km."
      ]
     ]
    ],

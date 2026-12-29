@@ -240,7 +240,12 @@ def city_cover(code, guide, city):
 
 
 # Karadan gidilmeyen duraklar ve aralar: "araçla git" yerine tekne yazar.
-BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', ('Luksor Tapınağı', 'Memnon Heykelleri')}
+# Araç girmeyen patikalar.
+PATIKA = {'Güneş Kapısı'}
+# Yürüyerek gidilen ama yol verisinde bağlantısı eksik aralar.
+YAKIN = {('Ayla', 'Sharif Hussein bin Ali Mosque, Aqaba')}
+
+BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri')}
 
 
 def city_article(code, guide, city, groups, dil):
@@ -262,6 +267,8 @@ def city_article(code, guide, city, groups, dil):
     def onward(i):
         if {order[i], order[i + 1], tuple(sorted(order[i:i + 2]))} & BOAT:
             return t('Sonraki durağa tekneyle geçilir')
+        if set(order[i:i + 2]) & PATIKA:
+            return t('Sonraki durağa patikadan yürünür')
         if legs[i] is not None and legs[i] <= WALK:
             return t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil))
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
@@ -269,6 +276,8 @@ def city_article(code, guide, city, groups, dil):
         # Yürüyüş yolu çok dolanıyorsa araç başka yerden gider (Havana'da liman tüneli); o sayı araca uymaz.
         if legs[i] and legs[i] < 4 * bird:
             return t('Sonraki durak {km} uzakta, araçla git', km=far_text(legs[i], dil))
+        if tuple(sorted(order[i:i + 2])) in YAKIN:
+            return t('Sonraki durak kuş uçuşu {km} uzakta', km=far_text(bird, dil))
         return t('Sonraki durak kuş uçuşu {km} uzakta, araçla git', km=far_text(bird, dil))
     visited = any(row['name'] == city for row in guide.get('visitedPlaces', []))
     out = ['<header><small>%s · %s</small><h1>%s</h1><p>%s</p></header>' % (

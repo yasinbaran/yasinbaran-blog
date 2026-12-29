@@ -3,7 +3,7 @@
   "city": "Kandy",
   "about": "Göl kıyısındaki Diş Tapınağı’yla bilinen yayla kenti.",
   "tour": [
-   "Temple of the Tooth",
+   "Kutsal Diş Tapınağı",
    "Kandy Clock Tower"
   ],
   "groups": [
@@ -12,46 +12,52 @@
     "#1565C0",
     [
      [
-      "Temple of the Tooth",
+      "Kutsal Diş Tapınağı",
       7.29365,
       80.641258,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "National Museum of Kandy",
+      "Kandy Ulusal Müzesi",
       7.29326,
       80.64214,
-      "Müze · Temple of the Tooth ile arası yürüyerek 180 m."
+      "Müze · Kutsal Diş Tapınağı ile arası yürüyerek 180 m."
      ],
      [
-      "Royal Palace of Kandy",
+      "Kandy Kraliyet Sarayı",
       7.29474,
       80.64114,
-      "Tarihî yapı · Temple of the Tooth ile arası yürüyerek 220 m."
+      "Tarihî yapı · Kutsal Diş Tapınağı ile arası yürüyerek 220 m."
      ],
      [
       "Kandy Clock Tower",
       7.293056,
       80.634722,
-      "Anıt · Temple of the Tooth ile arası yürüyerek 840 m."
+      "Anıt · Kutsal Diş Tapınağı ile arası yürüyerek 840 m."
      ],
      [
       "Asgiri Maha Viharaya",
       7.298889,
       80.632861,
-      "İbadethane · Temple of the Tooth ile arası yürüyerek 1,5 km."
+      "İbadethane · Kutsal Diş Tapınağı ile arası yürüyerek 1,5 km."
      ],
      [
       "Malwathu Maha Viharaya",
       7.289889,
       80.641361,
-      "İbadethane · Temple of the Tooth ile arası yürüyerek 1,5 km."
+      "İbadethane · Kutsal Diş Tapınağı ile arası yürüyerek 1,5 km."
      ],
      [
       "Ceylon Tea Museum",
       7.268665,
       80.630545,
-      "Müze · Temple of the Tooth ile arası yürüyerek 5,0 km."
+      "Müze · Kutsal Diş Tapınağı ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Degaldoruwa Mağara Tapınağı",
+      7.304444,
+      80.663889,
+      "Gezi noktası · Kandy Ulusal Müzesi ile arası yürüyerek 3,9 km."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "The Wok",
       7.295209,
       80.626758,
-      "Restoran · Temple of the Tooth ile arası yürüyerek 2,2 km."
+      "Restoran · Kutsal Diş Tapınağı ile arası yürüyerek 2,2 km."
      ],
      [
       "Aroma Food Corner",
       7.30765,
       80.642921,
-      "Restoran · Temple of the Tooth ile arası yürüyerek 3,2 km."
+      "Restoran · Kutsal Diş Tapınağı ile arası yürüyerek 3,2 km."
      ],
      [
       "Cafetaria",
       7.295438,
       80.640973,
-      "Restoran · Temple of the Tooth ile arası yürüyerek 430 m."
+      "Restoran · Kutsal Diş Tapınağı ile arası yürüyerek 430 m."
      ],
      [
       "Lyon's Cafe",
       7.287441,
       80.622869,
-      "Restoran · Temple of the Tooth ile arası yürüyerek 2,7 km."
+      "Restoran · Kutsal Diş Tapınağı ile arası yürüyerek 2,7 km."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Rathnayake Bakery",
       7.297875,
       80.650211,
-      "Fırın · Temple of the Tooth ile arası yürüyerek 2,4 km."
+      "Fırın · Kutsal Diş Tapınağı ile arası yürüyerek 2,4 km."
      ],
      [
       "Choco More (Gift Shop)",
       7.293517,
       80.635346,
-      "Çikolata dükkânı · Temple of the Tooth ile arası yürüyerek 800 m."
+      "Çikolata dükkânı · Kutsal Diş Tapınağı ile arası yürüyerek 800 m."
      ],
      [
       "Celonese Kandy",
       7.298758,
       80.637041,
-      "Kafe · Temple of the Tooth ile arası yürüyerek 950 m."
+      "Kafe · Kutsal Diş Tapınağı ile arası yürüyerek 950 m."
      ]
     ]
    ],
@@ -117,13 +123,13 @@
       "Arthur's Seat Viewpoint",
       7.289,
       80.64,
-      "Seyir noktası · Temple of the Tooth ile arası yürüyerek 1,3 km."
+      "Seyir noktası · Kutsal Diş Tapınağı ile arası yürüyerek 1,3 km."
      ],
      [
       "Hanthana Mountain Range",
       7.258611,
       80.628611,
-      "Tepe · Temple of the Tooth ile arası yürüyerek 6,7 km."
+      "Tepe · Kutsal Diş Tapınağı ile arası yürüyerek 6,7 km."
      ]
     ]
    ],
@@ -132,22 +138,22 @@
     "#2E7D32",
     [
      [
-      "Kraliyet Botanik Bahceleri",
+      "Peradeniya Botanik Bahçesi",
       7.272432,
       80.592964,
-      "Bahçe · Temple of the Tooth ile arası yürüyerek 7,5 km."
+      "Bahçe · Kutsal Diş Tapınağı ile arası yürüyerek 7,5 km."
      ],
      [
       "Royal Palace Park",
       7.29047,
       80.63736,
-      "Park · Temple of the Tooth ile arası yürüyerek 1,0 km."
+      "Park · Kutsal Diş Tapınağı ile arası yürüyerek 1,0 km."
      ],
      [
       "National Herbarium of Sri Lanka",
       7.27111,
       80.5956,
-      "Park · Temple of the Tooth ile arası yürüyerek 7,2 km."
+      "Park · Kutsal Diş Tapınağı ile arası yürüyerek 7,2 km."
      ]
     ]
    ],
@@ -159,19 +165,19 @@
       "Kandy City Centre",
       7.29231,
       80.63713,
-      "Alışveriş · Temple of the Tooth ile arası yürüyerek 710 m."
+      "Alışveriş · Kutsal Diş Tapınağı ile arası yürüyerek 710 m."
      ],
      [
       "Laksala",
       7.291596,
       80.635142,
-      "Alışveriş · Temple of the Tooth ile arası yürüyerek 940 m."
+      "Alışveriş · Kutsal Diş Tapınağı ile arası yürüyerek 940 m."
      ],
      [
       "Central Market",
       7.292147,
       80.632337,
-      "Pazar · Temple of the Tooth ile arası yürüyerek 1,3 km."
+      "Pazar · Kutsal Diş Tapınağı ile arası yürüyerek 1,3 km."
      ]
     ]
    ]
@@ -196,25 +202,25 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "National Sea Museum",
+      "Galle Denizcilik Müzesi",
       6.02801,
       80.21766,
       "Müze · All Saint's Church ile arası yürüyerek 70 m."
      ],
      [
-      "St. Mary's Cathedral, Galle",
+      "Galle Meryem Ana Katedrali",
       6.03606,
       80.2127,
       "İbadethane · All Saint's Church ile arası yürüyerek 1,3 km."
      ],
      [
-      "National Museum of Galle",
+      "Galle Ulusal Müzesi",
       6.029278,
       80.216694,
       "Müze · All Saint's Church ile arası yürüyerek 230 m."
      ],
      [
-      "Meeran Masjid",
+      "Meeran Camii",
       6.02455,
       80.21873,
       "İbadethane · All Saint's Church ile arası yürüyerek 420 m."
@@ -226,7 +232,7 @@
       "Müze · All Saint's Church ile arası yürüyerek 230 m."
      ],
      [
-      "Fort's walls",
+      "Galle Kalesi Surları",
       6.02404,
       80.21776,
       "Tarihî yapı · All Saint's Church ile arası yürüyerek 430 m."
@@ -292,7 +298,7 @@
     "#F57C00",
     [
      [
-      "Galle Lighthouse",
+      "Galle Deniz Feneri",
       6.024556,
       80.219361,
       "Deniz feneri · All Saint's Church ile arası yürüyerek 490 m."
@@ -359,8 +365,8 @@
   "city": "Anuradhapura",
   "about": "Dev dagobaları ve kutsal incir ağacıyla eski başkent.",
   "tour": [
-   "Ruwanwelisaya",
-   "Thuparamaya"
+   "Ruwanweliseya Stupası",
+   "Thuparamaya Stupası"
   ],
   "groups": [
    [
@@ -368,46 +374,46 @@
     "#1565C0",
     [
      [
-      "Ruwanwelisaya",
+      "Ruwanweliseya Stupası",
       8.35,
       80.396389,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Thuparamaya",
+      "Thuparamaya Stupası",
       8.35528,
       80.3961,
-      "İbadethane · Ruwanwelisaya ile arası yürüyerek 1,3 km."
+      "İbadethane · Ruwanweliseya Stupası ile arası yürüyerek 1,3 km."
      ],
      [
       "Anuradhapura Museum",
       8.3473,
       80.3936,
-      "Müze · Ruwanwelisaya ile arası yürüyerek 660 m."
+      "Müze · Ruwanweliseya Stupası ile arası yürüyerek 660 m."
      ],
      [
-      "Dakkhina Stupa",
+      "Dakkhina Stupası",
       8.341111,
       80.395,
-      "İbadethane · Ruwanwelisaya ile arası yürüyerek 1,7 km."
+      "İbadethane · Ruwanweliseya Stupası ile arası yürüyerek 1,7 km."
      ],
      [
-      "Jetavana or Jetavanaramaya",
+      "Jetavana Stupası",
       8.352016,
       80.404923,
-      "Gezi noktası · Ruwanwelisaya ile arası yürüyerek 1,7 km."
+      "Gezi noktası · Ruwanweliseya Stupası ile arası yürüyerek 1,7 km."
      ],
      [
-      "Samadhi Statue",
+      "Samadhi Buda Heykeli",
       8.369855,
       80.398607,
-      "Anıt · Ruwanwelisaya ile arası yürüyerek 3,4 km."
+      "Anıt · Ruwanweliseya Stupası ile arası yürüyerek 3,4 km."
      ],
      [
       "Vessagiri",
       8.35,
       80.3833,
-      "Tarihî kalıntılar · Ruwanwelisaya ile arası yürüyerek 1,8 km."
+      "Tarihî kalıntılar · Ruwanweliseya Stupası ile arası yürüyerek 1,8 km."
      ]
     ]
    ],
@@ -419,25 +425,25 @@
       "Arachchi restaurant",
       8.33061,
       80.401565,
-      "Restoran · Ruwanwelisaya ile arası yürüyerek 3,7 km."
+      "Restoran · Ruwanweliseya Stupası ile arası yürüyerek 3,7 km."
      ],
      [
       "The Pub",
       8.33491,
       80.410314,
-      "Restoran · Ruwanwelisaya ile arası yürüyerek 3,2 km."
+      "Restoran · Ruwanweliseya Stupası ile arası yürüyerek 3,2 km."
      ],
      [
       "Rasa Gedara",
       8.336789,
       80.411156,
-      "Restoran · Ruwanwelisaya ile arası yürüyerek 2,8 km."
+      "Restoran · Ruwanweliseya Stupası ile arası yürüyerek 2,8 km."
      ],
      [
       "Lulu’s Buffet",
       8.323238,
       80.415781,
-      "Restoran · Ruwanwelisaya ile arası yürüyerek 5,0 km."
+      "Restoran · Ruwanweliseya Stupası ile arası yürüyerek 5,0 km."
      ]
     ]
    ],
@@ -449,19 +455,19 @@
       "Salgado's Baker",
       8.332378,
       80.409434,
-      "Fırın · Ruwanwelisaya ile arası yürüyerek 3,5 km."
+      "Fırın · Ruwanweliseya Stupası ile arası yürüyerek 3,5 km."
      ],
      [
       "P&S (Perfera and Sons)",
       8.33741,
       80.411795,
-      "Fırın · Ruwanwelisaya ile arası yürüyerek 2,8 km."
+      "Fırın · Ruwanweliseya Stupası ile arası yürüyerek 2,8 km."
      ],
      [
       "Hot Pot",
       8.333604,
       80.414187,
-      "Kafe · Ruwanwelisaya ile arası yürüyerek 3,7 km."
+      "Kafe · Ruwanweliseya Stupası ile arası yürüyerek 3,7 km."
      ]
     ]
    ],
@@ -473,13 +479,13 @@
       "Tissa Wewa",
       8.332417,
       80.385,
-      "Seyir noktası · Ruwanwelisaya ile arası yürüyerek 2,8 km."
+      "Seyir noktası · Ruwanweliseya Stupası ile arası yürüyerek 2,8 km."
      ],
      [
       "Abhayagiriya Museum",
       8.366431,
       80.394993,
-      "Seyir noktası · Ruwanwelisaya ile arası yürüyerek 2,5 km."
+      "Seyir noktası · Ruwanweliseya Stupası ile arası yürüyerek 2,5 km."
      ]
     ]
    ],
@@ -488,22 +494,22 @@
     "#2E7D32",
     [
      [
-      "Ranmasu Uyana",
+      "Ranmasu Uyana Kraliyet Bahçeleri",
       8.338056,
       80.389444,
-      "Park · Ruwanwelisaya ile arası yürüyerek 2,1 km."
+      "Park · Ruwanweliseya Stupası ile arası yürüyerek 2,1 km."
      ],
      [
       "Mahamevnāwa Park in Anuradhapura",
       8.361609,
       80.393538,
-      "Park · Ruwanwelisaya ile arası yürüyerek 2,5 km."
+      "Park · Ruwanweliseya Stupası ile arası yürüyerek 2,5 km."
      ],
      [
       "Harischandra Park",
       8.338211,
       80.405561,
-      "Park · Ruwanwelisaya ile arası yürüyerek 2,4 km."
+      "Park · Ruwanweliseya Stupası ile arası yürüyerek 2,4 km."
      ]
     ]
    ],
@@ -515,19 +521,19 @@
       "Jana Alewi sela",
       8.3281,
       80.407439,
-      "Pazar · Ruwanwelisaya ile arası yürüyerek 4,1 km."
+      "Pazar · Ruwanweliseya Stupası ile arası yürüyerek 4,1 km."
      ],
      [
       "Weekend produce market",
       8.322542,
       80.404746,
-      "Pazar · Ruwanwelisaya ile arası yürüyerek 4,8 km."
+      "Pazar · Ruwanweliseya Stupası ile arası yürüyerek 4,8 km."
      ],
      [
       "State Timber Corporation Sale's Depot",
       8.31957,
       80.396125,
-      "Mağaza · Ruwanwelisaya ile arası yürüyerek 4,7 km."
+      "Mağaza · Ruwanweliseya Stupası ile arası yürüyerek 4,7 km."
      ]
     ]
    ]

@@ -175,7 +175,7 @@
   "city": "Ubud",
   "about": "Bali’nin iç kesiminde, tapınakları, pirinç tarlaları ve atölyeleriyle bilinen kasaba.",
   "tour": [
-   "Goa Gajah",
+   "Goa Gajah (Fil Mağarası)",
    "Pura Beji Park"
   ],
   "groups": [
@@ -184,46 +184,52 @@
     "#1565C0",
     [
      [
-      "Goa Gajah",
+      "Goa Gajah (Fil Mağarası)",
       -8.523389,
       115.286333,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Puri Saren Agung",
-      -8.50673,
-      115.262622,
-      "Gezi noktası · Goa Gajah ile arası yürüyerek 15,4 km."
+      "Ubud Sarayı",
+      -8.507,
+      115.2625,
+      "Gezi noktası · Pura Gunung Lebah ile arası yürüyerek 5,4 km."
      ],
      [
       "Agung Rai Museum of Art",
       -8.518353,
       115.262083,
-      "Müze · Goa Gajah ile arası yürüyerek 15,2 km."
+      "Müze · Pura Gunung Lebah ile arası yürüyerek 5,6 km."
      ],
      [
-      "Neka Art Museum",
+      "Neka Sanat Müzesi",
       -8.492112,
       115.25381,
-      "Müze · Goa Gajah ile arası yürüyerek 20,6 km."
+      "Müze · Pura Gunung Lebah ile arası yürüyerek 12,8 km."
      ],
      [
-      "Monkey Forest",
-      -8.518735,
-      115.258586,
-      "Gezi noktası · Goa Gajah ile arası yürüyerek 15,7 km."
+      "Ubud Maymun Ormanı",
+      -8.517,
+      115.2588,
+      "Gezi noktası · Pura Gunung Lebah ile arası yürüyerek 6,1 km."
      ],
      [
       "Pura Gunung Lebah",
       -8.50531,
       115.26033,
-      "Gezi noktası · Goa Gajah ile arası yürüyerek 16,4 km."
+      "Gezi noktası · Goa Gajah (Fil Mağarası) ile arası yürüyerek 16,4 km."
      ],
      [
       "Blanco Renaissance Museum",
       -8.5058,
       115.2543,
-      "Müze · Goa Gajah ile arası yürüyerek 18,9 km."
+      "Müze · Pura Gunung Lebah ile arası yürüyerek 11,2 km."
+     ],
+     [
+      "Puri Lukisan Müzesi",
+      -8.5063,
+      115.2607,
+      "Müze · Pura Gunung Lebah ile arası yürüyerek 5,7 km."
      ]
     ]
    ],
@@ -235,25 +241,25 @@
       "Milk & Madu Ubud",
       -8.50628,
       115.26239,
-      "Restoran · Goa Gajah ile arası yürüyerek 15,3 km."
+      "Restoran · Pura Gunung Lebah ile arası yürüyerek 2,0 km."
      ],
      [
       "Casa Luna",
       -8.5063,
       115.2606,
-      "Restoran · Goa Gajah ile arası yürüyerek 16,9 km."
+      "Restoran · Pura Gunung Lebah ile arası yürüyerek 5,7 km."
      ],
      [
       "Warung Babi Guling Ibu Oka 1",
       -8.505953,
       115.26434,
-      "Restoran · Goa Gajah ile arası yürüyerek 15,4 km."
+      "Restoran · Pura Gunung Lebah ile arası yürüyerek 2,0 km."
      ],
      [
       "Nomad",
       -8.5079,
       115.2647,
-      "Restoran · Goa Gajah ile arası yürüyerek 16,3 km."
+      "Restoran · Pura Gunung Lebah ile arası yürüyerek 5,1 km."
      ]
     ]
    ],
@@ -265,19 +271,19 @@
       "Seniman Coffee Studio",
       -8.506937,
       115.265062,
-      "Kafe · Goa Gajah ile arası yürüyerek 15,4 km."
+      "Kafe · Pura Gunung Lebah ile arası yürüyerek 4,0 km."
      ],
      [
       "Cafe des Artistes",
       -8.5064,
       115.2592,
-      "Kafe · Goa Gajah ile arası yürüyerek 17,0 km."
+      "Kafe · Pura Gunung Lebah ile arası yürüyerek 7,4 km."
      ],
      [
       "Clear Cafe",
       -8.5092,
       115.265,
-      "Kafe · Goa Gajah ile arası yürüyerek 16,1 km."
+      "Kafe · Pura Gunung Lebah ile arası yürüyerek 4,8 km."
      ]
     ]
    ],
@@ -289,13 +295,13 @@
       "Nice view of Mt Agung (with clear skies)",
       -8.495091,
       115.261667,
-      "Seyir noktası · Goa Gajah ile arası yürüyerek 15,0 km."
+      "Seyir noktası · Pura Gunung Lebah ile arası yürüyerek 1,5 km."
      ],
      [
       "Partial viewpoint on Mount Agung",
       -8.49681,
       115.255342,
-      "Seyir noktası · Goa Gajah ile arası yürüyerek 18,4 km."
+      "Seyir noktası · Pura Gunung Lebah ile arası yürüyerek 8,8 km."
      ]
     ]
    ],
@@ -307,13 +313,13 @@
       "Botanic Garden",
       -8.497753,
       115.263025,
-      "Bahçe · Goa Gajah ile arası yürüyerek 14,5 km."
+      "Bahçe · Pura Gunung Lebah ile arası yürüyerek 2,3 km."
      ],
      [
       "Pura Beji Park",
       -8.528117,
       115.295506,
-      "Park · Goa Gajah ile arası yürüyerek 1,9 km."
+      "Park · Goa Gajah (Fil Mağarası) ile arası yürüyerek 1,9 km."
      ]
     ]
    ],
@@ -325,19 +331,19 @@
       "Ubud Market",
       -8.507755,
       115.263007,
-      "Pazar · Goa Gajah ile arası yürüyerek 16,4 km."
+      "Pazar · Pura Gunung Lebah ile arası yürüyerek 5,2 km."
      ],
      [
       "Threads of Life",
       -8.5036,
       115.2627,
-      "Alışveriş · Goa Gajah ile arası yürüyerek 15,2 km."
+      "Alışveriş · Pura Gunung Lebah ile arası yürüyerek 1,6 km."
      ],
      [
       "Ubud Street Market",
       -8.508636,
       115.262627,
-      "Pazar · Goa Gajah ile arası yürüyerek 16,3 km."
+      "Pazar · Pura Gunung Lebah ile arası yürüyerek 5,1 km."
      ]
     ]
    ]
@@ -347,7 +353,7 @@
   "city": "Bandung",
   "about": "Art deco yapıları ve çevresindeki volkanlarla serin yayla kenti.",
   "tour": [
-   "Bandung Cathedral",
+   "Bandung Katedrali",
    "Bandung Sister Cities -  Fort Worth, Texas"
   ],
   "groups": [
@@ -356,46 +362,52 @@
     "#1565C0",
     [
      [
-      "Bandung Cathedral",
+      "Bandung Katedrali",
       -6.91484,
       107.611,
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Sri Baduga Museum",
+      "Sri Baduga Müzesi",
       -6.93781,
       107.604,
-      "Müze · Bandung Cathedral ile arası yürüyerek 3,6 km."
+      "Müze · Bandung Ulu Camii ile arası yürüyerek 2,1 km."
      ],
      [
-      "Grand Mosque of Bandung",
+      "Bandung Ulu Camii",
       -6.921734,
       107.606259,
-      "İbadethane · Bandung Cathedral ile arası yürüyerek 1,4 km."
+      "İbadethane · Bandung Katedrali ile arası yürüyerek 1,4 km."
      ],
      [
       "Bandung Sister Cities -  Fort Worth, Texas",
       -6.909167,
       107.608402,
-      "Anıt · Bandung Cathedral ile arası yürüyerek 880 m."
+      "Anıt · Bandung Katedrali ile arası yürüyerek 880 m."
      ],
      [
       "Gong",
       -6.923413,
       107.606916,
-      "Anıt · Bandung Cathedral ile arası yürüyerek 1,6 km."
+      "Anıt · Bandung Katedrali ile arası yürüyerek 1,6 km."
      ],
      [
       "Zerotoys Toy Museum",
       -6.919973,
       107.617688,
-      "Müze · Bandung Cathedral ile arası yürüyerek 1,3 km."
+      "Müze · Bandung Katedrali ile arası yürüyerek 1,3 km."
      ],
      [
       "Asian-African Conference Monument",
       -6.922364,
       107.617709,
-      "Anıt · Bandung Cathedral ile arası yürüyerek 1,7 km."
+      "Anıt · Bandung Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Bandung Jeoloji Müzesi",
+      -6.9007,
+      107.6215,
+      "Müze · Gedung Sate ile arası yürüyerek 1,6 km."
      ]
     ]
    ],
@@ -407,25 +419,25 @@
       "Ngopi Doeloe",
       -6.926746,
       107.627622,
-      "Restoran · Bandung Cathedral ile arası yürüyerek 3,0 km."
+      "Restoran · Bandung Katedrali ile arası yürüyerek 3,0 km."
      ],
      [
       "Nichi Izakaya Bar & Yakiniku",
       -6.914626,
       107.618138,
-      "Restoran · Bandung Cathedral ile arası yürüyerek 950 m."
+      "Restoran · Bandung Katedrali ile arası yürüyerek 950 m."
      ],
      [
       "Sakura Nusa",
       -6.918231,
       107.634012,
-      "Restoran · Bandung Cathedral ile arası yürüyerek 3,3 km."
+      "Restoran · Bandung Katedrali ile arası yürüyerek 3,3 km."
      ],
      [
       "The Larder",
       -6.913098,
       107.626217,
-      "Restoran · Bandung Cathedral ile arası yürüyerek 2,0 km."
+      "Restoran · Bandung Katedrali ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -437,19 +449,19 @@
       "Critoe",
       -6.914876,
       107.625793,
-      "Kafe · Bandung Cathedral ile arası yürüyerek 2,0 km."
+      "Kafe · Bandung Katedrali ile arası yürüyerek 2,0 km."
      ],
      [
       "Roti",
       -6.920574,
       107.621496,
-      "Kafe · Bandung Cathedral ile arası yürüyerek 1,7 km."
+      "Kafe · Bandung Katedrali ile arası yürüyerek 1,7 km."
      ],
      [
       "Lasco Koffie Haus",
       -6.93246,
       107.61846,
-      "Kafe · Bandung Cathedral ile arası yürüyerek 2,7 km."
+      "Kafe · Bandung Katedrali ile arası yürüyerek 2,7 km."
      ]
     ]
    ],
@@ -461,19 +473,25 @@
       "Jalan Cipaera",
       -6.921698,
       107.624264,
-      "Seyir noktası · Bandung Cathedral ile arası yürüyerek 2,1 km."
+      "Seyir noktası · Bandung Katedrali ile arası yürüyerek 2,1 km."
      ],
      [
       "Gedung Sate",
       -6.901541,
       107.618771,
-      "Seyir noktası · Bandung Cathedral ile arası yürüyerek 2,3 km."
+      "Seyir noktası · Bandung Katedrali ile arası yürüyerek 2,3 km."
      ],
      [
       "Jalan Majalengka Dalam",
       -6.919637,
       107.630455,
-      "Seyir noktası · Bandung Cathedral ile arası yürüyerek 2,6 km."
+      "Seyir noktası · Bandung Katedrali ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Merdeka Binası",
+      -6.92114,
+      107.60922,
+      "Seyir noktası · Bandung Ulu Camii ile arası yürüyerek 360 m."
      ]
     ]
    ],
@@ -485,19 +503,19 @@
       "RTH Sempadan Rel Kereta",
       -6.916298,
       107.616293,
-      "Bahçe · Bandung Cathedral ile arası yürüyerek 800 m."
+      "Bahçe · Bandung Katedrali ile arası yürüyerek 800 m."
      ],
      [
       "Taman RW",
       -6.917922,
       107.614828,
-      "Bahçe · Bandung Cathedral ile arası yürüyerek 840 m."
+      "Bahçe · Bandung Katedrali ile arası yürüyerek 840 m."
      ],
      [
       "RTH Sempadan Jalan Citarum",
       -6.905716,
       107.621378,
-      "Park · Bandung Cathedral ile arası yürüyerek 2,2 km."
+      "Park · Bandung Katedrali ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -509,19 +527,19 @@
       "Pasar Cikapundung",
       -6.919009,
       107.608713,
-      "Pazar · Bandung Cathedral ile arası yürüyerek 1,1 km."
+      "Pazar · Bandung Katedrali ile arası yürüyerek 1,1 km."
      ],
      [
       "Pasar Cihapit",
       -6.908523,
       107.622478,
-      "Pazar · Bandung Cathedral ile arası yürüyerek 1,9 km."
+      "Pazar · Bandung Katedrali ile arası yürüyerek 1,9 km."
      ],
      [
       "Heritage The Factory Outlet",
       -6.905684,
       107.617044,
-      "Mağaza · Bandung Cathedral ile arası yürüyerek 1,7 km."
+      "Mağaza · Bandung Katedrali ile arası yürüyerek 1,7 km."
      ]
     ]
    ]
@@ -552,19 +570,19 @@
       "Gezi noktası · Monumen Kapal Selam (KRI Pasopati (410)) ile arası yürüyerek 910 m."
      ],
      [
-      "Tugu Pahlawan & Museum Sepuluh November",
+      "Kahramanlar Anıtı",
       -7.2455,
       112.7378,
       "Müze · Monumen Kapal Selam (KRI Pasopati (410)) ile arası yürüyerek 3,8 km."
      ],
      [
-      "Muhammad Cheng Hoo Mosque",
+      "Cheng Ho Camii",
       -7.251944,
       112.746667,
       "İbadethane · Monumen Kapal Selam (KRI Pasopati (410)) ile arası yürüyerek 2,3 km."
      ],
      [
-      "Masjid Ampel",
+      "Ampel Camii",
       -7.23031,
       112.743,
       "İbadethane · Monumen Kapal Selam (KRI Pasopati (410)) ile arası yürüyerek 4,9 km."
@@ -676,6 +694,12 @@
       -7.256854,
       112.737504,
       "Park · Monumen Kapal Selam (KRI Pasopati (410)) ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Surabaya Hayvanat Bahçesi",
+      -7.295833,
+      112.736111,
+      "Park · Surabaya Cathedral (Katedral Hati Kudus Yesus) ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -709,7 +733,7 @@
   "city": "Denpasar",
   "about": "Bali’nin müzesi, tapınakları ve geleneksel pazarlarıyla günlük hayatın döndüğü merkezi.",
   "tour": [
-   "Bali Museum",
+   "Bali Müzesi",
    "Pura Maospahit"
   ],
   "groups": [
@@ -718,46 +742,58 @@
     "#1565C0",
     [
      [
-      "Bali Museum",
+      "Bali Müzesi",
       -8.6575,
       115.218528,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Bajra Sandhi Monument",
+      "Bajra Sandhi Anıtı",
       -8.671667,
       115.233889,
-      "Anıt · Bali Museum ile arası yürüyerek 3,2 km."
+      "Anıt · Kutsal Ruh Katedrali ile arası yürüyerek 730 m."
      ],
      [
       "Pura Maospahit",
       -8.653794,
       115.210089,
-      "İbadethane · Bali Museum ile arası yürüyerek 1,7 km."
+      "İbadethane · Bali Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
-      "Holy Spirit Cathedral",
+      "Kutsal Ruh Katedrali",
       -8.674019,
       115.229851,
-      "İbadethane · Bali Museum ile arası yürüyerek 3,0 km."
+      "İbadethane · Bali Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Sidik Jari Museum",
       -8.6633,
       115.2404,
-      "Müze · Bali Museum ile arası yürüyerek 3,3 km."
+      "Müze · Kutsal Ruh Katedrali ile arası yürüyerek 2,4 km."
      ],
      [
       "Alun-Alun Puputan",
       -8.657139,
       115.21767,
-      "Gezi noktası · Bali Museum ile arası yürüyerek 250 m."
+      "Gezi noktası · Bali Müzesi ile arası yürüyerek 250 m."
      ],
      [
       "Pura Agung Jagatnata",
       -8.6566,
       115.2188,
-      "Gezi noktası · Bali Museum ile arası yürüyerek 160 m."
+      "Gezi noktası · Bali Müzesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Le Mayeur Müzesi",
+      -8.67501,
+      115.263727,
+      "Müze · Sanur Beach ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Sakenan Tapınağı",
+      -8.725129,
+      115.2294,
+      "Gezi noktası · Sanur Beach ile arası yürüyerek 49,2 km."
      ]
     ]
    ],
@@ -769,25 +805,25 @@
       "Atoom Bara",
       -8.655272,
       115.212081,
-      "Restoran · Bali Museum ile arası yürüyerek 890 m."
+      "Restoran · Bali Müzesi ile arası yürüyerek 890 m."
      ],
      [
       "Ayam Taliwang",
       -8.669226,
       115.212956,
-      "Restoran · Bali Museum ile arası yürüyerek 2,0 km."
+      "Restoran · Bali Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Warung Wardani",
       -8.651106,
       115.215829,
-      "Restoran · Bali Museum ile arası yürüyerek 1,1 km."
+      "Restoran · Bali Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Hanamasa",
       -8.665953,
       115.233566,
-      "Restoran · Bali Museum ile arası yürüyerek 2,6 km."
+      "Restoran · Bali Müzesi ile arası yürüyerek 2,6 km."
      ]
     ]
    ],
@@ -799,19 +835,19 @@
       "Bali Bakery",
       -8.661188,
       115.239937,
-      "Kafe · Bali Museum ile arası yürüyerek 3,2 km."
+      "Kafe · Kutsal Ruh Katedrali ile arası yürüyerek 2,6 km."
      ],
      [
       "Batan Poh Cafe",
       -8.657115,
       115.229888,
-      "Kafe · Bali Museum ile arası yürüyerek 1,4 km."
+      "Kafe · Bali Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Roti Babi Queen",
       -8.662435,
       115.216708,
-      "Fırın · Bali Museum ile arası yürüyerek 700 m."
+      "Fırın · Bali Müzesi ile arası yürüyerek 700 m."
      ]
     ]
    ],
@@ -823,7 +859,7 @@
       "Sanur Beach",
       -8.683333,
       115.266667,
-      "Plaj · Bali Museum ile arası yürüyerek 7,7 km."
+      "Plaj · Kutsal Ruh Katedrali ile arası yürüyerek 4,7 km."
      ]
     ]
    ],
@@ -835,19 +871,19 @@
       "Anugrah park",
       -8.671482,
       115.215447,
-      "Park · Bali Museum ile arası yürüyerek 1,9 km."
+      "Park · Bali Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "halaman cave",
       -8.673248,
       115.217823,
-      "Park · Bali Museum ile arası yürüyerek 1,9 km."
+      "Park · Bali Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "park hayam wuruk",
       -8.658028,
       115.224073,
-      "Park · Bali Museum ile arası yürüyerek 900 m."
+      "Park · Bali Müzesi ile arası yürüyerek 900 m."
      ]
     ]
    ],
@@ -859,19 +895,19 @@
       "Suci Sari Jaya Market",
       -8.659104,
       115.214546,
-      "Pazar · Bali Museum ile arası yürüyerek 610 m."
+      "Pazar · Bali Müzesi ile arası yürüyerek 610 m."
      ],
      [
       "Pasar Badung",
       -8.656543,
       115.212432,
-      "Pazar · Bali Museum ile arası yürüyerek 940 m."
+      "Pazar · Bali Müzesi ile arası yürüyerek 940 m."
      ],
      [
       "Pasar Sesetan Kaja",
       -8.675889,
       115.21681,
-      "Pazar · Bali Museum ile arası yürüyerek 2,4 km."
+      "Pazar · Bali Müzesi ile arası yürüyerek 2,4 km."
      ]
     ]
    ]

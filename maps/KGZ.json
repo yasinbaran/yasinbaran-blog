@@ -4,10 +4,10 @@
     "#1565C0",
     [
       [
-        "National Historical Museum",
+        "Kırgızistan Ulusal Tarih Müzesi",
         42.87773,
         74.60383,
-        "Gezi noktası · Ala-Too Square ile arası yürüyerek 320 m."
+        "Gezi noktası · Ala-Too Meydanı ile arası yürüyerek 320 m."
       ],
       [
         "Russian Orthodox Cathedral",
@@ -22,34 +22,40 @@
         "Gezi noktası · Theater Square ile arası yürüyerek 400 m."
       ],
       [
-        "M V Frunze Museum",
-        42.88139,
-        74.61082,
-        "Gezi noktası · Fine Arts Museum \"Gapar Aitiev\" ile arası yürüyerek 370 m."
+        "Frunze Müzesi",
+        42.880469,
+        74.605442,
+        "Gezi noktası · Fine Arts Museum \"Gapar Aitiev\" ile arası yürüyerek 660 m."
       ],
       [
         "Toktogul literature and art museum",
         42.872457,
         74.601814,
-        "Müze · Ala-Too Square ile arası yürüyerek 620 m."
+        "Müze · Ala-Too Meydanı ile arası yürüyerek 620 m."
       ],
       [
         "House-museum S.A. Chuikov",
         42.865699,
         74.610295,
-        "Müze · Ala-Too Square ile arası yürüyerek 1,8 km."
+        "Müze · Ala-Too Meydanı ile arası yürüyerek 1,8 km."
       ],
       [
         "Мемориальный дом-музей О.М.Мануйловой",
         42.873287,
         74.608219,
-        "Müze · Ala-Too Square ile arası yürüyerek 810 m."
+        "Müze · Ala-Too Meydanı ile arası yürüyerek 810 m."
       ],
       [
         "Memorial of Kyrgyz-Russian Friendship",
         42.876778,
         74.602023,
-        "Sanat galerisi · Ala-Too Square ile arası yürüyerek 170 m."
+        "Sanat galerisi · Ala-Too Meydanı ile arası yürüyerek 170 m."
+      ],
+      [
+        "Bişkek Merkez Camii",
+        42.883566,
+        74.619954,
+        "İbadethane · Victory Square ile arası yürüyerek 860 m."
       ]
     ]
   ],
@@ -61,7 +67,7 @@
         "Buffet",
         42.874351,
         74.602806,
-        "Restoran · Ala-Too Square ile arası yürüyerek 350 m."
+        "Restoran · Ala-Too Meydanı ile arası yürüyerek 350 m."
       ],
       [
         "Cyclone",
@@ -79,7 +85,7 @@
         "Grenki",
         42.871974,
         74.6103,
-        "Restoran · Ala-Too Square ile arası yürüyerek 1,0 km."
+        "Restoran · Ala-Too Meydanı ile arası yürüyerek 1,0 km."
       ],
       [
         "Oasis Azian Doner and Kabab",
@@ -97,7 +103,7 @@
         "NY Pizza",
         42.875028,
         74.6,
-        "Restoran · Ala-Too Square ile arası yürüyerek 480 m."
+        "Restoran · Ala-Too Meydanı ile arası yürüyerek 480 m."
       ]
     ]
   ],
@@ -115,19 +121,19 @@
         "Cooksoo",
         42.874911,
         74.604882,
-        "Kafe · Ala-Too Square ile arası yürüyerek 280 m."
+        "Kafe · Ala-Too Meydanı ile arası yürüyerek 280 m."
       ],
       [
         "Usta",
         42.873845,
         74.602189,
-        "Kafe · Ala-Too Square ile arası yürüyerek 420 m."
+        "Kafe · Ala-Too Meydanı ile arası yürüyerek 420 m."
       ],
       [
         "Caravan-saray",
         42.873358,
         74.602312,
-        "Kafe · Ala-Too Square ile arası yürüyerek 460 m."
+        "Kafe · Ala-Too Meydanı ile arası yürüyerek 460 m."
       ]
     ]
   ],
@@ -136,10 +142,10 @@
     "#F57C00",
     [
       [
-        "Ala-Too Square",
+        "Ala-Too Meydanı",
         42.876389,
         74.603889,
-        "Gezi noktası · National Historical Museum ile arası yürüyerek 320 m."
+        "Gezi noktası · Kırgızistan Ulusal Tarih Müzesi ile arası yürüyerek 320 m."
       ],
       [
         "Victory Square",
@@ -157,13 +163,13 @@
         "Panfilov Park",
         42.879195,
         74.599802,
-        "Park · National Historical Museum ile arası yürüyerek 420 m."
+        "Park · Kırgızistan Ulusal Tarih Müzesi ile arası yürüyerek 420 m."
       ],
       [
         "Central Square",
         42.878201,
         74.605435,
-        "Park · National Historical Museum ile arası yürüyerek 140 m."
+        "Park · Kırgızistan Ulusal Tarih Müzesi ile arası yürüyerek 140 m."
       ],
       [
         "Chyngyz Aitmatov park",
@@ -181,7 +187,7 @@
         "Элдер достугу сквери",
         42.877808,
         74.602173,
-        "Park · National Historical Museum ile arası yürüyerek 170 m."
+        "Park · Kırgızistan Ulusal Tarih Müzesi ile arası yürüyerek 170 m."
       ]
     ]
   ],
@@ -196,7 +202,7 @@
         "Alışveriş · Theater Square ile arası yürüyerek 340 m."
       ],
       [
-        "Osh Bazaar",
+        "Oş Pazarı",
         42.875,
         74.5697,
         "Alışveriş · Panfilov Park ile arası yürüyerek 2,9 km."
@@ -205,7 +211,7 @@
         "Raritet",
         42.876719,
         74.605005,
-        "Kitapçı · Ala-Too Square ile arası yürüyerek 120 m."
+        "Kitapçı · Ala-Too Meydanı ile arası yürüyerek 120 m."
       ]
     ]
   ]

@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Metropolitan Cathedral",
+        "Asunción Katedrali",
         -25.2813,
         -57.6328,
         "Gezi noktası · Teatro Municipal ile arası yürüyerek 310 m."
@@ -13,16 +13,16 @@
         "Teatro Municipal",
         -25.281214,
         -57.634949,
-        "Gezi noktası · Metropolitan Cathedral ile arası yürüyerek 310 m."
+        "Gezi noktası · Asunción Katedrali ile arası yürüyerek 310 m."
       ],
       [
-        "Centro Cultural El Cabildo",
+        "Cumhuriyet Kültür Merkezi",
         -25.279853,
         -57.633728,
-        "Gezi noktası · Metropolitan Cathedral ile arası yürüyerek 210 m."
+        "Gezi noktası · Asunción Katedrali ile arası yürüyerek 210 m."
       ],
       [
-        "Casa de la Independencia",
+        "Bağımsızlık Evi",
         -25.280637,
         -57.636249,
         "Gezi noktası · Teatro Municipal ile arası yürüyerek 160 m."
@@ -40,7 +40,7 @@
         "Gezi noktası · monumento Ferrocarril Carlos Antonio Lopez ile arası yürüyerek 130 m."
       ],
       [
-        "Palacio de López",
+        "López Sarayı",
         -25.277824,
         -57.637606,
         "Gezi noktası · Plaza Mariscal Francisco Solano López ile arası yürüyerek 280 m."
@@ -61,7 +61,19 @@
         "Loma San Jerónimo",
         -25.277432,
         -57.646155,
-        "Gezi noktası · Palacio de López ile arası yürüyerek 1,1 km."
+        "Gezi noktası · López Sarayı ile arası yürüyerek 1,1 km."
+      ],
+      [
+        "Ulusal Kahramanlar Panteonu",
+        -25.282227,
+        -57.635179,
+        "Gezi noktası · Plaza de los Héroes ile arası yürüyerek 70 m."
+      ],
+      [
+        "Asunción Ulusal Güzel Sanatlar Müzesi",
+        -25.2887,
+        -57.6212,
+        "Gezi noktası · Cultural Center of Spain Juan de Salazar ile arası yürüyerek 1,2 km."
       ]
     ]
   ],
@@ -103,7 +115,7 @@
         "Munich",
         -25.282192,
         -57.632888,
-        "Restoran · Metropolitan Cathedral ile arası yürüyerek 170 m."
+        "Restoran · Asunción Katedrali ile arası yürüyerek 170 m."
       ]
     ]
   ],
@@ -115,7 +127,7 @@
         "Café Martinez",
         -25.283351,
         -57.632931,
-        "Kafe · Metropolitan Cathedral ile arası yürüyerek 300 m."
+        "Kafe · Asunción Katedrali ile arası yürüyerek 300 m."
       ],
       [
         "Medialunas Calentitas",
@@ -151,7 +163,7 @@
         "monumento Ferrocarril Carlos Antonio Lopez",
         -25.283788,
         -57.630077,
-        "Anıt · Metropolitan Cathedral ile arası yürüyerek 480 m."
+        "Anıt · Asunción Katedrali ile arası yürüyerek 480 m."
       ],
       [
         "Monumento al Arpa Paraguaya",
@@ -193,7 +205,7 @@
         "Plaza de La Independencia",
         -25.280858,
         -57.633634,
-        "Park · Metropolitan Cathedral ile arası yürüyerek 120 m."
+        "Park · Asunción Katedrali ile arası yürüyerek 120 m."
       ]
     ]
   ],
