@@ -214,7 +214,7 @@
       "Gezi noktası · Unfinished Obelisk ile arası yürüyerek 6,1 km."
      ],
      [
-      "Seheyl Island",
+      "Seheyl Adası",
       24.06,
       32.871111,
       "Gezi noktası · Unfinished Obelisk ile arası yürüyerek 4,0 km."
@@ -230,6 +230,18 @@
       24.0847,
       32.8867,
       "Müze · Unfinished Obelisk ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Philae Tapınağı",
+      24.025764,
+      32.8842,
+      "İbadethane · Seheyl Adası ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ],
+     [
+      "Eski Asvan Barajı",
+      24.0339,
+      32.8658,
+      "Gezi noktası · Philae Tapınağı ile kuş uçuşu yaklaşık 2,1 km mesafede."
      ]
     ]
    ],
@@ -348,7 +360,7 @@
   "about": "Kayıtbay Kalesi ve yeni kütüphanesiyle Akdeniz limanı.",
   "tour": [
    "Yeni İskenderiye Kütüphanesi",
-   "Alexandria National Museum"
+   "İskenderiye Ulusal Müzesi"
   ],
   "groups": [
    [
@@ -362,13 +374,13 @@
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Alexandria National Museum",
+      "İskenderiye Ulusal Müzesi",
       31.2011,
       29.9132,
       "Müze · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 1,5 km."
      ],
      [
-      "Graeco-Roman Museum",
+      "Greko-Romen Müzesi",
       31.1993,
       29.9069,
       "Müze · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 1,4 km."
@@ -383,19 +395,25 @@
       "Kayıtbay Kalesi",
       31.213,
       29.8852,
-      "Tarihî yapı · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 4,6 km."
+      "Tarihî yapı · Kom el-Dikka ile arası yürüyerek 4,6 km."
      ],
      [
       "Ebu’l-Abbas el-Mürsî Camii",
       31.205609,
       29.882246,
-      "İbadethane · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 3,4 km."
+      "İbadethane · Kom el-Dikka ile arası yürüyerek 3,3 km."
      ],
      [
       "Pompey's Pillar",
       31.182494,
       29.896453,
-      "Gezi noktası · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 4,0 km."
+      "Gezi noktası · Kom el-Dikka ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Kom eş-Şukafa Yeraltı Mezarları",
+      31.186944,
+      29.904722,
+      "Gezi noktası · Kom el-Dikka ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -467,7 +485,7 @@
       "Double decker bus ride along the Corniche",
       31.208812,
       29.882288,
-      "Seyir noktası · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 3,8 km."
+      "Seyir noktası · Kom el-Dikka ile arası yürüyerek 3,8 km."
      ],
      [
       "Swan Lake",
@@ -515,7 +533,7 @@
       "Bab Omar Pasha Produce, Poultry, and Fish",
       31.189529,
       29.901507,
-      "Pazar · Yeni İskenderiye Kütüphanesi ile arası yürüyerek 3,1 km."
+      "Pazar · Kom el-Dikka ile arası yürüyerek 970 m."
      ],
      [
       "Kamal hamode antiques",

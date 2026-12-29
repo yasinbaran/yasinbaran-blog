@@ -10,10 +10,10 @@
         "Tarih ve kültür · Rajiv Chowk Central Park ile arası yürüyerek 1,3 km."
       ],
       [
-        "National Museum",
+        "Hindistan Ulusal Müzesi",
         28.611915,
         77.219639,
-        "Müze · India Gate ile arası yürüyerek 1,4 km."
+        "Müze · Hindistan Kapısı ile arası yürüyerek 1,4 km."
       ],
       [
         "Madame Tussauds Delhi",
@@ -43,7 +43,7 @@
         "Museum of Musical Instruments",
         28.624262,
         77.231237,
-        "Müze · India Gate ile arası yürüyerek 1,7 km."
+        "Müze · Hindistan Kapısı ile arası yürüyerek 1,7 km."
       ],
       [
         "The Attic",
@@ -62,6 +62,30 @@
         28.618814,
         77.207285,
         "Müze · Sacred Heart Catholic Cathedral ile arası yürüyerek 1,4 km."
+      ],
+      [
+        "Kızıl Kale",
+        28.655833,
+        77.240278,
+        "Tarihî yapı · Samy Shradhanand Statue ile arası yürüyerek 1,4 km."
+      ],
+      [
+        "Cuma Camii",
+        28.650833,
+        77.233056,
+        "Gezi noktası · Samy Shradhanand Statue ile arası yürüyerek 1,2 km."
+      ],
+      [
+        "Purana Kila",
+        28.609444,
+        77.244167,
+        "Gezi noktası · Statue of Subhas Chandra Bose ile arası yürüyerek 2,2 km."
+      ],
+      [
+        "Humayun Türbesi",
+        28.593264,
+        77.250602,
+        "Gezi noktası · Purana Kila ile arası yürüyerek 2,8 km."
       ]
     ]
   ],
@@ -142,16 +166,16 @@
     "#F57C00",
     [
       [
-        "India Gate",
+        "Hindistan Kapısı",
         28.6129,
         77.2295,
-        "Manzara · National Museum ile arası yürüyerek 1,4 km."
+        "Manzara · Hindistan Ulusal Müzesi ile arası yürüyerek 1,4 km."
       ],
       [
         "Statue of Subhas Chandra Bose",
         28.612843,
         77.231135,
-        "Anıt · India Gate ile arası yürüyerek 260 m."
+        "Anıt · Hindistan Kapısı ile arası yürüyerek 260 m."
       ],
       [
         "Dandi March Statue (11 Murthi)",

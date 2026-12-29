@@ -61,6 +61,10 @@ def guides():
         else:
             groups = [group for city in guide.get('maps', []) for group in city.get('groups', [])]
         check(groups, where + 'haritada durak yok')
+        named = {place[0] for group in groups for place in group[2]}
+        for day in guide.get('days', []):
+            if guide.get('atlasFile') and day[0].split(',')[0] == guide['maps'][0]['city']:
+                check(set(day[1:3]) <= named, where + 'günlük öneri haritada yok: ' + ' / '.join(day[1:3]))
         for _, color, places in groups:
             check(re.fullmatch(r'#[0-9A-Fa-f]{6}', color), where + 'renk hatalı ' + color)
             for name, lat, lng, _ in places:

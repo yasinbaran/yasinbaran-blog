@@ -4,7 +4,7 @@
   "about": "Motosiklet akışı, savaş müzesi ve Ben Thanh Pazarı’yla güneyin metropolü.",
   "tour": [
    "Yeniden Birleşme Sarayı",
-   "War Remnants Museum"
+   "Savaş Kalıntıları Müzesi"
   ],
   "groups": [
    [
@@ -18,13 +18,13 @@
       "Tarihî yapı · Şehir turunun başlangıcı."
      ],
      [
-      "War Remnants Museum",
+      "Savaş Kalıntıları Müzesi",
       10.7795,
       106.692,
       "Müze · Yeniden Birleşme Sarayı ile arası yürüyerek 980 m."
      ],
      [
-      "Notre Dame Cathedral",
+      "Saygon Notre-Dame Bazilikası",
       10.77977,
       106.69904,
       "İbadethane · Yeniden Birleşme Sarayı ile arası yürüyerek 700 m."
@@ -36,7 +36,7 @@
       "Müze · Yeniden Birleşme Sarayı ile arası yürüyerek 620 m."
      ],
      [
-      "Saigon Opera House",
+      "Saygon Operası",
       10.776522,
       106.703094,
       "Tiyatro · Yeniden Birleşme Sarayı ile arası yürüyerek 1,2 km."
@@ -52,6 +52,12 @@
       10.7875,
       106.7051,
       "Müze · Yeniden Birleşme Sarayı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Thiên Hậu Tapınağı",
+      10.75291,
+      106.66117,
+      "İbadethane · Twenty-Three September Park ile arası yürüyerek 4,5 km."
      ]
     ]
    ],
@@ -117,7 +123,7 @@
       "Cảng Tôn Thất Thuyết (Bến 42C)",
       10.752867,
       106.704664,
-      "Liman · Yeniden Birleşme Sarayı ile arası yürüyerek 3,9 km."
+      "Liman · Twenty-Three September Park ile arası yürüyerek 2,8 km."
      ],
      [
       "Vinhomes Central Park Marina",
@@ -162,7 +168,7 @@
     "#D81B60",
     [
      [
-      "Ben Thanh Market",
+      "Bến Thành Pazarı",
       10.77252,
       106.69806,
       "Pazar · Yeniden Birleşme Sarayı ile arası yürüyerek 890 m."

@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Havana Cathedral",
+        "Havana Katedrali",
         23.141381,
         -82.351917,
         "Gezi noktası · Parque Cervantes ile arası yürüyerek 280 m."
@@ -13,7 +13,7 @@
         "Plaza de Armas",
         23.14023,
         -82.34952,
-        "Gezi noktası · Havana Cathedral ile arası yürüyerek 390 m."
+        "Gezi noktası · Havana Katedrali ile arası yürüyerek 390 m."
       ],
       [
         "Museo Nacional de Bellas Artes",
@@ -28,13 +28,13 @@
         "Gezi noktası · Dark Chamber ile arası yürüyerek 330 m."
       ],
       [
-        "The Royal Force Castle",
+        "Real Fuerza Kalesi",
         23.141131,
         -82.349653,
         "Gezi noktası · Plaza de Armas ile arası yürüyerek 250 m."
       ],
       [
-        "Museum of the Revolution",
+        "Devrim Müzesi",
         23.141667,
         -82.356667,
         "Gezi noktası · Parque Cervantes ile arası yürüyerek 460 m."
@@ -52,10 +52,10 @@
         "Gezi noktası · Parque Cristo ile arası yürüyerek 680 m."
       ],
       [
-        "Fortaleza de San Carlos de la Cabaña",
+        "La Cabaña Kalesi",
         23.14745,
         -82.35037,
-        "Gezi noktası · Parque Cristo ile arası yürüyerek 18,4 km."
+        "Gezi noktası · National Capitol Building ile arası yürüyerek 18,2 km."
       ],
       [
         "National Museum of Fine Arts (World art building)",
@@ -68,6 +68,18 @@
         23.137371,
         -82.349954,
         "Gezi noktası · Dark Chamber ile arası yürüyerek 180 m."
+      ],
+      [
+        "Havana Büyük Tiyatrosu",
+        23.136828,
+        -82.359604,
+        "Gezi noktası · National Capitol Building ile arası yürüyerek 220 m."
+      ],
+      [
+        "Morro Kalesi",
+        23.150417,
+        -82.356667,
+        "Gezi noktası · National Capitol Building ile arası yürüyerek 18,4 km."
       ]
     ]
   ],
@@ -187,7 +199,7 @@
         "Parque Cervantes",
         23.140064,
         -82.35388,
-        "Park · Havana Cathedral ile arası yürüyerek 280 m."
+        "Park · Havana Katedrali ile arası yürüyerek 280 m."
       ]
     ]
   ],

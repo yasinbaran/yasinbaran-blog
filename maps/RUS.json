@@ -5,9 +5,9 @@
     [
       [
         "Kızıl Meydan",
-        55.7525,
-        37.623,
-        "Tarih ve kültür · Grand Kremlin Square ile arası yürüyerek 1,7 km."
+        55.7541,
+        37.6202,
+        "Tarih ve kültür · Grand Kremlin Square ile arası yürüyerek 1,4 km."
       ],
       [
         "Kremlin",
@@ -62,6 +62,30 @@
         55.756326,
         37.617177,
         "Müze · Kremlin ile arası yürüyerek 890 m."
+      ],
+      [
+        "Tretyakov Galerisi",
+        55.741389,
+        37.620864,
+        "Müze · Tainitsky Garden ile arası yürüyerek 2,0 km."
+      ],
+      [
+        "Aziz Vasil Katedrali",
+        55.7525,
+        37.623056,
+        "İbadethane · Alarm Bell Tower ile arası yürüyerek 240 m."
+      ],
+      [
+        "Puşkin Müzesi",
+        55.747029,
+        37.606029,
+        "Müze · Amusement Palace ile arası yürüyerek 1,1 km."
+      ],
+      [
+        "Kurtarıcı İsa Katedrali",
+        55.744444,
+        37.605556,
+        "İbadethane · Puşkin Müzesi ile arası yürüyerek 510 m."
       ]
     ]
   ],
@@ -115,7 +139,7 @@
         "Kurnik",
         55.755152,
         37.622032,
-        "Kafe · Kızıl Meydan ile arası yürüyerek 430 m."
+        "Kafe · Kızıl Meydan ile arası yürüyerek 420 m."
       ],
       [
         "Tutti Frutti",
@@ -145,7 +169,7 @@
         "Zaryadye Seyir Köprüsü",
         55.7525,
         37.629,
-        "Manzara · Kızıl Meydan ile arası yürüyerek 580 m."
+        "Manzara · Kızıl Meydan ile arası yürüyerek 720 m."
       ],
       [
         "Alarm Bell Tower",
@@ -175,7 +199,7 @@
         "Grand Kremlin Square",
         55.751224,
         37.620631,
-        "Park · Kızıl Meydan ile arası yürüyerek 1,7 km."
+        "Park · Kızıl Meydan ile arası yürüyerek 1,4 km."
       ],
       [
         "Tainitsky Garden",

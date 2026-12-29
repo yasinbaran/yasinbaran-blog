@@ -62,6 +62,30 @@
         56.949015,
         24.110071,
         "Müze · Bastejkalns Park ile arası yürüyerek 390 m."
+      ],
+      [
+        "Aziz Petrus Kilisesi",
+        56.9475,
+        24.109444,
+        "İbadethane · Museum of Decorative Arts and Design ile arası yürüyerek 150 m."
+      ],
+      [
+        "Letonya İşgal Müzesi",
+        56.946944,
+        24.106389,
+        "Müze · Museum of barricaces of 1991 ile arası yürüyerek 240 m."
+      ],
+      [
+        "Riga Katedrali",
+        56.949167,
+        24.104444,
+        "İbadethane · Museum of the history of Riga and navigation ile arası yürüyerek 150 m."
+      ],
+      [
+        "Özgürlük Anıtı",
+        56.951556,
+        24.113222,
+        "Anıt · Riga Canal parks ile arası yürüyerek 100 m."
       ]
     ]
   ],
@@ -152,6 +176,12 @@
         56.943195,
         24.121932,
         "Seyir noktası · Latvian National Museum of Natural History ile arası yürüyerek 900 m."
+      ],
+      [
+        "Barut Kulesi",
+        56.95125,
+        24.108667,
+        "Seyir noktası · Bastejkalns Park ile arası yürüyerek 260 m."
       ]
     ]
   ],
@@ -196,7 +226,7 @@
     "#D81B60",
     [
       [
-        "Central Market",
+        "Riga Merkez Çarşısı",
         56.943962,
         24.116728,
         "Pazar · Latvian National Museum of Natural History ile arası yürüyerek 780 m."

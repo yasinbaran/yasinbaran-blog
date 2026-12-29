@@ -12041,15 +12041,39 @@
       },
       {
         "city": "Bath",
-        "count": 22
+        "count": 23,
+        "top": [
+          "The Circus",
+          "Jane Austen Merkezi",
+          "Herschel Astronomi Müzesi",
+          "Roma Hamamları",
+          "Pulteney Köprüsü",
+          "Prior Park Bahçesi"
+        ]
       },
       {
         "city": "York",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Ulusal Demiryolları Müzesi",
+          "York Katedrali",
+          "Shambles",
+          "Jorvik Viking Merkezi",
+          "York Kale Müzesi",
+          "York Surları"
+        ]
       },
       {
         "city": "Liverpool",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Liverpool Katedrali",
+          "Liverpool Metropoliten Katedrali",
+          "Walker Sanat Galerisi",
+          "Dünya Müzesi",
+          "Albert Dock",
+          "Uluslararası Kölelik Müzesi"
+        ]
       }
     ],
     "region": "Avrupa",
@@ -13804,7 +13828,15 @@
     "maps": [
       {
         "city": "Buenos Aires",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Recoleta Mezarlığı",
+          "El Ateneo Grand Splendid",
+          "Teatro Colón",
+          "Buenos Aires Katedrali",
+          "Plaza de Mayo",
+          "Puente de la Mujer"
+        ]
       },
       {
         "city": "Mendoza",
@@ -14005,7 +14037,15 @@
     "maps": [
       {
         "city": "Sidney",
-        "count": 35
+        "count": 38,
+        "top": [
+          "Sydney Harbour Bridge",
+          "Sidney Opera Binası",
+          "Kraliyet Botanik Bahçesi",
+          "Yeni Güney Galler Sanat Galerisi",
+          "Hyde Park",
+          "Avustralya Müzesi"
+        ]
       },
       {
         "city": "Melbourne",
@@ -14750,7 +14790,15 @@
     "maps": [
       {
         "city": "Rio de Janeiro",
-        "count": 34
+        "count": 40,
+        "top": [
+          "Valongo Rıhtımı",
+          "Rio de Janeiro Katedrali",
+          "Şeker Dağı",
+          "Copacabana",
+          "Rodrigo de Freitas Gölü",
+          "Kurtarıcı İsa Heykeli"
+        ]
       },
       {
         "city": "São Paulo",
@@ -15140,7 +15188,15 @@
     "maps": [
       {
         "city": "Toronto",
-        "count": 34
+        "count": 39,
+        "top": [
+          "Toronto Adaları",
+          "CN Tower",
+          "Kraliyet Ontario Müzesi",
+          "Bata Ayakkabı Müzesi",
+          "Casa Loma",
+          "Aga Khan Müzesi"
+        ]
       },
       {
         "city": "Vancouver",
@@ -15271,11 +15327,27 @@
     "maps": [
       {
         "city": "Pekin",
-        "count": 34
+        "count": 36,
+        "top": [
+          "Yasak Şehir",
+          "Tiananmen Meydanı",
+          "Çin Ulusal Müzesi",
+          "Jingshan Parkı",
+          "Beihai Parkı",
+          "Gök Tapınağı"
+        ]
       },
       {
         "city": "Şanghay",
-        "count": 21
+        "count": 23,
+        "top": [
+          "Yeşim Buda Tapınağı",
+          "Jing’an Tapınağı",
+          "Nanjing Caddesi",
+          "Şanghay Müzesi",
+          "Yuyuan Bahçesi",
+          "Doğu İncisi Kulesi"
+        ]
       },
       {
         "city": "Xi'an",
@@ -15833,7 +15905,7 @@
       [
         "Havana",
         "Plaza de Armas",
-        "Havana Cathedral",
+        "Havana Katedrali",
         "2026’da yakıt sıkıntısı ve uzun elektrik kesintileri yaşandı, gitmeden durumu öğren. Eski kentin en yaşlı meydanından başla. Taş sokaklardan geçip asimetrik çan kuleli barok katedralin meydanına çık."
       ],
       [
@@ -15844,7 +15916,7 @@
       ],
       [
         "Havana",
-        "Fortaleza de San Carlos de la Cabaña",
+        "La Cabaña Kalesi",
         "Castillo de la punta Malecón",
         "Körfezin karşı yakasındaki 18. yüzyıl kalesine araçla geç. Dönüşte Malecón’un başladığı noktada dalgaları izle."
       ]
@@ -15855,7 +15927,15 @@
     "maps": [
       {
         "city": "Havana",
-        "count": 32
+        "count": 34,
+        "top": [
+          "Havana Büyük Tiyatrosu",
+          "Devrim Müzesi",
+          "Havana Katedrali",
+          "Real Fuerza Kalesi",
+          "Morro Kalesi",
+          "La Cabaña Kalesi"
+        ]
       },
       {
         "city": "Trinidad",
@@ -16342,11 +16422,27 @@
       },
       {
         "city": "Asvan",
-        "count": 20
+        "count": 22,
+        "top": [
+          "Kubbet el-Hawa",
+          "Elefantin",
+          "Nübye Müzesi",
+          "Seheyl Adası",
+          "Philae Tapınağı",
+          "Eski Asvan Barajı"
+        ]
       },
       {
         "city": "İskenderiye",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Kayıtbay Kalesi",
+          "Ebu’l-Abbas el-Mürsî Camii",
+          "Kom eş-Şukafa Yeraltı Mezarları",
+          "Greko-Romen Müzesi",
+          "İskenderiye Ulusal Müzesi",
+          "Yeni İskenderiye Kütüphanesi"
+        ]
       },
       {
         "city": "Hurgada",
@@ -16450,7 +16546,7 @@
       [
         "Tallinn",
         "Viru Gate",
-        "St. Olaf's church",
+        "Aziz Olaf Kilisesi",
         "İkiz kuleli kapıdan surların içine gir. Pikk Sokağı’nı izleyerek kuleli kiliseye ulaş ve açıksa merdivenlerle yukarı çık."
       ],
       [
@@ -16466,7 +16562,15 @@
     "maps": [
       {
         "city": "Tallinn",
-        "count": 35
+        "count": 37,
+        "top": [
+          "Toompea Kalesi",
+          "Aleksandr Nevski Katedrali",
+          "Azize Meryem Katedrali",
+          "Aziz Nikola Kilisesi",
+          "Aziz Olaf Kilisesi",
+          "Kadriorg Sarayı"
+        ]
       },
       {
         "city": "Tartu",
@@ -17579,8 +17683,8 @@
     "days": [
       [
         "Yeni Delhi",
-        "India Gate",
-        "National Museum",
+        "Hindistan Kapısı",
+        "Hindistan Ulusal Müzesi",
         "Savaş anıtını sabah serinliğinde gör. Tören bulvarı yönünde ilerleyip İndus uygarlığı buluntularının sergilendiği müzeye geç."
       ],
       [
@@ -17602,15 +17706,39 @@
     "maps": [
       {
         "city": "Yeni Delhi",
-        "count": 35
+        "count": 39,
+        "top": [
+          "Kızıl Kale",
+          "Cuma Camii",
+          "Hindistan Ulusal Müzesi",
+          "Hindistan Kapısı",
+          "Purana Kila",
+          "Humayun Türbesi"
+        ]
       },
       {
         "city": "Agra",
-        "count": 21
+        "count": 21,
+        "top": [
+          "Tac Mahal",
+          "Agra Kalesi",
+          "Cuma Camii",
+          "Mirza Gıyas Bey Türbesi",
+          "Chini Ka Rauza",
+          "Mehtab Bagh"
+        ]
       },
       {
         "city": "Jaipur",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Amber Kalesi",
+          "Su Sarayı",
+          "Rüzgâr Sarayı",
+          "Jantar Mantar, Jaipur",
+          "Şehir Sarayı",
+          "Albert Hall Museum"
+        ]
       },
       {
         "city": "Varanasi",
@@ -18651,7 +18779,15 @@
     "maps": [
       {
         "city": "Seul",
-        "count": 34
+        "count": 38,
+        "top": [
+          "Gyeongbokgung Sarayı",
+          "Changdeokgung Sarayı",
+          "Jongmyo Tapınağı",
+          "Namdaemun Kapısı",
+          "Namsan Seul Kulesi",
+          "Kore Ulusal Müzesi"
+        ]
       },
       {
         "city": "Busan",
@@ -19353,8 +19489,8 @@
     "days": [
       [
         "Vilnius",
-        "Vilnius Cathedral",
-        "Gediminas Tower",
+        "Vilnius Katedrali",
+        "Gediminas Kulesi",
         "Meydandaki ayrı çan kulesini ve katedralin şapelini gör. Tepeye yürüyerek ya da asansörle çıkıp kiremit çatılara bak."
       ],
       [
@@ -19376,7 +19512,15 @@
     "maps": [
       {
         "city": "Vilnius",
-        "count": 36
+        "count": 39,
+        "top": [
+          "Şafak Kapısı",
+          "Azize Anna Kilisesi",
+          "Vilnius Katedrali",
+          "Gediminas Kulesi",
+          "Üç Haç Tepesi",
+          "Aziz Petrus ve Pavlus Kilisesi"
+        ]
       },
       {
         "city": "Kaunas",
@@ -19430,7 +19574,7 @@
       ],
       [
         "Riga",
-        "Central Market",
+        "Riga Merkez Çarşısı",
         "Riga Panorama",
         "Zeplin hangarlarının çatılarıyla kurulan pavyonlarda füme balık ve peynir tat. Yakındaki Bilimler Akademisi’nin terasından şehre bak."
       ]
@@ -19441,7 +19585,15 @@
     "maps": [
       {
         "city": "Riga",
-        "count": 33
+        "count": 38,
+        "top": [
+          "Riga Merkez Çarşısı",
+          "Aziz Petrus Kilisesi",
+          "Letonya İşgal Müzesi",
+          "Riga Katedrali",
+          "Barut Kulesi",
+          "Özgürlük Anıtı"
+        ]
       },
       {
         "city": "Sigulda",
@@ -19855,7 +20007,15 @@
     "maps": [
       {
         "city": "Meksiko",
-        "count": 32
+        "count": 36,
+        "top": [
+          "Ulusal Antropoloji Müzesi",
+          "Chapultepec Kalesi",
+          "Palacio de Bellas Artes",
+          "Meksiko Metropolitan Katedrali",
+          "Templo Mayor",
+          "Ulusal Saray"
+        ]
       },
       {
         "city": "Oaxaca",
@@ -20430,7 +20590,15 @@
     "maps": [
       {
         "city": "Kuala Lumpur",
-        "count": 34
+        "count": 38,
+        "top": [
+          "Malezya İslam Sanatları Müzesi",
+          "Malezya Ulusal Camii",
+          "Merdeka Meydanı",
+          "Jamek Camii",
+          "Kuala Lumpur Kulesi",
+          "Petronas İkiz Kuleleri"
+        ]
       },
       {
         "city": "George Town",
@@ -21234,11 +21402,27 @@
     "maps": [
       {
         "city": "Lima",
-        "count": 35
+        "count": 41,
+        "top": [
+          "San Francisco Bazilikası ve Manastırı",
+          "Lima Katedrali",
+          "Plaza Mayor",
+          "İtalyan Sanatı Müzesi",
+          "Larco Müzesi",
+          "Huaca Pucllana"
+        ]
       },
       {
         "city": "Cusco",
-        "count": 23
+        "count": 26,
+        "top": [
+          "Qenko",
+          "Sacsayhuamán",
+          "Cusco Katedrali",
+          "Plaza de Armas",
+          "Compañía de Jesús Kilisesi",
+          "Coricancha"
+        ]
       },
       {
         "city": "Arequipa",
@@ -21844,11 +22028,27 @@
     "maps": [
       {
         "city": "Moskova",
-        "count": 34
+        "count": 38,
+        "top": [
+          "Tretyakov Galerisi",
+          "Aziz Vasil Katedrali",
+          "Kızıl Meydan",
+          "Kremlin",
+          "Puşkin Müzesi",
+          "Kurtarıcı İsa Katedrali"
+        ]
       },
       {
         "city": "Sankt Petersburg",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Petro ve Pavel Kalesi",
+          "Ermitaj Müzesi",
+          "Saint Isaac Katedrali",
+          "Kazan Katedrali",
+          "Kanlı Kurtarıcı Kilisesi",
+          "Rus Devlet Müzesi"
+        ]
       },
       {
         "city": "Kazan",
@@ -24467,7 +24667,7 @@
       ],
       [
         "Hanoi",
-        "Temple of Literature",
+        "Edebiyat Tapınağı",
         "St. Joseph's Cathedral",
         "1070’te kurulan Konfüçyüs tapınağında doktora stellerini gör. Araçla ya da yürüyerek 1886 tarihli katedrale geçip çevresindeki kafelerde mola ver."
       ],
@@ -24484,11 +24684,27 @@
     "maps": [
       {
         "city": "Hanoi",
-        "count": 32
+        "count": 36,
+        "top": [
+          "Ho Chi Minh Anıtmezarı",
+          "Tek Sütunlu Pagoda",
+          "Thăng Long İmparatorluk Kalesi",
+          "Edebiyat Tapınağı",
+          "Hỏa Lò Hapishanesi",
+          "Hoàn Kiếm Gölü"
+        ]
       },
       {
         "city": "Ho Chi Minh",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Savaş Kalıntıları Müzesi",
+          "Yeniden Birleşme Sarayı",
+          "Saygon Notre-Dame Bazilikası",
+          "Saygon Operası",
+          "Bến Thành Pazarı",
+          "Thiên Hậu Tapınağı"
+        ]
       },
       {
         "city": "Hoi An",
@@ -24719,7 +24935,7 @@
       [
         "Cape Town",
         "Nobel Square",
-        "Signal Hill Frame",
+        "Signal Hill",
         "Waterfront’ta ülkenin dört Nobel Barış Ödülü sahibinin heykellerini gör. Gün batımı için araçla Signal Hill’e çık."
       ]
     ],
@@ -24729,7 +24945,15 @@
     "maps": [
       {
         "city": "Cape Town",
-        "count": 27
+        "count": 31,
+        "top": [
+          "Zeitz MOCAA",
+          "Castle of Good Hope",
+          "Iziko Güney Afrika Müzesi",
+          "Signal Hill",
+          "Masa Dağı",
+          "Kirstenbosch Botanik Bahçesi"
+        ]
       },
       {
         "city": "Johannesburg",

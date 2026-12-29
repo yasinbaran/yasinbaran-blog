@@ -240,7 +240,7 @@ def city_cover(code, guide, city):
 
 
 # Karadan gidilmeyen duraklar ve aralar: "araçla git" yerine tekne yazar.
-BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', ('Luksor Tapınağı', 'Memnon Heykelleri')}
+BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', ('Luksor Tapınağı', 'Memnon Heykelleri')}
 
 
 def city_article(code, guide, city, groups, dil):
@@ -264,10 +264,12 @@ def city_article(code, guide, city, groups, dil):
             return t('Sonraki durağa tekneyle geçilir')
         if legs[i] and legs[i] <= WALK:
             return t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil))
-        if legs[i]:
-            return t('Sonraki durak {km} uzakta, araçla git', km=far_text(legs[i], dil))
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
-        return t('Sonraki durak kuş uçuşu {km} uzakta, araçla git', km=far_text(round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10, dil))
+        bird = round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10
+        # Yürüyüş yolu çok dolanıyorsa araç başka yerden gider (Havana'da liman tüneli); o sayı araca uymaz.
+        if legs[i] and legs[i] < 4 * bird:
+            return t('Sonraki durak {km} uzakta, araçla git', km=far_text(legs[i], dil))
+        return t('Sonraki durak kuş uçuşu {km} uzakta, araçla git', km=far_text(bird, dil))
     visited = any(row['name'] == city for row in guide.get('visitedPlaces', []))
     out = ['<header><small>%s · %s</small><h1>%s</h1><p>%s</p></header>' % (
         t('GEZDİM') + ' · ' + escape(country) if visited else escape(country), t('{n} NOKTA', n=len(places)), escape(t('{city} gezilecek yerler', city=name)), escape(info['intro'][dil.lang]))]
