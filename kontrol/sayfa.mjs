@@ -142,6 +142,9 @@ try{
     await until('şehir sayfası eksik',`document.querySelectorAll('.city-stops li').length===6&&document.querySelectorAll('#haritalar .leaflet-marker-icon').length>5&&!!document.querySelector('.trip-open')?.checkVisibility()&&!!document.querySelector('#oneriler form')`);
     if(await run('document.documentElement.scrollWidth>innerWidth'))errors.push(where+': yatay taşma');
     if(await run(`location.search!==''||document.querySelector('h1').textContent===''`))errors.push(where+': harita adresi değiştirdi');
+    // Açılırken okunan her dosya, internetsiz kayda girenler arasında olmalı.
+    const missing=await run(`(()=>{const box=document.querySelector('#cevrimdisi'),root=new URL(document.querySelector('script[src*="kaydet.js"]').src),kept=new Set([...document.querySelectorAll('link[href],script[src],img[src],a[download]')].map(e=>e.src||e.href));for(const f of box.dataset.files.split(' '))kept.add(new URL(f,root).href);return !document.querySelector('.save-page')?'düğme yok':performance.getEntriesByType('resource').map(e=>e.name).filter(u=>u.startsWith(location.origin)&&!u.includes('/api/')&&!kept.has(u)).join(' ')})()`);
+    if(missing)errors.push(where+': internetsiz kayıtta eksik: '+missing);
   }
   await open('rehber/italya.html?sehir=Roma',true);
   await until('ülke sayfasında şehir sayfası bağlantısı yok',`!!document.querySelector('.city-about a[href="../sehir/roma.html"]')`);
@@ -211,7 +214,7 @@ try{
     const next=await run(`document.querySelectorAll('.trip-name')[1].textContent`);
     await click('.trip-visit');
     await until('gezilen durak düşmedi',trip+`===5&&document.querySelector('.trip-next .trip-name').textContent===${JSON.stringify(next)}`);
-    await open(lang+'sehir/floransa.html',true);
+    await open(lang+'sehir/paris.html',true);
     where+=' (internetsiz)';
     if(!await run(`document.querySelectorAll('a').length===1&&document.querySelector('a').getAttribute('href')==='/${saved}'`))errors.push(where+': kayıtlı sayfaların listesi çıkmadı');
     down=false;
@@ -222,6 +225,27 @@ try{
     await until('kayıt silinmedi',`Promise.all([caches.keys(),navigator.serviceWorker.getRegistrations()]).then(([a,b])=>!a.length&&!b.length)`);
     await click('.trip-wipe');
   }
+  // Durakları başka dosyadan gelen şehirler de internetsiz açılır, kayıtlılar listelenir.
+  const others=['sehir/floransa.html','de/sehir/paris.html','sehir/perast.html'];
+  for(const file of others){
+    await open(file,true);
+    await until('kaydetme düğmesi yok',`!!document.querySelector('.save-page')`);
+    await click('.save-page');
+    await until('sayfa kaydedilmedi',`!!document.querySelector('#cevrimdisi .link')`);
+  }
+  down=true;server.closeAllConnections();
+  await send('Network.setCacheDisabled',{cacheDisabled:true});
+  for(const file of others){
+    await open(file,true);
+    where+=' (internetsiz)';
+    await until('duraklar veya harita iğneleri gelmedi',`document.querySelectorAll('.city-stops li').length===6&&document.querySelectorAll('#haritalar .leaflet-marker-icon').length>5&&document.querySelector('figure img').naturalWidth>0`);
+  }
+  await open('sehir/paris.html',true);
+  if(await run(`document.querySelectorAll('a').length`)!==others.length)errors.push('internetsiz: kayıtlı sayfaların listesi eksik');
+  down=false;
+  await send('Network.setCacheDisabled',{cacheDisabled:false});
+  await open('sehir/floransa.html',true);
+  await run(`caches.keys().then(names=>Promise.all(names.map(name=>caches.delete(name)))).then(()=>navigator.serviceWorker.getRegistration()).then(found=>found?.unregister())`);
   // Her ülkenin ilk ve son şehrinde rota kurulur, --hepsi ile bütün şehirlerde. Otel şehrin ortasında sayılır.
   let trips=0;
   for(const file of readdirSync(join(site,'rehber')).filter(name=>name.endsWith('.html'))){

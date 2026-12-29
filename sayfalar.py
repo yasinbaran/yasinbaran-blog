@@ -239,8 +239,7 @@ def city_cover(code, guide, city):
     return guide, code
 
 
-# Okurun cihazına kaydedip internetsiz açabildiği sayfalar. guides.json içinde durakları olmayan şehir için sehirler/ dosyası da gerekir.
-OFFLINE = {'ITA/Roma'}
+ISLANDS = {'Perast'}  # Yürüyüş yolu olmayan durakları ada olan şehirler.
 
 
 def city_article(code, guide, city, groups, dil):
@@ -264,6 +263,8 @@ def city_article(code, guide, city, groups, dil):
             return t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil))
         if legs[i]:
             return t('Sonraki durak {km} uzakta, araçla git', km=far_text(legs[i], dil))
+        if city in ISLANDS:
+            return t('Sonraki durağa tekneyle geçilir')
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
         return t('Sonraki durak kuş uçuşu {km} uzakta, araçla git', km=far_text(round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10, dil))
     visited = any(row['name'] == city for row in guide.get('visitedPlaces', []))
@@ -272,8 +273,10 @@ def city_article(code, guide, city, groups, dil):
     photo, image = city_cover(code, guide, city)
     out.append('<figure><img src="%scovers/%s.webp" alt="%s"><figcaption>%s · %s · %s</figcaption></figure>' % (
         root, image, escape(name + ' · ' + country), link(photo['photo'], t('Fotoğraf') + ' · ' + photo['author']), link(photo['licenseUrl'], photo['license']), t('Wikimedia Commons, web için boyutlandırıldı')))
-    if code + '/' + city in OFFLINE:
-        out.append('<div id="cevrimdisi" data-files="guides.json yuru/%s.json"></div>' % code)
+    # kaydet.js bunları da saklar: travel.js şehir sayfasında hangi veriyi okuyorsa o.
+    row, first = next(row for row in guide['maps'] if row['city'] == city), guide['maps'][0]['city'] == city
+    files = ['guides.json', 'yuru/%s.json' % code] + (['maps/%s.json' % code] if guide.get('atlasFile') else []) + (['sehirler/%s.json' % code] if not row.get('groups') and not (guide.get('atlasFile') and first) else []) + (['google/%s.json' % code] if row.get('list') else [])
+    out.append('<div id="cevrimdisi" data-files="%s"></div>' % ' '.join(files))
     out.append('<section id="duraklar"><h2>%s</h2><p>%s</p><ol class="city-stops">' % (
         t('Öne çıkan {n} durak, yürüyüş sırasıyla' if len(walked) == len(legs) else 'Öne çıkan {n} durak, gezi sırasıyla', n=len(order)), lead + (' ' + t('Mesafeler gerçek yürüyüş yolundan, süreler molasız ve düz yola göredir.') if walked else '')))
     eats = [stop for stop, (kind, _) in places.items() if kind in ('Yeme içme', 'Kahve ve tatlı')]
@@ -296,9 +299,9 @@ def city_article(code, guide, city, groups, dil):
         if rows:
             out.append('<ul class="city-list">%s</ul>' % ''.join('<li><strong>%s</strong><span>%s · %s</span></li>' % (place(eat), t(places[eat][1][3].split(' · ')[0]), '%s: %s' % (place(order[i]), far_text(away, dil))) for (away, i), eat in rows))
     out.append('<p class="stop-links">%s</p></section>' % t('Yürüyüş mesafesi en yakın öne çıkan durağa göredir. Yerler açık harita verilerinden derlendi, gitmeden önce açık olduklarını kontrol et.'))
-    around = lambda row: t('merkezde') if row['near'][city] < 1 else t('merkeze {km} km', km=int(row['near'][city] + .5))
+    around = lambda row: t('merkezde') if row['near'][city] < 1 else t('merkeze yoldan {km} km', km=int(row['yol'][city] + .5)) if row['yol'][city] else t('merkeze kuş uçuşu {km} km', km=int(row['near'][city] + .5))
     osm = link('https://www.openstreetmap.org/copyright', t('OpenStreetMap katkıcıları'))
-    near = lambda folder: sorted((row for row in json.loads((ROOT / folder / (code + '.json')).read_text(encoding='utf-8')) if city in row['near']), key=lambda row: row['near'][city])
+    near = lambda folder: sorted((row for row in json.loads((ROOT / folder / (code + '.json')).read_text(encoding='utf-8')) if city in row['near']), key=lambda row: 0 if row['near'][city] < 1 else row['yol'][city] or row['near'][city])
     routes = near('rotalar') if guide.get('routes') else []
     if routes:
         out.append('<section id="rotalar"><h2>%s</h2><ul class="city-list">%s</ul><p class="stop-links">%s © %s, ODbL 1.0</p></section>' % (t('Yakındaki rotalar'), ''.join(
@@ -340,8 +343,7 @@ def generate_cities(template, out, guides, dil=Dil()):
         head += '\n  ' + data('Article', prefix + path, title, dil, trail=[(country, SITE + prefix + 'rehber/' + slug(guide['name']) + '.html')], description=summary, image=SITE + share, about={'@type': 'City', 'name': name}, dateModified=info['checked'])
         page = fill(template, title, summary, head, city_article(code, guide, city, groups, dil), dil.guide_words(code, guide, []) if dil.base else None, 'data-code="%s" data-city="%s"' % (code, escape(city)))
         page = page.replace('<a href="../kesifler.html#rehberler">' + dil.t('← Ülke rehberleri') + '</a>', '<a href="../rehber/%s.html">← %s</a>' % (slug(guide['name']), escape(country)), 1)
-        if key in OFFLINE:
-            page = page.replace('</main><script', '</main><script src="../' + dil.base + 'kaydet.js" defer></script><script', 1)
+        page = page.replace('</main><script', '</main><script src="../' + dil.base + 'kaydet.js" defer></script><script', 1)
         (Path(out) / path).write_text(page, encoding='utf-8')
         made[path] = info['checked']
     return made

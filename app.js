@@ -18,7 +18,9 @@ window.tDetail = text => {
   const [, kind, rest] = text.match(/^(.+?) · (.+)$/) || [];
   if (!window.DIL[kind]) return "";
   const far = rest.match(/^(.+) ile kuş uçuşu yaklaşık ([\d,]+ k?m) mesafede\.$/), near = rest.match(/^(.+) ile aynı rotaya ekleyebilirsin\.$/);
-  const more = far ? t("{place} ile kuş uçuşu yaklaşık {km} mesafede.", {place: t(far[1]), km: tNumber(far[2])}) :
+  const walk = rest.match(/^(.+) ile arası yürüyerek ([\d,]+ k?m)\.$/);
+  const more = walk ? t("{place} ile arası yürüyerek {km}.", {place: t(walk[1]), km: tNumber(walk[2])}) :
+    far ? t("{place} ile kuş uçuşu yaklaşık {km} mesafede.", {place: t(far[1]), km: tNumber(far[2])}) :
     near ? t("{place} ile aynı rotaya ekleyebilirsin.", {place: t(near[1])}) : tText(rest);
   return t(kind) + (more ? " · " + more : "");
 };

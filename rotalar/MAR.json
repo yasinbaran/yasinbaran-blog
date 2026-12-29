@@ -1,1 +1,4 @@
-[{"name":"Tissouka Dağı patikası","kind":"Yürüyüş","place":"Şafşavan","km":2.7,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"tissouka-dagi-patikasi.gpx","osm":[],"near":{"Şafşavan":2.7},"ways":[1239716661]},{"name":"Lakraa Dağı patikası","kind":"Yürüyüş","place":"Şafşavan çevresi","km":4.6,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"lakraa-dagi-patikasi.gpx","osm":[],"near":{"Şafşavan":10.7},"ways":[1014016098]}]
+[
+{"name":"Tissouka Dağı patikası","kind":"Yürüyüş","place":"Şafşavan","km":2.7,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"tissouka-dagi-patikasi.gpx","osm":[],"near":{"Şafşavan":2.7},"ways":[1239716661],"yol":{"Şafşavan":null}},
+{"name":"Lakraa Dağı patikası","kind":"Yürüyüş","place":"Şafşavan çevresi","km":4.6,"loop":false,"note":"Dağ yürüyüşü. Havayı ve patikanın açık olup olmadığını önceden kontrol et.","file":"lakraa-dagi-patikasi.gpx","osm":[],"near":{"Şafşavan":10.7},"ways":[1014016098],"yol":{"Şafşavan":38.3}}
+]

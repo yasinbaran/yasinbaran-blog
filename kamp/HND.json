@@ -1,4 +1,4 @@
 [
-{"name": "Sin Rumbo Mountain Getaway", "kind": "Kamp", "at": [14.15, -87.00337], "near": {"Tegucigalpa": 22.1}},
-{"name": "Cusuco campground", "kind": "Kamp", "at": [15.49717, -88.21267], "near": {"San Pedro Sula": 19.0}}
+{"name": "Sin Rumbo Mountain Getaway", "kind": "Kamp", "at": [14.15, -87.00337], "near": {"Tegucigalpa": 22.1}, "yol": {"Tegucigalpa": 33.7}},
+{"name": "Cusuco campground", "kind": "Kamp", "at": [15.49717, -88.21267], "near": {"San Pedro Sula": 19.0}, "yol": {"San Pedro Sula": 33.2}}
 ]

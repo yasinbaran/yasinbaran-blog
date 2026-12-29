@@ -1,14 +1,14 @@
 [
-{"name": "Zona de Agrement „Ciocârlia”", "kind": "Kamp", "at": [47.08164, 28.82717], "near": {"Kişinev": 6.5}},
-{"name": "Pensiunea „Turnul Alb”", "kind": "Kamp", "at": [46.87722, 28.77085], "near": {"Kişinev": 16.9}},
-{"name": "Zona Camping „Sănătate Bună\"", "kind": "Kamp", "at": [47.05475, 28.77412], "near": {"Kişinev": 5.5}},
-{"name": "Tortuga Camping & Fishing", "kind": "Kamp", "at": [46.98151, 28.79057], "near": {"Kişinev": 5.6}},
-{"name": "Camping & Fishing", "kind": "Kamp", "at": [46.98443, 28.7511], "near": {"Kişinev": 7.5}},
-{"name": "Parcul Verde Eco-Camp", "kind": "Kamp", "at": [47.15785, 28.73824], "near": {"Kişinev": 16.5}},
-{"name": "Weeking", "kind": "Kamp", "at": [46.8302, 29.61629], "near": {"Tiraspol": 0.8, "Bender": 10.2}},
-{"name": "Skala River Retreat", "kind": "Kamp", "at": [46.74797, 29.67197], "near": {"Tiraspol": 10.6, "Bender": 16.8}},
-{"name": "Camping Bacota", "kind": "Kamp", "at": [47.299, 28.96287], "near": {"Orhei": 13.7}},
-{"name": "Vila Roz Camping", "kind": "Kamp", "at": [47.30982, 28.98515], "near": {"Orhei": 14.3}},
-{"name": "„Pensiunea din Holercani” Î.S.", "kind": "Kamp", "at": [47.29586, 29.08976], "near": {"Orhei": 22.0}},
-{"name": "Pensiunea „Trei Păstori”", "kind": "Kamp", "at": [47.53325, 28.63459], "near": {"Orhei": 22.4}}
+{"name": "Zona de Agrement „Ciocârlia”", "kind": "Kamp", "at": [47.08164, 28.82717], "near": {"Kişinev": 6.5}, "yol": {"Kişinev": 10.4}},
+{"name": "Pensiunea „Turnul Alb”", "kind": "Kamp", "at": [46.87722, 28.77085], "near": {"Kişinev": 16.9}, "yol": {"Kişinev": 20.1}},
+{"name": "Zona Camping „Sănătate Bună\"", "kind": "Kamp", "at": [47.05475, 28.77412], "near": {"Kişinev": 5.5}, "yol": {"Kişinev": 7.6}},
+{"name": "Tortuga Camping & Fishing", "kind": "Kamp", "at": [46.98151, 28.79057], "near": {"Kişinev": 5.6}, "yol": {"Kişinev": 7.6}},
+{"name": "Camping & Fishing", "kind": "Kamp", "at": [46.98443, 28.7511], "near": {"Kişinev": 7.5}, "yol": {"Kişinev": 14.1}},
+{"name": "Parcul Verde Eco-Camp", "kind": "Kamp", "at": [47.15785, 28.73824], "near": {"Kişinev": 16.5}, "yol": {"Kişinev": 24.3}},
+{"name": "Weeking", "kind": "Kamp", "at": [46.8302, 29.61629], "near": {"Tiraspol": 0.8, "Bender": 10.2}, "yol": {"Bender": 12.4, "Tiraspol": 1.1}},
+{"name": "Skala River Retreat", "kind": "Kamp", "at": [46.74797, 29.67197], "near": {"Tiraspol": 10.6, "Bender": 16.8}, "yol": {"Bender": 26.2, "Tiraspol": 14.6}},
+{"name": "Camping Bacota", "kind": "Kamp", "at": [47.299, 28.96287], "near": {"Orhei": 13.7}, "yol": {"Orhei": 25.4}},
+{"name": "Vila Roz Camping", "kind": "Kamp", "at": [47.30982, 28.98515], "near": {"Orhei": 14.3}, "yol": {"Orhei": 27.0}},
+{"name": "„Pensiunea din Holercani” Î.S.", "kind": "Kamp", "at": [47.29586, 29.08976], "near": {"Orhei": 22.0}, "yol": {"Orhei": 40.1}},
+{"name": "Pensiunea „Trei Păstori”", "kind": "Kamp", "at": [47.53325, 28.63459], "near": {"Orhei": 22.4}, "yol": {"Orhei": 25.9}}
 ]

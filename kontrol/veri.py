@@ -116,6 +116,7 @@ def camps(code, where, cities):
         lat, lng = camp['at']
         check(camp['name'].strip() and camp['kind'] in ('Kamp', 'Kamp ve karavan', 'Karavan') and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'kamp bilgisi hatalı ' + camp['name'])
         check(camp['near'] and set(camp['near']) <= cities and all(0 <= away <= 25 for away in camp['near'].values()), where + 'kamp şehirleri hatalı ' + camp['name'])
+        check(set(camp.get('yol', {})) == set(camp['near']), where + 'yol mesafesi eksik, python3 yuruyus.py çalıştır ' + camp['name'])
 
 
 def routes(code, where, cities):
@@ -127,6 +128,7 @@ def routes(code, where, cities):
         check(abs(km - route['km']) < max(0.2, km * .02), where + 'rota uzunluğu dosyayla uyuşmuyor ' + route['name'])
         check(route['kind'] in ('Yürüyüş', 'Bisiklet', 'Koşu') and route['note'], where + 'rota bilgisi eksik ' + route['name'])
         check(set(route['near']) <= cities and all(0 <= away <= 15 for away in route['near'].values()), where + 'rota şehirleri hatalı ' + route['name'])
+        check(set(route.get('yol', {})) == set(route['near']), where + 'yol mesafesi eksik, python3 yuruyus.py çalıştır ' + route['name'])
         check('opendatacommons.org/licenses/odbl' in text, where + 'GPX içinde lisans yok ' + route['file'])
 
 

@@ -1,6 +1,6 @@
 [
-{"name": "Camping Sukuta", "kind": "Kamp", "at": [13.4193, -16.71582], "near": {"Banjul": 15.5, "Serekunda": 5.0, "Bakau": 7.5, "Brikama": 16.9, "Kololi": 2.8, "Tanji": 11.1}},
-{"name": "Mr. B's Hippie Camping", "kind": "Kamp", "at": [13.4811, -16.47293], "near": {"Banjul": 11.6, "Serekunda": 22.3, "Bakau": 21.9}},
-{"name": "Camping Sitaba", "kind": "Kamp", "at": [13.52653, -14.77004], "near": {"Janjanbureh": 2.1}},
-{"name": "Camping Bird Safari", "kind": "Kamp", "at": [13.54435, -14.79435], "near": {"Janjanbureh": 3.4}}
+{"name": "Camping Sukuta", "kind": "Kamp", "at": [13.4193, -16.71582], "near": {"Banjul": 15.5, "Serekunda": 5.0, "Bakau": 7.5, "Brikama": 16.9, "Kololi": 2.8, "Tanji": 11.1}, "yol": {"Bakau": 11.7, "Banjul": 18.0, "Brikama": 19.1, "Kololi": 5.1, "Serekunda": 6.1, "Tanji": 12.7}},
+{"name": "Mr. B's Hippie Camping", "kind": "Kamp", "at": [13.4811, -16.47293], "near": {"Banjul": 11.6, "Serekunda": 22.3, "Bakau": 21.9}, "yol": {"Bakau": 27.9, "Banjul": 15.9, "Serekunda": 28.2}},
+{"name": "Camping Sitaba", "kind": "Kamp", "at": [13.52653, -14.77004], "near": {"Janjanbureh": 2.1}, "yol": {"Janjanbureh": 2.9}},
+{"name": "Camping Bird Safari", "kind": "Kamp", "at": [13.54435, -14.79435], "near": {"Janjanbureh": 3.4}, "yol": {"Janjanbureh": 3.5}}
 ]

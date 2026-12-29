@@ -1,11 +1,11 @@
 [
-{"name": "Governor's Beach Camping Site", "kind": "Kamp", "at": [34.71882, 33.27165], "near": {"Limasol": 21.4}},
-{"name": "Trip Yard Camping Limassol", "kind": "Kamp", "at": [34.68083, 33.03875], "near": {"Limasol": 0.6}},
-{"name": "Trip Yard camping Paphos", "kind": "Kamp", "at": [34.7587, 32.41738], "near": {"Baf": 0.9}},
-{"name": "Kampi toy Kalogiroy", "kind": "Kamp ve karavan", "at": [34.92727, 32.83168], "near": {"Omodos": 9.0}},
-{"name": "Eco village", "kind": "Kamp", "at": [34.88856, 32.74766], "near": {"Omodos": 7.1}},
-{"name": "Troodos Camping Site", "kind": "Kamp", "at": [34.9303, 32.88397], "near": {"Omodos": 11.4}},
-{"name": "Adventure Mountain Park", "kind": "Kamp", "at": [34.95398, 32.96328], "near": {"Omodos": 18.3}},
-{"name": "Loumata camping site", "kind": "Kamp", "at": [34.92202, 32.88938], "near": {"Omodos": 11.0}},
-{"name": "Platania Camping Site Troodos", "kind": "Kamp", "at": [34.95159, 32.92667], "near": {"Omodos": 15.7}}
+{"name": "Governor's Beach Camping Site", "kind": "Kamp", "at": [34.71882, 33.27165], "near": {"Limasol": 21.4}, "yol": {"Limasol": 26.9}},
+{"name": "Trip Yard Camping Limassol", "kind": "Kamp", "at": [34.68083, 33.03875], "near": {"Limasol": 0.6}, "yol": {"Limasol": 1.0}},
+{"name": "Trip Yard camping Paphos", "kind": "Kamp", "at": [34.7587, 32.41738], "near": {"Baf": 0.9}, "yol": {"Baf": 1.3}},
+{"name": "Kampi toy Kalogiroy", "kind": "Kamp ve karavan", "at": [34.92727, 32.83168], "near": {"Omodos": 9.0}, "yol": {"Omodos": 21.1}},
+{"name": "Eco village", "kind": "Kamp", "at": [34.88856, 32.74766], "near": {"Omodos": 7.1}, "yol": {"Omodos": 13.7}},
+{"name": "Troodos Camping Site", "kind": "Kamp", "at": [34.9303, 32.88397], "near": {"Omodos": 11.4}, "yol": {"Omodos": 18.7}},
+{"name": "Adventure Mountain Park", "kind": "Kamp", "at": [34.95398, 32.96328], "near": {"Omodos": 18.3}, "yol": {"Omodos": 29.2}},
+{"name": "Loumata camping site", "kind": "Kamp", "at": [34.92202, 32.88938], "near": {"Omodos": 11.0}, "yol": {"Omodos": 17.4}},
+{"name": "Platania Camping Site Troodos", "kind": "Kamp", "at": [34.95159, 32.92667], "near": {"Omodos": 15.7}, "yol": {"Omodos": 26.3}}
 ]

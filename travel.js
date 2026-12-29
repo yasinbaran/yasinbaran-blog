@@ -151,6 +151,8 @@
   // Rota çizgisi indirilen GPX dosyasından okunur, haritayla dosya her zaman aynıdır.
   const KINDS={'Yürüyüş':'#2E7D32','Bisiklet':'#1565C0','Koşu':'#F57C00'};
   const kmText=km=>km.toLocaleString(siteLang,{minimumFractionDigits:1,maximumFractionDigits:1})+' km';
+  // Merkeze uzaklık: yolu biliniyorsa o, bilinmiyorsa kuş uçuşu.
+  const reach=(row,city)=>row.near[city]<1?0:row.yol?.[city]??row.near[city];
   async function routeMap(box,code,country,firstCity){
     const get=async path=>{const r=await fetch(root+'rotalar/'+path);if(!r.ok)throw new Error(path);return r};
     const routes=await (await get(code+'.json')).json();
@@ -166,6 +168,8 @@
     box.querySelector('.atlas-source').append(t('Rotalar yerinde denenmedi, gitmeden önce güncel durumu kontrol et. Rota verileri')+' © ',external('https://www.openstreetmap.org/copyright',t('OpenStreetMap katkıcıları')),' · ',external('https://opendatacommons.org/licenses/odbl/1-0/','ODbL 1.0'));
     const scope=box.querySelector('.route-scope'),atlas=box.querySelector('.atlas');
     let current,city;
+    // Yol mesafesi yuruyus.py ile toplanır, yolu bulunamayan yer için kuş uçuşu yazar.
+    const centreText=route=>route.near[city]<1?t('merkezde'):route.yol?.[city]?t('merkeze yoldan {km} km',{km:Math.round(route.yol[city])}):t('merkeze kuş uçuşu {km} km',{km:Math.round(route.near[city])});
     async function show(route,row){
       current=route;
       for(const b of list.children)b.toggleAttribute('aria-current',b===row);
@@ -193,7 +197,7 @@
     }
     // Şehir verilirse yalnızca 15 km çevresindeki rotalar, yakından uzağa listelenir.
     function draw(all){
-      const pool=all?routes:routes.filter(r=>r.near[city]!==undefined).sort((a,b)=>a.near[city]-b.near[city]);
+      const pool=all?routes:routes.filter(r=>r.near[city]!==undefined).sort((a,b)=>reach(a,city)-reach(b,city));
       const other=document.createElement('button');
       other.className='link';
       other.textContent=all?t('{city} çevresini göster',{city:tCity(city,code)}):t('Ülkedeki tüm rotalar')+' · '+routes.length;
@@ -217,7 +221,7 @@
             badge.style.background=KINDS[route.kind];badge.style.color=pinText(KINDS[route.kind]);
             badge.textContent=pool.indexOf(route)+1;
             text.className='atlas-label';
-            sub.textContent=[t(route.kind),kmText(route.km),all?tArea(route.place,code):route.near[city]<1?t('merkezde'):t('merkeze {km} km',{km:Math.round(route.near[city])})].join(' · ');
+            sub.textContent=[t(route.kind),kmText(route.km),all?tArea(route.place,code):centreText(route)].join(' · ');
             text.append(t(route.name),sub);
             row.append(badge,text);
             row.onclick=()=>show(route,row).catch(()=>{info.textContent=t('Rota yüklenemedi. Yeniden dene.')});
@@ -253,7 +257,7 @@
     function place(camp,number,all){
       const color=CAMPS[camp.kind],kind=t(camp.kind+' alanı'),at=camp.at.join(',');
       const [town,away]=all?Object.entries(camp.near).sort((a,b)=>a[1]-b[1])[0]:[city,camp.near[city]];
-      const facts=kind+' · '+t((all?'{city}':'şehir')+' merkezi'+(away<1?'nde':'ne {km} km'),{city:tCity(town,code),km:Math.round(away)});
+      const road=camp.yol?.[town], facts=kind+' · '+t((all?'{city}':'şehir')+' merkezi'+(away<1?'nde':road?'ne yoldan {km} km':'ne kuş uçuşu {km} km'),{city:tCity(town,code),km:Math.round(road||away)});
       const popup=document.createElement('div'),title=document.createElement('strong');
       title.textContent=camp.name;
       popup.append(title,document.createElement('br'),facts,document.createElement('br'),external('https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query:at}),t('Google Maps’te aç')),document.createElement('br'),external('https://www.google.com/maps/dir/?'+new URLSearchParams({api:'1',destination:at}),t('Yol tarifi al')));
@@ -278,7 +282,7 @@
     }
     // Rotalar gibi seçilen şehri izler, 25 km çevresindeki yerler yakından uzağa listelenir.
     function draw(all){
-      const pool=all?camps:camps.filter(c=>c.near[city]!==undefined).sort((a,b)=>a.near[city]-b.near[city]);
+      const pool=all?camps:camps.filter(c=>c.near[city]!==undefined).sort((a,b)=>reach(a,city)-reach(b,city));
       const other=document.createElement('button');
       other.textContent=all?t('{city} çevresini göster',{city:tCity(city,code)}):t('Ülkedeki tüm yerler')+' · '+camps.length;
       other.onclick=()=>draw(!all);

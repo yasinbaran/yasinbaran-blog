@@ -1,1 +1,3 @@
-[{"name":"Igaga","kind":"Yürüyüş","place":"Fianarantsoa","km":3.5,"loop":true,"note":"Fianarantsoa merkezine yaklaşık 1 km uzaklıkta.","file":"igaga.gpx","osm":[5835421],"near":{"Fianarantsoa":1.2}}]
+[
+{"name":"Igaga","kind":"Yürüyüş","place":"Fianarantsoa","km":3.5,"loop":true,"note":"Fianarantsoa merkezine yaklaşık 2 km uzaklıkta.","file":"igaga.gpx","osm":[5835421],"near":{"Fianarantsoa":1.2},"yol":{"Fianarantsoa":2.0}}
+]
