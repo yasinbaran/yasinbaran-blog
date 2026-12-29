@@ -3,8 +3,8 @@
   "city": "Tainan",
   "about": "Tapınakları, Hollanda kaleleri ve sokak yemekleriyle adanın eski başkenti.",
   "tour": [
-   "Chihkan Tower",
-   "National Museum of Taiwan Literature"
+   "Çihkan Kulesi",
+   "Tayvan Edebiyatı Müzesi"
   ],
   "groups": [
    [
@@ -12,46 +12,58 @@
     "#1565C0",
     [
      [
-      "Chihkan Tower",
+      "Çihkan Kulesi",
       22.99757,
       120.20254,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "National Museum of Taiwan Literature",
+      "Tayvan Edebiyatı Müzesi",
       22.99179,
       120.20437,
-      "Müze · Chihkan Tower ile arası yürüyerek 880 m."
+      "Müze · Çihkan Kulesi ile arası yürüyerek 880 m."
      ],
      [
-      "Confucius Temple",
+      "Tainan Konfüçyüs Tapınağı",
       22.9903,
       120.204,
-      "İbadethane · Chihkan Tower ile arası yürüyerek 1,2 km."
+      "İbadethane · Çihkan Kulesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Great South Gate",
       22.9869,
       120.204,
-      "Gezi noktası · Chihkan Tower ile arası yürüyerek 1,6 km."
+      "Gezi noktası · Çihkan Kulesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Sacrificial Rites Martial Temple",
       22.99655,
       120.20217,
-      "İbadethane · Chihkan Tower ile arası yürüyerek 220 m."
+      "İbadethane · Çihkan Kulesi ile arası yürüyerek 220 m."
      ],
      [
-      "Koxinga's Shrine",
+      "Koxinga Tapınağı",
       22.9878,
       120.2077,
-      "İbadethane · Chihkan Tower ile arası yürüyerek 1,5 km."
+      "İbadethane · Çihkan Kulesi ile arası yürüyerek 1,5 km."
      ],
      [
       "National Museum of Modern Art Tainan",
       22.990457,
       120.201593,
-      "Müze · Chihkan Tower ile arası yürüyerek 1,1 km."
+      "Müze · Çihkan Kulesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Zeelandia Kalesi",
+      23.001747,
+      120.160919,
+      "Tarihî yapı · Anping Port National Historical Scenic Area ile arası yürüyerek 990 m."
+     ],
+     [
+      "Ebedî Altın Kale",
+      22.988611,
+      120.160278,
+      "Tarihî yapı · Anping Port National Historical Scenic Area ile arası yürüyerek 2,1 km."
      ]
     ]
    ],
@@ -63,25 +75,25 @@
       "Du Hsiao Yueh",
       22.99226,
       120.20351,
-      "Restoran · Chihkan Tower ile arası yürüyerek 800 m."
+      "Restoran · Çihkan Kulesi ile arası yürüyerek 800 m."
      ],
      [
       "Da Dong Night Market",
       22.9825,
       120.21894,
-      "Restoran · Chihkan Tower ile arası yürüyerek 3,1 km."
+      "Restoran · Çihkan Kulesi ile arası yürüyerek 3,1 km."
      ],
      [
       "SongChun",
       22.998694,
       120.204676,
-      "Restoran · Chihkan Tower ile arası yürüyerek 480 m."
+      "Restoran · Çihkan Kulesi ile arası yürüyerek 480 m."
      ],
      [
       "A Xia Restaurant",
       22.994089,
       120.20368,
-      "Restoran · Chihkan Tower ile arası yürüyerek 580 m."
+      "Restoran · Çihkan Kulesi ile arası yürüyerek 580 m."
      ]
     ]
    ],
@@ -93,19 +105,19 @@
       "Pista Alcohol",
       22.995494,
       120.20391,
-      "Dondurmacı · Chihkan Tower ile arası yürüyerek 390 m."
+      "Dondurmacı · Çihkan Kulesi ile arası yürüyerek 390 m."
      ],
      [
       "setto salone",
       22.995479,
       120.204313,
-      "Kafe · Chihkan Tower ile arası yürüyerek 410 m."
+      "Kafe · Çihkan Kulesi ile arası yürüyerek 410 m."
      ],
      [
       "Wabi-ice",
       22.995005,
       120.203417,
-      "Dondurmacı · Chihkan Tower ile arası yürüyerek 460 m."
+      "Dondurmacı · Çihkan Kulesi ile arası yürüyerek 460 m."
      ]
     ]
    ],
@@ -117,13 +129,13 @@
       "Anping Port National Historical Scenic Area",
       22.998773,
       120.168468,
-      "Seyir noktası · Chihkan Tower ile arası yürüyerek 3,8 km."
+      "Seyir noktası · Çihkan Kulesi ile arası yürüyerek 3,8 km."
      ],
      [
       "Guizishan",
       22.977834,
       120.202773,
-      "Tepe · Chihkan Tower ile arası yürüyerek 2,6 km."
+      "Tepe · Çihkan Kulesi ile arası yürüyerek 2,6 km."
      ]
     ]
    ],
@@ -135,19 +147,19 @@
       "Tainan Park",
       23.0024,
       120.2116,
-      "Park · Chihkan Tower ile arası yürüyerek 1,6 km."
+      "Park · Çihkan Kulesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Thng Tik-Tsiong Memorial Park",
       22.992692,
       120.204934,
-      "Park · Chihkan Tower ile arası yürüyerek 880 m."
+      "Park · Çihkan Kulesi ile arası yürüyerek 880 m."
      ],
      [
       "Wu Garden",
       22.9942,
       120.206,
-      "Bahçe · Chihkan Tower ile arası yürüyerek 800 m."
+      "Bahçe · Çihkan Kulesi ile arası yürüyerek 800 m."
      ]
     ]
    ],
@@ -159,19 +171,19 @@
       "Tainan Flower Night Market",
       23.0107,
       120.2,
-      "Pazar · Chihkan Tower ile arası yürüyerek 2,0 km."
+      "Pazar · Çihkan Kulesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Hayashi Department Store",
       22.99171,
       120.2025,
-      "Alışveriş · Chihkan Tower ile arası yürüyerek 820 m."
+      "Alışveriş · Çihkan Kulesi ile arası yürüyerek 820 m."
      ],
      [
       "Far-East Department Store",
       22.99536,
       120.20601,
-      "Alışveriş · Chihkan Tower ile arası yürüyerek 730 m."
+      "Alışveriş · Çihkan Kulesi ile arası yürüyerek 730 m."
      ]
     ]
    ]

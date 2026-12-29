@@ -1,6 +1,6 @@
 // sayfalar.py içindeki slug ile aynı sonucu vermelidir.
 window.guideUrl = name => "rehber/" + name.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "")
-  .replaceAll("ı", "i").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
+  .replace(/[ıłøđ]/g, c => ({ ı: "i", ł: "l", ø: "o", đ: "d" })[c]).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
 
 // Çok dilli metinler. Başka dildeki sayfalarda sozluk.js önce yüklenir ve window.DIL sözlüğünü kurar.
 // Türkçe sayfalarda sözlük yoktur, metin olduğu gibi kalır.

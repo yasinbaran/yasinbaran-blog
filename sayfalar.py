@@ -30,7 +30,7 @@ PAGES = ('index', 'kesifler', 'projeler', 'about', 'gizlilik', 'gunluk', 'rehber
 def slug(name):
     """app.js içindeki guideUrl ile aynı sonucu vermelidir."""
     name = unicodedata.normalize('NFD', name.lower())
-    name = ''.join(c for c in name if not unicodedata.combining(c)).replace('ı', 'i')
+    name = ''.join(c for c in name if not unicodedata.combining(c)).translate(str.maketrans('ıłøđ', 'ilod'))
     return re.sub(r'[^a-z0-9]+', '-', name).strip('-')
 
 
@@ -240,7 +240,7 @@ def city_cover(code, guide, city):
 
 
 # Karadan gidilmeyen duraklar ve aralar: "araçla git" yerine tekne yazar.
-BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', ('Luksor Tapınağı', 'Memnon Heykelleri')}
+BOAT = {'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', ('Luksor Tapınağı', 'Memnon Heykelleri')}
 
 
 def city_article(code, guide, city, groups, dil):

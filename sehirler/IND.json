@@ -380,10 +380,10 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Durga Mandir",
+      "Durga Tapınağı",
       25.2886,
       82.9993,
-      "Gezi noktası · Gyanvapi Camii ile arası yürüyerek 3,5 km."
+      "Gezi noktası · Assi Ghat ile arası yürüyerek 1,0 km."
      ],
      [
       "Panchganga Ghat",
@@ -410,10 +410,34 @@
       "Gezi noktası · Gyanvapi Camii ile arası yürüyerek 2,7 km."
      ],
      [
-      "Bharat Mata Temple",
+      "Bharat Mata Tapınağı",
       25.31725,
       82.9893,
       "İbadethane · Gyanvapi Camii ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Dhamek Stupası",
+      25.3808,
+      83.0245,
+      "Gezi noktası · Panchganga Ghat ile arası yürüyerek 10,0 km."
+     ],
+     [
+      "Alemgir Camii",
+      25.31527,
+      83.01774,
+      "İbadethane · Panchganga Ghat ile arası yürüyerek 30 m."
+     ],
+     [
+      "Kashi Vishwanath Tapınağı",
+      25.310775,
+      83.010614,
+      "İbadethane · Gyanvapi Camii ile arası yürüyerek 630 m."
+     ],
+     [
+      "Ramnagar Kalesi",
+      25.269722,
+      83.024722,
+      "Tarihî yapı · Assi Ghat ile arası yürüyerek 4,2 km."
      ]
     ]
    ],
@@ -485,7 +509,7 @@
       "lotus lake",
       25.262798,
       82.989146,
-      "Su kıyısı · Gyanvapi Camii ile arası yürüyerek 6,7 km."
+      "Su kıyısı · Assi Ghat ile arası yürüyerek 4,1 km."
      ]
     ]
    ],
@@ -727,7 +751,7 @@
   "city": "Kolkata",
   "about": "Kitapçıları, tatlıcıları ve Victoria Memorial’ıyla doğunun kültür merkezi.",
   "tour": [
-   "Indian Museum",
+   "Hindistan Müzesi",
    "Tipu Sultan Mosque"
   ],
   "groups": [
@@ -736,46 +760,64 @@
     "#1565C0",
     [
      [
-      "Indian Museum",
+      "Hindistan Müzesi",
       22.558056,
       88.350833,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Howrah Bridge",
+      "Howrah Köprüsü",
       22.58527,
       88.34694,
-      "Gezi noktası · Indian Museum ile arası yürüyerek 3,7 km."
+      "Gezi noktası · Jorasanko Thakur Bari ile arası yürüyerek 1,6 km."
      ],
      [
       "Marble Palace",
       22.582378,
       88.360143,
-      "Müze · Indian Museum ile arası yürüyerek 3,6 km."
+      "Müze · Jorasanko Thakur Bari ile arası yürüyerek 480 m."
      ],
      [
       "Jorasanko Thakur Bari",
       22.585,
       88.3592,
-      "Tarihî yapı · Indian Museum ile arası yürüyerek 3,6 km."
+      "Tarihî yapı · Hindistan Müzesi ile arası yürüyerek 3,6 km."
      ],
      [
       "Lok Bhavan",
       22.567261,
       88.34752,
-      "Tarihî yapı · Indian Museum ile arası yürüyerek 1,2 km."
+      "Tarihî yapı · Hindistan Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Tipu Sultan Mosque",
       22.565518,
       88.352093,
-      "İbadethane · Indian Museum ile arası yürüyerek 1,1 km."
+      "İbadethane · Hindistan Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
-      "Nakhoda Masjid",
+      "Nakhoda Camii",
       22.576389,
       88.355833,
-      "İbadethane · Indian Museum ile arası yürüyerek 2,5 km."
+      "İbadethane · Hindistan Müzesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Dakshineswar Kali Tapınağı",
+      22.655,
+      88.357778,
+      "İbadethane · Jorasanko Thakur Bari ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Aziz Pavlus Katedrali",
+      22.54417,
+      88.34667,
+      "İbadethane · Maidan ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Victoria Anıtı",
+      22.5449,
+      88.3425,
+      "Anıt · Aziz Pavlus Katedrali ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -787,25 +829,25 @@
       "Shree Ram Dhaba",
       22.579333,
       88.358933,
-      "Restoran · Indian Museum ile arası yürüyerek 2,9 km."
+      "Restoran · Hindistan Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Sea Voi Eating House",
       22.573622,
       88.356364,
-      "Restoran · Indian Museum ile arası yürüyerek 2,1 km."
+      "Restoran · Hindistan Müzesi ile arası yürüyerek 2,1 km."
      ],
      [
       "Bharat Biryani",
       22.572111,
       88.352399,
-      "Restoran · Indian Museum ile arası yürüyerek 1,9 km."
+      "Restoran · Hindistan Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "Thakur Mahal",
       22.581007,
       88.35623,
-      "Restoran · Indian Museum ile arası yürüyerek 3,1 km."
+      "Restoran · Jorasanko Thakur Bari ile arası yürüyerek 790 m."
      ]
     ]
    ],
@@ -817,19 +859,19 @@
       "Paramount Juices & Shakes",
       22.574033,
       88.364555,
-      "Kafe · Indian Museum ile arası yürüyerek 2,9 km."
+      "Kafe · Hindistan Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Sen Sweets",
       22.564061,
       88.367962,
-      "Şekerleme dükkânı · Indian Museum ile arası yürüyerek 2,6 km."
+      "Şekerleme dükkânı · Hindistan Müzesi ile arası yürüyerek 2,6 km."
      ],
      [
       "KC Das Sweet Shop",
       22.565468,
       88.351509,
-      "Şekerleme dükkânı · Indian Museum ile arası yürüyerek 840 m."
+      "Şekerleme dükkânı · Hindistan Müzesi ile arası yürüyerek 840 m."
      ]
     ]
    ],
@@ -841,13 +883,13 @@
       "Rabindra Sarobar",
       22.511016,
       88.359706,
-      "Seyir noktası · Indian Museum ile arası yürüyerek 7,0 km."
+      "Seyir noktası · Aziz Pavlus Katedrali ile arası yürüyerek 5,6 km."
      ],
      [
       "Mirania Lake",
       22.534117,
       88.392295,
-      "Su kıyısı · Indian Museum ile arası yürüyerek 6,4 km."
+      "Su kıyısı · Aziz Pavlus Katedrali ile arası yürüyerek 6,0 km."
      ]
     ]
    ],
@@ -859,19 +901,19 @@
       "Maidan",
       22.551389,
       88.347222,
-      "Park · Indian Museum ile arası yürüyerek 970 m."
+      "Park · Hindistan Müzesi ile arası yürüyerek 970 m."
      ],
      [
       "Sradhananda Park",
       22.572368,
       88.36727,
-      "Park · Indian Museum ile arası yürüyerek 3,1 km."
+      "Park · Jorasanko Thakur Bari ile arası yürüyerek 2,2 km."
      ],
      [
       "Lebutala Children's Park",
       22.565854,
       88.3658,
-      "Park · Indian Museum ile arası yürüyerek 2,5 km."
+      "Park · Hindistan Müzesi ile arası yürüyerek 2,5 km."
      ]
     ]
    ],
@@ -883,19 +925,19 @@
       "Kole Market",
       22.566226,
       88.368203,
-      "Pazar · Indian Museum ile arası yürüyerek 3,0 km."
+      "Pazar · Hindistan Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "SS Hogg Market",
       22.560316,
       88.352255,
-      "Pazar · Indian Museum ile arası yürüyerek 410 m."
+      "Pazar · Hindistan Müzesi ile arası yürüyerek 410 m."
      ],
      [
       "Kolkata New market",
       22.560152,
       88.352957,
-      "Pazar · Indian Museum ile arası yürüyerek 580 m."
+      "Pazar · Hindistan Müzesi ile arası yürüyerek 580 m."
      ]
     ]
    ]

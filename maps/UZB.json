@@ -10,7 +10,7 @@
         "Müze · Yeni bina yapımı nedeniyle kapalı."
       ],
       [
-        "State Museum of the History of Uzbekistan",
+        "Özbekistan Tarih Müzesi",
         41.3118,
         69.2693,
         "Gezi noktası · Ceramics Garden ile arası yürüyerek 710 m."
@@ -19,7 +19,7 @@
         "Art Gallery of Uzbekistan",
         41.3157,
         69.2711,
-        "Gezi noktası · State Museum of the History of Uzbekistan ile arası yürüyerek 570 m."
+        "Gezi noktası · Özbekistan Tarih Müzesi ile arası yürüyerek 570 m."
       ],
       [
         "Sacred Heart Cathedral",
@@ -28,7 +28,7 @@
         "Gezi noktası · Bolazhan park ile arası yürüyerek 1,6 km."
       ],
       [
-        "State Museum of the Temurids",
+        "Emir Timur Müzesi",
         41.3136,
         69.2789,
         "Gezi noktası · Amir Temur Square ile arası yürüyerek 410 m."
@@ -37,7 +37,7 @@
         "Mustakillik Maydoni",
         41.3151,
         69.2672,
-        "Gezi noktası · State Museum of the History of Uzbekistan ile arası yürüyerek 710 m."
+        "Gezi noktası · Özbekistan Tarih Müzesi ile arası yürüyerek 710 m."
       ],
       [
         "Holy Assumption Cathedral",
@@ -49,7 +49,7 @@
         "Alisher Navoy Public Museum of Literature",
         41.3194,
         69.2595,
-        "Gezi noktası · State Museum of the History of Uzbekistan ile arası yürüyerek 1,9 km."
+        "Gezi noktası · Özbekistan Tarih Müzesi ile arası yürüyerek 1,9 km."
       ],
       [
         "Hirayama Ikuo Cultural Caravanserai",
@@ -61,13 +61,31 @@
         "Shayhantaur",
         41.323,
         69.2589,
-        "Gezi noktası · State Museum of the History of Uzbekistan ile arası yürüyerek 2,1 km."
+        "Gezi noktası · Özbekistan Tarih Müzesi ile arası yürüyerek 2,1 km."
       ],
       [
-        "State Museum of Applied Arts",
+        "Uygulamalı Sanatlar Müzesi",
         41.301016,
         69.259586,
         "Müze · Hirayama Ikuo Cultural Caravanserai ile arası yürüyerek 760 m."
+      ],
+      [
+        "Çorsu Pazarı",
+        41.326667,
+        69.235,
+        "Gezi noktası · Shayhantaur ile arası yürüyerek 2,8 km."
+      ],
+      [
+        "Kukeldaş Medresesi",
+        41.323333,
+        69.236111,
+        "İbadethane · Çorsu Pazarı ile arası yürüyerek 490 m."
+      ],
+      [
+        "Navoi Tiyatrosu",
+        41.309167,
+        69.271667,
+        "Tiyatro · Ceramics Garden ile arası yürüyerek 230 m."
       ]
     ]
   ],
@@ -139,7 +157,7 @@
         "Shavi Coffee Roasters",
         41.310538,
         69.269899,
-        "Kafe · State Museum of the History of Uzbekistan ile arası yürüyerek 270 m."
+        "Kafe · Özbekistan Tarih Müzesi ile arası yürüyerek 270 m."
       ]
     ]
   ],
@@ -157,7 +175,7 @@
         "Monument of Courage",
         41.3237,
         69.2725,
-        "Gezi noktası · State Museum of the History of Uzbekistan ile arası yürüyerek 1,5 km."
+        "Gezi noktası · Özbekistan Tarih Müzesi ile arası yürüyerek 1,5 km."
       ],
       [
         "Tashkent TV Tower",
@@ -181,7 +199,7 @@
         "Ceramics Garden",
         41.308805,
         69.27338,
-        "Park · State Museum of the History of Uzbekistan ile arası yürüyerek 710 m."
+        "Park · Özbekistan Tarih Müzesi ile arası yürüyerek 710 m."
       ],
       [
         "Golubye Kupola Alley",
@@ -217,7 +235,7 @@
         "Tashkent City Mall",
         41.316062,
         69.252437,
-        "Alışveriş · State Museum of the History of Uzbekistan ile arası yürüyerek 2,2 km."
+        "Alışveriş · Özbekistan Tarih Müzesi ile arası yürüyerek 2,2 km."
       ],
       [
         "Orient House",

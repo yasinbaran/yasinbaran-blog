@@ -30,13 +30,13 @@
       "Gezi noktası · Ebu İnaniye Medresesi ile arası yürüyerek 1,0 km."
      ],
      [
-      "Dar Batha Museum",
+      "Dar Batha Müzesi",
       34.06033,
       -4.98272,
       "Müze · Ebu İnaniye Medresesi ile arası yürüyerek 330 m."
      ],
      [
-      "Merenid Tombs",
+      "Merini Türbeleri",
       34.069767,
       -4.979242,
       "Gezi noktası · Ebu İnaniye Medresesi ile arası yürüyerek 1,4 km."
@@ -52,6 +52,12 @@
       34.06324,
       -4.96817,
       "İbadethane · Ebu İnaniye Medresesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Bab Bou Jeloud",
+      34.061692,
+      -4.984029,
+      "Gezi noktası · Ebu İnaniye Medresesi ile arası yürüyerek 140 m."
      ]
     ]
    ],
@@ -202,10 +208,10 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Museum of Moroccan Judaism",
+      "Fas Yahudiliği Müzesi",
       33.552137,
       -7.639021,
-      "Müze · II. Hasan Camii ile arası yürüyerek 7,8 km."
+      "Müze · Muhammad V Square ile arası yürüyerek 5,6 km."
      ],
      [
       "United Nations Square",
@@ -229,13 +235,19 @@
       "Mohammadi Mosque",
       33.576306,
       -7.606056,
-      "İbadethane · II. Hasan Camii ile arası yürüyerek 5,0 km."
+      "İbadethane · Muhammad V Square ile arası yürüyerek 2,3 km."
      ],
      [
       "Muhammad V Square",
       33.59111,
       -7.618589,
       "Gezi noktası · II. Hasan Camii ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Notre-Dame de Lourdes Kilisesi",
+      33.582676,
+      -7.615759,
+      "İbadethane · Muhammad V Square ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -247,7 +259,7 @@
       "La Table du Rétro",
       33.586139,
       -7.643269,
-      "Restoran · II. Hasan Camii ile arası yürüyerek 3,5 km."
+      "Restoran · United Nations Square ile arası yürüyerek 2,8 km."
      ],
      [
       "Brasserie La Cigale",
@@ -265,7 +277,7 @@
       "Gapi",
       33.588964,
       -7.647032,
-      "Restoran · II. Hasan Camii ile arası yürüyerek 3,2 km."
+      "Restoran · United Nations Square ile arası yürüyerek 3,2 km."
      ]
     ]
    ],
@@ -283,13 +295,13 @@
       "Patchi",
       33.587891,
       -7.638797,
-      "Çikolata dükkânı · II. Hasan Camii ile arası yürüyerek 3,0 km."
+      "Çikolata dükkânı · United Nations Square ile arası yürüyerek 2,3 km."
      ],
      [
       "Chocodiva Chocolatier",
       33.587069,
       -7.638819,
-      "Çikolata dükkânı · II. Hasan Camii ile arası yürüyerek 3,1 km."
+      "Çikolata dükkânı · United Nations Square ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -298,7 +310,7 @@
     "#F57C00",
     [
      [
-      "El Hank Lighthouse",
+      "El Hank Feneri",
       33.60992,
       -7.65467,
       "Deniz feneri · II. Hasan Camii ile arası yürüyerek 2,7 km."
@@ -314,6 +326,12 @@
       33.600363,
       -7.615929,
       "Seyir noktası · II. Hasan Camii ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Kazablanka Saat Kulesi",
+      33.5969,
+      -7.61724,
+      "Seyir noktası · United Nations Square ile arası yürüyerek 290 m."
      ]
     ]
    ],
@@ -331,13 +349,13 @@
       "Jardin Badr",
       33.594,
       -7.638502,
-      "Bahçe · II. Hasan Camii ile arası yürüyerek 2,2 km."
+      "Bahçe · II. Hasan Camii ile arası yürüyerek 2,1 km."
      ],
      [
       "Bonnat Square",
       33.579771,
       -7.631866,
-      "Park · II. Hasan Camii ile arası yürüyerek 4,4 km."
+      "Park · Muhammad V Square ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -349,19 +367,19 @@
       "Central Market",
       33.594706,
       -7.612006,
-      "Pazar · II. Hasan Camii ile arası yürüyerek 3,0 km."
+      "Pazar · United Nations Square ile arası yürüyerek 780 m."
      ],
      [
       "Armel",
       33.584911,
       -7.633637,
-      "Mağaza · II. Hasan Camii ile arası yürüyerek 3,5 km."
+      "Mağaza · United Nations Square ile arası yürüyerek 1,9 km."
      ],
      [
       "Centre Commercial El Wassia",
       33.58576,
       -7.635005,
-      "Alışveriş merkezi · II. Hasan Camii ile arası yürüyerek 3,4 km."
+      "Alışveriş merkezi · United Nations Square ile arası yürüyerek 2,0 km."
      ]
     ]
    ]
@@ -550,7 +568,7 @@
   "about": "Udaya Kasbası ve Hasan Kulesi’yle sakin başkent.",
   "tour": [
    "Şella",
-   "National Archaeological Museum"
+   "Tarih ve Medeniyetler Müzesi"
   ],
   "groups": [
    [
@@ -576,7 +594,7 @@
       "Tarihî yapı · Şella ile arası yürüyerek 4,0 km."
      ],
      [
-      "National Archaeological Museum",
+      "Tarih ve Medeniyetler Müzesi",
       34.013787,
       -6.831495,
       "Müze · Şella ile arası yürüyerek 1,8 km."
@@ -588,7 +606,7 @@
       "Gezi noktası · Şella ile arası yürüyerek 2,2 km."
      ],
      [
-      "St. Peter's Cathedral",
+      "Aziz Petrus Katedrali",
       34.017778,
       -6.831389,
       "İbadethane · Şella ile arası yürüyerek 2,1 km."

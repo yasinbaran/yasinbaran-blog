@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Cathedral of St. Vincent de Paul",
+        "Aziz Vincent de Paul Katedrali",
         36.8,
         10.178889,
         "Gezi noktası · Bab El Bahr ile arası yürüyerek 370 m."
@@ -13,7 +13,7 @@
         "Bab El Bahr",
         36.79917,
         10.17561,
-        "Gezi noktası · Cathedral of St. Vincent de Paul ile arası yürüyerek 370 m."
+        "Gezi noktası · Aziz Vincent de Paul Katedrali ile arası yürüyerek 370 m."
       ],
       [
         "Avenue de France",
@@ -25,16 +25,16 @@
         "Medersa Bachia",
         36.79687,
         10.17187,
-        "Gezi noktası · Tunis Medina ile arası yürüyerek 430 m."
+        "Gezi noktası · Tunus Medinası ile arası yürüyerek 430 m."
       ],
       [
-        "Grande Mosquée Zitouna",
+        "Zeytune Camii",
         36.79744,
         10.1711,
-        "Gezi noktası · Tunis Medina ile arası yürüyerek 320 m."
+        "Gezi noktası · Tunus Medinası ile arası yürüyerek 320 m."
       ],
       [
-        "Tunis Medina",
+        "Tunus Medinası",
         36.8,
         10.17,
         "Gezi noktası · Bab El Bahr ile arası yürüyerek 620 m."
@@ -43,7 +43,7 @@
         "Sidi Youssef Dey Mosque",
         36.797,
         10.1695,
-        "Gezi noktası · Tunis Medina ile arası yürüyerek 500 m."
+        "Gezi noktası · Tunus Medinası ile arası yürüyerek 500 m."
       ],
       [
         "Dar Ben Abdallah Museum",
@@ -61,7 +61,25 @@
         "Théâtre Municipal",
         36.79916,
         10.18086,
-        "Gezi noktası · Cathedral of St. Vincent de Paul ile arası yürüyerek 260 m."
+        "Gezi noktası · Aziz Vincent de Paul Katedrali ile arası yürüyerek 260 m."
+      ],
+      [
+        "Bardo Ulusal Müzesi",
+        36.809444,
+        10.134444,
+        "Müze · Parc du martyre Helmi Manai ile arası yürüyerek 4,3 km."
+      ],
+      [
+        "Sidi Mahrez Camii",
+        36.804167,
+        10.168333,
+        "İbadethane · Tunus Medinası ile arası yürüyerek 560 m."
+      ],
+      [
+        "Hammuda Paşa Camii",
+        36.798333,
+        10.170833,
+        "İbadethane · Zeytune Camii ile arası yürüyerek 150 m."
       ]
     ]
   ],
@@ -73,19 +91,19 @@
         "L'Orient",
         36.80046,
         10.17979,
-        "Restoran · Cathedral of St. Vincent de Paul ile arası yürüyerek 180 m."
+        "Restoran · Aziz Vincent de Paul Katedrali ile arası yürüyerek 180 m."
       ],
       [
         "La Mamma",
         36.80088,
         10.17981,
-        "Restoran · Cathedral of St. Vincent de Paul ile arası yürüyerek 210 m."
+        "Restoran · Aziz Vincent de Paul Katedrali ile arası yürüyerek 210 m."
       ],
       [
         "Restaurant Dar Slah",
         36.79852,
         10.16654,
-        "Restoran · Tunis Medina ile arası yürüyerek 490 m."
+        "Restoran · Tunus Medinası ile arası yürüyerek 490 m."
       ],
       [
         "Restaurant Ojja Chouchou",
@@ -103,7 +121,7 @@
         "Etoile de La Medina",
         36.79692,
         10.15399,
-        "Restoran · Tunis Medina ile arası yürüyerek 2,2 km."
+        "Restoran · Tunus Medinası ile arası yürüyerek 2,2 km."
       ]
     ]
   ],
@@ -127,13 +145,13 @@
         "Café Belkadhi",
         36.798559,
         10.170078,
-        "Kafe · Tunis Medina ile arası yürüyerek 230 m."
+        "Kafe · Tunus Medinası ile arası yürüyerek 230 m."
       ],
       [
         "El Mrabat",
         36.797408,
         10.17054,
-        "Kafe · Tunis Medina ile arası yürüyerek 360 m."
+        "Kafe · Tunus Medinası ile arası yürüyerek 360 m."
       ],
       [
         "Café Aroussi",
@@ -151,7 +169,7 @@
         "Tunis Clock Tower",
         36.80021,
         10.1862,
-        "Gezi noktası · Cathedral of St. Vincent de Paul ile arası yürüyerek 730 m."
+        "Gezi noktası · Aziz Vincent de Paul Katedrali ile arası yürüyerek 730 m."
       ]
     ]
   ],
@@ -169,25 +187,25 @@
         "Jardin Habib Thameur",
         36.804783,
         10.178189,
-        "Park · Cathedral of St. Vincent de Paul ile arası yürüyerek 710 m."
+        "Park · Aziz Vincent de Paul Katedrali ile arası yürüyerek 710 m."
       ],
       [
         "Mongi Bali Square",
         36.795381,
         10.179487,
-        "Park · Cathedral of St. Vincent de Paul ile arası yürüyerek 660 m."
+        "Park · Aziz Vincent de Paul Katedrali ile arası yürüyerek 660 m."
       ],
       [
         "Barcelona Square",
         36.796549,
         10.180437,
-        "Park · Cathedral of St. Vincent de Paul ile arası yürüyerek 600 m."
+        "Park · Aziz Vincent de Paul Katedrali ile arası yürüyerek 600 m."
       ],
       [
         "Parc El Gorjani",
         36.788254,
         10.16811,
-        "Park · Tunis Medina ile arası yürüyerek 1,6 km."
+        "Park · Tunus Medinası ile arası yürüyerek 1,6 km."
       ]
     ]
   ],
@@ -205,13 +223,13 @@
         "Marché Sidi Sridek",
         36.80112,
         10.171071,
-        "Pazar · Tunis Medina ile arası yürüyerek 200 m."
+        "Pazar · Tunus Medinası ile arası yürüyerek 200 m."
       ],
       [
         "Fripes el Hafsia",
         36.803005,
         10.173195,
-        "Pazar · Tunis Medina ile arası yürüyerek 590 m."
+        "Pazar · Tunus Medinası ile arası yürüyerek 590 m."
       ],
       [
         "Marché El Kallaline",

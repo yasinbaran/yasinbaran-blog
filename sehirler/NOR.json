@@ -42,7 +42,7 @@
       "Gezi noktası · Bryggen ile arası yürüyerek 1,3 km."
      ],
      [
-      "The Hanseatic Museum and Schøtstuene",
+      "Hansa Müzesi",
       60.395858,
       5.325831,
       "Müze · Bryggen ile arası yürüyerek 410 m."
@@ -52,6 +52,18 @@
       60.387839,
       5.321758,
       "Müze · Bryggen ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Azize Meryem Kilisesi",
+      60.398889,
+      5.323611,
+      "İbadethane · Bryggen ile arası yürüyerek 290 m."
+     ],
+     [
+      "Fantoft Direkli Kilisesi",
+      60.339167,
+      5.353331,
+      "İbadethane · Store Lungegårdsvannet ile arası yürüyerek 5,3 km."
      ]
     ]
    ],
@@ -144,7 +156,7 @@
       "Park · Bryggen ile arası yürüyerek 1,7 km."
      ],
      [
-      "Bergenhus Fortress",
+      "Bergenhus Kalesi",
       60.400111,
       5.317855,
       "Park · Bryggen ile arası yürüyerek 640 m."
@@ -188,7 +200,7 @@
   "about": "Nidaros Katedrali ve nehir üstündeki renkli ahşap depolarıyla eski başkent.",
   "tour": [
    "Nidaros Katedrali",
-   "Kristiansten Fortress"
+   "Kristiansten Kalesi"
   ],
   "groups": [
    [
@@ -202,7 +214,7 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Kristiansten Fortress",
+      "Kristiansten Kalesi",
       63.4269,
       10.4106,
       "Tarihî yapı · Nidaros Katedrali ile arası yürüyerek 1,1 km."
@@ -220,7 +232,7 @@
       "Gezi noktası · Nidaros Katedrali ile arası yürüyerek 1,6 km."
      ],
      [
-      "Stiftsgaarden",
+      "Stiftsgården Kraliyet Konutu",
       63.43169,
       10.39498,
       "Gezi noktası · Nidaros Katedrali ile arası yürüyerek 560 m."
@@ -236,6 +248,12 @@
       63.451,
       10.3832,
       "Gezi noktası · Nidaros Katedrali ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Ringve Müzesi",
+      63.448,
+      10.456,
+      "Müze · Rockheim ile arası yürüyerek 3,6 km."
      ]
     ]
    ],
@@ -308,6 +326,12 @@
       63.421165,
       10.371196,
       "Seyir noktası · Nidaros Katedrali ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Eski Şehir Köprüsü",
+      63.428131,
+      10.401822,
+      "Seyir noktası · Nidaros Katedrali ile arası yürüyerek 320 m."
      ]
     ]
    ],

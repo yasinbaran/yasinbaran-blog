@@ -30,7 +30,7 @@
       "İbadethane · Wat Chedi Luang ile arası yürüyerek 980 m."
      ],
      [
-      "Chiang Mai National Museum",
+      "Chiang Mai Ulusal Müzesi",
       18.8116,
       98.9766,
       "Müze · Wat Chedi Luang ile arası yürüyerek 3,9 km."
@@ -42,16 +42,28 @@
       "Müze · Wat Chedi Luang ile arası yürüyerek 1,9 km."
      ],
      [
-      "Chiang Mai Zoo & Aquarium",
+      "Chiang Mai Hayvanat Bahçesi",
       18.8088,
       98.9467,
-      "Gezi noktası · Wat Chedi Luang ile arası yürüyerek 5,8 km."
+      "Gezi noktası · Huay Kaew Waterfall and Natural Pools ile arası yürüyerek 750 m."
      ],
      [
       "Chiang Mai Historical Centre",
       18.7902,
       98.9869,
       "Gezi noktası · Wat Chedi Luang ile arası yürüyerek 630 m."
+     ],
+     [
+      "Wiang Kum Kam",
+      18.754094,
+      98.995556,
+      "Gezi noktası · Sukkhaphap Ban Den Park ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Wat Chang Kham",
+      18.748072,
+      99.001953,
+      "İbadethane · Wiang Kum Kam ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -117,7 +129,7 @@
       "Ang Kaew Reservoir",
       18.806611,
       98.951806,
-      "Seyir noktası · Wat Chedi Luang ile arası yürüyerek 5,6 km."
+      "Seyir noktası · Huay Kaew Waterfall and Natural Pools ile arası yürüyerek 1,8 km."
      ],
      [
       "Huay Kaew Waterfall and Natural Pools",
@@ -154,6 +166,12 @@
       18.772395,
       99.005865,
       "Park · Wat Chedi Luang ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Doi Suthep-Pui Ulusal Parkı",
+      18.809444,
+      98.915972,
+      "Park · Huay Kaew Waterfall and Natural Pools ile arası yürüyerek 6,2 km."
      ]
     ]
    ],
@@ -372,7 +390,7 @@
   "about": "Ağaç köklerinin sardığı Buda başı ve tapınak kalıntılarıyla eski başkent.",
   "tour": [
    "Wat Phra Mahathat",
-   "Chao Sam Phraya National Museum"
+   "Chao Sam Phraya Ulusal Müzesi"
   ],
   "groups": [
    [
@@ -386,7 +404,7 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Chao Sam Phraya National Museum",
+      "Chao Sam Phraya Ulusal Müzesi",
       14.35097,
       100.56186,
       "Müze · Wat Phra Mahathat ile arası yürüyerek 1,5 km."
@@ -395,10 +413,10 @@
       "Wat Chaiwatthanaram",
       14.34299,
       100.54189,
-      "İbadethane · Wat Phra Mahathat ile arası yürüyerek 4,6 km."
+      "İbadethane · Chao Sam Phraya Ulusal Müzesi ile arası yürüyerek 3,7 km."
      ],
      [
-      "Wat Lokaya Sutha",
+      "Wat Lokayasutharam",
       14.3555,
       100.5527,
       "İbadethane · Wat Phra Mahathat ile arası yürüyerek 2,6 km."
@@ -420,6 +438,24 @@
       14.359035,
       100.558162,
       "Tarihî yapı · Wat Phra Mahathat ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Wat Phra Ram",
+      14.354167,
+      100.561667,
+      "İbadethane · Chao Sam Phraya Ulusal Müzesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Wat Phra Si Sanphet",
+      14.355833,
+      100.558333,
+      "İbadethane · Old Royal Palace ile arası yürüyerek 850 m."
+     ],
+     [
+      "Aziz Yusuf Kilisesi",
+      14.33865,
+      100.54803,
+      "İbadethane · Wat Chaiwatthanaram ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -449,7 +485,7 @@
       "Ayudhayarome",
       14.3534,
       100.5455,
-      "Restoran · Wat Phra Mahathat ile arası yürüyerek 4,2 km."
+      "Restoran · Wat Chaiwatthanaram ile arası yürüyerek 1,5 km."
      ]
     ]
    ],

@@ -16,7 +16,7 @@
         "Gezi noktası · Üçlü Köprü ile arası yürüyerek 160 m."
       ],
       [
-        "Ljubljana Cathedral",
+        "Ljubljana Katedrali",
         46.050714,
         14.508242,
         "Gezi noktası · Old Town ile arası yürüyerek 170 m."
@@ -61,7 +61,13 @@
         "National Gallery",
         46.053727,
         14.499861,
-        "Gezi noktası · Tivoli Park ile arası yürüyerek 300 m."
+        "Gezi noktası · Tivoli Parkı ile arası yürüyerek 300 m."
+      ],
+      [
+        "Prešeren Meydanı",
+        46.051366,
+        14.505953,
+        "Gezi noktası · Üçlü Köprü ile arası yürüyerek 60 m."
       ]
     ]
   ],
@@ -160,7 +166,7 @@
         "Gezi noktası · Üçlü Köprü ile arası yürüyerek 460 m."
       ],
       [
-        "Dragon Bridge",
+        "Ejderha Köprüsü",
         46.052044,
         14.510448,
         "Gezi noktası · Üçlü Köprü ile arası yürüyerek 390 m."
@@ -178,7 +184,7 @@
     "#2E7D32",
     [
       [
-        "Tivoli Park",
+        "Tivoli Parkı",
         46.0539,
         14.4967,
         "Park · National Gallery ile arası yürüyerek 300 m."
@@ -188,12 +194,6 @@
         46.040289,
         14.514452,
         "Bahçe · Ljubljana Kalesi ile arası yürüyerek 1,6 km."
-      ],
-      [
-        "Tivoli City Park",
-        46.055145,
-        14.49573,
-        "Park · National Gallery ile arası yürüyerek 520 m."
       ],
       [
         "Miklošič Park",

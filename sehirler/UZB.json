@@ -230,6 +230,30 @@
       39.7614,
       64.4119,
       "İbadethane · Ark Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Kalyan Minaresi",
+      39.775678,
+      64.415011,
+      "Gezi noktası · Ulugbek Madrassah ile arası yürüyerek 320 m."
+     ],
+     [
+      "Bolo Havuz Camii",
+      39.777778,
+      64.4075,
+      "İbadethane · Ark Kalesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Çeşme-i Eyüp Türbesi",
+      39.77831,
+      64.402321,
+      "Gezi noktası · Bolo Havuz Camii ile arası yürüyerek 590 m."
+     ],
+     [
+      "Samani Türbesi",
+      39.777011,
+      64.40058,
+      "Gezi noktası · Çeşme-i Eyüp Türbesi ile arası yürüyerek 290 m."
      ]
     ]
    ],
@@ -253,13 +277,13 @@
       "Fatkhobod",
       39.765934,
       64.440313,
-      "Restoran · Ark Kalesi ile arası yürüyerek 3,7 km."
+      "Restoran · Ulugbek Madrassah ile arası yürüyerek 3,0 km."
      ],
      [
       "Rudizar restourant",
       39.765224,
       64.44064,
-      "Restoran · Ark Kalesi ile arası yürüyerek 3,9 km."
+      "Restoran · Ulugbek Madrassah ile arası yürüyerek 3,1 km."
      ]
     ]
    ],
@@ -307,7 +331,7 @@
       "Abdurauf Fitrat",
       39.77298,
       64.439197,
-      "Park · Ark Kalesi ile arası yürüyerek 3,2 km."
+      "Park · Ulugbek Madrassah ile arası yürüyerek 2,3 km."
      ]
     ]
    ],
@@ -342,7 +366,7 @@
   "about": "İçan Kale’nin surları arasında açık hava müzesi gibi bir kent.",
   "tour": [
    "Ak Mosque",
-   "Nurullabay's palace"
+   "Nurullabay Sarayı"
   ],
   "groups": [
    [
@@ -356,7 +380,7 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Kuhna Ark",
+      "Köhne Ark",
       41.37898,
       60.35808,
       "Gezi noktası · Ak Mosque ile arası yürüyerek 380 m."
@@ -386,10 +410,28 @@
       "Tarihî yapı · Ak Mosque ile arası yürüyerek 1,4 km."
      ],
      [
-      "Nurullabay's palace",
+      "Nurullabay Sarayı",
       41.382055,
       60.356158,
       "Tarihî yapı · Ak Mosque ile arası yürüyerek 910 m."
+     ],
+     [
+      "Muhammed Emin Han Medresesi",
+      41.37821,
+      60.357537,
+      "İbadethane · Köhne Ark ile arası yürüyerek 170 m."
+     ],
+     [
+      "Pehlivan Mahmud Türbesi",
+      41.3771,
+      60.3595,
+      "Gezi noktası · Hive Cuma Camii ile arası yürüyerek 150 m."
+     ],
+     [
+      "İslam Hoca Medresesi",
+      41.376697,
+      60.360449,
+      "İbadethane · Pehlivan Mahmud Türbesi ile arası yürüyerek 140 m."
      ]
     ]
    ],

@@ -597,7 +597,7 @@
   "city": "New Orleans",
   "about": "French Quarter balkonları, cazı ve gumbosuyla ünlü kent.",
   "tour": [
-   "St. Louis Cathedral",
+   "Saint Louis Katedrali",
    "Congo Square"
   ],
   "groups": [
@@ -606,7 +606,7 @@
     "#1565C0",
     [
      [
-      "St. Louis Cathedral",
+      "Saint Louis Katedrali",
       29.957856,
       -90.063504,
       "İbadethane · Şehir turunun başlangıcı."
@@ -615,37 +615,49 @@
       "Congo Square",
       29.960833,
       -90.068333,
-      "Gezi noktası · St. Louis Cathedral ile arası yürüyerek 620 m."
+      "Gezi noktası · Saint Louis Katedrali ile arası yürüyerek 620 m."
      ],
      [
       "The Cabildo",
       29.957222,
       -90.064167,
-      "Müze · St. Louis Cathedral ile arası yürüyerek 100 m."
+      "Müze · Saint Louis Katedrali ile arası yürüyerek 100 m."
      ],
      [
       "Old Ursuline Convent",
       29.960306,
       -90.060697,
-      "Müze · St. Louis Cathedral ile arası yürüyerek 430 m."
+      "Müze · Saint Louis Katedrali ile arası yürüyerek 430 m."
      ],
      [
-      "National World War II Museum",
+      "Ulusal İkinci Dünya Savaşı Müzesi",
       29.9431,
       -90.0704,
-      "Müze · St. Louis Cathedral ile arası yürüyerek 2,0 km."
+      "Müze · Saint Louis Katedrali ile arası yürüyerek 2,0 km."
      ],
      [
       "St. Patrick's Church",
       29.946644,
       -90.069839,
-      "İbadethane · St. Louis Cathedral ile arası yürüyerek 1,4 km."
+      "İbadethane · Saint Louis Katedrali ile arası yürüyerek 1,4 km."
      ],
      [
       "Audubon Insectarium",
       29.95,
       -90.064,
-      "Hayvanat bahçesi · St. Louis Cathedral ile arası yürüyerek 1,1 km."
+      "Hayvanat bahçesi · Saint Louis Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Saint Louis Mezarlığı",
+      29.960821,
+      -90.075325,
+      "Gezi noktası · Congo Square ile arası yürüyerek 950 m."
+     ],
+     [
+      "Jackson Meydanı",
+      29.9575,
+      -90.063056,
+      "Gezi noktası · Saint Louis Katedrali ile arası yürüyerek 60 m."
      ]
     ]
    ],
@@ -657,25 +669,25 @@
       "Paladar 511",
       29.962877,
       -90.054878,
-      "Restoran · St. Louis Cathedral ile arası yürüyerek 1,1 km."
+      "Restoran · Saint Louis Katedrali ile arası yürüyerek 1,1 km."
      ],
      [
       "Dom Zakuski",
       29.963723,
       -90.052958,
-      "Restoran · St. Louis Cathedral ile arası yürüyerek 1,4 km."
+      "Restoran · Saint Louis Katedrali ile arası yürüyerek 1,4 km."
      ],
      [
       "Port of Call",
       29.964457,
       -90.061771,
-      "Restoran · St. Louis Cathedral ile arası yürüyerek 1,0 km."
+      "Restoran · Saint Louis Katedrali ile arası yürüyerek 1,0 km."
      ],
      [
       "Buffa's",
       29.965457,
       -90.062597,
-      "Restoran · St. Louis Cathedral ile arası yürüyerek 1,2 km."
+      "Restoran · Saint Louis Katedrali ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -687,19 +699,19 @@
       "The Gazebo Café",
       29.959457,
       -90.060242,
-      "Kafe · St. Louis Cathedral ile arası yürüyerek 440 m."
+      "Kafe · Saint Louis Katedrali ile arası yürüyerek 440 m."
      ],
      [
       "Sound Cafe",
       29.963537,
       -90.050667,
-      "Kafe · St. Louis Cathedral ile arası yürüyerek 1,6 km."
+      "Kafe · Saint Louis Katedrali ile arası yürüyerek 1,6 km."
      ],
      [
       "Mister Apple Candy Store",
       29.952448,
       -90.065639,
-      "Şekerleme dükkânı · St. Louis Cathedral ile arası yürüyerek 740 m."
+      "Şekerleme dükkânı · Saint Louis Katedrali ile arası yürüyerek 740 m."
      ]
     ]
    ],
@@ -711,7 +723,7 @@
       "Little Lake",
       29.990256,
       -90.094956,
-      "Su kıyısı · St. Louis Cathedral ile arası yürüyerek 5,5 km."
+      "Su kıyısı · Congo Square ile arası yürüyerek 4,9 km."
      ]
     ]
    ],
@@ -723,19 +735,19 @@
       "Louis Armstrong Park",
       29.9624,
       -90.0672,
-      "Park · St. Louis Cathedral ile arası yürüyerek 780 m."
+      "Park · Saint Louis Katedrali ile arası yürüyerek 780 m."
      ],
      [
       "New Orleans Jazz National Historical Park",
       29.963056,
       -90.068056,
-      "Park · St. Louis Cathedral ile arası yürüyerek 910 m."
+      "Park · Saint Louis Katedrali ile arası yürüyerek 910 m."
      ],
      [
       "City Park",
       30.002,
       -90.093,
-      "Park · St. Louis Cathedral ile arası yürüyerek 6,8 km."
+      "Park · Congo Square ile arası yürüyerek 6,5 km."
      ]
     ]
    ],
@@ -747,19 +759,19 @@
       "French Market",
       29.959,
       -90.0603,
-      "Pazar · St. Louis Cathedral ile arası yürüyerek 410 m."
+      "Pazar · Saint Louis Katedrali ile arası yürüyerek 410 m."
      ],
      [
       "Mask Market",
       29.958564,
       -90.060779,
-      "Pazar · St. Louis Cathedral ile arası yürüyerek 350 m."
+      "Pazar · Saint Louis Katedrali ile arası yürüyerek 350 m."
      ],
      [
       "Farmers Market Pavilion",
       29.959963,
       -90.059245,
-      "Pazar · St. Louis Cathedral ile arası yürüyerek 570 m."
+      "Pazar · Saint Louis Katedrali ile arası yürüyerek 570 m."
      ]
     ]
    ]

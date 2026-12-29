@@ -13,16 +13,16 @@
         "All Saints' Cathedral",
         -1.2892,
         36.8136,
-        "Gezi noktası · Uhuru Park ile arası yürüyerek 610 m."
+        "Gezi noktası · Uhuru Parkı ile arası yürüyerek 610 m."
       ],
       [
-        "Nairobi National Museum",
+        "Nairobi Ulusal Müzesi",
         -1.273954,
         36.814584,
         "Gezi noktası · John Michuki Memorial Park ile arası yürüyerek 350 m."
       ],
       [
-        "Jamia Mosque",
+        "Jamia Camii",
         -1.28337,
         36.8207,
         "Gezi noktası · Askari Monument ile arası yürüyerek 270 m."
@@ -34,7 +34,7 @@
         "Gezi noktası · Cathedral Basilica of the Holy Family ile arası yürüyerek 340 m."
       ],
       [
-        "Kenyatta International Conference Centre (KICC)",
+        "KICC Kulesi",
         -1.28894,
         36.82267,
         "Gezi noktası · Cathedral Basilica of the Holy Family ile arası yürüyerek 820 m."
@@ -52,7 +52,7 @@
         "Gezi noktası · John Michuki Memorial Park ile arası yürüyerek 1,4 km."
       ],
       [
-        "National Railway Museum",
+        "Nairobi Demiryolu Müzesi",
         -1.29321,
         36.8249,
         "Gezi noktası · August 7 Memorial Park ile arası yürüyerek 790 m."
@@ -62,6 +62,12 @@
         -1.287604,
         36.823334,
         "Müze · Cathedral Basilica of the Holy Family ile arası yürüyerek 730 m."
+      ],
+      [
+        "Bomas of Kenya",
+        -1.336878,
+        36.769123,
+        "Gezi noktası · All Saints' Cathedral ile arası yürüyerek 10,6 km."
       ]
     ]
   ],
@@ -172,7 +178,7 @@
         "Park · Cathedral Basilica of the Holy Family ile arası yürüyerek 1,2 km."
       ],
       [
-        "Uhuru Park",
+        "Uhuru Parkı",
         -1.28841,
         36.81717,
         "Park · All Saints' Cathedral ile arası yürüyerek 610 m."
@@ -181,7 +187,7 @@
         "John Michuki Memorial Park",
         -1.275677,
         36.816028,
-        "Park · Nairobi National Museum ile arası yürüyerek 350 m."
+        "Park · Nairobi Ulusal Müzesi ile arası yürüyerek 350 m."
       ],
       [
         "Arboretum Park",
@@ -193,7 +199,7 @@
         "City Park",
         -1.2624,
         36.8257,
-        "Park · Nairobi National Museum ile arası yürüyerek 2,2 km."
+        "Park · Nairobi Ulusal Müzesi ile arası yürüyerek 2,2 km."
       ]
     ]
   ],

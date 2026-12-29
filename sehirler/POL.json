@@ -193,7 +193,7 @@
   "city": "Gdańsk",
   "about": "Motława kıyısındaki liman vinci ve süslü Hansa cepheleriyle Baltık kenti.",
   "tour": [
-   "Museum of the Second World War",
+   "İkinci Dünya Savaşı Müzesi",
    "National Maritime Museum"
   ],
   "groups": [
@@ -202,46 +202,52 @@
     "#1565C0",
     [
      [
-      "Museum of the Second World War",
+      "İkinci Dünya Savaşı Müzesi",
       54.355833,
       18.660556,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Main Town Hall",
+      "Ana Şehir Belediye Binası",
       54.34883,
       18.6527,
-      "Gezi noktası · Museum of the Second World War ile arası yürüyerek 1,4 km."
+      "Gezi noktası · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "National Maritime Museum",
       54.351,
       18.659,
-      "Müze · Museum of the Second World War ile arası yürüyerek 1,7 km."
+      "Müze · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,7 km."
      ],
      [
-      "European Solidarity Centre",
+      "Avrupa Dayanışma Merkezi",
       54.3613,
       18.6495,
-      "Gezi noktası · Museum of the Second World War ile arası yürüyerek 1,2 km."
+      "Gezi noktası · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Green Gate",
       54.34794,
       18.65573,
-      "Gezi noktası · Museum of the Second World War ile arası yürüyerek 1,2 km."
+      "Gezi noktası · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Highland Gate",
       54.34992,
       18.64652,
-      "Gezi noktası · Museum of the Second World War ile arası yürüyerek 1,5 km."
+      "Gezi noktası · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,5 km."
      ],
      [
-      "St. Mary's Church",
+      "Azize Meryem Bazilikası",
       54.34988,
       18.6525,
-      "İbadethane · Museum of the Second World War ile arası yürüyerek 1,3 km."
+      "İbadethane · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Gdańsk Vinci",
+      54.350556,
+      18.6575,
+      "Gezi noktası · National Maritime Museum ile arası yürüyerek 920 m."
      ]
     ]
    ],
@@ -253,25 +259,25 @@
       "Pasta House",
       54.352941,
       18.652714,
-      "Restoran · Museum of the Second World War ile arası yürüyerek 900 m."
+      "Restoran · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 900 m."
      ],
      [
       "Bar Turystyczny",
       54.351822,
       18.650301,
-      "Restoran · Museum of the Second World War ile arası yürüyerek 1,2 km."
+      "Restoran · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Alanya Kebap",
       54.350944,
       18.64975,
-      "Restoran · Museum of the Second World War ile arası yürüyerek 1,3 km."
+      "Restoran · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Pierogarnia Mandu Gdańsk Śródmieście",
       54.353811,
       18.646676,
-      "Restoran · Museum of the Second World War ile arası yürüyerek 1,3 km."
+      "Restoran · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -283,19 +289,19 @@
       "Yard Café",
       54.361814,
       18.660327,
-      "Kafe · Museum of the Second World War ile arası yürüyerek 1,2 km."
+      "Kafe · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Kaliszczak",
       54.349447,
       18.64963,
-      "Şekerleme dükkânı · Museum of the Second World War ile arası yürüyerek 1,5 km."
+      "Şekerleme dükkânı · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,5 km."
      ],
      [
       "Moka",
       54.354687,
       18.662998,
-      "Kafe · Museum of the Second World War ile arası yürüyerek 260 m."
+      "Kafe · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 260 m."
      ]
     ]
    ],
@@ -307,19 +313,25 @@
       "Nowy Port Lighthouse",
       54.40627,
       18.66121,
-      "Seyir noktası · Museum of the Second World War ile arası yürüyerek 8,6 km."
+      "Seyir noktası · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 8,6 km."
      ],
      [
       "Biskupia Górka",
       54.343611,
       18.638333,
-      "Tepe · Museum of the Second World War ile arası yürüyerek 2,9 km."
+      "Tepe · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Port Północny Lighthouse",
       54.399717,
       18.696317,
-      "Deniz feneri · Museum of the Second World War ile arası yürüyerek 9,0 km."
+      "Deniz feneri · National Maritime Museum ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Neptün Çeşmesi",
+      54.348564,
+      18.653381,
+      "Su kıyısı · Ana Şehir Belediye Binası ile arası yürüyerek 60 m."
      ]
     ]
    ],
@@ -331,19 +343,19 @@
       "Targ Drzewny",
       54.352061,
       18.648342,
-      "Park · Museum of the Second World War ile arası yürüyerek 1,2 km."
+      "Park · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Park poforteczny „Grodzisko”",
       54.35535,
       18.638713,
-      "Park · Museum of the Second World War ile arası yürüyerek 2,1 km."
+      "Park · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 2,1 km."
      ],
      [
       "Skwer Czesława Niemena",
       54.35227,
       18.644453,
-      "Park · Museum of the Second World War ile arası yürüyerek 1,5 km."
+      "Park · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -355,19 +367,19 @@
       "Market Hall",
       54.35277,
       18.65203,
-      "Pazar · Museum of the Second World War ile arası yürüyerek 990 m."
+      "Pazar · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 990 m."
      ],
      [
       "Pasaż Królewski",
       54.350838,
       18.647302,
-      "Mağaza · Museum of the Second World War ile arası yürüyerek 1,4 km."
+      "Mağaza · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Sopocki Dom Aukcyjny",
       54.349525,
       18.648321,
-      "Antikacı · Museum of the Second World War ile arası yürüyerek 1,4 km."
+      "Antikacı · İkinci Dünya Savaşı Müzesi ile arası yürüyerek 1,4 km."
      ]
     ]
    ]
@@ -377,8 +389,8 @@
   "city": "Wrocław",
   "about": "Odra adaları, köprüleri ve sokaklara dağılmış küçük cüce heykelleriyle tanınır.",
   "tour": [
-   "National Museum in Wrocław",
-   "Panorama Racławicka"
+   "Wrocław Ulusal Müzesi",
+   "Racławice Panoraması"
   ],
   "groups": [
    [
@@ -386,46 +398,58 @@
     "#1565C0",
     [
      [
-      "National Museum in Wrocław",
+      "Wrocław Ulusal Müzesi",
       51.11088,
       17.0475,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Old Town Hall",
+      "Eski Belediye Binası",
       51.109611,
       17.031817,
-      "Gezi noktası · National Museum in Wrocław ile arası yürüyerek 1,3 km."
+      "Gezi noktası · Wrocław Ulusal Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
-      "Centennial Hall",
+      "Yüzüncü Yıl Salonu",
       51.106944,
       17.077222,
-      "Gezi noktası · National Museum in Wrocław ile arası yürüyerek 2,6 km."
+      "Gezi noktası · Wrocław Ulusal Müzesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Silezya",
       51.1035,
       17.0396,
-      "Gezi noktası · National Museum in Wrocław ile arası yürüyerek 1,2 km."
+      "Gezi noktası · Wrocław Ulusal Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "St. Elizabeth's Church",
       51.111667,
       17.030278,
-      "İbadethane · National Museum in Wrocław ile arası yürüyerek 1,3 km."
+      "İbadethane · Wrocław Ulusal Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "St. Maria Magdalena Church",
       51.10953,
       17.035,
-      "İbadethane · National Museum in Wrocław ile arası yürüyerek 1,0 km."
+      "İbadethane · Wrocław Ulusal Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "Opera Wrocławska",
       51.105738,
       17.030622,
-      "Tiyatro · National Museum in Wrocław ile arası yürüyerek 1,6 km."
+      "Tiyatro · Wrocław Ulusal Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Wrocław Katedrali",
+      51.114174,
+      17.046581,
+      "İbadethane · Botanical Garden ile arası yürüyerek 760 m."
+     ],
+     [
+      "Pazar Meydanı",
+      51.109444,
+      17.031944,
+      "Gezi noktası · Eski Belediye Binası ile arası yürüyerek 70 m."
      ]
     ]
    ],
@@ -437,25 +461,25 @@
       "Pizzeria Piekielny Kupiec",
       51.110636,
       17.03294,
-      "Restoran · National Museum in Wrocław ile arası yürüyerek 1,1 km."
+      "Restoran · Wrocław Ulusal Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Giselle",
       51.11162,
       17.03545,
-      "Restoran · National Museum in Wrocław ile arası yürüyerek 940 m."
+      "Restoran · Wrocław Ulusal Müzesi ile arası yürüyerek 940 m."
      ],
      [
       "Bar Miś",
       51.11251,
       17.034148,
-      "Restoran · National Museum in Wrocław ile arası yürüyerek 1,1 km."
+      "Restoran · Wrocław Ulusal Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "iBO falafel",
       51.111622,
       17.027982,
-      "Restoran · National Museum in Wrocław ile arası yürüyerek 1,5 km."
+      "Restoran · Wrocław Ulusal Müzesi ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -467,19 +491,19 @@
       "Barka Cafe",
       51.111336,
       17.046463,
-      "Kafe · National Museum in Wrocław ile arası yürüyerek 190 m."
+      "Kafe · Wrocław Ulusal Müzesi ile arası yürüyerek 190 m."
      ],
      [
       "Sweet Factory Store",
       51.109521,
       17.030305,
-      "Şekerleme dükkânı · National Museum in Wrocław ile arası yürüyerek 1,4 km."
+      "Şekerleme dükkânı · Wrocław Ulusal Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
       "Marietta",
       51.109655,
       17.034275,
-      "Kafe · National Museum in Wrocław ile arası yürüyerek 1,1 km."
+      "Kafe · Wrocław Ulusal Müzesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -488,22 +512,22 @@
     "#F57C00",
     [
      [
-      "Panorama Racławicka",
+      "Racławice Panoraması",
       51.110139,
       17.044583,
-      "Seyir noktası · National Museum in Wrocław ile arası yürüyerek 260 m."
+      "Seyir noktası · Wrocław Ulusal Müzesi ile arası yürüyerek 260 m."
      ],
      [
       "Przystań Uniwersytecka",
       51.114758,
       17.033277,
-      "Liman · National Museum in Wrocław ile arası yürüyerek 1,3 km."
+      "Liman · Wrocław Ulusal Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Marina Topacz",
       51.115199,
       17.032682,
-      "Liman · National Museum in Wrocław ile arası yürüyerek 1,5 km."
+      "Liman · Wrocław Ulusal Müzesi ile arası yürüyerek 1,5 km."
      ]
     ]
    ],
@@ -515,19 +539,19 @@
       "Park Szczytnicki",
       51.1139,
       17.0817,
-      "Park · National Museum in Wrocław ile arası yürüyerek 2,9 km."
+      "Park · Wrocław Ulusal Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Japanese Garden",
       51.1099,
       17.0799,
-      "Bahçe · National Museum in Wrocław ile arası yürüyerek 3,0 km."
+      "Bahçe · Wrocław Ulusal Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Botanical Garden",
       51.115977,
       17.047724,
-      "Bahçe · National Museum in Wrocław ile arası yürüyerek 1,4 km."
+      "Bahçe · Wrocław Ulusal Müzesi ile arası yürüyerek 1,4 km."
      ]
     ]
    ],
@@ -539,19 +563,13 @@
       "Market Hall",
       51.11259,
       17.03985,
-      "Pazar · National Museum in Wrocław ile arası yürüyerek 700 m."
-     ],
-     [
-      "Market Square",
-      51.110375,
-      17.031135,
-      "Pazar · National Museum in Wrocław ile arası yürüyerek 1,3 km."
+      "Pazar · Wrocław Ulusal Müzesi ile arası yürüyerek 700 m."
      ],
      [
       "Salt Market Square",
       51.109406,
       17.029362,
-      "Pazar · National Museum in Wrocław ile arası yürüyerek 1,6 km."
+      "Pazar · Wrocław Ulusal Müzesi ile arası yürüyerek 1,6 km."
      ]
     ]
    ]

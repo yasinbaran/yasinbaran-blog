@@ -37,19 +37,19 @@
         "Taipei 228 Memorial Museum",
         25.040373,
         121.515548,
-        "Anıt · 228 Peace Park ile arası yürüyerek 190 m."
+        "Anıt · 228 Barış Parkı ile arası yürüyerek 190 m."
       ],
       [
         "Taiwan Land Bank Exhibition Hall, National Taiwan Museum",
         25.043644,
         121.51439,
-        "Müze · National Taiwan Museum ile arası yürüyerek 130 m."
+        "Müze · Ulusal Tayvan Müzesi ile arası yürüyerek 130 m."
       ],
       [
-        "National Taiwan Museum",
+        "Ulusal Tayvan Müzesi",
         25.042764,
         121.515001,
-        "Müze · 228 Peace Park ile arası yürüyerek 250 m."
+        "Müze · 228 Barış Parkı ile arası yürüyerek 250 m."
       ],
       [
         "Taiwan Bank Museum",
@@ -61,7 +61,25 @@
         "Former Osaka Shosen Kaisha Taihoku Branch",
         25.046667,
         121.514459,
-        "Müze · National Taiwan Museum ile arası yürüyerek 470 m."
+        "Müze · Ulusal Tayvan Müzesi ile arası yürüyerek 470 m."
+      ],
+      [
+        "Ulusal Saray Müzesi",
+        25.102222,
+        121.548611,
+        "Müze · Chiang Wei-shui Memorial Park ile arası yürüyerek 7,4 km."
+      ],
+      [
+        "Longshan Tapınağı",
+        25.037223,
+        121.499898,
+        "İbadethane · Herbarium of Taipei Botanical Garden ile arası yürüyerek 1,6 km."
+      ],
+      [
+        "Taipei 101",
+        25.033611,
+        121.564722,
+        "Gezi noktası · Çan Kay Şek Anıt Salonu ile arası yürüyerek 4,6 km."
       ]
     ]
   ],
@@ -85,19 +103,19 @@
         "Baroness",
         25.043615,
         121.513301,
-        "Restoran · National Taiwan Museum ile arası yürüyerek 240 m."
+        "Restoran · Ulusal Tayvan Müzesi ile arası yürüyerek 240 m."
       ],
       [
         "Cheng Chuan Lu Ro Fun",
         25.043309,
         121.51374,
-        "Restoran · National Taiwan Museum ile arası yürüyerek 160 m."
+        "Restoran · Ulusal Tayvan Müzesi ile arası yürüyerek 160 m."
       ],
       [
         "Mo-Mo Paridise",
         25.042176,
         121.512979,
-        "Restoran · National Taiwan Museum ile arası yürüyerek 280 m."
+        "Restoran · Ulusal Tayvan Müzesi ile arası yürüyerek 280 m."
       ]
     ]
   ],
@@ -109,7 +127,7 @@
         "Maid Cafe & Bar",
         25.042696,
         121.51307,
-        "Kafe · National Taiwan Museum ile arası yürüyerek 290 m."
+        "Kafe · Ulusal Tayvan Müzesi ile arası yürüyerek 290 m."
       ],
       [
         "植蘊Planté武昌",
@@ -172,10 +190,10 @@
         "Park · National History Museum Exhibition Hall ile arası yürüyerek 450 m."
       ],
       [
-        "228 Peace Park",
+        "228 Barış Parkı",
         25.041622,
         121.515039,
-        "Park · National Taiwan Museum ile arası yürüyerek 250 m."
+        "Park · Ulusal Tayvan Müzesi ile arası yürüyerek 250 m."
       ],
       [
         "Chiang Wei-shui Memorial Park",

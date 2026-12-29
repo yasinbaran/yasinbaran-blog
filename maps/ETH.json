@@ -10,13 +10,13 @@
         "Gezi noktası · Tewodros Square ile arası yürüyerek 760 m."
       ],
       [
-        "St George's Cathedral",
+        "Aziz Yorgi Katedrali",
         9.0368,
         38.7513,
         "Gezi noktası · Degol Square ile arası yürüyerek 720 m."
       ],
       [
-        "Holy Trinity Cathedral",
+        "Kutsal Üçlü Birlik Katedrali",
         9.0308,
         38.766,
         "Gezi noktası · Degol Square ile arası yürüyerek 2,8 km."
@@ -28,13 +28,13 @@
         "Gezi noktası · Degol Square ile arası yürüyerek 2,4 km."
       ],
       [
-        "National Museum of Ethiopia",
+        "Etiyopya Ulusal Müzesi",
         9.03833,
         38.7619,
         "Gezi noktası · Degol Square ile arası yürüyerek 2,1 km."
       ],
       [
-        "\"Red Terror\" Martyrs Memorial Museum",
+        "Kızıl Terör Şehitleri Müzesi",
         9.0101,
         38.763,
         "Gezi noktası · Tiglachin (\"Our Struggle\") monument ile arası yürüyerek 2,4 km."
@@ -62,6 +62,12 @@
         9.0165,
         38.760472,
         "Gezi noktası · Tiglachin (\"Our Struggle\") monument ile arası yürüyerek 1,8 km."
+      ],
+      [
+        "Meskel Meydanı",
+        9.01028,
+        38.7611,
+        "Gezi noktası · Kızıl Terör Şehitleri Müzesi ile arası yürüyerek 280 m."
       ]
     ]
   ],
@@ -79,7 +85,7 @@
         "Dashen Terara Traditional Restaurant",
         9.0215,
         38.774,
-        "Restoran · Roman Catholic Cathedral of Nativity ile arası yürüyerek 3,6 km."
+        "Restoran · Kızıl Terör Şehitleri Müzesi ile arası yürüyerek 2,5 km."
       ],
       [
         "Castellis in Piazza",
@@ -121,13 +127,13 @@
         "Five Loaves Bistro and Bakery",
         9.0232,
         38.7776,
-        "Kafe · Roman Catholic Cathedral of Nativity ile arası yürüyerek 3,9 km."
+        "Kafe · Kızıl Terör Şehitleri Müzesi ile arası yürüyerek 3,0 km."
       ],
       [
         "Purple Cafe",
         9.00352,
         38.76826,
-        "Kafe · Tiglachin (\"Our Struggle\") monument ile arası yürüyerek 3,3 km."
+        "Kafe · Kızıl Terör Şehitleri Müzesi ile arası yürüyerek 1,0 km."
       ],
       [
         "TOMOCA ቶሞካ ቡና",
@@ -157,13 +163,13 @@
         "Degol Square",
         9.032627,
         38.754053,
-        "Anıt · St George's Cathedral ile arası yürüyerek 720 m."
+        "Anıt · Aziz Yorgi Katedrali ile arası yürüyerek 720 m."
       ],
       [
         "Statue of Menelik II",
         9.035837,
         38.752411,
-        "Anıt · St George's Cathedral ile arası yürüyerek 260 m."
+        "Anıt · Aziz Yorgi Katedrali ile arası yürüyerek 260 m."
       ]
     ]
   ],
@@ -220,7 +226,7 @@
         "Alışveriş · Tiglachin (\"Our Struggle\") monument ile arası yürüyerek 2,5 km."
       ],
       [
-        "The mercato",
+        "Mercato",
         9.03056,
         38.7389,
         "Alışveriş · Roman Catholic Cathedral of Nativity ile arası yürüyerek 1,6 km."
@@ -229,7 +235,7 @@
         "Bambis department store",
         9.00985,
         38.77201,
-        "Alışveriş · Tiglachin (\"Our Struggle\") monument ile arası yürüyerek 3,3 km."
+        "Alışveriş · Kızıl Terör Şehitleri Müzesi ile arası yürüyerek 1,3 km."
       ],
       [
         "Souvenirs",
@@ -241,7 +247,7 @@
         "Dembel City Center",
         9.004722,
         38.766944,
-        "Alışveriş · Tiglachin (\"Our Struggle\") monument ile arası yürüyerek 3,2 km."
+        "Alışveriş · Kızıl Terör Şehitleri Müzesi ile arası yürüyerek 880 m."
       ]
     ]
   ]

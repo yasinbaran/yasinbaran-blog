@@ -10,7 +10,7 @@
         "Müze · Chaffers Marina ile arası yürüyerek 460 m."
       ],
       [
-        "Wellington Museum",
+        "Wellington Müzesi",
         -41.285284,
         174.778093,
         "Müze · Phillip Cotterell Memorial Garden ile arası yürüyerek 660 m."
@@ -19,7 +19,7 @@
         "New Zealand Portrait Gallery",
         -41.283567,
         174.778211,
-        "Müze · Wellington Museum ile arası yürüyerek 210 m."
+        "Müze · Wellington Müzesi ile arası yürüyerek 210 m."
       ],
       [
         "Holocaust Centre of New Zealand",
@@ -55,7 +55,19 @@
         "Reserve Bank Museum",
         -41.278955,
         174.77533,
-        "Müze · Wellington Museum ile arası yürüyerek 930 m."
+        "Müze · Wellington Müzesi ile arası yürüyerek 930 m."
+      ],
+      [
+        "Zealandia",
+        -41.294375,
+        174.750025,
+        "Gezi noktası · James Hector Memorial Lookout ile arası yürüyerek 4,1 km."
+      ],
+      [
+        "City Gallery Wellington",
+        -41.288384,
+        174.777312,
+        "Müze · Jack Ilott Green ile arası yürüyerek 100 m."
       ]
     ]
   ],
@@ -164,6 +176,12 @@
         -41.275013,
         174.765347,
         "Seyir noktası · Stellin Memorial Park ile arası yürüyerek 490 m."
+      ],
+      [
+        "Yeni Zelanda Parlamentosu",
+        -41.278,
+        174.7768,
+        "Seyir noktası · Ron Jarden Memorial Garden ile arası yürüyerek 210 m."
       ]
     ]
   ],
@@ -175,7 +193,7 @@
         "Phillip Cotterell Memorial Garden",
         -41.287884,
         174.773818,
-        "Bahçe · Wellington Museum ile arası yürüyerek 660 m."
+        "Bahçe · Wellington Müzesi ile arası yürüyerek 660 m."
       ],
       [
         "Pukeahu National War Memorial Park",
@@ -193,13 +211,19 @@
         "Jack Ilott Green",
         -41.288477,
         174.778013,
-        "Park · Wellington Museum ile arası yürüyerek 390 m."
+        "Park · Wellington Müzesi ile arası yürüyerek 390 m."
       ],
       [
         "Ron Jarden Memorial Garden",
         -41.276807,
         174.777589,
-        "Bahçe · Wellington Museum ile arası yürüyerek 1,1 km."
+        "Bahçe · Wellington Müzesi ile arası yürüyerek 1,1 km."
+      ],
+      [
+        "Wellington Botanik Bahçesi",
+        -41.2829,
+        174.766,
+        "Bahçe · Space Place ile arası yürüyerek 300 m."
       ]
     ]
   ],
@@ -217,13 +241,13 @@
         "Farmers",
         -41.282644,
         174.775534,
-        "Mağaza · Wellington Museum ile arası yürüyerek 430 m."
+        "Mağaza · Wellington Müzesi ile arası yürüyerek 430 m."
       ],
       [
         "Old Bank Arcade",
         -41.285861,
         174.776242,
-        "Alışveriş merkezi · Wellington Museum ile arası yürüyerek 310 m."
+        "Alışveriş merkezi · Wellington Müzesi ile arası yürüyerek 310 m."
       ]
     ]
   ]

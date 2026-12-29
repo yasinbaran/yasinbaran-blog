@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "National Museum of Iran",
+        "İran Ulusal Müzesi",
         35.687044,
         51.414611,
         "Gezi noktası · Park-e Shahr ile arası yürüyerek 520 m."
@@ -25,7 +25,7 @@
         "Treasury of the National Jewels",
         35.68938,
         51.4197,
-        "Gezi noktası · National Museum of Iran ile arası yürüyerek 960 m."
+        "Gezi noktası · İran Ulusal Müzesi ile arası yürüyerek 960 m."
       ],
       [
         "Masoudieh Palace",
@@ -37,7 +37,7 @@
         "Malek National Museum and Library",
         35.687004,
         51.416284,
-        "Müze · National Museum of Iran ile arası yürüyerek 430 m."
+        "Müze · İran Ulusal Müzesi ile arası yürüyerek 430 m."
       ],
       [
         "Den of Espionage",
@@ -62,6 +62,24 @@
         35.679392,
         51.420066,
         "Müze · Khalvat Karim Khani ile arası yürüyerek 120 m."
+      ],
+      [
+        "Tahran Büyük Çarşısı",
+        35.676898,
+        51.423829,
+        "Gezi noktası · Şems-ül İmare ile arası yürüyerek 500 m."
+      ],
+      [
+        "Gülistan Sarayı",
+        35.679722,
+        51.420278,
+        "Tarihî yapı · Tahran Antropoloji Müzesi ile arası yürüyerek 40 m."
+      ],
+      [
+        "Tahran Çağdaş Sanat Müzesi",
+        35.711389,
+        51.390556,
+        "Müze · Garshasp statue ile arası yürüyerek 3,1 km."
       ]
     ]
   ],
@@ -157,13 +175,25 @@
         "بنای تاریخی دروازه شوش",
         35.660413,
         51.430832,
-        "Seyir noktası · Khalvat Karim Khani ile arası yürüyerek 3,0 km."
+        "Seyir noktası · Şems-ül İmare ile arası yürüyerek 2,7 km."
       ],
       [
         "Garshasp statue",
         35.688159,
         51.392857,
-        "Sanat galerisi · National Museum of Iran ile arası yürüyerek 2,2 km."
+        "Sanat galerisi · İran Ulusal Müzesi ile arası yürüyerek 2,2 km."
+      ],
+      [
+        "Azadi Kulesi",
+        35.699722,
+        51.338056,
+        "Seyir noktası · Garshasp statue ile arası yürüyerek 6,1 km."
+      ],
+      [
+        "Milad Kulesi",
+        35.744611,
+        51.375333,
+        "Seyir noktası · Tahran Çağdaş Sanat Müzesi ile arası yürüyerek 7,3 km."
       ]
     ]
   ],
@@ -175,13 +205,13 @@
         "Park-e Shahr",
         35.683048,
         51.413746,
-        "Park · National Museum of Iran ile arası yürüyerek 520 m."
+        "Park · İran Ulusal Müzesi ile arası yürüyerek 520 m."
       ],
       [
         "Moallem Park",
         35.686207,
         51.414744,
-        "Park · National Museum of Iran ile arası yürüyerek 200 m."
+        "Park · İran Ulusal Müzesi ile arası yürüyerek 200 m."
       ],
       [
         "Baharestan Square",
