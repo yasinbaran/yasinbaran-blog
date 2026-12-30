@@ -213,7 +213,7 @@ r=await fetch(base+'/api/where',{method:'POST',headers:{'content-type':'applicat
 {
   const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
   const place={city:'Atina',country:'Yunanistan',day:23,night:16,rain:'some',kinds:['museum','x'],tags:['noel','toString',5],about:'Akropolis çevresinde bir yürüyüş.',x:1}, good={lang:'tr',month:10,days:4,text:'Sakin olsun',from:'İstanbul',like:['museum','bar'],places:[place,{...place,city:'Tiflis',kinds:[],tags:[]}]};
-  const why='2|Müzeler için çok uygun ve ekimde yürümek rahat.\n1. | bir\n**1|Akropolis çevresinde güzel bir yürüyüş var.\n2|yinelenen ikinci cümle\n7|listede olmayan şehir';
+  const why='1|Tiflis|Müzeler için çok uygun ve ekimde yürümek rahat.\n2|Atina|bir\n**1|Atina|Akropolis çevresinde güzel bir yürüyüş var.\n2|Tiflis|yinelenen ikinci cümle\n7|Roma|listede olmayan şehir';
   const ask=async(body,replies=['2|Tiflis\n2|Atina\n9|Roma\n1|Tiflis',why],finish='stop')=>{
     const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};seen=[];
     const response=await worker.fetch(new Request('https://ornek.example/api/where',{method:'POST',headers:{'content-type':'application/json','content-length':'5000'},body:JSON.stringify(body)}),
@@ -223,9 +223,10 @@ r=await fetch(base+'/api/where',{method:'POST',headers:{'content-type':'applicat
   ok('şehir önerisi',w.s===200&&JSON.stringify(w.picks)==='[{"n":2,"why":"Müzeler için çok uygun ve ekimde yürümek rahat."},{"n":1,"why":"Akropolis çevresinde güzel bir yürüyüş var."}]',w);
   ok('yalnızca seçimler gider',seen[0]===JSON.stringify({month:'October',days:4,like:['museum'],request:'Sakin olsun',from:'İstanbul'})+'\n1|Atina, Yunanistan|23|Christmas markets, museum\n2|Tiflis, Yunanistan|23|',seen[0]);
   w=await ask({...good,text:''},[why]);ok('yazı yoksa ilk şehirler',w.s===200&&w.picks.map(item=>item.n).join()==='1,2'&&seen.length===1,w);
-  w=await ask(good,['0']);ok('uyan şehir yoksa boş',w.s===200&&!w.picks.length&&seen.length===1,w);
-  w=await ask(good,['1|Atina','1|The city is calm and it was made for walking in the evening.']);ok('yanlış dildeki neden atılır',w.s===200&&JSON.stringify(w.picks)==='[{"n":1}]'&&seen.length===3,w);
-  w=await ask(good,['1|Atina','1|Ayrıntı için https://x.example adresine bak']);ok('bağlantılı neden atılır',JSON.stringify(w.picks)==='[{"n":1}]',w);
+  w=await ask(good,['0',why]);ok('kısa listeden hep seçilir',w.s===200&&w.picks.map(item=>item.n).join()==='1,2'&&w.picks.every(item=>item.why),w);
+  w=await ask({...good,places:Array(46).fill(place)},['0']);ok('uyan şehir yoksa boş',w.s===200&&!w.picks.length&&seen.length===1,w);
+  w=await ask(good,['1|Atina','1|Atina|The city is calm and it was made for walking in the evening.']);ok('yanlış dildeki neden atılır',w.s===200&&JSON.stringify(w.picks)==='[{"n":1}]'&&seen.length===3,w);
+  w=await ask(good,['1|Atina','1|Atina|Ayrıntı için https://x.example adresine bak']);ok('bağlantılı neden atılır',JSON.stringify(w.picks)==='[{"n":1}]',w);
   for(const reply of ['','olmaz','NONE','9|Roma'])ok('bozuk seçim 503',(w=await ask(good,[reply])).s===503,w);
   ok('yarım öneri 503',(w=await ask(good,undefined,'length')).s===503,w);
   for(const part of [{lang:'toString'},{month:0},{month:13},{month:'5'},{days:0},{days:31},{text:'a'.repeat(301)},{text:5},{places:[]},{places:Array(301).fill(place)},{places:[null]},{places:[{...place,city:''}]},{places:[{...place,day:'23'}]},{places:[{...place,rain:'x'}]},{places:[{...place,about:'a'.repeat(601)}]}])ok('geçersiz öneri isteği',(w=await ask({...good,...part})).s===400,[part,w]);
