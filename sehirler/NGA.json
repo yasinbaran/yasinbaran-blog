@@ -3,7 +3,7 @@
   "city": "Lagos",
   "about": "Lagünleri, sanat galerileri ve müziğiyle ülkenin en büyük şehri.",
   "tour": [
-   "Nigerian National Museum, Lagos",
+   "Nijerya Ulusal Müzesi",
    "Tafawa Balewa Square"
   ],
   "groups": [
@@ -12,46 +12,52 @@
     "#1565C0",
     [
      [
-      "Nigerian National Museum, Lagos",
+      "Nijerya Ulusal Müzesi",
       6.442833,
       3.402861,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Cathedral of the Holy Cross, Lagos",
+      "Kutsal Haç Katedrali",
       6.449932,
       3.396573,
-      "İbadethane · Nigerian National Museum, Lagos ile arası yürüyerek 1,2 km."
+      "İbadethane · Nijerya Ulusal Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "Tinubu Square",
       6.4538,
       3.3894,
-      "Anıt · Nigerian National Museum, Lagos ile arası yürüyerek 2,3 km."
+      "Anıt · Nijerya Ulusal Müzesi ile arası yürüyerek 2,3 km."
      ],
      [
-      "Lagos Central Mosque",
+      "Lagos Merkez Camii",
       6.4574,
       3.3882,
-      "İbadethane · Nigerian National Museum, Lagos ile arası yürüyerek 2,6 km."
+      "İbadethane · Nijerya Ulusal Müzesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Tafawa Balewa Square",
       6.447222,
       3.401389,
-      "Anıt · Nigerian National Museum, Lagos ile arası yürüyerek 830 m."
+      "Anıt · Nijerya Ulusal Müzesi ile arası yürüyerek 830 m."
      ],
      [
       "Shitta-Bey Mosque",
       6.457709,
       3.3867,
-      "İbadethane · Nigerian National Museum, Lagos ile arası yürüyerek 2,9 km."
+      "İbadethane · Nijerya Ulusal Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Rio de la plata",
       6.465426,
       3.390015,
-      "Anıt · Nigerian National Museum, Lagos ile arası yürüyerek 3,5 km."
+      "Anıt · Nijerya Ulusal Müzesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Nike Sanat Galerisi",
+      6.43152,
+      3.481894,
+      "Müze · Muri Okunola Park ile arası yürüyerek 8,2 km."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "Iya Eba",
       6.44708,
       3.404909,
-      "Restoran · Nigerian National Museum, Lagos ile arası yürüyerek 700 m."
+      "Restoran · Nijerya Ulusal Müzesi ile arası yürüyerek 700 m."
      ],
      [
       "Balo's Place",
       6.447171,
       3.404539,
-      "Restoran · Nigerian National Museum, Lagos ile arası yürüyerek 730 m."
+      "Restoran · Nijerya Ulusal Müzesi ile arası yürüyerek 730 m."
      ],
      [
       "Ghana High",
       6.446312,
       3.405477,
-      "Restoran · Nigerian National Museum, Lagos ile arası yürüyerek 580 m."
+      "Restoran · Nijerya Ulusal Müzesi ile arası yürüyerek 580 m."
      ],
      [
       "Churrasco",
       6.437282,
       3.414731,
-      "Restoran · Nigerian National Museum, Lagos ile arası yürüyerek 5,8 km."
+      "Restoran · Muri Okunola Park ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Hans & Rene Gelataria",
       6.436419,
       3.416394,
-      "Dondurmacı · Nigerian National Museum, Lagos ile arası yürüyerek 5,3 km."
+      "Dondurmacı · Muri Okunola Park ile arası yürüyerek 1,2 km."
      ],
      [
       "My Coffee House",
       6.437975,
       3.41221,
-      "Kafe · Nigerian National Museum, Lagos ile arası yürüyerek 5,8 km."
+      "Kafe · Muri Okunola Park ile arası yürüyerek 1,7 km."
      ],
      [
       "Cafè Neo @ cre8",
       6.428156,
       3.418964,
-      "Kafe · Nigerian National Museum, Lagos ile arası yürüyerek 5,6 km."
+      "Kafe · Muri Okunola Park ile arası yürüyerek 2,1 km."
      ]
     ]
    ],
@@ -117,19 +123,19 @@
       "Tarkwa Bay Beach",
       6.401443,
       3.395645,
-      "Plaj · Nigerian National Museum, Lagos ile arası yürüyerek 16,5 km."
+      "Plaj · Nijerya Ulusal Müzesi ile arası yürüyerek 16,5 km."
      ],
      [
       "Lagos Yacht Club",
       6.440523,
       3.402066,
-      "Liman · Nigerian National Museum, Lagos ile arası yürüyerek 1,1 km."
+      "Liman · Nijerya Ulusal Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Fiki Marina",
       6.43926,
       3.424484,
-      "Liman · Nigerian National Museum, Lagos ile arası yürüyerek 4,3 km."
+      "Liman · Muri Okunola Park ile arası yürüyerek 300 m."
      ]
     ]
    ],
@@ -138,22 +144,22 @@
     "#2E7D32",
     [
      [
-      "Freedom Park",
+      "Özgürlük Parkı",
       6.448902,
       3.396512,
-      "Park · Nigerian National Museum, Lagos ile arası yürüyerek 1,3 km."
+      "Park · Nijerya Ulusal Müzesi ile arası yürüyerek 1,3 km."
      ],
      [
       "Apapa Amusement Park",
       6.443771,
       3.3665,
-      "Park · Nigerian National Museum, Lagos ile arası yürüyerek 10,0 km."
+      "Park · Nijerya Ulusal Müzesi ile arası yürüyerek 10,0 km."
      ],
      [
       "Muri Okunola Park",
       6.437826,
       3.425079,
-      "Park · Nigerian National Museum, Lagos ile arası yürüyerek 4,0 km."
+      "Park · Nijerya Ulusal Müzesi ile arası yürüyerek 4,0 km."
      ]
     ]
    ],
@@ -165,19 +171,19 @@
       "Ebute Ero market",
       6.463431,
       3.387079,
-      "Pazar · Nigerian National Museum, Lagos ile arası yürüyerek 3,3 km."
+      "Pazar · Nijerya Ulusal Müzesi ile arası yürüyerek 3,3 km."
      ],
      [
       "Oyingbo Market",
       6.481944,
       3.386389,
-      "Pazar · Nigerian National Museum, Lagos ile arası yürüyerek 13,9 km."
+      "Pazar · Nijerya Ulusal Müzesi ile arası yürüyerek 13,9 km."
      ],
      [
       "Jankara Market",
       6.461046,
       3.393166,
-      "Pazar · Nigerian National Museum, Lagos ile arası yürüyerek 2,8 km."
+      "Pazar · Nijerya Ulusal Müzesi ile arası yürüyerek 2,8 km."
      ]
     ]
    ]

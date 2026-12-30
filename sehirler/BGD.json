@@ -3,7 +3,7 @@
   "city": "Chittagong",
   "about": "Tepeleri, limanı ve etnoloji müzesiyle ülkenin ikinci büyük şehri.",
   "tour": [
-   "Chatteshwari Temple",
+   "Çatteşvari Tapınağı",
    "Cheragi Pahar"
   ],
   "groups": [
@@ -12,7 +12,7 @@
     "#1565C0",
     [
      [
-      "Chatteshwari Temple",
+      "Çatteşvari Tapınağı",
       22.35275,
       91.82605,
       "İbadethane · Şehir turunun başlangıcı."
@@ -21,37 +21,43 @@
       "Cheragi Pahar",
       22.343725,
       91.83149,
-      "Gezi noktası · Chatteshwari Temple ile arası yürüyerek 1,4 km."
+      "Gezi noktası · Çatteşvari Tapınağı ile arası yürüyerek 1,4 km."
      ],
      [
-      "Ethnological Museum",
+      "Etnoloji Müzesi",
       22.328048,
       91.814998,
-      "Müze · Chatteshwari Temple ile arası yürüyerek 3,6 km."
+      "Müze · Çatteşvari Tapınağı ile arası yürüyerek 3,6 km."
      ],
      [
-      "Masjid-e-Siraj ud-Daulah",
+      "Çandanpura Camii",
       22.349819,
       91.838137,
-      "İbadethane · Chatteshwari Temple ile arası yürüyerek 1,9 km."
+      "İbadethane · Çatteşvari Tapınağı ile arası yürüyerek 1,9 km."
      ],
      [
       "Bangladesh Railway Museum",
       22.354288,
       91.801393,
-      "Müze · Chatteshwari Temple ile arası yürüyerek 5,8 km."
+      "Müze · Çatteşvari Tapınağı ile arası yürüyerek 5,8 km."
      ],
      [
       "Chittagong Zoo",
       22.366524,
       91.796037,
-      "Gezi noktası · Chatteshwari Temple ile arası yürüyerek 8,8 km."
+      "Gezi noktası · Çatteşvari Tapınağı ile arası yürüyerek 8,8 km."
      ],
      [
-      "Anderkilla Shahi Jame Mosque",
+      "Anderkilla Ulu Camii",
       22.34101,
       91.83671,
-      "İbadethane · Chatteshwari Temple ile arası yürüyerek 2,3 km."
+      "İbadethane · Çatteşvari Tapınağı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Savaş Mezarlığı",
+      22.3573,
+      91.8285,
+      "Gezi noktası · Çatteşvari Tapınağı ile arası yürüyerek 610 m."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "Royal Hut",
       22.346435,
       91.823808,
-      "Restoran · Chatteshwari Temple ile arası yürüyerek 1,0 km."
+      "Restoran · Çatteşvari Tapınağı ile arası yürüyerek 1,0 km."
      ],
      [
       "Burgwich town",
       22.35742,
       91.822929,
-      "Restoran · Chatteshwari Temple ile arası yürüyerek 980 m."
+      "Restoran · Çatteşvari Tapınağı ile arası yürüyerek 980 m."
      ],
      [
       "Mezzan Haile Ayun",
       22.359672,
       91.834043,
-      "Restoran · Chatteshwari Temple ile arası yürüyerek 1,5 km."
+      "Restoran · Çatteşvari Tapınağı ile arası yürüyerek 1,5 km."
      ],
      [
       "Handi Indian Bistro",
       22.356715,
       91.819209,
-      "Restoran · Chatteshwari Temple ile arası yürüyerek 6,7 km."
+      "Restoran · Çatteşvari Tapınağı ile arası yürüyerek 6,7 km."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Barcode Cafe",
       22.360378,
       91.818807,
-      "Kafe · Chatteshwari Temple ile arası yürüyerek 7,1 km."
+      "Kafe · Çatteşvari Tapınağı ile arası yürüyerek 7,1 km."
      ],
      [
       "Cafe Milano",
       22.327055,
       91.810345,
-      "Kafe · Chatteshwari Temple ile arası yürüyerek 4,7 km."
+      "Kafe · Çatteşvari Tapınağı ile arası yürüyerek 4,7 km."
      ],
      [
       "Farukia Bakery & Sweets",
       22.332918,
       91.812041,
-      "Şekerleme dükkânı · Chatteshwari Temple ile arası yürüyerek 3,5 km."
+      "Şekerleme dükkânı · Çatteşvari Tapınağı ile arası yürüyerek 3,5 km."
      ]
     ]
    ],
@@ -114,22 +120,22 @@
     "#F57C00",
     [
      [
-      "Batali Hill",
+      "Batali Tepesi",
       22.343842,
       91.814968,
-      "Seyir noktası · Chatteshwari Temple ile arası yürüyerek 4,0 km."
+      "Seyir noktası · Çatteşvari Tapınağı ile arası yürüyerek 4,0 km."
      ],
      [
       "Foy's Lake",
       22.373485,
       91.78332,
-      "Seyir noktası · Chatteshwari Temple ile arası yürüyerek 9,4 km."
+      "Seyir noktası · Çatteşvari Tapınağı ile arası yürüyerek 9,4 km."
      ],
      [
       "Foy's Lake Concord",
       22.365901,
       91.796943,
-      "Seyir noktası · Chatteshwari Temple ile arası yürüyerek 8,7 km."
+      "Seyir noktası · Çatteşvari Tapınağı ile arası yürüyerek 8,7 km."
      ]
     ]
    ],
@@ -141,19 +147,19 @@
       "Jamboree Park",
       22.324226,
       91.808335,
-      "Park · Chatteshwari Temple ile arası yürüyerek 5,3 km."
+      "Park · Çatteşvari Tapınağı ile arası yürüyerek 5,3 km."
      ],
      [
       "Laldighi Park",
       22.337478,
       91.837548,
-      "Park · Chatteshwari Temple ile arası yürüyerek 2,5 km."
+      "Park · Çatteşvari Tapınağı ile arası yürüyerek 2,5 km."
      ],
      [
       "DC Hill Park",
       22.342067,
       91.829846,
-      "Park · Chatteshwari Temple ile arası yürüyerek 1,7 km."
+      "Park · Çatteşvari Tapınağı ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -165,19 +171,19 @@
       "Ameen Center",
       22.348074,
       91.819325,
-      "Alışveriş · Chatteshwari Temple ile arası yürüyerek 5,4 km."
+      "Alışveriş · Çatteşvari Tapınağı ile arası yürüyerek 5,4 km."
      ],
      [
       "Mimi Super Market",
       22.361108,
       91.826767,
-      "Pazar · Chatteshwari Temple ile arası yürüyerek 1,2 km."
+      "Pazar · Çatteşvari Tapınağı ile arası yürüyerek 1,2 km."
      ],
      [
       "Baatighar",
       22.346943,
       91.834041,
-      "Alışveriş · Chatteshwari Temple ile arası yürüyerek 1,2 km."
+      "Alışveriş · Çatteşvari Tapınağı ile arası yürüyerek 1,2 km."
      ]
     ]
    ]

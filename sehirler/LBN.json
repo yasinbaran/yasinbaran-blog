@@ -181,7 +181,7 @@
   "city": "Cübeyl (Biblos)",
   "about": "Haçlı kalesi ve küçük balıkçı limanıyla dünyanın eski yerleşimlerinden.",
   "tour": [
-   "The Crusader Castle",
+   "Haçlı Kalesi",
    "Kings Tomb"
   ],
   "groups": [
@@ -190,7 +190,7 @@
     "#1565C0",
     [
      [
-      "The Crusader Castle",
+      "Haçlı Kalesi",
       34.119855,
       35.646469,
       "Tarihî yapı · Şehir turunun başlangıcı."
@@ -199,37 +199,43 @@
       "Kings Tomb",
       34.1193,
       35.6461,
-      "Gezi noktası · The Crusader Castle ile arası yürüyerek 70 m."
+      "Gezi noktası · Haçlı Kalesi ile arası yürüyerek 70 m."
      ],
      [
-      "St John Church",
+      "Aziz Yuhanna Katedrali",
       34.121486,
       35.645203,
-      "İbadethane · The Crusader Castle ile arası yürüyerek 310 m."
+      "İbadethane · Haçlı Kalesi ile arası yürüyerek 310 m."
      ],
      [
-      "Royal necropolis of Byblos",
+      "Kral Mezarları",
       34.119444,
       35.645278,
-      "Tarihî kalıntılar · The Crusader Castle ile arası yürüyerek 330 m."
+      "Tarihî kalıntılar · Haçlı Kalesi ile arası yürüyerek 330 m."
      ],
      [
-      "Temple of the Obelisks",
+      "Dikilitaşlar Tapınağı",
       34.118889,
       35.647222,
-      "Tarihî kalıntılar · The Crusader Castle ile arası yürüyerek 170 m."
+      "Tarihî kalıntılar · Haçlı Kalesi ile arası yürüyerek 170 m."
      ],
      [
       "Bird's Nest",
       34.120735,
       35.645759,
-      "Müze · The Crusader Castle ile arası yürüyerek 230 m."
+      "Müze · Haçlı Kalesi ile arası yürüyerek 230 m."
      ],
      [
       "Persian fortress",
       34.119332,
       35.648081,
-      "Tarihî yapı · The Crusader Castle ile arası yürüyerek 230 m."
+      "Tarihî yapı · Haçlı Kalesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Baalat Gebal Tapınağı",
+      34.119167,
+      35.645833,
+      "İbadethane · Kings Tomb ile arası yürüyerek 250 m."
      ]
     ]
    ],
@@ -241,25 +247,25 @@
       "zagg food",
       34.121988,
       35.650656,
-      "Restoran · The Crusader Castle ile arası yürüyerek 770 m."
+      "Restoran · Haçlı Kalesi ile arası yürüyerek 770 m."
      ],
      [
       "Bab Al-Mina",
       34.121828,
       35.643924,
-      "Restoran · The Crusader Castle ile arası yürüyerek 510 m."
+      "Restoran · Haçlı Kalesi ile arası yürüyerek 510 m."
      ],
      [
       "La pêche du Jour",
       34.115193,
       35.648704,
-      "Restoran · The Crusader Castle ile arası yürüyerek 1,5 km."
+      "Restoran · Haçlı Kalesi ile arası yürüyerek 1,5 km."
      ],
      [
       "falafel abou andre",
       34.119803,
       35.652475,
-      "Restoran · The Crusader Castle ile arası yürüyerek 940 m."
+      "Restoran · Haçlı Kalesi ile arası yürüyerek 940 m."
      ]
     ]
    ],
@@ -271,19 +277,19 @@
       "Wooden Bakery",
       34.121437,
       35.652013,
-      "Fırın · The Crusader Castle ile arası yürüyerek 1,1 km."
+      "Fırın · Haçlı Kalesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Surgel",
       34.11657,
       35.651413,
-      "Dondurmacı · The Crusader Castle ile arası yürüyerek 1,1 km."
+      "Dondurmacı · Haçlı Kalesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Nashawaty",
       34.123431,
       35.653676,
-      "Dondurmacı · The Crusader Castle ile arası yürüyerek 1,2 km."
+      "Dondurmacı · Haçlı Kalesi ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -295,13 +301,13 @@
       "Dahr Mazraat Slîbâ",
       34.151667,
       35.674167,
-      "Tepe · The Crusader Castle ile arası yürüyerek 6,3 km."
+      "Tepe · Haçlı Kalesi ile arası yürüyerek 6,3 km."
      ],
      [
       "Port de Pêche",
       34.121544,
       35.643409,
-      "Liman · The Crusader Castle ile arası yürüyerek 580 m."
+      "Liman · Haçlı Kalesi ile arası yürüyerek 580 m."
      ]
     ]
    ],
@@ -313,7 +319,7 @@
       "Hage Superstore",
       34.12058,
       35.650914,
-      "Market · The Crusader Castle ile arası yürüyerek 640 m."
+      "Market · Haçlı Kalesi ile arası yürüyerek 640 m."
      ]
     ]
    ]

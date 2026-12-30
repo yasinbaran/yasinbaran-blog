@@ -12443,7 +12443,7 @@
       ],
       [
         "Rovaniemi",
-        "Santa Claus Village",
+        "Noel Baba Köyü",
         "Santa Claus Main Post Office",
         "Merkezden köye ulaşımı ayrıca planla. Kutup çizgisini görüp postaneden kart gönder. Kuzey ışıkları için akşamı esnek bırak."
       ]
@@ -12470,7 +12470,7 @@
                 "Kuzeyin doğasını ve kültürünü müzede tanı. Gün ışığına göre Ounasjoki kıyısında kısa bir yürüyüş ekle."
               ],
               [
-                "Santa Claus Village",
+                "Noel Baba Köyü",
                 66.5436,
                 25.847,
                 "Merkezden köye ulaşımı ayrıca planla. Kutup çizgisini görüp postaneden kart gönder. Kuzey ışıkları için akşamı esnek bırak."
@@ -12492,6 +12492,24 @@
                 66.497125,
                 25.720958,
                 "Tiyatro · Arktikum ile arası yürüyerek 1,6 km."
+              ],
+              [
+                "Rovaniemi Kilisesi",
+                66.494678,
+                25.728794,
+                "İbadethane · Theater of Rovaniemi ile arası yürüyerek 660 m."
+              ],
+              [
+                "Lappia Salonu",
+                66.496536,
+                25.722776,
+                "Gezi noktası · Theater of Rovaniemi ile arası yürüyerek 110 m."
+              ],
+              [
+                "Lordi Meydanı",
+                66.502567,
+                25.731037,
+                "Gezi noktası · Karjalaisten patsas ile arası yürüyerek 320 m."
               ]
             ]
           ],
@@ -12603,6 +12621,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Rovaniemi Kilisesi",
+          "Lappia Salonu",
+          "Lordi Meydanı",
+          "Science Centre Pilke",
+          "Arktikum",
+          "Noel Baba Köyü"
         ]
       },
       {
@@ -14560,13 +14586,13 @@
     "days": [
       [
         "Dakka",
-        "Lalbagh Fort Museum",
+        "Lalbağ Kalesi",
         "Begum Bazar",
         "17. yüzyılda başlanıp yarım kalan Babür kalesinde türbeyi ve bahçeyi gör. Ardından Eski Dakka’nın toptancı sokaklarına karış."
       ],
       [
         "Dakka",
-        "Bangladesh National Museum",
+        "Bangladeş Ulusal Müzesi",
         "Anti Terrorism Raju Memorial Sculpture",
         "Ulusal müzede ülkenin tarihini kat kat izle. Dakka Üniversitesi kampüsüne geçip öğrencilerin buluştuğu anıta yürü."
       ],
@@ -14583,11 +14609,27 @@
     "maps": [
       {
         "city": "Dakka",
-        "count": 31
+        "count": 35,
+        "top": [
+          "Bangladeş Ulusal Müzesi",
+          "Dhakeşvari Tapınağı",
+          "Lalbağ Kalesi",
+          "Yıldız Camii (Tara Mescid)",
+          "Ermeni Kilisesi",
+          "Ahsan Manzil (Pembe Saray)"
+        ]
       },
       {
         "city": "Chittagong",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Etnoloji Müzesi",
+          "Batali Tepesi",
+          "Savaş Mezarlığı",
+          "Çatteşvari Tapınağı",
+          "Çandanpura Camii",
+          "Anderkilla Ulu Camii"
+        ]
       },
       {
         "city": "Cox's Bazar",
@@ -17042,7 +17084,15 @@
       },
       {
         "city": "Narva",
-        "count": 15
+        "count": 21,
+        "top": [
+          "Hermann Kalesi",
+          "Narva Belediye Sarayı",
+          "İsveç Aslanı",
+          "Aleksander Kilisesi",
+          "Diriliş Katedrali",
+          "Kreenholm Fabrikası"
+        ]
       },
       {
         "city": "Kuressaare",
@@ -18721,15 +18771,39 @@
     "maps": [
       {
         "city": "Tel Aviv",
-        "count": 34
+        "count": 40,
+        "top": [
+          "Hasan Bey Camii",
+          "Beyaz Şehir (Dizengoff Meydanı)",
+          "Habima Tiyatrosu",
+          "Tel Aviv Sanat Müzesi",
+          "Eretz Israel Müzesi (MUZA)",
+          "Yarkon Parkı"
+        ]
       },
       {
         "city": "Hayfa",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Stella Maris Manastırı",
+          "Tikotin Japon Sanatı Müzesi",
+          "Bab’ın Makamı ve Bahai Bahçeleri",
+          "Hayfa Sanat Müzesi",
+          "National Museum of Science - MadaTech",
+          "İsrail Demiryolu Müzesi"
+        ]
       },
       {
         "city": "Akka",
-        "count": 22
+        "count": 23,
+        "top": [
+          "Bahaullah’ın Makamı",
+          "Or Torah Sinagogu",
+          "Şövalye Salonları",
+          "Cezzar Ahmed Paşa Camii",
+          "Sütunlu Han",
+          "Akka Feneri"
+        ]
       },
       {
         "city": "Eilat",
@@ -19871,7 +19945,15 @@
       },
       {
         "city": "Cübeyl (Biblos)",
-        "count": 17
+        "count": 18,
+        "top": [
+          "Dikilitaşlar Tapınağı",
+          "Haçlı Kalesi",
+          "Baalat Gebal Tapınağı",
+          "Kral Mezarları",
+          "Aziz Yuhanna Katedrali",
+          "Port de Pêche"
+        ]
       },
       {
         "city": "Sayda",
@@ -21175,7 +21257,15 @@
       },
       {
         "city": "Yangon",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Çaukhtatgyi Yatan Buda",
+          "Şvedagon Pagodası",
+          "Myanmar Ulusal Müzesi",
+          "Maha Bandula Parkı",
+          "Azize Meryem Katedrali",
+          "Botataung Pagodası"
+        ]
       },
       {
         "city": "Mandalay",
@@ -21854,7 +21944,15 @@
       },
       {
         "city": "Lagos",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Shitta-Bey Mosque",
+          "Lagos Merkez Camii",
+          "Kutsal Haç Katedrali",
+          "Özgürlük Parkı",
+          "Nijerya Ulusal Müzesi",
+          "Nike Sanat Galerisi"
+        ]
       },
       {
         "city": "Kano",
@@ -22382,14 +22480,14 @@
     "days": [
       [
         "Islamabad",
-        "Faisal Masjid",
+        "Faysal Camii",
         "Daman-e-Koh",
         "Türk mimar Vedat Dalokay’ın çadırı andıran camisini gör. Araçla Margalla tepelerindeki seyir terasına çık."
       ],
       [
         "Islamabad",
-        "Lok Virsa Museum",
-        "National Monument",
+        "Lok Virsa Müzesi",
+        "Pakistan Anıtı",
         "Halk müziği, dokuma ve ahşap oyma salonlarını gez. Yakındaki tepede, çiçek yaprağı biçimindeki anıta yürü."
       ],
       [
@@ -22405,15 +22503,39 @@
     "maps": [
       {
         "city": "Islamabad",
-        "count": 34
+        "count": 34,
+        "top": [
+          "Faysal Camii",
+          "Daman-e-Koh",
+          "Saidpur Village",
+          "Pakistan Doğa Tarihi Müzesi",
+          "Lok Virsa Müzesi",
+          "Pakistan Anıtı"
+        ]
       },
       {
         "city": "Lahor",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Şalemar Bahçeleri",
+          "Vezir Han Camii",
+          "Şahı Hamam",
+          "Lahor Kalesi",
+          "Badşahi Camii",
+          "Lahor Müzesi"
+        ]
       },
       {
         "city": "Karaçi",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Cinnah Anıt Mezarı",
+          "Aziz Patrick Katedrali",
+          "Pakistan Ulusal Müzesi",
+          "Frere Hall",
+          "Cinnah’ın Evi",
+          "Clifton Beach"
+        ]
       },
       {
         "city": "Peşaver",
@@ -22421,7 +22543,15 @@
       },
       {
         "city": "Multan",
-        "count": 22
+        "count": 22,
+        "top": [
+          "Ghanta Ghar Chowk",
+          "Şah Rükn-i Âlem Türbesi",
+          "Multan Kalesi",
+          "Vans Agnew Monument",
+          "Bahaeddin Zekeriya Türbesi",
+          "Şahı İdgah Mescid"
+        ]
       },
       {
         "city": "Hunza (Karimabad)",

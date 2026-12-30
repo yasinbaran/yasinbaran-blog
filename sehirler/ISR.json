@@ -3,7 +3,7 @@
   "city": "Hayfa",
   "about": "Karmel Dağı’ndan inen Bahai Bahçeleri’yle tanınan liman kenti.",
   "tour": [
-   "Tikotin Museum of Japanese Art",
+   "Tikotin Japon Sanatı Müzesi",
    "Bahai Dünya Merkezi"
   ],
   "groups": [
@@ -12,46 +12,52 @@
     "#1565C0",
     [
      [
-      "Tikotin Museum of Japanese Art",
+      "Tikotin Japon Sanatı Müzesi",
       32.8093,
       34.9854,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Haifa Museum of Art",
+      "Hayfa Sanat Müzesi",
       32.815,
       34.9925,
-      "Müze · Tikotin Museum of Japanese Art ile arası yürüyerek 2,2 km."
+      "Müze · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,2 km."
      ],
      [
       "National Museum of Science - MadaTech",
       32.810144,
       34.996272,
-      "Müze · Tikotin Museum of Japanese Art ile arası yürüyerek 1,9 km."
+      "Müze · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "National Maritime Museum",
       32.828944,
       34.972303,
-      "Müze · Tikotin Museum of Japanese Art ile arası yürüyerek 4,2 km."
+      "Müze · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 4,2 km."
      ],
      [
       "İsrail Demiryolu Müzesi",
       32.811192,
       35.006711,
-      "Müze · Tikotin Museum of Japanese Art ile arası yürüyerek 3,6 km."
+      "Müze · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 3,6 km."
      ],
      [
       "Cave of Elijah",
       32.82995,
       34.96928,
-      "Gezi noktası · Tikotin Museum of Japanese Art ile arası yürüyerek 5,0 km."
+      "Gezi noktası · National Maritime Museum ile arası yürüyerek 400 m."
      ],
      [
-      "Bab'ın Makamı",
+      "Bab’ın Makamı ve Bahai Bahçeleri",
       32.814444,
       34.987222,
-      "İbadethane · Tikotin Museum of Japanese Art ile arası yürüyerek 1,0 km."
+      "İbadethane · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Stella Maris Manastırı",
+      32.826667,
+      34.970278,
+      "İbadethane · National Maritime Museum ile arası yürüyerek 1,3 km."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "NeoPolitan",
       32.81927,
       35.000245,
-      "Restoran · Tikotin Museum of Japanese Art ile arası yürüyerek 3,1 km."
+      "Restoran · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 3,1 km."
      ],
      [
       "Hanamal 24",
       32.814121,
       34.998847,
-      "Restoran · Tikotin Museum of Japanese Art ile arası yürüyerek 2,5 km."
+      "Restoran · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,5 km."
      ],
      [
       "Faces",
       32.819748,
       34.990581,
-      "Restoran · Tikotin Museum of Japanese Art ile arası yürüyerek 2,6 km."
+      "Restoran · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Fattoush",
       32.819406,
       34.989889,
-      "Restoran · Tikotin Museum of Japanese Art ile arası yürüyerek 2,5 km."
+      "Restoran · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,5 km."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Igloo Yogurt Bar",
       32.819171,
       34.990296,
-      "Kafe · Tikotin Museum of Japanese Art ile arası yürüyerek 2,5 km."
+      "Kafe · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,5 km."
      ],
      [
       "Santa Maria Café",
       32.827015,
       34.969386,
-      "Kafe · Tikotin Museum of Japanese Art ile arası yürüyerek 2,9 km."
+      "Kafe · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,9 km."
      ],
      [
       "Breada",
       32.817503,
       35.002602,
-      "Fırın · Tikotin Museum of Japanese Art ile arası yürüyerek 3,4 km."
+      "Fırın · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 3,4 km."
      ]
     ]
    ],
@@ -117,19 +123,19 @@
       "Haifa Bay",
       32.823058,
       35.0239,
-      "Seyir noktası · Tikotin Museum of Japanese Art ile kuş uçuşu yaklaşık 3,9 km mesafede."
+      "Seyir noktası · Tikotin Japon Sanatı Müzesi ile kuş uçuşu yaklaşık 3,9 km mesafede."
      ],
      [
       "Grand Canyon",
       32.789692,
       35.007828,
-      "Seyir noktası · Tikotin Museum of Japanese Art ile arası yürüyerek 4,5 km."
+      "Seyir noktası · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 4,5 km."
      ],
      [
       "The (student's) beach",
       32.78882,
       34.95536,
-      "Plaj · Tikotin Museum of Japanese Art ile arası yürüyerek 6,6 km."
+      "Plaj · National Maritime Museum ile arası yürüyerek 6,3 km."
      ]
     ]
    ],
@@ -141,19 +147,19 @@
       "Bahai Dünya Merkezi",
       32.81378,
       34.98655,
-      "Bahçe · Tikotin Museum of Japanese Art ile arası yürüyerek 1,9 km."
+      "Bahçe · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 1,9 km."
      ],
      [
       "Hecht Park",
       32.816421,
       34.955363,
-      "Park · Tikotin Museum of Japanese Art ile arası yürüyerek 4,0 km."
+      "Park · National Maritime Museum ile arası yürüyerek 2,9 km."
      ],
      [
       "Nesher park",
       32.766944,
       35.026111,
-      "Park · Tikotin Museum of Japanese Art ile arası yürüyerek 8,7 km."
+      "Park · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 8,7 km."
      ]
     ]
    ],
@@ -165,19 +171,19 @@
       "Flea Market",
       32.811861,
       35.00396,
-      "Pazar · Tikotin Museum of Japanese Art ile arası yürüyerek 2,7 km."
+      "Pazar · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,7 km."
      ],
      [
       "City Centre Mall",
       32.82321,
       34.99165,
-      "Alışveriş merkezi · Tikotin Museum of Japanese Art ile arası yürüyerek 3,1 km."
+      "Alışveriş merkezi · National Maritime Museum ile arası yürüyerek 2,3 km."
      ],
      [
       "Wadi Nisnas market",
       32.816284,
       34.993935,
-      "Pazar · Tikotin Museum of Japanese Art ile arası yürüyerek 2,4 km."
+      "Pazar · Tikotin Japon Sanatı Müzesi ile arası yürüyerek 2,4 km."
      ]
     ]
    ]
@@ -187,8 +193,8 @@
   "city": "Akka",
   "about": "Haçlı salonları, Osmanlı hamamı ve surlarıyla deniz kıyısındaki eski kent.",
   "tour": [
-   "Sütunlu Kervansaray",
-   "Or Torah"
+   "Sütunlu Han",
+   "Or Torah Sinagogu"
   ],
   "groups": [
    [
@@ -196,46 +202,52 @@
     "#1565C0",
     [
      [
-      "Sütunlu Kervansaray",
+      "Sütunlu Han",
       32.919925,
       35.069047,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Or Torah",
+      "Or Torah Sinagogu",
       32.924438,
       35.076808,
-      "Gezi noktası · Sütunlu Kervansaray ile arası yürüyerek 1,2 km."
+      "Gezi noktası · Sütunlu Han ile arası yürüyerek 1,2 km."
      ],
      [
-      "Bahaullah'ın Makamı",
+      "Bahaullah’ın Makamı",
       32.943333,
       35.092222,
-      "İbadethane · Sütunlu Kervansaray ile arası yürüyerek 4,8 km."
+      "İbadethane · Oukashi Art Museum ile arası yürüyerek 4,1 km."
      ],
      [
       "Cezzar Ahmed Paşa Hamamı",
       32.922871,
       35.069324,
-      "Gezi noktası · Sütunlu Kervansaray ile arası yürüyerek 410 m."
+      "Gezi noktası · Sütunlu Han ile arası yürüyerek 410 m."
      ],
      [
-      "Hall of the Crusader Knights",
+      "Şövalye Salonları",
       32.923678,
       35.069461,
-      "Gezi noktası · Sütunlu Kervansaray ile arası yürüyerek 850 m."
+      "Gezi noktası · Sütunlu Han ile arası yürüyerek 850 m."
      ],
      [
       "Ramchal synagogue",
       32.92131,
       35.0689,
-      "İbadethane · Sütunlu Kervansaray ile arası yürüyerek 220 m."
+      "İbadethane · Sütunlu Han ile arası yürüyerek 220 m."
      ],
      [
       "Oukashi Art Museum",
       32.9231,
       35.07,
-      "Müze · Sütunlu Kervansaray ile arası yürüyerek 440 m."
+      "Müze · Sütunlu Han ile arası yürüyerek 440 m."
+     ],
+     [
+      "Cezzar Ahmed Paşa Camii",
+      32.922706,
+      35.070314,
+      "İbadethane · Oukashi Art Museum ile arası yürüyerek 150 m."
      ]
     ]
    ],
@@ -247,25 +259,25 @@
       "Abu Christo",
       32.919309,
       35.068713,
-      "Restoran · Sütunlu Kervansaray ile arası yürüyerek 90 m."
+      "Restoran · Sütunlu Han ile arası yürüyerek 90 m."
      ],
      [
       "Elbabur",
       32.92799,
       35.069202,
-      "Restoran · Sütunlu Kervansaray ile arası yürüyerek 1,1 km."
+      "Restoran · Sütunlu Han ile arası yürüyerek 1,1 km."
      ],
      [
       "Turkiz",
       32.920741,
       35.069395,
-      "Restoran · Sütunlu Kervansaray ile arası yürüyerek 140 m."
+      "Restoran · Sütunlu Han ile arası yürüyerek 140 m."
      ],
      [
       "The Marina Restaurant",
       32.919948,
       35.069448,
-      "Restoran · Sütunlu Kervansaray ile arası yürüyerek 130 m."
+      "Restoran · Sütunlu Han ile arası yürüyerek 130 m."
      ]
     ]
    ],
@@ -277,19 +289,19 @@
       "Cofix",
       32.927234,
       35.072801,
-      "Kafe · Sütunlu Kervansaray ile arası yürüyerek 1,0 km."
+      "Kafe · Sütunlu Han ile arası yürüyerek 1,0 km."
      ],
      [
       "Café Café",
       32.923199,
       35.081985,
-      "Kafe · Sütunlu Kervansaray ile arası yürüyerek 1,8 km."
+      "Kafe · Sütunlu Han ile arası yürüyerek 1,8 km."
      ],
      [
       "ROOTS",
       32.923825,
       35.070339,
-      "Kafe · Sütunlu Kervansaray ile arası yürüyerek 790 m."
+      "Kafe · Sütunlu Han ile arası yürüyerek 790 m."
      ]
     ]
    ],
@@ -301,19 +313,19 @@
       "Akko port",
       32.9194,
       35.0697,
-      "Seyir noktası · Sütunlu Kervansaray ile arası yürüyerek 290 m."
+      "Seyir noktası · Sütunlu Han ile arası yürüyerek 290 m."
      ],
      [
-      "Akko Light",
+      "Akka Feneri",
       32.919286,
       35.06645,
-      "Deniz feneri · Sütunlu Kervansaray ile arası yürüyerek 310 m."
+      "Deniz feneri · Sütunlu Han ile arası yürüyerek 310 m."
      ],
      [
       "The Pisan Port",
       32.91914,
       35.06803,
-      "Seyir noktası · Sütunlu Kervansaray ile arası yürüyerek 150 m."
+      "Seyir noktası · Sütunlu Han ile arası yürüyerek 150 m."
      ]
     ]
    ],
@@ -325,19 +337,19 @@
       "Akko botanical garden",
       32.94241,
       35.08424,
-      "Bahçe · Sütunlu Kervansaray ile arası yürüyerek 3,8 km."
+      "Bahçe · Oukashi Art Museum ile arası yürüyerek 2,9 km."
      ],
      [
       "The Enchanted Garden",
       32.923713,
       35.070757,
-      "Bahçe · Sütunlu Kervansaray ile arası yürüyerek 690 m."
+      "Bahçe · Sütunlu Han ile arası yürüyerek 690 m."
      ],
      [
       "Giborei Sinai Garden",
       32.930777,
       35.075698,
-      "Bahçe · Sütunlu Kervansaray ile arası yürüyerek 1,7 km."
+      "Bahçe · Sütunlu Han ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -349,13 +361,13 @@
       "Suk al-Abjad",
       32.9228,
       35.0714,
-      "Pazar · Sütunlu Kervansaray ile arası yürüyerek 530 m."
+      "Pazar · Sütunlu Han ile arası yürüyerek 530 m."
      ],
      [
       "Azrieli Akko Mall",
       32.923105,
       35.081368,
-      "Alışveriş merkezi · Sütunlu Kervansaray ile arası yürüyerek 1,6 km."
+      "Alışveriş merkezi · Sütunlu Han ile arası yürüyerek 1,6 km."
      ]
     ]
    ]

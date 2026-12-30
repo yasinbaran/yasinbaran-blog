@@ -3,7 +3,7 @@
   "city": "Yangon",
   "about": "Altın kaplı Shwedagon Pagodası ve sömürge dönemi cepheleriyle ülkenin en büyük şehri.",
   "tour": [
-   "Shwedagon Pagoda",
+   "Şvedagon Pagodası",
    "People's Park"
   ],
   "groups": [
@@ -12,7 +12,7 @@
     "#1565C0",
     [
      [
-      "Shwedagon Pagoda",
+      "Şvedagon Pagodası",
       16.798333,
       96.149444,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -21,37 +21,43 @@
       "Sule Paya",
       16.7745,
       96.1588,
-      "Gezi noktası · Shwedagon Pagoda ile arası yürüyerek 3,5 km."
+      "Gezi noktası · Azize Meryem Katedrali ile arası yürüyerek 1,2 km."
      ],
      [
-      "Chauk Htat Gyi Pagoda",
+      "Çaukhtatgyi Yatan Buda",
       16.811758,
       96.163814,
-      "İbadethane · Shwedagon Pagoda ile arası yürüyerek 2,7 km."
+      "İbadethane · Şvedagon Pagodası ile arası yürüyerek 2,7 km."
      ],
      [
-      "National Museum",
+      "Myanmar Ulusal Müzesi",
       16.78877,
       96.14248,
-      "Müze · Shwedagon Pagoda ile arası yürüyerek 1,7 km."
+      "Müze · Şvedagon Pagodası ile arası yürüyerek 1,7 km."
      ],
      [
-      "Saint Mary's Cathedral",
+      "Azize Meryem Katedrali",
       16.778558,
       96.165444,
-      "İbadethane · Shwedagon Pagoda ile arası yürüyerek 3,9 km."
+      "İbadethane · Şvedagon Pagodası ile arası yürüyerek 3,9 km."
      ],
      [
       "Bogyoke Aung San Museum",
       16.803839,
       96.163389,
-      "Müze · Shwedagon Pagoda ile arası yürüyerek 2,1 km."
+      "Müze · Şvedagon Pagodası ile arası yürüyerek 2,1 km."
      ],
      [
       "Drug Elimination Museum",
       16.81573,
       96.13144,
-      "Müze · Shwedagon Pagoda ile arası yürüyerek 3,9 km."
+      "Müze · Şvedagon Pagodası ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Botataung Pagodası",
+      16.768494,
+      96.171981,
+      "İbadethane · Azize Meryem Katedrali ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -63,25 +69,25 @@
       "Signature Garden Restaurant",
       16.796329,
       96.156957,
-      "Restoran · Shwedagon Pagoda ile arası yürüyerek 1,3 km."
+      "Restoran · Şvedagon Pagodası ile arası yürüyerek 1,3 km."
      ],
      [
       "Le Planteur Restaurant and Bar",
       16.809669,
       96.15689,
-      "Restoran · Shwedagon Pagoda ile arası yürüyerek 1,9 km."
+      "Restoran · Şvedagon Pagodası ile arası yürüyerek 1,9 km."
      ],
      [
       "Pan Swel Taw",
       16.799046,
       96.144968,
-      "Restoran · Shwedagon Pagoda ile arası yürüyerek 630 m."
+      "Restoran · Şvedagon Pagodası ile arası yürüyerek 630 m."
      ],
      [
       "Mai Thai",
       16.803627,
       96.145134,
-      "Restoran · Shwedagon Pagoda ile arası yürüyerek 1,2 km."
+      "Restoran · Şvedagon Pagodası ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -93,19 +99,19 @@
       "Fuji Coffee House",
       16.82501,
       96.14326,
-      "Kafe · Shwedagon Pagoda ile arası yürüyerek 3,7 km."
+      "Kafe · Şvedagon Pagodası ile arası yürüyerek 3,7 km."
      ],
      [
       "Gusto Coffee",
       16.806415,
       96.146926,
-      "Kafe · Shwedagon Pagoda ile arası yürüyerek 1,3 km."
+      "Kafe · Şvedagon Pagodası ile arası yürüyerek 1,3 km."
      ],
      [
       "Aung Kaung San",
       16.802107,
       96.154087,
-      "Kafe · Shwedagon Pagoda ile arası yürüyerek 1,0 km."
+      "Kafe · Şvedagon Pagodası ile arası yürüyerek 1,0 km."
      ]
     ]
    ],
@@ -117,19 +123,19 @@
       "Kandawgyi Lake",
       16.795486,
       96.166561,
-      "Seyir noktası · Shwedagon Pagoda ile arası yürüyerek 2,5 km."
+      "Seyir noktası · Şvedagon Pagodası ile arası yürüyerek 2,5 km."
      ],
      [
       "Inya Lake",
       16.836772,
       96.145217,
-      "Seyir noktası · Shwedagon Pagoda ile arası yürüyerek 7,4 km."
+      "Seyir noktası · Şvedagon Pagodası ile arası yürüyerek 7,4 km."
      ],
      [
       "Fish and Turtle Lake",
       16.79486,
       96.15099,
-      "Seyir noktası · Shwedagon Pagoda ile arası yürüyerek 530 m."
+      "Seyir noktası · Şvedagon Pagodası ile arası yürüyerek 530 m."
      ]
     ]
    ],
@@ -141,19 +147,19 @@
       "Zoological Gardens",
       16.791667,
       96.159444,
-      "Bahçe · Shwedagon Pagoda ile arası yürüyerek 2,0 km."
+      "Bahçe · Şvedagon Pagodası ile arası yürüyerek 2,0 km."
      ],
      [
       "People's Park",
       16.796944,
       96.142778,
-      "Park · Shwedagon Pagoda ile arası yürüyerek 1,0 km."
+      "Park · Şvedagon Pagodası ile arası yürüyerek 1,0 km."
      ],
      [
-      "Maha Bandula Park",
+      "Maha Bandula Parkı",
       16.773022,
       96.159519,
-      "Park · Shwedagon Pagoda ile arası yürüyerek 3,8 km."
+      "Park · Azize Meryem Katedrali ile arası yürüyerek 1,2 km."
      ]
     ]
    ],
@@ -165,19 +171,19 @@
       "Bogyoke Aung San Market",
       16.780378,
       96.1556,
-      "Pazar · Shwedagon Pagoda ile arası yürüyerek 2,6 km."
+      "Pazar · Şvedagon Pagodası ile arası yürüyerek 2,6 km."
      ],
      [
       "Market Place by Citymart",
       16.8081,
       96.15,
-      "Pazar · Shwedagon Pagoda ile arası yürüyerek 1,7 km."
+      "Pazar · Şvedagon Pagodası ile arası yürüyerek 1,7 km."
      ],
      [
       "Kyauk Myaung Market",
       16.80355,
       96.17502,
-      "Pazar · Shwedagon Pagoda ile arası yürüyerek 3,7 km."
+      "Pazar · Şvedagon Pagodası ile arası yürüyerek 3,7 km."
      ]
     ]
    ]
