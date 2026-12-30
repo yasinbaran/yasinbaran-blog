@@ -104,6 +104,12 @@ for(const [origin,allowed] of [['https://baranlarinyasin.com',true],['https://ba
   r=await fetch(base+'/api/comment',{method:'POST',headers:{'content-type':'application/json',origin,'CF-Connecting-IP':'10.9.9.9'},body:JSON.stringify(oneri)});
   ok('öneri kaynağı '+origin,(r.status===200)===allowed&&(r.headers.get('access-control-allow-origin')===origin)===allowed,r.status);
 }
+// Telefon uygulaması kaynak bildirmeden yalnızca önerilere ulaşır.
+for(const [route,body,status] of [['comment',{...oneri,kind:'İpucu',body:'Gizli Teras\nManzarası çok güzel.\n📍 41.90000, 12.50000'},200],['comments',{country:'ITA'},200],['profile',{question:'deneme'},403],['review',{},403],['login',{name:'a',password:'b'},403]]){
+  r=await fetch(base+'/api/'+route,{method:'POST',headers:{'content-type':'application/json','CF-Connecting-IP':'10.9.9.8'},body:JSON.stringify(body)});
+  ok('uygulamadan '+route,r.status===status,r.status);
+}
+r=await s2('review');const ipucu=r.comments.find(comment=>comment.kind==='İpucu');ok('konum satırı bozulmadan gelir',ipucu?.body.endsWith('\n📍 41.90000, 12.50000')&&!ipucu.approved,ipucu);
 r=await fetch(base+'/api/review',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('onay blogdan çağrılamaz',r.status===403,r.status);
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
