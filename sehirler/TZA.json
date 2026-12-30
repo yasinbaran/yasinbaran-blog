@@ -3,8 +3,8 @@
   "city": "Darüsselam",
   "about": "Kivukoni balık pazarı ve Msasani kıyısıyla ülkenin en büyük şehri.",
   "tour": [
-   "National Museum",
-   "Azania Front Lutheran Church"
+   "Tanzanya Ulusal Müzesi",
+   "Azania Front Kilisesi"
   ],
   "groups": [
    [
@@ -12,46 +12,58 @@
     "#1565C0",
     [
      [
-      "National Museum",
+      "Tanzanya Ulusal Müzesi",
       -6.81367,
       39.294,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Askari Monument",
-      -6.81321,
-      39.29455,
-      "Anıt · National Museum ile arası yürüyerek 330 m."
+      "Askari Anıtı",
+      -6.81663,
+      39.28947,
+      "Anıt · Tanzanya Ulusal Müzesi ile arası yürüyerek 680 m."
      ],
      [
-      "Azania Front Lutheran Church",
+      "Azania Front Kilisesi",
       -6.8176,
       39.2912,
-      "İbadethane · National Museum ile arası yürüyerek 630 m."
+      "İbadethane · Tanzanya Ulusal Müzesi ile arası yürüyerek 630 m."
      ],
      [
-      "Saint Joseph's Cathedral, Dar es Salaam",
+      "Aziz Yusuf Katedrali",
       -6.81944,
       39.2881,
-      "İbadethane · National Museum ile arası yürüyerek 1,0 km."
+      "İbadethane · Tanzanya Ulusal Müzesi ile arası yürüyerek 1,0 km."
      ],
      [
       "St. Albans Cathedral Church",
       -6.813768,
       39.287195,
-      "İbadethane · National Museum ile arası yürüyerek 1,1 km."
+      "İbadethane · Tanzanya Ulusal Müzesi ile arası yürüyerek 1,1 km."
      ],
      [
       "Clock Tower",
       -6.821582,
       39.283864,
-      "Anıt · National Museum ile arası yürüyerek 1,6 km."
+      "Anıt · Tanzanya Ulusal Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "African Liberation Heritage Center",
       -6.813177,
       39.29102,
-      "Müze · National Museum ile arası yürüyerek 440 m."
+      "Müze · Tanzanya Ulusal Müzesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Uhuru Anıtı",
+      -6.8182,
+      39.2795,
+      "Anıt · Mamboz corner barbecue ile arası yürüyerek 630 m."
+     ],
+     [
+      "VI. Muhammed Camii",
+      -6.7896,
+      39.268,
+      "İbadethane · Elestik Marine Company ile arası yürüyerek 1,1 km."
      ]
     ]
    ],
@@ -63,25 +75,25 @@
       "Gymkhana Restaurant",
       -6.808671,
       39.290435,
-      "Restoran · National Museum ile arası yürüyerek 680 m."
+      "Restoran · Tanzanya Ulusal Müzesi ile arası yürüyerek 680 m."
      ],
      [
       "Tan Rose Bar & Restaurant",
       -6.814748,
       39.291438,
-      "Restoran · National Museum ile arası yürüyerek 360 m."
+      "Restoran · Tanzanya Ulusal Müzesi ile arası yürüyerek 360 m."
      ],
      [
       "local Food",
       -6.818035,
       39.292163,
-      "Restoran · National Museum ile arası yürüyerek 1,6 km."
+      "Restoran · Tanzanya Ulusal Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Blue Rock",
       -6.814178,
       39.290591,
-      "Restoran · National Museum ile arası yürüyerek 540 m."
+      "Restoran · Tanzanya Ulusal Müzesi ile arası yürüyerek 540 m."
      ]
     ]
    ],
@@ -93,19 +105,19 @@
       "East Point",
       -6.813789,
       39.292195,
-      "Kafe · National Museum ile arası yürüyerek 260 m."
+      "Kafe · Tanzanya Ulusal Müzesi ile arası yürüyerek 260 m."
      ],
      [
       "Royal Queen Bakery Masters",
       -6.815526,
       39.289883,
-      "Fırın · National Museum ile arası yürüyerek 590 m."
+      "Fırın · Tanzanya Ulusal Müzesi ile arası yürüyerek 590 m."
      ],
      [
       "Mkate Mzuri",
       -6.8151,
       39.289851,
-      "Fırın · National Museum ile arası yürüyerek 630 m."
+      "Fırın · Tanzanya Ulusal Müzesi ile arası yürüyerek 630 m."
      ]
     ]
    ],
@@ -117,13 +129,13 @@
       "Elestik Marine Company",
       -6.782149,
       39.268135,
-      "Liman · National Museum ile arası yürüyerek 5,4 km."
+      "Liman · Tanzanya Ulusal Müzesi ile arası yürüyerek 5,4 km."
      ],
      [
       "Oyster Bay",
       -6.767878,
       39.289942,
-      "Su kıyısı · National Museum ile kuş uçuşu yaklaşık 5,1 km mesafede."
+      "Su kıyısı · Tanzanya Ulusal Müzesi ile kuş uçuşu yaklaşık 5,1 km mesafede."
      ]
     ]
    ],
@@ -135,19 +147,19 @@
       "ex Botanical Garden",
       -6.812159,
       39.294013,
-      "Park · National Museum ile arası yürüyerek 300 m."
+      "Park · Tanzanya Ulusal Müzesi ile arası yürüyerek 300 m."
      ],
      [
       "Mamboz corner barbecue",
       -6.817417,
       39.282426,
-      "Park · National Museum ile arası yürüyerek 1,5 km."
+      "Park · Tanzanya Ulusal Müzesi ile arası yürüyerek 1,5 km."
      ],
      [
       "Posta ya Zamani Park",
       -6.81821,
       39.290113,
-      "Park · National Museum ile arası yürüyerek 800 m."
+      "Park · Tanzanya Ulusal Müzesi ile arası yürüyerek 800 m."
      ]
     ]
    ],
@@ -159,19 +171,19 @@
       "Kariakoo Market Cooperation",
       -6.819286,
       39.275302,
-      "Pazar · National Museum ile arası yürüyerek 2,5 km."
+      "Pazar · Tanzanya Ulusal Müzesi ile arası yürüyerek 2,5 km."
      ],
      [
       "Yule Yule Agencies",
       -6.818141,
       39.273913,
-      "Pazar · National Museum ile arası yürüyerek 2,6 km."
+      "Pazar · Tanzanya Ulusal Müzesi ile arası yürüyerek 2,6 km."
      ],
      [
       "Khadija Auto Parts",
       -6.81763,
       39.273655,
-      "Pazar · National Museum ile arası yürüyerek 2,8 km."
+      "Pazar · Tanzanya Ulusal Müzesi ile arası yürüyerek 2,8 km."
      ]
     ]
    ]

@@ -10,19 +10,19 @@
         "Gezi noktası · Garaşsyzlyk meýdani ile arası yürüyerek 1,2 km."
       ],
       [
-        "Museum of Fine Arts",
+        "Güzel Sanatlar Müzesi",
         37.9353,
         58.3747,
         "Gezi noktası · Garaşsyzlyk meýdani ile arası yürüyerek 700 m."
       ],
       [
-        "Turkmen Carpet Museum",
-        37.9406,
+        "Türkmen Halı Müzesi",
+        37.92399,
         58.3779,
-        "Gezi noktası · Garaşsyzlyk meýdani ile arası yürüyerek 510 m."
+        "Gezi noktası · Garaşsyzlyk meýdani ile arası yürüyerek 2,1 km."
       ],
       [
-        "Ertugrul Gazi Mosque",
+        "Ertuğrul Gazi Camii",
         37.93292,
         58.39898,
         "Gezi noktası · Oguzhan Palace ile arası yürüyerek 2,1 km."
@@ -31,13 +31,25 @@
         "Wedding Palace",
         37.92646,
         58.34145,
-        "Gezi noktası · Museum of Fine Arts ile arası yürüyerek 4,0 km."
+        "Gezi noktası · Güzel Sanatlar Müzesi ile arası yürüyerek 4,0 km."
       ],
       [
         "National Museum",
         37.885231,
         58.348994,
         "Gezi noktası · Mahabat Monument ile arası yürüyerek 5,8 km."
+      ],
+      [
+        "Bağımsızlık Anıtı",
+        37.881185,
+        58.382362,
+        "Anıt · National Museum ile arası yürüyerek 3,7 km."
+      ],
+      [
+        "Tarafsızlık Anıtı",
+        37.88218,
+        58.3333,
+        "Anıt · National Museum ile arası yürüyerek 2,4 km."
       ]
     ]
   ],
@@ -49,7 +61,7 @@
         "AlpEt Steakhouse",
         37.92807,
         58.34669,
-        "Restoran · Museum of Fine Arts ile arası yürüyerek 3,6 km."
+        "Restoran · Güzel Sanatlar Müzesi ile arası yürüyerek 3,6 km."
       ],
       [
         "Hezzet Restaurant",
@@ -157,7 +169,7 @@
         "10 Years of Independence Park",
         37.928793,
         58.375618,
-        "Park · Museum of Fine Arts ile arası yürüyerek 1,3 km."
+        "Park · Güzel Sanatlar Müzesi ile arası yürüyerek 1,3 km."
       ],
       [
         "Altyn Asyr (Golden Age) Park",
@@ -169,7 +181,7 @@
         "Garaşsyzlyk meýdani",
         37.937775,
         58.378912,
-        "Park · Museum of Fine Arts ile arası yürüyerek 700 m."
+        "Park · Güzel Sanatlar Müzesi ile arası yürüyerek 700 m."
       ],
       [
         "Arkadag Park",
@@ -184,7 +196,7 @@
     "#D81B60",
     [
       [
-        "State Shopping Center Gulistan",
+        "Rus Pazarı",
         37.94163,
         58.38052,
         "Alışveriş · Garaşsyzlyk meýdani ile arası yürüyerek 770 m."
@@ -193,13 +205,13 @@
         "Jennet Bazaar",
         37.925839,
         58.391449,
-        "Pazar · Ertugrul Gazi Mosque ile arası yürüyerek 1,9 km."
+        "Pazar · Ertuğrul Gazi Camii ile arası yürüyerek 1,9 km."
       ],
       [
         "Altyn Zaman",
         37.937746,
         58.374444,
-        "Alışveriş merkezi · Museum of Fine Arts ile arası yürüyerek 490 m."
+        "Alışveriş merkezi · Güzel Sanatlar Müzesi ile arası yürüyerek 490 m."
       ],
       [
         "Children's World",
@@ -217,7 +229,7 @@
         "Berkarar",
         37.8939,
         58.3698,
-        "Alışveriş · Mahabat Monument ile arası yürüyerek 4,0 km."
+        "Alışveriş · National Museum ile arası yürüyerek 2,7 km."
       ]
     ]
   ]

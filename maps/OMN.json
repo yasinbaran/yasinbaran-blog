@@ -28,16 +28,16 @@
         "Gezi noktası · Mutrah Fort ile arası yürüyerek 920 m."
       ],
       [
-        "National Museum",
+        "Umman Ulusal Müzesi",
         23.611583,
         58.593759,
-        "Gezi noktası · Al Mirani Fort ile arası yürüyerek 1,0 km."
+        "Gezi noktası · El-Mirani Kalesi ile arası yürüyerek 1,0 km."
       ],
       [
-        "Muscat Gate Museum",
+        "Maskat Kapısı Müzesi",
         23.618674,
         58.585828,
-        "Gezi noktası · Al Mirani Fort ile arası yürüyerek 1,2 km."
+        "Gezi noktası · El-Mirani Kalesi ile arası yürüyerek 1,2 km."
       ],
       [
         "Sultan's Armed Forces Museum",
@@ -49,19 +49,31 @@
         "Bait Muzna Gallery",
         23.614958,
         58.589615,
-        "Gezi noktası · Al Mirani Fort ile arası yürüyerek 620 m."
+        "Gezi noktası · El-Mirani Kalesi ile arası yürüyerek 620 m."
       ],
       [
         "Omani French Museum",
         23.615292,
         58.592169,
-        "Gezi noktası · Al Mirani Fort ile arası yürüyerek 340 m."
+        "Gezi noktası · El-Mirani Kalesi ile arası yürüyerek 340 m."
       ],
       [
-        "Al Mirani Fort",
+        "El-Mirani Kalesi",
         23.617248,
         58.593487,
-        "Gezi noktası · National Museum ile arası yürüyerek 1,0 km."
+        "Gezi noktası · Umman Ulusal Müzesi ile arası yürüyerek 1,0 km."
+      ],
+      [
+        "Beyt ez-Zübeyr Müzesi",
+        23.614333,
+        58.589583,
+        "Gezi noktası · Bait Muzna Gallery ile arası yürüyerek 100 m."
+      ],
+      [
+        "El-Alem Sarayı",
+        23.616,
+        58.5947,
+        "Tarihî yapı · El-Mirani Kalesi ile arası yürüyerek 190 m."
       ]
     ]
   ],
@@ -121,7 +133,7 @@
         "Muscat Light Restaurant & Coffeeshop",
         23.614152,
         58.590699,
-        "Kafe · National Museum ile arası yürüyerek 480 m."
+        "Kafe · Umman Ulusal Müzesi ile arası yürüyerek 480 m."
       ],
       [
         "Al Haikal Bakery",

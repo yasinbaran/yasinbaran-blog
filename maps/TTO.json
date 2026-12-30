@@ -40,7 +40,7 @@
         "Gezi noktası · Knowsley Building ile arası yürüyerek 1,6 km."
       ],
       [
-        "Emperor Valley Zoo",
+        "Emperor Valley Hayvanat Bahçesi",
         10.674204,
         -61.518746,
         "Gezi noktası · Knowsley Building ile arası yürüyerek 1,5 km."
@@ -50,6 +50,18 @@
         10.647971,
         -61.509796,
         "Müze · Woodford Square ile arası yürüyerek 890 m."
+      ],
+      [
+        "Meryem Ana Katedrali",
+        10.649862,
+        -61.506859,
+        "İbadethane · The Museum of the City of Port of Spain ile arası yürüyerek 500 m."
+      ],
+      [
+        "Kutsal Üçleme Katedrali",
+        10.652297,
+        -61.510385,
+        "İbadethane · Woodford Square ile arası yürüyerek 390 m."
       ]
     ]
   ],
@@ -194,6 +206,12 @@
         10.664409,
         -61.524832,
         "Park · Knowsley Building ile arası yürüyerek 1,4 km."
+      ],
+      [
+        "Queen’s Park Savannah",
+        10.669296,
+        -61.514082,
+        "Park · The Magnificent Seven Houses ile arası yürüyerek 2,1 km."
       ]
     ]
   ],

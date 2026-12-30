@@ -4,28 +4,28 @@
     "#1565C0",
     [
       [
-        "Old Cathedral of Managua",
+        "Eski Katedral",
         12.15631,
         -86.2714,
         "Gezi noktası · Monumento a Ruben Dario ile arası yürüyerek 260 m."
       ],
       [
-        "Museum National Palace of the Culture",
+        "Ulusal Kültür Sarayı",
         12.15551,
         -86.27212,
-        "Gezi noktası · Old Cathedral of Managua ile arası yürüyerek 160 m."
+        "Gezi noktası · Eski Katedral ile arası yürüyerek 160 m."
       ],
       [
         "Plaza de la Revolucion",
         12.15637,
         -86.27221,
-        "Gezi noktası · Old Cathedral of Managua ile arası yürüyerek 170 m."
+        "Gezi noktası · Eski Katedral ile arası yürüyerek 170 m."
       ],
       [
         "Paseo de las Iglesias",
         12.15732,
         -86.26797,
-        "Gezi noktası · Old Cathedral of Managua ile arası yürüyerek 630 m."
+        "Gezi noktası · Eski Katedral ile arası yürüyerek 630 m."
       ],
       [
         "Paseo Xolotlan",
@@ -56,6 +56,24 @@
         12.141775,
         -86.272731,
         "Gezi noktası · Monumento a Omar Torrijos Herrera ile arası yürüyerek 2,0 km."
+      ],
+      [
+        "Acahualinca Ayak İzleri",
+        12.160136,
+        -86.294386,
+        "Gezi noktası · Puerto Salvador Allende ile arası yürüyerek 2,5 km."
+      ],
+      [
+        "Rubén Darío Ulusal Tiyatrosu",
+        12.158319,
+        -86.272739,
+        "Tiyatro · Monumento a Ruben Dario ile arası yürüyerek 410 m."
+      ],
+      [
+        "Yeni Katedral",
+        12.132625,
+        -86.265969,
+        "İbadethane · Tiscapa Krater Gölü ile arası yürüyerek 2,2 km."
       ]
     ]
   ],
@@ -139,10 +157,10 @@
         "Monumento a Ruben Dario",
         12.15714,
         -86.27283,
-        "Gezi noktası · Old Cathedral of Managua ile arası yürüyerek 260 m."
+        "Gezi noktası · Eski Katedral ile arası yürüyerek 260 m."
       ],
       [
-        "Tiscapa Lagoon",
+        "Tiscapa Krater Gölü",
         12.139194,
         -86.270972,
         "Gezi noktası · Monumento a Omar Torrijos Herrera ile arası yürüyerek 2,2 km."
@@ -181,7 +199,7 @@
         "Parque Campestre",
         12.157339,
         -86.270083,
-        "Park · Old Cathedral of Managua ile arası yürüyerek 270 m."
+        "Park · Eski Katedral ile arası yürüyerek 270 m."
       ],
       [
         "Parque del Alba",
@@ -193,7 +211,7 @@
         "Parque de la Paz",
         12.15341,
         -86.270671,
-        "Park · Old Cathedral of Managua ile arası yürüyerek 800 m."
+        "Park · Eski Katedral ile arası yürüyerek 800 m."
       ]
     ]
   ],
@@ -211,7 +229,7 @@
         "Metrocentro",
         12.128203,
         -86.264894,
-        "Alışveriş · Monumento a Omar Torrijos Herrera ile arası yürüyerek 3,3 km."
+        "Alışveriş · Tiscapa Krater Gölü ile arası yürüyerek 2,8 km."
       ],
       [
         "Carrión",

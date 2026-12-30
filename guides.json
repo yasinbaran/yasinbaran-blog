@@ -13451,6 +13451,18 @@
                 35.176637,
                 33.365661,
                 "Müze · Selimiye Camii meydanı ile arası yürüyerek 1,0 km."
+              ],
+              [
+                "Selimiye Camii (Ayasofya)",
+                35.176389,
+                33.364444,
+                "İbadethane · Sultan Mahmud Library ile arası yürüyerek 80 m."
+              ],
+              [
+                "Ledra Caddesi",
+                35.174444,
+                33.361389,
+                "Gezi noktası · Büyük Han ile arası yürüyerek 200 m."
               ]
             ]
           ],
@@ -13538,6 +13550,14 @@
               ]
             ]
           ]
+        ],
+        "top": [
+          "Girne Kapısı",
+          "Derviş Paşa Konağı",
+          "Büyük Han",
+          "Selimiye Camii (Ayasofya)",
+          "Taş Eserler Müzesi",
+          "Ledra Caddesi"
         ]
       },
       {
@@ -13655,20 +13675,20 @@
     "days": [
       [
         "Luanda",
-        "Fortress of São Miguel",
+        "São Miguel Kalesi",
         "Iron Palace",
         "16. yüzyılda kurulan kalenin çinili salonunu ve körfez manzarasını gör. Sonra tepeden inip Eiffel’e atfedilen demir yapıya uğra."
       ],
       [
         "Luanda",
-        "National Museum of Anthropology",
+        "Ulusal Antropoloji Müzesi",
         "Igreja do Carmo",
         "Müzede maskeleri, müzik aletlerini ve günlük eşyaları incele. Ardından Luanda’nın sömürge döneminden kalan kiliselerinden Carmo’ya geç."
       ],
       [
         "Luanda",
-        "Agostinho Neto Mausoleum",
-        "Church of Our Lady of Remedies",
+        "Agostinho Neto Anıt Mezarı",
+        "Remedios Meryem Ana Kilisesi",
         "Ülkenin ilk devlet başkanı için yapılan, roketi andıran anıt mezarla başla. Aşağı şehre araçla dönüp 17. yüzyıl kilisesini ve kıyı bulvarını gez."
       ]
     ],
@@ -13678,7 +13698,15 @@
     "maps": [
       {
         "city": "Luanda",
-        "count": 31
+        "count": 31,
+        "top": [
+          "Agostinho Neto Anıt Mezarı",
+          "São Miguel Kalesi",
+          "Ulusal Antropoloji Müzesi",
+          "Remedios Meryem Ana Kilisesi",
+          "Iron Palace",
+          "Ulusal Doğa Tarihi Müzesi"
+        ]
       },
       {
         "city": "Benguela",
@@ -14848,7 +14876,15 @@
       },
       {
         "city": "Belize City",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Belize Müzesi",
+          "Kutsal Kurtarıcı Katedrali",
+          "Baron Bliss Feneri",
+          "Image Factory Art Foundation",
+          "Bliss Sahne Sanatları Merkezi",
+          "Aziz Yuhanna Katedrali"
+        ]
       },
       {
         "city": "San Pedro",
@@ -18842,7 +18878,15 @@
       },
       {
         "city": "Petra (Vadi Musa)",
-        "count": 19
+        "count": 21,
+        "top": [
+          "Siq Geçidi",
+          "Hazine (El-Hazne)",
+          "Büyük Tapınak",
+          "Kasr el-Bint",
+          "Manastır (Ed-Deyr)",
+          "Küçük Petra"
+        ]
       },
       {
         "city": "Akabe",
@@ -19633,19 +19677,19 @@
     "days": [
       [
         "Kuveyt",
-        "National Museum",
+        "Kuveyt Ulusal Müzesi",
         "Dickson House Cultural Center",
         "Müzenin açık bölümlerini kontrol edip Failaka Adası buluntularını gör. Sahilde eski İngiliz temsilcisinin evine geç."
       ],
       [
         "Kuveyt",
-        "Grand Mosque",
+        "Kuveyt Ulu Camii",
         "Al-Mbarkiya Marketplace",
         "Ulu Cami’yi rehberli ziyaret saatinde gez. Yakındaki eski çarşıda hurma, baharat ve kumaş tezgâhlarını dolaş."
       ],
       [
         "Kuveyt",
-        "Kuwait Towers",
+        "Kuveyt Kuleleri",
         "Al Shaheed Park",
         "1979’da açılan mavi pullu kulelerden körfeze bak. Araçla şehir parkına geçip küçük müzeleri ve akşam yürüyüş yollarını gez."
       ]
@@ -19656,7 +19700,15 @@
     "maps": [
       {
         "city": "Kuveyt",
-        "count": 34
+        "count": 35,
+        "top": [
+          "Şeyh Cabir Kültür Merkezi",
+          "Kuveyt Ulusal Müzesi",
+          "Seif Palace",
+          "Kuveyt Ulu Camii",
+          "Al Shaheed Park",
+          "Kuveyt Kuleleri"
+        ]
       },
       {
         "city": "Salmiya",
@@ -20741,8 +20793,8 @@
     "days": [
       [
         "Antananarivo",
-        "Rova",
-        "Prime Minister's Palace",
+        "Rova Kraliyet Sarayı",
+        "Andafiavaratra Sarayı",
         "1995 yangınından sonra onarılan kraliçe sarayından şehre bak. Yokuş aşağı pembe başbakan sarayına yürü."
       ],
       [
@@ -20753,7 +20805,7 @@
       ],
       [
         "Antananarivo",
-        "Botanical and Zoological Garden of Tsimbazaza",
+        "Tsimbazaza Botanik ve Hayvanat Bahçesi",
         "Jardin d'Andohalo",
         "Madagaskar’a özgü lemur ve bitkileri gör. Araçla yukarı şehre çıkıp katedralin yanındaki meydanda günü bitir."
       ]
@@ -20764,7 +20816,15 @@
     "maps": [
       {
         "city": "Antananarivo",
-        "count": 26
+        "count": 27,
+        "top": [
+          "Rova Kraliyet Sarayı",
+          "Andafiavaratra Sarayı",
+          "Andohalo Katedrali",
+          "Sanat ve Arkeoloji Müzesi",
+          "Anosy Gölü",
+          "Tsimbazaza Botanik ve Hayvanat Bahçesi"
+        ]
       },
       {
         "city": "Antsirabe",
@@ -21243,8 +21303,8 @@
       ],
       [
         "Maputo",
-        "Tunduru Botanical Gardens",
-        "Cathedral of Our Lady of the Immaculate Conception",
+        "Tunduru Bahçesi",
+        "Maputo Katedrali",
         "Bahçenin girişindeki Samora Machel heykelinden başla. Bağımsızlık Meydanı’ndaki beyaz katedrale çık."
       ],
       [
@@ -21260,7 +21320,15 @@
     "maps": [
       {
         "city": "Maputo",
-        "count": 31
+        "count": 34,
+        "top": [
+          "Museum of Natural History",
+          "Maputo Katedrali",
+          "Belediye Binası",
+          "Samora Machel Heykeli",
+          "Demir Ev",
+          "Tunduru Bahçesi"
+        ]
       },
       {
         "city": "Beira",
@@ -21827,7 +21895,7 @@
       [
         "Managua",
         "Plaza de la Revolucion",
-        "Museum National Palace of the Culture",
+        "Ulusal Kültür Sarayı",
         "1972 depreminde hasar gören eski katedrali dışarıdan gör. Aynı meydandaki sarayda ülkenin sanat ve tarih koleksiyonunu gez."
       ],
       [
@@ -21849,7 +21917,15 @@
     "maps": [
       {
         "city": "Managua",
-        "count": 32
+        "count": 35,
+        "top": [
+          "Acahualinca Ayak İzleri",
+          "Rubén Darío Ulusal Tiyatrosu",
+          "Eski Katedral",
+          "Ulusal Kültür Sarayı",
+          "Tiscapa Krater Gölü",
+          "Yeni Katedral"
+        ]
       },
       {
         "city": "Granada",
@@ -22243,8 +22319,8 @@
       ],
       [
         "Maskat",
-        "National Museum",
-        "Al Mirani Fort",
+        "Umman Ulusal Müzesi",
+        "El-Mirani Kalesi",
         "Gümüş hançerleri ve denizcilik salonunu gez. Sultan’ın törensel sarayının çevresinden 16. yüzyıl kalesine dışarıdan bak."
       ]
     ],
@@ -22254,7 +22330,15 @@
     "maps": [
       {
         "city": "Maskat",
-        "count": 31
+        "count": 33,
+        "top": [
+          "Maskat Kapısı Müzesi",
+          "Beyt ez-Zübeyr Müzesi",
+          "Umman Ulusal Müzesi",
+          "El-Alem Sarayı",
+          "El-Mirani Kalesi",
+          "Corniche"
+        ]
       },
       {
         "city": "Nizva",
@@ -23067,13 +23151,13 @@
       ],
       [
         "Doha",
-        "Souq Waqif",
+        "Vakıf Çarşısı",
         "Al Koot Fort",
         "Baharat, kumaş ve doğan dükkânlarının arasında dolaş. Çarşının kenarındaki beyaz kaleyi gör, içi için saatleri kontrol et."
       ],
       [
         "Doha",
-        "National Museum of Qatar",
+        "Katar Ulusal Müzesi",
         "Msheireb Museums",
         "Jean Nouvel’in çöl gülünden esinlenen binasında ülkenin tarihini izle. Araçla merkeze geçip restore edilmiş dört tarihî evi gez."
       ]
@@ -23084,7 +23168,15 @@
     "maps": [
       {
         "city": "Doha",
-        "count": 33
+        "count": 34,
+        "top": [
+          "Katar Ulusal Müzesi",
+          "İslam Sanatları Müzesi",
+          "Fanar İslam Kültür Merkezi",
+          "Vakıf Çarşısı",
+          "Katar Devlet Camii",
+          "Katar Ulusal Kütüphanesi"
+        ]
       },
       {
         "city": "Al Wakrah",
@@ -24655,13 +24747,13 @@
     "days": [
       [
         "Aşkabat",
-        "Turkmen Carpet Museum",
+        "Türkmen Halı Müzesi",
         "Inspiration Park",
         "Türkmen boylarına ait gülleri ve dev el dokuması halıları gör. Heykellerle dolu yürüyüş yolunda şairleri ve düşünürleri tanı."
       ],
       [
         "Aşkabat",
-        "Ertugrul Gazi Mosque",
+        "Ertuğrul Gazi Camii",
         "Teke Bazaar",
         "1998’de açılan, Osmanlı üslubundaki dört minareli camiyi gör. Araçla pazara geçip kavun, ekmek ve kuru meyveye bak."
       ],
@@ -24678,7 +24770,15 @@
     "maps": [
       {
         "city": "Aşkabat",
-        "count": 31
+        "count": 33,
+        "top": [
+          "Güzel Sanatlar Müzesi",
+          "Rus Pazarı",
+          "Türkmen Halı Müzesi",
+          "Ertuğrul Gazi Camii",
+          "Bağımsızlık Anıtı",
+          "Tarafsızlık Anıtı"
+        ]
       },
       {
         "city": "Mary",
@@ -24870,7 +24970,7 @@
       [
         "Port of Spain",
         "Royal Botanic Gardens",
-        "Emperor Valley Zoo",
+        "Emperor Valley Hayvanat Bahçesi",
         "1818’de kurulan bahçede tropik ağaçların altında dolaş. Yanındaki hayvanat bahçesinde kızıl ibisleri ve ocelotu gör."
       ],
       [
@@ -24886,7 +24986,15 @@
     "maps": [
       {
         "city": "Port of Spain",
-        "count": 33
+        "count": 36,
+        "top": [
+          "Meryem Ana Katedrali",
+          "Kutsal Üçleme Katedrali",
+          "Queen’s Park Savannah",
+          "The Magnificent Seven Houses",
+          "Emperor Valley Hayvanat Bahçesi",
+          "Royal Botanic Gardens"
+        ]
       },
       {
         "city": "San Fernando",
@@ -25456,7 +25564,15 @@
       },
       {
         "city": "Darüsselam",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Tanzanya Ulusal Müzesi",
+          "Askari Anıtı",
+          "Azania Front Kilisesi",
+          "Aziz Yusuf Katedrali",
+          "Uhuru Anıtı",
+          "VI. Muhammed Camii"
+        ]
       },
       {
         "city": "Zanzibar (Taş Şehir)",

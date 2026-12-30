@@ -10,13 +10,13 @@
         "Tarih ve kültür · MIA Park ile arası yürüyerek 330 m."
       ],
       [
-        "National Museum of Qatar",
+        "Katar Ulusal Müzesi",
         25.2868,
         51.549728,
         "Gezi noktası · MIA Park ile arası yürüyerek 1,7 km."
       ],
       [
-        "Fanar Qatar Islamic Cultural Center",
+        "Fanar İslam Kültür Merkezi",
         25.2889,
         51.53564,
         "Gezi noktası · Windtower House ile arası yürüyerek 580 m."
@@ -40,10 +40,10 @@
         "Gezi noktası · Clock Tower ile arası yürüyerek 500 m."
       ],
       [
-        "Qatar National Library",
-        25.282542,
-        51.540271,
-        "Gezi noktası · Windtower House ile arası yürüyerek 1,1 km."
+        "Katar Ulusal Kütüphanesi",
+        25.31806,
+        51.44162,
+        "Gezi noktası · Al Bidda Park ile arası yürüyerek 9,8 km."
       ],
       [
         "Corniche",
@@ -56,6 +56,12 @@
         25.299522,
         51.518084,
         "Gezi noktası · Clock Tower ile arası yürüyerek 2,2 km."
+      ],
+      [
+        "Katar Devlet Camii",
+        25.317139,
+        51.505056,
+        "İbadethane · Al Bidda Park ile arası yürüyerek 3,0 km."
       ]
     ]
   ],
@@ -73,13 +79,13 @@
         "Al Zarka",
         25.286722,
         51.546073,
-        "Restoran · National Museum of Qatar ile arası yürüyerek 450 m."
+        "Restoran · Katar Ulusal Müzesi ile arası yürüyerek 450 m."
       ],
       [
         "Ric's Kountry Kitchen",
         25.282388,
         51.545526,
-        "Restoran · National Museum of Qatar ile arası yürüyerek 970 m."
+        "Restoran · Katar Ulusal Müzesi ile arası yürüyerek 970 m."
       ],
       [
         "Al Hamra",
@@ -91,7 +97,7 @@
         "J&G Sandwich Cellar",
         25.283223,
         51.549281,
-        "Restoran · National Museum of Qatar ile arası yürüyerek 730 m."
+        "Restoran · Katar Ulusal Müzesi ile arası yürüyerek 730 m."
       ],
       [
         "Anjappar Chettinad",
@@ -202,7 +208,7 @@
     "#D81B60",
     [
       [
-        "Souq Waqif",
+        "Vakıf Çarşısı",
         25.288,
         51.533,
         "Alışveriş · Windtower House ile arası yürüyerek 440 m."

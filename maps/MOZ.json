@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Cathedral of Our Lady of the Immaculate Conception",
+        "Maputo Katedrali",
         -25.969,
         32.575,
         "Gezi noktası · Praça da Independência (Maputo) ile arası yürüyerek 300 m."
@@ -56,6 +56,24 @@
         -25.975094,
         32.569233,
         "Müze · Jardim da Fortaleza de Maputo ile arası yürüyerek 290 m."
+      ],
+      [
+        "Belediye Binası",
+        -25.968167,
+        32.573801,
+        "Gezi noktası · Praça da Independência (Maputo) ile arası yürüyerek 110 m."
+      ],
+      [
+        "Samora Machel Heykeli",
+        -25.970781,
+        32.572515,
+        "Anıt · Tunduru Bahçesi ile arası yürüyerek 170 m."
+      ],
+      [
+        "Demir Ev",
+        -25.970489,
+        32.572888,
+        "Gezi noktası · Samora Machel Heykeli ile arası yürüyerek 100 m."
       ]
     ]
   ],
@@ -67,7 +85,7 @@
         "Cantinho do Brasil",
         -25.965028,
         32.579891,
-        "Restoran · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 800 m."
+        "Restoran · Maputo Katedrali ile arası yürüyerek 800 m."
       ],
       [
         "Zambi",
@@ -97,7 +115,7 @@
         "Mercado Janeta",
         -25.9612,
         32.5833,
-        "Restoran · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 1,4 km."
+        "Restoran · Maputo Katedrali ile arası yürüyerek 1,4 km."
       ]
     ]
   ],
@@ -133,7 +151,7 @@
         "Pastelaria Bico Dourado",
         -25.971293,
         32.576802,
-        "Kafe · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 440 m."
+        "Kafe · Maputo Katedrali ile arası yürüyerek 440 m."
       ]
     ]
   ],
@@ -154,10 +172,10 @@
     "#2E7D32",
     [
       [
-        "Tunduru Botanical Gardens",
+        "Tunduru Bahçesi",
         -25.97108,
         32.57385,
-        "Park · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 290 m."
+        "Park · Maputo Katedrali ile arası yürüyerek 290 m."
       ],
       [
         "Jardim da Fortaleza de Maputo",
@@ -169,7 +187,7 @@
         "Praça da Independência (Maputo)",
         -25.968626,
         32.573481,
-        "Park · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 300 m."
+        "Park · Maputo Katedrali ile arası yürüyerek 300 m."
       ],
       [
         "Praça 25 de Junho",
@@ -181,7 +199,7 @@
         "Jardim do Viveiro Municipal (A ESTUFA)",
         -25.972104,
         32.573669,
-        "Bahçe · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 720 m."
+        "Bahçe · Maputo Katedrali ile arası yürüyerek 720 m."
       ]
     ]
   ],
@@ -205,7 +223,7 @@
         "Mercado Janet",
         -25.961435,
         32.584119,
-        "Pazar · Cathedral of Our Lady of the Immaculate Conception ile arası yürüyerek 1,5 km."
+        "Pazar · Maputo Katedrali ile arası yürüyerek 1,5 km."
       ],
       [
         "Minerva Central",

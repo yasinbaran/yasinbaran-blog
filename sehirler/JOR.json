@@ -3,8 +3,8 @@
   "city": "Petra (Vadi Musa)",
   "about": "Nebatilerin kayaya oyduğu Petra’nın kapısındaki kasaba.",
   "tour": [
-   "Hazine, Petra",
-   "Siq"
+   "Hazine (El-Hazne)",
+   "Siq Geçidi"
   ],
   "groups": [
    [
@@ -12,7 +12,7 @@
     "#1565C0",
     [
      [
-      "Hazine, Petra",
+      "Hazine (El-Hazne)",
       30.32206,
       35.45145,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -21,37 +21,49 @@
       "Aynimusa",
       30.32,
       35.4784,
-      "Gezi noktası · Hazine, Petra ile arası yürüyerek 3,5 km."
+      "Gezi noktası · Hazine (El-Hazne) ile arası yürüyerek 3,5 km."
      ],
      [
-      "Siq",
+      "Siq Geçidi",
       30.323006,
       35.456491,
-      "Gezi noktası · Hazine, Petra ile arası yürüyerek 590 m."
+      "Gezi noktası · Hazine (El-Hazne) ile arası yürüyerek 590 m."
      ],
      [
-      "The Great Temple",
+      "Büyük Tapınak",
       30.328714,
       35.442284,
-      "İbadethane · Hazine, Petra ile arası yürüyerek 1,6 km."
+      "İbadethane · Hazine (El-Hazne) ile arası yürüyerek 1,6 km."
      ],
      [
-      "Monastery",
+      "Manastır (Ed-Deyr)",
       30.338228,
       35.430927,
-      "İbadethane · Hazine, Petra ile arası yürüyerek 3,4 km."
+      "İbadethane · Büyük Tapınak ile arası yürüyerek 2,1 km."
      ],
      [
       "Byzantine Church",
       30.330639,
       35.444321,
-      "İbadethane · Hazine, Petra ile arası yürüyerek 1,5 km."
+      "İbadethane · Hazine (El-Hazne) ile arası yürüyerek 1,5 km."
      ],
      [
       "Nabatean Theatre",
       30.324773,
       35.446962,
-      "Tiyatro · Hazine, Petra ile arası yürüyerek 560 m."
+      "Tiyatro · Hazine (El-Hazne) ile arası yürüyerek 560 m."
+     ],
+     [
+      "Kasr el-Bint",
+      30.3297,
+      35.4403,
+      "Gezi noktası · Büyük Tapınak ile arası yürüyerek 310 m."
+     ],
+     [
+      "Küçük Petra",
+      30.375278,
+      35.451389,
+      "Gezi noktası · Manastır (Ed-Deyr) ile arası yürüyerek 6,4 km."
      ]
     ]
    ],
@@ -63,25 +75,25 @@
       "Al-Janoub Sweets",
       30.320785,
       35.479402,
-      "Restoran · Hazine, Petra ile arası yürüyerek 3,6 km."
+      "Restoran · Hazine (El-Hazne) ile arası yürüyerek 3,6 km."
      ],
      [
       "Al Arabi",
       30.321679,
       35.480374,
-      "Restoran · Hazine, Petra ile arası yürüyerek 3,7 km."
+      "Restoran · Hazine (El-Hazne) ile arası yürüyerek 3,7 km."
      ],
      [
       "Zawaya",
       30.321021,
       35.480835,
-      "Restoran · Hazine, Petra ile arası yürüyerek 3,7 km."
+      "Restoran · Hazine (El-Hazne) ile arası yürüyerek 3,7 km."
      ],
      [
       "albokhari restaurant",
       30.321415,
       35.478576,
-      "Restoran · Hazine, Petra ile arası yürüyerek 3,5 km."
+      "Restoran · Hazine (El-Hazne) ile arası yürüyerek 3,5 km."
      ]
     ]
    ],
@@ -93,19 +105,19 @@
       "Sanabel Bakery",
       30.321892,
       35.478662,
-      "Fırın · Hazine, Petra ile arası yürüyerek 3,5 km."
+      "Fırın · Hazine (El-Hazne) ile arası yürüyerek 3,5 km."
      ],
      [
       "Tea Parlour with waterpipe smoking",
       30.321864,
       35.479751,
-      "Kafe · Hazine, Petra ile arası yürüyerek 3,6 km."
+      "Kafe · Hazine (El-Hazne) ile arası yürüyerek 3,6 km."
      ],
      [
       "Al Qaysar Cafe",
       30.326295,
       35.474269,
-      "Kafe · Hazine, Petra ile arası yürüyerek 2,8 km."
+      "Kafe · Hazine (El-Hazne) ile arası yürüyerek 2,8 km."
      ]
     ]
    ],
@@ -117,13 +129,13 @@
       "Jebel al-Madhbah",
       30.321944,
       35.4475,
-      "Tepe · Hazine, Petra ile arası yürüyerek 440 m."
+      "Tepe · Hazine (El-Hazne) ile arası yürüyerek 440 m."
      ],
      [
       "Petra view",
       30.314779,
       35.467075,
-      "Seyir noktası · Hazine, Petra ile arası yürüyerek 4,3 km."
+      "Seyir noktası · Hazine (El-Hazne) ile arası yürüyerek 4,3 km."
      ]
     ]
    ],
@@ -135,19 +147,19 @@
       "Victoria Center",
       30.320405,
       35.480331,
-      "Alışveriş merkezi · Hazine, Petra ile arası yürüyerek 3,8 km."
+      "Alışveriş merkezi · Hazine (El-Hazne) ile arası yürüyerek 3,8 km."
      ],
      [
       "Treasury Bazaar",
       30.325305,
       35.469478,
-      "Hediyelik eşya · Hazine, Petra ile arası yürüyerek 2,3 km."
+      "Hediyelik eşya · Hazine (El-Hazne) ile arası yürüyerek 2,3 km."
      ],
      [
       "Lawrence Of Arabia Souvenir",
       30.325281,
       35.470423,
-      "Hediyelik eşya · Hazine, Petra ile arası yürüyerek 2,4 km."
+      "Hediyelik eşya · Hazine (El-Hazne) ile arası yürüyerek 2,4 km."
      ]
     ]
    ]

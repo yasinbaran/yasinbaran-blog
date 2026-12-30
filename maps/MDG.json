@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "Cathedrale catholique d Andohalo",
+        "Andohalo Katedrali",
         -18.91792,
         47.5307,
         "Gezi noktası · Jardin d'Ambohijatovo ile arası yürüyerek 890 m."
@@ -16,19 +16,19 @@
         "Gezi noktası · Kianja Maitsoririnina CUA ile arası yürüyerek 1,2 km."
       ],
       [
-        "Prime Minister's Palace",
+        "Andafiavaratra Sarayı",
         -18.92125,
         47.53295,
-        "Gezi noktası · Rova ile arası yürüyerek 330 m."
+        "Gezi noktası · Rova Kraliyet Sarayı ile arası yürüyerek 330 m."
       ],
       [
-        "Rova",
+        "Rova Kraliyet Sarayı",
         -18.92378,
         47.53206,
-        "Gezi noktası · Cathedrale catholique d Andohalo ile arası yürüyerek 910 m."
+        "Gezi noktası · Andohalo Katedrali ile arası yürüyerek 910 m."
       ],
       [
-        "Musée d'art et d'archéologie",
+        "Sanat ve Arkeoloji Müzesi",
         -18.911884,
         47.520933,
         "Müze · Independence Avenue ile arası yürüyerek 920 m."
@@ -85,7 +85,7 @@
         "Grill De Rova",
         -18.92196,
         47.53262,
-        "Restoran · Rova ile arası yürüyerek 260 m."
+        "Restoran · Rova Kraliyet Sarayı ile arası yürüyerek 260 m."
       ],
       [
         "La Ribaudière",
@@ -103,7 +103,7 @@
         "Noir et Blanc",
         -18.916984,
         47.527108,
-        "Kafe · Cathedrale catholique d Andohalo ile arası yürüyerek 530 m."
+        "Kafe · Andohalo Katedrali ile arası yürüyerek 530 m."
       ],
       [
         "Hôtel Colbert pastry shop",
@@ -136,22 +136,22 @@
     "#2E7D32",
     [
       [
-        "Botanical and Zoological Garden of Tsimbazaza",
+        "Tsimbazaza Botanik ve Hayvanat Bahçesi",
         -18.93095,
         47.52609,
-        "Park · Rova ile arası yürüyerek 2,3 km."
+        "Park · Rova Kraliyet Sarayı ile arası yürüyerek 2,3 km."
       ],
       [
         "Jardin d'Ambohijatovo",
         -18.912894,
         47.529548,
-        "Park · Cathedrale catholique d Andohalo ile arası yürüyerek 890 m."
+        "Park · Andohalo Katedrali ile arası yürüyerek 890 m."
       ],
       [
         "Jardin d'Andohalo",
         -18.91842,
         47.53208,
-        "Park · Cathedrale catholique d Andohalo ile arası yürüyerek 240 m."
+        "Park · Andohalo Katedrali ile arası yürüyerek 240 m."
       ],
       [
         "Kianja Maitsoririnina CUA",
@@ -182,6 +182,18 @@
         -18.89101,
         47.52507,
         "Alışveriş · Kianja Maitsoririnina CUA ile arası yürüyerek 1,5 km."
+      ]
+    ]
+  ],
+  [
+    "Manzara",
+    "#F57C00",
+    [
+      [
+        "Anosy Gölü",
+        -18.9152,
+        47.5216,
+        "Su kıyısı · Sanat ve Arkeoloji Müzesi ile arası yürüyerek 1,2 km."
       ]
     ]
   ]
