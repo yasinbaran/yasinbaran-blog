@@ -42,10 +42,10 @@
       "Müze · Johannesburg Art Gallery ile arası yürüyerek 2,1 km."
      ],
      [
-      "Apartheid Museum",
+      "Apartheid Müzesi",
       -26.238056,
       28.008889,
-      "Müze · Johannesburg Art Gallery ile arası yürüyerek 8,1 km."
+      "Müze · Market Theatre ile arası yürüyerek 6,6 km."
      ],
      [
       "Cathedral of Christ the King",
@@ -130,6 +130,12 @@
       -26.172068,
       28.05905,
       "Seyir noktası · Johannesburg Art Gallery ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Nelson Mandela Köprüsü",
+      -26.1967,
+      28.0342,
+      "Seyir noktası · Market Theatre ile arası yürüyerek 950 m."
      ]
     ]
    ],
@@ -141,7 +147,7 @@
       "Gold Reef City",
       -26.236111,
       28.012222,
-      "Park · Johannesburg Art Gallery ile arası yürüyerek 8,4 km."
+      "Park · Market Theatre ile arası yürüyerek 7,0 km."
      ],
      [
       "Atteell Gardens Park",
@@ -187,7 +193,7 @@
   "city": "Durban",
   "about": "Altın Mil kumsalı ve Hint mutfağıyla sıcak okyanus kenti.",
   "tour": [
-   "City Hall",
+   "Durban Belediye Binası",
    "KwaMuhle Museum"
   ],
   "groups": [
@@ -196,7 +202,7 @@
     "#1565C0",
     [
      [
-      "City Hall",
+      "Durban Belediye Binası",
       -29.85851,
       31.02651,
       "Gezi noktası · Şehir turunun başlangıcı."
@@ -205,37 +211,37 @@
       "Old Fort",
       -29.85083,
       31.02611,
-      "Tarihî yapı · City Hall ile arası yürüyerek 1,2 km."
+      "Tarihî yapı · Durban Belediye Binası ile arası yürüyerek 1,2 km."
      ],
      [
-      "Juma Mosque",
+      "Cuma Camii",
       -29.857147,
       31.016576,
-      "İbadethane · City Hall ile arası yürüyerek 1,3 km."
+      "İbadethane · Durban Belediye Binası ile arası yürüyerek 1,3 km."
      ],
      [
       "The Cenotaph",
       -29.858703,
       31.025217,
-      "Anıt · City Hall ile arası yürüyerek 170 m."
+      "Anıt · Durban Belediye Binası ile arası yürüyerek 170 m."
      ],
      [
       "Emmanuel Cathedral",
       -29.8575,
       31.0157,
-      "İbadethane · City Hall ile arası yürüyerek 1,4 km."
+      "İbadethane · Durban Belediye Binası ile arası yürüyerek 1,4 km."
      ],
      [
       "KwaMuhle Museum",
       -29.85269,
       31.024164,
-      "Müze · City Hall ile arası yürüyerek 800 m."
+      "Müze · Durban Belediye Binası ile arası yürüyerek 800 m."
      ],
      [
       "Red Square",
       -29.8579,
       31.0185,
-      "Gezi noktası · City Hall ile arası yürüyerek 1,0 km."
+      "Gezi noktası · Durban Belediye Binası ile arası yürüyerek 1,0 km."
      ]
     ]
    ],
@@ -247,25 +253,25 @@
       "California Dreaming",
       -29.852,
       31.03897,
-      "Restoran · City Hall ile arası yürüyerek 1,9 km."
+      "Restoran · Durban Belediye Binası ile arası yürüyerek 1,9 km."
      ],
      [
       "Roma Revolving Restaurant",
       -29.860739,
       31.030514,
-      "Restoran · City Hall ile arası yürüyerek 570 m."
+      "Restoran · Durban Belediye Binası ile arası yürüyerek 570 m."
      ],
      [
       "Daruma",
       -29.846684,
       31.034843,
-      "Restoran · City Hall ile arası yürüyerek 2,3 km."
+      "Restoran · Durban Belediye Binası ile arası yürüyerek 2,3 km."
      ],
      [
       "MacRib",
       -29.853663,
       31.038228,
-      "Restoran · City Hall ile arası yürüyerek 1,7 km."
+      "Restoran · Durban Belediye Binası ile arası yürüyerek 1,7 km."
      ]
     ]
    ],
@@ -277,19 +283,19 @@
       "Circus Circus Beach Cafe",
       -29.84512,
       31.03641,
-      "Kafe · City Hall ile arası yürüyerek 2,7 km."
+      "Kafe · Durban Belediye Binası ile arası yürüyerek 2,7 km."
      ],
      [
       "Designer Café",
       -29.856887,
       31.032102,
-      "Kafe · City Hall ile arası yürüyerek 690 m."
+      "Kafe · Durban Belediye Binası ile arası yürüyerek 690 m."
      ],
      [
       "Wrap-it-up",
       -29.848903,
       31.037788,
-      "Kafe · City Hall ile arası yürüyerek 2,2 km."
+      "Kafe · Durban Belediye Binası ile arası yürüyerek 2,2 km."
      ]
     ]
    ],
@@ -301,19 +307,19 @@
       "North Beach",
       -29.848779,
       31.0386,
-      "Plaj · City Hall ile arası yürüyerek 2,2 km."
+      "Plaj · Durban Belediye Binası ile arası yürüyerek 2,2 km."
      ],
      [
       "Battery Beach",
       -29.838889,
       31.036111,
-      "Plaj · City Hall ile arası yürüyerek 3,4 km."
+      "Plaj · Durban Belediye Binası ile arası yürüyerek 3,4 km."
      ],
      [
       "Addington Beach",
       -29.86193,
       31.04354,
-      "Plaj · City Hall ile arası yürüyerek 2,0 km."
+      "Plaj · Durban Belediye Binası ile arası yürüyerek 2,0 km."
      ]
     ]
    ],
@@ -322,22 +328,22 @@
     "#2E7D32",
     [
      [
-      "Durban Botanic Gardens",
+      "Durban Botanik Bahçesi",
       -29.8467,
       31.0067,
-      "Bahçe · City Hall ile arası yürüyerek 3,3 km."
+      "Bahçe · Durban Belediye Binası ile arası yürüyerek 3,3 km."
      ],
      [
       "uShaka Marine World",
       -29.866667,
       31.043333,
-      "Park · City Hall ile arası yürüyerek 2,5 km."
+      "Park · Durban Belediye Binası ile arası yürüyerek 2,5 km."
      ],
      [
       "Mitchell Park Zoo",
       -29.82528,
       31.01225,
-      "Park · City Hall ile arası yürüyerek 4,8 km."
+      "Park · Durban Belediye Binası ile arası yürüyerek 4,8 km."
      ]
     ]
    ],
@@ -349,19 +355,19 @@
       "Victoria Street Market",
       -29.856389,
       31.014444,
-      "Pazar · City Hall ile arası yürüyerek 1,6 km."
+      "Pazar · Durban Belediye Binası ile arası yürüyerek 1,6 km."
      ],
      [
       "Edgars",
       -29.859427,
       31.020101,
-      "Mağaza · City Hall ile arası yürüyerek 780 m."
+      "Mağaza · Durban Belediye Binası ile arası yürüyerek 780 m."
      ],
      [
       "Fish and meat market",
       -29.856501,
       31.015338,
-      "Pazar · City Hall ile arası yürüyerek 1,5 km."
+      "Pazar · Durban Belediye Binası ile arası yürüyerek 1,5 km."
      ]
     ]
    ]
@@ -371,8 +377,8 @@
   "city": "Pretoria",
   "about": "Union Buildings ve jakaranda ağaçlarıyla yönetim merkezi.",
   "tour": [
-   "Ditsong National Museum of Natural History",
-   "Melrose House Museum"
+   "Ditsong Doğa Tarihi Müzesi",
+   "Melrose House"
   ],
   "groups": [
    [
@@ -380,46 +386,46 @@
     "#1565C0",
     [
      [
-      "Ditsong National Museum of Natural History",
+      "Ditsong Doğa Tarihi Müzesi",
       -25.75304,
       28.18939,
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Melrose House Museum",
+      "Melrose House",
       -25.7555,
       28.1925,
-      "Müze · Ditsong National Museum of Natural History ile arası yürüyerek 860 m."
+      "Müze · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 860 m."
      ],
      [
-      "Voortrekker Monument and Fort Scanskop",
+      "Voortrekker Anıtı",
       -25.776389,
       28.175833,
-      "Tarihî yapı · Ditsong National Museum of Natural History ile arası yürüyerek 4,5 km."
+      "Tarihî yapı · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 4,5 km."
      ],
      [
-      "The Union Buildings",
+      "Union Buildings",
       -25.7407,
       28.21181,
-      "Gezi noktası · Ditsong National Museum of Natural History ile arası yürüyerek 3,7 km."
+      "Gezi noktası · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 3,7 km."
      ],
      [
       "Kruger House Museum",
       -25.746389,
       28.181389,
-      "Müze · Ditsong National Museum of Natural History ile arası yürüyerek 1,4 km."
+      "Müze · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 1,4 km."
      ],
      [
-      "Church Square",
+      "Kilise Meydanı",
       -25.74643,
       28.18805,
-      "İbadethane · Ditsong National Museum of Natural History ile arası yürüyerek 770 m."
+      "İbadethane · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 770 m."
      ],
      [
-      "//hapo Museum & Freedom Park",
+      "Özgürlük Parkı",
       -25.767,
       28.1888,
-      "Müze · Ditsong National Museum of Natural History ile arası yürüyerek 2,1 km."
+      "Müze · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 2,1 km."
      ]
     ]
    ],
@@ -431,25 +437,25 @@
       "MaBees",
       -25.743216,
       28.197382,
-      "Restoran · Ditsong National Museum of Natural History ile arası yürüyerek 2,0 km."
+      "Restoran · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "African food restaurant",
       -25.74885,
       28.207982,
-      "Restoran · Ditsong National Museum of Natural History ile arası yürüyerek 2,3 km."
+      "Restoran · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 2,3 km."
      ],
      [
       "Maxi's",
       -25.745888,
       28.203272,
-      "Restoran · Ditsong National Museum of Natural History ile arası yürüyerek 2,0 km."
+      "Restoran · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Pizza Italia",
       -25.749309,
       28.216308,
-      "Restoran · Ditsong National Museum of Natural History ile arası yürüyerek 3,2 km."
+      "Restoran · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 3,2 km."
      ]
     ]
    ],
@@ -461,19 +467,19 @@
       "NetCafé",
       -25.740336,
       28.200011,
-      "Kafe · Ditsong National Museum of Natural History ile arası yürüyerek 3,0 km."
+      "Kafe · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 3,0 km."
      ],
      [
       "Hands on Coffee",
       -25.760407,
       28.216447,
-      "Kafe · Ditsong National Museum of Natural History ile arası yürüyerek 3,2 km."
+      "Kafe · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 3,2 km."
      ],
      [
       "Torador",
       -25.761325,
       28.182989,
-      "Kafe · Ditsong National Museum of Natural History ile arası yürüyerek 1,6 km."
+      "Kafe · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 1,6 km."
      ]
     ]
    ],
@@ -485,13 +491,13 @@
       "Cape Vultures",
       -25.737992,
       28.189985,
-      "Seyir noktası · Ditsong National Museum of Natural History ile arası yürüyerek 2,0 km."
+      "Seyir noktası · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Meintjieskop",
       -25.738333,
       28.21,
-      "Tepe · Ditsong National Museum of Natural History ile arası yürüyerek 3,5 km."
+      "Tepe · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 3,5 km."
      ]
     ]
    ],
@@ -503,19 +509,19 @@
       "National Zoological Gardens (The Zoo)",
       -25.7395,
       28.1825,
-      "Bahçe · Ditsong National Museum of Natural History ile arası yürüyerek 2,0 km."
+      "Bahçe · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 2,0 km."
      ],
      [
       "Burgers Park",
       -25.7539,
       28.1925,
-      "Park · Ditsong National Museum of Natural History ile arası yürüyerek 730 m."
+      "Park · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 730 m."
      ],
      [
       "Venning Park",
       -25.746372,
       28.221164,
-      "Park · Ditsong National Museum of Natural History ile arası yürüyerek 3,9 km."
+      "Park · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 3,9 km."
      ]
     ]
    ],
@@ -527,19 +533,19 @@
       "Woolworth",
       -25.750889,
       28.202543,
-      "Mağaza · Ditsong National Museum of Natural History ile arası yürüyerek 1,6 km."
+      "Mağaza · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 1,6 km."
      ],
      [
       "Edgars",
       -25.746371,
       28.192785,
-      "Mağaza · Ditsong National Museum of Natural History ile arası yürüyerek 1,2 km."
+      "Mağaza · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 1,2 km."
      ],
      [
       "SunnyPark Shopping Centre",
       -25.750637,
       28.203347,
-      "Alışveriş merkezi · Ditsong National Museum of Natural History ile arası yürüyerek 1,8 km."
+      "Alışveriş merkezi · Ditsong Doğa Tarihi Müzesi ile arası yürüyerek 1,8 km."
      ]
     ]
    ]

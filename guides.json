@@ -16606,7 +16606,7 @@
     "days": [
       [
         "Cezayir",
-        "Ketchaoua Mosque",
+        "Keçiova Camii",
         "Museum of Popular Arts and Traditions",
         "Kasbah’ın girişinde Osmanlı ve Fransız dönemlerinin izlerini taşıyan camiyi gör. Yerel bir rehberle yokuşlu sokaklardan eski konaktaki müzeye çık."
       ],
@@ -16618,7 +16618,7 @@
       ],
       [
         "Cezayir",
-        "Basilica of Our Lady of Africa",
+        "Afrika Meryem Ana Bazilikası",
         "Palais des Raïs",
         "Denize bakan tepedeki 19. yüzyıl bazilikasıyla başla. Araçla kıyıya inip Osmanlı dönemi denizcilerinin saraylarını gez."
       ]
@@ -16629,19 +16629,51 @@
     "maps": [
       {
         "city": "Cezayir",
-        "count": 33
+        "count": 37,
+        "top": [
+          "Cezayir Kasbahı",
+          "Keçiova Camii",
+          "Cezayir Ulu Camii",
+          "Yeni Cami",
+          "Afrika Meryem Ana Bazilikası",
+          "Şehitler Anıtı"
+        ]
       },
       {
         "city": "Oran",
-        "count": 22
+        "count": 24,
+        "top": [
+          "Bey Sarayı",
+          "Hasan Paşa Camii",
+          "Ahmed Zabana Müzesi",
+          "Abdülhamid bin Badis Camii",
+          "Santa Cruz Kalesi",
+          "Santa Cruz Kutsal Alanı"
+        ]
       },
       {
         "city": "Konstantin",
-        "count": 21
+        "count": 24,
+        "top": [
+          "Emir Abdülkadir Camii",
+          "Sidi Raşid Viyadüğü",
+          "Slimane Mellah Köprüsü",
+          "Konstantin Ulu Camii",
+          "Bey Camii",
+          "Sidi M’Cid Köprüsü"
+        ]
       },
       {
         "city": "Tlemsen",
-        "count": 22
+        "count": 22,
+        "top": [
+          "Tilimsan Ulu Cami",
+          "Sidi Belhasan Camii",
+          "El-Meşver Sarayı",
+          "Sidi el-Haluvi Camii",
+          "Sidi Ebu Medyen Camii",
+          "Ourit Şelalesi"
+        ]
       },
       {
         "city": "Gardaya",
@@ -17265,8 +17297,8 @@
     "days": [
       [
         "Akra",
-        "Kwame Nkrumah Memorial Park",
-        "Independence Square",
+        "Kwame Nkrumah Anıt Parkı",
+        "Kara Yıldız Meydanı",
         "Bağımsızlığın ilan edildiği yerdeki anıt mezarı ve müzeyi gez. Sahil yönünde ilerleyip geniş tören meydanına ve Kara Yıldız Kapısı’na ulaş."
       ],
       [
@@ -17277,7 +17309,7 @@
       ],
       [
         "Akra",
-        "National Museum",
+        "Gana Ulusal Müzesi",
         "National Cultural Centre",
         "Ulusal müzede kente dokumalarını ve Ashanti eserlerini incele. El sanatları pazarında pazarlık yaparak alışveriş et."
       ]
@@ -17288,11 +17320,27 @@
     "maps": [
       {
         "city": "Akra",
-        "count": 33
+        "count": 35,
+        "top": [
+          "Jamestown Deniz Feneri",
+          "Kwame Nkrumah Anıt Parkı",
+          "Kara Yıldız Meydanı",
+          "Gana Ulusal Müzesi",
+          "Gana Ulusal Tiyatrosu",
+          "Osu Kalesi"
+        ]
       },
       {
         "city": "Kumasi",
-        "count": 19
+        "count": 19,
+        "top": [
+          "Manhyia Saray Müzesi",
+          "Kejetia Pazarı",
+          "Aziz Petrus Bazilikası",
+          "Kumasi Kalesi",
+          "Wesley Metodist Katedrali",
+          "Prempeh II Jübile Müzesi"
+        ]
       },
       {
         "city": "Cape Coast",
@@ -23647,7 +23695,7 @@
     "days": [
       [
         "San Salvador",
-        "Metropolitan Cathedral Of San Salvador",
+        "San Salvador Katedrali",
         "Rosario Church",
         "Óscar Romero’nun katedralin altındaki mezarını gör. Libertad Meydanı’na yürüyüp dışı sade, içi renkli camlarla aydınlanan kiliseye gir."
       ],
@@ -23660,7 +23708,7 @@
       [
         "San Salvador",
         "Dr. David J. Guzmán National Museum",
-        "Museum of Art of El Salvador",
+        "El Salvador Sanat Müzesi",
         "Maya buluntuları ve yerel zanaatlarla başla. Batı yönündeki sanat müzesinde Salvadorlu ressamları tanı."
       ]
     ],
@@ -23670,7 +23718,15 @@
     "maps": [
       {
         "city": "San Salvador",
-        "count": 34
+        "count": 35,
+        "top": [
+          "San Salvador Katedrali",
+          "National Palace",
+          "Ulusal Tiyatro",
+          "Rosario Church",
+          "Kurtarıcı İsa Anıtı",
+          "El Salvador Sanat Müzesi"
+        ]
       },
       {
         "city": "Santa Ana",
@@ -24667,19 +24723,19 @@
     "days": [
       [
         "Dili",
-        "Timorese Resistance Archive and Museum",
+        "Timor Direniş Müzesi",
         "Chega! Exhibition",
         "İşgal yıllarındaki direnişi belgelerle izle. Eski Balide Hapishanesi’ndeki insan hakları sergisine geç."
       ],
       [
         "Dili",
-        "Cristo Rei",
+        "Dili İsa Heykeli",
         "Tais Market",
         "Yaklaşık 570 basamakla 27 metrelik İsa heykeline sabah çık. Araçla merkeze dönüp el dokuması tais kumaşlarına bak."
       ],
       [
         "Dili",
-        "Motael Church",
+        "Motael Kilisesi",
         "Monumento ao Massacre de Santa Cruz",
         "1991’de barışçıl yürüyüşün başladığı kıyıdaki kiliseyi gör. Santa Cruz katliamında ölenleri anan anıt da burada."
       ]
@@ -24690,7 +24746,15 @@
     "maps": [
       {
         "city": "Dili",
-        "count": 31
+        "count": 33,
+        "top": [
+          "Dili Deniz Feneri",
+          "Motael Kilisesi",
+          "Hükûmet Sarayı",
+          "Timor Direniş Müzesi",
+          "Dili Katedrali",
+          "Dili İsa Heykeli"
+        ]
       },
       {
         "city": "Baucau",
@@ -26245,15 +26309,39 @@
       },
       {
         "city": "Johannesburg",
-        "count": 23
+        "count": 24,
+        "top": [
+          "Constitution Hill, Johannesburg",
+          "Nelson Mandela Köprüsü",
+          "Market Theatre",
+          "Apartheid Müzesi",
+          "Gold Reef City",
+          "The Munro Drive Viewpoint"
+        ]
       },
       {
         "city": "Durban",
-        "count": 23
+        "count": 23,
+        "top": [
+          "Durban Belediye Binası",
+          "KwaMuhle Museum",
+          "Cuma Camii",
+          "Durban Botanik Bahçesi",
+          "North Beach",
+          "uShaka Marine World"
+        ]
       },
       {
         "city": "Pretoria",
-        "count": 22
+        "count": 22,
+        "top": [
+          "Union Buildings",
+          "Kilise Meydanı",
+          "Ditsong Doğa Tarihi Müzesi",
+          "Melrose House",
+          "Özgürlük Parkı",
+          "Voortrekker Anıtı"
+        ]
       },
       {
         "city": "Stellenbosch",

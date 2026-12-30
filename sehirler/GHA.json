@@ -4,7 +4,7 @@
   "about": "Ashanti sarayı ve çok büyük Kejetia Pazarı’yla kültür merkezi.",
   "tour": [
    "Manhyia Palace Museum",
-   "St. Peter's Cathedral"
+   "Aziz Petrus Bazilikası"
   ],
   "groups": [
    [
@@ -18,25 +18,25 @@
       "Müze · Şehir turunun başlangıcı."
      ],
      [
-      "Prempeh II Jubilee Museum",
+      "Prempeh II Jübile Müzesi",
       6.701382,
       -1.629915,
       "Müze · Manhyia Palace Museum ile arası yürüyerek 2,3 km."
      ],
      [
-      "Wesley Methodist Cathedral",
+      "Wesley Metodist Katedrali",
       6.69375,
       -1.62337,
       "İbadethane · Manhyia Palace Museum ile arası yürüyerek 1,6 km."
      ],
      [
-      "St. Peter's Cathedral",
+      "Aziz Petrus Bazilikası",
       6.6953,
       -1.6177,
       "İbadethane · Manhyia Palace Museum ile arası yürüyerek 1,6 km."
      ],
      [
-      "Ghana Armed Forces Museum",
+      "Kumasi Kalesi",
       6.691367,
       -1.624872,
       "Müze · Manhyia Palace Museum ile arası yürüyerek 1,9 km."
@@ -48,7 +48,7 @@
       "Müze · Manhyia Palace Museum ile arası yürüyerek 5,1 km."
      ],
      [
-      "Manhiya Palace Museum",
+      "Manhyia Saray Müzesi",
       6.706786,
       -1.614321,
       "Müze · Manhyia Palace Museum ile arası yürüyerek 760 m."
@@ -132,7 +132,7 @@
     "#D81B60",
     [
      [
-      "Kejetia Market",
+      "Kejetia Pazarı",
       6.696728,
       -1.618391,
       "Pazar · Manhyia Palace Museum ile arası yürüyerek 1,5 km."

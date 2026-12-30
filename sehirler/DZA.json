@@ -18,7 +18,7 @@
       "İbadethane · Şehir turunun başlangıcı."
      ],
      [
-      "Santa Cruz Fort",
+      "Santa Cruz Kalesi",
       35.7093,
       -0.6647,
       "Tarihî yapı · Hasan Paşa Camii ile arası yürüyerek 3,1 km."
@@ -42,7 +42,7 @@
       "Tarihî yapı · Hasan Paşa Camii ile arası yürüyerek 830 m."
      ],
      [
-      "Ahmed Zabana National Museum",
+      "Ahmed Zabana Müzesi",
       35.695833,
       -0.645278,
       "Müze · Hasan Paşa Camii ile arası yürüyerek 1,7 km."
@@ -52,6 +52,18 @@
       35.701695,
       -0.645881,
       "Müze · Hasan Paşa Camii ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Abdülhamid bin Badis Camii",
+      35.697673,
+      -0.606081,
+      "İbadethane · Jardin Miramar ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Santa Cruz Kutsal Alanı",
+      35.7098,
+      -0.66335,
+      "Gezi noktası · Santa Cruz Kalesi ile arası yürüyerek 300 m."
      ]
     ]
    ],
@@ -181,7 +193,7 @@
   "city": "Konstantin",
   "about": "Derin boğazın üstündeki köprüleriyle tanınan şehir.",
   "tour": [
-   "Sidi M'Cid Bridge",
+   "Sidi M’Cid Köprüsü",
    "Casbah"
   ],
   "groups": [
@@ -190,46 +202,64 @@
     "#1565C0",
     [
      [
-      "Sidi M'Cid Bridge",
+      "Sidi M’Cid Köprüsü",
       36.372446,
       6.614317,
       "Gezi noktası · Şehir turunun başlangıcı."
      ],
      [
-      "Emir Abd Elkader Mosque",
+      "Emir Abdülkadir Camii",
       36.34687,
       6.60335,
-      "İbadethane · Sidi M'Cid Bridge ile arası yürüyerek 3,8 km."
+      "İbadethane · Casbah ile arası yürüyerek 3,2 km."
      ],
      [
       "Casbah",
       36.36765,
       6.61233,
-      "Gezi noktası · Sidi M'Cid Bridge ile arası yürüyerek 630 m."
+      "Gezi noktası · Sidi M’Cid Köprüsü ile arası yürüyerek 630 m."
      ],
      [
       "Cirta",
       36.368115,
       6.613303,
-      "Tarihî kalıntılar · Sidi M'Cid Bridge ile arası yürüyerek 580 m."
+      "Tarihî kalıntılar · Sidi M’Cid Köprüsü ile arası yürüyerek 580 m."
      ],
      [
       "Gustave Mercier Museum",
       36.36288,
       6.6073,
-      "Müze · Sidi M'Cid Bridge ile arası yürüyerek 1,5 km."
+      "Müze · Sidi M’Cid Köprüsü ile arası yürüyerek 1,5 km."
      ],
      [
-      "passerelle Slimane Mellah",
+      "Slimane Mellah Köprüsü",
       36.36632,
       6.61514,
-      "Gezi noktası · Sidi M'Cid Bridge ile arası yürüyerek 910 m."
+      "Gezi noktası · Sidi M’Cid Köprüsü ile arası yürüyerek 910 m."
      ],
      [
       "Salah Bey Viaduct",
       36.357405,
       6.614478,
-      "Gezi noktası · Sidi M'Cid Bridge ile arası yürüyerek 2,6 km."
+      "Gezi noktası · Sidi M’Cid Köprüsü ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Sidi Raşid Viyadüğü",
+      36.362485,
+      6.613705,
+      "Gezi noktası · Slimane Mellah Köprüsü ile arası yürüyerek 760 m."
+     ],
+     [
+      "Konstantin Ulu Camii",
+      36.365833,
+      6.612778,
+      "İbadethane · Casbah ile arası yürüyerek 350 m."
+     ],
+     [
+      "Bey Camii",
+      36.36723,
+      6.61176,
+      "İbadethane · Casbah ile arası yürüyerek 300 m."
      ]
     ]
    ],
@@ -241,25 +271,25 @@
       "Tiddis",
       36.363025,
       6.60855,
-      "Restoran · Sidi M'Cid Bridge ile arası yürüyerek 1,3 km."
+      "Restoran · Sidi M’Cid Köprüsü ile arası yürüyerek 1,3 km."
      ],
      [
       "Restaurant Igherssan",
       36.366693,
       6.614585,
-      "Restoran · Sidi M'Cid Bridge ile arası yürüyerek 850 m."
+      "Restoran · Sidi M’Cid Köprüsü ile arası yürüyerek 850 m."
      ],
      [
       "Gondol",
       36.35394,
       6.605964,
-      "Restoran · Sidi M'Cid Bridge ile arası yürüyerek 2,5 km."
+      "Restoran · Sidi M’Cid Köprüsü ile arası yürüyerek 2,5 km."
      ],
      [
       "Bagoya",
       36.369855,
       6.615095,
-      "Restoran · Sidi M'Cid Bridge ile arası yürüyerek 380 m."
+      "Restoran · Sidi M’Cid Köprüsü ile arası yürüyerek 380 m."
      ]
     ]
    ],
@@ -271,19 +301,19 @@
       "Magic food",
       36.363837,
       6.607563,
-      "Kafe · Sidi M'Cid Bridge ile arası yürüyerek 1,2 km."
+      "Kafe · Sidi M’Cid Köprüsü ile arası yürüyerek 1,2 km."
      ],
      [
       "El Pasha",
       36.364088,
       6.608807,
-      "Kafe · Sidi M'Cid Bridge ile arası yürüyerek 1,1 km."
+      "Kafe · Sidi M’Cid Köprüsü ile arası yürüyerek 1,1 km."
      ],
      [
       "La Brèche",
       36.366148,
       6.609408,
-      "Dondurmacı · Sidi M'Cid Bridge ile arası yürüyerek 990 m."
+      "Dondurmacı · Sidi M’Cid Köprüsü ile arası yürüyerek 990 m."
      ]
     ]
    ],
@@ -295,7 +325,7 @@
       "Koudiat et Touifez",
       36.3436,
       6.5983,
-      "Tepe · Sidi M'Cid Bridge ile arası yürüyerek 3,8 km."
+      "Tepe · Casbah ile arası yürüyerek 3,2 km."
      ]
     ]
    ],
@@ -307,19 +337,19 @@
       "Sousse Garden",
       36.369703,
       6.617621,
-      "Bahçe · Sidi M'Cid Bridge ile arası yürüyerek 690 m."
+      "Bahçe · Sidi M’Cid Köprüsü ile arası yürüyerek 690 m."
      ],
      [
       "Esplande de la mosquée",
       36.349594,
       6.604612,
-      "Bahçe · Sidi M'Cid Bridge ile arası yürüyerek 4,1 km."
+      "Bahçe · Casbah ile arası yürüyerek 3,5 km."
      ],
      [
       "Square Sidi Mabrouk Inferieur",
       36.354657,
       6.632813,
-      "Park · Sidi M'Cid Bridge ile arası yürüyerek 3,7 km."
+      "Park · Slimane Mellah Köprüsü ile arası yürüyerek 2,8 km."
      ]
     ]
    ],
@@ -331,19 +361,19 @@
       "Media-plus",
       36.360982,
       6.607139,
-      "Kitapçı · Sidi M'Cid Bridge ile arası yürüyerek 1,5 km."
+      "Kitapçı · Sidi M’Cid Köprüsü ile arası yürüyerek 1,5 km."
      ],
      [
       "Marché fadila saadane",
       36.347174,
       6.605932,
-      "Pazar · Sidi M'Cid Bridge ile arası yürüyerek 3,4 km."
+      "Pazar · Casbah ile arası yürüyerek 2,8 km."
      ],
      [
       "Marché SMK supérieur",
       36.36525,
       6.640849,
-      "Pazar · Sidi M'Cid Bridge ile arası yürüyerek 3,7 km."
+      "Pazar · Sidi M’Cid Köprüsü ile arası yürüyerek 3,7 km."
      ]
     ]
    ]
@@ -386,7 +416,7 @@
       "İbadethane · El-Meşver Sarayı ile arası yürüyerek 2,5 km."
      ],
      [
-      "Sidi El Haloui Mosque",
+      "Sidi el-Haluvi Camii",
       34.888056,
       -1.307944,
       "İbadethane · El-Meşver Sarayı ile arası yürüyerek 1,3 km."
@@ -464,7 +494,7 @@
     "#F57C00",
     [
      [
-      "El-Ourit Waterfalls",
+      "Ourit Şelalesi",
       34.862557,
       -1.267248,
       "Seyir noktası · El-Meşver Sarayı ile arası yürüyerek 7,2 km."

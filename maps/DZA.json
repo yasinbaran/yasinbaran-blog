@@ -10,7 +10,7 @@
         "Gezi noktası · Jardin Soustara ile arası yürüyerek 330 m."
       ],
       [
-        "Ketchaoua Mosque",
+        "Keçiova Camii",
         36.785,
         3.060556,
         "Gezi noktası · Ali la Pointe Museum ile arası yürüyerek 340 m."
@@ -31,13 +31,13 @@
         "Museum of Popular Arts and Traditions",
         36.786724,
         3.060963,
-        "Gezi noktası · Ketchaoua Mosque ile arası yürüyerek 270 m."
+        "Gezi noktası · Keçiova Camii ile arası yürüyerek 270 m."
       ],
       [
         "National Museum of Antiquities and Islamic Art",
         36.7614,
         3.04611,
-        "Gezi noktası · Jardin Soustara ile arası yürüyerek 3,5 km."
+        "Gezi noktası · Bardo National Museum ile arası yürüyerek 400 m."
       ],
       [
         "Grande Poste d'Alger",
@@ -58,10 +58,34 @@
         "Gezi noktası · Jardin Soustara ile arası yürüyerek 3,3 km."
       ],
       [
-        "Basilica of Our Lady of Africa",
+        "Afrika Meryem Ana Bazilikası",
         36.801111,
         3.0425,
         "Gezi noktası · Stah El Behdja ile arası yürüyerek 2,8 km."
+      ],
+      [
+        "Cezayir Kasbahı",
+        36.78333,
+        3.06028,
+        "Gezi noktası · Ali la Pointe Museum ile arası yürüyerek 230 m."
+      ],
+      [
+        "Cezayir Ulu Camii",
+        36.785278,
+        3.064167,
+        "Gezi noktası · El Hadi Mghiref Garden ile arası yürüyerek 170 m."
+      ],
+      [
+        "Yeni Cami",
+        36.7849,
+        3.06301,
+        "Gezi noktası · El Hadi Mghiref Garden ile arası yürüyerek 80 m."
+      ],
+      [
+        "Şehitler Anıtı",
+        36.745833,
+        3.069722,
+        "Gezi noktası · Bardo National Museum ile arası yürüyerek 3,5 km."
       ]
     ]
   ],
@@ -145,7 +169,7 @@
         "Stah El Behdja",
         36.785513,
         3.057477,
-        "Seyir noktası · Ketchaoua Mosque ile arası yürüyerek 350 m."
+        "Seyir noktası · Keçiova Camii ile arası yürüyerek 350 m."
       ],
       [
         "Balcon Ouaguenouni",
@@ -199,7 +223,7 @@
         "El Hadi Mghiref Garden",
         36.785418,
         3.063169,
-        "Bahçe · Ketchaoua Mosque ile arası yürüyerek 400 m."
+        "Bahçe · Keçiova Camii ile arası yürüyerek 400 m."
       ]
     ]
   ],
@@ -229,7 +253,7 @@
         "سوق العيون",
         36.786613,
         3.061924,
-        "Pazar · Ketchaoua Mosque ile arası yürüyerek 320 m."
+        "Pazar · Keçiova Camii ile arası yürüyerek 320 m."
       ]
     ]
   ]

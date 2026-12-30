@@ -7,10 +7,10 @@
         "Chinese Temple of Dili",
         -8.555267,
         125.580566,
-        "Gezi noktası · Timorese Resistance Archive and Museum ile arası yürüyerek 310 m."
+        "Gezi noktası · Timor Direniş Müzesi ile arası yürüyerek 310 m."
       ],
       [
-        "Immaculate Conception Metropolitan Cathedral",
+        "Dili Katedrali",
         -8.558376,
         125.56762,
         "Gezi noktası · Jardim 5 de Maio ile arası yürüyerek 960 m."
@@ -22,13 +22,13 @@
         "Gezi noktası · Chinese Temple of Dili ile arası yürüyerek 310 m."
       ],
       [
-        "Timorese Resistance Archive and Museum",
+        "Timor Direniş Müzesi",
         -8.555543,
         125.577759,
         "Gezi noktası · Pateo ile arası yürüyerek 280 m."
       ],
       [
-        "Motael Church",
+        "Motael Kilisesi",
         -8.550833,
         125.570556,
         "Gezi noktası · Monumento ao Massacre de Santa Cruz ile arası yürüyerek 100 m."
@@ -43,10 +43,10 @@
         "Dare War Memorial",
         -8.596059,
         125.576207,
-        "Gezi noktası · Timorese Resistance Archive and Museum ile arası yürüyerek 7,3 km."
+        "Gezi noktası · Timor Direniş Müzesi ile arası yürüyerek 7,3 km."
       ],
       [
-        "Cristo Rei",
+        "Dili İsa Heykeli",
         -8.5206,
         125.6085,
         "Gezi noktası · Chinese Temple of Dili ile arası yürüyerek 7,6 km."
@@ -55,7 +55,19 @@
         "Cape Fatucama",
         -8.520693,
         125.609327,
-        "Gezi noktası · Cristo Rei ile arası yürüyerek 90 m."
+        "Gezi noktası · Dili İsa Heykeli ile arası yürüyerek 90 m."
+      ],
+      [
+        "Dili Deniz Feneri",
+        -8.548335,
+        125.56878,
+        "Gezi noktası · Praça da Diocese de Díli ile arası yürüyerek 220 m."
+      ],
+      [
+        "Hükûmet Sarayı",
+        -8.55431,
+        125.578596,
+        "Tarihî yapı · Timor Direniş Müzesi ile arası yürüyerek 410 m."
       ]
     ]
   ],
@@ -73,7 +85,7 @@
         "New Lili's",
         -8.552402,
         125.585194,
-        "Restoran · Timorese Resistance Archive and Museum ile arası yürüyerek 1,1 km."
+        "Restoran · Timor Direniş Müzesi ile arası yürüyerek 1,1 km."
       ],
       [
         "New 88",
@@ -91,7 +103,7 @@
         "Linivon",
         -8.553536,
         125.588158,
-        "Restoran · Timorese Resistance Archive and Museum ile arası yürüyerek 1,3 km."
+        "Restoran · Timor Direniş Müzesi ile arası yürüyerek 1,3 km."
       ],
       [
         "Traditional Timorese Food",
@@ -109,7 +121,7 @@
         "Starco Cafe",
         -8.552668,
         125.583433,
-        "Kafe · Timorese Resistance Archive and Museum ile arası yürüyerek 850 m."
+        "Kafe · Timor Direniş Müzesi ile arası yürüyerek 850 m."
       ],
       [
         "Nook",
@@ -121,7 +133,7 @@
         "Fatima Café",
         -8.553262,
         125.581466,
-        "Kafe · Timorese Resistance Archive and Museum ile arası yürüyerek 640 m."
+        "Kafe · Timor Direniş Müzesi ile arası yürüyerek 640 m."
       ],
       [
         "Gloria Jean's",
@@ -157,7 +169,7 @@
         "National Monument",
         -8.554366,
         125.565947,
-        "Anıt · Immaculate Conception Metropolitan Cathedral ile arası yürüyerek 900 m."
+        "Anıt · Dili Katedrali ile arası yürüyerek 900 m."
       ]
     ]
   ],
@@ -175,7 +187,7 @@
         "Jardim Colmera",
         -8.556344,
         125.569219,
-        "Park · Immaculate Conception Metropolitan Cathedral ile arası yürüyerek 360 m."
+        "Park · Dili Katedrali ile arası yürüyerek 360 m."
       ],
       [
         "Praça da Diocese de Díli",

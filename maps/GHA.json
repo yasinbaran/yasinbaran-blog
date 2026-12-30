@@ -4,7 +4,7 @@
     "#1565C0",
     [
       [
-        "National Museum",
+        "Gana Ulusal Müzesi",
         5.556765,
         -0.207751,
         "Gezi noktası · Wesley Towers ile arası yürüyerek 930 m."
@@ -13,13 +13,13 @@
         "Holy Trinity Cathedral",
         5.54149,
         -0.20604,
-        "Gezi noktası · Kwame Nkrumah Memorial Park ile arası yürüyerek 910 m."
+        "Gezi noktası · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 910 m."
       ],
       [
         "Holy Spirit Cathedral",
         5.56249,
         -0.206806,
-        "Gezi noktası · National Museum ile arası yürüyerek 1,0 km."
+        "Gezi noktası · Gana Ulusal Müzesi ile arası yürüyerek 1,0 km."
       ],
       [
         "Wesley Methodist Cathedral",
@@ -31,13 +31,13 @@
         "Accra Central Library",
         5.544743,
         -0.205457,
-        "Gezi noktası · Kwame Nkrumah Memorial Park ile arası yürüyerek 690 m."
+        "Gezi noktası · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 690 m."
       ],
       [
         "The National Archives of Ghana",
         5.561237,
         -0.207929,
-        "Gezi noktası · National Museum ile arası yürüyerek 1,1 km."
+        "Gezi noktası · Gana Ulusal Müzesi ile arası yürüyerek 1,1 km."
       ],
       [
         "Ussher Fort",
@@ -58,10 +58,22 @@
         "Gezi noktası · Holy Trinity Cathedral ile arası yürüyerek 1,5 km."
       ],
       [
-        "Osu Castle",
+        "Osu Kalesi",
         5.54693,
         -0.183332,
         "Gezi noktası · Liberation Day Monument ile arası yürüyerek 900 m."
+      ],
+      [
+        "Jamestown Deniz Feneri",
+        5.533006,
+        -0.211975,
+        "Gezi noktası · Fort James ile arası yürüyerek 120 m."
+      ],
+      [
+        "Gana Ulusal Tiyatrosu",
+        5.55367,
+        -0.20059,
+        "Tiyatro · Efua Sutherland Children's Park ile arası yürüyerek 870 m."
       ]
     ]
   ],
@@ -85,25 +97,25 @@
         "Canteen",
         5.550525,
         -0.200989,
-        "Restoran · Kwame Nkrumah Memorial Park ile arası yürüyerek 1,0 km."
+        "Restoran · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 1,0 km."
       ],
       [
         "Hollywood Canteen",
         5.549446,
         -0.200812,
-        "Restoran · Kwame Nkrumah Memorial Park ile arası yürüyerek 1,0 km."
+        "Restoran · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 1,0 km."
       ],
       [
         "PWD Canteen",
         5.549361,
         -0.204046,
-        "Restoran · Kwame Nkrumah Memorial Park ile arası yürüyerek 590 m."
+        "Restoran · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 590 m."
       ],
       [
         "Fufu and Banku",
         5.552442,
         -0.205489,
-        "Restoran · National Museum ile arası yürüyerek 1,0 km."
+        "Restoran · Gana Ulusal Müzesi ile arası yürüyerek 1,0 km."
       ]
     ]
   ],
@@ -136,7 +148,7 @@
     "#F57C00",
     [
       [
-        "Independence Square",
+        "Kara Yıldız Meydanı",
         5.5476,
         -0.1926,
         "Gezi noktası · Liberation Day Monument ile arası yürüyerek 340 m."
@@ -145,13 +157,13 @@
         "Liberation Day Monument",
         5.54954,
         -0.190995,
-        "Gezi noktası · Independence Square ile arası yürüyerek 340 m."
+        "Gezi noktası · Kara Yıldız Meydanı ile arası yürüyerek 340 m."
       ],
       [
         "Wesley Towers",
         5.557354,
         -0.202078,
-        "İbadethane · National Museum ile arası yürüyerek 930 m."
+        "İbadethane · Gana Ulusal Müzesi ile arası yürüyerek 930 m."
       ]
     ]
   ],
@@ -160,7 +172,7 @@
     "#2E7D32",
     [
       [
-        "Kwame Nkrumah Memorial Park",
+        "Kwame Nkrumah Anıt Parkı",
         5.544858,
         -0.202872,
         "Park · Holy Trinity Cathedral ile arası yürüyerek 910 m."
@@ -169,7 +181,7 @@
         "Kinbu Gardens",
         5.549975,
         -0.203639,
-        "Bahçe · Kwame Nkrumah Memorial Park ile arası yürüyerek 610 m."
+        "Bahçe · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 610 m."
       ],
       [
         "Efua Sutherland Children's Park",
@@ -199,13 +211,13 @@
         "National Cultural Centre",
         5.54572,
         -0.20195,
-        "Alışveriş · Kwame Nkrumah Memorial Park ile arası yürüyerek 250 m."
+        "Alışveriş · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 250 m."
       ],
       [
         "Makola Market",
         5.54798,
         -0.20694,
-        "Alışveriş · Kwame Nkrumah Memorial Park ile arası yürüyerek 930 m."
+        "Alışveriş · Kwame Nkrumah Anıt Parkı ile arası yürüyerek 930 m."
       ],
       [
         "Agbogbloshie market",
@@ -217,7 +229,7 @@
         "Kantamanto market, Accra, Ghana",
         5.549558,
         -0.21345,
-        "Pazar · National Museum ile arası yürüyerek 2,5 km."
+        "Pazar · Gana Ulusal Müzesi ile arası yürüyerek 2,5 km."
       ],
       [
         "Salaga Market",
