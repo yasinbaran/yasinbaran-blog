@@ -129,6 +129,85 @@ r=await fetch(base+'/api/plan',{method:'POST',headers:{'content-type':'applicati
   ok('uzun istek reddi',(w=await ask({text:'a'.repeat(301)},'{}')).s===400,w);
   uses=21;ok('plan isteği kişi sınırı',(w=await ask({text:'deneme'},'{}')).s===429,w);
 }
+// Rehber sorusu: cevap yalnızca gönderilen notlara dayanıyorsa döner.
+r=await fetch(base+'/api/ask',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('rehber sorusu blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const good={question:'Pantheon ücretli mi?',city:'Roma',lang:'tr',notes:[{title:'Pantheon',text:'Giriş biletli.'},{title:5},{title:'Para',text:'Euro'}]};
+  const ask=async(body,reply,finish='stop',size=50)=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/ask',{method:'POST',headers:{'content-type':'application/json','content-length':String(size)},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=JSON.parse(input.messages[1].content);return {choices:[{finish_reason:finish,message:{content:reply}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  const yes='{"found":true,"answer":"Evet, giriş biletli.","notes":[1,1,9]}';
+  let w=await ask(good,yes);
+  ok('rehber cevabı ve kaynağı',w.s===200&&w.found&&w.answer==='Evet, giriş biletli.'&&JSON.stringify(w.notes)==='[1]',w);
+  ok('modele yalnızca geçerli notlar gider',seen.notes.length===2&&seen.notes[1].n===2,seen);
+  for(const reply of ['{"found":false,"answer":"x","notes":[1]}','{"found":true,"answer":"Paris","notes":[]}','{"found":true,"answer":"","notes":[1]}'])ok('dayanaksız cevap gösterilmez',(w=await ask(good,reply)).s===200&&w.found===false&&!w.answer,w);
+  for(const reply of ['','olmaz','{"found":true,"answer":"bak https://x.example","notes":[1]}'])ok('bozuk rehber cevabı 503',(w=await ask(good,reply)).s===503,w);
+  ok('yarım rehber cevabı 503',(w=await ask(good,yes,'length')).s===503,w);
+  for(const part of [{question:'a'},{question:'a'.repeat(301)},{lang:'xx'},{lang:'toString'},{city:''},{notes:[]},{notes:Array(30).fill({title:'a',text:'b'.repeat(1500)})}])ok('geçersiz rehber sorusu',(w=await ask({...good,...part},yes)).s===400,w);
+  ok('büyük rehber sorusu',(w=await ask(good,yes,'stop',40000)).s===413,w);
+  uses=16;ok('rehber sorusu kişi sınırı',(w=await ask(good,yes)).s===429,w);
+}
+// Menü çevirisi: yalnızca JPEG alınır, yalnızca bilinen alanlar döner.
+r=await fetch(base+'/api/menu',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('menü çevirisi blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const photo='/9j/'+'A'.repeat(2000);
+  const ask=async(body,reply,finish='stop',size=5000)=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/menu',{method:'POST',headers:{'content-type':'application/json','content-length':String(size)},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=input.messages[1].content[0].image_url.url;return {choices:[{finish_reason:finish,message:{content:reply}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  const yes=JSON.stringify({menu:true,language:'İtalyanca',more:'x',dishes:[{name:'Carbonara',translation:'Yumurtalı makarna',about:'Guanciale ile yapılır.',price:'12 €',flags:['pork','vegan'],html:'<b>'},{name:'',translation:'x'},{name:'Bak',translation:'https://x.example'},5]});
+  let w=await ask({lang:'tr',image:photo},yes);
+  ok('menü alanları',w.s===200&&JSON.stringify(w)===JSON.stringify({s:200,menu:true,language:'İtalyanca',dishes:[{name:'Carbonara',translation:'Yumurtalı makarna',about:'Guanciale ile yapılır.',price:'12 €',flags:['pork']}],more:false}),w);
+  ok('fotoğraf modele gider',seen==='data:image/jpeg;base64,'+photo,seen?.length);
+  ok('menü olmayan fotoğraf',(w=await ask({image:photo},'{"menu":false,"dishes":[]}')).s===200&&w.menu===false&&!w.dishes,w);
+  for(const reply of ['','olmaz','[1]'])ok('bozuk menü cevabı 503',(w=await ask({image:photo},reply)).s===503,w);
+  ok('yarım menü cevabı 503',(w=await ask({image:photo},yes,'length')).s===503,w);
+  for(const body of [{},{image:'/9j/kısa'},{image:'iVBOR'+'A'.repeat(2000)},{image:'/9j/'+'A'.repeat(1000)+'"'+'A'.repeat(1000)},{image:photo,lang:'xx'}])ok('geçersiz fotoğraf',(w=await ask(body,yes)).s===400,w);
+  ok('büyük fotoğraf',(w=await ask({image:photo},yes,'stop',1000001)).s===413,w);
+  uses=16;ok('menü kişi sınırı',(w=await ask({image:photo},yes)).s===429,w);
+}
+// "Bu ne?": yer yalnızca gönderilen listeden gelir, modelin yazdığı ad gösterilmez.
+r=await fetch(base+'/api/what',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('fotoğraf sorusu blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const photo='/9j/'+'A'.repeat(2000), good={lang:'tr',image:photo,city:'Roma',places:['Kolezyum','Pantheon']};
+  const ask=async(body,reply)=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/what',{method:'POST',headers:{'content-type':'application/json','content-length':'5000'},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=input.messages[1].content[1].text;return {choices:[{finish_reason:'stop',message:{content:JSON.stringify(reply)}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  let w=await ask(good,{see:'Taş yapı',name:'Pantheon',place:2,sign:'M·AGRIPPA',signMeaning:'Marcus Agrippa',x:1});
+  ok('fotoğraf cevabı',JSON.stringify(w)===JSON.stringify({s:200,see:'Taş yapı',place:2,sign:'M·AGRIPPA',signMeaning:'Marcus Agrippa'}),w);
+  ok('yerler numaralı gider',seen===JSON.stringify({city:'Roma',places:['1. Kolezyum','2. Pantheon']}),seen);
+  for(const reply of [{name:'Pantheon',place:3},{name:'Pantheon',place:-1},{name:'Pantheon',place:'2'},{name:'',place:2}])ok('dayanaksız yer',(w=await ask(good,reply)).s===200&&w.place===0,w);
+  for(const body of [{city:''},{places:[]},{places:Array(41).fill('a')},{places:[5]},{places:['a'.repeat(121)]},{image:'x'}])ok('geçersiz fotoğraf sorusu',(w=await ask({...good,...body},{})).s===400,w);
+  uses=26;ok('fotoğraf kişi sınırı',(w=await ask(good,{})).s===429,w);
+}
+// Gezi yazısı: yalnızca okurun kaydı modele gider.
+r=await fetch(base+'/api/story',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('gezi yazısı blogdan istenemez',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const day={city:'Roma',note:'Çok yürüdük.',places:[{name:'Kolezyum',fact:'50 bin kişi alırdı.',x:1},{name:'Pantheon'}]};
+  const ask=async(body,text='Kolezyum’u gördük, çok yürüdük.',finish='stop')=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/story',{method:'POST',headers:{'content-type':'application/json','content-length':'5000'},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=input.messages[1].content;return {choices:[{finish_reason:finish,message:{content:text}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  let w=await ask({lang:'tr',days:[day]},'# Başlık\n\n**Kolezyum**’u gördük, çok yürüdük.');
+  ok('gezi yazısı',w.s===200&&w.text==='Kolezyum’u gördük, çok yürüdük.',w);
+  ok('yalnızca kayıt gider',seen===JSON.stringify([{day:1,city:'Roma',places:[{name:'Kolezyum',fact:'50 bin kişi alırdı.'},{name:'Pantheon'}],note:'Çok yürüdük.'}])+'\n\nWrite the diary in Turkish.',seen);
+  for(const [lang,text] of [['de','Prag’da Karl Köprüsü’nü gördüm, müzik vardı ve ayağım su topladı.'],['it','We saw the bridge and there was music in the evening.'],['tr','I saw the tower and lost my umbrella on the tram.']])ok('yanlış dildeki yazı 503',(w=await ask({lang,days:[day]},text)).s===503,w);
+  for(const [lang,text] of [['de','Ich war in Prag und sah die Karlsbrücke. Auf der Brücke gab es Musik.'],['en','In Lisbon, I saw the Belém Tower. I lost my umbrella on tram 28.'],['es','En Estambul vimos la Torre de Gálata y cenamos en Beyoğlu.'],['pt','Em Lisboa vimos a Torre de Belém e perdi o guarda-chuva.'],['it','A Roma abbiamo visto il Colosseo e il Pantheon.'],['tr','Mostar’da Stari Most’u gördüm.']])ok('doğru dildeki yazı',(w=await ask({lang,days:[day]},text)).s===200,[lang,w]);
+  for(const days of [undefined,[],[null],Array(32).fill(day),[{...day,note:'a'.repeat(601)}],[{...day,note:'',places:[]}],[{...day,places:['Roma']}],[{...day,places:[{name:''}]}],[{...day,city:5}]])ok('geçersiz gezi kaydı',(w=await ask({days})).s===400,w);
+  ok('yarım gezi yazısı 503',(w=await ask({days:[day]},undefined,'length')).s===503,w);
+  ok('bağlantılı gezi yazısı 503',(w=await ask({days:[day]},'Kolezyum güzeldi https://x.example')).s===503,w);
+  uses=11;ok('gezi yazısı kişi sınırı',(w=await ask({days:[day]})).s===429,w);
+}
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
 ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);
