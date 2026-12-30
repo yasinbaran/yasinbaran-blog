@@ -552,3 +552,14 @@ window.tArea = (place, code) => {
     return date.toLocaleDateString(siteLocale, { weekday: "short" }).replace(".", "");
   }
 })();
+
+// Ziyaretçi sayacı (Cloudflare Web Analytics): çerez kullanmaz, yalnızca yayındaki blogda çalışır.
+// Günlük'te, yerel denemede ve tarayıcısı izlenmek istemediğini bildiren okurda yüklenmez. Anahtar gizli değildir.
+const counterToken = "00f1e41523e44a41921dac4ef5c38ecf";
+if (counterToken && location.hostname === "baranlarinyasin.com" && !navigator.globalPrivacyControl && navigator.doNotTrack !== "1") {
+  const script = document.createElement("script");
+  script.type = "module";
+  script.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  script.dataset.cfBeacon = JSON.stringify({ token: counterToken });
+  document.body.append(script);
+}

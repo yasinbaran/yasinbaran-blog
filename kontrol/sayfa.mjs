@@ -325,11 +325,18 @@ try{
   // Tema seçimi blog ile Günlük arasında ortak olmalı.
   where='tema';
   const blog='https://baranlarinyasin.com/', diary='https://gunluk.baranlarinyasin.com/';
+  // Ziyaretçi sayacı blogda bir kez yüklenir, Günlük’te ve izlenmek istemeyen okurda hiç yüklenmez.
+  const token=/counterToken = "([^"]*)"/.exec(readFileSync(site+'app.js','utf8'))[1];
+  const counted=async(expected,step)=>{
+    const found=await run(`document.querySelectorAll('script[data-cf-beacon]').length`);
+    if(found!==(token&&expected?1:0))errors.push('sayaç: beklenmedik durum '+step);
+  };
   const theme=async(address,expected,step)=>{
     await send('Page.navigate',{url:address});
     await until('tema: sayfa açılmadı '+address,`location.href===${JSON.stringify(address)}&&document.readyState==='complete'`);
     const dark=await run(`document.body.classList.contains('dark-theme')`);
     if(dark!==expected)errors.push('tema: '+step);
+    await counted(address.startsWith(blog),address);
   };
   const press=()=>run(`document.querySelector('[data-theme-toggle]').click()`);
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:'light'}]});
@@ -344,6 +351,11 @@ try{
   await theme(blog+'en/index.html',false,'Günlük’teki açık tema bloga geçmedi');
   await press();
   await theme(diary+'gizlilik.html',true,'blogdaki ikinci seçim Günlük’e geçmedi');
+  const {identifier}=await send('Page.addScriptToEvaluateOnNewDocument',{source:`Object.defineProperty(navigator,'globalPrivacyControl',{value:true})`});
+  await send('Page.navigate',{url:blog+'about.html'});
+  await until('sayaç: sayfa açılmadı',`location.href===${JSON.stringify(blog+'about.html')}&&document.readyState==='complete'`);
+  await counted(false,'izlenmek istemeyen okurda');
+  await send('Page.removeScriptToEvaluateOnNewDocument',{identifier});
 
   // Soru, yanıtta geçmesi gereken metin, geçmemesi gereken metin.
   await open('index.html');
