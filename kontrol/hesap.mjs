@@ -111,6 +111,24 @@ for(const [route,body,status] of [['comment',{...oneri,kind:'İpucu',body:'Gizli
 }
 r=await s2('review');const ipucu=r.comments.find(comment=>comment.kind==='İpucu');ok('konum satırı bozulmadan gelir',ipucu?.body.endsWith('\n📍 41.90000, 12.50000')&&!ipucu.approved,ipucu);
 r=await fetch(base+'/api/review',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('onay blogdan çağrılamaz',r.status===403,r.status);
+// Plan isteği: yerelde yapay zekâ olmadığı için cevabı sahte modelle denenir. Model ne derse desin yalnızca bilinen alanlar döner.
+r=await fetch(base+'/api/plan',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{"text":"deneme"}'});ok('plan isteği blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const ask=async(body,reply,finish='stop')=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/plan',{method:'POST',headers:{'content-type':'application/json','content-length':'50'},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=input.messages[1].content;return {choices:[{finish_reason:finish,message:{content:reply}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  let w=await ask({text:'Az yürüyelim',stops:[{name:'Kolezyum',at:'09:20'},{name:5},{name:'x',at:'99:00'}]},'```json\n{"walk":"less","from":"25:00","more":["park","bar"],"add":[{"name":"Kolezyum","at":"14:00"},{"name":""}],"html":"<b>"}\n```');
+  ok('plan isteği alanları',w.s===200&&JSON.stringify(w.wish)===JSON.stringify({walk:'less',more:['park'],add:[{name:'Kolezyum',at:'14:00'}]}),w);
+  ok('modele yalnızca istek ve duraklar gider',seen===JSON.stringify({request:'Az yürüyelim',stops:[{name:'Kolezyum',at:'09:20'}]}),seen);
+  ok('anlaşılmayan istek boş döner',JSON.stringify((w=await ask({text:'selam'},'{}')).wish)==='{}',w);
+  for(const reply of ['','olmaz','[1]','{bozuk'])ok('bozuk model cevabı 503',(w=await ask({text:'deneme'},reply)).s===503,w);
+  ok('yarım kalan cevap 503',(w=await ask({text:'deneme'},'{}','length')).s===503,w);
+  ok('uzun istek reddi',(w=await ask({text:'a'.repeat(301)},'{}')).s===400,w);
+  uses=21;ok('plan isteği kişi sınırı',(w=await ask({text:'deneme'},'{}')).s===429,w);
+}
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
 ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);
