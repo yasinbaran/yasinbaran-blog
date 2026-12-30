@@ -72,9 +72,10 @@ export default {async fetch(request,env,ctx) {
     return new Response('Sayfa bulunamadı.',{status:404,headers:{'Content-Type':'text/plain; charset=utf-8'}});
   }
   const origin=request.headers.get('origin');
-  // Bu yolları blog sayfaları da çağırır.
-  const open=['profile','comments','comment'].includes(route) && [BLOG,'https://yasinbaran.github.io'].includes(origin);
-  if(open){
+  // Bu yolları blog sayfaları da çağırır. Telefon uygulaması kaynak bildirmez; yalnızca önerilere ulaşır, orada oturum kullanılmaz.
+  const app=origin===null && ['comments','comment'].includes(route);
+  const open=app || ['profile','comments','comment'].includes(route) && [BLOG,'https://yasinbaran.github.io'].includes(origin);
+  if(open&&!app){
     headers['Access-Control-Allow-Origin']=origin;
     headers['Access-Control-Allow-Methods']='POST';
     headers['Access-Control-Allow-Headers']='Content-Type';
@@ -125,7 +126,7 @@ export default {async fetch(request,env,ctx) {
         return clean.length>=min&&clean.length<=max?clean:undefined;
       };
       const city=text(data.city,1,60), author=text(data.author,2,40)?.replace(/\s+/g,' '), body=text(data.body,10,1000);
-      if(!/^[A-Z]{3}$/.test(data.country)||!city||!['Yer','Yemek','Rota'].includes(data.kind))return send(400,'Geçersiz öneri.');
+      if(!/^[A-Z]{3}$/.test(data.country)||!city||!['Yer','Yemek','Rota','İpucu'].includes(data.kind))return send(400,'Geçersiz öneri.');
       if(!author||!body)return send(400,'Adın 2–40, önerin 10–1000 karakter olmalı.');
       if(/https?:|www\.|<\/?a\b/i.test(author+' '+body))return send(400,'Öneriye bağlantı ekleme, yerin adını yazman yeterli.');
       // Görünmeyen alanı yalnızca otomatik yazılımlar doldurur.

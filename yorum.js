@@ -1,6 +1,6 @@
 // Ülke rehberinin altındaki okur önerileri. Yeni öneri, Günlük'te onaylanınca görünür.
 window.readerComments=(box,code)=>{
-  const kinds=['Yer','Yemek','Rota'];
+  const kinds=['Yer','Yemek','Rota','İpucu'];
   const call=async(route,data)=>{
     const response=await fetch('/api/'+route,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:AbortSignal.timeout(12000)});
     const result=await response.json().catch(()=>({}));
