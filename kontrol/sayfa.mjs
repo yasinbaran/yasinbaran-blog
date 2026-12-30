@@ -111,7 +111,6 @@ try{
   await until('seçilen şehir açılmadı',`document.querySelector('.city-about h3')?.textContent==='Selanik'&&document.querySelectorAll('#haritalar .atlas-list button').length>5`);
 
   await until('rotalar şehre göre süzülmedi',`document.querySelector('.route-scope')?.textContent.startsWith('Selanik çevresi')&&document.querySelectorAll('#rotalar .atlas-list button').length>0`);
-  const listed=`(document.querySelector('#haritalar .atlas-actions a').href.match(/map_action=shortlist&place_ids=(.+)$/)?.[1].split(',').length??0)`;
   const allGuides=JSON.parse(readFileSync(join(site,'guides.json')));
   for(const file of readdirSync(join(site,'rehber')).filter(name=>name.endsWith('.html'))){
     const code=readFileSync(join(site,'rehber',file),'utf8').match(/id="guide"[^>]*data-code="([A-Z]{3})"/)?.[1];
@@ -123,10 +122,8 @@ try{
       linked++;
     }
   }
-  await open('rehber/hollanda.html?sehir=Amsterdam',true);
-  await until('haritası olmayan şehrin düğmesi sitedeki büyük haritayı açmıyor',`document.querySelector('#haritalar .atlas-actions a').textContent==='Amsterdam haritasını aç ↗'&&document.querySelector('#haritalar .atlas-actions a').href.includes('mod=harita')`);
-  await open('rehber/birlesik-krallik.html?sehir=Londra',true);
-  await until('harita düğmesi Google Maps listesi açmıyor',listed+'>1&&'+listed+'<=20');
+  await open('rehber/hollanda.html?sehir=Utrecht',true);
+  await until('haritası olmayan şehrin düğmesi sitedeki büyük haritayı açmıyor',`document.querySelector('#haritalar .atlas-actions a').textContent==='Utrecht haritasını aç ↗'&&document.querySelector('#haritalar .atlas-actions a').href.includes('mod=harita')`);
   await open('rehber/yunanistan.html?sehir=Selanik',true);
   const camp=city=>`document.querySelector('#kamp .route-scope')?.textContent.startsWith('${city} çevresi')&&document.querySelectorAll('#kamp .atlas-list button').length>0&&document.querySelectorAll('#kamp .leaflet-marker-icon').length>0`;
   await until('kamp alanları şehre göre süzülmedi',camp('Selanik'));

@@ -368,6 +368,7 @@
     "maps": [
       {
         "city": "Amsterdam",
+        "mid": "1bqwNhxc12GFbF_XucMmCpkgYJ5trioM",
         "groups": [
           [
             "Tarih ve kültür",
@@ -627,6 +628,7 @@
       },
       {
         "city": "Rotterdam",
+        "mid": "1gs3R34OU44p5E6H66NxKq0vm2tL5DM0",
         "count": 26,
         "top": [
           "Küp Evler",
@@ -9147,6 +9149,7 @@
     "maps": [
       {
         "city": "Braşov",
+        "mid": "1rbbuXLG3mCe1F_DMnGLdNy1xNnINIJI",
         "groups": [
           [
             "Tarih ve kültür",
@@ -9316,6 +9319,7 @@
       },
       {
         "city": "Sinaia",
+        "mid": "1rh4Fe9qXF2zUKhcijkIugGd19V8j_Z4",
         "groups": [
           [
             "Tarih ve kültür",
@@ -9467,6 +9471,7 @@
       },
       {
         "city": "Bükreş",
+        "mid": "1thxjtUfn9cEuJW8cmEkuSDsLIhdpieI",
         "count": 25,
         "top": [
           "Parlamento Sarayı, Bükreş",
@@ -9479,6 +9484,7 @@
       },
       {
         "city": "Sibiu",
+        "mid": "1sKyf0q1ximslYdh-MKwuQ2e1i4CoonE",
         "count": 22,
         "top": [
           "Büyük Meydan",
@@ -9491,6 +9497,7 @@
       },
       {
         "city": "Sighişoara",
+        "mid": "1AJxw4g0qrQLNNBGmRv_cG8EuMjtv1Fk",
         "count": 22,
         "top": [
           "Saat Kulesi",
@@ -9893,6 +9900,7 @@
     "maps": [
       {
         "city": "Vatikan",
+        "mid": "12ZvAKkPkwVODvf2lojv03UeAu-mExbo",
         "groups": [
           [
             "Tarih ve kültür",
@@ -11168,6 +11176,7 @@
     "maps": [
       {
         "city": "Budapeşte",
+        "mid": "1ssxvKFbCVP2XedzL0dA8osXPVr0EsAA",
         "groups": [
           [
             "Tarih ve kültür",
@@ -11528,7 +11537,7 @@
     "maps": [
       {
         "city": "Londra",
-        "list": true,
+        "mid": "1HzzVJlUCpUzEih38RH034OHPvGcImfQ",
         "groups": [
           [
             "Tarih ve kültür",
@@ -11794,6 +11803,7 @@
       },
       {
         "city": "Edinburgh",
+        "mid": "1Fx3lNXHRM2dvTQnaFtWxXhP-EbgnmwI",
         "groups": [
           [
             "Tarih ve kültür",
@@ -12111,6 +12121,7 @@
     "maps": [
       {
         "city": "Sofya",
+        "mid": "1GxtDvxS1YYEMFgOEGCc9n8uMwTqZwQc",
         "groups": [
           [
             "Tarih ve kültür",
@@ -12382,6 +12393,7 @@
       },
       {
         "city": "Filibe",
+        "mid": "1oMdt_z2TZHu5nkrKd5iuR1OxeQs5EbU",
         "count": 23,
         "top": [
           "Plovdiv Roma Tiyatrosu",
@@ -12633,6 +12645,7 @@
       },
       {
         "city": "Helsinki",
+        "mid": "1yOlLeJKPMtBYgzcfjfbmup5XaYJgWAo",
         "count": 26,
         "top": [
           "Temppeliaukio Kilisesi",
@@ -12713,6 +12726,7 @@
     "maps": [
       {
         "city": "Tiflis",
+        "mid": "1Hye1I_xGM3ntKwCpmMV-O6l1ac_vEho",
         "groups": [
           [
             "Tarih ve kültür",
@@ -12990,6 +13004,7 @@
       },
       {
         "city": "Batum",
+        "mid": "1FBQqptu87KcpWBCmyNWFAzV6FsqbSbo",
         "groups": [
           [
             "Tarih ve kültür",
@@ -13878,6 +13893,7 @@
     "maps": [
       {
         "city": "Dubai",
+        "mid": "1AV-5_KOCobB1OI_Ae_5BD2Tl0mQOKLA",
         "count": 37,
         "top": [
           "Dubai Museum",
@@ -14316,6 +14332,7 @@
     "maps": [
       {
         "city": "Bakü",
+        "mid": "1y_A8ZuJldX1sJicmWJEERKv5aGy1CW8",
         "count": 36,
         "top": [
           "İçerişehir",
@@ -16884,6 +16901,7 @@
     "maps": [
       {
         "city": "Kahire",
+        "mid": "1641_9A8b04TX5VChyP6p8E6eg7bv2vg",
         "count": 35,
         "top": [
           "Tahrir Meydanı",
@@ -17048,6 +17066,7 @@
     "maps": [
       {
         "city": "Tallinn",
+        "mid": "1BvuhofuauWsdb7t-wyi8NhKG77TDVkc",
         "count": 37,
         "top": [
           "Toompea Kalesi",
@@ -18039,6 +18058,7 @@
     "maps": [
       {
         "city": "Zagreb",
+        "mid": "15MhoEiQykriO36-Pz0szB_xYXfBHm2A",
         "count": 40,
         "top": [
           "Hırvat Ulusal Tiyatrosu",
@@ -18051,6 +18071,7 @@
       },
       {
         "city": "Dubrovnik",
+        "mid": "1ON0SZ1hqh0JEgM198oG74HpB711rCJY",
         "count": 26,
         "top": [
           "Fort Lovrijenac",
@@ -18063,6 +18084,7 @@
       },
       {
         "city": "Split",
+        "mid": "17jVh0bzMVOLYAG2VjKEQ5TAVwC0JSL4",
         "count": 24,
         "top": [
           "Diocletianus Sarayı",
@@ -18429,6 +18451,7 @@
     "maps": [
       {
         "city": "Dublin",
+        "mid": "1kEGon2rXHjnbV61Z-IZD0ZDAGsitcDE",
         "count": 36,
         "top": [
           "Christ Church Cathedral",
@@ -18694,6 +18717,7 @@
     "maps": [
       {
         "city": "Reykjavík",
+        "mid": "1I_KlsGNQiIp4lZqnsmDFnFHTpl8ZVNQ",
         "count": 35,
         "top": [
           "İzlanda Ulusal Müzesi",
@@ -19036,6 +19060,7 @@
     "maps": [
       {
         "city": "Tokyo",
+        "mid": "11wzXjz3hDTFbWR1me1HbbOQxbO4j1dM",
         "count": 37,
         "top": [
           "Tokyo Skytree",
@@ -19048,6 +19073,7 @@
       },
       {
         "city": "Kyoto",
+        "mid": "1tWnAACho8y9tKy2ut-Dk-joCAGI606I",
         "count": 27,
         "top": [
           "Kiyomizu Tapınağı",
@@ -19060,6 +19086,7 @@
       },
       {
         "city": "Osaka",
+        "mid": "1qrZnwXn6N0yhcypKM0D-jbYn7q94NYs",
         "count": 27,
         "top": [
           "Umeda Sky Building",
@@ -19601,6 +19628,7 @@
     "maps": [
       {
         "city": "Seul",
+        "mid": "1BMJrLX0UBQinHXg3LNA7XeVK13WLMj4",
         "count": 38,
         "top": [
           "Gyeongbokgung Sarayı",
@@ -19689,6 +19717,7 @@
     "maps": [
       {
         "city": "Priştine",
+        "mid": "1pjTb-yIDbQABvrbx7FmPlBnN6vqp_84",
         "count": 35,
         "top": [
           "Kosova Müzesi",
@@ -19701,6 +19730,7 @@
       },
       {
         "city": "Prizren",
+        "mid": "1m7REEGcWNGeDjKexdh7O8w2sPPt65qE",
         "count": 24,
         "top": [
           "Ljeviš Meryem Ana Kilisesi",
@@ -20454,6 +20484,7 @@
     "maps": [
       {
         "city": "Vilnius",
+        "mid": "1lbNBS5ZNt1NNQlLW5p8CDEn0-yV67xk",
         "count": 39,
         "top": [
           "Şafak Kapısı",
@@ -20551,6 +20582,7 @@
     "maps": [
       {
         "city": "Riga",
+        "mid": "1emGxJzc2yN7Sf7vdyTAcmmme8L6YitQ",
         "count": 38,
         "top": [
           "Riga Merkez Çarşısı",
@@ -20636,6 +20668,7 @@
     "maps": [
       {
         "city": "Marakeş",
+        "mid": "1a2YBYcKD0aaCoJ4xQTNVoxUs1Q1Wh6g",
         "count": 31,
         "top": [
           "Majorelle Bahçesi",
@@ -20648,6 +20681,7 @@
       },
       {
         "city": "Fes",
+        "mid": "1F9pYc1pNXUJ9vFS1-hfrz19bqxpIFMY",
         "count": 24,
         "top": [
           "Dar Batha Müzesi",
@@ -22092,6 +22126,7 @@
     "maps": [
       {
         "city": "Oslo",
+        "mid": "1RV0AQugbNWBXpPeNUwArA8SxBcYrzcQ",
         "count": 37,
         "top": [
           "Munch Müzesi",
@@ -22104,6 +22139,7 @@
       },
       {
         "city": "Bergen",
+        "mid": "1aVPWX57CbEWt7_xEWJkMxaB3OyXU4ZQ",
         "count": 25,
         "top": [
           "Bergenhus Kalesi",
@@ -22986,6 +23022,7 @@
     "maps": [
       {
         "city": "Varşova",
+        "mid": "1QcJe_XHtqP-uNAtJWVA7H8i8Ubi6N28",
         "count": 38,
         "top": [
           "Eski Şehir Pazar Meydanı",
@@ -22998,6 +23035,7 @@
       },
       {
         "city": "Krakov",
+        "mid": "1mSRP8bD0EUi4NwLt5ad6hD-6RMVMqVM",
         "count": 24,
         "top": [
           "National Museum",
@@ -23747,6 +23785,7 @@
     "maps": [
       {
         "city": "Singapur",
+        "mid": "1RWree-u7thm5Anya5U4apmocfDkL3tQ",
         "count": 37,
         "top": [
           "Singapur Botanik Bahçeleri",
@@ -24334,6 +24373,7 @@
     "maps": [
       {
         "city": "Ljubljana",
+        "mid": "1p4Hhq3jCnL2xnpWpx_qXtFWpsCKZvUw",
         "count": 35,
         "top": [
           "Tivoli Parkı",
@@ -24739,6 +24779,7 @@
     "maps": [
       {
         "city": "Bangkok",
+        "mid": "1EOniF0bZBrenTyli0BtlNiV7baGDRwM",
         "count": 38,
         "top": [
           "Büyük Saray",
@@ -25426,6 +25467,7 @@
     "maps": [
       {
         "city": "Ankara",
+        "mid": "1hiynq32TwJpZ5G5J8WtaKiGzOFXzbyc",
         "count": 35,
         "top": [
           "Anıtkabir",
@@ -25438,6 +25480,7 @@
       },
       {
         "city": "İstanbul",
+        "mid": "1Povn1KszbUnY4K8rlJA8LhYXA_OiVJQ",
         "count": 22,
         "top": [
           "Ayasofya",
@@ -25450,6 +25493,7 @@
       },
       {
         "city": "İzmir",
+        "mid": "1VF6VCNpizViNkSPmK6PLGEsfIeDWqWA",
         "count": 21,
         "top": [
           "İzmir Saat Kulesi",
@@ -25462,6 +25506,7 @@
       },
       {
         "city": "Antalya",
+        "mid": "1C9tmlHF11Ad4hg4SA2sT2Wcn4UGDeEI",
         "count": 24,
         "top": [
           "Hadrian Kapısı",
@@ -25474,6 +25519,7 @@
       },
       {
         "city": "Göreme (Kapadokya)",
+        "mid": "13D3536wX6xeY8PvbyVIcDznoZ8cpqTg",
         "count": 23,
         "top": [
           "Göreme Açık Hava Müzesi",
@@ -25486,6 +25532,7 @@
       },
       {
         "city": "Safranbolu",
+        "mid": "1nPxsooER9trBxLJjw5jw8pBGjvBXKBQ",
         "count": 22,
         "top": [
           "Cinci Han",
@@ -25932,6 +25979,7 @@
     "maps": [
       {
         "city": "New York",
+        "mid": "1963fOunhy18ff8J92DfzQ3tk_WSu1Ak",
         "count": 34,
         "top": [
           "Empire State Building",
@@ -26049,6 +26097,7 @@
       },
       {
         "city": "Semerkant",
+        "mid": "1hxemOIx0xHQFIcrmI1ZMThLl8H9oDxc",
         "count": 22,
         "top": [
           "Gur-i Emir",
