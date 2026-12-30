@@ -150,6 +150,27 @@ r=await fetch(base+'/api/ask',{method:'POST',headers:{'content-type':'applicatio
   ok('büyük rehber sorusu',(w=await ask(good,yes,'stop',40000)).s===413,w);
   uses=16;ok('rehber sorusu kişi sınırı',(w=await ask(good,yes)).s===429,w);
 }
+// Menü çevirisi: yalnızca JPEG alınır, yalnızca bilinen alanlar döner.
+r=await fetch(base+'/api/menu',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('menü çevirisi blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const photo='/9j/'+'A'.repeat(2000);
+  const ask=async(body,reply,finish='stop',size=5000)=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/menu',{method:'POST',headers:{'content-type':'application/json','content-length':String(size)},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=input.messages[1].content[0].image_url.url;return {choices:[{finish_reason:finish,message:{content:reply}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  const yes=JSON.stringify({menu:true,language:'İtalyanca',more:'x',dishes:[{name:'Carbonara',translation:'Yumurtalı makarna',about:'Guanciale ile yapılır.',price:'12 €',flags:['pork','vegan'],html:'<b>'},{name:'',translation:'x'},{name:'Bak',translation:'https://x.example'},5]});
+  let w=await ask({lang:'tr',image:photo},yes);
+  ok('menü alanları',w.s===200&&JSON.stringify(w)===JSON.stringify({s:200,menu:true,language:'İtalyanca',dishes:[{name:'Carbonara',translation:'Yumurtalı makarna',about:'Guanciale ile yapılır.',price:'12 €',flags:['pork']}],more:false}),w);
+  ok('fotoğraf modele gider',seen==='data:image/jpeg;base64,'+photo,seen?.length);
+  ok('menü olmayan fotoğraf',(w=await ask({image:photo},'{"menu":false,"dishes":[]}')).s===200&&w.menu===false&&!w.dishes,w);
+  for(const reply of ['','olmaz','[1]'])ok('bozuk menü cevabı 503',(w=await ask({image:photo},reply)).s===503,w);
+  ok('yarım menü cevabı 503',(w=await ask({image:photo},yes,'length')).s===503,w);
+  for(const body of [{},{image:'/9j/kısa'},{image:'iVBOR'+'A'.repeat(2000)},{image:'/9j/'+'A'.repeat(1000)+'"'+'A'.repeat(1000)},{image:photo,lang:'xx'}])ok('geçersiz fotoğraf',(w=await ask(body,yes)).s===400,w);
+  ok('büyük fotoğraf',(w=await ask({image:photo},yes,'stop',1000001)).s===413,w);
+  uses=16;ok('menü kişi sınırı',(w=await ask({image:photo},yes)).s===429,w);
+}
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
 ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);
