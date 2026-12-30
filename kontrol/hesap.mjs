@@ -171,6 +171,23 @@ r=await fetch(base+'/api/menu',{method:'POST',headers:{'content-type':'applicati
   ok('büyük fotoğraf',(w=await ask({image:photo},yes,'stop',1000001)).s===413,w);
   uses=16;ok('menü kişi sınırı',(w=await ask({image:photo},yes)).s===429,w);
 }
+// "Bu ne?": yer yalnızca gönderilen listeden gelir, modelin yazdığı ad gösterilmez.
+r=await fetch(base+'/api/what',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('fotoğraf sorusu blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const photo='/9j/'+'A'.repeat(2000), good={lang:'tr',image:photo,city:'Roma',places:['Kolezyum','Pantheon']};
+  const ask=async(body,reply)=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/what',{method:'POST',headers:{'content-type':'application/json','content-length':'5000'},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=input.messages[1].content[1].text;return {choices:[{finish_reason:'stop',message:{content:JSON.stringify(reply)}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  let w=await ask(good,{see:'Taş yapı',name:'Pantheon',place:2,sign:'M·AGRIPPA',signMeaning:'Marcus Agrippa',x:1});
+  ok('fotoğraf cevabı',JSON.stringify(w)===JSON.stringify({s:200,see:'Taş yapı',place:2,sign:'M·AGRIPPA',signMeaning:'Marcus Agrippa'}),w);
+  ok('yerler numaralı gider',seen===JSON.stringify({city:'Roma',places:['1. Kolezyum','2. Pantheon']}),seen);
+  for(const reply of [{name:'Pantheon',place:3},{name:'Pantheon',place:-1},{name:'Pantheon',place:'2'},{name:'',place:2}])ok('dayanaksız yer',(w=await ask(good,reply)).s===200&&w.place===0,w);
+  for(const body of [{city:''},{places:[]},{places:Array(41).fill('a')},{places:[5]},{places:['a'.repeat(121)]},{image:'x'}])ok('geçersiz fotoğraf sorusu',(w=await ask({...good,...body},{})).s===400,w);
+  uses=26;ok('fotoğraf kişi sınırı',(w=await ask(good,{})).s===429,w);
+}
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
 ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);
