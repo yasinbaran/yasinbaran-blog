@@ -25542,6 +25542,186 @@
           "Safranbolu Saat Kulesi",
           "Hıdırlık Tepesi"
         ]
+      },
+      {
+        "city": "Bursa",
+        "count": 28,
+        "top": [
+          "Bursa Ulu Camii",
+          "Koza Han",
+          "Yeşil Türbe",
+          "Muradiye Külliyesi",
+          "Osman Gazi Türbesi",
+          "Cumalıkızık"
+        ]
+      },
+      {
+        "city": "Çanakkale",
+        "count": 29,
+        "top": [
+          "Troya Antik Kenti",
+          "Troya Müzesi",
+          "Çimenlik Kalesi",
+          "Kilitbahir Kalesi",
+          "Çanakkale Şehitler Abidesi",
+          "Aynalı Çarşı"
+        ]
+      },
+      {
+        "city": "Edirne",
+        "count": 28
+      },
+      {
+        "city": "Eskişehir",
+        "count": 28
+      },
+      {
+        "city": "Konya",
+        "count": 29,
+        "top": [
+          "Mevlânâ Müzesi",
+          "Karatay Medresesi",
+          "İnce Minareli Medrese",
+          "Alaeddin Keykubad Camii",
+          "Aya Eleni Kilisesi",
+          "Çatalhöyük"
+        ]
+      },
+      {
+        "city": "Gaziantep",
+        "count": 29,
+        "top": [
+          "Zeugma Mozaik Müzesi",
+          "Gaziantep Kalesi",
+          "Bakırcılar Çarşısı",
+          "Tahmis Kahvesi",
+          "Hamam Müzesi",
+          "Zincirli Bedesten"
+        ]
+      },
+      {
+        "city": "Şanlıurfa",
+        "count": 24
+      },
+      {
+        "city": "Mardin",
+        "count": 24,
+        "top": [
+          "Zinciriye Medresesi",
+          "Kasımiye Medresesi",
+          "Deyrulzafaran Manastırı",
+          "Mardin Ulu Camii",
+          "Sakıp Sabancı Mardin Kent Müzesi",
+          "Dara Antik Kenti"
+        ]
+      },
+      {
+        "city": "Diyarbakır",
+        "count": 28
+      },
+      {
+        "city": "Trabzon",
+        "count": 29,
+        "top": [
+          "Sümela Manastırı",
+          "Trabzon Ayasofyası",
+          "Atatürk Köşkü",
+          "Kızlar Manastırı",
+          "Boztepe Seyir Platformu",
+          "Trabzon Bedesteni"
+        ]
+      },
+      {
+        "city": "Rize",
+        "count": 14
+      },
+      {
+        "city": "Kars",
+        "count": 22
+      },
+      {
+        "city": "Amasya",
+        "count": 26
+      },
+      {
+        "city": "Sivas",
+        "count": 24
+      },
+      {
+        "city": "Kayseri",
+        "count": 28
+      },
+      {
+        "city": "Sinop",
+        "count": 22
+      },
+      {
+        "city": "Bodrum",
+        "count": 27,
+        "top": [
+          "Bodrum Kalesi",
+          "Bodrum Sualtı Arkeoloji Müzesi",
+          "Halikarnas Mozolesi",
+          "Bodrum Antik Tiyatrosu",
+          "Zeki Müren Sanat Müzesi",
+          "Gümüşlük"
+        ]
+      },
+      {
+        "city": "Fethiye",
+        "count": 27,
+        "top": [
+          "Ölüdeniz Mavi Lagün",
+          "Kayaköy",
+          "Amintas Kaya Mezarları",
+          "Kelebekler Vadisi",
+          "Babadağ seyir noktası",
+          "Fethiye Balık Pazarı"
+        ]
+      },
+      {
+        "city": "Kaş",
+        "count": 27
+      },
+      {
+        "city": "Marmaris",
+        "count": 25
+      },
+      {
+        "city": "Selçuk (Efes)",
+        "count": 28,
+        "top": [
+          "Efes Antik Kenti",
+          "Celsus Kütüphanesi",
+          "Efes Müzesi",
+          "Aziz Yuhanna Bazilikası",
+          "Meryem Ana Evi",
+          "Şirince"
+        ]
+      },
+      {
+        "city": "Pamukkale",
+        "count": 24,
+        "top": [
+          "Pamukkale Travertenleri",
+          "Hierapolis Tiyatrosu",
+          "Antik Havuz",
+          "Hierapolis Arkeoloji Müzesi",
+          "Hierapolis Nekropolü",
+          "Laodikeia Antik Kenti"
+        ]
+      },
+      {
+        "city": "Adana",
+        "count": 28
+      },
+      {
+        "city": "Ayvalık",
+        "count": 26
+      },
+      {
+        "city": "Alanya",
+        "count": 31
       }
     ],
     "atlasFile": true,

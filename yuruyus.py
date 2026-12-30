@@ -20,8 +20,10 @@ SERVER = 'https://routing.openstreetmap.de/routed-foot/table/v1/foot/'
 ROADS = 'https://routing.openstreetmap.de/routed-car/table/v1/driving/'
 FAR = 400  # Yola bundan (m) uzak durak için yol mesafesi yanıltır, boş bırakılır.
 FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve patikaya araba giremez.
+CARS = {'TUR'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
+DRIVE = 10000  # Kimse bundan (m) uzağa yürümez.
 LONG = 3000  # Yürüyerek bundan (m) uzaksa durağa daha yakın bir komşu aranır.
-DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası yürüyerek [\d,]+ k?m)\.')
+DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası (?:yürüyerek|arabayla) [\d,]+ k?m)\.')
 
 
 def cities():
@@ -138,7 +140,7 @@ def told(meters):
     return '%d m' % (round(max(meters, 10) / 10) * 10) if meters < 995 else ('%.1f km' % (meters / 1000 + 1e-9)).replace('.', ',')
 
 
-def describe(groups, m):
+def describe(groups, m, drives=None, need=None):
     """Durak açıklamalarındaki komşu mesafesini yürüyüş yolundan yazar. Ölçülemeyen kuş uçuşu kalır."""
     places = [place for group in groups for place in group[2]]
     names, size, count = [place[0] for place in places], len(places), [0, 0]
@@ -159,9 +161,32 @@ def describe(groups, m):
             if options and (away is None or min(options)[0] < away):
                 away, near = min(options)
         count[away is None] += 1
+        if away is not None and away > DRIVE:
+            if need is not None:
+                need.append((i, near))
+            road = (drives or {}).get('%d-%d' % (i, near))
+            if road:
+                place[3] = place[3][:found.start()] + found[1] + names[near] + ' ile arası arabayla ' + told(road) + '.' + place[3][found.end():]
+                continue
         if away is not None:
             place[3] = place[3][:found.start()] + found[1] + names[near] + ' ile arası yürüyerek ' + told(away) + '.' + place[3][found.end():]
     return count
+
+
+def drive(groups, pairs, name):
+    """Uzak durakların araba yolu (m): {"durak-komşu": metre}. Yola uzak olanlar yazılmaz."""
+    if not pairs:
+        return {}
+    places = [(place[1], place[2]) for group in groups for place in group[2]]
+    used = sorted({i for pair in pairs for i in pair})
+    data = patient(lambda: ask(ROADS, [places[i] for i in used]), name)
+    found = {}
+    for i, near in pairs:
+        a, b = used.index(near), used.index(i)
+        length = data['distances'][a][b]
+        if length is not None and max(data['sources'][a]['distance'], data['sources'][b]['distance']) <= FAR_ROAD:
+            found['%d-%d' % (i, near)] = round(max(length, air(places[i], places[near])))
+    return found
 
 
 def texts():
@@ -177,7 +202,13 @@ def texts():
                 file = ROOT / ('maps' if guide.get('atlasFile') and not i else 'sehirler') / (code + '.json')
                 data = files.setdefault(file, json.loads(file.read_text(encoding='utf-8')))
                 groups = data if file.parent.name == 'maps' else next(item['groups'] for item in data if item['city'] == row['city'])
-            total = [a + b for a, b in zip(total, describe(groups, known[row['city']]['m']))]
+            walk = known[row['city']]
+            if code in CARS and 'araba' not in walk:
+                need = []
+                describe(groups, walk['m'], None, need)
+                walk['araba'] = drive(groups, need, code + ' ' + row['city'])
+                (ROOT / 'yuru' / (code + '.json')).write_text(json.dumps(known, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+            total = [a + b for a, b in zip(total, describe(groups, walk['m'], walk.get('araba')))]
         for file, data in files.items():
             file.write_text(json.dumps(data, ensure_ascii=False, indent=2 if file.parent.name == 'maps' else 1) + '\n', encoding='utf-8')
     (ROOT / 'guides.json').write_text(json.dumps(guides, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

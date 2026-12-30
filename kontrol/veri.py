@@ -83,6 +83,10 @@ def guides():
     return data
 
 
+# Şehrin asıl gezilme nedeni olan, bilerek eklenmiş uzak duraklar.
+UZAK = {'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük'}
+
+
 def cities(code, guide, where):
     names = [city['city'] for city in guide['maps']]
     check(len(names) == len(set(names)), where + 'aynı şehir iki kez var')
@@ -101,7 +105,7 @@ def cities(code, guide, where):
         check(len(set(city['tour'])) == 2 and set(city['tour']) <= {place[0] for place in places}, at + 'günlük öneri haritada yok')
         for name, lat, lng, text in places:
             km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
-            check(name.strip() and text.strip() and km < 30, at + 'konum hatalı ' + name)
+            check(name.strip() and text.strip() and km < (45 if name in UZAK else 30), at + 'konum hatalı ' + name)
 
     walks = json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))
     known = json.loads((ROOT / 'maps' / (code + '.json')).read_text(encoding='utf-8')) if guide.get('atlasFile') else []

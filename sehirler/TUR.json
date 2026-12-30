@@ -497,7 +497,7 @@
       "Düden Şelalesi",
       36.9638,
       30.7269,
-      "Doğa alanı · Yivli Minare ile arası yürüyerek 10,7 km."
+      "Doğa alanı · Yivli Minare ile arası arabayla 11,3 km."
      ],
      [
       "Sucu Parkı",
@@ -896,6 +896,5068 @@
       41.255109,
       32.678871,
       "Pazar · İzzet Mehmet Paşa Camii ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bursa",
+  "about": "Osmanlı’nın ilk başkenti; hanlar bölgesi, Yeşil Türbe ve Uludağ’ın eteğindeki Cumalıkızık köyü.",
+  "tour": [
+   "Bursa Ulu Camii",
+   "Osman Gazi Türbesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bursa Ulu Camii",
+      40.183923,
+      29.061882,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Koza Han",
+      40.184375,
+      29.063537,
+      "Tarihî yapı · Bursa Ulu Camii ile arası yürüyerek 240 m."
+     ],
+     [
+      "Emir Han",
+      40.184506,
+      29.062329,
+      "Tarihî yapı · Bursa Ulu Camii ile arası yürüyerek 80 m."
+     ],
+     [
+      "Osman Gazi Türbesi",
+      40.186771,
+      29.057323,
+      "Tarihî yapı · Bursa Ulu Camii ile arası yürüyerek 670 m."
+     ],
+     [
+      "Orhan Gazi Türbesi",
+      40.186771,
+      29.057694,
+      "Tarihî yapı · Bursa Ulu Camii ile arası yürüyerek 650 m."
+     ],
+     [
+      "Yeşil Cami",
+      40.182184,
+      29.074663,
+      "İbadethane · Bursa Ulu Camii ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Yeşil Türbe",
+      40.181413,
+      29.074882,
+      "Tarihî yapı · Bursa Ulu Camii ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Muradiye Külliyesi",
+      40.191029,
+      29.046511,
+      "İbadethane · Bursa Ulu Camii ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Irgandı Köprüsü",
+      40.181925,
+      29.070849,
+      "Tarihî yapı · Bursa Ulu Camii ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Bursa Kent Müzesi",
+      40.182387,
+      29.066437,
+      "Müze · Bursa Ulu Camii ile arası yürüyerek 680 m."
+     ],
+     [
+      "Panorama 1326 Bursa Fetih Müzesi",
+      40.186387,
+      29.075122,
+      "Müze · Bursa Ulu Camii ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Cumalıkızık",
+      40.175213,
+      29.172688,
+      "Gezi noktası · Bursa Ulu Camii ile arası arabayla 12,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Uludağ Kebapçısı Cemal & Cemil U",
+      40.196661,
+      29.061193,
+      "Restoran · Bursa Ulu Camii ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Hacı Bey",
+      40.183072,
+      29.059749,
+      "Restoran · Bursa Ulu Camii ile arası yürüyerek 290 m."
+     ],
+     [
+      "Çiçek Izgara",
+      40.184296,
+      29.064726,
+      "Restoran · Bursa Ulu Camii ile arası yürüyerek 360 m."
+     ],
+     [
+      "Arap Şükrü Sokağı",
+      40.18865,
+      29.05573,
+      "Restoran · Bursa Ulu Camii ile arası yürüyerek 970 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mahfel",
+      40.180853,
+      29.069702,
+      "Kafe · Bursa Ulu Camii ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Koza Kafe",
+      40.183559,
+      29.063902,
+      "Kafe · Bursa Ulu Camii ile arası yürüyerek 230 m."
+     ],
+     [
+      "Haraççıoğlu Medresesi",
+      40.183732,
+      29.057285,
+      "Kafe · Bursa Ulu Camii ile arası yürüyerek 680 m."
+     ],
+     [
+      "Ulus Pastanesi",
+      40.183851,
+      29.06041,
+      "Fırın · Bursa Ulu Camii ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tophane Saat Kulesi",
+      40.187586,
+      29.057576,
+      "Seyir noktası · Bursa Ulu Camii ile arası yürüyerek 760 m."
+     ],
+     [
+      "Hünkâr Köşkü seyir noktası",
+      40.175635,
+      29.063642,
+      "Seyir noktası · Bursa Ulu Camii ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Bakacak Seyir Terası",
+      40.141523,
+      29.136539,
+      "Seyir noktası · Bursa Ulu Camii ile arası arabayla 37,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kültürpark",
+      40.196181,
+      29.043768,
+      "Park · Bursa Ulu Camii ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Merinos Parkı",
+      40.199105,
+      29.052743,
+      "Park · Bursa Ulu Camii ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eski Aynalı Çarşı",
+      40.184496,
+      29.062939,
+      "Pazar · Bursa Ulu Camii ile arası yürüyerek 140 m."
+     ],
+     [
+      "İpek Han",
+      40.185191,
+      29.060952,
+      "Pazar · Bursa Ulu Camii ile arası yürüyerek 190 m."
+     ],
+     [
+      "Fidan Han",
+      40.185142,
+      29.064113,
+      "Pazar · Bursa Ulu Camii ile arası yürüyerek 250 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Çanakkale",
+  "about": "Boğazın iki yakasında kaleler, Gelibolu’nun savaş alanları ve Troya.",
+  "tour": [
+   "Çimenlik Kalesi",
+   "Çanakkale Saat Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Çimenlik Kalesi",
+      40.146374,
+      26.399086,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Troya Antik Kenti",
+      39.957411,
+      26.238221,
+      "Tarihî kalıntılar · Çimenlik Kalesi ile arası arabayla 30,9 km."
+     ],
+     [
+      "Troya Müzesi",
+      39.955276,
+      26.249266,
+      "Müze · Çimenlik Kalesi ile arası arabayla 29,7 km."
+     ],
+     [
+      "Kilitbahir Kalesi",
+      40.14778,
+      26.379636,
+      "Tarihî yapı · Çimenlik Kalesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Çanakkale Saat Kulesi",
+      40.149664,
+      26.402064,
+      "Tarihî yapı · Çimenlik Kalesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Çanakkale Şehitler Abidesi",
+      40.049813,
+      26.218364,
+      "Tarihî yapı · Çimenlik Kalesi ile arası arabayla 28,0 km."
+     ],
+     [
+      "Lone Pine Anıtı",
+      40.230283,
+      26.287943,
+      "Anıt · Çimenlik Kalesi ile arası arabayla 19,9 km."
+     ],
+     [
+      "Truva Atı",
+      40.152099,
+      26.405484,
+      "Anıt · Çimenlik Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Nusret Mayın Gemisi",
+      40.147284,
+      26.398394,
+      "Gezi noktası · Çimenlik Kalesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Seddülbahir Kalesi",
+      40.041403,
+      26.188745,
+      "Tarihî yapı · Çimenlik Kalesi ile arası arabayla 29,5 km."
+     ],
+     [
+      "Conkbayırı Atatürk Anıtı",
+      40.252396,
+      26.308363,
+      "Anıt · Çimenlik Kalesi ile arası arabayla 23,1 km."
+     ],
+     [
+      "Çanakkale Deniz Müzesi",
+      40.14771,
+      26.399301,
+      "Müze · Çimenlik Kalesi ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Köfteci Mümin",
+      40.149259,
+      26.401954,
+      "Restoran · Çimenlik Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Kavala Balık Restaurant",
+      40.150872,
+      26.403551,
+      "Restoran · Çimenlik Kalesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Yalova Restaurant",
+      40.149402,
+      26.400266,
+      "Restoran · Çimenlik Kalesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "İskender Paşa Konağı Pide & Keba",
+      40.149621,
+      26.402507,
+      "Restoran · Çimenlik Kalesi ile arası yürüyerek 660 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sardalye",
+      40.147388,
+      26.403007,
+      "Kafe · Çimenlik Kalesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Doğan Pastanesi",
+      40.151469,
+      26.404447,
+      "Fırın · Çimenlik Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Aheste Kafe",
+      40.155456,
+      26.411648,
+      "Kafe · Çimenlik Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Orkide Kahvaltı Salonu",
+      40.136114,
+      26.413458,
+      "Kafe · Çimenlik Kalesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Çanakkale Kordonu",
+      40.154967,
+      26.408833,
+      "Seyir noktası · Çimenlik Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Arıburnu",
+      40.233014,
+      26.27653,
+      "Seyir noktası · Çimenlik Kalesi ile arası arabayla 19,4 km."
+     ],
+     [
+      "Dur Yolcu Anıtı",
+      40.15643,
+      26.37317,
+      "Seyir noktası · Çimenlik Kalesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Morto Koyu",
+      40.051649,
+      26.213963,
+      "Plaj · Çimenlik Kalesi ile arası arabayla 28,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Osnabrück Parkı",
+      40.143173,
+      26.402592,
+      "Park · Çimenlik Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Gelibolu Tarihî Alanı",
+      40.207367,
+      26.30337,
+      "Doğa alanı · Çimenlik Kalesi ile arası arabayla 15,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aynalı Çarşı",
+      40.146376,
+      26.403716,
+      "Pazar · Çimenlik Kalesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Erenler Hediyelik",
+      40.146388,
+      26.403662,
+      "Hediyelik eşya · Çimenlik Kalesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Çanakkale Belediyesi Halk Pazarı",
+      40.144028,
+      26.410366,
+      "Pazar · Çimenlik Kalesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Edirne",
+  "about": "Selimiye’nin minareleri, taş köprüler ve tava ciğeriyle Osmanlı’nın ikinci başkenti.",
+  "tour": [
+   "Selimiye Camii",
+   "Üç Şerefeli Cami"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Selimiye Camii",
+      41.67806,
+      26.559231,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eski Cami",
+      41.676642,
+      26.555855,
+      "İbadethane · Selimiye Camii ile arası yürüyerek 550 m."
+     ],
+     [
+      "Üç Şerefeli Cami",
+      41.677992,
+      26.553563,
+      "İbadethane · Selimiye Camii ile arası yürüyerek 940 m."
+     ],
+     [
+      "II. Bayezid Külliyesi Sağlık Müzesi",
+      41.686305,
+      26.543776,
+      "Müze · Selimiye Camii ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Edirne Sarayı",
+      41.691277,
+      26.555295,
+      "Tarihî yapı · Selimiye Camii ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Büyük Edirne Sinagogu",
+      41.671584,
+      26.551635,
+      "İbadethane · Selimiye Camii ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Makedon Kulesi",
+      41.677451,
+      26.552276,
+      "Tarihî yapı · Selimiye Camii ile arası yürüyerek 980 m."
+     ],
+     [
+      "Edirne Müzesi",
+      41.678894,
+      26.560767,
+      "Müze · Selimiye Camii ile arası yürüyerek 440 m."
+     ],
+     [
+      "Muradiye Camii",
+      41.682394,
+      26.564802,
+      "İbadethane · Selimiye Camii ile arası yürüyerek 910 m."
+     ],
+     [
+      "Rüstem Paşa Kervansarayı",
+      41.675592,
+      26.555553,
+      "Tarihî yapı · Selimiye Camii ile arası yürüyerek 710 m."
+     ],
+     [
+      "Lozan Anıtı",
+      41.652622,
+      26.52002,
+      "Anıt · Selimiye Camii ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Balkan Savaşları Müzesi",
+      41.675141,
+      26.575702,
+      "Müze · Selimiye Camii ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aydın Tava Ciğer",
+      41.675859,
+      26.554431,
+      "Restoran · Selimiye Camii ile arası yürüyerek 740 m."
+     ],
+     [
+      "Ciğerci Niyazi Usta",
+      41.675533,
+      26.551928,
+      "Restoran · Selimiye Camii ile arası yürüyerek 990 m."
+     ],
+     [
+      "Ciğerci Kemal Usta",
+      41.675509,
+      26.552393,
+      "Restoran · Selimiye Camii ile arası yürüyerek 950 m."
+     ],
+     [
+      "Köfteci Osman",
+      41.676811,
+      26.558086,
+      "Restoran · Selimiye Camii ile arası yürüyerek 480 m."
+     ],
+     [
+      "Balkan Lokantası",
+      41.676582,
+      26.552634,
+      "Restoran · Selimiye Camii ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rüstempaşa Kervansaray Kafe",
+      41.675844,
+      26.555732,
+      "Kafe · Selimiye Camii ile arası yürüyerek 690 m."
+     ],
+     [
+      "Balaban Dondurma & Profiterol",
+      41.676067,
+      26.554126,
+      "Dondurmacı · Selimiye Camii ile arası yürüyerek 770 m."
+     ],
+     [
+      "Edirneli Kurabiyeci Dede",
+      41.676471,
+      26.555238,
+      "Şekerleme dükkânı · Selimiye Camii ile arası yürüyerek 610 m."
+     ],
+     [
+      "Öz-el Helva",
+      41.673992,
+      26.552677,
+      "Şekerleme dükkânı · Selimiye Camii ile arası yürüyerek 980 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Meriç Köprüsü",
+      41.663413,
+      26.552126,
+      "Seyir noktası · Selimiye Camii ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Gazi Mihal Köprüsü",
+      41.676656,
+      26.54186,
+      "Seyir noktası · Selimiye Camii ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Kanuni Köprüsü",
+      41.687256,
+      26.558644,
+      "Seyir noktası · Selimiye Camii ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kıymet Teyze Parkı",
+      41.666585,
+      26.574657,
+      "Park · Selimiye Camii ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Edirne Bedesteni",
+      41.676505,
+      26.554818,
+      "Pazar · Selimiye Camii ile arası yürüyerek 640 m."
+     ],
+     [
+      "Ali Paşa Çarşısı",
+      41.67553,
+      26.552722,
+      "Pazar · Selimiye Camii ile arası yürüyerek 930 m."
+     ],
+     [
+      "Selimiye Arastası",
+      41.677746,
+      26.558461,
+      "Pazar · Selimiye Camii ile arası yürüyerek 90 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Eskişehir",
+  "about": "Odunpazarı’nın renkli evleri, Porsuk kıyısı ve çok sayıda küçük müzesiyle öğrenci kenti.",
+  "tour": [
+   "Odunpazarı Evleri",
+   "Kurşunlu Camii ve Külliyesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Odunpazarı Evleri",
+      39.765109,
+      30.524222,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kurşunlu Camii ve Külliyesi",
+      39.763059,
+      30.525792,
+      "İbadethane · Odunpazarı Evleri ile arası yürüyerek 330 m."
+     ],
+     [
+      "Odunpazarı Modern Müze",
+      39.76486,
+      30.522504,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 280 m."
+     ],
+     [
+      "Çağdaş Cam Sanatları Müzesi",
+      39.76515,
+      30.521873,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 240 m."
+     ],
+     [
+      "Yılmaz Büyükerşen Balmumu Müzesi",
+      39.765197,
+      30.522123,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 180 m."
+     ],
+     [
+      "Kurtuluş Müzesi",
+      39.764696,
+      30.523572,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 110 m."
+     ],
+     [
+      "Eti Arkeoloji Müzesi",
+      39.765794,
+      30.513166,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 960 m."
+     ],
+     [
+      "Odunpazarı Ahşap Eserler Müzesi",
+      39.763295,
+      30.524891,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 220 m."
+     ],
+     [
+      "Devrim Arabaları Müzesi",
+      39.774467,
+      30.501159,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Hamam Müzesi",
+      39.764456,
+      30.521598,
+      "Müze · Odunpazarı Evleri ile arası yürüyerek 360 m."
+     ],
+     [
+      "Alaaddin Camii",
+      39.766728,
+      30.523978,
+      "İbadethane · Odunpazarı Evleri ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kırım Tatar Çibörek Evi",
+      39.763411,
+      30.52574,
+      "Restoran · Odunpazarı Evleri ile arası yürüyerek 310 m."
+     ],
+     [
+      "Abdüsselam Balaban Kebap",
+      39.771837,
+      30.519587,
+      "Restoran · Odunpazarı Evleri ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Papağan Çiğbörek",
+      39.774984,
+      30.51891,
+      "Restoran · Odunpazarı Evleri ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Köfte Şehabettin",
+      39.771723,
+      30.519277,
+      "Restoran · Odunpazarı Evleri ile arası yürüyerek 920 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Öz Kırım Tatar",
+      39.764629,
+      30.524769,
+      "Kafe · Odunpazarı Evleri ile arası yürüyerek 130 m."
+     ],
+     [
+      "Dead Poets",
+      39.775573,
+      30.514719,
+      "Kafe · Odunpazarı Evleri ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Müze Kafe",
+      39.765985,
+      30.513423,
+      "Kafe · Odunpazarı Evleri ile arası yürüyerek 980 m."
+     ],
+     [
+      "Monk: cafe & books",
+      39.773963,
+      30.515334,
+      "Kafe · Odunpazarı Evleri ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Özgürlük Tepesi",
+      39.758412,
+      30.540672,
+      "Tepe · Odunpazarı Evleri ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Masal Şatosu",
+      39.760397,
+      30.473349,
+      "Seyir noktası · Odunpazarı Evleri ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Porsuk Çayı kıyısı",
+      39.775242,
+      30.519687,
+      "Su kıyısı · Odunpazarı Evleri ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sazova Parkı",
+      39.76473,
+      30.47442,
+      "Park · Odunpazarı Evleri ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Kent Park",
+      39.773301,
+      30.549602,
+      "Park · Odunpazarı Evleri ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Japon Bahçesi",
+      39.789405,
+      30.500033,
+      "Bahçe · Odunpazarı Evleri ile arası yürüyerek 5,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Atlıhan El Sanatları Çarşısı",
+      39.764128,
+      30.523654,
+      "Pazar · Odunpazarı Evleri ile arası yürüyerek 130 m."
+     ],
+     [
+      "Tanınmış Helvacı",
+      39.773621,
+      30.520671,
+      "Alışveriş · Odunpazarı Evleri ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "İnsancıl Sahaf",
+      39.773835,
+      30.514762,
+      "Kitapçı · Odunpazarı Evleri ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Konya",
+  "about": "Mevlânâ’nın kenti; Selçuklu medreseleri, etliekmek ve Sille’nin taş evleri.",
+  "tour": [
+   "Mevlânâ Müzesi",
+   "Alaeddin Keykubad Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mevlânâ Müzesi",
+      37.870709,
+      32.504997,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Alaeddin Keykubad Camii",
+      37.873367,
+      32.492812,
+      "İbadethane · Mevlânâ Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Karatay Medresesi",
+      37.874983,
+      32.492936,
+      "Tarihî yapı · Mevlânâ Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "İnce Minareli Medrese",
+      37.872884,
+      32.490015,
+      "Tarihî yapı · Mevlânâ Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Sırçalı Medrese",
+      37.87005,
+      32.494127,
+      "Tarihî yapı · Mevlânâ Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Sahip Ata Vakıf Müzesi",
+      37.867432,
+      32.494212,
+      "Müze · Mevlânâ Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Konya Arkeoloji Müzesi",
+      37.867948,
+      32.493521,
+      "Müze · Mevlânâ Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Aziziye Camii",
+      37.869981,
+      32.500798,
+      "İbadethane · Mevlânâ Müzesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Şems-i Tebrizi Türbesi",
+      37.87368,
+      32.497529,
+      "Tarihî yapı · Mevlânâ Müzesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Aya Eleni Kilisesi",
+      37.925652,
+      32.413793,
+      "İbadethane · Mevlânâ Müzesi ile arası arabayla 13,7 km."
+     ],
+     [
+      "Panorama Konya Müzesi",
+      37.869751,
+      32.511946,
+      "Müze · Mevlânâ Müzesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Sultan Selim Camii",
+      37.870416,
+      32.504134,
+      "İbadethane · Mevlânâ Müzesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Çatalhöyük",
+      37.666738,
+      32.825567,
+      "Tarihî kalıntılar · Mevlânâ Müzesi ile arası arabayla 43,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tiritçi Mithat",
+      37.870657,
+      32.501163,
+      "Restoran · Mevlânâ Müzesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Konya Lezzet Lokantası",
+      37.871941,
+      32.495209,
+      "Restoran · Mevlânâ Müzesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Ali Baba Fırın Kebap",
+      37.872567,
+      32.499843,
+      "Restoran · Mevlânâ Müzesi ile arası yürüyerek 670 m."
+     ],
+     [
+      "Hasan Şendağlı - Türbe Önü",
+      37.870399,
+      32.502143,
+      "Restoran · Mevlânâ Müzesi ile arası yürüyerek 300 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Osmanlı Kahvehanesi Türbe Önü",
+      37.870221,
+      32.503096,
+      "Kafe · Mevlânâ Müzesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Dudu Fırın Kahve",
+      37.870888,
+      32.502221,
+      "Fırın · Mevlânâ Müzesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Mizan Şekerleme",
+      37.87003,
+      32.502948,
+      "Şekerleme dükkânı · Mevlânâ Müzesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Helvacı Ali",
+      37.87345,
+      32.490352,
+      "Şekerleme dükkânı · Mevlânâ Müzesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Akyokuş Tabiat Parkı",
+      37.892922,
+      32.424419,
+      "Seyir noktası · Mevlânâ Müzesi ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Sille Evleri",
+      37.927653,
+      32.419055,
+      "Seyir noktası · Mevlânâ Müzesi ile arası arabayla 13,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Konya Tropikal Kelebek Bahçesi",
+      37.948563,
+      32.461887,
+      "Hayvanat bahçesi · Mevlânâ Müzesi ile arası arabayla 12,6 km."
+     ],
+     [
+      "Kültürpark",
+      37.874938,
+      32.489168,
+      "Park · Mevlânâ Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "80 Binde Devri Âlem Parkı",
+      37.829549,
+      32.41494,
+      "Park · Mevlânâ Müzesi ile arası arabayla 12,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Konya Bedesteni",
+      37.871323,
+      32.500675,
+      "Pazar · Mevlânâ Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Kadınlar Pazarı",
+      37.868355,
+      32.501187,
+      "Pazar · Mevlânâ Müzesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Rampalı Çarşı",
+      37.871686,
+      32.494622,
+      "Pazar · Mevlânâ Müzesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Gaziantep",
+  "about": "Zeugma mozaikleri, bakırcılar çarşısı ve baklavasıyla Güneydoğu’nun sofrası.",
+  "tour": [
+   "Zeugma Mozaik Müzesi",
+   "Gaziantep Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Zeugma Mozaik Müzesi",
+      37.075625,
+      37.385837,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gaziantep Kalesi",
+      37.066462,
+      37.383195,
+      "Tarihî yapı · Zeugma Mozaik Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Hamam Müzesi",
+      37.064867,
+      37.382855,
+      "Müze · Zeugma Mozaik Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Gaziantep Oyun ve Oyuncak Müzesi",
+      37.061316,
+      37.377131,
+      "Müze · Zeugma Mozaik Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Gaziantep Mevlevihanesi Vakıf Müzesi",
+      37.06082,
+      37.388808,
+      "Müze · Zeugma Mozaik Müzesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Kurtuluş Camii",
+      37.060234,
+      37.375635,
+      "İbadethane · Zeugma Mozaik Müzesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Gaziantep Müzesi",
+      37.069028,
+      37.378561,
+      "Müze · Zeugma Mozaik Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Bayazhan Kent Müzesi",
+      37.061489,
+      37.370838,
+      "Müze · Zeugma Mozaik Müzesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Boyacı Camii",
+      37.061925,
+      37.388474,
+      "İbadethane · Zeugma Mozaik Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Pişirici Kasteli",
+      37.059444,
+      37.389066,
+      "Tarihî yapı · Zeugma Mozaik Müzesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Dülük Antik Kenti",
+      37.127811,
+      37.345272,
+      "Tarihî kalıntılar · Zeugma Mozaik Müzesi ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Panorama 25 Aralık Müzesi",
+      37.066153,
+      37.379879,
+      "Müze · Zeugma Mozaik Müzesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "İmam Çağdaş",
+      37.063499,
+      37.385214,
+      "Restoran · Zeugma Mozaik Müzesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Yesemek Gaziantep Mutfağı",
+      37.06315,
+      37.385559,
+      "Restoran · Zeugma Mozaik Müzesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Metanet Lokantası",
+      37.060917,
+      37.388248,
+      "Restoran · Zeugma Mozaik Müzesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Kebapçı Yalçın",
+      37.0691,
+      37.384358,
+      "Restoran · Zeugma Mozaik Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Ciğerci Mustafa",
+      37.062892,
+      37.371001,
+      "Restoran · Zeugma Mozaik Müzesi ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tahmis Kahvesi",
+      37.061219,
+      37.387718,
+      "Kafe · Zeugma Mozaik Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Katmerci Zekeriya Usta",
+      37.062352,
+      37.382734,
+      "Şekerleme dükkânı · Zeugma Mozaik Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Çelebioğluları Baklava",
+      37.060947,
+      37.387082,
+      "Şekerleme dükkânı · Zeugma Mozaik Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Kahveci Seddar Bey",
+      37.063891,
+      37.384351,
+      "Kafe · Zeugma Mozaik Müzesi ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dülük Baba Tepesi",
+      37.128138,
+      37.343957,
+      "Tepe · Zeugma Mozaik Müzesi ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "Kaleoğlu Mağarası",
+      37.064034,
+      37.385122,
+      "Seyir noktası · Zeugma Mozaik Müzesi ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gaziantep Botanik Bahçesi",
+      37.063485,
+      37.349975,
+      "Bahçe · Zeugma Mozaik Müzesi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Gaziantep Hayvanat Bahçesi",
+      37.040273,
+      37.297225,
+      "Hayvanat bahçesi · Zeugma Mozaik Müzesi ile arası arabayla 14,2 km."
+     ],
+     [
+      "Kırkayak Parkı",
+      37.062753,
+      37.370099,
+      "Park · Zeugma Mozaik Müzesi ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bakırcılar Çarşısı",
+      37.06225,
+      37.386421,
+      "Pazar · Zeugma Mozaik Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Zincirli Bedesten",
+      37.062908,
+      37.385431,
+      "Pazar · Zeugma Mozaik Müzesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Gümrük Hanı",
+      37.063724,
+      37.384458,
+      "Pazar · Zeugma Mozaik Müzesi ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Şanlıurfa",
+  "about": "Göbeklitepe, Balıklıgöl ve kapalı çarşılarıyla tarihin en eski duraklarından biri.",
+  "tour": [
+   "Balıklıgöl",
+   "Şanlıurfa Arkeoloji Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Balıklıgöl",
+      37.147691,
+      38.784534,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Göbeklitepe",
+      37.222831,
+      38.920373,
+      "Tarihî kalıntılar · Balıklıgöl ile kuş uçuşu yaklaşık 14,6 km mesafede."
+     ],
+     [
+      "Şanlıurfa Arkeoloji Müzesi",
+      37.153711,
+      38.781943,
+      "Müze · Balıklıgöl ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Haleplibahçe Mozaik Müzesi",
+      37.150942,
+      38.782497,
+      "Müze · Balıklıgöl ile arası yürüyerek 700 m."
+     ],
+     [
+      "Şanlıurfa Kalesi",
+      37.145453,
+      38.783985,
+      "Tarihî yapı · Balıklıgöl ile arası yürüyerek 400 m."
+     ],
+     [
+      "Şanlıurfa Ulu Camii",
+      37.151155,
+      38.789943,
+      "İbadethane · Balıklıgöl ile arası yürüyerek 860 m."
+     ],
+     [
+      "Kızılkoyun Nekropolü",
+      37.151621,
+      38.784364,
+      "Tarihî kalıntılar · Balıklıgöl ile arası yürüyerek 770 m."
+     ],
+     [
+      "Urfa Mutfak Müzesi",
+      37.150661,
+      38.789682,
+      "Müze · Balıklıgöl ile arası yürüyerek 780 m."
+     ],
+     [
+      "Hz. İbrahim Mağarası",
+      37.146517,
+      38.78666,
+      "Mağara · Balıklıgöl ile arası yürüyerek 610 m."
+     ],
+     [
+      "Reji Kilisesi",
+      37.150612,
+      38.793302,
+      "İbadethane · Balıklıgöl ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Germuş Kilisesi",
+      37.201546,
+      38.850935,
+      "İbadethane · Balıklıgöl ile arası arabayla 11,5 km."
+     ],
+     [
+      "Harran",
+      36.86293,
+      39.029914,
+      "Tarihî kalıntılar · Balıklıgöl ile arası arabayla 47,3 km."
+     ],
+     [
+      "Sayburç",
+      37.110302,
+      38.621545,
+      "Tarihî kalıntılar · Balıklıgöl ile arası arabayla 19,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ciğerci Aziz Usta",
+      37.147803,
+      38.792011,
+      "Restoran · Balıklıgöl ile arası yürüyerek 770 m."
+     ],
+     [
+      "Meşhur Zuzu Ciğer ve Kebap Salon",
+      37.157474,
+      38.791436,
+      "Restoran · Balıklıgöl ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Gülhan Restaurant",
+      37.158937,
+      38.791382,
+      "Restoran · Balıklıgöl ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Cevahir Konukevi",
+      37.155622,
+      38.788174,
+      "Restoran · Balıklıgöl ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gümrük Hanı",
+      37.148862,
+      38.78861,
+      "Kafe · Balıklıgöl ile arası yürüyerek 520 m."
+     ],
+     [
+      "Üstüneller Baklava",
+      37.158153,
+      38.793644,
+      "Şekerleme dükkânı · Balıklıgöl ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Dilim Pastanesi",
+      37.1573,
+      38.791842,
+      "Fırın · Balıklıgöl ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kızılkuyu yaban hayatı gözlem noktası",
+      37.03759,
+      38.705532,
+      "Seyir noktası · Balıklıgöl ile arası arabayla 26,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gölpınar Tabiat Parkı",
+      37.249742,
+      38.8225,
+      "Doğa alanı · Balıklıgöl ile arası arabayla 13,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "ŞURKAV Çarşısı",
+      37.148191,
+      38.786475,
+      "Pazar · Balıklıgöl ile arası yürüyerek 350 m."
+     ],
+     [
+      "Şire Pazarı",
+      37.157309,
+      38.809414,
+      "Pazar · Balıklıgöl ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Mardin",
+  "about": "Mezopotamya ovasına bakan taş kent; medreseler, Süryani kiliseleri ve abbaralar.",
+  "tour": [
+   "Zinciriye Medresesi",
+   "Mardin Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Zinciriye Medresesi",
+      37.314189,
+      40.739914,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kasımiye Medresesi",
+      37.30763,
+      40.719997,
+      "Tarihî yapı · Zinciriye Medresesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Deyrulzafaran Manastırı",
+      37.299444,
+      40.792626,
+      "İbadethane · Zinciriye Medresesi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Mardin Ulu Camii",
+      37.312665,
+      40.739295,
+      "İbadethane · Zinciriye Medresesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Mardin Müzesi",
+      37.313782,
+      40.734634,
+      "Müze · Zinciriye Medresesi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Sakıp Sabancı Mardin Kent Müzesi",
+      37.314468,
+      40.746186,
+      "Müze · Zinciriye Medresesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Kırklar Kilisesi",
+      37.31353,
+      40.732833,
+      "İbadethane · Zinciriye Medresesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Şehidiye Camii",
+      37.313857,
+      40.743337,
+      "İbadethane · Zinciriye Medresesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Latifiye Camii",
+      37.312523,
+      40.734618,
+      "İbadethane · Zinciriye Medresesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Mardin Kalesi",
+      37.315441,
+      40.738393,
+      "Tarihî yapı · Zinciriye Medresesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Hatuniye Medresesi",
+      37.315315,
+      40.747787,
+      "Tarihî yapı · Zinciriye Medresesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Dara Antik Kenti",
+      37.17852,
+      40.943269,
+      "Tarihî kalıntılar · Zinciriye Medresesi ile arası arabayla 35,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cercis Murat Konağı",
+      37.312811,
+      40.733755,
+      "Restoran · Zinciriye Medresesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Tarihi Sultan Sofrası",
+      37.313373,
+      40.739853,
+      "Restoran · Zinciriye Medresesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Kebapçı Yusuf Usta",
+      37.314176,
+      40.743426,
+      "Restoran · Zinciriye Medresesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Seyr-i Merdin",
+      37.313348,
+      40.739913,
+      "Restoran · Zinciriye Medresesi ile arası yürüyerek 440 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Marangozlar Kahvesi",
+      37.313293,
+      40.740407,
+      "Kafe · Zinciriye Medresesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Artukbey Kahve",
+      37.313206,
+      40.735712,
+      "Kafe · Zinciriye Medresesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Sadık Künefe",
+      37.313441,
+      40.73682,
+      "Şekerleme dükkânı · Zinciriye Medresesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Mezopotamya Aile Çay Bahçesi",
+      37.314037,
+      40.742919,
+      "Kafe · Zinciriye Medresesi ile arası yürüyerek 300 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mardin ovası seyir noktası",
+      37.314555,
+      40.739554,
+      "Seyir noktası · Zinciriye Medresesi ile arası yürüyerek 50 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tellallar Çarşısı",
+      37.313375,
+      40.741202,
+      "Pazar · Zinciriye Medresesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Beyt Sahim",
+      37.313842,
+      40.741176,
+      "Hediyelik eşya · Zinciriye Medresesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "Atölye artshop",
+      37.312985,
+      40.733981,
+      "Hediyelik eşya · Zinciriye Medresesi ile arası yürüyerek 650 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Diyarbakır",
+  "about": "Bazalt surlar, Hevsel Bahçeleri ve hanlarda uzayan kahvaltılar.",
+  "tour": [
+   "Diyarbakır Ulu Camii",
+   "Diyarbakır Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Diyarbakır Ulu Camii",
+      37.912435,
+      40.235782,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dört Ayaklı Minare",
+      37.910697,
+      40.237782,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 370 m."
+     ],
+     [
+      "Hasan Paşa Hanı",
+      37.912738,
+      40.237268,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 250 m."
+     ],
+     [
+      "Surp Giragos Kilisesi",
+      37.910826,
+      40.238716,
+      "İbadethane · Diyarbakır Ulu Camii ile arası yürüyerek 460 m."
+     ],
+     [
+      "Diyarbakır Müzesi",
+      37.915498,
+      40.241485,
+      "Müze · Diyarbakır Ulu Camii ile arası yürüyerek 870 m."
+     ],
+     [
+      "Keçi Burcu",
+      37.905454,
+      40.236874,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Yedi Kardeş Burcu",
+      37.904533,
+      40.230497,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Cahit Sıtkı Tarancı Müzesi",
+      37.913228,
+      40.235659,
+      "Müze · Diyarbakır Ulu Camii ile arası yürüyerek 110 m."
+     ],
+     [
+      "Meryem Ana Kilisesi",
+      37.908916,
+      40.230646,
+      "İbadethane · Diyarbakır Ulu Camii ile arası yürüyerek 770 m."
+     ],
+     [
+      "Behram Paşa Camii",
+      37.909455,
+      40.234247,
+      "İbadethane · Diyarbakır Ulu Camii ile arası yürüyerek 520 m."
+     ],
+     [
+      "On Gözlü Köprü",
+      37.887168,
+      40.228986,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Gazi Köşkü",
+      37.89509,
+      40.228656,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Cemil Paşa Konağı",
+      37.908382,
+      40.233394,
+      "Tarihî yapı · Diyarbakır Ulu Camii ile arası yürüyerek 750 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ciğerci Remzi Usta",
+      37.915412,
+      40.236998,
+      "Restoran · Diyarbakır Ulu Camii ile arası yürüyerek 420 m."
+     ],
+     [
+      "Kaburgacı Selim Amca",
+      37.915608,
+      40.231377,
+      "Restoran · Diyarbakır Ulu Camii ile arası yürüyerek 740 m."
+     ],
+     [
+      "Dağkapı Ciğercisi",
+      37.915979,
+      40.236114,
+      "Restoran · Diyarbakır Ulu Camii ile arası yürüyerek 520 m."
+     ],
+     [
+      "Hasankeyf Lokantası",
+      37.914336,
+      40.231355,
+      "Restoran · Diyarbakır Ulu Camii ile arası yürüyerek 610 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mustafa’nın Kahvaltı Dünyası",
+      37.912571,
+      40.237138,
+      "Kafe · Diyarbakır Ulu Camii ile arası yürüyerek 120 m."
+     ],
+     [
+      "Meşhur Kahvaltıcı Kadri",
+      37.912883,
+      40.237441,
+      "Kafe · Diyarbakır Ulu Camii ile arası yürüyerek 210 m."
+     ],
+     [
+      "Künefeci Hacı Çerkez",
+      37.915908,
+      40.235774,
+      "Şekerleme dükkânı · Diyarbakır Ulu Camii ile arası yürüyerek 580 m."
+     ],
+     [
+      "Sülüklü Han",
+      37.911559,
+      40.23744,
+      "Kafe · Diyarbakır Ulu Camii ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fiskaya Cam Teras",
+      37.916909,
+      40.242393,
+      "Seyir noktası · Diyarbakır Ulu Camii ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Hevsel Bahçeleri",
+      37.898566,
+      40.239644,
+      "Seyir noktası · Diyarbakır Ulu Camii ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sümerpark",
+      37.911549,
+      40.218618,
+      "Park · Diyarbakır Ulu Camii ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Anıt Park",
+      37.916691,
+      40.224246,
+      "Park · Diyarbakır Ulu Camii ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Çifte Han",
+      37.911984,
+      40.237572,
+      "Pazar · Diyarbakır Ulu Camii ile arası yürüyerek 180 m."
+     ],
+     [
+      "Hamravat Kültür Sanat Hediyelik",
+      37.914234,
+      40.241135,
+      "Hediyelik eşya · Diyarbakır Ulu Camii ile arası yürüyerek 760 m."
+     ],
+     [
+      "Selahaddin Eyyubi Çarşısı",
+      37.916395,
+      40.235893,
+      "Pazar · Diyarbakır Ulu Camii ile arası yürüyerek 610 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Trabzon",
+  "about": "Ayasofya’nın freskleri, Boztepe’de semaver çayı ve kayalara oyulmuş Sümela Manastırı.",
+  "tour": [
+   "Kızlar Manastırı",
+   "Trabzon Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kızlar Manastırı",
+      40.998542,
+      39.728963,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sümela Manastırı",
+      40.6901,
+      39.658374,
+      "İbadethane · Kızlar Manastırı ile arası arabayla 44,9 km."
+     ],
+     [
+      "Trabzon Ayasofyası",
+      41.003092,
+      39.696109,
+      "Gezi noktası · Kızlar Manastırı ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Atatürk Köşkü",
+      40.97979,
+      39.697473,
+      "Müze · Kızlar Manastırı ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Trabzon Müzesi",
+      41.005012,
+      39.726566,
+      "Müze · Kızlar Manastırı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Ortahisar Fatih Büyük Camii",
+      41.004534,
+      39.719517,
+      "İbadethane · Kızlar Manastırı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Gülbahar Hatun Camii",
+      41.003402,
+      39.716072,
+      "İbadethane · Kızlar Manastırı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Trabzon Şehir Müzesi",
+      41.005964,
+      39.728054,
+      "Müze · Kızlar Manastırı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Zağnos Paşa Kulesi",
+      41.004552,
+      39.71687,
+      "Tarihî yapı · Kızlar Manastırı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Yeni Cuma Camii",
+      41.001039,
+      39.722132,
+      "İbadethane · Kızlar Manastırı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Küçük Ayvasıl Kilisesi",
+      41.005988,
+      39.723224,
+      "İbadethane · Kızlar Manastırı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Trabzonspor Şamil Ekinci Müzesi",
+      41.00615,
+      39.727833,
+      "Müze · Kızlar Manastırı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tarihi Kalkanoğlu Pilavı",
+      41.008204,
+      39.721088,
+      "Restoran · Kızlar Manastırı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Cemil Usta",
+      41.005691,
+      39.731467,
+      "Restoran · Kızlar Manastırı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kamiloğlu Köfte",
+      41.007853,
+      39.721788,
+      "Restoran · Kızlar Manastırı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Çardak Pide",
+      41.005168,
+      39.729793,
+      "Restoran · Kızlar Manastırı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boztepe Çay Bahçesi",
+      40.997626,
+      39.732883,
+      "Kafe · Kızlar Manastırı ile arası yürüyerek 600 m."
+     ],
+     [
+      "Ganita Çay Bahçesi",
+      41.007942,
+      39.734034,
+      "Kafe · Kızlar Manastırı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Kemerkaya Çay Evi",
+      41.006951,
+      39.729493,
+      "Kafe · Kızlar Manastırı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Güloğlu Baklava",
+      41.004555,
+      39.731542,
+      "Şekerleme dükkânı · Kızlar Manastırı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boztepe Seyir Platformu",
+      40.998612,
+      39.730292,
+      "Seyir noktası · Kızlar Manastırı ile arası yürüyerek 490 m."
+     ],
+     [
+      "Ganita",
+      41.007279,
+      39.733944,
+      "Seyir noktası · Kızlar Manastırı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Ayasofya Plajı",
+      41.006866,
+      39.698893,
+      "Plaj · Kızlar Manastırı ile arası yürüyerek 4,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kalepark",
+      41.007654,
+      39.734814,
+      "Park · Kızlar Manastırı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Çamoba Botanik Parkı",
+      40.986308,
+      39.708655,
+      "Park · Kızlar Manastırı ile arası yürüyerek 4,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Trabzon Bedesteni",
+      41.007806,
+      39.723658,
+      "Pazar · Kızlar Manastırı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Alacahan",
+      41.00787,
+      39.724594,
+      "Pazar · Kızlar Manastırı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Sürmene Bıçakçılık",
+      41.006358,
+      39.72977,
+      "Alışveriş · Kızlar Manastırı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Avrasya Çarşısı",
+      41.008334,
+      39.716751,
+      "Pazar · Kızlar Manastırı ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rize",
+  "about": "Çay bahçeleriyle çevrili yeşil kıyı kenti, Karadeniz yaylalarının kapısı.",
+  "tour": [
+   "Rize Müzesi",
+   "Rize Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rize Müzesi",
+      41.02443,
+      40.51587,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rize Kalesi",
+      41.027509,
+      40.510146,
+      "Tarihî yapı · Rize Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Rize Atatürk Evi Müzesi",
+      41.023391,
+      40.534151,
+      "Müze · Rize Müzesi ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Evvel Zaman",
+      41.025111,
+      40.516612,
+      "Restoran · Rize Müzesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Nalia",
+      41.029209,
+      40.518999,
+      "Restoran · Rize Müzesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Öz Balık Lokantası",
+      41.027664,
+      40.522894,
+      "Restoran · Rize Müzesi ile arası yürüyerek 950 m."
+     ],
+     [
+      "Dağmaran",
+      41.004697,
+      40.530832,
+      "Restoran · Rize Müzesi ile arası yürüyerek 4,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Salon Serender",
+      41.025993,
+      40.541046,
+      "Kafe · Rize Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Eltiler Tatlı Evi",
+      41.023847,
+      40.531173,
+      "Şekerleme dükkânı · Rize Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Liqapa",
+      41.026384,
+      40.51706,
+      "Kafe · Rize Müzesi ile arası yürüyerek 440 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eskitoğlu Şelalesi",
+      41.027732,
+      40.449502,
+      "Doğa alanı · Rize Müzesi ile arası yürüyerek 7,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Isırlık Tabiat Parkı",
+      40.991398,
+      40.512312,
+      "Doğa alanı · Rize Müzesi ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Rize Çay Çarşısı",
+      41.028775,
+      40.518442,
+      "Pazar · Rize Müzesi ile arası yürüyerek 720 m."
+     ],
+     [
+      "Rize Şimal AVM",
+      41.023333,
+      40.532671,
+      "Alışveriş merkezi · Rize Müzesi ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kars",
+  "about": "Baltık mimarisi, kaşar ve gravyer; kışın Çıldır yolu, her mevsim Ani harabeleri.",
+  "tour": [
+   "Kars Kalesi",
+   "Kümbet Camii (On İki Havariler Kilisesi)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kars Kalesi",
+      40.613479,
+      43.089873,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ani Harabeleri",
+      40.507291,
+      43.572023,
+      "Tarihî kalıntılar · Kars Kalesi ile arası arabayla 47,6 km."
+     ],
+     [
+      "Kümbet Camii (On İki Havariler Kilisesi)",
+      40.611312,
+      43.091489,
+      "İbadethane · Kars Kalesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Fethiye Camii",
+      40.601,
+      43.099305,
+      "İbadethane · Kars Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Kars Müzesi",
+      40.613351,
+      43.110109,
+      "Müze · Kars Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Kafkas Cephesi Harp Tarihi Müzesi",
+      40.590778,
+      43.095841,
+      "Müze · Kars Kalesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Kars Peynir Müzesi",
+      40.60158,
+      43.090491,
+      "Müze · Kars Kalesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "İlbeyoğlu Muradiye Hamamı",
+      40.612046,
+      43.088537,
+      "Tarihî yapı · Kars Kalesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Cuma Hamamı",
+      40.611571,
+      43.087944,
+      "Tarihî yapı · Kars Kalesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Surb Astuatsatsin",
+      40.612584,
+      43.088464,
+      "Gezi noktası · Kars Kalesi ile arası yürüyerek 520 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hanımeli Kars Mutfağı",
+      40.607594,
+      43.094172,
+      "Restoran · Kars Kalesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Pushkin",
+      40.609413,
+      43.091624,
+      "Restoran · Kars Kalesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Ani Ocakbaşı",
+      40.607919,
+      43.095514,
+      "Restoran · Kars Kalesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Han-ı Hanedan",
+      40.605226,
+      43.097133,
+      "Restoran · Kars Kalesi ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fayton 1962",
+      40.610192,
+      43.0934,
+      "Kafe · Kars Kalesi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Coffee 1919",
+      40.611599,
+      43.090582,
+      "Kafe · Kars Kalesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Liberica",
+      40.604537,
+      43.095891,
+      "Kafe · Kars Kalesi ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Diktepe",
+      40.609369,
+      43.052818,
+      "Seyir noktası · Kars Kalesi ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kars Millet Bahçesi",
+      40.589231,
+      43.096763,
+      "Bahçe · Kars Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Gar Parkı",
+      40.602675,
+      43.104056,
+      "Park · Kars Kalesi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gazi Kars Bedesteni",
+      40.611675,
+      43.090505,
+      "Pazar · Kars Kalesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Kahve Sokağı",
+      40.602552,
+      43.095909,
+      "Pazar · Kars Kalesi ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Amasya",
+  "about": "Yeşilırmak kıyısına dizilen yalıboyu evleri ve onlara tepeden bakan kral kaya mezarları.",
+  "tour": [
+   "Kral Kaya Mezarları",
+   "Sultan II. Bayezid Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kral Kaya Mezarları",
+      40.653462,
+      35.830613,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hazeranlar Konağı",
+      40.652291,
+      35.829787,
+      "Tarihî yapı · Kral Kaya Mezarları ile arası yürüyerek 250 m."
+     ],
+     [
+      "Sultan II. Bayezid Camii",
+      40.650316,
+      35.82704,
+      "İbadethane · Kral Kaya Mezarları ile arası yürüyerek 780 m."
+     ],
+     [
+      "Amasya Kalesi",
+      40.655211,
+      35.827452,
+      "Tarihî yapı · Kral Kaya Mezarları ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Sabuncuoğlu Tıp ve Cerrahi Tarihi Müzesi",
+      40.653836,
+      35.835673,
+      "Müze · Kral Kaya Mezarları ile arası yürüyerek 850 m."
+     ],
+     [
+      "Amasya Müzesi",
+      40.649489,
+      35.824743,
+      "Müze · Kral Kaya Mezarları ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Büyük Ağa Medresesi",
+      40.658714,
+      35.834946,
+      "Tarihî yapı · Kral Kaya Mezarları ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Bayezid Paşa Camii",
+      40.658005,
+      35.836893,
+      "İbadethane · Kral Kaya Mezarları ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Minyatür Amasya Müzesi",
+      40.650298,
+      35.827735,
+      "Müze · Kral Kaya Mezarları ile arası yürüyerek 640 m."
+     ],
+     [
+      "Burmalı Minare Camii",
+      40.65009,
+      35.83245,
+      "İbadethane · Kral Kaya Mezarları ile arası yürüyerek 730 m."
+     ],
+     [
+      "Gök Medrese Camii",
+      40.649445,
+      35.820079,
+      "İbadethane · Kral Kaya Mezarları ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Ferhat ile Şirin Âşıklar Müzesi",
+      40.63319,
+      35.813535,
+      "Müze · Kral Kaya Mezarları ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Amaseia Mutfağı",
+      40.652139,
+      35.830137,
+      "Restoran · Kral Kaya Mezarları ile arası yürüyerek 240 m."
+     ],
+     [
+      "Ali Kaya Restaurant",
+      40.645793,
+      35.826921,
+      "Restoran · Kral Kaya Mezarları ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Anadolu Mantı Evi",
+      40.651854,
+      35.827547,
+      "Restoran · Kral Kaya Mezarları ile arası yürüyerek 440 m."
+     ],
+     [
+      "Amasya Çörekçisi",
+      40.654553,
+      35.836266,
+      "Restoran · Kral Kaya Mezarları ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Şehzade Tatlıcısı",
+      40.651158,
+      35.833076,
+      "Şekerleme dükkânı · Kral Kaya Mezarları ile arası yürüyerek 640 m."
+     ],
+     [
+      "Ferhat Çay Evi",
+      40.6496,
+      35.833062,
+      "Kafe · Kral Kaya Mezarları ile arası yürüyerek 770 m."
+     ],
+     [
+      "İskele Kafe",
+      40.654205,
+      35.834936,
+      "Kafe · Kral Kaya Mezarları ile arası yürüyerek 840 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ziyaret Gölü",
+      40.692186,
+      35.859718,
+      "Seyir noktası · Kral Kaya Mezarları ile arası arabayla 6,5 km."
+     ],
+     [
+      "Seyir Terası",
+      40.646046,
+      35.828101,
+      "Seyir noktası · Kral Kaya Mezarları ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Amasya Botanik Parkı",
+      40.666328,
+      35.842917,
+      "Park · Kral Kaya Mezarları ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Atatürk Hatıra Ormanı",
+      40.668851,
+      35.830835,
+      "Doğa alanı · Kral Kaya Mezarları ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Amasya Bedesteni",
+      40.651113,
+      35.831739,
+      "Pazar · Kral Kaya Mezarları ile arası yürüyerek 500 m."
+     ],
+     [
+      "Taşhan",
+      40.65051,
+      35.832111,
+      "Pazar · Kral Kaya Mezarları ile arası yürüyerek 650 m."
+     ],
+     [
+      "Cumartesi Pazarı",
+      40.654274,
+      35.819249,
+      "Pazar · Kral Kaya Mezarları ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sivas",
+  "about": "Selçuklu taş işçiliğinin en güzel taçkapıları, tek bir meydanın çevresinde.",
+  "tour": [
+   "Çifte Minareli Medrese",
+   "Sivas Gök Medrese"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Çifte Minareli Medrese",
+      39.748333,
+      37.014161,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şifaiye Medresesi",
+      39.748373,
+      37.014909,
+      "Tarihî yapı · Çifte Minareli Medrese ile arası yürüyerek 120 m."
+     ],
+     [
+      "Buruciye Medresesi",
+      39.7491,
+      37.015347,
+      "Tarihî yapı · Çifte Minareli Medrese ile arası yürüyerek 180 m."
+     ],
+     [
+      "Sivas Gök Medrese",
+      39.74432,
+      37.016804,
+      "Tarihî yapı · Çifte Minareli Medrese ile arası yürüyerek 780 m."
+     ],
+     [
+      "Sivas Kongre Müzesi",
+      39.749666,
+      37.013782,
+      "Müze · Çifte Minareli Medrese ile arası yürüyerek 240 m."
+     ],
+     [
+      "Sivas Ulu Camii",
+      39.747164,
+      37.017617,
+      "İbadethane · Çifte Minareli Medrese ile arası yürüyerek 460 m."
+     ],
+     [
+      "Sivas Arkeoloji Müzesi",
+      39.755395,
+      37.010987,
+      "Müze · Çifte Minareli Medrese ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sivas Kalesi",
+      39.745695,
+      37.015298,
+      "Tarihî yapı · Çifte Minareli Medrese ile arası yürüyerek 770 m."
+     ],
+     [
+      "Surp Anapat Kilisesi",
+      39.774687,
+      36.997064,
+      "İbadethane · Çifte Minareli Medrese ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Taş Köprü, Sivas",
+      39.783585,
+      37.001483,
+      "Tarihî yapı · Çifte Minareli Medrese ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Meşhur Sivas Köftecisi",
+      39.75028,
+      37.016616,
+      "Restoran · Çifte Minareli Medrese ile arası yürüyerek 410 m."
+     ],
+     [
+      "Köfteci Kirli Ahmet Usta",
+      39.744618,
+      37.010091,
+      "Restoran · Çifte Minareli Medrese ile arası yürüyerek 750 m."
+     ],
+     [
+      "Sivas Hal Köftecisi",
+      39.750276,
+      37.020739,
+      "Restoran · Çifte Minareli Medrese ile arası yürüyerek 850 m."
+     ],
+     [
+      "Bereket Köftecisi",
+      39.751746,
+      37.019117,
+      "Restoran · Çifte Minareli Medrese ile arası yürüyerek 870 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kahve Sarayı",
+      39.746325,
+      37.011381,
+      "Kafe · Çifte Minareli Medrese ile arası yürüyerek 440 m."
+     ],
+     [
+      "Doğu Şekerleme",
+      39.749061,
+      37.018874,
+      "Şekerleme dükkânı · Çifte Minareli Medrese ile arası yürüyerek 500 m."
+     ],
+     [
+      "Tatlıcı Komser",
+      39.75179,
+      37.019036,
+      "Şekerleme dükkânı · Çifte Minareli Medrese ile arası yürüyerek 870 m."
+     ],
+     [
+      "Helvacı Seyid Ahmed",
+      39.744002,
+      37.010072,
+      "Şekerleme dükkânı · Çifte Minareli Medrese ile arası yürüyerek 720 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Seyran Tepesi",
+      39.764494,
+      37.003262,
+      "Tepe · Çifte Minareli Medrese ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "27 Haziran Öğretmenler Millet Bahçesi",
+      39.753574,
+      37.011824,
+      "Bahçe · Çifte Minareli Medrese ile arası yürüyerek 820 m."
+     ],
+     [
+      "Sivas Millet Bahçesi",
+      39.740907,
+      37.00297,
+      "Bahçe · Çifte Minareli Medrese ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sivas Taşhan",
+      39.74973,
+      37.018914,
+      "Pazar · Çifte Minareli Medrese ile arası yürüyerek 600 m."
+     ],
+     [
+      "Süleyman Çanka Çarşısı",
+      39.750595,
+      37.015805,
+      "Pazar · Çifte Minareli Medrese ile arası yürüyerek 380 m."
+     ],
+     [
+      "Cumartesi Pazarı",
+      39.755698,
+      36.997515,
+      "Pazar · Çifte Minareli Medrese ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kayseri",
+  "about": "Erciyes’in eteğinde Selçuklu kümbetleri, kapalı çarşı ve mantı.",
+  "tour": [
+   "Kayseri Kalesi",
+   "Selçuklu Uygarlığı Müzesi (Gevher Nesibe)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kayseri Kalesi",
+      38.721096,
+      35.488861,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hunat Hatun Külliyesi",
+      38.720869,
+      35.491024,
+      "İbadethane · Kayseri Kalesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Selçuklu Uygarlığı Müzesi (Gevher Nesibe)",
+      38.724112,
+      35.484066,
+      "Müze · Kayseri Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kayseri Arkeoloji Müzesi",
+      38.721064,
+      35.488475,
+      "Müze · Kayseri Kalesi ile arası yürüyerek 30 m."
+     ],
+     [
+      "Kayseri Ulu Camii",
+      38.719985,
+      35.485724,
+      "İbadethane · Kayseri Kalesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Döner Kümbet",
+      38.714112,
+      35.495749,
+      "Tarihî yapı · Kayseri Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Sahabiye Medresesi",
+      38.723459,
+      35.48685,
+      "Tarihî yapı · Kayseri Kalesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Surp Krikor Lusavoriç Kilisesi",
+      38.711786,
+      35.484285,
+      "İbadethane · Kayseri Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Güpgüpoğlu Konağı",
+      38.718583,
+      35.491138,
+      "Müze · Kayseri Kalesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Kurşunlu Camii",
+      38.722208,
+      35.48511,
+      "İbadethane · Kayseri Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kadir Has Kent ve Mimar Sinan Müzesi",
+      38.746885,
+      35.491429,
+      "Müze · Kayseri Kalesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Kültepe",
+      38.850533,
+      35.634572,
+      "Tarihî kalıntılar · Kayseri Kalesi ile arası arabayla 24,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Elmacıoğlu İskender",
+      38.720145,
+      35.501464,
+      "Restoran · Kayseri Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Beylerinbeyi Kebap Salonu",
+      38.726905,
+      35.494523,
+      "Restoran · Kayseri Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Sultan Sofrası",
+      38.721304,
+      35.483554,
+      "Restoran · Kayseri Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Develi Cıvıklısı",
+      38.732028,
+      35.517905,
+      "Restoran · Kayseri Kalesi ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Divan",
+      38.720197,
+      35.489844,
+      "Kafe · Kayseri Kalesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Öncü Kitap Kafe",
+      38.724815,
+      35.487534,
+      "Kafe · Kayseri Kalesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Künefenin Kralı",
+      38.723129,
+      35.491706,
+      "Şekerleme dükkânı · Kayseri Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Can Turuncu Cafe Restaurant",
+      38.723236,
+      35.492585,
+      "Kafe · Kayseri Kalesi ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Erciyes Dağı",
+      38.53274,
+      35.450225,
+      "Seyir noktası · Kayseri Kalesi ile kuş uçuşu yaklaşık 21,2 km mesafede."
+     ],
+     [
+      "Ali Dağı",
+      38.663397,
+      35.55204,
+      "Tepe · Kayseri Kalesi ile arası arabayla 18,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kayseri Millet Bahçesi",
+      38.703643,
+      35.508836,
+      "Bahçe · Kayseri Kalesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Keykubat Tepesi",
+      38.749347,
+      35.429696,
+      "Tepe · Kayseri Kalesi ile arası yürüyerek 8,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kayseri Kapalı Çarşısı",
+      38.720575,
+      35.487191,
+      "Pazar · Kayseri Kalesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Vezir Hanı",
+      38.720105,
+      35.486306,
+      "Pazar · Kayseri Kalesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Kayseri Bedesteni",
+      38.720585,
+      35.486346,
+      "Pazar · Kayseri Kalesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Şahin Pastırma",
+      38.720883,
+      35.487613,
+      "Alışveriş · Kayseri Kalesi ile arası yürüyerek 170 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sinop",
+  "about": "Karadeniz’e uzanan yarımada; tarihî cezaevi, surlar ve Hamsilos koyu.",
+  "tour": [
+   "Alaeddin Camii",
+   "Tarihî Sinop Cezaevi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Alaeddin Camii",
+      42.026496,
+      35.148281,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tarihî Sinop Cezaevi",
+      42.024718,
+      35.143029,
+      "Gezi noktası · Alaeddin Camii ile arası yürüyerek 820 m."
+     ],
+     [
+      "Sinop Kalesi",
+      42.024426,
+      35.15078,
+      "Tarihî yapı · Alaeddin Camii ile arası yürüyerek 530 m."
+     ],
+     [
+      "Sinop Arkeoloji Müzesi",
+      42.027503,
+      35.151092,
+      "Müze · Alaeddin Camii ile arası yürüyerek 430 m."
+     ],
+     [
+      "Balatlar Kilisesi",
+      42.026116,
+      35.157444,
+      "İbadethane · Alaeddin Camii ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Pervane Medresesi",
+      42.027021,
+      35.148162,
+      "Tarihî yapı · Alaeddin Camii ile arası yürüyerek 80 m."
+     ],
+     [
+      "Paşa Tabyası",
+      42.016797,
+      35.178801,
+      "Tarihî yapı · Alaeddin Camii ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Sinop Etnografya Müzesi",
+      42.02644,
+      35.152794,
+      "Müze · Alaeddin Camii ile arası yürüyerek 660 m."
+     ],
+     [
+      "Diyojen Heykeli",
+      42.025275,
+      35.141392,
+      "Anıt · Alaeddin Camii ile arası yürüyerek 680 m."
+     ],
+     [
+      "Serapis Tapınağı",
+      42.02758,
+      35.151088,
+      "Tarihî kalıntılar · Alaeddin Camii ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Teyze’nin Yeri",
+      42.022069,
+      35.156173,
+      "Restoran · Alaeddin Camii ile arası yürüyerek 990 m."
+     ],
+     [
+      "Diyarbakır Sofrası",
+      42.026184,
+      35.150113,
+      "Restoran · Alaeddin Camii ile arası yürüyerek 400 m."
+     ],
+     [
+      "Kır Lokantası",
+      42.049879,
+      35.043425,
+      "Restoran · Alaeddin Camii ile arası arabayla 11,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kara İnci",
+      42.022685,
+      35.15502,
+      "Kafe · Alaeddin Camii ile arası yürüyerek 960 m."
+     ],
+     [
+      "Sinope Butik Fırın",
+      42.027551,
+      35.156565,
+      "Fırın · Alaeddin Camii ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hamsilos Koyu",
+      42.061178,
+      35.045034,
+      "Plaj · Alaeddin Camii ile arası arabayla 13,3 km."
+     ],
+     [
+      "Boztepe Burnu Feneri",
+      42.019635,
+      35.209036,
+      "Deniz feneri · Alaeddin Camii ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Akliman Kumsalı",
+      42.037548,
+      35.051021,
+      "Plaj · Alaeddin Camii ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Kumkapı Plajı",
+      42.024999,
+      35.136256,
+      "Plaj · Alaeddin Camii ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hamsilos Tabiat Parkı",
+      42.056147,
+      35.044451,
+      "Doğa alanı · Alaeddin Camii ile arası arabayla 12,6 km."
+     ],
+     [
+      "Akliman Dinlenme Alanı",
+      42.049595,
+      35.04232,
+      "Park · Alaeddin Camii ile arası arabayla 11,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aşiyan Pazar Yeri",
+      42.021141,
+      35.166849,
+      "Pazar · Alaeddin Camii ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bodrum",
+  "about": "Kale, beyaz evler ve Halikarnassos’un izleri; koylara açılan teknelerin limanı.",
+  "tour": [
+   "Bodrum Kalesi",
+   "Halikarnas Mozolesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bodrum Kalesi",
+      37.031871,
+      27.429274,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bodrum Sualtı Arkeoloji Müzesi",
+      37.031797,
+      27.429581,
+      "Müze · Bodrum Kalesi ile arası yürüyerek 30 m."
+     ],
+     [
+      "Halikarnas Mozolesi",
+      37.037782,
+      27.424171,
+      "Tarihî kalıntılar · Bodrum Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Bodrum Antik Tiyatrosu",
+      37.040217,
+      27.421509,
+      "Tarihî kalıntılar · Bodrum Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Myndos Kapısı",
+      37.037634,
+      27.413562,
+      "Tarihî kalıntılar · Bodrum Kalesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Zeki Müren Sanat Müzesi",
+      37.030262,
+      27.439732,
+      "Müze · Bodrum Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Bodrum Deniz Müzesi",
+      37.031854,
+      27.429,
+      "Müze · Bodrum Kalesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Pedasa Antik Kenti",
+      37.068157,
+      27.421989,
+      "Tarihî kalıntılar · Bodrum Kalesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Osmanlı Tersanesi",
+      37.033169,
+      27.421945,
+      "Tarihî yapı · Bodrum Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Mars Tapınağı",
+      37.040029,
+      27.427377,
+      "Tarihî kalıntılar · Bodrum Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Halikarnas Balıkçısı Müzesi",
+      37.040437,
+      27.405799,
+      "Müze · Bodrum Kalesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Gümüşlük",
+      37.053507,
+      27.236632,
+      "Gezi noktası · Bodrum Kalesi ile arası arabayla 23,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Balık Pişirici",
+      37.036472,
+      27.425203,
+      "Restoran · Bodrum Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Derin Balık",
+      37.035588,
+      27.431389,
+      "Restoran · Bodrum Kalesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Orfoz",
+      37.030256,
+      27.440055,
+      "Restoran · Bodrum Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Yeni Bodrum Ocakbaşı",
+      37.032914,
+      27.438186,
+      "Restoran · Bodrum Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Sünger",
+      37.035072,
+      27.422034,
+      "Restoran · Bodrum Kalesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bitez Dondurmacısı",
+      37.036451,
+      27.42637,
+      "Dondurmacı · Bodrum Kalesi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Müzenin Kahvesi",
+      37.031867,
+      27.428439,
+      "Kafe · Bodrum Kalesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Bodrum Denizciler Derneği",
+      37.03297,
+      27.429063,
+      "Kafe · Bodrum Kalesi ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bodrum seyir noktası",
+      37.022251,
+      27.448795,
+      "Seyir noktası · Bodrum Kalesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Akvaryum Koyu",
+      37.00662,
+      27.38344,
+      "Plaj · Bodrum Kalesi ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Kumbahçe Plajı",
+      37.026772,
+      27.440361,
+      "Plaj · Bodrum Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Deve Plajı (Kargı)",
+      37.012581,
+      27.329641,
+      "Plaj · Bodrum Kalesi ile arası arabayla 14,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Milta Marina",
+      37.035068,
+      27.422564,
+      "Alışveriş merkezi · Bodrum Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Bodrum Pazarı",
+      37.03843,
+      27.433608,
+      "Pazar · Bodrum Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Oasis Alışveriş Merkezi",
+      37.041469,
+      27.410748,
+      "Alışveriş merkezi · Bodrum Kalesi ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Fethiye",
+  "about": "Ölüdeniz, Kayaköy ve Likya mezarları; Likya Yolu’nun başlangıcı.",
+  "tour": [
+   "Amintas Kaya Mezarları",
+   "Fethiye Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Amintas Kaya Mezarları",
+      36.618577,
+      29.118067,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kayaköy",
+      36.574301,
+      29.09045,
+      "Gezi noktası · Amintas Kaya Mezarları ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Telmessos Antik Tiyatrosu",
+      36.62092,
+      29.105809,
+      "Tarihî kalıntılar · Amintas Kaya Mezarları ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Fethiye Müzesi",
+      36.622979,
+      29.117155,
+      "Müze · Amintas Kaya Mezarları ile arası yürüyerek 720 m."
+     ],
+     [
+      "Fethiye Kalesi",
+      36.618236,
+      29.112973,
+      "Tarihî yapı · Amintas Kaya Mezarları ile arası yürüyerek 730 m."
+     ],
+     [
+      "Yukarı Kilise, Kayaköy",
+      36.574961,
+      29.091341,
+      "İbadethane · Amintas Kaya Mezarları ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Tlos",
+      36.554242,
+      29.418682,
+      "Tarihî kalıntılar · Amintas Kaya Mezarları ile arası arabayla 37,1 km."
+     ],
+     [
+      "Likya Yolu, Fethiye",
+      36.610116,
+      29.108008,
+      "Gezi noktası · Amintas Kaya Mezarları ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Megri Lokantası",
+      36.62086,
+      29.109045,
+      "Restoran · Amintas Kaya Mezarları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Hani Baba Fethiye Köftecisi",
+      36.621982,
+      29.11175,
+      "Restoran · Amintas Kaya Mezarları ile arası yürüyerek 940 m."
+     ],
+     [
+      "Neyzen Meyhane Fethiye",
+      36.630774,
+      29.11855,
+      "Restoran · Amintas Kaya Mezarları ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Cunda Balık",
+      36.636451,
+      29.121444,
+      "Restoran · Amintas Kaya Mezarları ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Köfteci İmadettin",
+      36.620967,
+      29.109675,
+      "Restoran · Amintas Kaya Mezarları ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kaymak Dondurma & Waffle Fethiye",
+      36.623744,
+      29.113359,
+      "Dondurmacı · Amintas Kaya Mezarları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Künefe Hane",
+      36.620547,
+      29.109141,
+      "Şekerleme dükkânı · Amintas Kaya Mezarları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Tatlı Köy Durağı",
+      36.623835,
+      29.115374,
+      "Şekerleme dükkânı · Amintas Kaya Mezarları ile arası yürüyerek 920 m."
+     ],
+     [
+      "Köşe Kahve",
+      36.620353,
+      29.117798,
+      "Kafe · Amintas Kaya Mezarları ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ölüdeniz Mavi Lagün",
+      36.553306,
+      29.107355,
+      "Plaj · Amintas Kaya Mezarları ile arası arabayla 14,7 km."
+     ],
+     [
+      "Belcekız Plajı",
+      36.545826,
+      29.122279,
+      "Plaj · Amintas Kaya Mezarları ile arası arabayla 13,2 km."
+     ],
+     [
+      "Kelebekler Vadisi",
+      36.496897,
+      29.130413,
+      "Seyir noktası · Ölüdeniz’den tekneyle gidilir."
+     ],
+     [
+      "Babadağ seyir noktası",
+      36.530336,
+      29.181062,
+      "Seyir noktası · Amintas Kaya Mezarları ile arası arabayla 23,3 km."
+     ],
+     [
+      "Çalış Plajı",
+      36.669926,
+      29.101769,
+      "Plaj · Amintas Kaya Mezarları ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Gemiler Koyu",
+      36.558432,
+      29.060134,
+      "Plaj · Amintas Kaya Mezarları ile arası arabayla 15,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ölüdeniz Tabiat Parkı",
+      36.552624,
+      29.109951,
+      "Doğa alanı · Amintas Kaya Mezarları ile arası arabayla 14,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Paspatur Çarşısı",
+      36.621171,
+      29.108574,
+      "Pazar · Amintas Kaya Mezarları ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Fethiye Balık Pazarı",
+      36.621009,
+      29.111535,
+      "Pazar · Amintas Kaya Mezarları ile arası yürüyerek 810 m."
+     ],
+     [
+      "Fethiye Salı Pazarı",
+      36.623977,
+      29.12054,
+      "Pazar · Amintas Kaya Mezarları ile arası yürüyerek 960 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kaş",
+  "about": "Meis’e bakan küçük liman; dalış noktaları, Likya lahitleri ve Kaputaş’ın turkuazı.",
+  "tour": [
+   "Kral Mezarı (Likya Lahdi)",
+   "Antiphellos Tiyatrosu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kral Mezarı (Likya Lahdi)",
+      36.20093,
+      29.642683,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Antiphellos Tiyatrosu",
+      36.199975,
+      29.634962,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 960 m."
+     ],
+     [
+      "Likya Kaya Mezarı",
+      36.201589,
+      29.642553,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 140 m."
+     ],
+     [
+      "Phellos Antik Kenti",
+      36.242425,
+      29.66185,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile arası arabayla 14,0 km."
+     ],
+     [
+      "Apollonia Antik Kenti",
+      36.186813,
+      29.764525,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile arası arabayla 23,3 km."
+     ],
+     [
+      "İsinda Antik Kenti",
+      36.180439,
+      29.703805,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile arası arabayla 14,2 km."
+     ],
+     [
+      "Aperlai Antik Kenti",
+      36.159605,
+      29.782179,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile kuş uçuşu yaklaşık 13,3 km mesafede."
+     ],
+     [
+      "Kandyba Antik Kenti",
+      36.318976,
+      29.673804,
+      "Tarihî kalıntılar · Kral Mezarı (Likya Lahdi) ile arası arabayla 25,9 km."
+     ],
+     [
+      "Simena Antik Kenti (Kaleköy)",
+      36.19056,
+      29.86147,
+      "Tarihî kalıntılar · Üçağız’dan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ruhi Bey Meyhanesi",
+      36.199063,
+      29.642592,
+      "Restoran · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 250 m."
+     ],
+     [
+      "Bahçe Balık",
+      36.199146,
+      29.64263,
+      "Restoran · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 240 m."
+     ],
+     [
+      "Salkım Ocakbaşı Meyhane Kaş",
+      36.199251,
+      29.642477,
+      "Restoran · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 240 m."
+     ],
+     [
+      "Hünkâr",
+      36.200555,
+      29.640773,
+      "Restoran · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Yemen Kahvesi",
+      36.199616,
+      29.640297,
+      "Kafe · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 390 m."
+     ],
+     [
+      "Çınaraltı",
+      36.199535,
+      29.641589,
+      "Kafe · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 300 m."
+     ],
+     [
+      "Fika Garden",
+      36.199713,
+      29.642314,
+      "Kafe · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 240 m."
+     ],
+     [
+      "Tatlı Dükkânı",
+      36.200446,
+      29.638948,
+      "Şekerleme dükkânı · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 450 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kaputaş Plajı",
+      36.228389,
+      29.450024,
+      "Plaj · Kral Mezarı (Likya Lahdi) ile kuş uçuşu yaklaşık 17,5 km mesafede."
+     ],
+     [
+      "Büyük Çakıl Plajı",
+      36.191761,
+      29.651699,
+      "Plaj · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Küçük Çakıl Plajı",
+      36.197395,
+      29.644163,
+      "Plaj · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 450 m."
+     ],
+     [
+      "İnceboğaz Plajı",
+      36.200729,
+      29.624425,
+      "Plaj · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Limanağzı",
+      36.17251,
+      29.650122,
+      "Plaj · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Kaş Su Altı Müzesi",
+      36.178731,
+      29.641345,
+      "Seyir noktası · Kral Mezarı (Likya Lahdi) ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "Bayındır seyir noktası",
+      36.194187,
+      29.673563,
+      "Seyir noktası · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 7,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kaş Hediyelik Eşya",
+      36.200497,
+      29.641325,
+      "Hediyelik eşya · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 190 m."
+     ],
+     [
+      "Merdiven Kitabevi",
+      36.199626,
+      29.642512,
+      "Kitapçı · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 250 m."
+     ],
+     [
+      "Karma",
+      36.20032,
+      29.641526,
+      "Hediyelik eşya · Kral Mezarı (Likya Lahdi) ile arası yürüyerek 200 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Marmaris",
+  "about": "Kale çevresindeki eski mahalle, uzun sahil ve çamlarla çevrili koylar.",
+  "tour": [
+   "Hafsa Sultan Kervansarayı",
+   "Marmaris Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hafsa Sultan Kervansarayı",
+      36.851103,
+      28.274042,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Marmaris Kalesi",
+      36.850553,
+      28.274239,
+      "Tarihî yapı · Hafsa Sultan Kervansarayı ile arası yürüyerek 90 m."
+     ],
+     [
+      "Marmaris Müzesi",
+      36.850628,
+      28.274299,
+      "Müze · Hafsa Sultan Kervansarayı ile arası yürüyerek 60 m."
+     ],
+     [
+      "Nimara Mağarası",
+      36.81276,
+      28.296568,
+      "Mağara · Hafsa Sultan Kervansarayı ile arası arabayla 13,3 km."
+     ],
+     [
+      "Marmaris Amfitiyatrosu",
+      36.854983,
+      28.258395,
+      "Tarihî kalıntılar · Hafsa Sultan Kervansarayı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Yeşilbelde Kalesi",
+      36.885558,
+      28.225896,
+      "Tarihî yapı · Hafsa Sultan Kervansarayı ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Marmaris Kültür ve Sanat Evi",
+      36.85488,
+      28.26806,
+      "Gezi noktası · Hafsa Sultan Kervansarayı ile arası yürüyerek 920 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Nil Balık",
+      36.850679,
+      28.275466,
+      "Restoran · Hafsa Sultan Kervansarayı ile arası yürüyerek 200 m."
+     ],
+     [
+      "Gözlemeci Güler Abla",
+      36.853035,
+      28.267407,
+      "Restoran · Hafsa Sultan Kervansarayı ile arası yürüyerek 840 m."
+     ],
+     [
+      "Ciğerci Hamza",
+      36.853769,
+      28.274229,
+      "Restoran · Hafsa Sultan Kervansarayı ile arası yürüyerek 370 m."
+     ],
+     [
+      "Mahal Ocakbaşı",
+      36.855897,
+      28.254323,
+      "Restoran · Hafsa Sultan Kervansarayı ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fredonia Coffee",
+      36.851115,
+      28.273519,
+      "Kafe · Hafsa Sultan Kervansarayı ile arası yürüyerek 120 m."
+     ],
+     [
+      "Books & Coffee Marmaris",
+      36.85251,
+      28.275628,
+      "Kafe · Hafsa Sultan Kervansarayı ile arası yürüyerek 260 m."
+     ],
+     [
+      "Saman İskelesi Çay Evi",
+      36.852608,
+      28.268733,
+      "Kafe · Hafsa Sultan Kervansarayı ile arası yürüyerek 670 m."
+     ],
+     [
+      "Karen Pastanesi",
+      36.860297,
+      28.272773,
+      "Fırın · Hafsa Sultan Kervansarayı ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Marmaris Halk Plajı",
+      36.850318,
+      28.264491,
+      "Plaj · Hafsa Sultan Kervansarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Uçurtma Plajı",
+      36.835934,
+      28.294677,
+      "Plaj · Hafsa Sultan Kervansarayı ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "İçmeler Plajı",
+      36.801328,
+      28.231358,
+      "Plaj · Hafsa Sultan Kervansarayı ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Keçiada Feneri",
+      36.79824,
+      28.259425,
+      "Deniz feneri · Hafsa Sultan Kervansarayı ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Turunç",
+      36.772885,
+      28.24673,
+      "Plaj · Hafsa Sultan Kervansarayı ile arası arabayla 20,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Marmaris Millî Parkı",
+      36.846003,
+      28.36384,
+      "Doğa alanı · Hafsa Sultan Kervansarayı ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ],
+     [
+      "Jinan Parkı",
+      36.852053,
+      28.266271,
+      "Park · Hafsa Sultan Kervansarayı ile arası yürüyerek 940 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marmaris Kapalı Çarşısı",
+      36.854112,
+      28.271305,
+      "Pazar · Hafsa Sultan Kervansarayı ile arası yürüyerek 540 m."
+     ],
+     [
+      "Netsel Marina",
+      36.853587,
+      28.278915,
+      "Alışveriş merkezi · Hafsa Sultan Kervansarayı ile arası yürüyerek 690 m."
+     ],
+     [
+      "Marmaris Salı Pazarı",
+      36.839304,
+      28.245199,
+      "Pazar · Hafsa Sultan Kervansarayı ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Selçuk (Efes)",
+  "about": "Efes Antik Kenti, Meryem Ana Evi ve Şirince’nin taş evleri, hepsi birkaç kilometre içinde.",
+  "tour": [
+   "Efes Müzesi",
+   "Aziz Yuhanna Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Efes Müzesi",
+      37.948994,
+      27.367854,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Efes Antik Kenti",
+      37.940627,
+      27.341066,
+      "Tarihî kalıntılar · Efes Müzesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Celsus Kütüphanesi",
+      37.939216,
+      27.340829,
+      "Tarihî kalıntılar · Efes Müzesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Efes Büyük Tiyatrosu",
+      37.941011,
+      27.342559,
+      "Tarihî kalıntılar · Efes Müzesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Yamaç Evler",
+      37.938248,
+      27.341318,
+      "Tarihî kalıntılar · Efes Müzesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Hadrian Tapınağı",
+      37.938506,
+      27.341937,
+      "Tarihî kalıntılar · Efes Müzesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Aziz Yuhanna Bazilikası",
+      37.952523,
+      27.367635,
+      "İbadethane · Efes Müzesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "İsa Bey Camii",
+      37.95212,
+      27.365878,
+      "İbadethane · Efes Müzesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Artemis Tapınağı",
+      37.949769,
+      27.363656,
+      "Tarihî kalıntılar · Efes Müzesi ile arası yürüyerek 930 m."
+     ],
+     [
+      "Meryem Ana Evi",
+      37.911545,
+      27.334022,
+      "İbadethane · Efes Müzesi ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Yedi Uyurlar Mağarası",
+      37.943644,
+      27.353703,
+      "Mağara · Efes Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Çamlık Buharlı Lokomotif Müzesi",
+      37.884316,
+      27.381785,
+      "Müze · Efes Müzesi ile arası arabayla 9,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Selçuk Köftecisi",
+      37.947433,
+      27.370813,
+      "Restoran · Efes Müzesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Ejder",
+      37.950355,
+      27.371858,
+      "Restoran · Efes Müzesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Agora",
+      37.948196,
+      27.367938,
+      "Restoran · Efes Müzesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Artemis Restaurant, Şirince",
+      37.944328,
+      27.432668,
+      "Restoran · Efes Müzesi ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Petek Çöp Şiş",
+      37.948225,
+      27.368135,
+      "Restoran · Efes Müzesi ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kallinos Coffee",
+      37.951102,
+      27.368105,
+      "Kafe · Efes Müzesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Üzüm Kafe",
+      37.941923,
+      27.432514,
+      "Kafe · Efes Müzesi ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Kahve Hatırası",
+      37.950642,
+      27.37013,
+      "Kafe · Efes Müzesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Ovalı Pastanesi",
+      37.950237,
+      27.371438,
+      "Fırın · Efes Müzesi ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Şirince",
+      37.942352,
+      27.432834,
+      "Gezi noktası · Efes Müzesi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Pamucak Plajı",
+      37.941871,
+      27.273376,
+      "Plaj · Efes Müzesi ile arası arabayla 8,7 km."
+     ],
+     [
+      "Ayasuluk Kalesi",
+      37.955272,
+      27.368121,
+      "Seyir noktası · Efes Müzesi ile arası yürüyerek 890 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Meryem Ana Tabiat Parkı",
+      37.921476,
+      27.327781,
+      "Doğa alanı · Efes Müzesi ile arası yürüyerek 8,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Selçuk Cumartesi Pazarı",
+      37.947521,
+      27.370761,
+      "Pazar · Efes Müzesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Şirince Tarihi Kapalı Çarşı",
+      37.942163,
+      27.433275,
+      "Pazar · Efes Müzesi ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Phoenix",
+      37.951876,
+      27.36586,
+      "Hediyelik eşya · Efes Müzesi ile arası yürüyerek 460 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pamukkale",
+  "about": "Beyaz travertenler, Hierapolis’in tiyatrosu ve suyun içinde yüzülen antik havuz.",
+  "tour": [
+   "Pamukkale Travertenleri",
+   "Hierapolis Antik Kenti"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pamukkale Travertenleri",
+      37.924013,
+      29.121836,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hierapolis Antik Kenti",
+      37.929203,
+      29.126279,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile arası yürüyerek 850 m."
+     ],
+     [
+      "Hierapolis Tiyatrosu",
+      37.926815,
+      29.129164,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Hierapolis Arkeoloji Müzesi",
+      37.924961,
+      29.124593,
+      "Müze · Pamukkale Travertenleri ile arası yürüyerek 370 m."
+     ],
+     [
+      "Plutonion",
+      37.926299,
+      29.12701,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile arası yürüyerek 900 m."
+     ],
+     [
+      "Aziz Filipus Martyrionu",
+      37.931285,
+      29.1301,
+      "İbadethane · Pamukkale Travertenleri ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Hierapolis Nekropolü",
+      37.931234,
+      29.128093,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Frontinus Kapısı",
+      37.931719,
+      29.121848,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Laodikeia Antik Kenti",
+      37.835971,
+      29.107546,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile kuş uçuşu yaklaşık 9,9 km mesafede."
+     ],
+     [
+      "Apollon Tapınağı",
+      37.926937,
+      29.12663,
+      "Tarihî kalıntılar · Pamukkale Travertenleri ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Yörük Sofrası Restoran",
+      37.91896,
+      29.120479,
+      "Restoran · Pamukkale Travertenleri ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Onur Restaurant",
+      37.917913,
+      29.119682,
+      "Restoran · Pamukkale Travertenleri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "As Teras Mantı Evi",
+      37.91831,
+      29.11993,
+      "Restoran · Pamukkale Travertenleri ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Traverten Pide",
+      37.918381,
+      29.120176,
+      "Restoran · Pamukkale Travertenleri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Antik Restoran",
+      37.917325,
+      29.122141,
+      "Restoran · Pamukkale Travertenleri ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hiera Coffee & Tea House",
+      37.917737,
+      29.122275,
+      "Kafe · Pamukkale Travertenleri ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Müzenin Kahvesi",
+      37.924966,
+      29.123088,
+      "Kafe · Pamukkale Travertenleri ile arası yürüyerek 240 m."
+     ],
+     [
+      "7 Spices",
+      37.916531,
+      29.119487,
+      "Kafe · Pamukkale Travertenleri ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Antik Havuz",
+      37.926225,
+      29.12557,
+      "Seyir noktası · Pamukkale Travertenleri ile arası yürüyerek 480 m."
+     ],
+     [
+      "Denizli seyir noktası",
+      37.923313,
+      29.115542,
+      "Seyir noktası · Pamukkale Travertenleri ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Karahayıt Kırmızı Su",
+      37.967429,
+      29.102685,
+      "Seyir noktası · Pamukkale Travertenleri ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Kaklık Mağarası",
+      37.855871,
+      29.385741,
+      "Mağara · Pamukkale Travertenleri ile arası arabayla 48,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pamukkale Şehir Ormanı",
+      37.9651,
+      29.106576,
+      "Doğa alanı · Pamukkale Travertenleri ile arası yürüyerek 6,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Karahayıt sokak pazarı",
+      37.963703,
+      29.103576,
+      "Pazar · Pamukkale Travertenleri ile arası yürüyerek 5,4 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Adana",
+  "about": "Seyhan üzerindeki Taşköprü, saat kulesi çevresinde çarşılar ve ocak başında kebap.",
+  "tour": [
+   "Taşköprü",
+   "Sabancı Merkez Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Taşköprü",
+      36.986283,
+      35.335004,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sabancı Merkez Camii",
+      36.991705,
+      35.334067,
+      "İbadethane · Taşköprü ile arası yürüyerek 990 m."
+     ],
+     [
+      "Adana Ulu Camii",
+      36.984863,
+      35.330934,
+      "İbadethane · Taşköprü ile arası yürüyerek 480 m."
+     ],
+     [
+      "Büyük Saat",
+      36.983865,
+      35.330177,
+      "Tarihî yapı · Taşköprü ile arası yürüyerek 640 m."
+     ],
+     [
+      "Adana Müzesi",
+      36.995052,
+      35.31315,
+      "Müze · Taşköprü ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Yağ Camii",
+      36.983652,
+      35.327137,
+      "İbadethane · Taşköprü ile arası yürüyerek 980 m."
+     ],
+     [
+      "Bebekli Kilise",
+      36.98754,
+      35.325869,
+      "İbadethane · Taşköprü ile arası yürüyerek 960 m."
+     ],
+     [
+      "Ramazanoğlu Konağı",
+      36.9842,
+      35.331029,
+      "Tarihî yapı · Taşköprü ile arası yürüyerek 550 m."
+     ],
+     [
+      "Adana Atatürk Evi",
+      36.988644,
+      35.331811,
+      "Müze · Taşköprü ile arası yürüyerek 530 m."
+     ],
+     [
+      "Adana Sinema Müzesi",
+      36.988456,
+      35.331931,
+      "Müze · Taşköprü ile arası yürüyerek 510 m."
+     ],
+     [
+      "Tepebağ Höyük",
+      36.988327,
+      35.328133,
+      "Tarihî kalıntılar · Taşköprü ile arası yürüyerek 940 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kebapçı Mallun",
+      36.988459,
+      35.32565,
+      "Restoran · Taşköprü ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Tarihi Nuri Has Kebapçısı",
+      36.985316,
+      35.324978,
+      "Restoran · Taşköprü ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Ciğerci Mahmut",
+      36.995994,
+      35.331135,
+      "Restoran · Taşköprü ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kolcuoğlu Kebap",
+      36.997284,
+      35.324606,
+      "Restoran · Taşköprü ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Yeşil Kapı Kebap",
+      36.997445,
+      35.331645,
+      "Restoran · Taşköprü ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tarihi Taşköprü Bici Bici",
+      36.98712,
+      35.333446,
+      "Şekerleme dükkânı · Taşköprü ile arası yürüyerek 260 m."
+     ],
+     [
+      "Seyhan Belediyesi Kahve Müzesi",
+      36.98842,
+      35.329269,
+      "Kafe · Taşköprü ile arası yürüyerek 750 m."
+     ],
+     [
+      "Sanat Kahvesi",
+      36.994347,
+      35.326436,
+      "Kafe · Taşköprü ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Yeni Uğur Helva",
+      36.984191,
+      35.326918,
+      "Şekerleme dükkânı · Taşköprü ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Seyhan Baraj Gölü",
+      37.078192,
+      35.30725,
+      "Su kıyısı · Taşköprü ile kuş uçuşu yaklaşık 10,5 km mesafede."
+     ],
+     [
+      "Merkez Sahil",
+      36.995232,
+      35.336697,
+      "Seyir noktası · Taşköprü ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Merkez Park",
+      36.997521,
+      35.340171,
+      "Park · Taşköprü ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Atatürk Parkı",
+      36.996835,
+      35.322978,
+      "Park · Taşköprü ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Orman İşleri Fidanlığı",
+      37.005492,
+      35.338806,
+      "Doğa alanı · Taşköprü ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Adana Kapalı Çarşısı",
+      36.983976,
+      35.329184,
+      "Pazar · Taşköprü ile arası yürüyerek 730 m."
+     ],
+     [
+      "Tuz Pazarı",
+      36.984078,
+      35.331191,
+      "Pazar · Taşköprü ile arası yürüyerek 520 m."
+     ],
+     [
+      "Tarihi Tuz Hanı",
+      36.984703,
+      35.331461,
+      "Pazar · Taşköprü ile arası yürüyerek 440 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ayvalık",
+  "about": "Dar sokaklarda eski Rum evleri, zeytinyağı, Cunda ve Şeytan Sofrası’nda gün batımı.",
+  "tour": [
+   "Saatli Cami",
+   "Çınarlı Cami"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Saatli Cami",
+      39.319068,
+      26.694077,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Çınarlı Cami",
+      39.317905,
+      26.695486,
+      "İbadethane · Saatli Cami ile arası yürüyerek 260 m."
+     ],
+     [
+      "Taksiyarhis Anıt Müzesi",
+      39.319791,
+      26.694876,
+      "Müze · Saatli Cami ile arası yürüyerek 170 m."
+     ],
+     [
+      "Rahmi M. Koç Müzesi, Cunda",
+      39.33368,
+      26.65834,
+      "Müze · Saatli Cami ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Panaya Kilisesi, Cunda",
+      39.335632,
+      26.659739,
+      "İbadethane · Saatli Cami ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Çamlı Manastır",
+      39.345666,
+      26.6394,
+      "İbadethane · Saatli Cami ile arası arabayla 9,6 km."
+     ],
+     [
+      "Kızlar Manastırı, Ayvalık",
+      39.369039,
+      26.631913,
+      "İbadethane · Saatli Cami ile kuş uçuşu yaklaşık 7,7 km mesafede."
+     ],
+     [
+      "Hayrettin Paşa Camii",
+      39.314348,
+      26.693349,
+      "İbadethane · Saatli Cami ile arası yürüyerek 670 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bay Nihat",
+      39.331491,
+      26.658544,
+      "Restoran · Saatli Cami ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Tamam Meyhane",
+      39.316096,
+      26.692672,
+      "Restoran · Saatli Cami ile arası yürüyerek 410 m."
+     ],
+     [
+      "Tik Mustafa’nın Yeri",
+      39.319453,
+      26.69314,
+      "Restoran · Saatli Cami ile arası yürüyerek 130 m."
+     ],
+     [
+      "Ayna",
+      39.332013,
+      26.658155,
+      "Restoran · Saatli Cami ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Deniz Restaurant",
+      39.331634,
+      26.658263,
+      "Restoran · Saatli Cami ile arası yürüyerek 7,9 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Taş Kahve, Cunda",
+      39.331673,
+      26.65802,
+      "Kafe · Saatli Cami ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Şeytanın Kahvesi",
+      39.316957,
+      26.695797,
+      "Kafe · Saatli Cami ile arası yürüyerek 380 m."
+     ],
+     [
+      "Ada Dondurması",
+      39.331397,
+      26.658742,
+      "Dondurmacı · Saatli Cami ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Macaron Muhallebicisi",
+      39.315029,
+      26.69228,
+      "Şekerleme dükkânı · Saatli Cami ile arası yürüyerek 520 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Şeytan Sofrası",
+      39.289165,
+      26.643223,
+      "Seyir noktası · Saatli Cami ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "Cennet Tepesi",
+      39.325938,
+      26.705976,
+      "Tepe · Saatli Cami ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Cunda Yel Değirmeni",
+      39.33612,
+      26.659294,
+      "Seyir noktası · Saatli Cami ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Sarımsaklı Plajı",
+      39.267807,
+      26.662301,
+      "Plaj · Saatli Cami ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Badavut Plajı",
+      39.272766,
+      26.622887,
+      "Plaj · Saatli Cami ile arası arabayla 11,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ayvalık Adaları Tabiat Parkı",
+      39.291212,
+      26.63658,
+      "Doğa alanı · Saatli Cami ile arası arabayla 11,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Perşembe Pazarı",
+      39.316312,
+      26.694567,
+      "Pazar · Saatli Cami ile arası yürüyerek 420 m."
+     ],
+     [
+      "Cömertzade Zeytinyağı",
+      39.324931,
+      26.69603,
+      "Alışveriş · Saatli Cami ile arası yürüyerek 850 m."
+     ],
+     [
+      "Küçükhan",
+      39.319814,
+      26.693449,
+      "Pazar · Saatli Cami ile arası yürüyerek 150 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Alanya",
+  "about": "Yarımadayı saran surlar, Kızıl Kule ve Kleopatra Plajı.",
+  "tour": [
+   "Alanya Kalesi",
+   "Kızıl Kule"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Alanya Kalesi",
+      36.533106,
+      31.990564,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kızıl Kule",
+      36.536394,
+      31.998252,
+      "Gezi noktası · Alanya Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Alanya Tersanesi",
+      36.534245,
+      31.998622,
+      "Tarihî yapı · Alanya Kalesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Alanya Arkeoloji Müzesi",
+      36.54393,
+      31.988933,
+      "Müze · Alanya Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Damlataş Mağarası",
+      36.541868,
+      31.988791,
+      "Mağara · Alanya Kalesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Dim Mağarası",
+      36.539155,
+      32.109789,
+      "Mağara · Alanya Kalesi ile arası arabayla 18,7 km."
+     ],
+     [
+      "Süleymaniye Camii, Alanya",
+      36.534964,
+      31.992834,
+      "İbadethane · Alanya Kalesi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Ehmedek",
+      36.53669,
+      31.992691,
+      "Tarihî yapı · Alanya Kalesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Alanya Atatürk Evi Müzesi",
+      36.549075,
+      31.999831,
+      "Müze · Alanya Kalesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Hıdırellez Kilisesi",
+      36.570619,
+      31.975495,
+      "İbadethane · Alanya Kalesi ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Hamaxia Antik Kenti",
+      36.578165,
+      31.939769,
+      "Tarihî kalıntılar · Alanya Kalesi ile arası arabayla 13,1 km."
+     ],
+     [
+      "Syedra Antik Kenti",
+      36.4412,
+      32.15243,
+      "Tarihî kalıntılar · Alanya Kalesi ile arası arabayla 24,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Güven Lokantası",
+      36.543442,
+      32.001244,
+      "Restoran · Alanya Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "İskele Sofrası",
+      36.538196,
+      31.998044,
+      "Restoran · Alanya Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Gül Pide Restaurant",
+      36.545114,
+      31.991302,
+      "Restoran · Alanya Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Çıtari Balık Evi",
+      36.547381,
+      31.988734,
+      "Restoran · Alanya Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Öztat Ciğer Kebap",
+      36.543737,
+      31.995947,
+      "Restoran · Alanya Kalesi ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Közde Kahve Keyfi",
+      36.542404,
+      31.997926,
+      "Kafe · Alanya Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Ehl-i Künefe",
+      36.547137,
+      31.995476,
+      "Şekerleme dükkânı · Alanya Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Hancı Pastanesi",
+      36.5434,
+      32.000702,
+      "Fırın · Alanya Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Türkmenoğlu",
+      36.546177,
+      32.004658,
+      "Şekerleme dükkânı · Alanya Kalesi ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kleopatra Plajı",
+      36.548643,
+      31.979352,
+      "Plaj · Alanya Kalesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Damlataş Plajı",
+      36.541727,
+      31.988219,
+      "Plaj · Alanya Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Alanya Seyir Terası",
+      36.559934,
+      32.008987,
+      "Seyir noktası · Alanya Kalesi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Alanya Teleferiği",
+      36.544321,
+      31.98676,
+      "Seyir noktası · Alanya Kalesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Keykubat Plajı",
+      36.539999,
+      32.021146,
+      "Plaj · Alanya Kalesi ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "100. Yıl Atatürk Parkı",
+      36.542935,
+      31.987817,
+      "Park · Alanya Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Cikcilli Teras Parkı",
+      36.55618,
+      32.027834,
+      "Park · Alanya Kalesi ile arası yürüyerek 5,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Alanya Big Bazaar",
+      36.541515,
+      31.999352,
+      "Pazar · Alanya Kalesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Salı Pazarı",
+      36.553201,
+      31.989803,
+      "Pazar · Alanya Kalesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Melodi Hediyelik",
+      36.540596,
+      31.998877,
+      "Hediyelik eşya · Alanya Kalesi ile arası yürüyerek 1,7 km."
      ]
     ]
    ]
