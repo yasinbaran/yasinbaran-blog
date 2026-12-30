@@ -129,6 +129,27 @@ r=await fetch(base+'/api/plan',{method:'POST',headers:{'content-type':'applicati
   ok('uzun istek reddi',(w=await ask({text:'a'.repeat(301)},'{}')).s===400,w);
   uses=21;ok('plan isteği kişi sınırı',(w=await ask({text:'deneme'},'{}')).s===429,w);
 }
+// Rehber sorusu: cevap yalnızca gönderilen notlara dayanıyorsa döner.
+r=await fetch(base+'/api/ask',{method:'POST',headers:{'content-type':'application/json',origin:'https://baranlarinyasin.com'},body:'{}'});ok('rehber sorusu blogdan çağrılamaz',r.status===403,r.status);
+{
+  const {default:worker}=await import('../cloud/worker.mjs');let uses=1,seen;
+  const good={question:'Pantheon ücretli mi?',city:'Roma',lang:'tr',notes:[{title:'Pantheon',text:'Giriş biletli.'},{title:5},{title:'Para',text:'Euro'}]};
+  const ask=async(body,reply,finish='stop',size=50)=>{
+    const statement={bind:()=>statement,first:async()=>({n:uses}),run:async()=>({})};
+    const response=await worker.fetch(new Request('https://ornek.example/api/ask',{method:'POST',headers:{'content-type':'application/json','content-length':String(size)},body:JSON.stringify(body)}),
+      {PASSWORD_PEPPER:'x',DB:{prepare:()=>statement,batch:async()=>[]},AI:{run:async(_,input)=>{seen=JSON.parse(input.messages[1].content);return {choices:[{finish_reason:finish,message:{content:reply}}]}}}},{waitUntil(){}});
+    return {s:response.status,...await response.json()}};
+  const yes='{"found":true,"answer":"Evet, giriş biletli.","notes":[1,1,9]}';
+  let w=await ask(good,yes);
+  ok('rehber cevabı ve kaynağı',w.s===200&&w.found&&w.answer==='Evet, giriş biletli.'&&JSON.stringify(w.notes)==='[1]',w);
+  ok('modele yalnızca geçerli notlar gider',seen.notes.length===2&&seen.notes[1].n===2,seen);
+  for(const reply of ['{"found":false,"answer":"x","notes":[1]}','{"found":true,"answer":"Paris","notes":[]}','{"found":true,"answer":"","notes":[1]}'])ok('dayanaksız cevap gösterilmez',(w=await ask(good,reply)).s===200&&w.found===false&&!w.answer,w);
+  for(const reply of ['','olmaz','{"found":true,"answer":"bak https://x.example","notes":[1]}'])ok('bozuk rehber cevabı 503',(w=await ask(good,reply)).s===503,w);
+  ok('yarım rehber cevabı 503',(w=await ask(good,yes,'length')).s===503,w);
+  for(const part of [{question:'a'},{question:'a'.repeat(301)},{lang:'xx'},{lang:'toString'},{city:''},{notes:[]},{notes:Array(30).fill({title:'a',text:'b'.repeat(1500)})}])ok('geçersiz rehber sorusu',(w=await ask({...good,...part},yes)).s===400,w);
+  ok('büyük rehber sorusu',(w=await ask(good,yes,'stop',40000)).s===413,w);
+  uses=16;ok('rehber sorusu kişi sınırı',(w=await ask(good,yes)).s===429,w);
+}
 // Yasin AI sınırı ziyaretçi başınadır. Yerelde yapay zekâ bağlı olmadığı için sınır dolana kadar 500 döner.
 const g=client(), h=client();let p;for(let i=0;i<10;i++)p=await g('profile',{question:'deneme'});ok('ilk on soru sınıra takılmaz',p.s!==429,p);
 ok('on birinci soru durur',(p=await g('profile',{question:'deneme'})).s===429,p);
