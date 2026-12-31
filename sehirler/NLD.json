@@ -978,5 +978,255 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Delft",
+  "about": "Vermeer’in kenti; kanalları, eğik kilise kulesi ve mavi beyaz çinileriyle Hollanda’nın sakin yüzü.",
+  "tour": [
+   "Delft Yeni Kilise",
+   "Delft Eski Kilise"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Delft Yeni Kilise",
+      52.012317,
+      4.360805,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Delft Eski Kilise",
+      52.012602,
+      4.355877,
+      "İbadethane · Delft Yeni Kilise ile arası yürüyerek 420 m."
+     ],
+     [
+      "Delft Belediye Binası",
+      52.011507,
+      4.358595,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 190 m."
+     ],
+     [
+      "Vermeer Merkezi",
+      52.012381,
+      4.359436,
+      "Müze · Delft Yeni Kilise ile arası yürüyerek 120 m."
+     ],
+     [
+      "Prinsenhof Müzesi",
+      52.012365,
+      4.354772,
+      "Müze · Delft Yeni Kilise ile arası yürüyerek 620 m."
+     ],
+     [
+      "Royal Delft Çini Fabrikası",
+      52.001492,
+      4.366873,
+      "Müze · Delft Yeni Kilise ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Oostpoort Kapısı",
+      52.010851,
+      4.368522,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 600 m."
+     ],
+     [
+      "De Roos Yel Değirmeni",
+      52.013911,
+      4.351291,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 910 m."
+     ],
+     [
+      "Paul Tétar van Elven Müzesi",
+      52.009523,
+      4.358782,
+      "Müze · Delft Yeni Kilise ile arası yürüyerek 460 m."
+     ],
+     [
+      "Delft Bilim Merkezi",
+      51.997609,
+      4.378557,
+      "Müze · Delft Yeni Kilise ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Hofje van Pauw",
+      52.016126,
+      4.357088,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 620 m."
+     ],
+     [
+      "Maria van Jesse Kilisesi",
+      52.01151,
+      4.360867,
+      "İbadethane · Delft Yeni Kilise ile arası yürüyerek 190 m."
+     ],
+     [
+      "Bagijnetoren Kulesi",
+      52.013141,
+      4.351979,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 810 m."
+     ],
+     [
+      "Delft Sinagogu",
+      52.008901,
+      4.359991,
+      "İbadethane · Delft Yeni Kilise ile arası yürüyerek 520 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "’t Boterhuis",
+      52.01114,
+      4.358174,
+      "Restoran · Delft Yeni Kilise ile arası yürüyerek 250 m."
+     ],
+     [
+      "De Waag",
+      52.011257,
+      4.358083,
+      "Restoran · Delft Yeni Kilise ile arası yürüyerek 240 m."
+     ],
+     [
+      "Ludique",
+      52.012012,
+      4.357405,
+      "Restoran · Delft Yeni Kilise ile arası yürüyerek 300 m."
+     ],
+     [
+      "La Tasca",
+      52.012136,
+      4.358829,
+      "Restoran · Delft Yeni Kilise ile arası yürüyerek 160 m."
+     ],
+     [
+      "Restaurant Sprezzatura",
+      52.010696,
+      4.356484,
+      "Restoran · Delft Yeni Kilise ile arası yürüyerek 420 m."
+     ],
+     [
+      "Suri Toko",
+      52.011345,
+      4.356595,
+      "Restoran · Delft Yeni Kilise ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wafels & Zoenen",
+      52.011221,
+      4.358798,
+      "Kafe · Delft Yeni Kilise ile arası yürüyerek 220 m."
+     ],
+     [
+      "Uit de Kunst",
+      52.012068,
+      4.355794,
+      "Kafe · Delft Yeni Kilise ile arası yürüyerek 450 m."
+     ],
+     [
+      "Nice Tea Delft",
+      52.011151,
+      4.359243,
+      "Kafe · Delft Yeni Kilise ile arası yürüyerek 230 m."
+     ],
+     [
+      "Coffee Company",
+      52.010997,
+      4.358261,
+      "Kafe · Delft Yeni Kilise ile arası yürüyerek 270 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boterbrug Köprüsü",
+      52.011006,
+      4.357234,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 310 m."
+     ],
+     [
+      "Kaakbrug Köprüsü",
+      52.011614,
+      4.357775,
+      "Tarihî yapı · Delft Yeni Kilise ile arası yürüyerek 240 m."
+     ],
+     [
+      "Delft Patlaması Anıtı",
+      52.016692,
+      4.359278,
+      "Anıt · Delft Yeni Kilise ile arası yürüyerek 690 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Delft Botanik Bahçesi",
+      52.008379,
+      4.370287,
+      "Bahçe · Delft Yeni Kilise ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Heempark Arboretumu",
+      52.015096,
+      4.378781,
+      "Bahçe · Delft Yeni Kilise ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Doelen Bahçesi",
+      52.014643,
+      4.359871,
+      "Bahçe · Delft Yeni Kilise ile arası yürüyerek 430 m."
+     ],
+     [
+      "Delftse Hout Doğa Alanı",
+      52.021208,
+      4.377599,
+      "Doğa alanı · Delft Yeni Kilise ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Heiben Delft’s Blauw",
+      52.011324,
+      4.359089,
+      "Hediyelik eşya · Delft Yeni Kilise ile arası yürüyerek 200 m."
+     ],
+     [
+      "Delft Markt Pazarı",
+      52.011687,
+      4.359164,
+      "Pazar · Delft Yeni Kilise ile arası yürüyerek 170 m."
+     ],
+     [
+      "The Paperback",
+      52.01301,
+      4.358045,
+      "Kitapçı · Delft Yeni Kilise ile arası yürüyerek 310 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

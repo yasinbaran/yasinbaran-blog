@@ -21,7 +21,7 @@ ROADS = 'https://routing.openstreetmap.de/routed-car/table/v1/driving/'
 FAR = 400  # Yola bundan (m) uzak durak için yol mesafesi yanıltır, boş bırakılır.
 FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve patikaya araba giremez.
 CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD', 'GBR', 'USA', 'CAN', 'MEX', 'BRA', 'ARG', 'JPN', 'CHN',
-        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
+        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL', 'AUT', 'CZE', 'BEL', 'ROU', 'HRV', 'BGR', 'IRL', 'NOR', 'GEO', 'MYS', 'PHL', 'LKA', 'TUN', 'PER', 'CRI', 'NZL'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
 DRIVE = 10000  # Kimse bundan (m) uzağa yürümez.
 LONG = 3000  # Yürüyerek bundan (m) uzaksa durağa daha yakın bir komşu aranır.
 DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası (?:yürüyerek|arabayla) [\d,]+ k?m)\.')
@@ -162,6 +162,14 @@ def describe(groups, m, drives=None, need=None):
             if options and (away is None or min(options)[0] < away):
                 away, near = min(options)
         count[away is None] += 1
+        if away is None and near != i and (gap := air(places[i][1:3], places[near][1:3])) > LONG:
+            # Yaya yolu bağlanmıyor (otoyol kenarı, köy yolu): araba yolu varsa o yazılır.
+            if need is not None:
+                need.append((i, near))
+            road = (drives or {}).get('%d-%d' % (i, near))
+            if road and road < 4 * gap:
+                place[3] = place[3][:found.start()] + found[1] + names[near] + ' ile arası arabayla ' + told(road) + '.' + place[3][found.end():]
+                continue
         if away is not None and away > DRIVE:
             if need is not None:
                 need.append((i, near))
@@ -177,7 +185,7 @@ def describe(groups, m, drives=None, need=None):
     return count
 
 
-def drive(groups, pairs, name):
+def drive(groups, pairs, name, m):
     """Uzak durakların araba yolu (m): {"durak-komşu": metre}. Yola uzak olanlar yazılmaz."""
     if not pairs:
         return {}
@@ -188,7 +196,10 @@ def drive(groups, pairs, name):
     for i, near in pairs:
         a, b = used.index(near), used.index(i)
         length = data['distances'][a][b]
-        if length is not None and max(data['sources'][a]['distance'], data['sources'][b]['distance']) <= FAR_ROAD:
+        x, y = sorted((i, near))
+        # Yürüyerek de ulaşılamayan durak yola yakın olmalı, yoksa patikanın başına kadar ölçülmüş olur.
+        limit = FAR if m[x * len(places) - x * (x + 1) // 2 + y - x - 1] < 0 else FAR_ROAD
+        if length is not None and max(data['sources'][a]['distance'], data['sources'][b]['distance']) <= limit:
             found['%d-%d' % (i, near)] = round(max(length, air(places[i], places[near])))
     return found
 
@@ -210,7 +221,7 @@ def texts():
             if code in CARS and 'araba' not in walk:
                 need = []
                 describe(groups, walk['m'], None, need)
-                walk['araba'] = drive(groups, need, code + ' ' + row['city'])
+                walk['araba'] = drive(groups, need, code + ' ' + row['city'], walk['m'])
                 (ROOT / 'yuru' / (code + '.json')).write_text(json.dumps(known, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
             total = [a + b for a, b in zip(total, describe(groups, walk['m'], walk.get('araba')))]
         for file, data in files.items():

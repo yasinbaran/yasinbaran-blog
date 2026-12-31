@@ -25,5 +25,9 @@
 {"name": "Camping Oaza Błonie", "kind": "Kamp ve karavan", "at": [52.24967, 17.07693], "near": {"Poznań": 20.2}, "yol": {"Poznań": 23.6}},
 {"name": "Stanica Leśna Wronczyn", "kind": "Kamp ve karavan", "at": [52.50856, 17.20001], "near": {"Poznań": 21.2}, "yol": {"Poznań": 28.2}},
 {"name": "Camping Malta", "kind": "Kamp", "at": [52.40349, 16.9831], "near": {"Poznań": 3.4}, "yol": {"Poznań": 5.6}},
-{"name": "Camping Tramp", "kind": "Kamp ve karavan", "at": [52.99963, 18.60681], "near": {"Toruń": 1.2}, "yol": {"Toruń": 3.6}}
+{"name": "Camping Tramp", "kind": "Kamp ve karavan", "at": [52.99963, 18.60681], "near": {"Toruń": 1.2}, "yol": {"Toruń": 3.6}},
+{"name": "Camper Park Olimp", "kind": "Kamp", "at": [49.28454, 19.96256], "near": {"Zakopane": 1.3}, "yol": {"Zakopane": 1.9}},
+{"name": "Camping Pod Krokwią", "kind": "Kamp ve karavan", "at": [49.28304, 19.96757], "near": {"Zakopane": 1.6}, "yol": {"Zakopane": 2.4}},
+{"name": "Camping Ustup", "kind": "Kamp ve karavan", "at": [49.32218, 19.98547], "near": {"Zakopane": 3.9}, "yol": {"Zakopane": 4.5}},
+{"name": "Camping Harenda", "kind": "Kamp ve karavan", "at": [49.32417, 19.985], "near": {"Zakopane": 4.1}, "yol": {"Zakopane": 4.8}}
 ]

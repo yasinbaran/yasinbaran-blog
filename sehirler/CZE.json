@@ -716,5 +716,243 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Kutná Hora",
+  "about": "Orta Çağ gümüş madenlerinin zenginliğiyle yükselen katedralleri ve kemikli şapeliyle Prag’ın yakınındaki küçük kent.",
+  "tour": [
+   "Azize Barbara Katedrali",
+   "İtalyan Avlusu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Azize Barbara Katedrali",
+      49.94494,
+      15.26362,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sedlec Kemikli Şapeli",
+      49.961776,
+      15.288092,
+      "İbadethane · Azize Barbara Katedrali ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Sedlec Meryem Ana Katedrali",
+      49.959824,
+      15.290135,
+      "İbadethane · Azize Barbara Katedrali ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "İtalyan Avlusu",
+      49.948176,
+      15.268456,
+      "Tarihî yapı · Azize Barbara Katedrali ile arası yürüyerek 750 m."
+     ],
+     [
+      "Hrádek Gümüş Müzesi",
+      49.947559,
+      15.265386,
+      "Müze · Azize Barbara Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "GASK Sanat Galerisi",
+      49.946262,
+      15.264119,
+      "Müze · Azize Barbara Katedrali ile arası yürüyerek 150 m."
+     ],
+     [
+      "Taş Ev",
+      49.949986,
+      15.265225,
+      "Tarihî yapı · Azize Barbara Katedrali ile arası yürüyerek 680 m."
+     ],
+     [
+      "Tyl Evi",
+      49.949323,
+      15.269932,
+      "Tarihî yapı · Azize Barbara Katedrali ile arası yürüyerek 800 m."
+     ],
+     [
+      "Taş Çeşme",
+      49.948846,
+      15.263867,
+      "Anıt · Azize Barbara Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Kutná Hora Veba Sütunu",
+      49.961434,
+      15.288251,
+      "Anıt · Azize Barbara Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Aziz Yakup Kilisesi, Kutná Hora",
+      49.948352,
+      15.267615,
+      "İbadethane · Azize Barbara Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Na Náměti Meryem Kilisesi",
+      49.95007,
+      15.273027,
+      "İbadethane · Azize Barbara Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Corpus Christi Şapeli, Kutná Hora",
+      49.94531,
+      15.26412,
+      "İbadethane · Azize Barbara Katedrali ile arası yürüyerek 50 m."
+     ],
+     [
+      "Osel Madeni",
+      49.946311,
+      15.264883,
+      "Gezi noktası · Azize Barbara Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "Kutsal Üçleme Kilisesi, Kutná Hora",
+      49.934837,
+      15.255709,
+      "İbadethane · Azize Barbara Katedrali ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurace V Ruthardce",
+      49.9481,
+      15.266596,
+      "Restoran · Azize Barbara Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Kozlovna Barborský dvůr",
+      49.948523,
+      15.265681,
+      "Restoran · Azize Barbara Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Restaurace Dačický",
+      49.948336,
+      15.264714,
+      "Restoran · Azize Barbara Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "U Havířů",
+      49.949266,
+      15.267268,
+      "Restoran · Azize Barbara Katedrali ile arası yürüyerek 590 m."
+     ],
+     [
+      "Hotel U Zvonu",
+      49.951157,
+      15.267999,
+      "Restoran · Azize Barbara Katedrali ile arası yürüyerek 870 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kutná Hora Çikolata Müzesi Kafesi",
+      49.948752,
+      15.265827,
+      "Şekerleme dükkânı · Azize Barbara Katedrali ile arası yürüyerek 550 m."
+     ],
+     [
+      "Cafe Dačický",
+      49.948485,
+      15.264927,
+      "Kafe · Azize Barbara Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Dobrá čajovna",
+      49.948613,
+      15.267689,
+      "Kafe · Azize Barbara Katedrali ile arası yürüyerek 580 m."
+     ],
+     [
+      "Kutnohorská cukrárna",
+      49.948784,
+      15.266733,
+      "Fırın · Azize Barbara Katedrali ile arası yürüyerek 510 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Josef Rudolf Seyir Noktası",
+      49.965675,
+      15.268027,
+      "Seyir noktası · Azize Barbara Katedrali ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Kaňk",
+      49.972077,
+      15.278591,
+      "Tepe · Azize Barbara Katedrali ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Denemark Tepesi",
+      49.929061,
+      15.252408,
+      "Tepe · Azize Barbara Katedrali ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Breüer Bahçeleri",
+      49.947372,
+      15.267938,
+      "Bahçe · Azize Barbara Katedrali ile arası yürüyerek 730 m."
+     ],
+     [
+      "Vorlíček Bahçeleri",
+      49.944933,
+      15.263177,
+      "Bahçe · Azize Barbara Katedrali ile arası yürüyerek 60 m."
+     ],
+     [
+      "GASK Bahçeleri",
+      49.946662,
+      15.262493,
+      "Bahçe · Azize Barbara Katedrali ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dačický Evi Hediyelikleri",
+      49.948534,
+      15.265179,
+      "Hediyelik eşya · Azize Barbara Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Kosmas",
+      49.949117,
+      15.268717,
+      "Kitapçı · Azize Barbara Katedrali ile arası yürüyerek 690 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

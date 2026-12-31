@@ -681,7 +681,7 @@
       "Hydro Falls",
       16.3647,
       120.5991,
-      "Seyir noktası · Museo Kordilyera ile arası yürüyerek 11,1 km."
+      "Seyir noktası · Museo Kordilyera ile arası arabayla 8,9 km."
      ]
     ]
    ],
@@ -914,6 +914,512 @@
       10.709076,
       122.567717,
       "Pazar · Museo Iloilo ile arası yürüyerek 840 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "El Nido",
+  "about": "Kireçtaşı kayalıkları, gizli lagünleri ve tekneyle gezilen adalarıyla Palawan’ın kuzey ucu.",
+  "tour": [
+   "Güney Denizi İnci Müzesi",
+   "Taraw Kayalıkları Yürüyüşü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Güney Denizi İnci Müzesi",
+      11.181615,
+      119.391777,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Matinloc Tapınağı",
+      11.203011,
+      119.275176,
+      "İbadethane · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Dewil Vadisi Müzesi",
+      11.195813,
+      119.506692,
+      "Müze · Güney Denizi İnci Müzesi ile arası arabayla 22,1 km."
+     ],
+     [
+      "Ille Mağarası",
+      11.196908,
+      119.506196,
+      "Mağara · Güney Denizi İnci Müzesi ile arası arabayla 22,1 km."
+     ],
+     [
+      "El Nido Zipline",
+      11.145761,
+      119.390427,
+      "Gezi noktası · Güney Denizi İnci Müzesi ile kuş uçuşu yaklaşık 4,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trattoria Altrove",
+      11.181587,
+      119.391765,
+      "Restoran · Güney Denizi İnci Müzesi ile arası yürüyerek 10 m."
+     ],
+     [
+      "Taverna Agape",
+      11.181367,
+      119.391347,
+      "Restoran · Güney Denizi İnci Müzesi ile arası yürüyerek 60 m."
+     ],
+     [
+      "Squidos",
+      11.180749,
+      119.390442,
+      "Restoran · Güney Denizi İnci Müzesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Kuripot Steak",
+      11.181517,
+      119.39183,
+      "Restoran · Güney Denizi İnci Müzesi ile arası yürüyerek 10 m."
+     ],
+     [
+      "Bulalo plaza",
+      11.174384,
+      119.392058,
+      "Restoran · Güney Denizi İnci Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Soul Kitchen",
+      11.178914,
+      119.390068,
+      "Restoran · Güney Denizi İnci Müzesi ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "V & V Bagels",
+      11.181422,
+      119.391582,
+      "Kafe · Güney Denizi İnci Müzesi ile arası yürüyerek 40 m."
+     ],
+     [
+      "Gusto Gelato",
+      11.183371,
+      119.39287,
+      "Dondurmacı · Güney Denizi İnci Müzesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Botánica",
+      11.178401,
+      119.390624,
+      "Kafe · Güney Denizi İnci Müzesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "ART CAFE",
+      11.180131,
+      119.387965,
+      "Kafe · Güney Denizi İnci Müzesi ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Taraw Kayalıkları Yürüyüşü",
+      11.177561,
+      119.39,
+      "Seyir noktası · Güney Denizi İnci Müzesi ile arası yürüyerek 670 m."
+     ],
+     [
+      "Las Cabañas Plajı",
+      11.14553,
+      119.395135,
+      "Plaj · Güney Denizi İnci Müzesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Corong Corong Plajı",
+      11.169698,
+      119.393235,
+      "Plaj · Güney Denizi İnci Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Lio Plajı",
+      11.207615,
+      119.412749,
+      "Plaj · Güney Denizi İnci Müzesi ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Seven Commandos Plajı",
+      11.173627,
+      119.379466,
+      "Plaj · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Büyük Lagün, El Nido",
+      11.154743,
+      119.320873,
+      "Su kıyısı · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Küçük Lagün, El Nido",
+      11.156712,
+      119.320963,
+      "Su kıyısı · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Gizli Lagün, El Nido",
+      11.145012,
+      119.312396,
+      "Su kıyısı · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Shimizu Adası",
+      11.139294,
+      119.318867,
+      "Plaj · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Helikopter Adası",
+      11.196319,
+      119.338534,
+      "Seyir noktası · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Cadlao Lagünü",
+      11.213473,
+      119.344639,
+      "Su kıyısı · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Yılan Adası",
+      11.093234,
+      119.33903,
+      "Seyir noktası · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Katedral Mağarası",
+      11.075902,
+      119.384512,
+      "Mağara · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Papaya Plajı",
+      11.172976,
+      119.381976,
+      "Plaj · El Nido’dan tekneyle gidilir."
+     ],
+     [
+      "Nacpan Plajı",
+      11.322145,
+      119.428375,
+      "Plaj · Güney Denizi İnci Müzesi ile kuş uçuşu yaklaşık 16,1 km mesafede."
+     ],
+     [
+      "Nagkalit-Kalit Şelalesi",
+      11.251669,
+      119.445701,
+      "Seyir noktası · Güney Denizi İnci Müzesi ile kuş uçuşu yaklaşık 9,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Manlag Mangrovları",
+      11.107601,
+      119.424921,
+      "Doğa alanı · Güney Denizi İnci Müzesi ile kuş uçuşu yaklaşık 9,0 km mesafede."
+     ],
+     [
+      "Makinit Kaplıcası",
+      11.289934,
+      119.44678,
+      "Gezi noktası · Güney Denizi İnci Müzesi ile kuş uçuşu yaklaşık 13,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "El Nido Pazarı",
+      11.171255,
+      119.394386,
+      "Pazar · Güney Denizi İnci Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Marcelle Souvenir Shop",
+      11.180649,
+      119.390416,
+      "Hediyelik eşya · Güney Denizi İnci Müzesi ile arası yürüyerek 190 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Boracay",
+  "about": "Pudra gibi kumu, gün batımı yelkenlileri ve kısa mesafeleriyle Filipinler’in en ünlü plaj adası.",
+  "tour": [
+   "Willy Kayası",
+   "Roberto ve Gloria Tirol Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Willy Kayası",
+      11.968129,
+      121.918567,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roberto ve Gloria Tirol Müzesi",
+      11.970024,
+      121.918445,
+      "Müze · Willy Kayası ile arası yürüyerek 220 m."
+     ],
+     [
+      "Eğik Hindistan Cevizi Ağacı",
+      11.964887,
+      121.929298,
+      "Gezi noktası · Willy Kayası ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "I Love Boracay Tabelası",
+      11.965669,
+      121.928682,
+      "Gezi noktası · Willy Kayası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Holy Rosary Kilisesi, Boracay",
+      11.968475,
+      121.92042,
+      "İbadethane · Willy Kayası ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Meze Kitchen",
+      11.964776,
+      121.927107,
+      "Restoran · Willy Kayası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Backbeach Burgers",
+      11.964071,
+      121.926005,
+      "Restoran · Willy Kayası ile arası yürüyerek 980 m."
+     ],
+     [
+      "Harder’s",
+      11.964854,
+      121.926672,
+      "Restoran · Willy Kayası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Hanoi Pho",
+      11.964622,
+      121.927143,
+      "Restoran · Willy Kayası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Muchos",
+      11.963917,
+      121.923109,
+      "Restoran · Willy Kayası ile arası yürüyerek 790 m."
+     ],
+     [
+      "King Shrimp",
+      11.963644,
+      121.927059,
+      "Restoran · Willy Kayası ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shore Time Cafe",
+      11.966987,
+      121.920848,
+      "Kafe · Willy Kayası ile arası yürüyerek 290 m."
+     ],
+     [
+      "Smooth Boracay Cafe",
+      11.966915,
+      121.920689,
+      "Kafe · Willy Kayası ile arası yürüyerek 280 m."
+     ],
+     [
+      "Jonah’s",
+      11.962437,
+      121.924109,
+      "Kafe · Willy Kayası ile arası yürüyerek 990 m."
+     ],
+     [
+      "Starbucks",
+      11.963448,
+      121.923478,
+      "Kafe · Willy Kayası ile arası yürüyerek 860 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "White Beach Plajı",
+      11.959825,
+      121.924436,
+      "Plaj · Willy Kayası ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Puka Plajı",
+      11.994341,
+      121.911914,
+      "Plaj · Willy Kayası ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Diniwid Plajı",
+      11.976133,
+      121.911824,
+      "Plaj · Willy Kayası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bulabog Plajı",
+      11.962855,
+      121.931102,
+      "Plaj · Willy Kayası ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Ilig-Iligan Plajı",
+      11.994251,
+      121.925335,
+      "Plaj · Willy Kayası ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Tambisaan Plajı",
+      11.949243,
+      121.947262,
+      "Plaj · Willy Kayası ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Balinghai Plajı",
+      11.981256,
+      121.908504,
+      "Plaj · Willy Kayası ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Punta Bunga Plajı",
+      11.983762,
+      121.907623,
+      "Plaj · Willy Kayası ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Luho Tepesi Seyir Noktası",
+      11.976775,
+      121.928913,
+      "Seyir noktası · Willy Kayası ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Boracay Doğal Kemeri",
+      11.98198,
+      121.929785,
+      "Seyir noktası · Willy Kayası ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Crystal Cove Adası",
+      11.942169,
+      121.956989,
+      "Seyir noktası · Boracay’dan tekneyle gidilir."
+     ],
+     [
+      "Kalikugan Mağarası",
+      11.981239,
+      121.907993,
+      "Mağara · Willy Kayası ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Yarasa Mağarası, Boracay",
+      11.998119,
+      121.926369,
+      "Mağara · Willy Kayası ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Boracay Sulak Alan Parkı",
+      11.97403,
+      121.92295,
+      "Park · Willy Kayası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Boracay Mangrov Yolu",
+      11.956386,
+      121.934513,
+      "Doğa alanı · Willy Kayası ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Boracay Kuş Parkı",
+      11.978429,
+      121.928867,
+      "Hayvanat bahçesi · Willy Kayası ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "D’Mall",
+      11.963038,
+      121.926177,
+      "Alışveriş merkezi · Willy Kayası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "D’Talipapa",
+      11.958066,
+      121.928594,
+      "Pazar · Willy Kayası ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Boracay Pazarı",
+      11.962067,
+      121.926245,
+      "Pazar · Willy Kayası ile arası yürüyerek 1,3 km."
      ]
     ]
    ]

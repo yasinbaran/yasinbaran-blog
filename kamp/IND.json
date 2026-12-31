@@ -1,4 +1,6 @@
 [
 {"name": "Parsik Hill Plateau Camp Site", "kind": "Kamp", "at": [19.04256, 73.03892], "near": {"Mumbai": 18.7}, "yol": {"Mumbai": 32.2}},
-{"name": "Kharghar Hills Camping Site", "kind": "Kamp", "at": [19.08864, 73.06092], "near": {"Mumbai": 21.6}, "yol": {"Mumbai": 37.7}}
+{"name": "Kharghar Hills Camping Site", "kind": "Kamp", "at": [19.08864, 73.06092], "near": {"Mumbai": 21.6}, "yol": {"Mumbai": 37.7}},
+{"name": "Heval River Cottage and Rafting Camp", "kind": "Kamp", "at": [30.10884, 78.38022], "near": {"Rishikesh": 6.5}, "yol": {"Rishikesh": 9.0}},
+{"name": "Soul Tree Camp and Resort", "kind": "Kamp", "at": [30.09624, 78.38622], "near": {"Rishikesh": 7.5}, "yol": {"Rishikesh": 10.5}}
 ]

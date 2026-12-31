@@ -25,5 +25,11 @@
 {"name": "Mission Bay RV Resort", "kind": "Karavan", "at": [32.79796, -117.2159], "near": {"San Diego": 10.0}, "yol": {"San Diego": 11.7}},
 {"name": "Sun Outdoors, San Diego Bay", "kind": "Karavan", "at": [32.6396, -117.10391], "near": {"San Diego": 10.4}, "yol": {"San Diego": 13.3}},
 {"name": "San Diego KOA Campground", "kind": "Karavan", "at": [32.65547, -117.07993], "near": {"San Diego": 10.4}, "yol": {"San Diego": 14.1}},
-{"name": "Waimānalo Beach Park", "kind": "Kamp", "at": [21.33141, -157.69447], "near": {"Honolulu": 16.0}, "yol": {"Honolulu": 26.3}}
+{"name": "Waimānalo Beach Park", "kind": "Kamp", "at": [21.33141, -157.69447], "near": {"Honolulu": 16.0}, "yol": {"Honolulu": 26.3}},
+{"name": "Nashville RV Resort and Cabins", "kind": "Karavan", "at": [36.23123, -86.7046], "near": {"Nashville": 10.3}, "yol": {"Nashville": 18.6}},
+{"name": "KOA Nashville", "kind": "Kamp", "at": [36.23383, -86.70765], "near": {"Nashville": 10.4}, "yol": {"Nashville": 19.3}},
+{"name": "Anderson Road Campground", "kind": "Kamp ve karavan", "at": [36.10701, -86.6073], "near": {"Nashville": 16.5}, "yol": {"Nashville": 20.6}},
+{"name": "Safe Harbor RV Resort", "kind": "Karavan", "at": [36.12902, -86.62143], "near": {"Nashville": 14.6}, "yol": {"Nashville": 20.0}},
+{"name": "Pecan Grove RV Park", "kind": "Karavan", "at": [30.26289, -97.7602], "near": {"Austin": 1.8}, "yol": {"Austin": 2.7}},
+{"name": "Oak Forest RV Resort", "kind": "Karavan", "at": [30.2834, -97.63559], "near": {"Austin": 10.4}, "yol": {"Austin": 12.7}}
 ]

@@ -378,5 +378,249 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Dinant",
+  "about": "Kayalığın dibindeki soğan kubbeli kilisesi, kalesi ve saksofonlarıyla Meuse Nehri kıyısında küçük bir Ardenler kenti.",
+  "tour": [
+   "Notre-Dame Kolejyal Kilisesi, Dinant",
+   "Maison Leffe"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Notre-Dame Kolejyal Kilisesi, Dinant",
+      50.261115,
+      4.912366,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Dinant Kalesi",
+      50.261834,
+      4.913321,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 320 m."
+     ],
+     [
+      "Bay Sax’ın Evi",
+      50.261777,
+      4.911163,
+      "Müze · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 200 m."
+     ],
+     [
+      "Maison Leffe",
+      50.257072,
+      4.911015,
+      "Müze · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 610 m."
+     ],
+     [
+      "Leffe Manastırı",
+      50.26896,
+      4.907409,
+      "İbadethane · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Maison de la Pataphonie",
+      50.260213,
+      4.913767,
+      "Gezi noktası · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 190 m."
+     ],
+     [
+      "Mosan Orta Çağ Mirası Evi",
+      50.272675,
+      4.898109,
+      "Müze · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Saint-Martin Kapısı",
+      50.258928,
+      4.912758,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 350 m."
+     ],
+     [
+      "Crèvecœur Kalesi",
+      50.273375,
+      4.895931,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Freÿr Şatosu",
+      50.226258,
+      4.888745,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Vêves Şatosu",
+      50.220733,
+      4.98248,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "Walzin Şatosu",
+      50.219503,
+      4.923188,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Poilvache Kalesi",
+      50.305164,
+      4.899248,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Montaigle Kalesi",
+      50.293257,
+      4.815735,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "Anseremme Viyadüğü",
+      50.239457,
+      4.907779,
+      "Tarihî yapı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Citadelle",
+      50.260883,
+      4.912711,
+      "Restoran · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 40 m."
+     ],
+     [
+      "Taverne de la Meuse",
+      50.261623,
+      4.910982,
+      "Restoran · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 140 m."
+     ],
+     [
+      "La Bottega",
+      50.258519,
+      4.913865,
+      "Restoran · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 440 m."
+     ],
+     [
+      "Le Confessionnal",
+      50.269453,
+      4.907805,
+      "Restoran · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Les Menus Plaisirs",
+      50.248752,
+      4.920522,
+      "Restoran · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Le Moulin",
+      50.227882,
+      4.910396,
+      "Restoran · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Taverne le Dinant",
+      50.258683,
+      4.912867,
+      "Kafe · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 330 m."
+     ],
+     [
+      "Solbrun",
+      50.261146,
+      4.911563,
+      "Kafe · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 90 m."
+     ],
+     [
+      "Le Bar à soupe",
+      50.259824,
+      4.913072,
+      "Kafe · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bayard Kayası",
+      50.244633,
+      4.921124,
+      "Seyir noktası · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "La Merveilleuse Mağarası",
+      50.254473,
+      4.904339,
+      "Mağara · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Le Drapeau Seyir Noktası",
+      50.207006,
+      4.871336,
+      "Seyir noktası · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Freÿr Mağaraları",
+      50.232213,
+      4.884445,
+      "Mağara · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 5,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Yvoir Adası",
+      50.322298,
+      4.876483,
+      "Park · Yvoir’dan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "L’Empreinte Belge",
+      50.255714,
+      4.91657,
+      "Hediyelik eşya · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 840 m."
+     ],
+     [
+      "Biscuiterie Destrée",
+      50.317396,
+      4.845091,
+      "Şekerleme dükkânı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Bouvier Chocolaterie",
+      50.23867,
+      4.914469,
+      "Şekerleme dükkânı · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Dinant Haftalık Pazarı",
+      50.256652,
+      4.913342,
+      "Pazar · Notre-Dame Kolejyal Kilisesi, Dinant ile arası yürüyerek 550 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

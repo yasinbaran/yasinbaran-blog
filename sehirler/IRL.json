@@ -461,7 +461,7 @@
       "Dunmore Mağarası",
       52.733928,
       -7.2469,
-      "Gezi noktası · Green's Bridge ile arası yürüyerek 11,1 km."
+      "Gezi noktası · Green's Bridge ile arası arabayla 10,3 km."
      ]
     ]
    ],
@@ -724,6 +724,262 @@
       52.663474,
       -8.6268,
       "Mağaza · King John Kalesi ile arası yürüyerek 870 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Killarney",
+  "about": "Göller, şelaleler ve geyiklerle dolu millî parkıyla Kerry Halkası’nın başladığı İrlanda kasabası.",
+  "tour": [
+   "Azize Meryem Katedrali, Killarney",
+   "Killarney Evi ve Bahçeleri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Azize Meryem Katedrali, Killarney",
+      52.059564,
+      -9.518002,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ross Kalesi",
+      52.041253,
+      -9.531498,
+      "Tarihî yapı · Azize Meryem Katedrali, Killarney ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Muckross Evi",
+      52.018153,
+      -9.50401,
+      "Tarihî yapı · Torc Şelalesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Muckross Manastırı",
+      52.026146,
+      -9.494806,
+      "Tarihî yapı · Torc Şelalesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Innisfallen Manastırı",
+      52.046729,
+      -9.554147,
+      "Tarihî kalıntılar · Ross Kalesi iskelesinden tekneyle gidilir."
+     ],
+     [
+      "Aghadoe Yuvarlak Kulesi",
+      52.076974,
+      -9.55485,
+      "Tarihî yapı · Azize Meryem Katedrali, Killarney ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Muckross Geleneksel Çiftlikleri",
+      52.019494,
+      -9.500139,
+      "Gezi noktası · Torc Şelalesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Lissivigeen Taş Çemberi",
+      52.05878,
+      -9.46257,
+      "Tarihî kalıntılar · Azize Meryem Katedrali, Killarney ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Dunloe Ogham Taşları",
+      52.060381,
+      -9.634815,
+      "Tarihî kalıntılar · Azize Meryem Katedrali, Killarney ile arası arabayla 10,6 km."
+     ],
+     [
+      "Parkavonear Kalesi",
+      52.075904,
+      -9.555022,
+      "Tarihî yapı · Azize Meryem Katedrali, Killarney ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Killarney Fayton Durağı",
+      52.057738,
+      -9.50729,
+      "Gezi noktası · Azize Meryem Katedrali, Killarney ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Azize Meryem Kuyusu",
+      52.057772,
+      -9.509225,
+      "Gezi noktası · Azize Meryem Katedrali, Killarney ile arası yürüyerek 790 m."
+     ],
+     [
+      "Derrycunihy Kilisesi",
+      51.964331,
+      -9.580659,
+      "İbadethane · Torc Şelalesi ile arası yürüyerek 8,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Murphy Brownes Restaurant",
+      52.059858,
+      -9.509675,
+      "Restoran · Azize Meryem Katedrali, Killarney ile arası yürüyerek 750 m."
+     ],
+     [
+      "The Mad Monk by Quinlan’s",
+      52.058574,
+      -9.507971,
+      "Restoran · Azize Meryem Katedrali, Killarney ile arası yürüyerek 870 m."
+     ],
+     [
+      "The Flesk Restaurant",
+      52.058403,
+      -9.509147,
+      "Restoran · Azize Meryem Katedrali, Killarney ile arası yürüyerek 790 m."
+     ],
+     [
+      "Hannigan’s Bar & Restaurant",
+      52.057938,
+      -9.507564,
+      "Restoran · Azize Meryem Katedrali, Killarney ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "The Tan Yard",
+      52.057535,
+      -9.508505,
+      "Restoran · Azize Meryem Katedrali, Killarney ile arası yürüyerek 970 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Deenagh Lodge",
+      52.058988,
+      -9.520459,
+      "Kafe · Azize Meryem Katedrali, Killarney ile arası yürüyerek 220 m."
+     ],
+     [
+      "noelle’s retro café",
+      52.059208,
+      -9.509088,
+      "Kafe · Azize Meryem Katedrali, Killarney ile arası yürüyerek 710 m."
+     ],
+     [
+      "Gino’s Gelato",
+      52.058632,
+      -9.509255,
+      "Dondurmacı · Azize Meryem Katedrali, Killarney ile arası yürüyerek 790 m."
+     ],
+     [
+      "Luna Coffee + Wine",
+      52.05795,
+      -9.507459,
+      "Kafe · Azize Meryem Katedrali, Killarney ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Torc Şelalesi",
+      52.003116,
+      -9.505601,
+      "Seyir noktası · Azize Meryem Katedrali, Killarney ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "Ladies View",
+      51.96745,
+      -9.592892,
+      "Seyir noktası · Torc Şelalesi ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Dunloe Geçidi",
+      52.008715,
+      -9.643011,
+      "Seyir noktası · Azize Meryem Katedrali, Killarney ile arası arabayla 15,7 km."
+     ],
+     [
+      "Suların Buluştuğu Yer",
+      52.009145,
+      -9.549225,
+      "Su kıyısı · Torc Şelalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "O’Sullivan Şelalesi",
+      52.037678,
+      -9.582021,
+      "Seyir noktası · Azize Meryem Katedrali, Killarney ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Dunloe Başı Seyir Noktası",
+      51.994395,
+      -9.644125,
+      "Seyir noktası · Azize Meryem Katedrali, Killarney ile arası arabayla 17,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Killarney Evi ve Bahçeleri",
+      52.056111,
+      -9.511545,
+      "Bahçe · Azize Meryem Katedrali, Killarney ile arası yürüyerek 840 m."
+     ],
+     [
+      "Killarney Millî Parkı",
+      52.00186,
+      -9.5546,
+      "Doğa alanı · Torc Şelalesi ile kuş uçuşu yaklaşık 3,4 km mesafede."
+     ],
+     [
+      "Maurice O’Donoghue Anı Parkı",
+      52.048449,
+      -9.506835,
+      "Park · Azize Meryem Katedrali, Killarney ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Dungeon Bookshop",
+      52.059748,
+      -9.506246,
+      "Kitapçı · Azize Meryem Katedrali, Killarney ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Quills Irish Gift Shop",
+      52.059692,
+      -9.509564,
+      "Hediyelik eşya · Azize Meryem Katedrali, Killarney ile arası yürüyerek 770 m."
+     ],
+     [
+      "Olde Sweet Shop",
+      52.058754,
+      -9.507722,
+      "Şekerleme dükkânı · Azize Meryem Katedrali, Killarney ile arası yürüyerek 890 m."
+     ],
+     [
+      "Killarney Outlet Centre",
+      52.059603,
+      -9.502905,
+      "Alışveriş merkezi · Azize Meryem Katedrali, Killarney ile arası yürüyerek 1,3 km."
      ]
     ]
    ]

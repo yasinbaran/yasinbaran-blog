@@ -740,5 +740,243 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Linz",
+  "about": "Tuna kıyısındaki barok meydanını medya sanatı ve çağdaş müzelerle buluşturan sanayi ve kültür kenti.",
+  "tour": [
+   "Linz Kutsal Üçleme Sütunu",
+   "Lentos Sanat Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Linz Kutsal Üçleme Sütunu",
+      48.305849,
+      14.286438,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Linz Yeni Katedrali",
+      48.300247,
+      14.286015,
+      "İbadethane · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 810 m."
+     ],
+     [
+      "Linz Eski Katedrali",
+      48.30509,
+      14.288143,
+      "İbadethane · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 210 m."
+     ],
+     [
+      "Linz Eski Belediye Binası",
+      48.306047,
+      14.287274,
+      "Tarihî yapı · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 110 m."
+     ],
+     [
+      "Linz Landhaus",
+      48.304115,
+      14.285494,
+      "Tarihî yapı · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 280 m."
+     ],
+     [
+      "Linz Martinskirche",
+      48.30456,
+      14.27967,
+      "İbadethane · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 710 m."
+     ],
+     [
+      "Linz Kale Müzesi",
+      48.305303,
+      14.2828,
+      "Müze · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 390 m."
+     ],
+     [
+      "Lentos Sanat Müzesi",
+      48.308545,
+      14.288796,
+      "Müze · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 460 m."
+     ],
+     [
+      "Ars Electronica Center",
+      48.30993,
+      14.284708,
+      "Müze · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 580 m."
+     ],
+     [
+      "Nordico Kent Müzesi",
+      48.304108,
+      14.291475,
+      "Müze · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 620 m."
+     ],
+     [
+      "Francisco Carolinum",
+      48.305864,
+      14.293768,
+      "Tarihî yapı · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 820 m."
+     ],
+     [
+      "StifterHaus",
+      48.307577,
+      14.28821,
+      "Gezi noktası · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 310 m."
+     ],
+     [
+      "OK Linz Kültür Evi",
+      48.302865,
+      14.290513,
+      "Gezi noktası · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 590 m."
+     ],
+     [
+      "voestalpine Stahlwelt",
+      48.276913,
+      14.319982,
+      "Müze · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Pöstlingberg Tramvayı Müzesi",
+      48.310966,
+      14.276522,
+      "Müze · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fischerhäusl",
+      48.30894,
+      14.282303,
+      "Restoran · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 810 m."
+     ],
+     [
+      "Klosterhof",
+      48.302206,
+      14.289387,
+      "Restoran · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 530 m."
+     ],
+     [
+      "Pöstlingberg Schlössl",
+      48.323296,
+      14.257817,
+      "Restoran · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Gösser Keller",
+      48.305591,
+      14.287841,
+      "Restoran · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 210 m."
+     ],
+     [
+      "Petite Beirut",
+      48.305793,
+      14.285006,
+      "Restoran · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 130 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Traxlmayr",
+      48.304345,
+      14.28717,
+      "Kafe · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 220 m."
+     ],
+     [
+      "Cafe Meier",
+      48.306633,
+      14.28916,
+      "Kafe · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 280 m."
+     ],
+     [
+      "Cafe Viele Leute",
+      48.306603,
+      14.28861,
+      "Kafe · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pöstlingberg Kilisesi ve Seyir Terası",
+      48.324008,
+      14.258282,
+      "Seyir noktası · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Nibelungen Köprüsü",
+      48.308244,
+      14.284839,
+      "Tarihî yapı · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 290 m."
+     ],
+     [
+      "Linz Mağara Treni",
+      48.324187,
+      14.256439,
+      "Seyir noktası · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Donaulände Tuna Parkı",
+      48.311982,
+      14.293378,
+      "Park · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 970 m."
+     ],
+     [
+      "Linz Botanik Bahçesi",
+      48.296419,
+      14.276445,
+      "Bahçe · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Linz Volksgarten",
+      48.295005,
+      14.291743,
+      "Park · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Linz Hauptplatz Pazarı",
+      48.305476,
+      14.286551,
+      "Pazar · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 40 m."
+     ],
+     [
+      "Alex - Eine Buchhandlung",
+      48.305067,
+      14.286508,
+      "Kitapçı · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 150 m."
+     ],
+     [
+      "Passage City Center",
+      48.30302,
+      14.289909,
+      "Alışveriş merkezi · Linz Kutsal Üçleme Sütunu ile arası yürüyerek 650 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

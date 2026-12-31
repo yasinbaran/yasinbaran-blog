@@ -1252,5 +1252,499 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Montrö",
+  "about": "Chillon Kalesi, göl kıyısı yürüyüş yolu ve caz festivaliyle Cenevre Gölü’nün palmiyeli tatil kenti.",
+  "tour": [
+   "Queen: The Studio Experience",
+   "Freddie Mercury Heykeli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Queen: The Studio Experience",
+      46.429668,
+      6.912032,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chillon Kalesi",
+      46.414244,
+      6.927599,
+      "Tarihî yapı · Queen: The Studio Experience ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Montrö Müzesi",
+      46.434104,
+      6.913726,
+      "Müze · Queen: The Studio Experience ile arası yürüyerek 740 m."
+     ],
+     [
+      "Saint-Vincent Kilisesi, Montrö",
+      46.431334,
+      6.918853,
+      "İbadethane · Queen: The Studio Experience ile arası yürüyerek 970 m."
+     ],
+     [
+      "Fort de Chillon",
+      46.414456,
+      6.92885,
+      "Müze · Queen: The Studio Experience ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Châtelard Şatosu",
+      46.447468,
+      6.899134,
+      "Tarihî yapı · Queen: The Studio Experience ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Chaplin’s World Müzesi",
+      46.475808,
+      6.852168,
+      "Müze · Queen: The Studio Experience ile arası yürüyerek 9,0 km."
+     ],
+     [
+      "Alimentarium Beslenme Müzesi",
+      46.458317,
+      6.846436,
+      "Müze · Chaplin’s World Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Jenisch Müzesi",
+      46.461548,
+      6.845338,
+      "Müze · Chaplin’s World Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "İsviçre Fotoğraf Makinesi Müzesi",
+      46.459351,
+      6.842957,
+      "Müze · Chaplin’s World Müzesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "İsviçre Oyun Müzesi",
+      46.452685,
+      6.854727,
+      "Müze · Chaplin’s World Müzesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Blonay Şatosu",
+      46.469551,
+      6.890111,
+      "Tarihî yapı · Chaplin’s World Müzesi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Vevey Tarih Müzesi",
+      46.458199,
+      6.848838,
+      "Müze · Chaplin’s World Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Swiss Vapeur Minyatür Tren Parkı",
+      46.384772,
+      6.85724,
+      "Gezi noktası · Queen: The Studio Experience ile arası yürüyerek 8,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Rouvenaz",
+      46.433436,
+      6.910426,
+      "Restoran · Queen: The Studio Experience ile arası yürüyerek 580 m."
+     ],
+     [
+      "Café du Globe",
+      46.431264,
+      6.911364,
+      "Restoran · Queen: The Studio Experience ile arası yürüyerek 260 m."
+     ],
+     [
+      "Chez Gaston",
+      46.430472,
+      6.909515,
+      "Restoran · Queen: The Studio Experience ile arası yürüyerek 240 m."
+     ],
+     [
+      "Restaurant 45",
+      46.43594,
+      6.909833,
+      "Restoran · Queen: The Studio Experience ile arası yürüyerek 810 m."
+     ],
+     [
+      "Hanabi",
+      46.436338,
+      6.909556,
+      "Restoran · Queen: The Studio Experience ile arası yürüyerek 860 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gelateria Bellamia",
+      46.433087,
+      6.909713,
+      "Dondurmacı · Queen: The Studio Experience ile arası yürüyerek 510 m."
+     ],
+     [
+      "Amorino",
+      46.432098,
+      6.910458,
+      "Dondurmacı · Queen: The Studio Experience ile arası yürüyerek 330 m."
+     ],
+     [
+      "Mayfair House",
+      46.434424,
+      6.910204,
+      "Kafe · Queen: The Studio Experience ile arası yürüyerek 680 m."
+     ],
+     [
+      "c’CHocolat",
+      46.435419,
+      6.909829,
+      "Kafe · Queen: The Studio Experience ile arası yürüyerek 780 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Freddie Mercury Heykeli",
+      46.432755,
+      6.909514,
+      "Anıt · Queen: The Studio Experience ile arası yürüyerek 510 m."
+     ],
+     [
+      "Rochers-de-Naye",
+      46.431819,
+      6.976051,
+      "Tepe · Queen: The Studio Experience ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Chillon Kalesi Plajı",
+      46.415804,
+      6.927536,
+      "Plaj · Queen: The Studio Experience ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Naye Mağaraları",
+      46.438202,
+      6.988276,
+      "Mağara · Queen: The Studio Experience ile arası arabayla 14,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mannerheim Parkı",
+      46.426277,
+      6.92223,
+      "Park · Queen: The Studio Experience ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Montrö Gül Parkı",
+      46.427293,
+      6.922891,
+      "Park · Queen: The Studio Experience ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Verte-Rive Parkı",
+      46.43994,
+      6.89572,
+      "Park · Queen: The Studio Experience ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Grangettes Doğa Koruma Alanı",
+      46.387975,
+      6.889945,
+      "Doğa alanı · Queen: The Studio Experience ile arası yürüyerek 7,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Montrö Kapalı Pazarı",
+      46.432263,
+      6.909745,
+      "Pazar · Queen: The Studio Experience ile arası yürüyerek 530 m."
+     ],
+     [
+      "Forum Montreux",
+      46.431425,
+      6.909784,
+      "Alışveriş merkezi · Queen: The Studio Experience ile arası yürüyerek 270 m."
+     ],
+     [
+      "L’Exotique",
+      46.432251,
+      6.910473,
+      "Hediyelik eşya · Queen: The Studio Experience ile arası yürüyerek 340 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lugano",
+  "about": "Palmiyeli göl kıyısı, İtalyan havası ve çevresindeki seyir tepeleriyle Ticino’nun en büyük kenti.",
+  "tour": [
+   "San Lorenzo Katedrali, Lugano",
+   "Ciani Parkı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "San Lorenzo Katedrali, Lugano",
+      46.004595,
+      8.948579,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santa Maria degli Angioli Kilisesi",
+      45.999998,
+      8.949009,
+      "İbadethane · San Lorenzo Katedrali, Lugano ile arası yürüyerek 770 m."
+     ],
+     [
+      "LAC Lugano Sanat ve Kültür Merkezi",
+      45.999419,
+      8.948161,
+      "Gezi noktası · San Lorenzo Katedrali, Lugano ile arası yürüyerek 890 m."
+     ],
+     [
+      "İtalyan İsviçresi Sanat Müzesi (MASI)",
+      45.999155,
+      8.948178,
+      "Müze · San Lorenzo Katedrali, Lugano ile arası yürüyerek 920 m."
+     ],
+     [
+      "Villa Ciani",
+      46.00463,
+      8.956542,
+      "Tarihî yapı · San Lorenzo Katedrali, Lugano ile arası yürüyerek 800 m."
+     ],
+     [
+      "Ticino Doğa Tarihi Müzesi",
+      46.004141,
+      8.960631,
+      "Müze · San Lorenzo Katedrali, Lugano ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Lugano Kültürler Müzesi",
+      45.996349,
+      8.946647,
+      "Müze · San Lorenzo Katedrali, Lugano ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "San Rocco Kilisesi, Lugano",
+      46.004577,
+      8.95394,
+      "İbadethane · San Lorenzo Katedrali, Lugano ile arası yürüyerek 580 m."
+     ],
+     [
+      "Hermann Hesse Müzesi",
+      45.982967,
+      8.918843,
+      "Müze · San Lorenzo Katedrali, Lugano ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "İsviçre Gümrük Müzesi",
+      45.999366,
+      9.021017,
+      "Müze · San Lorenzo Katedrali, Lugano ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Alprose Çikolata Müzesi",
+      45.97422,
+      8.872077,
+      "Müze · San Lorenzo Katedrali, Lugano ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Madonna dei Ghirli Kutsal Alanı",
+      45.963168,
+      8.968939,
+      "İbadethane · San Lorenzo Katedrali, Lugano ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Swissminiatur",
+      45.953539,
+      8.95069,
+      "Gezi noktası · San Lorenzo Katedrali, Lugano ile arası yürüyerek 7,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Tinera",
+      46.004108,
+      8.950766,
+      "Restoran · San Lorenzo Katedrali, Lugano ile arası yürüyerek 340 m."
+     ],
+     [
+      "Bottegone del vino",
+      46.004181,
+      8.951994,
+      "Restoran · San Lorenzo Katedrali, Lugano ile arası yürüyerek 470 m."
+     ],
+     [
+      "Ristorante Commercianti",
+      46.004832,
+      8.950913,
+      "Restoran · San Lorenzo Katedrali, Lugano ile arası yürüyerek 310 m."
+     ],
+     [
+      "Cantinone",
+      46.005044,
+      8.950068,
+      "Restoran · San Lorenzo Katedrali, Lugano ile arası yürüyerek 220 m."
+     ],
+     [
+      "Osteria Trani",
+      46.005169,
+      8.949184,
+      "Restoran · San Lorenzo Katedrali, Lugano ile arası yürüyerek 140 m."
+     ],
+     [
+      "Spaghetti Store",
+      46.002571,
+      8.950295,
+      "Restoran · San Lorenzo Katedrali, Lugano ile arası yürüyerek 500 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Vanini",
+      46.00404,
+      8.951292,
+      "Kafe · San Lorenzo Katedrali, Lugano ile arası yürüyerek 380 m."
+     ],
+     [
+      "La Gelateria di Lugano",
+      46.002415,
+      8.950581,
+      "Dondurmacı · San Lorenzo Katedrali, Lugano ile arası yürüyerek 560 m."
+     ],
+     [
+      "-9 Gelato",
+      46.005369,
+      8.953363,
+      "Dondurmacı · San Lorenzo Katedrali, Lugano ile arası yürüyerek 500 m."
+     ],
+     [
+      "Mauri",
+      46.004525,
+      8.951998,
+      "Kafe · San Lorenzo Katedrali, Lugano ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Salvatore Dağı",
+      45.977112,
+      8.947302,
+      "Tepe · San Lorenzo Katedrali, Lugano ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Brè Dağı",
+      46.009085,
+      8.98741,
+      "Tepe · San Lorenzo Katedrali, Lugano ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "San Salvatore Müzesi",
+      45.977092,
+      8.947021,
+      "Müze · San Lorenzo Katedrali, Lugano ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ciani Parkı",
+      46.002123,
+      8.961253,
+      "Plaj · San Lorenzo Katedrali, Lugano ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "San Grato Parkı",
+      45.95019,
+      8.931408,
+      "Park · San Lorenzo Katedrali, Lugano ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Florida Parkı, Lugano",
+      45.994649,
+      8.944195,
+      "Park · San Lorenzo Katedrali, Lugano ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Tassino Parkı",
+      46.000803,
+      8.945815,
+      "Park · San Lorenzo Katedrali, Lugano ile arası yürüyerek 920 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Läderach",
+      46.004707,
+      8.950534,
+      "Şekerleme dükkânı · San Lorenzo Katedrali, Lugano ile arası yürüyerek 310 m."
+     ],
+     [
+      "Manor",
+      46.005018,
+      8.950457,
+      "Alışveriş merkezi · San Lorenzo Katedrali, Lugano ile arası yürüyerek 230 m."
+     ],
+     [
+      "Wega",
+      46.001635,
+      8.949707,
+      "Kitapçı · San Lorenzo Katedrali, Lugano ile arası yürüyerek 580 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

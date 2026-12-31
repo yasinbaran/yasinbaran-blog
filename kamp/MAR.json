@@ -15,5 +15,6 @@
 {"name": "Camping Les Oliviers", "kind": "Kamp", "at": [31.53265, -9.54753], "near": {"Essaouira": 21.3}, "yol": {"Essaouira": 24.6}},
 {"name": "Camping Miramonte", "kind": "Kamp", "at": [35.79126, -5.83232], "near": {"Tanca": 1.9}, "yol": {"Tanca": 2.3}},
 {"name": "Camping Aourir", "kind": "Kamp", "at": [30.49495, -9.62299], "near": {"Agadir": 8.5}, "yol": {"Agadir": 18.4}},
-{"name": "Camping Paradis Nomade", "kind": "Kamp", "at": [30.47535, -9.46557], "near": {"Agadir": 14.0}, "yol": {"Agadir": 20.6}}
+{"name": "Camping Paradis Nomade", "kind": "Kamp", "at": [30.47535, -9.46557], "near": {"Agadir": 14.0}, "yol": {"Agadir": 20.6}},
+{"name": "Camp Zerhoun Bellevue", "kind": "Kamp ve karavan", "at": [34.01471, -5.56201], "near": {"Meknes": 13.3}, "yol": {"Meknes": 16.6}}
 ]

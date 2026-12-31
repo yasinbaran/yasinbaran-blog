@@ -2168,5 +2168,475 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Jaisalmer",
+  "about": "Thar Çölü’nün ortasında, sarı kumtaşından yaşayan kalesi ve oymalı konaklarıyla Rajasthan’ın altın kenti.",
+  "tour": [
+   "Jaisalmer Kalesi",
+   "Patwon ki Haveli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jaisalmer Kalesi",
+      26.912784,
+      70.912696,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Patwon ki Haveli",
+      26.916258,
+      70.91476,
+      "Tarihî yapı · Jaisalmer Kalesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Nathmal ki Haveli",
+      26.915775,
+      70.912596,
+      "Tarihî yapı · Jaisalmer Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Salim Singh ki Haveli",
+      26.913679,
+      70.916017,
+      "Tarihî yapı · Jaisalmer Kalesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Jaisalmer Jain Tapınakları",
+      26.912069,
+      70.911825,
+      "İbadethane · Jaisalmer Kalesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Jaisalmer Kraliyet Sarayı",
+      26.912809,
+      70.913272,
+      "Müze · Jaisalmer Kalesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Çöl Kültürü ve Folklor Müzesi",
+      26.909509,
+      70.920643,
+      "Müze · Jaisalmer Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jaisalmer Savaş Müzesi",
+      26.940806,
+      71.026516,
+      "Müze · Jaisalmer Kalesi ile arası arabayla 12,3 km."
+     ],
+     [
+      "Bada Bagh Anıt Mezarları",
+      26.954902,
+      70.887766,
+      "Anıt · Jaisalmer Kalesi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Kuldhara Hayalet Köyü",
+      26.869877,
+      70.785123,
+      "Tarihî kalıntılar · Jaisalmer Kalesi ile arası arabayla 19,4 km."
+     ],
+     [
+      "Vyas Chhatri Anıtları",
+      26.922356,
+      70.906816,
+      "Tarihî kalıntılar · Jaisalmer Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Lodhruva Jain Tapınağı",
+      26.985301,
+      70.802968,
+      "İbadethane · Jaisalmer Kalesi ile arası arabayla 19,6 km."
+     ],
+     [
+      "Tazia Kulesi",
+      26.915917,
+      70.91045,
+      "Tarihî yapı · Jaisalmer Kalesi ile arası yürüyerek 820 m."
+     ],
+     [
+      "Tilon ki Pol Kapısı",
+      26.90914,
+      70.920911,
+      "Tarihî yapı · Jaisalmer Kalesi ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trio",
+      26.916139,
+      70.910443,
+      "Restoran · Jaisalmer Kalesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Manwar",
+      26.914611,
+      70.909669,
+      "Restoran · Jaisalmer Kalesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Hotel Prince And Restaurant",
+      26.916548,
+      70.908442,
+      "Restoran · Jaisalmer Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sunset Palace Restaurant",
+      26.911767,
+      70.911284,
+      "Restoran · Jaisalmer Kalesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "The big tree",
+      26.91127,
+      70.911226,
+      "Restoran · Jaisalmer Kalesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Shanti the Peace",
+      26.912223,
+      70.914274,
+      "Restoran · Jaisalmer Kalesi ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kuku Coffee Shop",
+      26.914128,
+      70.912173,
+      "Kafe · Jaisalmer Kalesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "Krishna Boulangerie",
+      26.91196,
+      70.912279,
+      "Kafe · Jaisalmer Kalesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Chaisalmer",
+      26.910263,
+      70.912481,
+      "Kafe · Jaisalmer Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Karma Cafe",
+      26.913024,
+      70.913384,
+      "Kafe · Jaisalmer Kalesi ile arası yürüyerek 120 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gadisar Gölü",
+      26.907838,
+      70.921946,
+      "Su kıyısı · Jaisalmer Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Jaisalmer Gün Batımı Noktası",
+      26.919791,
+      70.910993,
+      "Seyir noktası · Jaisalmer Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kale Manzarası, Jaisalmer",
+      26.916992,
+      70.914813,
+      "Seyir noktası · Jaisalmer Kalesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Amar Sagar Gölü",
+      26.932034,
+      70.873169,
+      "Su kıyısı · Jaisalmer Kalesi ile arası yürüyerek 5,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bellissimafort Shop",
+      26.913152,
+      70.91189,
+      "Hediyelik eşya · Jaisalmer Kalesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Desert Handicraft Emporium",
+      26.915933,
+      70.911765,
+      "Hediyelik eşya · Jaisalmer Kalesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Dhanraj Ranmal Bhatia",
+      26.914286,
+      70.913914,
+      "Şekerleme dükkânı · Jaisalmer Kalesi ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Akal Fosil Ormanı Parkı",
+      26.825,
+      71.04,
+      "Park · Jaisalmer Kalesi ile arası arabayla 17,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rishikesh",
+  "about": "Ganj’ın dağlardan çıktığı yerde asma köprüleri, aşramları ve akşam ayinleriyle yoganın başkenti.",
+  "tour": [
+   "Triveni Ghat",
+   "Bharat Mandir Tapınağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Triveni Ghat",
+      30.103275,
+      78.302112,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Beatles Aşramı",
+      30.112552,
+      78.312231,
+      "Gezi noktası · Triveni Ghat ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Parmarth Niketan Aşramı",
+      30.118589,
+      78.313273,
+      "İbadethane · Triveni Ghat ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Tera Manzil Tapınağı",
+      30.12655,
+      78.331079,
+      "İbadethane · Triveni Ghat ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Bharat Mandir Tapınağı",
+      30.10611,
+      78.30203,
+      "İbadethane · Triveni Ghat ile arası yürüyerek 490 m."
+     ],
+     [
+      "Neelkanth Mahadev Tapınağı",
+      30.081121,
+      78.340863,
+      "İbadethane · Triveni Ghat ile arası arabayla 25,9 km."
+     ],
+     [
+      "Kunjapuri Devi Tapınağı",
+      30.174124,
+      78.314419,
+      "İbadethane · Triveni Ghat ile arası arabayla 28,0 km."
+     ],
+     [
+      "Swarg Ashram",
+      30.118551,
+      78.313816,
+      "Gezi noktası · Triveni Ghat ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Gita Bhawan",
+      30.121831,
+      78.314466,
+      "Gezi noktası · Triveni Ghat ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Sivananda Aşramı",
+      30.125072,
+      78.313126,
+      "İbadethane · Triveni Ghat ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rajastanee Rishkesh",
+      30.105507,
+      78.297451,
+      "Restoran · Triveni Ghat ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Moon Dance",
+      30.120666,
+      78.31646,
+      "Restoran · Triveni Ghat ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Ram Jhula Restaurant",
+      30.123036,
+      78.317156,
+      "Restoran · Triveni Ghat ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "La Tavoli Te",
+      30.128587,
+      78.320807,
+      "Restoran · Triveni Ghat ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "The Rishikesh Bites",
+      30.128629,
+      78.321546,
+      "Restoran · Triveni Ghat ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Jai Hind Dhaba",
+      30.128016,
+      78.322224,
+      "Restoran · Triveni Ghat ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Honey Hut",
+      30.120367,
+      78.31246,
+      "Kafe · Triveni Ghat ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Oasis cafe",
+      30.120101,
+      78.317357,
+      "Kafe · Triveni Ghat ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Divine cafe and bakery",
+      30.127313,
+      78.324787,
+      "Kafe · Triveni Ghat ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Hideout cafe",
+      30.095941,
+      78.288323,
+      "Kafe · Triveni Ghat ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lakshman Jhula Köprüsü",
+      30.126361,
+      78.329889,
+      "Tarihî yapı · Triveni Ghat ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Ram Jhula Köprüsü",
+      30.123328,
+      78.314518,
+      "Tarihî yapı · Triveni Ghat ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Janki Jhula Köprüsü",
+      30.116429,
+      78.308727,
+      "Tarihî yapı · Triveni Ghat ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Neer Garh Şelalesi",
+      30.143076,
+      78.340577,
+      "Seyir noktası · Triveni Ghat ile arası arabayla 8,4 km."
+     ],
+     [
+      "Meditasyon Plajı",
+      30.124855,
+      78.322508,
+      "Plaj · Triveni Ghat ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Rishikesh Seyir Noktası",
+      30.152856,
+      78.295747,
+      "Seyir noktası · Triveni Ghat ile arası arabayla 17,8 km."
+     ],
+     [
+      "Shivpuri Rafting Kıyısı",
+      30.138076,
+      78.392172,
+      "Su kıyısı · Triveni Ghat ile arası arabayla 17,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rajaji Millî Parkı",
+      30.109837,
+      78.332606,
+      "Doğa alanı · Triveni Ghat ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Rishikesh Şifalı Bitkiler Parkı",
+      30.125139,
+      78.295592,
+      "Park · Triveni Ghat ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Yoga books",
+      30.131535,
+      78.320877,
+      "Kitapçı · Triveni Ghat ile arası arabayla 4,8 km."
+     ],
+     [
+      "Rishikesh Meyve ve Sebze Pazarı",
+      30.105992,
+      78.297828,
+      "Pazar · Triveni Ghat ile arası yürüyerek 980 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

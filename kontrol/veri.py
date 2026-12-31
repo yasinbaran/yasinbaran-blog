@@ -84,7 +84,7 @@ def guides():
 
 
 # Şehrin asıl gezilme nedeni olan, bilerek eklenmiş uzak duraklar.
-UZAK = {'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük'}
+UZAK = {'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük', 'Akumal Plajı'}
 
 
 def cities(code, guide, where):

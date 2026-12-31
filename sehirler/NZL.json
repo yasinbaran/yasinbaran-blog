@@ -723,7 +723,7 @@
       "Whakarewarewa Conservation Park",
       -38.186,
       176.324,
-      "Park · Rotorua Museum ile arası yürüyerek 10,7 km."
+      "Park · Rotorua Museum ile arası arabayla 16,0 km."
      ]
     ]
    ],
@@ -748,6 +748,274 @@
       -38.136717,
       176.249853,
       "Pazar · Rotorua Museum ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dunedin",
+  "about": "İskoç mirası, Viktorya binaları ve yarımadasındaki albatros kolonileriyle Yeni Zelanda’nın güney kenti.",
+  "tour": [
+   "Dunedin Tren İstasyonu",
+   "Toitū Otago Yerleşimciler Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dunedin Tren İstasyonu",
+      -45.875256,
+      170.508993,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Toitū Otago Yerleşimciler Müzesi",
+      -45.877214,
+      170.505968,
+      "Müze · Dunedin Tren İstasyonu ile arası yürüyerek 370 m."
+     ],
+     [
+      "Tūhura Otago Müzesi",
+      -45.865614,
+      170.510793,
+      "Müze · Dunedin Tren İstasyonu ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Dunedin Sanat Galerisi",
+      -45.874507,
+      170.502759,
+      "Müze · Dunedin Tren İstasyonu ile arası yürüyerek 560 m."
+     ],
+     [
+      "Larnach Kalesi",
+      -45.861787,
+      170.627297,
+      "Tarihî yapı · Dunedin Tren İstasyonu ile arası arabayla 14,2 km."
+     ],
+     [
+      "Olveston Tarihî Evi",
+      -45.866192,
+      170.502474,
+      "Tarihî yapı · Dunedin Tren İstasyonu ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Otago Birinci Kilisesi",
+      -45.876025,
+      170.504756,
+      "İbadethane · Dunedin Tren İstasyonu ile arası yürüyerek 530 m."
+     ],
+     [
+      "Aziz Paul Katedrali, Dunedin",
+      -45.873553,
+      170.502459,
+      "İbadethane · Dunedin Tren İstasyonu ile arası yürüyerek 680 m."
+     ],
+     [
+      "Baldwin Caddesi",
+      -45.850124,
+      170.535444,
+      "Gezi noktası · Dunedin Tren İstasyonu ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Dunedin Gazhane Müzesi",
+      -45.893198,
+      170.502497,
+      "Müze · Dunedin Tren İstasyonu ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Aziz Yusuf Katedrali, Dunedin",
+      -45.874471,
+      170.498066,
+      "İbadethane · Dunedin Tren İstasyonu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Speight’s Bira Fabrikası",
+      -45.876902,
+      170.500221,
+      "Gezi noktası · Dunedin Tren İstasyonu ile arası yürüyerek 850 m."
+     ],
+     [
+      "Regent Tiyatrosu, Dunedin",
+      -45.874772,
+      170.504283,
+      "Tarihî yapı · Dunedin Tren İstasyonu ile arası yürüyerek 470 m."
+     ],
+     [
+      "Port Chalmers Denizcilik Müzesi",
+      -45.815002,
+      170.623109,
+      "Müze · Dunedin Tren İstasyonu ile arası arabayla 13,5 km."
+     ],
+     [
+      "Knox Kilisesi, Dunedin",
+      -45.867288,
+      170.507128,
+      "İbadethane · Dunedin Tren İstasyonu ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Emerson’s Brewery",
+      -45.870488,
+      170.516775,
+      "Restoran · Dunedin Tren İstasyonu ile arası yürüyerek 860 m."
+     ],
+     [
+      "Vault 21",
+      -45.874638,
+      170.503837,
+      "Restoran · Dunedin Tren İstasyonu ile arası yürüyerek 490 m."
+     ],
+     [
+      "Biggie’s",
+      -45.874498,
+      170.504507,
+      "Restoran · Dunedin Tren İstasyonu ile arası yürüyerek 420 m."
+     ],
+     [
+      "The Jitsu",
+      -45.87463,
+      170.504911,
+      "Restoran · Dunedin Tren İstasyonu ile arası yürüyerek 390 m."
+     ],
+     [
+      "Taste of Tandoor",
+      -45.874196,
+      170.501609,
+      "Restoran · Dunedin Tren İstasyonu ile arası yürüyerek 770 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Perc",
+      -45.874279,
+      170.504664,
+      "Kafe · Dunedin Tren İstasyonu ile arası yürüyerek 430 m."
+     ],
+     [
+      "Maggie’s",
+      -45.874943,
+      170.507097,
+      "Kafe · Dunedin Tren İstasyonu ile arası yürüyerek 230 m."
+     ],
+     [
+      "Gelato Junkie",
+      -45.874026,
+      170.50439,
+      "Dondurmacı · Dunedin Tren İstasyonu ile arası yürüyerek 480 m."
+     ],
+     [
+      "Charlie Sparrow",
+      -45.87394,
+      170.502525,
+      "Kafe · Dunedin Tren İstasyonu ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kraliyet Albatros Merkezi",
+      -45.776126,
+      170.728536,
+      "Gezi noktası · Dunedin Tren İstasyonu ile arası arabayla 30,6 km."
+     ],
+     [
+      "Tunnel Plajı",
+      -45.920322,
+      170.460599,
+      "Plaj · Dunedin Tren İstasyonu ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "Signal Hill Seyir Noktası",
+      -45.849858,
+      170.559569,
+      "Tepe · Dunedin Tren İstasyonu ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Organ Pipes Kayalıkları",
+      -45.808012,
+      170.566844,
+      "Seyir noktası · Dunedin Tren İstasyonu ile arası arabayla 11,0 km."
+     ],
+     [
+      "St Clair Plajı",
+      -45.911826,
+      170.490703,
+      "Plaj · Dunedin Tren İstasyonu ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Sandfly Koyu",
+      -45.896709,
+      170.646785,
+      "Plaj · Dunedin Tren İstasyonu ile arası arabayla 14,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lan Yuan Çin Bahçesi",
+      -45.87822,
+      170.505501,
+      "Bahçe · Dunedin Tren İstasyonu ile arası yürüyerek 590 m."
+     ],
+     [
+      "Dunedin Botanik Bahçesi",
+      -45.858274,
+      170.521326,
+      "Bahçe · Dunedin Tren İstasyonu ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Woodhaugh Bahçeleri",
+      -45.854517,
+      170.510855,
+      "Bahçe · Dunedin Tren İstasyonu ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Orokonui Ekolojik Koruma Alanı",
+      -45.776745,
+      170.603659,
+      "Doğa alanı · Dunedin Tren İstasyonu ile arası arabayla 18,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hard to Find",
+      -45.876569,
+      170.503197,
+      "Kitapçı · Dunedin Tren İstasyonu ile arası yürüyerek 590 m."
+     ],
+     [
+      "The Scottish Shop",
+      -45.87444,
+      170.505202,
+      "Hediyelik eşya · Dunedin Tren İstasyonu ile arası yürüyerek 390 m."
+     ],
+     [
+      "Otago Çiftçi Pazarı",
+      -45.874401,
+      170.510105,
+      "Pazar · Dunedin Tren İstasyonu ile arası yürüyerek 130 m."
      ]
     ]
    ]

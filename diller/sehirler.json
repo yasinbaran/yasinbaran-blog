@@ -425,5 +425,18 @@
 "CHN/Guangzhou": ["Guangzhou", "Cantón", "Guangzhou", "Cantão", "Canton"],
 "VNM/Sapa": ["Sapa", "Sapa", "Sa Pa", "Sapa", "Sapa"],
 "EGY/Şarm El-Şeyh": ["Sharm El Sheikh", "Sharm el-Sheij", "Scharm El-Scheich", "Sharm el-Sheikh", "Sharm el-Sheikh"],
-"MAR/Tanca": ["Tangier", "Tánger", "Tanger", "Tânger", "Tangeri"]
+"MAR/Tanca": ["Tangier", "Tánger", "Tanger", "Tânger", "Tangeri"],
+"CZE/Kutná Hora": ["Kutná Hora", "Kutná Hora", "Kuttenberg", "Kutná Hora", "Kutná Hora"],
+"CHE/Montrö": ["Montreux", "Montreux", "Montreux", "Montreux", "Montreux"],
+"ROU/Timişoara": ["Timișoara", "Timișoara", "Timișoara", "Timișoara", "Timișoara"],
+"HRV/Pula": ["Pula", "Pula", "Pula", "Pula", "Pola"],
+"HRV/Šibenik": ["Šibenik", "Šibenik", "Šibenik", "Šibenik", "Sebenico"],
+"HRV/Hvar": ["Hvar", "Hvar", "Hvar", "Hvar", "Lesina"],
+"BGR/Nesebır": ["Nessebar", "Nesebar", "Nessebar", "Nessebar", "Nesebar"],
+"GRC/Nakşa": ["Naxos", "Naxos", "Naxos", "Naxos", "Nasso"],
+"GRC/Zakintos": ["Zakynthos", "Zacinto", "Zakynthos", "Zakynthos", "Zante"],
+"CHN/Nanjing": ["Nanjing", "Nankín", "Nanjing", "Nanquim", "Nanchino"],
+"MAR/Meknes": ["Meknes", "Mequinez", "Meknès", "Mequinez", "Meknès"],
+"TUN/Cerbe": ["Djerba", "Yerba", "Djerba", "Djerba", "Gerba"],
+"CAN/Victoria (Kanada)": ["Victoria (Canada)", "Victoria (Canadá)", "Victoria (Kanada)", "Victoria (Canadá)", "Victoria (Canada)"]
 }

@@ -1544,5 +1544,1047 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Belfast",
+  "about": "Titanic’in yapıldığı tersaneleri, duvar resimleri ve pub kültürüyle Kuzey İrlanda’nın başkenti.",
+  "tour": [
+   "Belfast Belediye Binası",
+   "Albert Saat Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Belfast Belediye Binası",
+      54.596445,
+      -5.929967,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Titanic Belfast",
+      54.608125,
+      -5.909916,
+      "Gezi noktası · Belfast Belediye Binası ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "SS Nomadic",
+      54.606353,
+      -5.911146,
+      "Gezi noktası · Belfast Belediye Binası ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "HMS Caroline",
+      54.613887,
+      -5.902594,
+      "Gezi noktası · Belfast Belediye Binası ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Crumlin Road Hapishanesi",
+      54.609536,
+      -5.942167,
+      "Müze · Belfast Belediye Binası ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Ulster Müzesi",
+      54.582305,
+      -5.935336,
+      "Müze · Belfast Belediye Binası ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Albert Saat Kulesi",
+      54.600861,
+      -5.92437,
+      "Anıt · Belfast Belediye Binası ile arası yürüyerek 730 m."
+     ],
+     [
+      "Barış Duvarı",
+      54.601048,
+      -5.956839,
+      "Gezi noktası · Belfast Belediye Binası ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Azize Anne Katedrali, Belfast",
+      54.60279,
+      -5.928639,
+      "İbadethane · Belfast Belediye Binası ile arası yürüyerek 820 m."
+     ],
+     [
+      "Belfast Büyük Opera Binası",
+      54.595379,
+      -5.93519,
+      "Tarihî yapı · Belfast Belediye Binası ile arası yürüyerek 510 m."
+     ],
+     [
+      "Kuzey İrlanda Savaş Anıtı Müzesi",
+      54.602449,
+      -5.928071,
+      "Müze · Belfast Belediye Binası ile arası yürüyerek 840 m."
+     ],
+     [
+      "Eileen Hickey Cumhuriyetçi Tarih Müzesi",
+      54.599733,
+      -5.950568,
+      "Müze · Belfast Belediye Binası ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "W5 Bilim Merkezi",
+      54.604647,
+      -5.915006,
+      "Müze · Belfast Belediye Binası ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Aziz Malachy Kilisesi",
+      54.594261,
+      -5.926803,
+      "İbadethane · Belfast Belediye Binası ile arası yürüyerek 460 m."
+     ],
+     [
+      "Ulster Hall",
+      54.59464,
+      -5.930506,
+      "Tarihî yapı · Belfast Belediye Binası ile arası yürüyerek 350 m."
+     ],
+     [
+      "Belfast Barge Müzesi",
+      54.598663,
+      -5.920547,
+      "Müze · Belfast Belediye Binası ile arası yürüyerek 770 m."
+     ],
+     [
+      "Olympic Kızağı",
+      54.609421,
+      -5.908806,
+      "Gezi noktası · Belfast Belediye Binası ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Muddlers Club",
+      54.601483,
+      -5.926882,
+      "Restoran · Belfast Belediye Binası ile arası yürüyerek 780 m."
+     ],
+     [
+      "Yügo",
+      54.596458,
+      -5.932646,
+      "Restoran · Belfast Belediye Binası ile arası yürüyerek 250 m."
+     ],
+     [
+      "Made In Belfast",
+      54.596459,
+      -5.932535,
+      "Restoran · Belfast Belediye Binası ile arası yürüyerek 240 m."
+     ],
+     [
+      "Roam",
+      54.598149,
+      -5.928739,
+      "Restoran · Belfast Belediye Binası ile arası yürüyerek 260 m."
+     ],
+     [
+      "Tony Macaroni",
+      54.598041,
+      -5.926401,
+      "Restoran · Belfast Belediye Binası ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Black Sheep Coffee",
+      54.597244,
+      -5.928573,
+      "Kafe · Belfast Belediye Binası ile arası yürüyerek 150 m."
+     ],
+     [
+      "The Cookie Box",
+      54.599408,
+      -5.930025,
+      "Dondurmacı · Belfast Belediye Binası ile arası yürüyerek 330 m."
+     ],
+     [
+      "Trait",
+      54.596835,
+      -5.934411,
+      "Kafe · Belfast Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Taste Deli",
+      54.595333,
+      -5.930054,
+      "Kafe · Belfast Belediye Binası ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "McArt Kalesi ve Cave Hill",
+      54.647029,
+      -5.948124,
+      "Seyir noktası · Belfast Belediye Binası ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Belfast Kalesi",
+      54.642775,
+      -5.942184,
+      "Tarihî yapı · Belfast Belediye Binası ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Samson ve Goliath Vinçleri",
+      54.60955,
+      -5.897836,
+      "Seyir noktası · Belfast Belediye Binası ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Belfast Botanik Bahçesi",
+      54.581118,
+      -5.931685,
+      "Bahçe · Belfast Belediye Binası ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Palmiye Serası",
+      54.58356,
+      -5.933693,
+      "Bahçe · Belfast Belediye Binası ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Dev’in Halkası",
+      54.540258,
+      -5.950167,
+      "Tarihî kalıntılar · Belfast Belediye Binası ile arası yürüyerek 8,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "St George’s Pazarı",
+      54.595887,
+      -5.922018,
+      "Pazar · Belfast Belediye Binası ile arası yürüyerek 680 m."
+     ],
+     [
+      "Carroll’s Irish Gifts",
+      54.597674,
+      -5.930769,
+      "Hediyelik eşya · Belfast Belediye Binası ile arası yürüyerek 150 m."
+     ],
+     [
+      "Daisies Belfast",
+      54.597254,
+      -5.928296,
+      "Şekerleme dükkânı · Belfast Belediye Binası ile arası yürüyerek 170 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cardiff",
+  "about": "Şehrin ortasındaki kalesi, Viktorya dönemi pasajları ve yenilenen körfeziyle Galler’in başkenti.",
+  "tour": [
+   "Cardiff Kalesi",
+   "Cardiff Ulusal Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cardiff Kalesi",
+      51.482358,
+      -3.181172,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cardiff Ulusal Müzesi",
+      51.485964,
+      -3.177557,
+      "Müze · Cardiff Kalesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Hayvanlar Duvarı",
+      51.481136,
+      -3.183082,
+      "Tarihî yapı · Cardiff Kalesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Vaftizci Yahya Kilisesi, Cardiff",
+      51.480732,
+      -3.178317,
+      "İbadethane · Cardiff Kalesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Aziz David Metropolit Katedrali, Cardiff",
+      51.480929,
+      -3.174061,
+      "İbadethane · Cardiff Kalesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Llandaff Katedrali",
+      51.495734,
+      -3.217836,
+      "İbadethane · Cardiff Kalesi ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Norveç Kilisesi",
+      51.461402,
+      -3.161921,
+      "İbadethane · Cardiff Kalesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Galler Milenyum Merkezi",
+      51.464876,
+      -3.163304,
+      "Gezi noktası · Cardiff Kalesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Pierhead Binası",
+      51.463526,
+      -3.163412,
+      "Tarihî yapı · Cardiff Kalesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Senedd Galler Parlamentosu",
+      51.463653,
+      -3.162483,
+      "Tarihî yapı · Cardiff Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Techniquest Bilim Merkezi",
+      51.462624,
+      -3.16802,
+      "Müze · Cardiff Kalesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Castell Coch",
+      51.53585,
+      -3.254767,
+      "Tarihî yapı · Cardiff Kalesi ile arası yürüyerek 9,2 km."
+     ],
+     [
+      "St Fagans Ulusal Tarih Müzesi",
+      51.486366,
+      -3.268892,
+      "Müze · Cardiff Kalesi ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "New Theatre, Cardiff",
+      51.483604,
+      -3.175516,
+      "Gezi noktası · Cardiff Kalesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Galler Kriket Müzesi",
+      51.487355,
+      -3.192916,
+      "Müze · Cardiff Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Principality Stadyumu",
+      51.478248,
+      -3.182626,
+      "Gezi noktası · Cardiff Kalesi ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cosy Club",
+      51.47961,
+      -3.175953,
+      "Restoran · Cardiff Kalesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Chapel 1877",
+      51.480431,
+      -3.171888,
+      "Restoran · Cardiff Kalesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Mowgli",
+      51.480539,
+      -3.179105,
+      "Restoran · Cardiff Kalesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "The Welsh House",
+      51.480966,
+      -3.180201,
+      "Restoran · Cardiff Kalesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Casanova",
+      51.480011,
+      -3.18073,
+      "Restoran · Cardiff Kalesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Duchess of Delhi",
+      51.464203,
+      -3.165088,
+      "Restoran · Cardiff Kalesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hayes Island Snack Bar",
+      51.47989,
+      -3.17688,
+      "Kafe · Cardiff Kalesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Corner Coffee",
+      51.48055,
+      -3.179851,
+      "Kafe · Cardiff Kalesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Quantum",
+      51.481256,
+      -3.179906,
+      "Kafe · Cardiff Kalesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Caffe Gelato",
+      51.481076,
+      -3.180843,
+      "Dondurmacı · Cardiff Kalesi ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cardiff Körfezi Barajı",
+      51.446739,
+      -3.166351,
+      "Tarihî yapı · Cardiff Kalesi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Mermaid Quay Rıhtımı",
+      51.462847,
+      -3.164615,
+      "Su kıyısı · Cardiff Kalesi ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bute Parkı",
+      51.485056,
+      -3.185697,
+      "Park · Cardiff Kalesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Roath Parkı",
+      51.508752,
+      -3.175124,
+      "Park · Cardiff Kalesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Sophia Bahçeleri",
+      51.485622,
+      -3.190721,
+      "Bahçe · Cardiff Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Alexandra Bahçeleri, Cardiff",
+      51.486576,
+      -3.180424,
+      "Bahçe · Cardiff Kalesi ile arası yürüyerek 700 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cardiff Kapalı Pazarı",
+      51.480153,
+      -3.178654,
+      "Pazar · Cardiff Kalesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Queen’s Arcade",
+      51.481188,
+      -3.177231,
+      "Alışveriş merkezi · Cardiff Kalesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Troutmark Books",
+      51.480882,
+      -3.181122,
+      "Kitapçı · Cardiff Kalesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Castle Welsh Crafts",
+      51.481134,
+      -3.180697,
+      "Hediyelik eşya · Cardiff Kalesi ile arası yürüyerek 150 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bristol",
+  "about": "Asma köprüsü, eski limanı, Banksy’nin duvarları ve müzik sahnesiyle İngiltere’nin güneybatısının yaratıcı kenti.",
+  "tour": [
+   "Bristol Katedrali",
+   "M Shed Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bristol Katedrali",
+      51.451649,
+      -2.600693,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "SS Great Britain Gemisi",
+      51.449158,
+      -2.608392,
+      "Gezi noktası · Bristol Katedrali ile arası yürüyerek 660 m."
+     ],
+     [
+      "Matthew Yelkenlisi",
+      51.447626,
+      -2.599447,
+      "Gezi noktası · Bristol Katedrali ile arası yürüyerek 930 m."
+     ],
+     [
+      "M Shed Müzesi",
+      51.44764,
+      -2.598279,
+      "Müze · Bristol Katedrali ile arası yürüyerek 880 m."
+     ],
+     [
+      "Bristol Müzesi ve Sanat Galerisi",
+      51.456539,
+      -2.605091,
+      "Müze · Bristol Katedrali ile arası yürüyerek 900 m."
+     ],
+     [
+      "St Mary Redcliffe Kilisesi",
+      51.448323,
+      -2.589581,
+      "İbadethane · Bristol Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "We The Curious Bilim Merkezi",
+      51.450409,
+      -2.60052,
+      "Müze · Bristol Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Georgian House Müzesi",
+      51.453856,
+      -2.603283,
+      "Müze · Bristol Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "Red Lodge Müzesi",
+      51.455452,
+      -2.599565,
+      "Müze · Bristol Katedrali ile arası yürüyerek 710 m."
+     ],
+     [
+      "Arnolfini",
+      51.449305,
+      -2.597289,
+      "Gezi noktası · Bristol Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Bristol Old Vic",
+      51.452248,
+      -2.594227,
+      "Tarihî yapı · Bristol Katedrali ile arası yürüyerek 890 m."
+     ],
+     [
+      "John Wesley Şapeli",
+      51.457973,
+      -2.590176,
+      "İbadethane · Bristol Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Temple Kilisesi, Bristol",
+      51.452118,
+      -2.586622,
+      "İbadethane · Bristol Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Underfall Tersanesi",
+      51.44657,
+      -2.617628,
+      "Gezi noktası · Bristol Katedrali ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Royal York Crescent",
+      51.453681,
+      -2.621103,
+      "Tarihî yapı · Bristol Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Glenside Hastane Müzesi",
+      51.483079,
+      -2.541648,
+      "Müze · Bristol Katedrali ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Wake The Tiger",
+      51.446157,
+      -2.566267,
+      "Gezi noktası · Bristol Katedrali ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chez Marcel",
+      51.455617,
+      -2.594149,
+      "Restoran · Bristol Katedrali ile arası yürüyerek 970 m."
+     ],
+     [
+      "Pata Negra",
+      51.453925,
+      -2.595044,
+      "Restoran · Bristol Katedrali ile arası yürüyerek 750 m."
+     ],
+     [
+      "Renato’s Taverna",
+      51.451898,
+      -2.594804,
+      "Restoran · Bristol Katedrali ile arası yürüyerek 700 m."
+     ],
+     [
+      "Three Brothers Burgers",
+      51.452202,
+      -2.592339,
+      "Restoran · Bristol Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "Raj",
+      51.451938,
+      -2.594678,
+      "Restoran · Bristol Katedrali ile arası yürüyerek 710 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Small St. Espresso",
+      51.454875,
+      -2.594281,
+      "Kafe · Bristol Katedrali ile arası yürüyerek 880 m."
+     ],
+     [
+      "Full Court Press",
+      51.455184,
+      -2.593224,
+      "Kafe · Bristol Katedrali ile arası yürüyerek 940 m."
+     ],
+     [
+      "Origin",
+      51.452576,
+      -2.588254,
+      "Kafe · Bristol Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Edna’s Kitchen",
+      51.455517,
+      -2.590583,
+      "Kafe · Bristol Katedrali ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Clifton Asma Köprüsü",
+      51.454969,
+      -2.627807,
+      "Tarihî yapı · Bristol Katedrali ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Cabot Kulesi",
+      51.454029,
+      -2.606818,
+      "Seyir noktası · Bristol Katedrali ile arası yürüyerek 740 m."
+     ],
+     [
+      "Ghyston Mağarası",
+      51.456387,
+      -2.627176,
+      "Mağara · Bristol Katedrali ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Brandon Hill Parkı",
+      51.454097,
+      -2.607182,
+      "Park · Bristol Katedrali ile arası yürüyerek 760 m."
+     ],
+     [
+      "Queen Square, Bristol",
+      51.450519,
+      -2.594678,
+      "Park · Bristol Katedrali ile arası yürüyerek 730 m."
+     ],
+     [
+      "Castle Park, Bristol",
+      51.455529,
+      -2.588541,
+      "Park · Bristol Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Ashton Court Parkı",
+      51.443659,
+      -2.638225,
+      "Park · Bristol Katedrali ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Aziz Nikola Pazarı, Bristol",
+      51.454369,
+      -2.593065,
+      "Pazar · Bristol Katedrali ile arası yürüyerek 920 m."
+     ],
+     [
+      "Beware the Leopard",
+      51.45411,
+      -2.593066,
+      "Kitapçı · Bristol Katedrali ile arası yürüyerek 930 m."
+     ],
+     [
+      "Treasure Island Sweets",
+      51.454047,
+      -2.593211,
+      "Şekerleme dükkânı · Bristol Katedrali ile arası yürüyerek 920 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Inverness",
+  "about": "Ness Nehri kıyısındaki kalesi ve Loch Ness yolu üzerindeki konumuyla İskoç Yaylaları’nın başkenti.",
+  "tour": [
+   "Inverness Kalesi",
+   "Aziz Andreas Katedrali, Inverness"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Inverness Kalesi",
+      57.476431,
+      -4.225609,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Inverness Müzesi ve Sanat Galerisi",
+      57.477051,
+      -4.22552,
+      "Müze · Inverness Kalesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Aziz Andreas Katedrali, Inverness",
+      57.474497,
+      -4.229128,
+      "İbadethane · Inverness Kalesi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Abertarff Evi",
+      57.479174,
+      -4.227684,
+      "Tarihî yapı · Inverness Kalesi ile arası yürüyerek 670 m."
+     ],
+     [
+      "Old High Kilisesi",
+      57.480084,
+      -4.228936,
+      "İbadethane · Inverness Kalesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "İskoç Kilti Ziyaretçi Merkezi",
+      57.477044,
+      -4.228691,
+      "Müze · Inverness Kalesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Eden Court Tiyatrosu",
+      57.473009,
+      -4.2309,
+      "Gezi noktası · Inverness Kalesi ile arası yürüyerek 950 m."
+     ],
+     [
+      "Culloden Savaş Alanı",
+      57.477117,
+      -4.092676,
+      "Gezi noktası · Inverness Kalesi ile arası yürüyerek 9,1 km."
+     ],
+     [
+      "Clava Mezar Höyükleri",
+      57.473141,
+      -4.073686,
+      "Tarihî kalıntılar · Culloden Savaş Alanı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Fortrose Katedrali",
+      57.580794,
+      -4.130514,
+      "İbadethane · Inverness Kalesi ile arası arabayla 22,0 km."
+     ],
+     [
+      "Urquhart Kalesi",
+      57.323991,
+      -4.444655,
+      "Tarihî yapı · Inverness Kalesi ile arası arabayla 27,4 km."
+     ],
+     [
+      "Beauly Manastırı",
+      57.48467,
+      -4.457635,
+      "Tarihî yapı · Inverness Kalesi ile arası arabayla 24,3 km."
+     ],
+     [
+      "Stuart Kalesi",
+      57.52077,
+      -4.102967,
+      "Tarihî yapı · Culloden Savaş Alanı ile arası arabayla 7,1 km."
+     ],
+     [
+      "Culloden Viyadüğü",
+      57.477442,
+      -4.062416,
+      "Tarihî yapı · Culloden Savaş Alanı ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Aldourie Kalesi",
+      57.40375,
+      -4.329667,
+      "Tarihî yapı · Inverness Kalesi ile arası arabayla 11,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ash",
+      57.479194,
+      -4.223867,
+      "Restoran · Inverness Kalesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Bayleaf Restaurant",
+      57.479919,
+      -4.225617,
+      "Restoran · Inverness Kalesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Saltire Bistro",
+      57.476485,
+      -4.225536,
+      "Restoran · Inverness Kalesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "La Tortilla",
+      57.475431,
+      -4.22481,
+      "Restoran · Inverness Kalesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Little Italy",
+      57.478328,
+      -4.220672,
+      "Restoran · Inverness Kalesi ile arası yürüyerek 540 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Good Craic Cafe",
+      57.478087,
+      -4.223508,
+      "Kafe · Inverness Kalesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Rendezvous Cafe",
+      57.478023,
+      -4.22578,
+      "Kafe · Inverness Kalesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Perk",
+      57.478809,
+      -4.226614,
+      "Kafe · Inverness Kalesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Milk Bar",
+      57.479221,
+      -4.224843,
+      "Kafe · Inverness Kalesi ile arası yürüyerek 550 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chanonry Burnu",
+      57.574137,
+      -4.091793,
+      "Seyir noktası · Inverness Kalesi ile arası arabayla 24,7 km."
+     ],
+     [
+      "Ness Köprüsü",
+      57.476957,
+      -4.227627,
+      "Tarihî yapı · Inverness Kalesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Bona Deniz Feneri",
+      57.408271,
+      -4.328819,
+      "Deniz feneri · Inverness Kalesi ile arası arabayla 11,6 km."
+     ],
+     [
+      "Craig Phadraig Tepesi",
+      57.479496,
+      -4.269687,
+      "Tepe · Inverness Kalesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Kessock Köprüsü",
+      57.498999,
+      -4.229075,
+      "Tarihî yapı · Inverness Kalesi ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ness Adaları",
+      57.464031,
+      -4.230526,
+      "Park · Inverness Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Inverness Botanik Bahçesi",
+      57.462333,
+      -4.240019,
+      "Bahçe · Inverness Kalesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Whin Parkı",
+      57.460419,
+      -4.240255,
+      "Park · Inverness Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Abriachan Bahçesi",
+      57.381681,
+      -4.377761,
+      "Bahçe · Inverness Kalesi ile arası arabayla 15,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Viktorya Pazarı, Inverness",
+      57.479076,
+      -4.225489,
+      "Alışveriş merkezi · Inverness Kalesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "Leakey’s Kitabevi",
+      57.480256,
+      -4.228639,
+      "Kitapçı · Inverness Kalesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "House of Highlands",
+      57.477626,
+      -4.225298,
+      "Hediyelik eşya · Inverness Kalesi ile arası yürüyerek 250 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

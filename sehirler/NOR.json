@@ -521,7 +521,7 @@
       "Storsteinen",
       69.63461,
       18.98984,
-      "Tepe · Cathedral of Our Lady ile arası yürüyerek 13,4 km."
+      "Tepe · Cathedral of Our Lady ile arası arabayla 3,2 km."
      ]
     ]
    ],
@@ -772,6 +772,268 @@
       58.971658,
       5.732219,
       "Hediyelik eşya · Stavanger Katedrali ile arası yürüyerek 240 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ålesund",
+  "about": "Yangından sonra yeniden kurulan Art Nouveau cepheleri ve fiyort manzarasıyla Norveç’in ada kenti.",
+  "tour": [
+   "Art Nouveau Merkezi, Ålesund",
+   "Ålesund Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Art Nouveau Merkezi, Ålesund",
+      62.471107,
+      6.150875,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "KUBE Sanat Müzesi",
+      62.470891,
+      6.150916,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 40 m."
+     ],
+     [
+      "Ålesund Müzesi",
+      62.471608,
+      6.156963,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 460 m."
+     ],
+     [
+      "Ålesund Kilisesi",
+      62.471156,
+      6.145755,
+      "İbadethane · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 360 m."
+     ],
+     [
+      "Ålesund Balıkçılık Müzesi",
+      62.473645,
+      6.148917,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 480 m."
+     ],
+     [
+      "Walde Evi",
+      62.472421,
+      6.167061,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Atlantik Deniz Parkı",
+      62.465614,
+      6.095923,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Sunnmøre Açık Hava Müzesi",
+      62.468914,
+      6.236241,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Borgund Orta Çağ Müzesi",
+      62.465887,
+      6.238226,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Borgund Kilisesi, Ålesund",
+      62.466274,
+      6.233885,
+      "İbadethane · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Devold Müzesi",
+      62.440201,
+      6.187935,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Giske Kilisesi",
+      62.498642,
+      6.050264,
+      "İbadethane · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Godøy Kıyı Müzesi",
+      62.469001,
+      6.016467,
+      "Müze · Art Nouveau Merkezi, Ålesund ile arası arabayla 19,2 km."
+     ],
+     [
+      "Brudeegget Kayası",
+      62.471846,
+      6.156775,
+      "Gezi noktası · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 460 m."
+     ],
+     [
+      "Ingrid Cam Atölyesi",
+      62.473415,
+      6.148836,
+      "Gezi noktası · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 450 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Anno",
+      62.471374,
+      6.151256,
+      "Restoran · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 70 m."
+     ],
+     [
+      "Maki",
+      62.472057,
+      6.15221,
+      "Restoran · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 180 m."
+     ],
+     [
+      "Zuuma",
+      62.473896,
+      6.156318,
+      "Restoran · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 520 m."
+     ],
+     [
+      "Fjellstua",
+      62.474162,
+      6.164229,
+      "Restoran · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Milano Restaurant",
+      62.464017,
+      6.364123,
+      "Restoran · Art Nouveau Merkezi, Ålesund ile arası arabayla 11,9 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Racoon",
+      62.473203,
+      6.156579,
+      "Kafe · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 460 m."
+     ],
+     [
+      "Dråpe",
+      62.471888,
+      6.160263,
+      "Kafe · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 580 m."
+     ],
+     [
+      "Kafé Kremmergaarden",
+      62.471444,
+      6.155276,
+      "Kafe · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 340 m."
+     ],
+     [
+      "Storfjord Iskrem",
+      62.475256,
+      6.154993,
+      "Dondurmacı · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 680 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Aksla Seyir Tepesi",
+      62.474035,
+      6.160822,
+      "Seyir noktası · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 810 m."
+     ],
+     [
+      "Molja Deniz Feneri",
+      62.474535,
+      6.150124,
+      "Deniz feneri · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 610 m."
+     ],
+     [
+      "Hellebrua Köprüsü",
+      62.47081,
+      6.151674,
+      "Tarihî yapı · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 70 m."
+     ],
+     [
+      "Alnes Deniz Feneri",
+      62.489962,
+      5.967328,
+      "Deniz feneri · Art Nouveau Merkezi, Ålesund ile arası arabayla 21,9 km."
+     ],
+     [
+      "Skjonghelleren Mağarası",
+      62.519034,
+      6.104456,
+      "Mağara · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Tueneset Sahili",
+      62.467051,
+      6.097256,
+      "Plaj · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ålesund Kent Parkı",
+      62.473348,
+      6.16135,
+      "Park · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 750 m."
+     ],
+     [
+      "Müze Parkı, Ålesund",
+      62.471872,
+      6.156784,
+      "Park · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ark",
+      62.471994,
+      6.154641,
+      "Kitapçı · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 310 m."
+     ],
+     [
+      "Fjordbuda",
+      62.473395,
+      6.156707,
+      "Hediyelik eşya · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 490 m."
+     ],
+     [
+      "Kvervesenteret",
+      62.491228,
+      6.191512,
+      "Alışveriş merkezi · Art Nouveau Merkezi, Ålesund ile arası arabayla 5,6 km."
+     ],
+     [
+      "Devold Fabrikası",
+      62.440016,
+      6.188824,
+      "Alışveriş merkezi · Art Nouveau Merkezi, Ålesund ile arası yürüyerek 4,8 km."
      ]
     ]
    ]

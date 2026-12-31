@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Nose Hill Park Paths</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Nose Hill Park Paths</name><src>https://www.openstreetmap.org/relation/14007910</src><trkseg>
+<trkpt lat="51.12363" lon="-114.13095"/>
+<trkpt lat="51.12303" lon="-114.13077"/>
+<trkpt lat="51.12246" lon="-114.13032"/>
+<trkpt lat="51.12168" lon="-114.12991"/>
+<trkpt lat="51.12077" lon="-114.12961"/>
+<trkpt lat="51.11919" lon="-114.12765"/>
+<trkpt lat="51.11875" lon="-114.12695"/>
+<trkpt lat="51.11858" lon="-114.12687"/>
+<trkpt lat="51.11724" lon="-114.12645"/>
+<trkpt lat="51.11515" lon="-114.12632"/>
+<trkpt lat="51.11455" lon="-114.12598"/>
+<trkpt lat="51.11213" lon="-114.12608"/>
+<trkpt lat="51.11173" lon="-114.12556"/>
+<trkpt lat="51.11124" lon="-114.12432"/>
+<trkpt lat="51.11072" lon="-114.12221"/>
+<trkpt lat="51.11059" lon="-114.12115"/>
+<trkpt lat="51.11059" lon="-114.11797"/>
+<trkpt lat="51.10984" lon="-114.11731"/>
+<trkpt lat="51.10878" lon="-114.11655"/>
+<trkpt lat="51.10691" lon="-114.11421"/>
+<trkpt lat="51.10655" lon="-114.11401"/>
+<trkpt lat="51.10527" lon="-114.11371"/>
+<trkpt lat="51.10438" lon="-114.11309"/>
+<trkpt lat="51.10367" lon="-114.11274"/>
+<trkpt lat="51.10350" lon="-114.11293"/>
+<trkpt lat="51.10349" lon="-114.11326"/>
+<trkpt lat="51.10391" lon="-114.11440"/>
+<trkpt lat="51.10450" lon="-114.11495"/>
+<trkpt lat="51.10501" lon="-114.11565"/>
+<trkpt lat="51.10505" lon="-114.11592"/>
+<trkpt lat="51.10498" lon="-114.11613"/>
+<trkpt lat="51.10452" lon="-114.11625"/>
+<trkpt lat="51.10398" lon="-114.11670"/>
+<trkpt lat="51.10361" lon="-114.11734"/>
+<trkpt lat="51.10339" lon="-114.11798"/>
+<trkpt lat="51.10339" lon="-114.12378"/>
+<trkpt lat="51.10350" lon="-114.12402"/>
+<trkpt lat="51.10378" lon="-114.12590"/>
+<trkpt lat="51.10383" lon="-114.12628"/>
+<trkpt lat="51.10378" lon="-114.12644"/>
+</trkseg></trk>
+</gpx>

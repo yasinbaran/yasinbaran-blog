@@ -657,7 +657,7 @@
       "Ravana Falls",
       6.903889,
       81.051667,
-      "Seyir noktası · Ella Rock ile arası yürüyerek 13,2 km."
+      "Seyir noktası · Ella Rock ile arası arabayla 11,7 km."
      ],
      [
       "Little Adam's Peak",
@@ -884,6 +884,494 @@
       9.65401,
       80.01431,
       "Pazar · Nallur Kandaswamy Tapınağı ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nuwara Eliya",
+  "about": "Çay bahçeleri, şelaleleri ve serin havasıyla Sri Lanka’nın “Küçük İngiltere” denen dağ kasabası.",
+  "tour": [
+   "Nuwara Eliya Postanesi",
+   "Victoria Müzesi, Nuwara Eliya"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nuwara Eliya Postanesi",
+      6.971597,
+      80.766267,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Victoria Müzesi, Nuwara Eliya",
+      6.967328,
+      80.768913,
+      "Müze · Nuwara Eliya Postanesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Pedro Çay Fabrikası",
+      6.953539,
+      80.773349,
+      "Gezi noktası · Nuwara Eliya Postanesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Blue Field Çay Fabrikası",
+      7.045376,
+      80.696478,
+      "Gezi noktası · Nuwara Eliya Postanesi ile arası arabayla 20,1 km."
+     ],
+     [
+      "Mackwoods Çay Müzesi",
+      6.972736,
+      80.766188,
+      "Müze · Nuwara Eliya Postanesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Seetha Amman Tapınağı",
+      6.933209,
+      80.810646,
+      "İbadethane · Nuwara Eliya Postanesi ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Kutsal Üçleme Kilisesi, Nuwara Eliya",
+      6.972327,
+      80.771443,
+      "İbadethane · Nuwara Eliya Postanesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Nuwara Eliya Hipodromu",
+      6.963259,
+      80.769222,
+      "Gezi noktası · Nuwara Eliya Postanesi ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Grand Indian",
+      6.967635,
+      80.765753,
+      "Restoran · Nuwara Eliya Postanesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Grand Thai",
+      6.96866,
+      80.76496,
+      "Restoran · Nuwara Eliya Postanesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Hill Club",
+      6.970105,
+      80.763371,
+      "Restoran · Nuwara Eliya Postanesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Glendover Chinese",
+      6.967435,
+      80.766428,
+      "Restoran · Nuwara Eliya Postanesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "New Najeemas",
+      6.972503,
+      80.767003,
+      "Restoran · Nuwara Eliya Postanesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Ceylon Kitchen",
+      6.97267,
+      80.766695,
+      "Restoran · Nuwara Eliya Postanesi ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hela Bojun Hala",
+      6.970242,
+      80.767301,
+      "Kafe · Nuwara Eliya Postanesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Frostbite",
+      6.957368,
+      80.773189,
+      "Kafe · Nuwara Eliya Postanesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Cinnamon",
+      6.933883,
+      80.806583,
+      "Kafe · Seetha Amman Tapınağı ile arası yürüyerek 550 m."
+     ],
+     [
+      "Victory hotel",
+      6.938295,
+      80.661298,
+      "Kafe · Nuwara Eliya Postanesi ile arası arabayla 22,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lover’s Leap Şelalesi",
+      6.978484,
+      80.78672,
+      "Seyir noktası · Nuwara Eliya Postanesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Bomburu Ella Şelalesi",
+      6.94706,
+      80.830774,
+      "Seyir noktası · Seetha Amman Tapınağı ile arası arabayla 13,7 km."
+     ],
+     [
+      "Ramboda Şelalesi",
+      7.055749,
+      80.699025,
+      "Seyir noktası · Blue Field Çay Fabrikası ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Moon Plains Ovası",
+      6.943077,
+      80.820152,
+      "Seyir noktası · Seetha Amman Tapınağı ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ],
+     [
+      "Kartal Seyir Noktası, Nuwara Eliya",
+      6.976264,
+      80.753988,
+      "Seyir noktası · Nuwara Eliya Postanesi ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Single Tree Tepesi",
+      6.95802,
+      80.762651,
+      "Tepe · Nuwara Eliya Postanesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Puna Ella Şelalesi",
+      7.047883,
+      80.695965,
+      "Seyir noktası · Blue Field Çay Fabrikası ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Horton Ovaları ve Dünyanın Sonu",
+      6.780405,
+      80.794425,
+      "Seyir noktası · Seetha Amman Tapınağı ile arası arabayla 84,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Victoria Parkı, Nuwara Eliya",
+      6.969487,
+      80.768376,
+      "Park · Nuwara Eliya Postanesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Gregory Gölü",
+      6.96232,
+      80.772344,
+      "Su kıyısı · Nuwara Eliya Postanesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Hakgala Botanik Bahçesi",
+      6.92556,
+      80.821451,
+      "Bahçe · Seetha Amman Tapınağı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Galway’s Land Millî Parkı",
+      6.966166,
+      80.777763,
+      "Park · Nuwara Eliya Postanesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nuwara Eliya Merkez Pazarı",
+      6.969991,
+      80.767385,
+      "Pazar · Nuwara Eliya Postanesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Nuwara Eliya Pazar Günü Çiftçi Pazarı",
+      6.976065,
+      80.767076,
+      "Pazar · Nuwara Eliya Postanesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Damro Labookellie Çay Merkezi",
+      7.024134,
+      80.71942,
+      "Hediyelik eşya · Blue Field Çay Fabrikası ile arası yürüyerek 8,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sigiriya",
+  "about": "Ormandan yükselen Aslan Kayası, su bahçeleri ve mağara tapınaklarıyla Sri Lanka’nın kültür üçgeninin kalbi.",
+  "tour": [
+   "Sigiriya Müzesi",
+   "Sigiriya Su Bahçeleri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sigiriya Müzesi",
+      7.956944,
+      80.751805,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sigiriya Aslan Kayası",
+      7.957108,
+      80.757462,
+      "Tarihî kalıntılar · Sigiriya Müzesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Kobra Başlığı Mağarası",
+      7.956278,
+      80.758268,
+      "Mağara · Sigiriya Müzesi ile arası yürüyerek 820 m."
+     ],
+     [
+      "Sigiriya Kabul Salonu",
+      7.956021,
+      80.758522,
+      "Tarihî kalıntılar · Sigiriya Müzesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Vaaz Kayası",
+      7.958483,
+      80.758626,
+      "Gezi noktası · Sigiriya Müzesi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Pidurangala Tapınağı",
+      7.965852,
+      80.7624,
+      "Tarihî kalıntılar · Sigiriya Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Aligala Mağarası",
+      7.957329,
+      80.76178,
+      "Mağara · Sigiriya Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Aslan Pençeleri Terası",
+      7.957727,
+      80.760114,
+      "Tarihî kalıntılar · Sigiriya Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Dambulla Mağara Tapınağı",
+      7.856648,
+      80.648426,
+      "İbadethane · Sigiriya Müzesi ile arası arabayla 18,9 km."
+     ],
+     [
+      "Dambulla Altın Tapınağı",
+      7.855424,
+      80.651907,
+      "İbadethane · Dambulla Mağara Tapınağı ile arası yürüyerek 520 m."
+     ],
+     [
+      "Dambulla Duvar Resimleri Müzesi",
+      7.854166,
+      80.652492,
+      "Müze · Dambulla Mağara Tapınağı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Duwannagala Kayası",
+      7.94332,
+      80.742053,
+      "Tarihî kalıntılar · Sigiriya Müzesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chaminda Hotel",
+      7.950563,
+      80.760124,
+      "Restoran · Sigiriya Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Pradeep",
+      7.951681,
+      80.754252,
+      "Restoran · Sigiriya Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Nirwana",
+      7.949864,
+      80.750127,
+      "Restoran · Sigiriya Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "New Sigiri Restaurant",
+      7.949797,
+      80.743674,
+      "Restoran · Sigiriya Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Come and taste",
+      7.951071,
+      80.745068,
+      "Restoran · Sigiriya Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Sigiri Rock View Point",
+      7.950514,
+      80.75947,
+      "Restoran · Sigiriya Müzesi ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Croissant Hut",
+      7.951366,
+      80.75382,
+      "Kafe · Sigiriya Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Hogwarts Express",
+      7.947836,
+      80.760263,
+      "Kafe · Sigiriya Müzesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Sl cafe",
+      7.945917,
+      80.761033,
+      "Kafe · Sigiriya Müzesi ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pidurangala Kayası",
+      7.957308,
+      80.760076,
+      "Seyir noktası · Sigiriya Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Mapagala Kayası",
+      7.950092,
+      80.757414,
+      "Seyir noktası · Sigiriya Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Sigiriya Göleti Seyir Noktası",
+      7.956003,
+      80.759724,
+      "Seyir noktası · Sigiriya Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Galkadawala Gölü",
+      8.030452,
+      80.692212,
+      "Su kıyısı · Sigiriya Müzesi ile arası arabayla 22,1 km."
+     ],
+     [
+      "Aslan Kayası Zirve Terası",
+      7.957065,
+      80.759796,
+      "Seyir noktası · Sigiriya Müzesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sigiriya Su Bahçeleri",
+      7.9573,
+      80.7555,
+      "Bahçe · Sigiriya Müzesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Minneriya Millî Parkı",
+      8.015194,
+      80.850559,
+      "Doğa alanı · Sigiriya Müzesi ile arası arabayla 25,7 km."
+     ],
+     [
+      "Hurulu Eko Parkı",
+      8.058365,
+      80.770218,
+      "Doğa alanı · Sigiriya Müzesi ile arası arabayla 20,2 km."
+     ],
+     [
+      "Popham Arboretumu",
+      7.86081,
+      80.675859,
+      "Bahçe · Dambulla Mağara Tapınağı ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Sigiriya Baharat Bahçesi",
+      7.85243,
+      80.65278,
+      "Bahçe · Dambulla Mağara Tapınağı ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sigiriya El Sanatları",
+      7.945815,
+      80.736049,
+      "Hediyelik eşya · Sigiriya Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Dambulla Sebze Hali",
+      7.866051,
+      80.651729,
+      "Pazar · Dambulla Mağara Tapınağı ile arası yürüyerek 3,0 km."
      ]
     ]
    ]

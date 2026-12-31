@@ -28,5 +28,8 @@
 {"name": "All Seasons Holiday Park", "kind": "Karavan", "at": [-38.1178, 176.30642], "near": {"Rotorua": 6.8}, "yol": {"Rotorua": 8.3}},
 {"name": "Rotorua Thermal Holiday Park", "kind": "Kamp", "at": [-38.16459, 176.24245], "near": {"Rotorua": 0.9}, "yol": {"Rotorua": 1.5}},
 {"name": "TOP 10 Holiday Parks Rotorua City", "kind": "Kamp ve karavan", "at": [-38.12592, 176.24408], "near": {"Rotorua": 3.9}, "yol": {"Rotorua": 5.2}},
-{"name": "Blue Lake Top 10 Holiday Park", "kind": "Karavan", "at": [-38.18567, 176.33326], "near": {"Rotorua": 7.6}, "yol": {"Rotorua": 10.6}}
+{"name": "Blue Lake Top 10 Holiday Park", "kind": "Karavan", "at": [-38.18567, 176.33326], "near": {"Rotorua": 7.6}, "yol": {"Rotorua": 10.6}},
+{"name": "Leith Valley Touring Park", "kind": "Kamp", "at": [-45.85095, 170.50353], "near": {"Dunedin": 2.6}, "yol": {"Dunedin": 3.5}},
+{"name": "Dunedin Holiday Park & Motels", "kind": "Kamp ve karavan", "at": [-45.90556, 170.51526], "near": {"Dunedin": 3.6}, "yol": {"Dunedin": 4.2}},
+{"name": "Portobello Village Tourist Park", "kind": "Kamp ve karavan", "at": [-45.84302, 170.65086], "near": {"Dunedin": 11.8}, "yol": {"Dunedin": 19.4}}
 ]

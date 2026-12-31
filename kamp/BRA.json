@@ -5,5 +5,9 @@
 {"name": "Estacionamento de motorhomes", "kind": "Karavan", "at": [-15.78691, -47.83802], "near": {"Brasília": 5.2}, "yol": {"Brasília": 8.5}},
 {"name": "Camping Parque Estadual do Rio Vermelho", "kind": "Kamp", "at": [-27.55942, -48.43683], "near": {"Florianópolis": 11.8}, "yol": {"Florianópolis": 22.7}},
 {"name": "Daniel Camping", "kind": "Kamp", "at": [-27.68528, -48.48184], "near": {"Florianópolis": 11.9}, "yol": {"Florianópolis": 14.5}},
-{"name": "Green Eco Camping", "kind": "Kamp", "at": [-27.69893, -48.50551], "near": {"Florianópolis": 12.2}, "yol": {"Florianópolis": 16.1}}
+{"name": "Green Eco Camping", "kind": "Kamp", "at": [-27.69893, -48.50551], "near": {"Florianópolis": 12.2}, "yol": {"Florianópolis": 16.1}},
+{"name": "Camping Portal de Paraty", "kind": "Kamp ve karavan", "at": [-23.21935, -44.7223], "near": {"Paraty": 0.9}, "yol": {"Paraty": 2.1}},
+{"name": "Camping Jabaquara", "kind": "Kamp", "at": [-23.2098, -44.71612], "near": {"Paraty": 1.0}, "yol": {"Paraty": 1.4}},
+{"name": "Camping do Rancho", "kind": "Kamp", "at": [-23.21029, -44.71811], "near": {"Paraty": 1.1}, "yol": {"Paraty": 1.8}},
+{"name": "Camping do Cepilho", "kind": "Kamp", "at": [-23.34391, -44.7147], "near": {"Paraty": 13.9}, "yol": {"Paraty": 23.9}}
 ]

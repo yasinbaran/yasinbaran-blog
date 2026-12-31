@@ -57,7 +57,7 @@
       "Şio-Mgvime Manastırı",
       41.862361,
       44.64025,
-      "İbadethane · Mtskheta Köprüsü ile arası yürüyerek 10,2 km."
+      "İbadethane · Mtskheta Köprüsü ile arası arabayla 12,9 km."
      ]
     ]
    ],
@@ -129,13 +129,13 @@
       "Tshili Gölü",
       41.81822,
       44.69783,
-      "Seyir noktası · Mtskheta Köprüsü ile arası yürüyerek 10,0 km."
+      "Seyir noktası · Mtskheta Köprüsü ile arası arabayla 18,4 km."
      ],
      [
       "Mukhatgverdi Gölü",
       41.808611,
       44.736111,
-      "Seyir noktası · Mtskheta Köprüsü ile arası yürüyerek 10,5 km."
+      "Seyir noktası · Mtskheta Köprüsü ile arası arabayla 14,7 km."
      ]
     ]
    ],
@@ -651,7 +651,7 @@
       "Gulismta",
       43.074444,
       42.673889,
-      "Tepe · Svaneti Historical-Ethnographic Museum ile arası yürüyerek 11,4 km."
+      "Tepe · Svaneti Historical-Ethnographic Museum ile kuş uçuşu yaklaşık 5,7 km mesafede."
      ],
      [
       "The Cross Over Mestia",
@@ -682,6 +682,202 @@
       43.045064,
       42.728582,
       "Hediyelik eşya · Svaneti Historical-Ethnographic Museum ile arası yürüyerek 990 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Stepantsminda",
+  "about": "Kazbek Dağı’nın eteğinde, Gergeti Kilisesi’nin gölgesinde Kafkas yürüyüşlerinin başladığı dağ kasabası.",
+  "tour": [
+   "Stepantsminda Tarih Müzesi",
+   "Gergeti Üçlü Birlik Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Stepantsminda Tarih Müzesi",
+      42.660689,
+      44.643276,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gergeti Üçlü Birlik Kilisesi",
+      42.662389,
+      44.620476,
+      "İbadethane · Stepantsminda Tarih Müzesi ile arası arabayla 6,1 km."
+     ],
+     [
+      "Sno Kalesi",
+      42.605547,
+      44.638316,
+      "Tarihî yapı · Stepantsminda Tarih Müzesi ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Arşa Kalesi",
+      42.631729,
+      44.599299,
+      "Tarihî yapı · Stepantsminda Tarih Müzesi ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Darial Manastırı",
+      42.73553,
+      44.631448,
+      "İbadethane · Stepantsminda Tarih Müzesi ile arası arabayla 11,0 km."
+     ],
+     [
+      "Sno Taş Başları",
+      42.606326,
+      44.638484,
+      "Anıt · Stepantsminda Tarih Müzesi ile arası yürüyerek 7,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Khevi",
+      42.658084,
+      44.641422,
+      "Restoran · Stepantsminda Tarih Müzesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Qondari",
+      42.655275,
+      44.640684,
+      "Restoran · Stepantsminda Tarih Müzesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "My Object",
+      42.661544,
+      44.639048,
+      "Restoran · Stepantsminda Tarih Müzesi ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Tsanareti",
+      42.620699,
+      44.603552,
+      "Restoran · Stepantsminda Tarih Müzesi ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Park Inn",
+      42.661092,
+      44.6394,
+      "Restoran · Stepantsminda Tarih Müzesi ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Khareba Restaurant",
+      42.659765,
+      44.64129,
+      "Restoran · Stepantsminda Tarih Müzesi ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Beba Bar",
+      42.656936,
+      44.642217,
+      "Kafe · Stepantsminda Tarih Müzesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Mkinvartsveri",
+      42.679923,
+      44.533542,
+      "Kafe · Stepantsminda Tarih Müzesi ile kuş uçuşu yaklaşık 9,2 km mesafede."
+     ],
+     [
+      "Fifth Season",
+      42.575133,
+      44.753317,
+      "Kafe · Stepantsminda Tarih Müzesi ile arası arabayla 21,5 km."
+     ],
+     [
+      "Gergeti Summer Café",
+      42.661939,
+      44.628867,
+      "Kafe · Stepantsminda Tarih Müzesi ile arası yürüyerek 8,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kazbek Seyir Noktası",
+      42.664622,
+      44.589619,
+      "Seyir noktası · Stepantsminda Tarih Müzesi ile kuş uçuşu yaklaşık 4,4 km mesafede."
+     ],
+     [
+      "Gergeti Kilisesi Seyir Noktası",
+      42.66487,
+      44.611202,
+      "Seyir noktası · Stepantsminda Tarih Müzesi ile arası arabayla 6,0 km."
+     ],
+     [
+      "Gveleti Şelaleleri",
+      42.702165,
+      44.618746,
+      "Seyir noktası · Stepantsminda Tarih Müzesi ile arası arabayla 9,0 km."
+     ],
+     [
+      "Truso Vadisi",
+      42.619413,
+      44.349948,
+      "Seyir noktası · Stepantsminda Tarih Müzesi ile kuş uçuşu yaklaşık 24,4 km mesafede."
+     ],
+     [
+      "Sabertse Seyir Noktası",
+      42.65881,
+      44.573586,
+      "Seyir noktası · Stepantsminda Tarih Müzesi ile kuş uçuşu yaklaşık 5,7 km mesafede."
+     ],
+     [
+      "Juta Köyü",
+      42.578289,
+      44.742106,
+      "Seyir noktası · Stepantsminda Tarih Müzesi ile arası arabayla 20,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kazbegi Millî Parkı",
+      42.620656,
+      44.536598,
+      "Doğa alanı · Stepantsminda Tarih Müzesi ile kuş uçuşu yaklaşık 9,8 km mesafede."
+     ],
+     [
+      "Vedza Kaynağı",
+      42.646298,
+      44.629416,
+      "Gezi noktası · Stepantsminda Tarih Müzesi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Panşeti Maden Suyu Havuzu",
+      42.646023,
+      44.629177,
+      "Gezi noktası · Stepantsminda Tarih Müzesi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Sakhizari Kayalığı",
+      42.571131,
+      44.555522,
+      "Doğa alanı · Stepantsminda Tarih Müzesi ile kuş uçuşu yaklaşık 12,3 km mesafede."
      ]
     ]
    ]

@@ -9,5 +9,6 @@
 {"name": "Reggae Camping", "kind": "Kamp", "at": [9.74194, -82.85119], "near": {"Puerto Viejo": 14.3}, "yol": {"Puerto Viejo": 17.7}},
 {"name": "Camping María", "kind": "Kamp", "at": [9.74581, -82.85454], "near": {"Puerto Viejo": 14.8}, "yol": {"Puerto Viejo": 18.2}},
 {"name": "Parque Nacional Rincón de la Vieja camping", "kind": "Kamp", "at": [10.76446, -85.3042], "near": {"Liberia": 20.8}, "yol": {"Liberia": 24.1}},
-{"name": "Eco Camping Papgayo", "kind": "Kamp", "at": [10.58576, -85.65956], "near": {"Liberia": 24.7}, "yol": {"Liberia": 30.6}}
+{"name": "Eco Camping Papgayo", "kind": "Kamp", "at": [10.58576, -85.65956], "near": {"Liberia": 24.7}, "yol": {"Liberia": 30.6}},
+{"name": "Finca Ecológica San Luis", "kind": "Kamp", "at": [10.28108, -84.7914], "near": {"Monteverde": 4.8}, "yol": {"Monteverde": 8.5}}
 ]

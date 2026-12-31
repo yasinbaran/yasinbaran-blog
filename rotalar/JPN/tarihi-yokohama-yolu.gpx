@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Tarihi Yokohama Yolu</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Tarihi Yokohama Yolu</name><src>https://www.openstreetmap.org/relation/11370068</src><trkseg>
+<trkpt lat="35.46573" lon="139.61245"/>
+<trkpt lat="35.46534" lon="139.61304"/>
+<trkpt lat="35.46484" lon="139.61318"/>
+<trkpt lat="35.46302" lon="139.61649"/>
+<trkpt lat="35.46290" lon="139.61639"/>
+<trkpt lat="35.46295" lon="139.61631"/>
+<trkpt lat="35.46160" lon="139.61875"/>
+<trkpt lat="35.46153" lon="139.61851"/>
+<trkpt lat="35.46112" lon="139.61925"/>
+<trkpt lat="35.46045" lon="139.62019"/>
+<trkpt lat="35.45925" lon="139.62167"/>
+<trkpt lat="35.45856" lon="139.62251"/>
+<trkpt lat="35.45762" lon="139.62331"/>
+<trkpt lat="35.45582" lon="139.62446"/>
+<trkpt lat="35.45524" lon="139.62437"/>
+<trkpt lat="35.45432" lon="139.62395"/>
+<trkpt lat="35.45367" lon="139.62393"/>
+<trkpt lat="35.45227" lon="139.62411"/>
+<trkpt lat="35.45082" lon="139.62475"/>
+<trkpt lat="35.45004" lon="139.62519"/>
+<trkpt lat="35.44981" lon="139.62546"/>
+<trkpt lat="35.44940" lon="139.62623"/>
+<trkpt lat="35.44912" lon="139.62653"/>
+<trkpt lat="35.44818" lon="139.62698"/>
+<trkpt lat="35.44824" lon="139.62751"/>
+<trkpt lat="35.44810" lon="139.62818"/>
+<trkpt lat="35.44707" lon="139.63089"/>
+<trkpt lat="35.44623" lon="139.63259"/>
+<trkpt lat="35.44567" lon="139.63346"/>
+</trkseg></trk>
+</gpx>

@@ -141,7 +141,7 @@
       "Penang Tepesi",
       5.424582,
       100.269027,
-      "Seyir noktası · Penang State Museum ile arası yürüyerek 11,2 km."
+      "Seyir noktası · Penang State Museum ile kuş uçuşu yaklaşık 7,7 km mesafede."
      ],
      [
       "Color Port",
@@ -811,7 +811,7 @@
       "Kuching Kedi Müzesi",
       1.58661,
       110.334,
-      "Müze · Margherita Kalesi ile arası yürüyerek 12,4 km."
+      "Müze · Margherita Kalesi ile arası arabayla 5,1 km."
      ],
      [
       "Tua Pek Kong Temple",
@@ -974,6 +974,256 @@
       1.559196,
       110.342731,
       "Alışveriş merkezi · Margherita Kalesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Langkawi",
+  "about": "Gökyüzü köprüsü, mangrov ormanları ve vergisiz çarşılarıyla Andaman Denizi’ndeki tropik takımada.",
+  "tour": [
+   "Kartal Meydanı",
+   "Art in Paradise 3D Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kartal Meydanı",
+      6.308421,
+      99.851956,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mahsuri Anıt Mezarı",
+      6.338813,
+      99.784148,
+      "Tarihî yapı · Cenang Plajı ile arası arabayla 12,3 km."
+     ],
+     [
+      "Galeria Perdana Müzesi",
+      6.402688,
+      99.85406,
+      "Müze · Kartal Meydanı ile arası arabayla 13,1 km."
+     ],
+     [
+      "Laman Padi Pirinç Müzesi",
+      6.298583,
+      99.722387,
+      "Müze · Cenang Plajı ile arası yürüyerek 650 m."
+     ],
+     [
+      "Art in Paradise 3D Müzesi",
+      6.311344,
+      99.856166,
+      "Müze · Kartal Meydanı ile arası yürüyerek 760 m."
+     ],
+     [
+      "Langkawi El Sanatları Merkezi",
+      6.420754,
+      99.780346,
+      "Gezi noktası · Mahsuri Anıt Mezarı ile arası arabayla 14,9 km."
+     ],
+     [
+      "Yanık Pirinç Tarlası",
+      6.354664,
+      99.731239,
+      "Gezi noktası · Mahsuri Anıt Mezarı ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Langkawi Sualtı Dünyası",
+      6.287828,
+      99.728597,
+      "Müze · Cenang Plajı ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Siti Fatimah",
+      6.327212,
+      99.782853,
+      "Restoran · Mahsuri Anıt Mezarı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Pia’s The Padi",
+      6.360517,
+      99.778662,
+      "Restoran · Mahsuri Anıt Mezarı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Orkid Intan",
+      6.326131,
+      99.842277,
+      "Restoran · Kartal Meydanı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Nasi Dagang Pak Malau",
+      6.337256,
+      99.777894,
+      "Restoran · Mahsuri Anıt Mezarı ile arası yürüyerek 870 m."
+     ],
+     [
+      "Padang Pasir",
+      6.324717,
+      99.845836,
+      "Restoran · Kartal Meydanı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Family Thai",
+      6.327379,
+      99.840178,
+      "Restoran · Kartal Meydanı ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kaki Gunung Cafe",
+      6.382144,
+      99.778908,
+      "Kafe · Mahsuri Anıt Mezarı ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Dream Forest Cafe",
+      6.3643,
+      99.791293,
+      "Kafe · Mahsuri Anıt Mezarı ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Mokti’s Ice Cream",
+      6.321189,
+      99.847857,
+      "Kafe · Kartal Meydanı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Zus Coffee",
+      6.32,
+      99.845989,
+      "Kafe · Kartal Meydanı ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Langkawi Gökyüzü Köprüsü",
+      6.386002,
+      99.662233,
+      "Tarihî yapı · Cenang Plajı ile kuş uçuşu yaklaşık 12,1 km mesafede."
+     ],
+     [
+      "Yedi Kuyu Şelalesi",
+      6.381772,
+      99.672878,
+      "Seyir noktası · Cenang Plajı ile arası arabayla 19,6 km."
+     ],
+     [
+      "Temurun Şelalesi",
+      6.431852,
+      99.706787,
+      "Seyir noktası · Cenang Plajı ile arası arabayla 28,3 km."
+     ],
+     [
+      "Cenang Plajı",
+      6.295602,
+      99.722647,
+      "Plaj · Mahsuri Anıt Mezarı ile arası arabayla 12,8 km."
+     ],
+     [
+      "Tengah Plajı",
+      6.273169,
+      99.731179,
+      "Plaj · Cenang Plajı ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Tanjung Rhu Plajı",
+      6.458078,
+      99.825218,
+      "Plaj · Mahsuri Anıt Mezarı ile arası arabayla 17,4 km."
+     ],
+     [
+      "Pasir Tengkorak Plajı",
+      6.430677,
+      99.726095,
+      "Plaj · Cenang Plajı ile arası arabayla 26,0 km."
+     ],
+     [
+      "Siyah Kum Plajı, Langkawi",
+      6.427706,
+      99.794916,
+      "Plaj · Mahsuri Anıt Mezarı ile arası arabayla 13,1 km."
+     ],
+     [
+      "Gunung Raya Dağı",
+      6.36882,
+      99.818313,
+      "Tepe · Mahsuri Anıt Mezarı ile arası yürüyerek 8,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Efsane Parkı, Langkawi",
+      6.31544,
+      99.853535,
+      "Park · Kartal Meydanı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Kilim Jeoparkı",
+      6.405003,
+      99.858432,
+      "Doğa alanı · Kartal Meydanı ile arası arabayla 13,6 km."
+     ],
+     [
+      "MARDI Tarım Parkı",
+      6.359622,
+      99.795309,
+      "Park · Mahsuri Anıt Mezarı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Dream Forest",
+      6.365417,
+      99.791607,
+      "Park · Mahsuri Anıt Mezarı ile arası yürüyerek 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kuah Pazarı",
+      6.331042,
+      99.825489,
+      "Pazar · Kartal Meydanı ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Jetty Point",
+      6.306152,
+      99.852021,
+      "Alışveriş merkezi · Kartal Meydanı ile arası yürüyerek 340 m."
+     ],
+     [
+      "Langkawi Parade",
+      6.327248,
+      99.83824,
+      "Alışveriş merkezi · Kartal Meydanı ile arası yürüyerek 3,6 km."
      ]
     ]
    ]

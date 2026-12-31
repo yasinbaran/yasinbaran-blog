@@ -2776,5 +2776,803 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Orlando",
+  "about": "Dünyanın en büyük tema parkları, gölleri ve doğal kaynaklarıyla Florida’nın eğlence başkenti.",
+  "tour": [
+   "Orange County Bölge Tarihi Merkezi",
+   "Lake Eola Parkı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Orange County Bölge Tarihi Merkezi",
+      28.543093,
+      -81.377849,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Magic Kingdom",
+      28.419414,
+      -81.581778,
+      "Gezi noktası · EPCOT ile arası arabayla 11,0 km."
+     ],
+     [
+      "EPCOT",
+      28.371419,
+      -81.548994,
+      "Gezi noktası · Universal Islands of Adventure ile arası arabayla 18,5 km."
+     ],
+     [
+      "Disney’s Hollywood Studios",
+      28.357252,
+      -81.560618,
+      "Gezi noktası · EPCOT ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Disney’s Animal Kingdom",
+      28.360767,
+      -81.591484,
+      "Gezi noktası · EPCOT ile arası arabayla 8,9 km."
+     ],
+     [
+      "Universal Studios Florida",
+      28.477811,
+      -81.468944,
+      "Gezi noktası · Universal Islands of Adventure ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Universal Islands of Adventure",
+      28.471879,
+      -81.471211,
+      "Gezi noktası · Orange County Bölge Tarihi Merkezi ile arası arabayla 16,4 km."
+     ],
+     [
+      "SeaWorld Orlando",
+      28.410204,
+      -81.461072,
+      "Gezi noktası · Universal Islands of Adventure ile arası arabayla 10,2 km."
+     ],
+     [
+      "Orlando Sanat Müzesi",
+      28.572811,
+      -81.365199,
+      "Müze · Morse Amerikan Sanatı Müzesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Orlando Bilim Merkezi",
+      28.57229,
+      -81.36832,
+      "Müze · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Morse Amerikan Sanatı Müzesi",
+      28.600811,
+      -81.351298,
+      "Müze · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Albin Polasek Müzesi ve Heykel Bahçesi",
+      28.596475,
+      -81.34366,
+      "Müze · Morse Amerikan Sanatı Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Mennello Amerikan Sanatı Müzesi",
+      28.570013,
+      -81.367328,
+      "Müze · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "İskelet Müzesi",
+      28.442778,
+      -81.469137,
+      "Müze · Universal Islands of Adventure ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Dr. Phillips Sahne Sanatları Merkezi",
+      28.537688,
+      -81.37667,
+      "Gezi noktası · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Wells’Built Müzesi",
+      28.538526,
+      -81.385398,
+      "Müze · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Be Our Guest Restaurant",
+      28.421468,
+      -81.580906,
+      "Restoran · Universal Islands of Adventure ile arası arabayla 27,0 km."
+     ],
+     [
+      "Biergarten Restaurant",
+      28.368032,
+      -81.546761,
+      "Restoran · EPCOT ile arası yürüyerek 590 m."
+     ],
+     [
+      "Ceviche Tapas Bar",
+      28.540527,
+      -81.381371,
+      "Restoran · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Umi Japanese Restaurant",
+      28.593664,
+      -81.350869,
+      "Restoran · Morse Amerikan Sanatı Müzesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Thai Cafe",
+      28.545004,
+      -81.37725,
+      "Restoran · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 350 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Stemma Craft Coffee",
+      28.546384,
+      -81.379288,
+      "Kafe · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 480 m."
+     ],
+     [
+      "CFS Coffee",
+      28.492631,
+      -81.460625,
+      "Kafe · Universal Islands of Adventure ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Roho Art Café",
+      28.541479,
+      -81.378923,
+      "Kafe · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Crumbl Cookies",
+      28.494618,
+      -81.424797,
+      "Fırın · Universal Islands of Adventure ile arası yürüyerek 6,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "ICON Park Dönme Dolabı",
+      28.443237,
+      -81.468179,
+      "Seyir noktası · Universal Islands of Adventure ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Universal CityWalk",
+      28.47348,
+      -81.466265,
+      "Seyir noktası · Universal Islands of Adventure ile arası yürüyerek 980 m."
+     ],
+     [
+      "Disney Springs",
+      28.371064,
+      -81.518142,
+      "Seyir noktası · Universal Islands of Adventure ile arası arabayla 15,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lake Eola Parkı",
+      28.543882,
+      -81.372502,
+      "Park · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Harry P. Leu Bahçeleri",
+      28.567909,
+      -81.357405,
+      "Bahçe · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Wekiwa Kaynakları Parkı",
+      28.742485,
+      -81.488271,
+      "Doğa alanı · Morse Amerikan Sanatı Müzesi ile arası arabayla 30,2 km."
+     ],
+     [
+      "Discovery Cove",
+      28.405165,
+      -81.463925,
+      "Gezi noktası · Universal Islands of Adventure ile arası arabayla 11,4 km."
+     ],
+     [
+      "Gatorland",
+      28.354993,
+      -81.401899,
+      "Hayvanat bahçesi · Universal Islands of Adventure ile arası arabayla 21,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "East End Pazarı",
+      28.568321,
+      -81.343657,
+      "Pazar · Morse Amerikan Sanatı Müzesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "The Mall at Millenia",
+      28.485541,
+      -81.431516,
+      "Alışveriş merkezi · Universal Islands of Adventure ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "A Spiral Circle Bookstore",
+      28.554738,
+      -81.365646,
+      "Kitapçı · Orange County Bölge Tarihi Merkezi ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nashville",
+  "about": "Country müziğin sahneleri, plak stüdyoları ve acılı tavuğuyla Amerika’nın müzik kenti.",
+  "tour": [
+   "Ryman Auditorium",
+   "Country Müziği Onur Listesi Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ryman Auditorium",
+      36.161247,
+      -86.778496,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Country Müziği Onur Listesi Müzesi",
+      36.158163,
+      -86.77611,
+      "Müze · Ryman Auditorium ile arası yürüyerek 470 m."
+     ],
+     [
+      "Johnny Cash Müzesi",
+      36.16088,
+      -86.775851,
+      "Müze · Ryman Auditorium ile arası yürüyerek 330 m."
+     ],
+     [
+      "Nashville Parthenonu",
+      36.149716,
+      -86.813382,
+      "Tarihî yapı · Ryman Auditorium ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Ulusal Afro-Amerikan Müziği Müzesi",
+      36.160825,
+      -86.779215,
+      "Müze · Ryman Auditorium ile arası yürüyerek 110 m."
+     ],
+     [
+      "RCA B Stüdyosu",
+      36.149962,
+      -86.792875,
+      "Müze · Ryman Auditorium ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Frist Sanat Müzesi",
+      36.157612,
+      -86.783628,
+      "Müze · Ryman Auditorium ile arası yürüyerek 850 m."
+     ],
+     [
+      "Tennessee Eyalet Müzesi",
+      36.172477,
+      -86.79008,
+      "Müze · Ryman Auditorium ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Müzisyenler Onur Listesi Müzesi",
+      36.167707,
+      -86.782677,
+      "Müze · Ryman Auditorium ile arası yürüyerek 860 m."
+     ],
+     [
+      "Tennessee Eyalet Meclisi",
+      36.165829,
+      -86.784237,
+      "Tarihî yapı · Ryman Auditorium ile arası yürüyerek 930 m."
+     ],
+     [
+      "Belmont Konağı",
+      36.135603,
+      -86.794765,
+      "Tarihî yapı · Ryman Auditorium ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Belle Meade Çiftliği",
+      36.10571,
+      -86.864611,
+      "Tarihî yapı · Ryman Auditorium ile arası arabayla 11,1 km."
+     ],
+     [
+      "Lane Otomobil Müzesi",
+      36.14036,
+      -86.734368,
+      "Müze · Ryman Auditorium ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Adventure Bilim Merkezi",
+      36.146446,
+      -86.775554,
+      "Müze · Ryman Auditorium ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Printers Alley",
+      36.164512,
+      -86.778679,
+      "Gezi noktası · Ryman Auditorium ile arası yürüyerek 500 m."
+     ],
+     [
+      "Grand Ole Opry",
+      36.206886,
+      -86.691865,
+      "Gezi noktası · Ryman Auditorium ile arası arabayla 15,2 km."
+     ],
+     [
+      "The Hermitage Konağı",
+      36.213812,
+      -86.612994,
+      "Müze · Ryman Auditorium ile arası arabayla 19,4 km."
+     ],
+     [
+      "Negley Kalesi",
+      36.145024,
+      -86.774667,
+      "Tarihî yapı · Ryman Auditorium ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Hattie B’s",
+      36.151493,
+      -86.796624,
+      "Restoran · Ryman Auditorium ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Arnold’s Country Kitchen",
+      36.151436,
+      -86.779587,
+      "Restoran · Ryman Auditorium ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Puckett’s",
+      36.129627,
+      -86.667379,
+      "Restoran · Ryman Auditorium ile arası arabayla 14,6 km."
+     ],
+     [
+      "Rippy’s",
+      36.160363,
+      -86.778183,
+      "Restoran · Ryman Auditorium ile arası yürüyerek 110 m."
+     ],
+     [
+      "Boqueria",
+      36.161057,
+      -86.779054,
+      "Restoran · Ryman Auditorium ile arası yürüyerek 90 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Coco",
+      36.151923,
+      -86.804909,
+      "Kafe · Ryman Auditorium ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Bluebird Cafe",
+      36.102079,
+      -86.816819,
+      "Kafe · Ryman Auditorium ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Jeni’s Splendid Ice Creams",
+      36.160473,
+      -86.779763,
+      "Dondurmacı · Ryman Auditorium ile arası yürüyerek 220 m."
+     ],
+     [
+      "Mike’s Ice Cream",
+      36.162695,
+      -86.775877,
+      "Dondurmacı · Ryman Auditorium ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "John Seigenthaler Yaya Köprüsü",
+      36.162146,
+      -86.772284,
+      "Tarihî yapı · Ryman Auditorium ile arası yürüyerek 730 m."
+     ],
+     [
+      "Honky Tonk Broadway",
+      36.160889,
+      -86.778284,
+      "Gezi noktası · Ryman Auditorium ile arası yürüyerek 100 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Centennial Parkı, Nashville",
+      36.149482,
+      -86.812982,
+      "Park · Ryman Auditorium ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Bicentennial Capitol Parkı",
+      36.171053,
+      -86.787636,
+      "Park · Ryman Auditorium ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Cheekwood Botanik Bahçesi",
+      36.088373,
+      -86.875965,
+      "Bahçe · Ryman Auditorium ile arası arabayla 13,3 km."
+     ],
+     [
+      "Radnor Gölü Parkı",
+      36.059782,
+      -86.801389,
+      "Park · Ryman Auditorium ile arası arabayla 13,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nashville Çiftçi Pazarı",
+      36.170241,
+      -86.788677,
+      "Pazar · Ryman Auditorium ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "The Goo Goo Shop",
+      36.160976,
+      -86.775379,
+      "Şekerleme dükkânı · Ryman Auditorium ile arası yürüyerek 350 m."
+     ],
+     [
+      "High Note Gifts",
+      36.140355,
+      -86.769405,
+      "Hediyelik eşya · Ryman Auditorium ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Austin",
+  "about": "Canlı müzik barları, nehir kıyısı parkları ve gün batımında uçuşan yarasalarıyla Teksas’ın başkenti.",
+  "tour": [
+   "Teksas Eyalet Meclisi",
+   "Bullock Teksas Tarihi Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Teksas Eyalet Meclisi",
+      30.274701,
+      -97.740337,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bullock Teksas Tarihi Müzesi",
+      30.280298,
+      -97.739128,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 950 m."
+     ],
+     [
+      "Blanton Sanat Müzesi",
+      30.281016,
+      -97.737446,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "LBJ Başkanlık Kütüphanesi",
+      30.285895,
+      -97.729285,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Harry Ransom Merkezi",
+      30.284335,
+      -97.741229,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Mexic-Arte Müzesi",
+      30.266838,
+      -97.742814,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "The Contemporary Austin",
+      30.269272,
+      -97.742824,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Tuhaflıklar Müzesi",
+      30.267054,
+      -97.738738,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "O. Henry Müzesi",
+      30.265679,
+      -97.739128,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Fransız Elçiliği Tarihî Alanı",
+      30.267,
+      -97.731988,
+      "Gezi noktası · Teksas Eyalet Meclisi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Umlauf Heykel Bahçesi",
+      30.26298,
+      -97.766155,
+      "Bahçe · Teksas Eyalet Meclisi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Paramount Tiyatrosu, Austin",
+      30.269379,
+      -97.741863,
+      "Tarihî yapı · Teksas Eyalet Meclisi ile arası yürüyerek 800 m."
+     ],
+     [
+      "George Washington Carver Müzesi",
+      30.270061,
+      -97.723924,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Elisabet Ney Müzesi",
+      30.306655,
+      -97.726279,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Rainey Caddesi",
+      30.258231,
+      -97.738788,
+      "Gezi noktası · Teksas Eyalet Meclisi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Texas Bilim ve Doğa Müzesi",
+      30.28698,
+      -97.732371,
+      "Müze · Teksas Eyalet Meclisi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Franklin Barbecue",
+      30.270167,
+      -97.731272,
+      "Restoran · Teksas Eyalet Meclisi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Uchi",
+      30.257521,
+      -97.759754,
+      "Restoran · Teksas Eyalet Meclisi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Swift’s Attic",
+      30.265659,
+      -97.743487,
+      "Restoran · Teksas Eyalet Meclisi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Punch Bowl Social",
+      30.267773,
+      -97.743381,
+      "Restoran · Teksas Eyalet Meclisi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Tacodeli",
+      30.265331,
+      -97.743545,
+      "Restoran · Teksas Eyalet Meclisi ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "1886 Café & Bakery",
+      30.268011,
+      -97.741919,
+      "Kafe · Teksas Eyalet Meclisi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Halcyon",
+      30.266981,
+      -97.745661,
+      "Kafe · Teksas Eyalet Meclisi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Thistle Cafe",
+      30.268439,
+      -97.744829,
+      "Kafe · Teksas Eyalet Meclisi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Insomnia Cookies",
+      30.263391,
+      -97.72784,
+      "Fırın · Teksas Eyalet Meclisi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Congress Caddesi Yarasa Köprüsü",
+      30.261393,
+      -97.745292,
+      "Tarihî yapı · Teksas Eyalet Meclisi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Bonnell Tepesi",
+      30.320767,
+      -97.773347,
+      "Tepe · Teksas Eyalet Meclisi ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Pennybacker Köprüsü",
+      30.349472,
+      -97.797188,
+      "Seyir noktası · Teksas Eyalet Meclisi ile arası arabayla 18,3 km."
+     ],
+     [
+      "Pfluger Yaya Köprüsü",
+      30.265617,
+      -97.755799,
+      "Tarihî yapı · Teksas Eyalet Meclisi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Sculpture Falls Şelalesi",
+      30.261753,
+      -97.823507,
+      "Seyir noktası · Teksas Eyalet Meclisi ile arası arabayla 12,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zilker Parkı",
+      30.269406,
+      -97.773578,
+      "Park · Teksas Eyalet Meclisi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Barton Springs Havuzu",
+      30.263784,
+      -97.770634,
+      "Su kıyısı · Teksas Eyalet Meclisi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Lady Bird Johnson Kır Çiçekleri Merkezi",
+      30.185278,
+      -97.870556,
+      "Bahçe · Teksas Eyalet Meclisi ile arası arabayla 19,4 km."
+     ],
+     [
+      "Zilker Botanik Bahçesi",
+      30.269488,
+      -97.772579,
+      "Bahçe · Teksas Eyalet Meclisi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "McKinney Şelaleleri Parkı",
+      30.185174,
+      -97.722703,
+      "Park · Teksas Eyalet Meclisi ile arası arabayla 17,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Book People",
+      30.271788,
+      -97.752913,
+      "Kitapçı · Teksas Eyalet Meclisi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Austin Çiftçi Pazarı",
+      30.267255,
+      -97.747106,
+      "Pazar · Teksas Eyalet Meclisi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Wild About Music",
+      30.268508,
+      -97.742233,
+      "Hediyelik eşya · Teksas Eyalet Meclisi ile arası yürüyerek 880 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

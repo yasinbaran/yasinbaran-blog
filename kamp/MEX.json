@@ -5,5 +5,6 @@
 {"name": "Oaxaca Campground", "kind": "Kamp", "at": [17.03064, -96.59832], "near": {"Oaxaca": 13.7}, "yol": {"Oaxaca": 15.7}},
 {"name": "CAMPAMENTO HUERTO CHOLUL", "kind": "Kamp", "at": [21.04807, -89.55738], "near": {"Mérida": 11.1}, "yol": {"Mérida": 12.8}},
 {"name": "Trailer Park Camping", "kind": "Karavan", "at": [21.21202, -86.80351], "near": {"Cancún": 6.3}, "yol": {"Cancún": 7.3}},
-{"name": "Camping Chávez Tulum", "kind": "Kamp", "at": [20.14868, -87.45945], "near": {"Tulum": 6.9}, "yol": {"Tulum": 8.9}}
+{"name": "Camping Chávez Tulum", "kind": "Kamp", "at": [20.14868, -87.45945], "near": {"Tulum": 6.9}, "yol": {"Tulum": 8.9}},
+{"name": "Las Canastas", "kind": "Kamp", "at": [16.73371, -92.60367], "near": {"San Cristóbal de las Casas": 3.6}, "yol": {"San Cristóbal de las Casas": 5.0}}
 ]

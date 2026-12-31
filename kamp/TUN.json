@@ -1,4 +1,5 @@
 [
 {"name": "Camping Badi", "kind": "Kamp ve karavan", "at": [33.96812, 8.19929], "near": {"Tozeur": 7.7}, "yol": {"Tozeur": 8.4}},
-{"name": "Coco Oasis Camping", "kind": "Kamp ve karavan", "at": [33.90215, 8.14818], "near": {"Tozeur": 2.3}, "yol": {"Tozeur": 2.8}}
+{"name": "Coco Oasis Camping", "kind": "Kamp ve karavan", "at": [33.90215, 8.14818], "near": {"Tozeur": 2.3}, "yol": {"Tozeur": 2.8}},
+{"name": "Camping de l’Île de Djerba", "kind": "Karavan", "at": [33.82765, 11.03015], "near": {"Cerbe": 15.2}, "yol": {"Cerbe": 20.3}}
 ]

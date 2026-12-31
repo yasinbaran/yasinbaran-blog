@@ -16,5 +16,10 @@
 {"name": "Brandon Hill Camping", "kind": "Kamp", "at": [52.5362, -6.96719], "near": {"Kilkenny": 23.0}, "yol": {"Kilkenny": 29.3}},
 {"name": "Adare Camping and Caravan Site", "kind": "Kamp ve karavan", "at": [52.53831, -8.79164], "near": {"Limerick": 17.9}, "yol": {"Limerick": 22.0}},
 {"name": "Killaloe Camping", "kind": "Kamp", "at": [52.85197, -8.47884], "near": {"Limerick": 23.2}, "yol": {"Limerick": 34.6}},
-{"name": "Curraghchase Caravan and Camping", "kind": "Kamp", "at": [52.59256, -8.87886], "near": {"Limerick": 18.8}, "yol": {"Limerick": 24.2}}
+{"name": "Curraghchase Caravan and Camping", "kind": "Kamp", "at": [52.59256, -8.87886], "near": {"Limerick": 18.8}, "yol": {"Limerick": 24.2}},
+{"name": "Flesk Camping", "kind": "Kamp", "at": [52.04351, -9.49865], "near": {"Killarney": 1.7}, "yol": {"Killarney": 2.6}},
+{"name": "Fleming’s White Bridge Caravan & Camping Park", "kind": "Kamp ve karavan", "at": [52.055, -9.47307], "near": {"Killarney": 2.5}, "yol": {"Killarney": 3.8}},
+{"name": "Fossa Caravan & Camping Park", "kind": "Kamp ve karavan", "at": [52.07105, -9.5854], "near": {"Killarney": 5.4}, "yol": {"Killarney": 6.4}},
+{"name": "Donoghue’s White Villa Farm Caravan Park", "kind": "Karavan", "at": [52.04689, -9.4534], "near": {"Killarney": 4.0}, "yol": {"Killarney": 5.1}},
+{"name": "Cronin’s Yard Camping", "kind": "Kamp", "at": [52.02614, -9.69709], "near": {"Killarney": 13.3}, "yol": {"Killarney": 18.1}}
 ]

@@ -1382,5 +1382,517 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Playa del Carmen",
+  "about": "Beşinci Cadde’nin kalabalığı, beyaz kumsalı ve çevresindeki cenotelerle Riviera Maya’nın orta durağı.",
+  "tour": [
+   "Kurucular Parkı ve Maya Kapısı",
+   "Frida Kahlo Müzesi, Playa del Carmen"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kurucular Parkı ve Maya Kapısı",
+      20.622017,
+      -87.074972,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Papantla Uçan Adamları",
+      20.622041,
+      -87.074497,
+      "Gezi noktası · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 50 m."
+     ],
+     [
+      "Nuestra Señora del Carmen Şapeli",
+      20.62232,
+      -87.075107,
+      "İbadethane · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 60 m."
+     ],
+     [
+      "Frida Kahlo Müzesi, Playa del Carmen",
+      20.62581,
+      -87.072602,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 560 m."
+     ],
+     [
+      "Playa del Carmen Akvaryumu",
+      20.628427,
+      -87.07149,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 900 m."
+     ],
+     [
+      "Çikolata Müzesi, Playa del Carmen",
+      20.630975,
+      -87.071172,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Playa del Carmen Belediye Binası",
+      20.62818,
+      -87.075539,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 950 m."
+     ],
+     [
+      "Mulchí Maya Kalıntıları",
+      20.579263,
+      -87.123898,
+      "Tarihî kalıntılar · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 8,6 km."
+     ],
+     [
+      "Beşinci Cadde",
+      20.634724,
+      -87.066664,
+      "Gezi noktası · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Los Alebrijes",
+      20.627098,
+      -87.07495,
+      "Restoran · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 780 m."
+     ],
+     [
+      "Natural",
+      20.625905,
+      -87.074464,
+      "Restoran · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 560 m."
+     ],
+     [
+      "El Árbol de la Diez",
+      20.62769,
+      -87.073652,
+      "Restoran · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 820 m."
+     ],
+     [
+      "Machu Picchu",
+      20.625768,
+      -87.075524,
+      "Restoran · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 570 m."
+     ],
+     [
+      "Namaste Tacos",
+      20.627947,
+      -87.073762,
+      "Restoran · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 880 m."
+     ],
+     [
+      "Don Mario",
+      20.62632,
+      -87.07371,
+      "Restoran · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 620 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ü Café",
+      20.626671,
+      -87.074681,
+      "Kafe · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 710 m."
+     ],
+     [
+      "Lali",
+      20.626681,
+      -87.074292,
+      "Kafe · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 700 m."
+     ],
+     [
+      "Cafe Andrade",
+      20.627404,
+      -87.075457,
+      "Kafe · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 850 m."
+     ],
+     [
+      "Bruna Cafetería",
+      20.626995,
+      -87.076847,
+      "Kafe · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 830 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mamitas Plajı",
+      20.631092,
+      -87.065195,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Xcalacoco Plajı",
+      20.662468,
+      -87.032171,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Punta Esmeralda Plajı",
+      20.648219,
+      -87.050544,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Río Secreto Yeraltı Nehri",
+      20.588231,
+      -87.13398,
+      "Mağara · Kurucular Parkı ve Maya Kapısı ile arası arabayla 8,0 km."
+     ],
+     [
+      "Cenote Chaak Tun",
+      20.652126,
+      -87.12547,
+      "Mağara · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Cenote Azul",
+      20.488325,
+      -87.252133,
+      "Mağara · Río Secreto Yeraltı Nehri ile arası arabayla 16,8 km."
+     ],
+     [
+      "Cenote Cristalino",
+      20.49041,
+      -87.250285,
+      "Mağara · Río Secreto Yeraltı Nehri ile arası arabayla 16,6 km."
+     ],
+     [
+      "Akumal Plajı",
+      20.393565,
+      -87.316957,
+      "Plaj · Río Secreto Yeraltı Nehri ile arası arabayla 32,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Xcaret Parkı",
+      20.580774,
+      -87.119388,
+      "Park · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "Xplor Parkı",
+      20.592557,
+      -87.124032,
+      "Park · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "La Ceiba Parkı",
+      20.62799,
+      -87.087206,
+      "Park · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Zen Bahçesi, Playa del Carmen",
+      20.619741,
+      -87.076737,
+      "Plaj · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Maya Del Centro",
+      20.625265,
+      -87.073618,
+      "Pazar · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 440 m."
+     ],
+     [
+      "Corazón Mexicano",
+      20.626332,
+      -87.072633,
+      "Hediyelik eşya · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 580 m."
+     ],
+     [
+      "Mayan Playa Market",
+      20.62492,
+      -87.073445,
+      "Hediyelik eşya · Kurucular Parkı ve Maya Kapısı ile arası yürüyerek 400 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Cristóbal de las Casas",
+  "about": "Renkli evleri, kehribar dükkânları ve çevresindeki Maya köyleriyle Chiapas dağlarının sömürge kenti.",
+  "tour": [
+   "San Cristóbal Katedrali",
+   "Santo Domingo Kilisesi ve Manastırı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "San Cristóbal Katedrali",
+      16.737547,
+      -92.637749,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santo Domingo Kilisesi ve Manastırı",
+      16.741928,
+      -92.637304,
+      "İbadethane · San Cristóbal Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Carmen Kemeri",
+      16.733862,
+      -92.638265,
+      "Tarihî yapı · San Cristóbal Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "El Carmen Kültür Merkezi",
+      16.733656,
+      -92.637976,
+      "Gezi noktası · San Cristóbal Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "Na Bolom Müzesi",
+      16.741662,
+      -92.629922,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Chiapas Kehribar Müzesi",
+      16.735843,
+      -92.642162,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Maya Tekstil Müzesi",
+      16.741677,
+      -92.637475,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "Mezoamerika Yeşim Müzesi",
+      16.741284,
+      -92.635049,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 690 m."
+     ],
+     [
+      "Maya Tıbbı Müzesi",
+      16.750033,
+      -92.638689,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Sergio Castro Müzesi",
+      16.736987,
+      -92.641545,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Chiapas Halk Kültürleri Müzesi",
+      16.736513,
+      -92.641271,
+      "Müze · San Cristóbal Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Chamula San Juan Kilisesi",
+      16.787261,
+      -92.690232,
+      "İbadethane · San Cristóbal Katedrali ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "Romerillo Mezarlığı",
+      16.764129,
+      -92.562987,
+      "Gezi noktası · San Cristóbal Katedrali ile arası arabayla 13,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "María Chamula",
+      16.736586,
+      -92.637911,
+      "Restoran · San Cristóbal Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Balam",
+      16.736392,
+      -92.638039,
+      "Restoran · San Cristóbal Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "La Papaya Milagrosa",
+      16.737241,
+      -92.639048,
+      "Restoran · San Cristóbal Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "El Caldero",
+      16.736574,
+      -92.63712,
+      "Restoran · San Cristóbal Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "500 Noches",
+      16.735594,
+      -92.637934,
+      "Restoran · San Cristóbal Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Maya Pakal",
+      16.736819,
+      -92.636435,
+      "Restoran · San Cristóbal Katedrali ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kahve Müzesi Kafesi",
+      16.738259,
+      -92.636008,
+      "Kafe · San Cristóbal Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Amor Negro",
+      16.735801,
+      -92.637718,
+      "Kafe · San Cristóbal Katedrali ile arası yürüyerek 240 m."
+     ],
+     [
+      "La Tertulia de San cris",
+      16.735979,
+      -92.637199,
+      "Kafe · San Cristóbal Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Xocolatería Cafetería",
+      16.738759,
+      -92.638395,
+      "Kafe · San Cristóbal Katedrali ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Guadalupe Tepesi",
+      16.738097,
+      -92.625444,
+      "Tepe · San Cristóbal Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "San Cristóbal Tepesi",
+      16.734239,
+      -92.641879,
+      "Tepe · San Cristóbal Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Madrón Seyir Noktası",
+      16.732354,
+      -92.603326,
+      "Seyir noktası · San Cristóbal Katedrali ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Rancho Nuevo Mağaraları",
+      16.670882,
+      -92.583441,
+      "Mağara · San Cristóbal Katedrali ile arası arabayla 11,2 km."
+     ],
+     [
+      "Mamut Mağarası",
+      16.740941,
+      -92.586277,
+      "Mağara · San Cristóbal Katedrali ile arası yürüyerek 6,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "El Arcotete Doğa Parkı",
+      16.725721,
+      -92.584872,
+      "Park · San Cristóbal Katedrali ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "San Cristóbal Merkez Parkı",
+      16.73703,
+      -92.63761,
+      "Park · San Cristóbal Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "La Merced Meydanı, San Cristóbal",
+      16.736066,
+      -92.641603,
+      "Park · San Cristóbal Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Huitepec Doğa Koruma Alanı",
+      16.75999,
+      -92.681056,
+      "Doğa alanı · San Cristóbal Katedrali ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Dağ Sulak Alanları",
+      16.722271,
+      -92.647058,
+      "Doğa alanı · San Cristóbal Katedrali ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tatlı ve El Sanatları Pazarı",
+      16.734213,
+      -92.636759,
+      "Pazar · San Cristóbal Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Librería Chilam Balam",
+      16.737548,
+      -92.636998,
+      "Kitapçı · San Cristóbal Katedrali ile arası yürüyerek 90 m."
+     ],
+     [
+      "José Castillo Tielemans Pazarı",
+      16.74362,
+      -92.635892,
+      "Pazar · San Cristóbal Katedrali ile arası yürüyerek 950 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

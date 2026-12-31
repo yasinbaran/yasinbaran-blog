@@ -550,5 +550,511 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Cluj-Napoca",
+  "about": "Gotik kilisesi, barok sarayları ve öğrenci nüfusuyla Transilvanya’nın en canlı kültür kenti.",
+  "tour": [
+   "Aziz Mihail Kilisesi, Cluj",
+   "Cluj Ortodoks Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Mihail Kilisesi, Cluj",
+      46.769949,
+      23.589516,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Matei Corvin Anıtı",
+      46.769539,
+      23.589817,
+      "Anıt · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 50 m."
+     ],
+     [
+      "Bánffy Sarayı",
+      46.770617,
+      23.590665,
+      "Tarihî yapı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 270 m."
+     ],
+     [
+      "Matei Corvin’in Doğduğu Ev",
+      46.771163,
+      23.587545,
+      "Tarihî yapı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 300 m."
+     ],
+     [
+      "Cluj Ortodoks Katedrali",
+      46.771906,
+      23.596336,
+      "İbadethane · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 790 m."
+     ],
+     [
+      "Lucian Blaga Ulusal Tiyatrosu",
+      46.770144,
+      23.597483,
+      "Tarihî yapı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 770 m."
+     ],
+     [
+      "Terziler Burcu",
+      46.768167,
+      23.597456,
+      "Tarihî yapı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 900 m."
+     ],
+     [
+      "İtfaiyeciler Kulesi",
+      46.773368,
+      23.590942,
+      "Tarihî yapı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 580 m."
+     ],
+     [
+      "Transilvanya Etnografya Müzesi",
+      46.769224,
+      23.58661,
+      "Müze · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 330 m."
+     ],
+     [
+      "Transilvanya Ulusal Tarih Müzesi",
+      46.771604,
+      23.586281,
+      "Müze · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 420 m."
+     ],
+     [
+      "Cluj Eczacılık Müzesi",
+      46.771039,
+      23.589774,
+      "Müze · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 210 m."
+     ],
+     [
+      "Muzeon Yahudi Tarihi Müzesi",
+      46.770886,
+      23.587461,
+      "Müze · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 280 m."
+     ],
+     [
+      "Steampunk Transylvania",
+      46.772158,
+      23.590188,
+      "Müze · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 390 m."
+     ],
+     [
+      "Neolog Sinagogu, Cluj",
+      46.777122,
+      23.586739,
+      "İbadethane · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 960 m."
+     ],
+     [
+      "Fransisken Manastırı, Cluj",
+      46.771954,
+      23.588007,
+      "İbadethane · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 390 m."
+     ],
+     [
+      "Reform Kilisesi, Cluj",
+      46.768143,
+      23.595849,
+      "İbadethane · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 700 m."
+     ],
+     [
+      "Romulus Vuia Köy Müzesi",
+      46.778145,
+      23.555765,
+      "Müze · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rhedey Cafe",
+      46.76876,
+      23.589506,
+      "Restoran · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 130 m."
+     ],
+     [
+      "Tramvay",
+      46.769908,
+      23.592689,
+      "Restoran · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 280 m."
+     ],
+     [
+      "Chez Benoît",
+      46.771376,
+      23.587772,
+      "Restoran · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 310 m."
+     ],
+     [
+      "Hubertus",
+      46.771497,
+      23.592202,
+      "Restoran · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 370 m."
+     ],
+     [
+      "Nuka Bistro",
+      46.769894,
+      23.588532,
+      "Restoran · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 120 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Moritz Eis",
+      46.769479,
+      23.590926,
+      "Dondurmacı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 140 m."
+     ],
+     [
+      "Enigma Cafe",
+      46.770628,
+      23.592425,
+      "Kafe · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 390 m."
+     ],
+     [
+      "Yolka",
+      46.770544,
+      23.588759,
+      "Kafe · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 210 m."
+     ],
+     [
+      "Captain Bean",
+      46.771206,
+      23.591166,
+      "Kafe · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cetățuia Tepesi",
+      46.773649,
+      23.582993,
+      "Tepe · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Hajongard Mezarlığı",
+      46.762423,
+      23.593972,
+      "Seyir noktası · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Baciu Boğazı",
+      46.780352,
+      23.520108,
+      "Seyir noktası · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 7,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Simion Bărnuțiu Merkez Parkı",
+      46.769681,
+      23.578141,
+      "Park · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Alexandru Borza Botanik Bahçesi",
+      46.760364,
+      23.587093,
+      "Bahçe · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Iulius Parkı, Cluj",
+      46.773311,
+      23.625243,
+      "Park · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cărturești",
+      46.771181,
+      23.589719,
+      "Kitapçı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 230 m."
+     ],
+     [
+      "Librarium",
+      46.768642,
+      23.589953,
+      "Kitapçı · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 160 m."
+     ],
+     [
+      "Ferdinand Galeria",
+      46.771761,
+      23.589973,
+      "Alışveriş merkezi · Aziz Mihail Kilisesi, Cluj ile arası yürüyerek 300 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Timişoara",
+  "about": "Renkli barok meydanları, parkları ve 1989 devriminin izleriyle Romanya’nın batısındaki kent.",
+  "tour": [
+   "Aziz George Katolik Katedrali, Timişoara",
+   "Hunyadi Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz George Katolik Katedrali, Timişoara",
+      45.758129,
+      21.230411,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Timişoara Sırp Ortodoks Katedrali",
+      45.757993,
+      21.227738,
+      "İbadethane · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 220 m."
+     ],
+     [
+      "Timişoara Ortodoks Metropolit Katedrali",
+      45.750698,
+      21.224229,
+      "İbadethane · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Hunyadi Kalesi",
+      45.753045,
+      21.227079,
+      "Tarihî yapı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 720 m."
+     ],
+     [
+      "Timişoara Sanat Müzesi",
+      45.757354,
+      21.229292,
+      "Müze · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 140 m."
+     ],
+     [
+      "Maria Theresia Burcu",
+      45.756973,
+      21.233484,
+      "Tarihî yapı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 350 m."
+     ],
+     [
+      "Cetate Sinagogu",
+      45.756464,
+      21.226133,
+      "İbadethane · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 510 m."
+     ],
+     [
+      "Timişoara Operası",
+      45.7541,
+      21.225943,
+      "Tarihî yapı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 700 m."
+     ],
+     [
+      "Timişoara Devrim Anıtı",
+      45.751502,
+      21.224629,
+      "Anıt · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Devrim Anma Merkezi",
+      45.760182,
+      21.231796,
+      "Müze · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 530 m."
+     ],
+     [
+      "Komünist Tüketici Müzesi",
+      45.743262,
+      21.224308,
+      "Müze · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Banat Köy Müzesi",
+      45.779391,
+      21.263895,
+      "Müze · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Millennium Kilisesi",
+      45.756722,
+      21.247771,
+      "İbadethane · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Fabric Sinagogu",
+      45.756296,
+      21.245475,
+      "İbadethane · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Balıklı Çeşme",
+      45.752821,
+      21.22528,
+      "Anıt · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 870 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Focacceria",
+      45.755232,
+      21.227908,
+      "Restoran · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 470 m."
+     ],
+     [
+      "The Fisher",
+      45.755635,
+      21.227963,
+      "Restoran · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 420 m."
+     ],
+     [
+      "Karađorđe",
+      45.757633,
+      21.227825,
+      "Restoran · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 240 m."
+     ],
+     [
+      "Bistro M",
+      45.757619,
+      21.229992,
+      "Restoran · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 80 m."
+     ],
+     [
+      "La Trattoria Cucina Moderna",
+      45.75665,
+      21.227856,
+      "Restoran · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ovride Specialty Coffee",
+      45.754343,
+      21.227576,
+      "Kafe · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 580 m."
+     ],
+     [
+      "Baroque",
+      45.757532,
+      21.229983,
+      "Kafe · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 80 m."
+     ],
+     [
+      "Brick by Brick",
+      45.755738,
+      21.229122,
+      "Kafe · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 350 m."
+     ],
+     [
+      "Zai Après Café",
+      45.756797,
+      21.228745,
+      "Kafe · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Decebal Köprüsü",
+      45.75607,
+      21.240855,
+      "Tarihî yapı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Michelangelo Köprüsü, Timişoara",
+      45.750252,
+      21.234746,
+      "Tarihî yapı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Mihai Viteazul Köprüsü",
+      45.748689,
+      21.225651,
+      "Tarihî yapı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Timişoara Gül Parkı",
+      45.750077,
+      21.232421,
+      "Park · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Timişoara Botanik Parkı",
+      45.760273,
+      21.22503,
+      "Park · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 620 m."
+     ],
+     [
+      "Anton von Scudier Merkez Parkı",
+      45.75149,
+      21.220539,
+      "Park · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Ion Creangă Çocuk Parkı",
+      45.752687,
+      21.236937,
+      "Park · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cărturești",
+      45.756984,
+      21.228782,
+      "Kitapçı · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 210 m."
+     ],
+     [
+      "Bega Center",
+      45.755461,
+      21.230641,
+      "Alışveriş merkezi · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 390 m."
+     ],
+     [
+      "Timisoara Souvenirs",
+      45.754567,
+      21.226678,
+      "Hediyelik eşya · Aziz George Katolik Katedrali, Timişoara ile arası yürüyerek 630 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

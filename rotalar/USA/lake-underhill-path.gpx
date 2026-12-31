@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lake Underhill Path</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lake Underhill Path</name><src>https://www.openstreetmap.org/relation/1804414</src><trkseg>
+<trkpt lat="28.53913" lon="-81.31438"/>
+<trkpt lat="28.53908" lon="-81.31449"/>
+<trkpt lat="28.53909" lon="-81.31813"/>
+<trkpt lat="28.53918" lon="-81.31939"/>
+<trkpt lat="28.53928" lon="-81.31944"/>
+<trkpt lat="28.53933" lon="-81.32119"/>
+<trkpt lat="28.53906" lon="-81.32297"/>
+<trkpt lat="28.53895" lon="-81.32449"/>
+<trkpt lat="28.53841" lon="-81.32715"/>
+<trkpt lat="28.53762" lon="-81.32881"/>
+<trkpt lat="28.53757" lon="-81.32917"/>
+<trkpt lat="28.53762" lon="-81.33105"/>
+<trkpt lat="28.53749" lon="-81.33199"/>
+<trkpt lat="28.53733" lon="-81.33269"/>
+<trkpt lat="28.53715" lon="-81.33315"/>
+<trkpt lat="28.53686" lon="-81.33348"/>
+<trkpt lat="28.53597" lon="-81.33426"/>
+<trkpt lat="28.53554" lon="-81.33477"/>
+<trkpt lat="28.53525" lon="-81.33527"/>
+<trkpt lat="28.53493" lon="-81.33626"/>
+<trkpt lat="28.53482" lon="-81.33739"/>
+<trkpt lat="28.53488" lon="-81.33853"/>
+<trkpt lat="28.53501" lon="-81.33881"/>
+<trkpt lat="28.53524" lon="-81.33987"/>
+<trkpt lat="28.53550" lon="-81.34072"/>
+<trkpt lat="28.53587" lon="-81.34118"/>
+<trkpt lat="28.53629" lon="-81.34142"/>
+<trkpt lat="28.53747" lon="-81.34153"/>
+<trkpt lat="28.53782" lon="-81.34144"/>
+<trkpt lat="28.53834" lon="-81.34160"/>
+<trkpt lat="28.53868" lon="-81.34185"/>
+<trkpt lat="28.53883" lon="-81.34185"/>
+<trkpt lat="28.53885" lon="-81.34330"/>
+<trkpt lat="28.53887" lon="-81.34339"/>
+<trkpt lat="28.53894" lon="-81.34342"/>
+<trkpt lat="28.53954" lon="-81.34353"/>
+<trkpt lat="28.54512" lon="-81.34364"/>
+<trkpt lat="28.54545" lon="-81.34375"/>
+<trkpt lat="28.54578" lon="-81.34398"/>
+<trkpt lat="28.54659" lon="-81.34486"/>
+<trkpt lat="28.54692" lon="-81.34513"/>
+<trkpt lat="28.54733" lon="-81.34530"/>
+<trkpt lat="28.54793" lon="-81.34534"/>
+<trkpt lat="28.54798" lon="-81.34539"/>
+<trkpt lat="28.54934" lon="-81.34541"/>
+<trkpt lat="28.54966" lon="-81.34534"/>
+<trkpt lat="28.54992" lon="-81.34528"/>
+<trkpt lat="28.55090" lon="-81.34471"/>
+<trkpt lat="28.55152" lon="-81.34456"/>
+</trkseg></trk>
+</gpx>

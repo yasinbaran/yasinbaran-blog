@@ -996,5 +996,267 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Zakopane",
+  "about": "Ahşap köşkleri, dağ evleri ve tepesindeki Tatra zirveleriyle Polonya’nın kış ve yürüyüş başkenti.",
+  "tour": [
+   "Tatra Müzesi",
+   "Zakopane Üslubu Müzesi (Villa Koliba)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tatra Müzesi",
+      49.295034,
+      19.949936,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Pęksowy Brzyzek Mezarlığı",
+      49.296825,
+      19.947137,
+      "Gezi noktası · Tatra Müzesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Zakopane Üslubu Müzesi (Villa Koliba)",
+      49.294331,
+      19.942918,
+      "Müze · Tatra Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Villa Pod Jedlami",
+      49.287553,
+      19.97751,
+      "Tarihî yapı · Tatra Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Jaszczurówka Ahşap Şapeli",
+      49.284271,
+      20.001527,
+      "İbadethane · Tatra Müzesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Karol Szymanowski Müzesi",
+      49.292402,
+      19.94857,
+      "Müze · Tatra Müzesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Villa Oksza Sanat Galerisi",
+      49.288738,
+      19.96642,
+      "Müze · Tatra Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Eski Ahşap Kilise, Zakopane",
+      49.296032,
+      19.946319,
+      "İbadethane · Tatra Müzesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Kornel Makuszyński Müzesi",
+      49.289462,
+      19.958087,
+      "Müze · Tatra Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jan Kasprowicz Müzesi",
+      49.317898,
+      19.97972,
+      "Müze · Tatra Müzesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Oscypek Peyniri Müzesi",
+      49.295414,
+      19.963858,
+      "Müze · Tatra Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Władysław Hasior Galerisi",
+      49.296864,
+      19.96163,
+      "Müze · Tatra Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Fatima Meryem Ana Kilisesi, Zakopane",
+      49.284967,
+      19.92295,
+      "İbadethane · Tatra Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Baş Aşağı Ev",
+      49.293934,
+      19.957157,
+      "Gezi noktası · Tatra Müzesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Gąsienica Sobczak Dağ Evi",
+      49.291961,
+      19.936962,
+      "Tarihî yapı · Tatra Müzesi ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Góralska Tradycja",
+      49.294984,
+      19.954432,
+      "Restoran · Tatra Müzesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Stodoła Grill & Steak",
+      49.29428,
+      19.952703,
+      "Restoran · Tatra Müzesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Karczma Zakopiańczyk",
+      49.298337,
+      19.948949,
+      "Restoran · Tatra Müzesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Karczma \"Zagroda\"",
+      49.293916,
+      19.952785,
+      "Restoran · Tatra Müzesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Karczma Góralska Kryjówka",
+      49.29811,
+      19.948885,
+      "Restoran · Tatra Müzesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Europejska",
+      49.293832,
+      19.954289,
+      "Restoran · Tatra Müzesi ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Tygodnika Podhalańskieg",
+      49.295596,
+      19.952963,
+      "Kafe · Tatra Müzesi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Cukiernia Samanta",
+      49.296035,
+      19.949488,
+      "Şekerleme dükkânı · Tatra Müzesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Zakopiańskie Świderki",
+      49.295136,
+      19.951067,
+      "Dondurmacı · Tatra Müzesi ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gubałówka Tepesi",
+      49.307793,
+      19.935933,
+      "Tepe · Tatra Müzesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Giewont Haçı",
+      49.250965,
+      19.934103,
+      "Seyir noktası · Tatra Müzesi ile kuş uçuşu yaklaşık 5,0 km mesafede."
+     ],
+     [
+      "Kasprowy Wierch Zirvesi",
+      49.231801,
+      19.981561,
+      "Tepe · Tatra Müzesi ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Morskie Oko Gölü",
+      49.197377,
+      20.070717,
+      "Su kıyısı · Tatra Müzesi ile kuş uçuşu yaklaşık 14,0 km mesafede."
+     ],
+     [
+      "Siklawica Şelalesi",
+      49.259166,
+      19.930242,
+      "Seyir noktası · Tatra Müzesi ile kuş uçuşu yaklaşık 4,2 km mesafede."
+     ],
+     [
+      "Mroźna Mağarası",
+      49.252201,
+      19.870566,
+      "Mağara · Tatra Müzesi ile arası arabayla 9,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zakopane Kent Parkı",
+      49.291453,
+      19.954936,
+      "Park · Tatra Müzesi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Tatra Millî Parkı Doğa Eğitim Merkezi",
+      49.284976,
+      19.972086,
+      "Park · Tatra Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Tatra Eğitim Parkı",
+      49.281851,
+      19.962192,
+      "Park · Tatra Müzesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Gubałówka Pazarı",
+      49.297874,
+      19.946831,
+      "Pazar · Tatra Müzesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Góralskie Praliny",
+      49.293665,
+      19.95408,
+      "Şekerleme dükkânı · Tatra Müzesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Galeria Krupówki 40",
+      49.292761,
+      19.955873,
+      "Alışveriş merkezi · Tatra Müzesi ile arası yürüyerek 680 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

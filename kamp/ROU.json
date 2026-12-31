@@ -18,5 +18,7 @@
 {"name": "Camping Aquaris", "kind": "Kamp", "at": [46.22354, 24.79708], "near": {"Sighişoara": 0.6}, "yol": {"Sighişoara": 2.2}},
 {"name": "La Bubu în Transilvania", "kind": "Kamp", "at": [46.16118, 24.66223], "near": {"Sighişoara": 11.9}, "yol": {"Sighişoara": 18.5}},
 {"name": "Camping Curtea Larga", "kind": "Kamp", "at": [46.13936, 24.78933], "near": {"Sighişoara": 8.9}, "yol": {"Sighişoara": 11.4}},
-{"name": "Camping Transylvanian", "kind": "Kamp", "at": [46.21669, 24.66342], "near": {"Sighişoara": 9.9}, "yol": {"Sighişoara": 11.5}}
+{"name": "Camping Transylvanian", "kind": "Kamp", "at": [46.21669, 24.66342], "near": {"Sighişoara": 9.9}, "yol": {"Sighişoara": 11.5}},
+{"name": "Camping Colina", "kind": "Kamp ve karavan", "at": [46.7468, 23.53774], "near": {"Cluj-Napoca": 4.8}, "yol": {"Cluj-Napoca": 5.2}},
+{"name": "Camping Internațional", "kind": "Kamp ve karavan", "at": [45.77029, 21.26659], "near": {"Timişoara": 3.3}, "yol": {"Timişoara": 3.8}}
 ]

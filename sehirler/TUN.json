@@ -485,7 +485,7 @@
       "Draa el Karrouya",
       35.66972,
       10.14806,
-      "Tepe · Sidi Ukbe Camii ile arası yürüyerek 31,5 km."
+      "Tepe · Sidi Ukbe Camii ile arası arabayla 5,2 km."
      ]
     ]
    ],
@@ -842,6 +842,244 @@
       33.914678,
       8.127785,
       "Kitapçı · Dar Cherait Museum ile arası yürüyerek 770 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cerbe",
+  "about": "Beyaz camileri, sokak sanatı, eski sinagogu ve uzun kumsallarıyla Tunus’un güneyindeki ada.",
+  "tour": [
+   "Gazi Mustafa Kalesi",
+   "Cerbe Geleneksel Miras Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Gazi Mustafa Kalesi",
+      33.88389,
+      10.860424,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "El Ghriba Sinagogu",
+      33.813965,
+      10.859426,
+      "İbadethane · Gazi Mustafa Kalesi ile arası yürüyerek 8,5 km."
+     ],
+     [
+      "Cerbe Geleneksel Miras Müzesi",
+      33.879916,
+      10.862427,
+      "Müze · Gazi Mustafa Kalesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Djerbahood Sokak Sanatı Köyü",
+      33.820633,
+      10.854007,
+      "Gezi noktası · El Ghriba Sinagogu ile arası yürüyerek 990 m."
+     ],
+     [
+      "Fadhloun Camii",
+      33.824756,
+      10.959331,
+      "İbadethane · Henchir Bourgou Kalıntıları ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Louta Yeraltı Camii",
+      33.721647,
+      10.911939,
+      "İbadethane · Guellala Camii ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "Guellala Camii",
+      33.722425,
+      10.844447,
+      "İbadethane · El Ghriba Sinagogu ile arası arabayla 12,5 km."
+     ],
+     [
+      "Guellala Müzesi",
+      33.732559,
+      10.86563,
+      "Müze · Guellala Camii ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Ben Omrane Yeraltı Zeytinyağı Atölyesi",
+      33.780024,
+      10.935144,
+      "Gezi noktası · Henchir Bourgou Kalıntıları ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Oued Zbib Yeraltı Zeytinyağı Atölyesi",
+      33.787741,
+      10.831699,
+      "Gezi noktası · El Ghriba Sinagogu ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Lalla Hadria Müzesi",
+      33.819909,
+      11.04492,
+      "Müze · Henchir Bourgou Kalıntıları ile arası yürüyerek 8,2 km."
+     ],
+     [
+      "Henchir Bourgou Kalıntıları",
+      33.821488,
+      10.969186,
+      "Tarihî kalıntılar · Lalla Hadria Müzesi ile arası yürüyerek 8,2 km."
+     ],
+     [
+      "Hamida Ben Ayed Kasrı",
+      33.817184,
+      10.947834,
+      "Tarihî yapı · Henchir Bourgou Kalıntıları ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "El Bessi Camii",
+      33.843333,
+      10.888147,
+      "İbadethane · El Ghriba Sinagogu ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Sidi Salem Camii",
+      33.895972,
+      10.827253,
+      "İbadethane · Gazi Mustafa Kalesi ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Brik Trabelsi YAFA",
+      33.820861,
+      10.85475,
+      "Restoran · El Ghriba Sinagogu ile arası yürüyerek 920 m."
+     ],
+     [
+      "Espace La Gargoulette",
+      33.829893,
+      10.950117,
+      "Restoran · Henchir Bourgou Kalıntıları ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Djerba El Bayya",
+      33.7968,
+      10.965932,
+      "Restoran · Henchir Bourgou Kalıntıları ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Les Palmiers",
+      33.877548,
+      10.858783,
+      "Restoran · Gazi Mustafa Kalesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Restaurant Essofra",
+      33.878985,
+      10.859334,
+      "Restoran · Gazi Mustafa Kalesi ile arası yürüyerek 600 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chichkhan",
+      33.818869,
+      10.968769,
+      "Kafe · Henchir Bourgou Kalıntıları ile arası yürüyerek 400 m."
+     ],
+     [
+      "Ben Yedder",
+      33.875999,
+      10.858289,
+      "Kafe · Gazi Mustafa Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Café Ben Daamech",
+      33.876027,
+      10.858829,
+      "Kafe · Gazi Mustafa Kalesi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Arabesque Pâtisserie",
+      33.818744,
+      10.859845,
+      "Fırın · El Ghriba Sinagogu ile arası yürüyerek 660 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sidi Mahrez Plajı",
+      33.865869,
+      10.971304,
+      "Plaj · Henchir Bourgou Kalıntıları ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Taguermess Deniz Feneri",
+      33.822818,
+      11.0428,
+      "Deniz feneri · Lalla Hadria Müzesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Sidi Jmour Camii ve Sahili",
+      33.833636,
+      10.748361,
+      "Plaj · El Ghriba Sinagogu ile arası arabayla 13,0 km."
+     ],
+     [
+      "La Séguia Plajı",
+      33.787538,
+      11.058195,
+      "Plaj · Lalla Hadria Müzesi ile arası yürüyerek 4,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Djerba Explore Timsah Parkı",
+      33.819628,
+      11.045714,
+      "Hayvanat bahçesi · Lalla Hadria Müzesi ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Younes Sakal Çömlek Atölyesi",
+      33.719812,
+      10.859473,
+      "Alışveriş · Guellala Camii ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Humt Suk Çarşısı",
+      33.874898,
+      10.859234,
+      "Pazar · Gazi Mustafa Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Halouayat al Souri",
+      33.811415,
+      10.990312,
+      "Şekerleme dükkânı · Henchir Bourgou Kalıntıları ile arası yürüyerek 2,7 km."
      ]
     ]
    ]

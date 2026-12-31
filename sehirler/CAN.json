@@ -1276,5 +1276,535 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Victoria (Kanada)",
+  "about": "İngiliz havası, liman çevresi ve ünlü çiçek bahçeleriyle Vancouver Adası’nın ucundaki eyalet başkenti.",
+  "tour": [
+   "Royal BC Müzesi",
+   "British Columbia Parlamento Binası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Royal BC Müzesi",
+      48.41968,
+      -123.367769,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "British Columbia Parlamento Binası",
+      48.419383,
+      -123.370296,
+      "Tarihî yapı · Royal BC Müzesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Fairmont Empress Oteli",
+      48.42186,
+      -123.367438,
+      "Tarihî yapı · Royal BC Müzesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Craigdarroch Kalesi",
+      48.422428,
+      -123.343804,
+      "Tarihî yapı · Royal BC Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Fan Tan Geçidi",
+      48.428936,
+      -123.367922,
+      "Gezi noktası · Royal BC Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "British Columbia Denizcilik Müzesi",
+      48.421767,
+      -123.366351,
+      "Müze · Royal BC Müzesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Greater Victoria Sanat Galerisi",
+      48.42193,
+      -123.347711,
+      "Müze · Royal BC Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Thunderbird Totem Parkı",
+      48.419747,
+      -123.366705,
+      "Gezi noktası · Royal BC Müzesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Helmcken Evi",
+      48.419636,
+      -123.366957,
+      "Tarihî yapı · Royal BC Müzesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Fort Rodd Hill Kalesi",
+      48.43289,
+      -123.452297,
+      "Tarihî yapı · Royal BC Müzesi ile arası arabayla 14,8 km."
+     ],
+     [
+      "Hatley Şatosu",
+      48.434476,
+      -123.472717,
+      "Tarihî yapı · Fort Rodd Hill Kalesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Christ Church Katedrali, Victoria",
+      48.422269,
+      -123.359461,
+      "İbadethane · Royal BC Müzesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Point Ellice Evi",
+      48.436077,
+      -123.377319,
+      "Tarihî yapı · Royal BC Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Minyatür Dünya, Victoria",
+      48.42237,
+      -123.366946,
+      "Müze · Royal BC Müzesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Victoria Böcek Hayvanat Bahçesi",
+      48.423228,
+      -123.366577,
+      "Hayvanat bahçesi · Royal BC Müzesi ile arası yürüyerek 540 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pagliacci’s",
+      48.424477,
+      -123.366408,
+      "Restoran · Royal BC Müzesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "The Tapa Bar",
+      48.425917,
+      -123.366705,
+      "Restoran · Royal BC Müzesi ile arası yürüyerek 850 m."
+     ],
+     [
+      "Foo",
+      48.425685,
+      -123.362572,
+      "Restoran · Royal BC Müzesi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Kizuna Ramen",
+      48.426837,
+      -123.36503,
+      "Restoran · Royal BC Müzesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "The Ruby",
+      48.427346,
+      -123.365215,
+      "Restoran · Royal BC Müzesi ile arası yürüyerek 980 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Dutch Bakery",
+      48.424784,
+      -123.364515,
+      "Kafe · Royal BC Müzesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Frank’s Honeybun Café",
+      48.426459,
+      -123.367101,
+      "Kafe · Royal BC Müzesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Wonderffle Cafe",
+      48.426589,
+      -123.365998,
+      "Kafe · Royal BC Müzesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Purdys Chocolatier",
+      48.425359,
+      -123.366735,
+      "Şekerleme dükkânı · Royal BC Müzesi ile arası yürüyerek 820 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fisgard Deniz Feneri",
+      48.430383,
+      -123.447556,
+      "Deniz feneri · Fort Rodd Hill Kalesi ile arası yürüyerek 540 m."
+     ],
+     [
+      "Balıkçı İskelesi, Victoria",
+      48.421811,
+      -123.382881,
+      "Su kıyısı · Royal BC Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Ogden Point Dalgakıranı",
+      48.416667,
+      -123.389889,
+      "Seyir noktası · Royal BC Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Tolmie Tepesi",
+      48.45679,
+      -123.325604,
+      "Tepe · Royal BC Müzesi ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Johnson Caddesi Köprüsü",
+      48.428333,
+      -123.371775,
+      "Tarihî yapı · Royal BC Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Trans-Kanada Yolu Sıfır Noktası",
+      48.409097,
+      -123.369003,
+      "Seyir noktası · Royal BC Müzesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Butchart Bahçeleri",
+      48.564926,
+      -123.469436,
+      "Bahçe · Fort Rodd Hill Kalesi ile arası arabayla 20,4 km."
+     ],
+     [
+      "Beacon Hill Parkı",
+      48.411744,
+      -123.36327,
+      "Park · Royal BC Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Victoria Kelebek Bahçesi",
+      48.564465,
+      -123.439123,
+      "Bahçe · Royal BC Müzesi ile arası arabayla 20,5 km."
+     ],
+     [
+      "Swan Lake Doğa Koruma Alanı",
+      48.465953,
+      -123.374006,
+      "Doğa alanı · Royal BC Müzesi ile arası yürüyerek 6,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Munro’s Books",
+      48.425214,
+      -123.368213,
+      "Kitapçı · Royal BC Müzesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Russell Books",
+      48.424344,
+      -123.36409,
+      "Kitapçı · Royal BC Müzesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "The Bay Centre",
+      48.425176,
+      -123.366527,
+      "Alışveriş merkezi · Royal BC Müzesi ile arası yürüyerek 820 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Calgary",
+  "about": "Kovboy şenliği, nehir parkları ve bir saat ötedeki Rocky Dağları’yla Alberta’nın en büyük kenti.",
+  "tour": [
+   "Glenbow Müzesi",
+   "Calgary Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Glenbow Müzesi",
+      51.045037,
+      -114.061246,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Heritage Park Tarih Köyü",
+      50.984977,
+      -114.105677,
+      "Gezi noktası · Glenbow Müzesi ile arası yürüyerek 9,8 km."
+     ],
+     [
+      "Ulusal Müzik Merkezi, Calgary",
+      51.044579,
+      -114.052905,
+      "Müze · Glenbow Müzesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "TELUS Spark Bilim Merkezi",
+      51.053873,
+      -114.024545,
+      "Müze · Glenbow Müzesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Fort Calgary Tarihî Alanı",
+      51.044771,
+      -114.044173,
+      "Gezi noktası · Glenbow Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Calgary Merkez Kütüphanesi",
+      51.045521,
+      -114.055068,
+      "Gezi noktası · Glenbow Müzesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Calgary Askerî Müzeleri",
+      51.013486,
+      -114.116154,
+      "Müze · Glenbow Müzesi ile arası yürüyerek 7,0 km."
+     ],
+     [
+      "Hangar Havacılık Müzesi",
+      51.093933,
+      -114.013766,
+      "Müze · Glenbow Müzesi ile arası yürüyerek 9,0 km."
+     ],
+     [
+      "Lougheed Evi",
+      51.040566,
+      -114.07716,
+      "Tarihî yapı · Glenbow Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Calgary Belediye Binası",
+      51.046062,
+      -114.057352,
+      "Tarihî yapı · Glenbow Müzesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Stephen Caddesi",
+      51.045575,
+      -114.064072,
+      "Gezi noktası · Glenbow Müzesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Stampede Parkı",
+      51.035976,
+      -114.053685,
+      "Gezi noktası · Glenbow Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "WinSport Olimpiyat Parkı",
+      51.080905,
+      -114.216408,
+      "Gezi noktası · Glenbow Müzesi ile arası arabayla 13,9 km."
+     ],
+     [
+      "Kurtarıcı Katedrali, Calgary",
+      51.046735,
+      -114.059924,
+      "İbadethane · Glenbow Müzesi ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Deane House",
+      51.043782,
+      -114.042039,
+      "Restoran · Glenbow Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "The Guild",
+      51.045734,
+      -114.065976,
+      "Restoran · Glenbow Müzesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Klein/Harris",
+      51.045706,
+      -114.063659,
+      "Restoran · Glenbow Müzesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Saltlik",
+      51.045432,
+      -114.063274,
+      "Restoran · Glenbow Müzesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Ha Long Bay",
+      51.046763,
+      -114.0675,
+      "Restoran · Glenbow Müzesi ile arası yürüyerek 730 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "River Café",
+      51.054856,
+      -114.071625,
+      "Kafe · Glenbow Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Alchemist",
+      51.045018,
+      -114.067803,
+      "Kafe · Glenbow Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Heliopolis Social Cafe",
+      51.04485,
+      -114.065737,
+      "Kafe · Glenbow Müzesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Semantics Cafe",
+      51.042964,
+      -114.060516,
+      "Kafe · Glenbow Müzesi ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Calgary Kulesi",
+      51.0443,
+      -114.063136,
+      "Seyir noktası · Glenbow Müzesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Barış Köprüsü, Calgary",
+      51.053913,
+      -114.07891,
+      "Tarihî yapı · Glenbow Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Uzlaşma Köprüsü",
+      51.049922,
+      -114.052319,
+      "Tarihî yapı · Glenbow Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Nose Hill Parkı",
+      51.112889,
+      -114.110866,
+      "Seyir noktası · Glenbow Müzesi ile kuş uçuşu yaklaşık 8,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Prince’s Island Parkı",
+      51.055259,
+      -114.07061,
+      "Park · Glenbow Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Calgary Hayvanat Bahçesi",
+      51.045434,
+      -114.023184,
+      "Hayvanat bahçesi · Glenbow Müzesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Devonian Bahçeleri",
+      51.046228,
+      -114.068758,
+      "Bahçe · Glenbow Müzesi ile arası yürüyerek 720 m."
+     ],
+     [
+      "Fish Creek Parkı",
+      50.929456,
+      -114.12937,
+      "Doğa alanı · Glenbow Müzesi ile arası arabayla 17,6 km."
+     ],
+     [
+      "Bowness Parkı",
+      51.097108,
+      -114.218623,
+      "Park · Glenbow Müzesi ile arası arabayla 15,8 km."
+     ],
+     [
+      "Inglewood Kuş Koruma Alanı",
+      51.028193,
+      -114.007683,
+      "Doğa alanı · Glenbow Müzesi ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Core",
+      51.046226,
+      -114.070367,
+      "Alışveriş merkezi · Glenbow Müzesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Shelf Life Books",
+      51.040563,
+      -114.071305,
+      "Kitapçı · Glenbow Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Calgary Çiftçi Pazarı",
+      50.985119,
+      -114.051556,
+      "Pazar · Glenbow Müzesi ile arası yürüyerek 8,1 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

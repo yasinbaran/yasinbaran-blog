@@ -461,7 +461,7 @@
       "Cape Galata",
       43.169722,
       27.943611,
-      "Seyir noktası · Varna Arkeoloji Müzesi ile arası yürüyerek 60,8 km."
+      "Seyir noktası · Varna Arkeoloji Müzesi ile arası arabayla 12,4 km."
      ],
      [
       "Euxinograd Lighthouse",
@@ -657,7 +657,7 @@
       "Poda Koruma Alanı",
       42.443889,
       27.45,
-      "Seyir noktası · Archaeological Museum ile arası yürüyerek 11,1 km."
+      "Seyir noktası · Archaeological Museum ile arası arabayla 12,2 km."
      ]
     ]
    ],
@@ -706,6 +706,250 @@
       42.50404,
       27.470031,
       "Kitapçı · Archaeological Museum ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nesebır",
+  "about": "Karadeniz’e uzanan küçük yarımadada iç içe geçmiş Bizans kiliseleri ve ahşap evlerin müze kenti.",
+  "tour": [
+   "Pantokrator İsa Kilisesi",
+   "Nesebır Ayasofya Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pantokrator İsa Kilisesi",
+      42.658706,
+      27.733332,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nesebır Ayasofya Kilisesi",
+      42.65911,
+      27.736071,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Aziz Stefan Kilisesi, Nesebır",
+      42.657814,
+      27.73308,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Aziz Yuhanna Aliturgetos Kilisesi",
+      42.657307,
+      27.733169,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Kutsal Kurtarıcı Kilisesi, Nesebır",
+      42.659255,
+      27.734572,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Başmelekler Kilisesi, Nesebır",
+      42.659641,
+      27.735116,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Azize Paraskeva Kilisesi, Nesebır",
+      42.659558,
+      27.735545,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Aziz Theodor Kilisesi, Nesebır",
+      42.659881,
+      27.738797,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Vaftizci Yahya Kilisesi, Nesebır",
+      42.659053,
+      27.734071,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Eleusa Bazilikası Kalıntıları",
+      42.661026,
+      27.738024,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "Mesembria Surları",
+      42.658515,
+      27.730808,
+      "Tarihî kalıntılar · Pantokrator İsa Kilisesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Nesebır Arkeoloji Müzesi",
+      42.65958,
+      27.728052,
+      "Müze · Pantokrator İsa Kilisesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Nesebır Etnografya Müzesi",
+      42.658316,
+      27.736305,
+      "Müze · Pantokrator İsa Kilisesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Meryem’in Uykusu Kilisesi, Nesebır",
+      42.660094,
+      27.736368,
+      "İbadethane · Pantokrator İsa Kilisesi ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kapitanska sreshta",
+      42.657281,
+      27.732514,
+      "Restoran · Pantokrator İsa Kilisesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Old Sailor",
+      42.658353,
+      27.734344,
+      "Restoran · Pantokrator İsa Kilisesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Andreev",
+      42.661738,
+      27.717154,
+      "Restoran · Pantokrator İsa Kilisesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Cristal",
+      42.658963,
+      27.731706,
+      "Restoran · Pantokrator İsa Kilisesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Romantika & Panorama",
+      42.657674,
+      27.732115,
+      "Restoran · Pantokrator İsa Kilisesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "La Vista",
+      42.665584,
+      27.716363,
+      "Restoran · Pantokrator İsa Kilisesi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffetto",
+      42.658616,
+      27.716398,
+      "Kafe · Pantokrator İsa Kilisesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "PALAZZO",
+      42.659521,
+      27.716321,
+      "Kafe · Pantokrator İsa Kilisesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Ice Cream Saloon Clio",
+      42.658314,
+      27.730611,
+      "Dondurmacı · Pantokrator İsa Kilisesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Dumi 68 Cakes Boutique",
+      42.656835,
+      27.710614,
+      "Şekerleme dükkânı · Pantokrator İsa Kilisesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Nesebır Yel Değirmeni",
+      42.659567,
+      27.728056,
+      "Tarihî yapı · Pantokrator İsa Kilisesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Eski Nesebır Seyir Noktası",
+      42.64807,
+      27.711346,
+      "Seyir noktası · Pantokrator İsa Kilisesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Sunny Beach Plajı",
+      42.690394,
+      27.716719,
+      "Plaj · Pantokrator İsa Kilisesi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Sunny Beach Dönme Dolabı",
+      42.686202,
+      27.71137,
+      "Gezi noktası · Pantokrator İsa Kilisesi ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nessebar Su Parkı",
+      42.656595,
+      27.684723,
+      "Park · Pantokrator İsa Kilisesi ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Action Su Parkı",
+      42.701417,
+      27.706008,
+      "Park · Pantokrator İsa Kilisesi ile arası yürüyerek 6,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bulgarian Rose",
+      42.662742,
+      27.716684,
+      "Hediyelik eşya · Pantokrator İsa Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Artstudio Orange",
+      42.658407,
+      27.736311,
+      "Hediyelik eşya · Pantokrator İsa Kilisesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Master Craftsman",
+      42.659263,
+      27.735835,
+      "Hediyelik eşya · Pantokrator İsa Kilisesi ile arası yürüyerek 250 m."
      ]
     ]
    ]

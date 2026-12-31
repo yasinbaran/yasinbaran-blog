@@ -678,6 +678,10 @@
       {
         "city": "Maastricht",
         "count": 31
+      },
+      {
+        "city": "Delft",
+        "count": 34
       }
     ],
     "routes": true,
@@ -1645,6 +1649,30 @@
           "Aziz Nikolaos Anapausas Manastırı",
           "Kutsal Üçlü Manastırı",
           "Aziz Stefanos Manastırı"
+        ]
+      },
+      {
+        "city": "Nakşa",
+        "count": 33,
+        "top": [
+          "Portara",
+          "Nakşa Venedik Kalesi",
+          "Demeter Tapınağı",
+          "Agios Prokopios Plajı",
+          "Flerio Kourosu",
+          "Plaka Plajı, Nakşa"
+        ]
+      },
+      {
+        "city": "Zakintos",
+        "count": 35,
+        "top": [
+          "Navagio Seyir Noktası",
+          "Mavi Mağaralar, Zakintos",
+          "Marathonisi Adası",
+          "Gerakas Plajı",
+          "Bochali Meydanı",
+          "Dionysios Solomos Müzesi"
         ]
       }
     ],
@@ -5747,6 +5775,10 @@
           "M Leuven",
           "Park Manastırı"
         ]
+      },
+      {
+        "city": "Dinant",
+        "count": 33
       }
     ],
     "routes": true,
@@ -8318,6 +8350,30 @@
           "Riffelsee",
           "Matterhorn glacier paradise"
         ]
+      },
+      {
+        "city": "Montrö",
+        "count": 34,
+        "top": [
+          "Chillon Kalesi",
+          "Queen: The Studio Experience",
+          "Rochers-de-Naye",
+          "Freddie Mercury Heykeli",
+          "Chaplin’s World Müzesi",
+          "Montrö Kapalı Pazarı"
+        ]
+      },
+      {
+        "city": "Lugano",
+        "count": 33,
+        "top": [
+          "Ciani Parkı",
+          "San Salvatore Dağı",
+          "Brè Dağı",
+          "Santa Maria degli Angioli Kilisesi",
+          "LAC Lugano Sanat ve Kültür Merkezi",
+          "Swissminiatur"
+        ]
       }
     ],
     "routes": true,
@@ -9811,6 +9867,22 @@
           "Öğrenci Merdiveni",
           "Sighişoara'nın Tarihi Merkezi"
         ]
+      },
+      {
+        "city": "Cluj-Napoca",
+        "count": 35,
+        "top": [
+          "Aziz Mihail Kilisesi, Cluj",
+          "Bánffy Sarayı",
+          "Alexandru Borza Botanik Bahçesi",
+          "Cetățuia Tepesi",
+          "Terziler Burcu",
+          "Simion Bărnuțiu Merkez Parkı"
+        ]
+      },
+      {
+        "city": "Timişoara",
+        "count": 34
       }
     ],
     "routes": true,
@@ -10794,6 +10866,10 @@
           "Diana Seyir Kulesi",
           "Grandhotel Pupp"
         ]
+      },
+      {
+        "city": "Kutná Hora",
+        "count": 32
       }
     ],
     "routes": true,
@@ -11496,6 +11572,10 @@
           "Rudolfsturm",
           "Christuskirche"
         ]
+      },
+      {
+        "city": "Linz",
+        "count": 32
       }
     ],
     "routes": true,
@@ -12476,6 +12556,54 @@
       {
         "city": "Cambridge",
         "count": 35
+      },
+      {
+        "city": "Belfast",
+        "count": 35,
+        "top": [
+          "Titanic Belfast",
+          "Belfast Belediye Binası",
+          "St George’s Pazarı",
+          "Crumlin Road Hapishanesi",
+          "Ulster Müzesi",
+          "McArt Kalesi ve Cave Hill"
+        ]
+      },
+      {
+        "city": "Cardiff",
+        "count": 36,
+        "top": [
+          "Cardiff Kalesi",
+          "Cardiff Ulusal Müzesi",
+          "Cardiff Kapalı Pazarı",
+          "Bute Parkı",
+          "Galler Milenyum Merkezi",
+          "Castell Coch"
+        ]
+      },
+      {
+        "city": "Bristol",
+        "count": 36,
+        "top": [
+          "Clifton Asma Köprüsü",
+          "SS Great Britain Gemisi",
+          "Bristol Müzesi ve Sanat Galerisi",
+          "M Shed Müzesi",
+          "Aziz Nikola Pazarı, Bristol",
+          "Bristol Katedrali"
+        ]
+      },
+      {
+        "city": "Inverness",
+        "count": 36,
+        "top": [
+          "Inverness Kalesi",
+          "Urquhart Kalesi",
+          "Culloden Savaş Alanı",
+          "Ness Adaları",
+          "Clava Mezar Höyükleri",
+          "Chanonry Burnu"
+        ]
       }
     ],
     "region": "Avrupa",
@@ -12823,6 +12951,10 @@
       {
         "city": "Burgaz",
         "count": 23
+      },
+      {
+        "city": "Nesebır",
+        "count": 33
       }
     ],
     "region": "Avrupa",
@@ -13592,7 +13724,7 @@
                 "Batum Botanik Bahçesi",
                 41.692717,
                 41.719783,
-                "Bahçe · მარიონეტების თეატრი ile arası yürüyerek 10,6 km."
+                "Bahçe · მარიონეტების თეატრი ile arası arabayla 12,2 km."
               ]
             ]
           ],
@@ -13679,6 +13811,10 @@
       {
         "city": "Mestia",
         "count": 19
+      },
+      {
+        "city": "Stepantsminda",
+        "count": 26
       }
     ],
     "region": "Asya",
@@ -14704,6 +14840,10 @@
       {
         "city": "Canberra",
         "count": 34
+      },
+      {
+        "city": "Gold Coast",
+        "count": 38
       }
     ],
     "atlasFile": true,
@@ -15566,6 +15706,14 @@
       {
         "city": "Recife",
         "count": 33
+      },
+      {
+        "city": "Fortaleza",
+        "count": 38
+      },
+      {
+        "city": "Paraty",
+        "count": 38
       }
     ],
     "atlasFile": true,
@@ -16024,6 +16172,14 @@
       {
         "city": "Banff",
         "count": 32
+      },
+      {
+        "city": "Victoria (Kanada)",
+        "count": 37
+      },
+      {
+        "city": "Calgary",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -16239,6 +16395,22 @@
       {
         "city": "Lijiang",
         "count": 28
+      },
+      {
+        "city": "Nanjing",
+        "count": 36,
+        "top": [
+          "Sun Yat-sen Anıt Mezarı",
+          "Ming Xiaoling Anıt Mezarı",
+          "Nanjing Konfüçyüs Tapınağı",
+          "Zhonghua Kapısı",
+          "Nanjing Başkanlık Sarayı",
+          "Xuanwu Gölü Parkı"
+        ]
+      },
+      {
+        "city": "Harbin",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -16790,6 +16962,10 @@
       {
         "city": "Liberia",
         "count": 21
+      },
+      {
+        "city": "Monteverde",
+        "count": 33
       }
     ],
     "atlasFile": true,
@@ -18586,6 +18762,34 @@
       {
         "city": "Rovinj",
         "count": 23
+      },
+      {
+        "city": "Pula",
+        "count": 35,
+        "top": [
+          "Pula Arenası",
+          "Augustus Tapınağı, Pula",
+          "Sergii Zafer Takı",
+          "Pula Venedik Kalesi",
+          "Zerostrasse Tünelleri",
+          "Kamenjak Burnu"
+        ]
+      },
+      {
+        "city": "Šibenik",
+        "count": 34
+      },
+      {
+        "city": "Hvar",
+        "count": 34,
+        "top": [
+          "Hvar Fortica Kalesi",
+          "Aziz Stefan Katedrali, Hvar",
+          "Pakleni Adaları",
+          "Hvar Tiyatrosu",
+          "Dubovica Plajı",
+          "Tvrdalj Kalesi"
+        ]
       }
     ],
     "atlasFile": true,
@@ -18915,6 +19119,14 @@
       {
         "city": "Amritsar",
         "count": 28
+      },
+      {
+        "city": "Jaisalmer",
+        "count": 32
+      },
+      {
+        "city": "Rishikesh",
+        "count": 31
       }
     ],
     "atlasFile": true,
@@ -19020,6 +19232,18 @@
           "Aziz Yuhanna Katedrali",
           "The People's Museum of Limerick",
           "Limerick Şehir Sanat Galerisi"
+        ]
+      },
+      {
+        "city": "Killarney",
+        "count": 35,
+        "top": [
+          "Ross Kalesi",
+          "Muckross Evi",
+          "Muckross Manastırı",
+          "Torc Şelalesi",
+          "Dunloe Geçidi",
+          "Ladies View"
         ]
       }
     ],
@@ -19676,6 +19900,54 @@
       {
         "city": "Nagasaki",
         "count": 33
+      },
+      {
+        "city": "Yokohama",
+        "count": 37,
+        "top": [
+          "Yokohama Kırmızı Tuğla Depoları",
+          "Yokohama Çin Mahallesi",
+          "Sankeien Bahçesi",
+          "Cup Noodles Müzesi",
+          "Cosmo Clock 21",
+          "Osanbashi İskelesi"
+        ]
+      },
+      {
+        "city": "Kobe",
+        "count": 37,
+        "top": [
+          "Kobe Liman Kulesi",
+          "Nunobiki Bitki Bahçeleri",
+          "Rüzgâr Gülü Evi",
+          "Nankinmachi Çin Mahallesi",
+          "Ikuta Tapınağı",
+          "Hakutsuru Sake Müzesi"
+        ]
+      },
+      {
+        "city": "Nikko",
+        "count": 36,
+        "top": [
+          "Toshogu Tapınağı",
+          "Shinkyo Köprüsü",
+          "Kegon Şelalesi",
+          "Taiyuin Anıt Mezarı",
+          "Kanmangafuchi Uçurumu",
+          "Chuzenji Gölü"
+        ]
+      },
+      {
+        "city": "Hakone",
+        "count": 37,
+        "top": [
+          "Hakone Tapınağı",
+          "Hakone Açık Hava Müzesi",
+          "Owakudani Volkanik Vadisi",
+          "Ashi Gölü Gezi Tekneleri",
+          "Hakone Kontrol Noktası",
+          "Sengokuhara Susuki Çayırı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -20931,6 +21203,22 @@
           "Jaffna Arkeoloji Müzesi",
           "Nallur Kandaswamy Tapınağı"
         ]
+      },
+      {
+        "city": "Nuwara Eliya",
+        "count": 33
+      },
+      {
+        "city": "Sigiriya",
+        "count": 33,
+        "top": [
+          "Sigiriya Aslan Kayası",
+          "Pidurangala Kayası",
+          "Sigiriya Su Bahçeleri",
+          "Sigiriya Müzesi",
+          "Dambulla Mağara Tapınağı",
+          "Minneriya Millî Parkı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -21308,6 +21596,10 @@
       {
         "city": "Agadir",
         "count": 30
+      },
+      {
+        "city": "Meknes",
+        "count": 33
       }
     ],
     "atlasFile": true,
@@ -21725,6 +22017,22 @@
       {
         "city": "Tulum",
         "count": 31
+      },
+      {
+        "city": "Playa del Carmen",
+        "count": 34,
+        "top": [
+          "Beşinci Cadde",
+          "Kurucular Parkı ve Maya Kapısı",
+          "Mamitas Plajı",
+          "Xcaret Parkı",
+          "Cenote Azul",
+          "Río Secreto Yeraltı Nehri"
+        ]
+      },
+      {
+        "city": "San Cristóbal de las Casas",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -22380,6 +22688,18 @@
           "Astana Sarayı",
           "Kuching Kedi Müzesi"
         ]
+      },
+      {
+        "city": "Langkawi",
+        "count": 34,
+        "top": [
+          "Langkawi Gökyüzü Köprüsü",
+          "Kilim Jeoparkı",
+          "Cenang Plajı",
+          "Yedi Kuyu Şelalesi",
+          "Kartal Meydanı",
+          "Tanjung Rhu Plajı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -22778,6 +23098,10 @@
           "Norveç Petrol Müzesi",
           "Stavanger Şehir Köprüsü"
         ]
+      },
+      {
+        "city": "Ålesund",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -23009,6 +23333,10 @@
       {
         "city": "Rotorua",
         "count": 23
+      },
+      {
+        "city": "Dunedin",
+        "count": 37
       }
     ],
     "atlasFile": true,
@@ -23362,6 +23690,10 @@
           "Huaca de la Luna",
           "Huaca del Sol"
         ]
+      },
+      {
+        "city": "Huaraz",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -23447,6 +23779,30 @@
       {
         "city": "Iloilo",
         "count": 23
+      },
+      {
+        "city": "El Nido",
+        "count": 35,
+        "top": [
+          "Büyük Lagün, El Nido",
+          "Taraw Kayalıkları Yürüyüşü",
+          "Las Cabañas Plajı",
+          "Nacpan Plajı",
+          "Gizli Lagün, El Nido",
+          "Yılan Adası"
+        ]
+      },
+      {
+        "city": "Boracay",
+        "count": 34,
+        "top": [
+          "White Beach Plajı",
+          "Puka Plajı",
+          "Willy Kayası",
+          "Luho Tepesi Seyir Noktası",
+          "Bulabog Plajı",
+          "D’Mall"
+        ]
       }
     ],
     "atlasFile": true,
@@ -23678,6 +24034,18 @@
       {
         "city": "Toruń",
         "count": 32
+      },
+      {
+        "city": "Zakopane",
+        "count": 36,
+        "top": [
+          "Gubałówka Tepesi",
+          "Morskie Oko Gölü",
+          "Kasprowy Wierch Zirvesi",
+          "Jaszczurówka Ahşap Şapeli",
+          "Zakopane Üslubu Müzesi (Villa Koliba)",
+          "Gubałówka Pazarı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -25895,6 +26263,10 @@
       {
         "city": "Tozeur",
         "count": 20
+      },
+      {
+        "city": "Cerbe",
+        "count": 32
       }
     ],
     "atlasFile": true,
@@ -26906,6 +27278,26 @@
       {
         "city": "Honolulu",
         "count": 34
+      },
+      {
+        "city": "Orlando",
+        "count": 36,
+        "top": [
+          "Magic Kingdom",
+          "Universal Islands of Adventure",
+          "EPCOT",
+          "Lake Eola Parkı",
+          "ICON Park Dönme Dolabı",
+          "Disney Springs"
+        ]
+      },
+      {
+        "city": "Nashville",
+        "count": 36
+      },
+      {
+        "city": "Austin",
+        "count": 38
       }
     ],
     "atlasFile": true,

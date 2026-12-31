@@ -14,5 +14,7 @@
 {"name": "Camping La Hacienda", "kind": "Kamp", "at": [-13.13407, -72.59777], "near": {"Machu Picchu (Aguas Calientes)": 6.8}, "yol": {"Machu Picchu (Aguas Calientes)": null}},
 {"name": "Sillustani Camping", "kind": "Kamp", "at": [-15.7242, -70.15086], "near": {"Puno": 18.7}, "yol": {"Puno": 32.3}},
 {"name": "Huanchaco Gardens RV Park", "kind": "Karavan", "at": [-8.07339, -79.1182], "near": {"Trujillo": 10.8}, "yol": {"Trujillo": 14.3}},
-{"name": "Rivas Camping", "kind": "Kamp", "at": [-8.17304, -78.99768], "near": {"Trujillo": 7.6}, "yol": {"Trujillo": 9.4}}
+{"name": "Rivas Camping", "kind": "Kamp", "at": [-8.17304, -78.99768], "near": {"Trujillo": 7.6}, "yol": {"Trujillo": 9.4}},
+{"name": "Real Hotel Huascarán", "kind": "Karavan", "at": [-9.51312, -77.53129], "near": {"Huaraz": 1.7}, "yol": {"Huaraz": 2.2}},
+{"name": "Inkawasi Camping", "kind": "Kamp", "at": [-9.50549, -77.54169], "near": {"Huaraz": 2.9}, "yol": {"Huaraz": 4.2}}
 ]

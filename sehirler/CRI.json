@@ -175,7 +175,7 @@
       "Iglesia de San José de Orosi",
       9.797305,
       -83.855542,
-      "İbadethane · Lankester Botanical Gardens ile arası yürüyerek 10,0 km."
+      "İbadethane · Lankester Botanical Gardens ile arası arabayla 10,3 km."
      ],
      [
       "Ujarrás Overlook",
@@ -193,19 +193,19 @@
       "Ujarrás Ruins",
       9.83333,
       -83.8,
-      "Tarihî kalıntılar · Lankester Botanical Gardens ile arası yürüyerek 13,1 km."
+      "Tarihî kalıntılar · Lankester Botanical Gardens ile arası arabayla 14,0 km."
      ],
      [
       "La Casa del Soñador",
       9.830824,
       -83.805174,
-      "Gezi noktası · Lankester Botanical Gardens ile arası yürüyerek 13,2 km."
+      "Gezi noktası · Lankester Botanical Gardens ile arası arabayla 14,1 km."
      ],
      [
       "Cachí Dam",
       9.83992,
       -83.80432,
-      "Gezi noktası · Lankester Botanical Gardens ile arası yürüyerek 11,7 km."
+      "Gezi noktası · Lankester Botanical Gardens ile arası arabayla 12,6 km."
      ],
      [
       "Iglesia Nueva Jerusalen",
@@ -824,6 +824,250 @@
       10.628733,
       -85.438769,
       "Mağaza · Museum Guanacaste ile arası yürüyerek 200 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Monteverde",
+  "about": "Bulut ormanları, asma köprüleri ve ketsal kuşlarıyla Kosta Rika’nın dağlardaki doğa durağı.",
+  "tour": [
+   "Monteverde Orkide Bahçesi",
+   "Ficus Kök Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Monteverde Orkide Bahçesi",
+      10.317287,
+      -84.823086,
+      "Bahçe · Şehir turunun başlangıcı."
+     ],
+     [
+      "El Tigre Şelaleleri",
+      10.271596,
+      -84.822601,
+      "Gezi noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Caburé Çikolata Turu",
+      10.307795,
+      -84.812099,
+      "Gezi noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "El Cafetal Kahve Turu",
+      10.282122,
+      -84.810857,
+      "Gezi noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Monteverde Extremo Parkı",
+      10.34638,
+      -84.843854,
+      "Gezi noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Ficus Kök Köprüsü",
+      10.313411,
+      -84.821727,
+      "Tarihî yapı · Monteverde Orkide Bahçesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Monteverde Kelebek Bahçesi",
+      10.310052,
+      -84.820073,
+      "Bahçe · Monteverde Orkide Bahçesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Monteverde Kurbağa Evi",
+      10.315151,
+      -84.824547,
+      "Müze · Monteverde Orkide Bahçesi ile arası yürüyerek 510 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "De Lucía",
+      10.313741,
+      -84.819306,
+      "Restoran · Monteverde Orkide Bahçesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Restaurante Legado",
+      10.316566,
+      -84.823034,
+      "Restoran · Monteverde Orkide Bahçesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Amy’s Cuisine",
+      10.317129,
+      -84.824165,
+      "Restoran · Monteverde Orkide Bahçesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Soda La Central",
+      10.317757,
+      -84.824009,
+      "Restoran · Monteverde Orkide Bahçesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Pizzería Don Luis",
+      10.314301,
+      -84.816567,
+      "Restoran · Monteverde Orkide Bahçesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "The Open Kitchen",
+      10.318112,
+      -84.824019,
+      "Restoran · Monteverde Orkide Bahçesi ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafetería Kaffa",
+      10.31561,
+      -84.824732,
+      "Kafe · Monteverde Orkide Bahçesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Cafetería La Orquídea",
+      10.31719,
+      -84.823155,
+      "Kafe · Monteverde Orkide Bahçesi ile arası yürüyerek 100 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "100% Aventura Asma Köprüleri",
+      10.343296,
+      -84.8287,
+      "Tarihî yapı · Monteverde Orkide Bahçesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Cerro Plano Seyir Noktası",
+      10.311189,
+      -84.814714,
+      "Seyir noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "El Milano Gün Batımı Noktası",
+      10.300035,
+      -84.836535,
+      "Seyir noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Arenal Yanardağı Seyir Noktası",
+      10.342388,
+      -84.794551,
+      "Seyir noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "La Ventana Seyir Noktası",
+      10.297206,
+      -84.783303,
+      "Seyir noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Don Virgilio Seyir Noktası",
+      10.275202,
+      -84.799488,
+      "Seyir noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 8,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Monteverde Bulut Ormanı",
+      10.303208,
+      -84.787805,
+      "Doğa alanı · Monteverde Orkide Bahçesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Curi Cancha Koruma Alanı",
+      10.306607,
+      -84.807421,
+      "Doğa alanı · Monteverde Orkide Bahçesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Selvatura Parkı",
+      10.342249,
+      -84.798566,
+      "Park · Monteverde Orkide Bahçesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Santa Elena Bulut Ormanı",
+      10.344287,
+      -84.790081,
+      "Doğa alanı · Monteverde Orkide Bahçesi ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Treetopia Parkı",
+      10.336502,
+      -84.810209,
+      "Park · Monteverde Orkide Bahçesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Bajo del Tigre Ormanı",
+      10.305639,
+      -84.814449,
+      "Doğa alanı · Monteverde Orkide Bahçesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Monteverde Ekolojik Koruma Alanı",
+      10.311718,
+      -84.823403,
+      "Doğa alanı · Monteverde Orkide Bahçesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Riochante Kültür Merkezi",
+      10.30424,
+      -84.809142,
+      "Gezi noktası · Monteverde Orkide Bahçesi ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "CASEM El Sanatları Kooperatifi",
+      10.30673,
+      -84.811885,
+      "Alışveriş · Monteverde Orkide Bahçesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Librería Chunches",
+      10.317377,
+      -84.823737,
+      "Kitapçı · Monteverde Orkide Bahçesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Monteverde Art House",
+      10.314979,
+      -84.815689,
+      "Hediyelik eşya · Monteverde Orkide Bahçesi ile arası yürüyerek 1,1 km."
      ]
     ]
    ]

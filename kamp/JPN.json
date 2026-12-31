@@ -10,5 +10,14 @@
 {"name": "Ebetsu RV Park", "kind": "Kamp", "at": [43.11748, 141.47109], "near": {"Sapporo": 11.6}, "yol": {"Sapporo": 13.2}},
 {"name": "Baratogawa Camp", "kind": "Kamp", "at": [43.17451, 141.40161], "near": {"Sapporo": 13.4}, "yol": {"Sapporo": 21.8}},
 {"name": "Umikkoland Nanatsuka Camp", "kind": "Kamp", "at": [36.71398, 136.68293], "near": {"Kanazawa": 16.8}, "yol": {"Kanazawa": 20.9}},
-{"name": "Shimin no Mori Camp", "kind": "Kamp", "at": [32.7018, 129.89215], "near": {"Nagasaki": 5.2}, "yol": {"Nagasaki": 8.1}}
+{"name": "Shimin no Mori Camp", "kind": "Kamp", "at": [32.7018, 129.89215], "near": {"Nagasaki": 5.2}, "yol": {"Nagasaki": 8.1}},
+{"name": "Shiawase no Mura Auto Camp", "kind": "Kamp", "at": [34.71443, 135.11197], "near": {"Kobe": 7.6}, "yol": {"Kobe": 12.3}},
+{"name": "Shiawase no Mura Tent Camp", "kind": "Kamp", "at": [34.7081, 135.10831], "near": {"Kobe": 7.7}, "yol": {"Kobe": 13.2}},
+{"name": "Nikko Daiyagawa Park Auto Camping Ground", "kind": "Kamp", "at": [36.73363, 139.66852], "near": {"Nikko": 6.7}, "yol": {"Nikko": 7.4}},
+{"name": "Shobugahama Campground", "kind": "Kamp", "at": [36.75159, 139.45098], "near": {"Nikko": 13.0}, "yol": {"Nikko": 22.3}},
+{"name": "Yumoto Campground", "kind": "Kamp", "at": [36.80371, 139.41921], "near": {"Nikko": 16.8}, "yol": {"Nikko": 30.5}},
+{"name": "Ozasa Farm Auto Camp", "kind": "Karavan", "at": [36.83886, 139.61848], "near": {"Nikko": 9.8}, "yol": {"Nikko": 20.8}},
+{"name": "Odawara Ikoi no Mori", "kind": "Kamp", "at": [35.26181, 139.1243], "near": {"Hakone": 7.3}, "yol": {"Hakone": 15.1}},
+{"name": "Biotopia Auto Camp", "kind": "Kamp", "at": [35.32768, 139.16476], "near": {"Hakone": 14.2}, "yol": {"Hakone": 24.4}},
+{"name": "CAMPiece Minamiashigara", "kind": "Kamp", "at": [35.3404, 139.06828], "near": {"Hakone": 10.9}, "yol": {"Hakone": 33.6}}
 ]

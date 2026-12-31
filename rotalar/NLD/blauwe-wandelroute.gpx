@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Blauwe wandelroute</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Blauwe wandelroute</name><src>https://www.openstreetmap.org/relation/11280059</src><trkseg>
+<trkpt lat="52.07079" lon="4.43745"/>
+<trkpt lat="52.07070" lon="4.43756"/>
+<trkpt lat="52.07041" lon="4.43763"/>
+<trkpt lat="52.07024" lon="4.43779"/>
+<trkpt lat="52.06354" lon="4.42235"/>
+<trkpt lat="52.07120" lon="4.41500"/>
+<trkpt lat="52.07135" lon="4.41507"/>
+<trkpt lat="52.07142" lon="4.41525"/>
+<trkpt lat="52.07446" lon="4.43355"/>
+<trkpt lat="52.07436" lon="4.43384"/>
+<trkpt lat="52.07079" lon="4.43745"/>
+</trkseg></trk>
+</gpx>

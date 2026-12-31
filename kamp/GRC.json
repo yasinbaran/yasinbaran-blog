@@ -26,5 +26,11 @@
 {"name": "Camping Limnopoula", "kind": "Kamp ve karavan", "at": [39.67746, 20.84357], "near": {"Yanya": 1.5}, "yol": {"Yanya": 2.4}},
 {"name": "Camping Vrachos Kastraki", "kind": "Kamp ve karavan", "at": [39.71258, 21.61387], "near": {"Kalambaka (Meteora)": 1.4}, "yol": {"Kalambaka (Meteora)": 2.0}},
 {"name": "Camping Meteora Garden", "kind": "Kamp", "at": [39.70868, 21.6095], "near": {"Kalambaka (Meteora)": 1.7}, "yol": {"Kalambaka (Meteora)": 2.6}},
-{"name": "Camping The Cave", "kind": "Kamp", "at": [39.72021, 21.61973], "near": {"Kalambaka (Meteora)": 1.5}, "yol": {"Kalambaka (Meteora)": 3.0}}
+{"name": "Camping The Cave", "kind": "Kamp", "at": [39.72021, 21.61973], "near": {"Kalambaka (Meteora)": 1.5}, "yol": {"Kalambaka (Meteora)": 3.0}},
+{"name": "Naxos Camping", "kind": "Kamp ve karavan", "at": [37.08561, 25.37158], "near": {"Nakşa": 2.0}, "yol": {"Nakşa": 2.8}},
+{"name": "Maragas Camping", "kind": "Kamp ve karavan", "at": [37.06071, 25.35735], "near": {"Nakşa": 5.1}, "yol": {"Nakşa": 7.5}},
+{"name": "Plaka Camping", "kind": "Kamp", "at": [37.05404, 25.36871], "near": {"Nakşa": 5.6}, "yol": {"Nakşa": 7.9}},
+{"name": "Camping Zante", "kind": "Kamp ve karavan", "at": [37.82448, 20.85045], "near": {"Zakintos": 6.5}, "yol": {"Zakintos": 8.5}},
+{"name": "Camping Paradise", "kind": "Kamp ve karavan", "at": [37.83653, 20.81483], "near": {"Zakintos": 9.7}, "yol": {"Zakintos": 16.6}},
+{"name": "Tartaruga Camping", "kind": "Kamp", "at": [37.69784, 20.83955], "near": {"Zakintos": 10.5}, "yol": {"Zakintos": 13.5}}
 ]

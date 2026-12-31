@@ -42,5 +42,10 @@
 {"name": "Canberra Holiday Village", "kind": "Karavan", "at": [-35.33389, 149.1634], "near": {"Canberra": 5.5}, "yol": {"Canberra": 7.2}},
 {"name": "Exhibition Park Campground", "kind": "Kamp ve karavan", "at": [-35.22984, 149.1453], "near": {"Canberra": 7.1}, "yol": {"Canberra": 7.8}},
 {"name": "Capital Country Holiday Park", "kind": "Karavan", "at": [-35.19759, 149.22605], "near": {"Canberra": 13.7}, "yol": {"Canberra": 16.4}},
-{"name": "Cotter Campground", "kind": "Kamp ve karavan", "at": [-35.32593, 148.94764], "near": {"Canberra": 16.9}, "yol": {"Canberra": 21.9}}
+{"name": "Cotter Campground", "kind": "Kamp ve karavan", "at": [-35.32593, 148.94764], "near": {"Canberra": 16.9}, "yol": {"Canberra": 21.9}},
+{"name": "Main Beach Tourist Park", "kind": "Karavan", "at": [-27.9772, 153.42801], "near": {"Gold Coast": 2.7}, "yol": {"Gold Coast": 3.0}},
+{"name": "Broadwater Tourist Park", "kind": "Karavan", "at": [-27.95693, 153.41129], "near": {"Gold Coast": 5.2}, "yol": {"Gold Coast": 5.7}},
+{"name": "Southport Tourist Park", "kind": "Karavan", "at": [-27.95437, 153.40745], "near": {"Gold Coast": 5.6}, "yol": {"Gold Coast": 6.0}},
+{"name": "Ocean Beach Tourist Park", "kind": "Kamp ve karavan", "at": [-28.06949, 153.44361], "near": {"Gold Coast": 7.7}, "yol": {"Gold Coast": 8.9}},
+{"name": "Treasure Island Holiday Park", "kind": "Karavan", "at": [-27.93421, 153.39361], "near": {"Gold Coast": 8.2}, "yol": {"Gold Coast": 9.2}}
 ]

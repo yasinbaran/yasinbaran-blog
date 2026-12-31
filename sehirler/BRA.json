@@ -1448,5 +1448,553 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Fortaleza",
+  "about": "Kent içi kumsalları, balık pazarı ve gece boyu süren forró müziğiyle Brezilya’nın kuzeydoğu kıyısındaki büyük kenti.",
+  "tour": [
+   "Fortaleza Metropolit Katedrali",
+   "Dragão do Mar Sanat ve Kültür Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Fortaleza Metropolit Katedrali",
+      -3.724759,
+      -38.524357,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nossa Senhora da Assunção Kalesi",
+      -3.722832,
+      -38.52518,
+      "Tarihî yapı · Fortaleza Metropolit Katedrali ile arası yürüyerek 300 m."
+     ],
+     [
+      "José de Alencar Tiyatrosu",
+      -3.727727,
+      -38.531688,
+      "Tarihî yapı · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Dragão do Mar Sanat ve Kültür Merkezi",
+      -3.72214,
+      -38.520163,
+      "Gezi noktası · Fortaleza Metropolit Katedrali ile arası yürüyerek 730 m."
+     ],
+     [
+      "Ceará Müzesi",
+      -3.726437,
+      -38.526583,
+      "Müze · Fortaleza Metropolit Katedrali ile arası yürüyerek 460 m."
+     ],
+     [
+      "Ceará Çağdaş Sanat Müzesi",
+      -3.722631,
+      -38.520291,
+      "Müze · Fortaleza Metropolit Katedrali ile arası yürüyerek 770 m."
+     ],
+     [
+      "Ceará Kültürü Müzesi",
+      -3.723192,
+      -38.51981,
+      "Müze · Fortaleza Metropolit Katedrali ile arası yürüyerek 640 m."
+     ],
+     [
+      "Fortaleza Fotoğraf Müzesi",
+      -3.734436,
+      -38.489061,
+      "Müze · Eski Mucuripe Deniz Feneri ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Ceará Görüntü ve Ses Müzesi",
+      -3.727597,
+      -38.504626,
+      "Müze · Fortaleza Metropolit Katedrali ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Sanayi Müzesi, Fortaleza",
+      -3.723404,
+      -38.525999,
+      "Müze · Fortaleza Metropolit Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "UFC Sanat Müzesi",
+      -3.740912,
+      -38.539614,
+      "Müze · Fortaleza Metropolit Katedrali ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Estação das Artes",
+      -3.721538,
+      -38.530553,
+      "Gezi noktası · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Luz Sarayı",
+      -3.727406,
+      -38.526167,
+      "Tarihî yapı · Fortaleza Metropolit Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Castelo Branco Anıt Mezarı",
+      -3.72878,
+      -38.504434,
+      "Anıt · Fortaleza Metropolit Katedrali ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Eski Mucuripe Deniz Feneri",
+      -3.707818,
+      -38.470404,
+      "Deniz feneri · Fortaleza Metropolit Katedrali ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Iracema Heykeli",
+      -3.723055,
+      -38.484349,
+      "Anıt · Eski Mucuripe Deniz Feneri ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Picanha Iracema",
+      -3.721815,
+      -38.511407,
+      "Restoran · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Santa Luiza Grill",
+      -3.725726,
+      -38.512042,
+      "Restoran · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Churrascaria Gheller",
+      -3.723949,
+      -38.511212,
+      "Restoran · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Aconchego",
+      -3.723274,
+      -38.526008,
+      "Restoran · Fortaleza Metropolit Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Vila Mosquito",
+      -3.727297,
+      -38.512681,
+      "Restoran · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tiamate Coffee",
+      -3.726731,
+      -38.526995,
+      "Kafe · Fortaleza Metropolit Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Café Comércio",
+      -3.723084,
+      -38.52654,
+      "Kafe · Fortaleza Metropolit Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Pâine",
+      -3.731128,
+      -38.515311,
+      "Kafe · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Boleria",
+      -3.724037,
+      -38.51489,
+      "Fırın · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "İngilizler İskelesi",
+      -3.718042,
+      -38.516862,
+      "Tarihî yapı · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Iracema Plajı",
+      -3.720879,
+      -38.508233,
+      "Plaj · Fortaleza Metropolit Katedrali ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Meireles Plajı",
+      -3.723905,
+      -38.499415,
+      "Plaj · Fortaleza Metropolit Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Mucuripe Plajı",
+      -3.724633,
+      -38.492055,
+      "Plaj · Eski Mucuripe Deniz Feneri ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Futuro Plajı",
+      -3.731227,
+      -38.456403,
+      "Plaj · Eski Mucuripe Deniz Feneri ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Mara Hope Gemi Enkazı",
+      -3.711277,
+      -38.523642,
+      "Seyir noktası · Fortaleza Metropolit Katedrali ile kuş uçuşu yaklaşık 1,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cocó Parkı",
+      -3.750459,
+      -38.486099,
+      "Park · Eski Mucuripe Deniz Feneri ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Passeio Público Bahçesi",
+      -3.722647,
+      -38.5263,
+      "Bahçe · Fortaleza Metropolit Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Fortaleza Japon Bahçesi",
+      -3.72541,
+      -38.490906,
+      "Bahçe · Eski Mucuripe Deniz Feneri ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Aslanlar Meydanı, Fortaleza",
+      -3.726907,
+      -38.526244,
+      "Park · Fortaleza Metropolit Katedrali ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fortaleza Merkez Pazarı",
+      -3.723393,
+      -38.523902,
+      "Pazar · Fortaleza Metropolit Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Pinhões Pazarı",
+      -3.72667,
+      -38.515636,
+      "Pazar · Fortaleza Metropolit Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Mucuripe Balık Pazarı",
+      -3.721576,
+      -38.479746,
+      "Pazar · Eski Mucuripe Deniz Feneri ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Paraty",
+  "about": "Arnavut kaldırımlı sokakları, beyaz kiliseleri ve yeşil koylarıyla Rio ile São Paulo arasındaki sömürge kasabası.",
+  "tour": [
+   "Santa Rita Kilisesi, Paraty",
+   "Nossa Senhora dos Remédios Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Santa Rita Kilisesi, Paraty",
+      -23.220542,
+      -44.713219,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nossa Senhora dos Remédios Kilisesi",
+      -23.217912,
+      -44.713677,
+      "İbadethane · Santa Rita Kilisesi, Paraty ile arası yürüyerek 330 m."
+     ],
+     [
+      "Rosário Kilisesi, Paraty",
+      -23.218869,
+      -44.71423,
+      "İbadethane · Santa Rita Kilisesi, Paraty ile arası yürüyerek 270 m."
+     ],
+     [
+      "Nossa Senhora das Dores Kilisesi, Paraty",
+      -23.217665,
+      -44.711678,
+      "İbadethane · Santa Rita Kilisesi, Paraty ile arası yürüyerek 460 m."
+     ],
+     [
+      "Defensor Perpétuo Kalesi",
+      -23.21189,
+      -44.711654,
+      "Tarihî yapı · Santa Rita Kilisesi, Paraty ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Paraty Kültür Evi",
+      -23.218827,
+      -44.712547,
+      "Tarihî yapı · Santa Rita Kilisesi, Paraty ile arası yürüyerek 230 m."
+     ],
+     [
+      "Eski Hapishane, Paraty",
+      -23.220832,
+      -44.713274,
+      "Tarihî yapı · Santa Rita Kilisesi, Paraty ile arası yürüyerek 150 m."
+     ],
+     [
+      "Paraty Kukla Tiyatrosu",
+      -23.220212,
+      -44.712665,
+      "Gezi noktası · Santa Rita Kilisesi, Paraty ile arası yürüyerek 70 m."
+     ],
+     [
+      "Altın Yolu, Paraty",
+      -23.170837,
+      -44.837494,
+      "Gezi noktası · Santa Rita Kilisesi, Paraty ile arası arabayla 22,7 km."
+     ],
+     [
+      "Pedra Branca Cachaça İmalathanesi",
+      -23.219457,
+      -44.766253,
+      "Gezi noktası · Santa Rita Kilisesi, Paraty ile arası arabayla 7,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Banana da Terra",
+      -23.218708,
+      -44.71316,
+      "Restoran · Santa Rita Kilisesi, Paraty ile arası yürüyerek 210 m."
+     ],
+     [
+      "Margarida",
+      -23.219428,
+      -44.715232,
+      "Restoran · Santa Rita Kilisesi, Paraty ile arası yürüyerek 300 m."
+     ],
+     [
+      "Bartholomeu",
+      -23.218433,
+      -44.713387,
+      "Restoran · Santa Rita Kilisesi, Paraty ile arası yürüyerek 240 m."
+     ],
+     [
+      "Quintal Verde",
+      -23.219053,
+      -44.715212,
+      "Restoran · Santa Rita Kilisesi, Paraty ile arası yürüyerek 340 m."
+     ],
+     [
+      "Caramujo",
+      -23.21956,
+      -44.715259,
+      "Restoran · Santa Rita Kilisesi, Paraty ile arası yürüyerek 290 m."
+     ],
+     [
+      "A Tasca",
+      -23.219456,
+      -44.716681,
+      "Restoran · Santa Rita Kilisesi, Paraty ile arası yürüyerek 450 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Finlandês",
+      -23.218864,
+      -44.713555,
+      "Dondurmacı · Santa Rita Kilisesi, Paraty ile arası yürüyerek 220 m."
+     ],
+     [
+      "Divino Café",
+      -23.218295,
+      -44.714441,
+      "Kafe · Santa Rita Kilisesi, Paraty ile arası yürüyerek 340 m."
+     ],
+     [
+      "O Café",
+      -23.219635,
+      -44.713471,
+      "Kafe · Santa Rita Kilisesi, Paraty ile arası yürüyerek 110 m."
+     ],
+     [
+      "Creperia Farandole",
+      -23.220065,
+      -44.714141,
+      "Kafe · Santa Rita Kilisesi, Paraty ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Paraty İskelesi",
+      -23.221373,
+      -44.709666,
+      "Seyir noktası · Santa Rita Kilisesi, Paraty ile arası yürüyerek 470 m."
+     ],
+     [
+      "Pontal Plajı",
+      -23.215259,
+      -44.711353,
+      "Plaj · Santa Rita Kilisesi, Paraty ile arası yürüyerek 820 m."
+     ],
+     [
+      "Jabaquara Plajı",
+      -23.206804,
+      -44.717747,
+      "Plaj · Santa Rita Kilisesi, Paraty ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Tobogã Şelalesi",
+      -23.212549,
+      -44.792316,
+      "Seyir noktası · Santa Rita Kilisesi, Paraty ile arası arabayla 9,7 km."
+     ],
+     [
+      "Pedra Branca Şelalesi",
+      -23.19736,
+      -44.765874,
+      "Seyir noktası · Santa Rita Kilisesi, Paraty ile arası arabayla 9,9 km."
+     ],
+     [
+      "İngilizler Havuzu",
+      -23.212125,
+      -44.7616,
+      "Su kıyısı · Santa Rita Kilisesi, Paraty ile arası arabayla 7,9 km."
+     ],
+     [
+      "Lula Plajı",
+      -23.19679,
+      -44.629644,
+      "Plaj · Paraty’den tekneyle gidilir."
+     ],
+     [
+      "Paraty-Mirim Plajı",
+      -23.240074,
+      -44.633404,
+      "Plaj · Santa Rita Kilisesi, Paraty ile arası arabayla 18,3 km."
+     ],
+     [
+      "Vermelha Plajı, Paraty",
+      -23.196115,
+      -44.644111,
+      "Plaj · Paraty’den tekneyle gidilir."
+     ],
+     [
+      "Mavi Lagün, Paraty",
+      -23.204459,
+      -44.621292,
+      "Su kıyısı · Paraty’den tekneyle gidilir."
+     ],
+     [
+      "Trindade Plajları",
+      -23.350731,
+      -44.725688,
+      "Plaj · Santa Rita Kilisesi, Paraty ile arası arabayla 24,5 km."
+     ],
+     [
+      "Macela Kayası",
+      -23.140238,
+      -44.813704,
+      "Tepe · Santa Rita Kilisesi, Paraty ile arası arabayla 33,3 km."
+     ],
+     [
+      "Saco do Mamanguá Fiyordu",
+      -23.294021,
+      -44.640928,
+      "Su kıyısı · Paraty’den tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bandeira Meydanı, Paraty",
+      -23.220359,
+      -44.711813,
+      "Park · Santa Rita Kilisesi, Paraty ile arası yürüyerek 210 m."
+     ],
+     [
+      "Matriz Meydanı, Paraty",
+      -23.218039,
+      -44.71306,
+      "Park · Santa Rita Kilisesi, Paraty ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Livraria Das Marés",
+      -23.219963,
+      -44.714228,
+      "Kitapçı · Santa Rita Kilisesi, Paraty ile arası yürüyerek 120 m."
+     ],
+     [
+      "Paraty Balık Pazarı",
+      -23.22384,
+      -44.713017,
+      "Pazar · Santa Rita Kilisesi, Paraty ile arası yürüyerek 530 m."
+     ],
+     [
+      "Escritório da Cachaça",
+      -23.219667,
+      -44.714268,
+      "Alışveriş merkezi · Santa Rita Kilisesi, Paraty ile arası yürüyerek 160 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

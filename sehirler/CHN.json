@@ -1918,5 +1918,529 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Nanjing",
+  "about": "Ming surları, imparator mezarları ve yakın tarihin derin izleriyle Çin’in eski başkentlerinden biri.",
+  "tour": [
+   "Nanjing Başkanlık Sarayı",
+   "Altı Hanedan Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nanjing Başkanlık Sarayı",
+      32.046385,
+      118.79232,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nanjing Konfüçyüs Tapınağı",
+      32.022235,
+      118.783604,
+      "İbadethane · Nanjing Başkanlık Sarayı ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Zhonghua Kapısı",
+      32.014366,
+      118.776468,
+      "Tarihî yapı · Nanjing Başkanlık Sarayı ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Nanjing Müzesi",
+      32.04307,
+      118.819726,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Nanjing Katliamı Anma Müzesi",
+      32.037589,
+      118.736592,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "İmparatorluk Sınavları Müzesi",
+      32.023086,
+      118.785483,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Ming Xiaoling Anıt Mezarı",
+      32.062123,
+      118.834738,
+      "Tarihî yapı · Linggu Tapınağı ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Sun Yat-sen Anıt Mezarı",
+      32.061731,
+      118.848461,
+      "Anıt · Linggu Tapınağı ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Linggu Tapınağı",
+      32.057667,
+      118.862904,
+      "İbadethane · Nanjing Başkanlık Sarayı ile arası yürüyerek 10,0 km."
+     ],
+     [
+      "Jiming Tapınağı",
+      32.063161,
+      118.790112,
+      "İbadethane · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Bao’en Tapınağı ve Porselen Kule",
+      32.011158,
+      118.77797,
+      "Tarihî kalıntılar · Nanjing Başkanlık Sarayı ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Nanjing Davul Kulesi",
+      32.060729,
+      118.77683,
+      "Tarihî yapı · Nanjing Başkanlık Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Altı Hanedan Müzesi",
+      32.04497,
+      118.794151,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 430 m."
+     ],
+     [
+      "John Rabe Evi",
+      32.05269,
+      118.778082,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Nanjing Kent Surları Müzesi",
+      32.014633,
+      118.777779,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Yunjin Brokar Müzesi",
+      32.038434,
+      118.73957,
+      "Müze · Nanjing Başkanlık Sarayı ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Zhan Bahçesi",
+      32.023049,
+      118.77998,
+      "Bahçe · Nanjing Başkanlık Sarayı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Jingjue Camii",
+      32.026149,
+      118.777829,
+      "İbadethane · Nanjing Başkanlık Sarayı ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Blue Frog",
+      32.049239,
+      118.779414,
+      "Restoran · Nanjing Başkanlık Sarayı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Ajisen Ramen",
+      32.042939,
+      118.779476,
+      "Restoran · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Podo in Podo",
+      32.049076,
+      118.779392,
+      "Restoran · Nanjing Başkanlık Sarayı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Momentum Burger",
+      32.049393,
+      118.779079,
+      "Restoran · Nanjing Başkanlık Sarayı ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Manner Coffee",
+      32.048835,
+      118.77952,
+      "Kafe · Nanjing Başkanlık Sarayı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Heytea",
+      32.052698,
+      118.779895,
+      "Kafe · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Real Bread Café",
+      32.045296,
+      118.776657,
+      "Kafe · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Hedera Helix Cafe",
+      32.048419,
+      118.777304,
+      "Kafe · Nanjing Başkanlık Sarayı ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Yuejiang Kulesi",
+      32.096155,
+      118.741319,
+      "Tarihî yapı · Nanjing Başkanlık Sarayı ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Nanjing Yangtze Köprüsü",
+      32.115564,
+      118.738617,
+      "Tarihî yapı · Nanjing Başkanlık Sarayı ile arası arabayla 16,0 km."
+     ],
+     [
+      "Mor Dağ",
+      32.072512,
+      118.840569,
+      "Tepe · Linggu Tapınağı ile arası yürüyerek 4,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Xuanwu Gölü Parkı",
+      32.074653,
+      118.793312,
+      "Park · Nanjing Başkanlık Sarayı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Yuhuatai Anma Parkı",
+      31.999936,
+      118.776454,
+      "Park · Nanjing Başkanlık Sarayı ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Ming Sarayı Kalıntıları Parkı",
+      32.043593,
+      118.812806,
+      "Park · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Gulin Parkı",
+      32.068948,
+      118.748159,
+      "Park · Nanjing Başkanlık Sarayı ile arası yürüyerek 6,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Deji Plaza",
+      32.045082,
+      118.779747,
+      "Alışveriş merkezi · Nanjing Başkanlık Sarayı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Xinhua Bookstore",
+      32.043184,
+      118.782252,
+      "Kitapçı · Nanjing Başkanlık Sarayı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Avant-Garde Kitabevi",
+      32.076398,
+      118.787914,
+      "Kitapçı · Nanjing Başkanlık Sarayı ile arası yürüyerek 4,7 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Harbin",
+  "about": "Rus kubbeleri, taş döşeli ana caddesi ve buzdan yapılmış kış şenliğiyle Çin’in kuzeydeki kış kenti.",
+  "tour": [
+   "Ayasofya Katedrali, Harbin",
+   "Zhongyang Caddesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ayasofya Katedrali, Harbin",
+      45.768191,
+      126.621288,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Zhongyang Caddesi",
+      45.767012,
+      126.614209,
+      "Gezi noktası · Ayasofya Katedrali, Harbin ile arası yürüyerek 920 m."
+     ],
+     [
+      "Harbin Yahudi Tarihi Müzesi",
+      45.766504,
+      126.611127,
+      "Müze · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Heilongjiang Müzesi",
+      45.755636,
+      126.635054,
+      "Müze · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Jile Tapınağı",
+      45.775571,
+      126.6586,
+      "İbadethane · Ayasofya Katedrali, Harbin ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Harbin Tatar Camii",
+      45.771141,
+      126.608049,
+      "İbadethane · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Sel Kontrol Anıtı",
+      45.778685,
+      126.611324,
+      "Anıt · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Harbin Buz ve Kar Dünyası",
+      45.774921,
+      126.55646,
+      "Gezi noktası · Ayasofya Katedrali, Harbin ile arası arabayla 8,4 km."
+     ],
+     [
+      "Harbin Büyük Tiyatrosu",
+      45.806653,
+      126.577983,
+      "Tarihî yapı · Ayasofya Katedrali, Harbin ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Songhua Nehri Demiryolu Köprüsü",
+      45.782466,
+      126.619932,
+      "Tarihî yapı · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Rus Resim ve Heykel Müzesi",
+      45.772167,
+      126.620466,
+      "Müze · Ayasofya Katedrali, Harbin ile arası yürüyerek 580 m."
+     ],
+     [
+      "731. Birim Müzesi",
+      45.606958,
+      126.633193,
+      "Müze · Ayasofya Katedrali, Harbin ile arası arabayla 22,3 km."
+     ],
+     [
+      "Laodaowai Eski Mahallesi",
+      45.779996,
+      126.634329,
+      "Gezi noktası · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Harbin Sanat Müzesi",
+      45.738687,
+      126.552543,
+      "Müze · Ayasofya Katedrali, Harbin ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Harbin Konfüçyüs Tapınağı",
+      45.773921,
+      126.668829,
+      "İbadethane · Ayasofya Katedrali, Harbin ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Quanjude",
+      45.768467,
+      126.623739,
+      "Restoran · Ayasofya Katedrali, Harbin ile arası yürüyerek 190 m."
+     ],
+     [
+      "Forest Snack",
+      45.774555,
+      126.620761,
+      "Restoran · Ayasofya Katedrali, Harbin ile arası yürüyerek 870 m."
+     ],
+     [
+      "Dumpling XI",
+      45.771119,
+      126.642002,
+      "Restoran · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Bingcheng Chuanshuo Mutton S",
+      45.768355,
+      126.613541,
+      "Restoran · Ayasofya Katedrali, Harbin ile arası yürüyerek 780 m."
+     ],
+     [
+      "Jingweikayoya",
+      45.763285,
+      126.60788,
+      "Restoran · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Laochang Savory Pancake",
+      45.771727,
+      126.615948,
+      "Kafe · Ayasofya Katedrali, Harbin ile arası yürüyerek 820 m."
+     ],
+     [
+      "1903",
+      45.770185,
+      126.612108,
+      "Kafe · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Easier Coffee",
+      45.771409,
+      126.61171,
+      "Kafe · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "ACOFFEE",
+      45.776763,
+      126.611119,
+      "Kafe · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ejderha Kulesi",
+      45.746105,
+      126.674242,
+      "Seyir noktası · Ayasofya Katedrali, Harbin ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Harbin Dönme Dolabı",
+      45.777667,
+      126.663216,
+      "Seyir noktası · Ayasofya Katedrali, Harbin ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Songhua Nehri Teleferiği",
+      45.776124,
+      126.60466,
+      "Seyir noktası · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Stalin Parkı, Harbin",
+      45.777921,
+      126.608077,
+      "Park · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Zhaolin Parkı",
+      45.775402,
+      126.617019,
+      "Park · Ayasofya Katedrali, Harbin ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Güneş Adası",
+      45.78564,
+      126.590451,
+      "Park · Ayasofya Katedrali, Harbin ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Sibirya Kaplanı Parkı",
+      45.815072,
+      126.596445,
+      "Hayvanat bahçesi · Ayasofya Katedrali, Harbin ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Harbin Polarland",
+      45.783172,
+      126.581294,
+      "Hayvanat bahçesi · Ayasofya Katedrali, Harbin ile arası yürüyerek 6,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hongbo Square",
+      45.755592,
+      126.636845,
+      "Alışveriş merkezi · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Euro Plaza",
+      45.769855,
+      126.614214,
+      "Alışveriş merkezi · Ayasofya Katedrali, Harbin ile arası yürüyerek 910 m."
+     ],
+     [
+      "Qiulin Mağazası",
+      45.758359,
+      126.641082,
+      "Alışveriş merkezi · Ayasofya Katedrali, Harbin ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Harbin Üniversite Gece Pazarı",
+      45.724194,
+      126.616811,
+      "Pazar · Ayasofya Katedrali, Harbin ile arası yürüyerek 6,5 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -770,5 +770,761 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Pula",
+  "about": "Denize bakan Roma arenası, zafer takı ve çevresindeki koylarla İstriya’nın en eski kenti.",
+  "tour": [
+   "Pula Arenası",
+   "Augustus Tapınağı, Pula"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pula Arenası",
+      44.873223,
+      13.850127,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Augustus Tapınağı, Pula",
+      44.870184,
+      13.84184,
+      "Tarihî kalıntılar · Pula Arenası ile arası yürüyerek 780 m."
+     ],
+     [
+      "Sergii Zafer Takı",
+      44.868261,
+      13.847015,
+      "Anıt · Pula Arenası ile arası yürüyerek 630 m."
+     ],
+     [
+      "Pula Küçük Roma Tiyatrosu",
+      44.870118,
+      13.846796,
+      "Tarihî kalıntılar · Pula Arenası ile arası yürüyerek 460 m."
+     ],
+     [
+      "Pula Venedik Kalesi",
+      44.870292,
+      13.845599,
+      "Tarihî yapı · Pula Arenası ile arası yürüyerek 670 m."
+     ],
+     [
+      "İstriya Tarih ve Denizcilik Müzesi",
+      44.870252,
+      13.845752,
+      "Müze · Pula Arenası ile arası yürüyerek 680 m."
+     ],
+     [
+      "İstriya Arkeoloji Müzesi",
+      44.870459,
+      13.847409,
+      "Müze · Pula Arenası ile arası yürüyerek 380 m."
+     ],
+     [
+      "Çifte Kapı",
+      44.8709,
+      13.847688,
+      "Tarihî yapı · Pula Arenası ile arası yürüyerek 330 m."
+     ],
+     [
+      "Herkül Kapısı",
+      44.870148,
+      13.847921,
+      "Tarihî yapı · Pula Arenası ile arası yürüyerek 390 m."
+     ],
+     [
+      "Pula Katedrali",
+      44.871627,
+      13.844425,
+      "İbadethane · Pula Arenası ile arası yürüyerek 500 m."
+     ],
+     [
+      "Dirke Cezası Roma Mozaiği",
+      44.868762,
+      13.843924,
+      "Tarihî kalıntılar · Pula Arenası ile arası yürüyerek 800 m."
+     ],
+     [
+      "Zerostrasse Tünelleri",
+      44.870772,
+      13.847294,
+      "Müze · Pula Arenası ile arası yürüyerek 360 m."
+     ],
+     [
+      "MEMO Anılar Müzesi",
+      44.871425,
+      13.848932,
+      "Müze · Pula Arenası ile arası yürüyerek 220 m."
+     ],
+     [
+      "İstriya Zeytinyağı Müzesi",
+      44.871799,
+      13.848926,
+      "Müze · Pula Arenası ile arası yürüyerek 180 m."
+     ],
+     [
+      "Bourguignon Kalesi",
+      44.847075,
+      13.833523,
+      "Tarihî yapı · Pula Arenası ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Pula Akvaryumu",
+      44.836523,
+      13.831695,
+      "Müze · Pula Arenası ile arası yürüyerek 4,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Karavana",
+      44.869004,
+      13.848932,
+      "Restoran · Pula Arenası ile arası yürüyerek 490 m."
+     ],
+     [
+      "Furia Restaurant",
+      44.866912,
+      13.84903,
+      "Restoran · Pula Arenası ile arası yürüyerek 830 m."
+     ],
+     [
+      "Veritas Food & Wine",
+      44.868101,
+      13.843813,
+      "Restoran · Pula Arenası ile arası yürüyerek 920 m."
+     ],
+     [
+      "Bistro Gat",
+      44.873178,
+      13.845093,
+      "Restoran · Pula Arenası ile arası yürüyerek 510 m."
+     ],
+     [
+      "Epulon food and vine",
+      44.868928,
+      13.849709,
+      "Restoran · Pula Arenası ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pomaj",
+      44.872251,
+      13.849082,
+      "Dondurmacı · Pula Arenası ile arası yürüyerek 140 m."
+     ],
+     [
+      "Giardini",
+      44.869621,
+      13.848672,
+      "Dondurmacı · Pula Arenası ile arası yürüyerek 420 m."
+     ],
+     [
+      "Caffe Bar Uliks",
+      44.868319,
+      13.846801,
+      "Kafe · Pula Arenası ile arası yürüyerek 640 m."
+     ],
+     [
+      "Caffe Bar Galerija",
+      44.872624,
+      13.850828,
+      "Kafe · Pula Arenası ile arası yürüyerek 180 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Punta Christo Kalesi",
+      44.891875,
+      13.797768,
+      "Tarihî yapı · Pula Arenası ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Verudica Deniz Feneri",
+      44.833204,
+      13.833677,
+      "Deniz feneri · Pula Arenası ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Kamenjak Burnu",
+      44.767887,
+      13.923709,
+      "Seyir noktası · Pula Arenası ile arası arabayla 16,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tito Parkı, Pula",
+      44.872485,
+      13.847373,
+      "Park · Pula Arenası ile arası yürüyerek 290 m."
+     ],
+     [
+      "Arena Altı Parkı",
+      44.874229,
+      13.849573,
+      "Park · Pula Arenası ile arası yürüyerek 170 m."
+     ],
+     [
+      "Bahriye Parkı",
+      44.861992,
+      13.839865,
+      "Park · Pula Arenası ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Franz Joseph Parkı",
+      44.875098,
+      13.848703,
+      "Park · Pula Arenası ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pula Pazar Yeri",
+      44.867094,
+      13.84905,
+      "Pazar · Pula Arenası ile arası yürüyerek 810 m."
+     ],
+     [
+      "Atelje Augusta",
+      44.869681,
+      13.841839,
+      "Hediyelik eşya · Pula Arenası ile arası yürüyerek 890 m."
+     ],
+     [
+      "Bonbonnière Kraš",
+      44.868177,
+      13.847042,
+      "Şekerleme dükkânı · Pula Arenası ile arası yürüyerek 640 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Šibenik",
+  "about": "Taştan örülmüş katedrali ve dört kalesiyle Krka Nehri’nin denize kavuştuğu Dalmaçya kenti.",
+  "tour": [
+   "Aziz Yakup Katedrali, Šibenik",
+   "Barone Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Yakup Katedrali, Šibenik",
+      43.73565,
+      15.889105,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Aziz Mihail Kalesi",
+      43.737616,
+      15.88957,
+      "Tarihî yapı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 510 m."
+     ],
+     [
+      "Barone Kalesi",
+      43.737254,
+      15.896418,
+      "Tarihî yapı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Aziz Yuhanna Kalesi, Šibenik",
+      43.740377,
+      15.893929,
+      "Tarihî yapı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Aziz Nikola Kalesi, Šibenik",
+      43.721537,
+      15.854627,
+      "Tarihî yapı · Šibenik’ten tekneyle gidilir."
+     ],
+     [
+      "Hırvatistan Cumhuriyeti Meydanı",
+      43.735782,
+      15.889199,
+      "Gezi noktası · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 60 m."
+     ],
+     [
+      "Šibenik Kent Müzesi",
+      43.735373,
+      15.889126,
+      "Müze · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 50 m."
+     ],
+     [
+      "Civitas Sacra Müzesi",
+      43.735027,
+      15.89127,
+      "Müze · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 190 m."
+     ],
+     [
+      "Zafer Müzesi, Šibenik",
+      43.735438,
+      15.890661,
+      "Müze · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 190 m."
+     ],
+     [
+      "Aziz Krševan Kilisesi, Šibenik",
+      43.735755,
+      15.890569,
+      "İbadethane · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 150 m."
+     ],
+     [
+      "Šibenik Hırvat Ulusal Tiyatrosu",
+      43.734921,
+      15.892973,
+      "Tarihî yapı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 340 m."
+     ],
+     [
+      "Dražen Petrović Anı Odası",
+      43.730401,
+      15.902338,
+      "Müze · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Dalmaçya Etno Köyü",
+      43.694915,
+      15.886378,
+      "Gezi noktası · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Faust Vrančić Anma Merkezi",
+      43.724043,
+      15.800588,
+      "Müze · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 9,1 km."
+     ],
+     [
+      "Šibenik Piskoposluk Sarayı",
+      43.735543,
+      15.888979,
+      "Tarihî yapı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pelegrini",
+      43.736075,
+      15.889108,
+      "Restoran · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 100 m."
+     ],
+     [
+      "Konoba Šjor",
+      43.734611,
+      15.890926,
+      "Restoran · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 220 m."
+     ],
+     [
+      "She Bistro",
+      43.734513,
+      15.890937,
+      "Restoran · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 240 m."
+     ],
+     [
+      "Tinel",
+      43.735819,
+      15.890412,
+      "Restoran · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 150 m."
+     ],
+     [
+      "Marenda",
+      43.735591,
+      15.891885,
+      "Restoran · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 290 m."
+     ],
+     [
+      "Stari Grad",
+      43.733985,
+      15.891168,
+      "Restoran · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 300 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kavana Medulic",
+      43.734973,
+      15.891015,
+      "Kafe · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 180 m."
+     ],
+     [
+      "O.DA",
+      43.734012,
+      15.892157,
+      "Kafe · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 350 m."
+     ],
+     [
+      "Harmonija",
+      43.734887,
+      15.892692,
+      "Kafe · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Skradinski Buk Şelalesi",
+      43.805149,
+      15.963996,
+      "Seyir noktası · Aziz Yakup Katedrali, Šibenik ile arası arabayla 17,7 km."
+     ],
+     [
+      "Šibenik Köprüsü",
+      43.762695,
+      15.849264,
+      "Tarihî yapı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Jadrija Deniz Feneri",
+      43.721676,
+      15.850166,
+      "Deniz feneri · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Banj Plajı",
+      43.741399,
+      15.883978,
+      "Plaj · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Aziz Lovre Manastır Bahçesi",
+      43.736469,
+      15.889484,
+      "Bahçe · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 170 m."
+     ],
+     [
+      "Roberto Visiani Parkı",
+      43.733843,
+      15.892867,
+      "Park · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 420 m."
+     ],
+     [
+      "Šubićevac Anıt Parkı",
+      43.74241,
+      15.897097,
+      "Park · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Šibenik Kent Pazarı",
+      43.732521,
+      15.895854,
+      "Pazar · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 700 m."
+     ],
+     [
+      "Suveniri Amadeus",
+      43.735288,
+      15.890332,
+      "Hediyelik eşya · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 110 m."
+     ],
+     [
+      "Bobis",
+      43.73373,
+      15.895865,
+      "Şekerleme dükkânı · Aziz Yakup Katedrali, Šibenik ile arası yürüyerek 650 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hvar",
+  "about": "Lavanta tarlaları, kale manzarası ve karşısındaki Pakleni Adaları’yla Adriyatik’in en güneşli adası.",
+  "tour": [
+   "Aziz Stefan Katedrali, Hvar",
+   "Hvar Fortica Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Stefan Katedrali, Hvar",
+      43.172162,
+      16.443346,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hvar Fortica Kalesi",
+      43.174753,
+      16.442009,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 990 m."
+     ],
+     [
+      "Hvar Tersanesi",
+      43.172115,
+      16.441714,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 150 m."
+     ],
+     [
+      "Hvar Tiyatrosu",
+      43.172122,
+      16.44147,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 190 m."
+     ],
+     [
+      "Hvar Loggiası",
+      43.172761,
+      16.441495,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 270 m."
+     ],
+     [
+      "Užižić Sarayı",
+      43.172717,
+      16.442027,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 240 m."
+     ],
+     [
+      "Paladini Sarayı",
+      43.172486,
+      16.442313,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 190 m."
+     ],
+     [
+      "Hanibal Lucić Yazlığı",
+      43.171541,
+      16.445765,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 280 m."
+     ],
+     [
+      "Hvar Mirası Müzesi",
+      43.171529,
+      16.445821,
+      "Müze · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 280 m."
+     ],
+     [
+      "Aziz Marko Kilisesi, Hvar",
+      43.172892,
+      16.439611,
+      "İbadethane · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 480 m."
+     ],
+     [
+      "Stari Grad Müzesi",
+      43.182786,
+      16.595353,
+      "Müze · Tvrdalj Kalesi ile arası yürüyerek 40 m."
+     ],
+     [
+      "Tvrdalj Kalesi",
+      43.182557,
+      16.595754,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası arabayla 20,7 km."
+     ],
+     [
+      "Biankini Sarayı",
+      43.182775,
+      16.595374,
+      "Tarihî yapı · Tvrdalj Kalesi ile arası yürüyerek 40 m."
+     ],
+     [
+      "Hvar Fransisken Manastırı",
+      43.168244,
+      16.443197,
+      "İbadethane · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 700 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Konoba Menego",
+      43.17325,
+      16.442304,
+      "Restoran · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 260 m."
+     ],
+     [
+      "Lucullus",
+      43.172689,
+      16.442562,
+      "Restoran · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 180 m."
+     ],
+     [
+      "Black Pepper",
+      43.173101,
+      16.441139,
+      "Restoran · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 340 m."
+     ],
+     [
+      "Konoba Luviji",
+      43.171877,
+      16.44333,
+      "Restoran · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 70 m."
+     ],
+     [
+      "Kod Kapetana",
+      43.171775,
+      16.439024,
+      "Restoran · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 520 m."
+     ],
+     [
+      "Mizarola",
+      43.172148,
+      16.442563,
+      "Restoran · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 70 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nonica Caffe Bar",
+      43.171631,
+      16.441634,
+      "Şekerleme dükkânı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 210 m."
+     ],
+     [
+      "L’amore per il gelato",
+      43.172449,
+      16.439681,
+      "Dondurmacı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Napolyon Kalesi, Hvar",
+      43.177428,
+      16.448564,
+      "Tarihî yapı · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Pakleni Adaları",
+      43.161206,
+      16.415515,
+      "Doğa alanı · Hvar limanından tekneyle gidilir."
+     ],
+     [
+      "Pokonji Dol Deniz Feneri",
+      43.156528,
+      16.452672,
+      "Deniz feneri · Aziz Stefan Katedrali, Hvar ile kuş uçuşu yaklaşık 1,9 km mesafede."
+     ],
+     [
+      "Dubovica Plajı",
+      43.145967,
+      16.534607,
+      "Plaj · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 9,1 km."
+     ],
+     [
+      "Mekićevica Koyu",
+      43.160222,
+      16.465572,
+      "Plaj · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Majerovica Koyu",
+      43.173323,
+      16.430005,
+      "Plaj · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Veli Đardin Bahçesi",
+      43.17243,
+      16.440826,
+      "Bahçe · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 300 m."
+     ],
+     [
+      "Šumica Parkı",
+      43.171282,
+      16.436697,
+      "Park · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 810 m."
+     ],
+     [
+      "Josip Avelini Parkı",
+      43.175357,
+      16.437182,
+      "Park · Aziz Stefan Katedrali, Hvar ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hvar Pazar Yeri",
+      43.184656,
+      16.599482,
+      "Pazar · Tvrdalj Kalesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Tantum Natural Workshop",
+      43.183564,
+      16.597931,
+      "Hediyelik eşya · Tvrdalj Kalesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Mavija",
+      43.184024,
+      16.596434,
+      "Hediyelik eşya · Tvrdalj Kalesi ile arası yürüyerek 220 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

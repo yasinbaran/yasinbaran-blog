@@ -2102,5 +2102,505 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Nakşa",
+  "about": "Portara kapısı, Venedik kalesi ve uzun kumsallarıyla Kikladların en büyük ve en yeşil adası.",
+  "tour": [
+   "Portara",
+   "Nakşa Venedik Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Portara",
+      37.110212,
+      25.3723,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nakşa Arkeoloji Müzesi",
+      37.105511,
+      25.377272,
+      "Müze · Portara ile arası yürüyerek 810 m."
+     ],
+     [
+      "Nakşa Venedik Kalesi",
+      37.105626,
+      25.377123,
+      "Tarihî yapı · Portara ile arası yürüyerek 790 m."
+     ],
+     [
+      "Della Rocca-Barozzi Venedik Müzesi",
+      37.105921,
+      25.376165,
+      "Müze · Portara ile arası yürüyerek 670 m."
+     ],
+     [
+      "Nakşa Bizans Müzesi",
+      37.106167,
+      25.376328,
+      "Müze · Portara ile arası yürüyerek 650 m."
+     ],
+     [
+      "Demeter Tapınağı",
+      37.029122,
+      25.431282,
+      "Tarihî kalıntılar · Plaka Plajı, Nakşa ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Yria Dionysos Tapınağı",
+      37.077687,
+      25.380782,
+      "Tarihî kalıntılar · Portara ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Flerio Kourosu",
+      37.083535,
+      25.452124,
+      "Tarihî kalıntılar · Portara ile arası arabayla 11,5 km."
+     ],
+     [
+      "Panagia Drosiani Kilisesi",
+      37.081166,
+      25.493309,
+      "İbadethane · Flerio Kourosu ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "Eggares Zeytinyağı Müzesi",
+      37.117631,
+      25.435902,
+      "Müze · Flerio Kourosu ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Bazeos Kulesi",
+      37.039866,
+      25.449877,
+      "Tarihî yapı · Flerio Kourosu ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Fragkopoulos-Della Rocca Kulesi",
+      37.094085,
+      25.442379,
+      "Tarihî yapı · Flerio Kourosu ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Apano Kastro",
+      37.066989,
+      25.460208,
+      "Tarihî yapı · Flerio Kourosu ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lithos",
+      37.106389,
+      25.375863,
+      "Restoran · Portara ile arası yürüyerek 600 m."
+     ],
+     [
+      "Taverna 1926",
+      37.104199,
+      25.375606,
+      "Restoran · Portara ile arası yürüyerek 780 m."
+     ],
+     [
+      "Typographio",
+      37.10487,
+      25.376623,
+      "Restoran · Portara ile arası yürüyerek 780 m."
+     ],
+     [
+      "Antamoma Cuisine",
+      37.102985,
+      25.375116,
+      "Restoran · Portara ile arası yürüyerek 930 m."
+     ],
+     [
+      "Vassilis Tavern",
+      37.107048,
+      25.375241,
+      "Restoran · Portara ile arası yürüyerek 540 m."
+     ],
+     [
+      "Capone’s",
+      37.104635,
+      25.376482,
+      "Restoran · Portara ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rebel Project",
+      37.103427,
+      25.376118,
+      "Kafe · Portara ile arası yürüyerek 910 m."
+     ],
+     [
+      "Cream & Coffee",
+      37.103723,
+      25.375071,
+      "Kafe · Portara ile arası yürüyerek 860 m."
+     ],
+     [
+      "Coffee Island",
+      37.103615,
+      25.377851,
+      "Kafe · Portara ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Agios Georgios Plajı, Nakşa",
+      37.097061,
+      25.374649,
+      "Plaj · Portara ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Agios Prokopios Plajı",
+      37.07606,
+      25.347139,
+      "Plaj · Plaka Plajı, Nakşa ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Agia Anna Plajı",
+      37.06891,
+      25.3549,
+      "Plaj · Plaka Plajı, Nakşa ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Plaka Plajı, Nakşa",
+      37.052238,
+      25.366792,
+      "Plaj · Portara ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Mikri Vigla Plajı",
+      37.027752,
+      25.370739,
+      "Plaj · Plaka Plajı, Nakşa ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Routsouna Şelalesi",
+      37.116387,
+      25.499271,
+      "Seyir noktası · Flerio Kourosu ile arası arabayla 9,6 km."
+     ],
+     [
+      "Zas Mağarası",
+      37.034906,
+      25.498916,
+      "Mağara · Flerio Kourosu ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Laguna Beach Park",
+      37.087156,
+      25.358372,
+      "Plaj · Portara ile arası yürüyerek 4,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Paria Lexis",
+      37.123784,
+      25.237804,
+      "Kitapçı · Plaka Plajı, Nakşa ile arası arabayla 50,0 km."
+     ],
+     [
+      "Tantanhc",
+      37.124194,
+      25.237217,
+      "Hediyelik eşya · Plaka Plajı, Nakşa ile arası arabayla 50,0 km."
+     ],
+     [
+      "ZOOM",
+      37.104487,
+      25.375764,
+      "Kitapçı · Portara ile arası yürüyerek 770 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zakintos",
+  "about": "Gemi Enkazı Koyu, deniz mağaraları ve caretta kumsallarıyla İyon Denizi’nin yemyeşil adası.",
+  "tour": [
+   "Dionysios Solomos Müzesi",
+   "Zakintos Venedik Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dionysios Solomos Müzesi",
+      37.788503,
+      20.898656,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Zakintos Bizans Sonrası Sanat Müzesi",
+      37.787322,
+      20.899548,
+      "Müze · Dionysios Solomos Müzesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Zakintos Venedik Kalesi",
+      37.789679,
+      20.892167,
+      "Tarihî yapı · Dionysios Solomos Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Aziz Dionysios Kilisesi, Zakintos",
+      37.778057,
+      20.898411,
+      "İbadethane · Dionysios Solomos Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Aziz Markos Kilisesi, Zakintos",
+      37.788601,
+      20.898721,
+      "İbadethane · Dionysios Solomos Müzesi ile arası yürüyerek 10 m."
+     ],
+     [
+      "Zakintos Denizcilik Müzesi",
+      37.816508,
+      20.862065,
+      "Müze · Dionysios Solomos Müzesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Argassi Taş Köprüsü",
+      37.766706,
+      20.921396,
+      "Tarihî yapı · Dionysios Solomos Müzesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Helmis Doğa Tarihi Müzesi",
+      37.790808,
+      20.775657,
+      "Müze · Dionysios Solomos Müzesi ile arası arabayla 14,0 km."
+     ],
+     [
+      "Aristeon Zeytinyağı Müzesi",
+      37.722989,
+      20.835825,
+      "Müze · Dionysios Solomos Müzesi ile arası arabayla 10,8 km."
+     ],
+     [
+      "Zakintos Deniz Kaplumbağası Kurtarma Merkezi",
+      37.709365,
+      20.986375,
+      "Gezi noktası · Dionysios Solomos Müzesi ile arası arabayla 16,0 km."
+     ],
+     [
+      "Pelouzo Kulesi",
+      37.70516,
+      20.94661,
+      "Tarihî yapı · Zakintos Deniz Kaplumbağası Kurtarma Merkezi ile kuş uçuşu yaklaşık 3,5 km mesafede."
+     ],
+     [
+      "Kampi Haçı",
+      37.779837,
+      20.678469,
+      "Anıt · Dionysios Solomos Müzesi ile arası arabayla 28,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Prosilio",
+      37.787969,
+      20.899922,
+      "Restoran · Dionysios Solomos Müzesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Alesta",
+      37.788139,
+      20.898786,
+      "Restoran · Dionysios Solomos Müzesi ile arası yürüyerek 50 m."
+     ],
+     [
+      "Porto di Ammos",
+      37.778594,
+      20.897917,
+      "Restoran · Dionysios Solomos Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Spartacus",
+      37.78209,
+      20.897465,
+      "Restoran · Dionysios Solomos Müzesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Restaurant Athina",
+      37.765155,
+      20.92296,
+      "Restoran · Dionysios Solomos Müzesi ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bliss",
+      37.787359,
+      20.898038,
+      "Kafe · Dionysios Solomos Müzesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Venier  Boulangerie",
+      37.784613,
+      20.898101,
+      "Kafe · Dionysios Solomos Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Space",
+      37.809075,
+      20.872569,
+      "Kafe · Dionysios Solomos Müzesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Elite Pastry Shop",
+      37.776841,
+      20.89618,
+      "Fırın · Dionysios Solomos Müzesi ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Navagio Seyir Noktası",
+      37.864709,
+      20.624774,
+      "Seyir noktası · Dionysios Solomos Müzesi ile arası arabayla 35,1 km."
+     ],
+     [
+      "Agnadi Seyir Noktası",
+      37.745304,
+      20.947056,
+      "Seyir noktası · Zakintos Deniz Kaplumbağası Kurtarma Merkezi ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Cameo Adası",
+      37.713707,
+      20.865006,
+      "Seyir noktası · Dionysios Solomos Müzesi ile arası arabayla 11,4 km."
+     ],
+     [
+      "Gerakas Plajı",
+      37.706638,
+      20.98594,
+      "Plaj · Zakintos Deniz Kaplumbağası Kurtarma Merkezi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Laganas Plajı",
+      37.730492,
+      20.881823,
+      "Plaj · Dionysios Solomos Müzesi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Banana Plajı",
+      37.733478,
+      20.976471,
+      "Plaj · Zakintos Deniz Kaplumbağası Kurtarma Merkezi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Xigia Plajı",
+      37.867888,
+      20.735112,
+      "Plaj · Dionysios Solomos Müzesi ile arası arabayla 21,3 km."
+     ],
+     [
+      "Marathonisi Adası",
+      37.687457,
+      20.868443,
+      "Plaj · Laganas veya Limni Keriou’dan tekneyle gidilir."
+     ],
+     [
+      "Keri Mağaraları",
+      37.648217,
+      20.839736,
+      "Mağara · Limni Keriou’dan tekneyle gidilir."
+     ],
+     [
+      "Mavi Mağaralar, Zakintos",
+      37.931672,
+      20.704422,
+      "Mağara · Agios Nikolaos limanından tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bochali Meydanı",
+      37.790746,
+      20.893818,
+      "Seyir noktası · Dionysios Solomos Müzesi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Zakintos Balık Pazarı",
+      37.777215,
+      20.900413,
+      "Pazar · Dionysios Solomos Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Mouzakis",
+      37.788288,
+      20.899221,
+      "Hediyelik eşya · Dionysios Solomos Müzesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Pottery",
+      37.766286,
+      20.918409,
+      "Hediyelik eşya · Dionysios Solomos Müzesi ile arası yürüyerek 3,8 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

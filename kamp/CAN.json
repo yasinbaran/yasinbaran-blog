@@ -32,5 +32,11 @@
 {"name": "Tunnel Mountain Trailer Court", "kind": "Karavan", "at": [51.19059, -115.53447], "near": {"Banff": 3.0}, "yol": {"Banff": 3.4}},
 {"name": "Tunnel Mountain Village I Campground", "kind": "Kamp ve karavan", "at": [51.1942, -115.52307], "near": {"Banff": 3.9}, "yol": {"Banff": 5.2}},
 {"name": "Two Jack Lakeside Campground", "kind": "Kamp", "at": [51.22407, -115.50054], "near": {"Banff": 7.2}, "yol": {"Banff": 10.7}},
-{"name": "Two Jack Main Campground", "kind": "Karavan", "at": [51.22993, -115.5088], "near": {"Banff": 7.3}, "yol": {"Banff": 12.2}}
+{"name": "Two Jack Main Campground", "kind": "Karavan", "at": [51.22993, -115.5088], "near": {"Banff": 7.3}, "yol": {"Banff": 12.2}},
+{"name": "Salish Seaside RV Haven", "kind": "Kamp ve karavan", "at": [48.42598, -123.39584], "near": {"Victoria (Kanada)": 2.1}, "yol": {"Victoria (Kanada)": 4.0}},
+{"name": "Goldstream Campground", "kind": "Kamp ve karavan", "at": [48.46235, -123.56304], "near": {"Victoria (Kanada)": 15.0}, "yol": {"Victoria (Kanada)": 19.2}},
+{"name": "Island View Beach Regional Park Campground", "kind": "Kamp ve karavan", "at": [48.57536, -123.36845], "near": {"Victoria (Kanada)": 16.7}, "yol": {"Victoria (Kanada)": 20.5}},
+{"name": "Pedder Bay RV Park", "kind": "Karavan", "at": [48.34899, -123.57317], "near": {"Victoria (Kanada)": 17.4}, "yol": {"Victoria (Kanada)": 29.2}},
+{"name": "Calgary West Campground", "kind": "Karavan", "at": [51.08368, -114.24017], "near": {"Calgary": 13.0}, "yol": {"Calgary": 16.0}},
+{"name": "Mountainview Camping", "kind": "Kamp ve karavan", "at": [51.06908, -113.86382], "near": {"Calgary": 14.2}, "yol": {"Calgary": 16.8}}
 ]

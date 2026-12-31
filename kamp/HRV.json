@@ -27,5 +27,17 @@
 {"name": "Amarin", "kind": "Kamp ve karavan", "at": [45.10509, 13.62293], "near": {"Rovinj": 2.7}, "yol": {"Rovinj": 4.5}},
 {"name": "Ulika", "kind": "Kamp ve karavan", "at": [45.06527, 13.67559], "near": {"Rovinj": 3.6}, "yol": {"Rovinj": 4.2}},
 {"name": "Val Saline", "kind": "Kamp ve karavan", "at": [45.11753, 13.6263], "near": {"Rovinj": 4.0}, "yol": {"Rovinj": 5.2}},
-{"name": "Autocamp Bijela Uvala", "kind": "Kamp ve karavan", "at": [45.18943, 13.59349], "near": {"Rovinj": 12.4}, "yol": {"Rovinj": 32.2}}
+{"name": "Autocamp Bijela Uvala", "kind": "Kamp ve karavan", "at": [45.18943, 13.59349], "near": {"Rovinj": 12.4}, "yol": {"Rovinj": 32.2}},
+{"name": "Arena Stoja Campsite", "kind": "Kamp ve karavan", "at": [44.85657, 13.81385], "near": {"Pula": 3.0}, "yol": {"Pula": 5.3}},
+{"name": "Camp Brioni", "kind": "Kamp", "at": [44.89682, 13.80602], "near": {"Pula": 4.4}, "yol": {"Pula": 7.3}},
+{"name": "Arena Indije Campsite", "kind": "Kamp ve karavan", "at": [44.82576, 13.84887], "near": {"Pula": 4.9}, "yol": {"Pula": 8.6}},
+{"name": "Horizonte Camp Veruda Island", "kind": "Kamp", "at": [44.82744, 13.84229], "near": {"Pula": 4.8}, "yol": {"Pula": 8.9}},
+{"name": "Camping Resort Šibenik", "kind": "Kamp", "at": [43.72941, 15.83322], "near": {"Šibenik": 4.7}, "yol": {"Šibenik": 15.3}},
+{"name": "Camp Sani", "kind": "Kamp", "at": [43.68202, 15.91853], "near": {"Šibenik": 6.3}, "yol": {"Šibenik": 7.9}},
+{"name": "Mini-camping Bonaca", "kind": "Kamp", "at": [43.74729, 15.80039], "near": {"Šibenik": 7.4}, "yol": {"Šibenik": 11.9}},
+{"name": "Camp Roko", "kind": "Kamp", "at": [43.74935, 15.79377], "near": {"Šibenik": 8.0}, "yol": {"Šibenik": 12.6}},
+{"name": "Camp Vira", "kind": "Kamp ve karavan", "at": [43.19172, 16.43064], "near": {"Hvar": 2.3}, "yol": {"Hvar": 4.4}},
+{"name": "Camp Mala Milna", "kind": "Kamp", "at": [43.16245, 16.48527], "near": {"Hvar": 3.6}, "yol": {"Hvar": 5.4}},
+{"name": "Kamp Lili", "kind": "Kamp", "at": [43.13155, 16.61242], "near": {"Hvar": 14.5}, "yol": {"Hvar": 20.0}},
+{"name": "Auto Camp Paklina", "kind": "Kamp", "at": [43.12636, 16.64417], "near": {"Hvar": 17.1}, "yol": {"Hvar": 22.8}}
 ]

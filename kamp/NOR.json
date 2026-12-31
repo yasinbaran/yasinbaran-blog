@@ -22,5 +22,10 @@
 {"name": "Wathne Camping", "kind": "Kamp ve karavan", "at": [59.07403, 6.06183], "near": {"Stavanger": 22.1}, "yol": {"Stavanger": 35.7}},
 {"name": "Landa Park", "kind": "Kamp ve karavan", "at": [58.89762, 6.135], "near": {"Stavanger": 24.4}, "yol": {"Stavanger": 48.9}},
 {"name": "Preikestolen Camping", "kind": "Kamp ve karavan", "at": [58.99842, 6.09525], "near": {"Stavanger": 21.0}, "yol": {"Stavanger": 36.0}},
-{"name": "Sandnes hytter og camping - Vølstadskogen", "kind": "Kamp", "at": [58.85851, 5.69684], "near": {"Stavanger": 12.5}, "yol": {"Stavanger": 16.2}}
+{"name": "Sandnes hytter og camping - Vølstadskogen", "kind": "Kamp", "at": [58.85851, 5.69684], "near": {"Stavanger": 12.5}, "yol": {"Stavanger": 16.2}},
+{"name": "Volsdalen Camping", "kind": "Kamp ve karavan", "at": [62.4692, 6.19747], "near": {"Ålesund": 2.1}, "yol": {"Ålesund": 3.1}},
+{"name": "Hjelsetgården bobilparkering", "kind": "Karavan", "at": [62.4766, 6.15953], "near": {"Ålesund": 0.5}, "yol": {"Ålesund": 0.7}},
+{"name": "Skjerva bobilparkering", "kind": "Karavan", "at": [62.46898, 6.13148], "near": {"Ålesund": 1.3}, "yol": {"Ålesund": 1.5}},
+{"name": "Godøy Småbåthavn", "kind": "Karavan", "at": [62.46926, 6.02194], "near": {"Ålesund": 6.9}, "yol": {"Ålesund": 18.8}},
+{"name": "Flø Feriesenter", "kind": "Kamp", "at": [62.40309, 5.8502], "near": {"Ålesund": 17.5}, "yol": {"Ålesund": 53.3}}
 ]

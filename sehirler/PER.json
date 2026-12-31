@@ -918,5 +918,255 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Huaraz",
+  "about": "Karlı Cordillera Blanca zirvelerinin altında, turkuaz buzul göllerine yürüyüşlerin başladığı And kenti.",
+  "tour": [
+   "Ancash Arkeoloji Müzesi",
+   "Pumacayan Kalıntıları"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ancash Arkeoloji Müzesi",
+      -9.530325,
+      -77.529416,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Willkawain Arkeolojik Alanı",
+      -9.483303,
+      -77.511288,
+      "Tarihî kalıntılar · Ancash Arkeoloji Müzesi ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Ichic Willkawain",
+      -9.487634,
+      -77.507077,
+      "Tarihî kalıntılar · Ancash Arkeoloji Müzesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Pumacayan Kalıntıları",
+      -9.529662,
+      -77.523207,
+      "Tarihî kalıntılar · Ancash Arkeoloji Müzesi ile arası yürüyerek 850 m."
+     ],
+     [
+      "Huaraz Katedrali",
+      -9.530228,
+      -77.528204,
+      "İbadethane · Ancash Arkeoloji Müzesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Huaraz Ana Meydanı",
+      -9.533269,
+      -77.519612,
+      "Gezi noktası · Ancash Arkeoloji Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "La Soledad Kutsal Alanı",
+      -9.531709,
+      -77.523044,
+      "İbadethane · Ancash Arkeoloji Müzesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "José Olaya Sokağı",
+      -9.528378,
+      -77.519822,
+      "Tarihî yapı · Ancash Arkeoloji Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Huaraz Alabalık Çiftliği",
+      -9.524626,
+      -77.520863,
+      "Gezi noktası · Ancash Arkeoloji Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Huanchac Kemeri",
+      -9.509418,
+      -77.518808,
+      "Tarihî yapı · Ancash Arkeoloji Müzesi ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mundo Burger",
+      -9.527321,
+      -77.527351,
+      "Restoran · Ancash Arkeoloji Müzesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "El Rinconcito Minero",
+      -9.528041,
+      -77.527887,
+      "Restoran · Ancash Arkeoloji Müzesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Campo Base",
+      -9.528793,
+      -77.52844,
+      "Restoran · Ancash Arkeoloji Müzesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Encuentro",
+      -9.528288,
+      -77.528053,
+      "Restoran · Ancash Arkeoloji Müzesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Paulino‘s Indian Cuisine",
+      -9.528466,
+      -77.528807,
+      "Restoran · Ancash Arkeoloji Müzesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "La Rotonda",
+      -9.528029,
+      -77.527979,
+      "Restoran · Ancash Arkeoloji Müzesi ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Andino",
+      -9.527629,
+      -77.528242,
+      "Kafe · Ancash Arkeoloji Müzesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Briyithe Cafe",
+      -9.527115,
+      -77.527306,
+      "Kafe · Ancash Arkeoloji Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Pastelería Briselli",
+      -9.530983,
+      -77.529488,
+      "Fırın · Ancash Arkeoloji Müzesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Pastelería artesanal Kawsa",
+      -9.531984,
+      -77.530971,
+      "Fırın · Ancash Arkeoloji Müzesi ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rataquenua Seyir Noktası",
+      -9.535673,
+      -77.515076,
+      "Seyir noktası · Ancash Arkeoloji Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Churup Seyir Noktası",
+      -9.485601,
+      -77.431653,
+      "Seyir noktası · Ancash Arkeoloji Müzesi ile kuş uçuşu yaklaşık 11,8 km mesafede."
+     ],
+     [
+      "Churup Gölü",
+      -9.484823,
+      -77.427752,
+      "Su kıyısı · Ancash Arkeoloji Müzesi ile kuş uçuşu yaklaşık 12,2 km mesafede."
+     ],
+     [
+      "Arbolito Seyir Noktası",
+      -9.572268,
+      -77.540212,
+      "Seyir noktası · Ancash Arkeoloji Müzesi ile arası yürüyerek 8,2 km."
+     ],
+     [
+      "Wilcacocha Gölü",
+      -9.596733,
+      -77.531859,
+      "Su kıyısı · Ancash Arkeoloji Müzesi ile kuş uçuşu yaklaşık 7,4 km mesafede."
+     ],
+     [
+      "Ahuac Gölü",
+      -9.454136,
+      -77.485554,
+      "Su kıyısı · Ancash Arkeoloji Müzesi ile kuş uçuşu yaklaşık 9,7 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ginebra Parkı",
+      -9.528999,
+      -77.528258,
+      "Park · Ancash Arkeoloji Müzesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Belén Meydanı",
+      -9.532745,
+      -77.529431,
+      "Park · Ancash Arkeoloji Müzesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Pastorita Huaracina Bulvarı",
+      -9.523366,
+      -77.526953,
+      "Gezi noktası · Ancash Arkeoloji Müzesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Monterrey Kaplıcaları",
+      -9.468893,
+      -77.536041,
+      "Gezi noktası · Ancash Arkeoloji Müzesi ile arası yürüyerek 10,0 km."
+     ],
+     [
+      "Huascarán Millî Parkı",
+      -9.434435,
+      -77.442882,
+      "Doğa alanı · Ancash Arkeoloji Müzesi ile kuş uçuşu yaklaşık 14,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Huaraz Merkez Pazarı",
+      -9.526654,
+      -77.530869,
+      "Pazar · Ancash Arkeoloji Müzesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Huaraz Halk Pazarı",
+      -9.5252,
+      -77.533694,
+      "Pazar · Ancash Arkeoloji Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Drina",
+      -9.528549,
+      -77.529132,
+      "Hediyelik eşya · Ancash Arkeoloji Müzesi ile arası yürüyerek 200 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -1514,5 +1514,279 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Gold Coast",
+  "about": "Kilometrelerce sörf plajı, gökdelenleri ve tema parklarıyla Avustralya’nın eğlence kıyısı.",
+  "tour": [
+   "Surfers Paradise Kemeri",
+   "Gold Coast Balmumu Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Surfers Paradise Kemeri",
+      -28.002258,
+      153.431199,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "HOTA Sanat Merkezi",
+      -28.001217,
+      153.416639,
+      "Gezi noktası · Surfers Paradise Kemeri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Jellurgal Aborijin Kültür Merkezi",
+      -28.096583,
+      153.455212,
+      "Müze · Burleigh Heads Plajı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Sea World, Gold Coast",
+      -27.958377,
+      153.425367,
+      "Gezi noktası · Surfers Paradise Kemeri ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Warner Bros. Movie World",
+      -27.907001,
+      153.312936,
+      "Gezi noktası · Surfers Paradise Kemeri ile arası arabayla 18,7 km."
+     ],
+     [
+      "Dreamworld",
+      -27.861145,
+      153.31627,
+      "Gezi noktası · Warner Bros. Movie World ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Wet’n’Wild Su Parkı",
+      -27.914879,
+      153.317019,
+      "Gezi noktası · Warner Bros. Movie World ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Outback Spectacular",
+      -27.91253,
+      153.315598,
+      "Gezi noktası · Warner Bros. Movie World ile arası yürüyerek 840 m."
+     ],
+     [
+      "Gold Coast Balmumu Müzesi",
+      -27.9981,
+      153.426969,
+      "Müze · Surfers Paradise Kemeri ile arası yürüyerek 800 m."
+     ],
+     [
+      "Infinity Labirenti",
+      -27.999485,
+      153.427938,
+      "Gezi noktası · Surfers Paradise Kemeri ile arası yürüyerek 550 m."
+     ],
+     [
+      "Mudgeeraba Hafif Süvari Müzesi",
+      -28.061589,
+      153.353969,
+      "Müze · Burleigh Heads Plajı ile arası arabayla 13,5 km."
+     ],
+     [
+      "Paradise Country Çiftliği",
+      -27.91272,
+      153.304804,
+      "Gezi noktası · Warner Bros. Movie World ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Brazilian Flame",
+      -28.00183,
+      153.430551,
+      "Restoran · Surfers Paradise Kemeri ile arası yürüyerek 120 m."
+     ],
+     [
+      "Montmartre By The Sea",
+      -27.999386,
+      153.430662,
+      "Restoran · Surfers Paradise Kemeri ile arası yürüyerek 350 m."
+     ],
+     [
+      "Taj Palace",
+      -27.998369,
+      153.428156,
+      "Restoran · Surfers Paradise Kemeri ile arası yürüyerek 650 m."
+     ],
+     [
+      "Amimoto Japanese",
+      -28.000253,
+      153.42929,
+      "Restoran · Surfers Paradise Kemeri ile arası yürüyerek 380 m."
+     ],
+     [
+      "Bai Wei Restaurant",
+      -27.999091,
+      153.428888,
+      "Restoran · Surfers Paradise Kemeri ile arası yürüyerek 540 m."
+     ],
+     [
+      "Vapiano",
+      -28.001908,
+      153.430186,
+      "Restoran · Surfers Paradise Kemeri ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gelatissimo",
+      -28.001921,
+      153.429819,
+      "Dondurmacı · Surfers Paradise Kemeri ile arası yürüyerek 140 m."
+     ],
+     [
+      "Minus 18 Gelato",
+      -28.001997,
+      153.430312,
+      "Dondurmacı · Surfers Paradise Kemeri ile arası yürüyerek 130 m."
+     ],
+     [
+      "Crazy Cat Cafe",
+      -28.00077,
+      153.428509,
+      "Kafe · Surfers Paradise Kemeri ile arası yürüyerek 400 m."
+     ],
+     [
+      "El Pacio de Cuba",
+      -27.999236,
+      153.42816,
+      "Kafe · Surfers Paradise Kemeri ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "SkyPoint Seyir Terası",
+      -28.006308,
+      153.42966,
+      "Seyir noktası · Surfers Paradise Kemeri ile arası yürüyerek 720 m."
+     ],
+     [
+      "Surfers Paradise Plajı",
+      -27.997634,
+      153.431581,
+      "Plaj · Surfers Paradise Kemeri ile arası yürüyerek 600 m."
+     ],
+     [
+      "Broadbeach Plajı",
+      -28.021278,
+      153.434608,
+      "Plaj · Surfers Paradise Kemeri ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Miami Plajı, Gold Coast",
+      -28.066315,
+      153.444727,
+      "Plaj · Burleigh Heads Plajı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Burleigh Heads Plajı",
+      -28.083638,
+      153.450888,
+      "Plaj · Surfers Paradise Kemeri ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "The Spit Kıyısı",
+      -27.952866,
+      153.429744,
+      "Plaj · Surfers Paradise Kemeri ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Nobby Burnu",
+      -28.062025,
+      153.440742,
+      "Seyir noktası · Burleigh Heads Plajı ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Burleigh Head Millî Parkı",
+      -28.093949,
+      153.457734,
+      "Doğa alanı · Burleigh Heads Plajı ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Currumbin Yaban Hayatı Koruma Alanı",
+      -28.137583,
+      153.484621,
+      "Hayvanat bahçesi · Burleigh Heads Plajı ile arası yürüyerek 8,5 km."
+     ],
+     [
+      "Evandale Parkı",
+      -28.000957,
+      153.417802,
+      "Park · Surfers Paradise Kemeri ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Gold Coast Botanik Bahçesi",
+      -28.008602,
+      153.383673,
+      "Bahçe · Surfers Paradise Kemeri ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Springbrook Millî Parkı",
+      -28.234053,
+      153.334134,
+      "Doğa alanı · Burleigh Heads Plajı ile kuş uçuşu yaklaşık 20,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cavill Avenue",
+      -28.00222,
+      153.430775,
+      "Gezi noktası · Surfers Paradise Kemeri ile arası yürüyerek 40 m."
+     ],
+     [
+      "Pacific Fair",
+      -28.036553,
+      153.427832,
+      "Alışveriş merkezi · Surfers Paradise Kemeri ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Chevron Renaissance",
+      -27.999651,
+      153.427703,
+      "Alışveriş merkezi · Surfers Paradise Kemeri ile arası yürüyerek 530 m."
+     ],
+     [
+      "Miami Marketta",
+      -28.063815,
+      153.43578,
+      "Pazar · Burleigh Heads Plajı ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

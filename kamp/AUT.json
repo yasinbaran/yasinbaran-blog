@@ -27,5 +27,9 @@
 {"name": "Wohnmobilstellplätze Freibad Winkl/Obertraun", "kind": "Karavan", "at": [47.54944, 13.67742], "near": {"Hallstatt": 2.5}, "yol": {"Hallstatt": 3.9}},
 {"name": "Campbert", "kind": "Kamp ve karavan", "at": [47.38731, 13.68192], "near": {"Hallstatt": 19.5}, "yol": {"Hallstatt": 81.6}},
 {"name": "Caravanpark Ausseerland", "kind": "Karavan", "at": [47.62199, 13.75257], "near": {"Hallstatt": 10.3}, "yol": {"Hallstatt": 21.6}},
-{"name": "Camping Temel", "kind": "Kamp ve karavan", "at": [47.62841, 13.77446], "near": {"Hallstatt": 12.0}, "yol": {"Hallstatt": 20.2}}
+{"name": "Camping Temel", "kind": "Kamp ve karavan", "at": [47.62841, 13.77446], "near": {"Hallstatt": 12.0}, "yol": {"Hallstatt": 20.2}},
+{"name": "Campingplatz Pichlingersee", "kind": "Kamp ve karavan", "at": [48.23525, 14.37953], "near": {"Linz": 10.4}, "yol": {"Linz": 14.5}},
+{"name": "Camping Kaltenböck", "kind": "Kamp", "at": [48.31555, 14.16303], "near": {"Linz": 9.2}, "yol": {"Linz": 12.1}},
+{"name": "Campingdorf Ausee", "kind": "Kamp ve karavan", "at": [48.25112, 14.41556], "near": {"Linz": 11.3}, "yol": {"Linz": 14.4}},
+{"name": "Mountaincamp Pfenningberg", "kind": "Kamp", "at": [48.30546, 14.3743], "near": {"Linz": 6.4}, "yol": {"Linz": 16.1}}
 ]

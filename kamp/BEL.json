@@ -26,5 +26,10 @@
 {"name": "Willow camp", "kind": "Kamp ve karavan", "at": [50.77892, 4.73683], "near": {"Leuven": 11.4}, "yol": {"Leuven": 23.7}},
 {"name": "De Mulkerij", "kind": "Kamp ve karavan", "at": [50.80078, 4.92853], "near": {"Leuven": 18.1}, "yol": {"Leuven": 33.4}},
 {"name": "Camperterrein provinciedomein Kessel-Lo", "kind": "Karavan", "at": [50.89623, 4.71704], "near": {"Leuven": 2.2}, "yol": {"Leuven": 5.8}},
-{"name": "Leeuwerikenveld", "kind": "Kamp ve karavan", "at": [50.84356, 5.02772], "near": {"Leuven": 23.1}, "yol": {"Leuven": 42.9}}
+{"name": "Leeuwerikenveld", "kind": "Kamp ve karavan", "at": [50.84356, 5.02772], "near": {"Leuven": 23.1}, "yol": {"Leuven": 42.9}},
+{"name": "Camping de Devant-Bouvignes", "kind": "Kamp ve karavan", "at": [50.27782, 4.89641], "near": {"Dinant": 2.3}, "yol": {"Dinant": 2.6}},
+{"name": "Camping Villatoile", "kind": "Kamp ve karavan", "at": [50.22836, 4.90833], "near": {"Dinant": 3.4}, "yol": {"Dinant": 6.0}},
+{"name": "Camping Paradiso", "kind": "Kamp", "at": [50.20623, 4.96376], "near": {"Dinant": 7.0}, "yol": {"Dinant": 12.4}},
+{"name": "Camping Domaine du Bocq", "kind": "Kamp", "at": [50.3214, 4.94346], "near": {"Dinant": 7.3}, "yol": {"Dinant": 9.6}},
+{"name": "Aire de camping-car de Houyet", "kind": "Karavan", "at": [50.19328, 5.00227], "near": {"Dinant": 9.8}, "yol": {"Dinant": 19.1}}
 ]
