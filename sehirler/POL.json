@@ -758,5 +758,243 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Toruń",
+  "about": "Kopernik’in doğduğu, zencefilli kurabiyesiyle ünlü, gotik tuğla evleri korunmuş Vistül kenti.",
+  "tour": [
+   "Eski Belediye Binası, Toruń",
+   "Kopernik’in Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eski Belediye Binası, Toruń",
+      53.01052,
+      18.604362,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kopernik’in Evi",
+      53.009309,
+      18.603884,
+      "Müze · Eski Belediye Binası, Toruń ile arası yürüyerek 250 m."
+     ],
+     [
+      "Toruń Töton Kalesi",
+      53.009299,
+      18.610783,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 570 m."
+     ],
+     [
+      "Dybów Kalesi Kalıntıları",
+      53.001185,
+      18.60002,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Toruń Eğik Kulesi",
+      53.008382,
+      18.602074,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 630 m."
+     ],
+     [
+      "Toruń Planetaryumu",
+      53.011409,
+      18.602667,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 300 m."
+     ],
+     [
+      "Toruń Zencefilli Kurabiye Müzesi",
+      53.01117,
+      18.608526,
+      "Müze · Eski Belediye Binası, Toruń ile arası yürüyerek 390 m."
+     ],
+     [
+      "Toruń Katedrali",
+      53.009264,
+      18.60613,
+      "İbadethane · Eski Belediye Binası, Toruń ile arası yürüyerek 240 m."
+     ],
+     [
+      "Toruń Etnografya Müzesi",
+      53.01449,
+      18.604404,
+      "Müze · Eski Belediye Binası, Toruń ile arası yürüyerek 570 m."
+     ],
+     [
+      "Toruń Kalesi Müzesi",
+      53.014679,
+      18.607449,
+      "Müze · Eski Belediye Binası, Toruń ile arası yürüyerek 680 m."
+     ],
+     [
+      "Yıldızlı Ev",
+      53.010663,
+      18.605205,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 140 m."
+     ],
+     [
+      "Meryem’in Göğe Yükselişi Kilisesi",
+      53.011045,
+      18.602411,
+      "İbadethane · Eski Belediye Binası, Toruń ile arası yürüyerek 190 m."
+     ],
+     [
+      "Fort IV",
+      53.040977,
+      18.632812,
+      "Müze · Eski Belediye Binası, Toruń ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Köprü Kapısı",
+      53.008575,
+      18.608907,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gospoda Pod Modrym",
+      53.011176,
+      18.610988,
+      "Restoran · Eski Belediye Binası, Toruń ile arası yürüyerek 520 m."
+     ],
+     [
+      "Jan Olbracht",
+      53.011026,
+      18.605643,
+      "Restoran · Eski Belediye Binası, Toruń ile arası yürüyerek 210 m."
+     ],
+     [
+      "Pierogarnia Stary Młyn",
+      53.009958,
+      18.606898,
+      "Restoran · Eski Belediye Binası, Toruń ile arası yürüyerek 230 m."
+     ],
+     [
+      "Da Giuseppe",
+      53.010734,
+      18.606529,
+      "Restoran · Eski Belediye Binası, Toruń ile arası yürüyerek 200 m."
+     ],
+     [
+      "Pod Blaszanym Kotem",
+      53.009885,
+      18.603967,
+      "Restoran · Eski Belediye Binası, Toruń ile arası yürüyerek 180 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Lenkiewicz Cafe",
+      53.010946,
+      18.605293,
+      "Kafe · Eski Belediye Binası, Toruń ile arası yürüyerek 170 m."
+     ],
+     [
+      "Ale Krem",
+      53.01037,
+      18.605408,
+      "Dondurmacı · Eski Belediye Binası, Toruń ile arası yürüyerek 110 m."
+     ],
+     [
+      "Little Egoist",
+      53.010434,
+      18.605832,
+      "Kafe · Eski Belediye Binası, Toruń ile arası yürüyerek 140 m."
+     ],
+     [
+      "Pijalnia Czekolady",
+      53.010385,
+      18.605526,
+      "Fırın · Eski Belediye Binası, Toruń ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Filadelfiya Bulvarı",
+      53.008064,
+      18.604951,
+      "Seyir noktası · Eski Belediye Binası, Toruń ile arası yürüyerek 410 m."
+     ],
+     [
+      "Piłsudski Köprüsü",
+      53.001473,
+      18.603836,
+      "Tarihî yapı · Eski Belediye Binası, Toruń ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bazar Adası Seyir Noktası",
+      53.005184,
+      18.62208,
+      "Seyir noktası · Eski Belediye Binası, Toruń ile arası yürüyerek 3,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bydgoskie Parkı",
+      53.00843,
+      18.576565,
+      "Park · Eski Belediye Binası, Toruń ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Rüyalar Vadisi Parkı",
+      53.008533,
+      18.598752,
+      "Bahçe · Eski Belediye Binası, Toruń ile arası yürüyerek 640 m."
+     ],
+     [
+      "Toruń Zoobotanik Bahçesi",
+      53.008834,
+      18.590428,
+      "Hayvanat bahçesi · Eski Belediye Binası, Toruń ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eski Kent Pazarı",
+      53.010701,
+      18.604724,
+      "Pazar · Eski Belediye Binası, Toruń ile arası yürüyerek 80 m."
+     ],
+     [
+      "Kopernik Zencefilli Kurabiye",
+      53.009903,
+      18.605508,
+      "Şekerleme dükkânı · Eski Belediye Binası, Toruń ile arası yürüyerek 130 m."
+     ],
+     [
+      "Atlas",
+      53.01047,
+      18.605447,
+      "Kitapçı · Eski Belediye Binası, Toruń ile arası yürüyerek 110 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

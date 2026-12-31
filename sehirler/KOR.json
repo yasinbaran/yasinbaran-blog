@@ -746,5 +746,243 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Suwon",
+  "about": "Seul’ün hemen güneyinde, bütün eski kenti çeviren Hwaseong Kalesi’yle dünya mirası bir kent.",
+  "tour": [
+   "Hwaseong Haenggung Sarayı",
+   "Hwaseomun Kapısı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hwaseong Haenggung Sarayı",
+      37.281842,
+      127.013711,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hwaseong Kalesi",
+      37.283443,
+      127.016631,
+      "Tarihî yapı · Hwaseong Haenggung Sarayı ile arası yürüyerek 370 m."
+     ],
+     [
+      "Hwaseomun Kapısı",
+      37.28559,
+      127.009608,
+      "Tarihî yapı · Hwaseong Haenggung Sarayı ile arası yürüyerek 750 m."
+     ],
+     [
+      "Janganmun Kapısı",
+      37.288896,
+      127.014148,
+      "Tarihî yapı · Hwaseong Haenggung Sarayı ile arası yürüyerek 990 m."
+     ],
+     [
+      "Paldalmun Kapısı",
+      37.277581,
+      127.016761,
+      "Tarihî yapı · Hwaseong Haenggung Sarayı ile arası yürüyerek 620 m."
+     ],
+     [
+      "Suwon Hwaseong Müzesi",
+      37.282702,
+      127.018964,
+      "Müze · Hwaseong Haenggung Sarayı ile arası yürüyerek 510 m."
+     ],
+     [
+      "Suwon Tarih Müzesi",
+      37.297694,
+      127.035501,
+      "Müze · Hwaseong Haenggung Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Kuzeydoğu Gözcü Kulesi",
+      37.289281,
+      127.024396,
+      "Tarihî yapı · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Suwon Hyanggyo Konfüçyüs Okulu",
+      37.272627,
+      127.012111,
+      "Gezi noktası · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Haewoojae Tuvalet Müzesi",
+      37.319108,
+      126.977961,
+      "Müze · Hwaseong Haenggung Sarayı ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Kore Ulusal Tarım Müzesi",
+      37.275846,
+      126.982102,
+      "Müze · Hwaseong Haenggung Sarayı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Suwon Gwanggyo Müzesi",
+      37.296337,
+      127.051413,
+      "Müze · Hwaseong Haenggung Sarayı ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Kore Halk Köyü",
+      37.259479,
+      127.121042,
+      "Müze · Hwaseong Haenggung Sarayı ile arası arabayla 13,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kajaguruma",
+      37.283713,
+      127.011573,
+      "Restoran · Hwaseong Haenggung Sarayı ile arası yürüyerek 490 m."
+     ],
+     [
+      "Gangneung Dongchimi Makguksu",
+      37.290926,
+      127.016624,
+      "Restoran · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bonjuk",
+      37.262789,
+      127.011558,
+      "Restoran · Hwaseong Haenggung Sarayı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Gabojeong",
+      37.274217,
+      127.028721,
+      "Restoran · Hwaseong Haenggung Sarayı ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bluesboycoffee",
+      37.283912,
+      127.012119,
+      "Kafe · Hwaseong Haenggung Sarayı ile arası yürüyerek 440 m."
+     ],
+     [
+      "Star Tree Cafe",
+      37.266232,
+      127.008692,
+      "Kafe · Hwaseong Haenggung Sarayı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Le Bread Lab",
+      37.267628,
+      127.001349,
+      "Kafe · Hwaseong Haenggung Sarayı ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "9Block",
+      37.271255,
+      127.013725,
+      "Kafe · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Batı Komuta Kulesi",
+      37.280745,
+      127.010225,
+      "Seyir noktası · Hwaseong Haenggung Sarayı ile arası yürüyerek 740 m."
+     ],
+     [
+      "Hwahongmun Su Kapısı",
+      37.287526,
+      127.017604,
+      "Seyir noktası · Hwaseong Haenggung Sarayı ile arası yürüyerek 980 m."
+     ],
+     [
+      "Dongbukporu Köşkü",
+      37.287362,
+      127.019499,
+      "Seyir noktası · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Flying Suwon Balonu",
+      37.286771,
+      127.026165,
+      "Seyir noktası · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Yongyeon Göleti",
+      37.287965,
+      127.018374,
+      "Park · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jangan Parkı",
+      37.287013,
+      127.011122,
+      "Park · Hwaseong Haenggung Sarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Gwanggyo Göl Parkı",
+      37.283761,
+      127.068052,
+      "Park · Hwaseong Haenggung Sarayı ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Hyowon Parkı",
+      37.263884,
+      127.038123,
+      "Park · Hwaseong Haenggung Sarayı ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Paldalmun Pazarı",
+      37.278082,
+      127.017636,
+      "Pazar · Hwaseong Haenggung Sarayı ile arası yürüyerek 640 m."
+     ],
+     [
+      "Jidong Pazarı",
+      37.277802,
+      127.019586,
+      "Pazar · Hwaseong Haenggung Sarayı ile arası yürüyerek 820 m."
+     ],
+     [
+      "Starfield Suwon",
+      37.287493,
+      126.991631,
+      "Alışveriş merkezi · Hwaseong Haenggung Sarayı ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

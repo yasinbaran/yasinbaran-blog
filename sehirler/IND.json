@@ -419,7 +419,7 @@
       "Dhamek Stupası",
       25.3808,
       83.0245,
-      "Gezi noktası · Panchganga Ghat ile arası yürüyerek 10,0 km."
+      "Gezi noktası · Panchganga Ghat ile arası arabayla 8,6 km."
      ],
      [
       "Alemgir Camii",
@@ -735,7 +735,7 @@
       "Hindustan Unilever",
       19.113744,
       72.855436,
-      "Pazar · Riwa Fort ile arası yürüyerek 10,0 km."
+      "Pazar · Riwa Fort ile arası arabayla 10,3 km."
      ],
      [
       "Mahila Fish Market, Mahim",
@@ -938,6 +938,1232 @@
       22.560152,
       88.352957,
       "Pazar · Hindistan Müzesi ile arası yürüyerek 580 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Udaipur",
+  "about": "Pichola Gölü’ne yansıyan sarayları ve ghatlarıyla Rajasthan’ın en romantik kenti.",
+  "tour": [
+   "Udaipur Şehir Sarayı",
+   "Jagdish Tapınağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Udaipur Şehir Sarayı",
+      24.576179,
+      73.683646,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jagdish Tapınağı",
+      24.579616,
+      73.683708,
+      "İbadethane · Udaipur Şehir Sarayı ile arası yürüyerek 450 m."
+     ],
+     [
+      "Bagore ki Haveli",
+      24.579736,
+      73.682396,
+      "Tarihî yapı · Udaipur Şehir Sarayı ile arası yürüyerek 650 m."
+     ],
+     [
+      "Saheliyon ki Bari Bahçesi",
+      24.603053,
+      73.685468,
+      "Bahçe · Udaipur Şehir Sarayı ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Bharatiya Lok Kala Müzesi",
+      24.594348,
+      73.691709,
+      "Müze · Udaipur Şehir Sarayı ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Klasik Otomobil Koleksiyonu",
+      24.576052,
+      73.694532,
+      "Müze · Udaipur Şehir Sarayı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Jag Mandir",
+      24.5672,
+      73.6781,
+      "Tarihî yapı · Göl kıyısından tekneyle gidilir."
+     ],
+     [
+      "Göl Sarayı",
+      24.57507,
+      73.68022,
+      "Tarihî yapı · Bugün otel; en iyi göl kıyısından izlenir."
+     ],
+     [
+      "Ahar Kraliyet Anıt Mezarları",
+      24.586349,
+      73.721385,
+      "Tarihî yapı · Udaipur Şehir Sarayı ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Shilpgram El Sanatları Köyü",
+      24.613064,
+      73.663411,
+      "Müze · Udaipur Şehir Sarayı ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Pratap Gaurav Kendra",
+      24.625304,
+      73.671705,
+      "Müze · Udaipur Şehir Sarayı ile arası yürüyerek 9,6 km."
+     ],
+     [
+      "Sajjangarh Biyoloji Parkı",
+      24.593774,
+      73.647653,
+      "Hayvanat bahçesi · Udaipur Şehir Sarayı ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Moti Magri ve Pratap Anıtı",
+      24.6002,
+      73.680513,
+      "Anıt · Udaipur Şehir Sarayı ile arası arabayla 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Marwadi Bhojnalaya",
+      24.579852,
+      73.683761,
+      "Restoran · Udaipur Şehir Sarayı ile arası yürüyerek 440 m."
+     ],
+     [
+      "Natural Lake View",
+      24.580246,
+      73.682798,
+      "Restoran · Udaipur Şehir Sarayı ile arası yürüyerek 550 m."
+     ],
+     [
+      "Rainbow Restaurant",
+      24.578882,
+      73.682417,
+      "Restoran · Udaipur Şehir Sarayı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Sunset Terrace",
+      24.575452,
+      73.683016,
+      "Restoran · Udaipur Şehir Sarayı ile arası yürüyerek 130 m."
+     ],
+     [
+      "Shree Vinayak",
+      24.579976,
+      73.684322,
+      "Restoran · Udaipur Şehir Sarayı ile arası yürüyerek 440 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Boho",
+      24.580085,
+      73.682356,
+      "Kafe · Udaipur Şehir Sarayı ile arası yürüyerek 600 m."
+     ],
+     [
+      "Pushkar Café",
+      24.580633,
+      73.682512,
+      "Kafe · Udaipur Şehir Sarayı ile arası yürüyerek 600 m."
+     ],
+     [
+      "Cool Café",
+      24.580595,
+      73.682561,
+      "Kafe · Udaipur Şehir Sarayı ile arası yürüyerek 590 m."
+     ],
+     [
+      "Arora Sweets",
+      24.580224,
+      73.684344,
+      "Şekerleme dükkânı · Udaipur Şehir Sarayı ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ambrai Ghat",
+      24.577726,
+      73.679932,
+      "Seyir noktası · Udaipur Şehir Sarayı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Gangaur Ghat",
+      24.579994,
+      73.681946,
+      "Seyir noktası · Udaipur Şehir Sarayı ile arası yürüyerek 640 m."
+     ],
+     [
+      "Lal Ghat",
+      24.578924,
+      73.68226,
+      "Seyir noktası · Udaipur Şehir Sarayı ile arası yürüyerek 500 m."
+     ],
+     [
+      "Sajjangarh Muson Sarayı",
+      24.593203,
+      73.639489,
+      "Seyir noktası · Udaipur Şehir Sarayı ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Udaipur Gün Batımı Tepesi",
+      24.569025,
+      73.683853,
+      "Seyir noktası · Udaipur Şehir Sarayı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Fateh Sagar Gölü",
+      24.602061,
+      73.672064,
+      "Su kıyısı · Udaipur Şehir Sarayı ile arası yürüyerek 6,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Gulab Bagh",
+      24.572731,
+      73.69245,
+      "Park · Udaipur Şehir Sarayı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Nehru Adası Parkı",
+      24.596249,
+      73.673388,
+      "Park · Göl kıyısından tekneyle gidilir."
+     ],
+     [
+      "Manji ka Ghat",
+      24.577835,
+      73.679624,
+      "Park · Udaipur Şehir Sarayı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Rajiv Gandhi Parkı",
+      24.597038,
+      73.661143,
+      "Park · Udaipur Şehir Sarayı ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hathi Pol Çarşısı",
+      24.58694,
+      73.686159,
+      "Pazar · Udaipur Şehir Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Udaipur Baharat Pazarı",
+      24.582779,
+      73.692578,
+      "Pazar · Udaipur Şehir Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Nakoda Arts",
+      24.579005,
+      73.68244,
+      "Hediyelik eşya · Udaipur Şehir Sarayı ile arası yürüyerek 480 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Jodhpur",
+  "about": "Mavi boyalı evlerin üzerinde yükselen Mehrangarh Kalesi’yle Thar Çölü’nün kapısı.",
+  "tour": [
+   "Mehrangarh Kalesi",
+   "Jaswant Thada"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mehrangarh Kalesi",
+      26.297894,
+      73.0181,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jaswant Thada",
+      26.304348,
+      73.025289,
+      "Anıt · Mehrangarh Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Umaid Bhawan Sarayı",
+      26.281311,
+      73.047052,
+      "Tarihî yapı · Mehrangarh Kalesi ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Moti Mahal",
+      26.299134,
+      73.01916,
+      "Gezi noktası · Mehrangarh Kalesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Sardar Devlet Müzesi",
+      26.291832,
+      73.032263,
+      "Müze · Mehrangarh Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Mandor Bahçeleri",
+      26.350478,
+      73.036346,
+      "Bahçe · Mehrangarh Kalesi ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Toorji Basamaklı Kuyusu",
+      26.297153,
+      73.023009,
+      "Tarihî yapı · Mehrangarh Kalesi ile arası yürüyerek 930 m."
+     ],
+     [
+      "Türban Galerisi",
+      26.298254,
+      73.019495,
+      "Müze · Mehrangarh Kalesi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Suraj Pol",
+      26.298747,
+      73.019534,
+      "Müze · Mehrangarh Kalesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Sojati Kapısı",
+      26.2886,
+      73.023983,
+      "Gezi noktası · Mehrangarh Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Umaid Bhawan Otomobil Sergisi",
+      26.280887,
+      73.048521,
+      "Müze · Mehrangarh Kalesi ile arası yürüyerek 5,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Indique",
+      26.296411,
+      73.024023,
+      "Restoran · Mehrangarh Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jhankar",
+      26.296575,
+      73.022517,
+      "Restoran · Mehrangarh Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "KP’s Restaurant",
+      26.297257,
+      73.021214,
+      "Restoran · Mehrangarh Kalesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Kim Mohan’s",
+      26.296815,
+      73.020331,
+      "Restoran · Mehrangarh Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Blue Cafe",
+      26.297283,
+      73.021718,
+      "Restoran · Mehrangarh Kalesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Mishrilal Sweets and Lassi",
+      26.29442,
+      73.024524,
+      "Restoran · Mehrangarh Kalesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Mehran",
+      26.29883,
+      73.019534,
+      "Kafe · Mehrangarh Kalesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Café Royale",
+      26.29536,
+      73.024059,
+      "Kafe · Mehrangarh Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Sheesh Mahal",
+      26.296202,
+      73.024098,
+      "Kafe · Mehrangarh Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Chaturbhuj",
+      26.29245,
+      73.015417,
+      "Şekerleme dükkânı · Mehrangarh Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Mohan Jii Sweets",
+      26.291922,
+      73.01349,
+      "Şekerleme dükkânı · Mehrangarh Kalesi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gulab Sagar Göleti",
+      26.29684,
+      73.024077,
+      "Seyir noktası · Mehrangarh Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Kale Manzarası (Batman çekim yeri)",
+      26.299991,
+      73.018513,
+      "Seyir noktası · Mehrangarh Kalesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Kaylana Gölü",
+      26.283333,
+      72.966667,
+      "Su kıyısı · Mehrangarh Kalesi ile arası arabayla 10,1 km."
+     ],
+     [
+      "Mavi Kent Seyir Noktası",
+      26.299809,
+      73.020549,
+      "Seyir noktası · Mehrangarh Kalesi ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rao Jodha Çöl Kaya Parkı",
+      26.300764,
+      73.01579,
+      "Park · Mehrangarh Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Chokelao Bahçesi",
+      26.298637,
+      73.017168,
+      "Bahçe · Mehrangarh Kalesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Nehru Parkı, Jodhpur",
+      26.275406,
+      73.013639,
+      "Park · Mehrangarh Kalesi ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sardar Pazarı ve Saat Kulesi",
+      26.29481,
+      73.023855,
+      "Pazar · Mehrangarh Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "MV Spices",
+      26.295224,
+      73.02329,
+      "Pazar · Mehrangarh Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kumaş Çarşısı",
+      26.293698,
+      73.017476,
+      "Pazar · Mehrangarh Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Sambhali Boutique",
+      26.297152,
+      73.021993,
+      "Hediyelik eşya · Mehrangarh Kalesi ile arası yürüyerek 810 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Goa (Panaji)",
+  "about": "Portekiz evleri, dünya mirası kiliseleri ve kuzeye uzanan sahilleriyle Hindistan’ın en rahat köşesi.",
+  "tour": [
+   "Immaculate Conception Kilisesi",
+   "Fontainhas Mahallesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Immaculate Conception Kilisesi",
+      15.498542,
+      73.829736,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fontainhas Mahallesi",
+      15.496612,
+      73.83054,
+      "Gezi noktası · Immaculate Conception Kilisesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Bom Jesus Bazilikası",
+      15.500734,
+      73.911413,
+      "İbadethane · Immaculate Conception Kilisesi ile arası arabayla 11,6 km."
+     ],
+     [
+      "Sé Katedrali",
+      15.503782,
+      73.912223,
+      "İbadethane · Bom Jesus Bazilikası ile arası yürüyerek 370 m."
+     ],
+     [
+      "Assisili Aziz Francesco Kilisesi, Goa",
+      15.503189,
+      73.911369,
+      "İbadethane · Bom Jesus Bazilikası ile arası yürüyerek 360 m."
+     ],
+     [
+      "St Augustine Kilisesi Kalıntıları",
+      15.499729,
+      73.906605,
+      "Tarihî kalıntılar · Bom Jesus Bazilikası ile arası yürüyerek 650 m."
+     ],
+     [
+      "St Sebastian Şapeli",
+      15.496177,
+      73.830673,
+      "İbadethane · Immaculate Conception Kilisesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Goa Eyalet Müzesi",
+      15.50068,
+      73.830033,
+      "Müze · Immaculate Conception Kilisesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Aguada Kalesi",
+      15.492392,
+      73.773647,
+      "Tarihî yapı · Immaculate Conception Kilisesi ile arası arabayla 15,6 km."
+     ],
+     [
+      "Reis Magos Kalesi",
+      15.496404,
+      73.809165,
+      "Tarihî yapı · Immaculate Conception Kilisesi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Museum of Goa",
+      15.525642,
+      73.795306,
+      "Müze · Immaculate Conception Kilisesi ile arası yürüyerek 8,5 km."
+     ],
+     [
+      "Hristiyan Sanatı Müzesi",
+      15.501247,
+      73.906953,
+      "Müze · Bom Jesus Bazilikası ile arası yürüyerek 560 m."
+     ],
+     [
+      "Dharohar Gümrük Müzesi",
+      15.501018,
+      73.82824,
+      "Müze · Immaculate Conception Kilisesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Goa Evleri Müzesi",
+      15.530341,
+      73.840604,
+      "Müze · Immaculate Conception Kilisesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Mangueshi Tapınağı",
+      15.444899,
+      73.966414,
+      "İbadethane · Bom Jesus Bazilikası ile arası arabayla 11,3 km."
+     ],
+     [
+      "Genel Valiler Kemeri",
+      15.505773,
+      73.91362,
+      "Tarihî yapı · Bom Jesus Bazilikası ile arası yürüyerek 730 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Viva Panjim",
+      15.496505,
+      73.831059,
+      "Restoran · Immaculate Conception Kilisesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "George Restaurant",
+      15.498764,
+      73.828792,
+      "Restoran · Immaculate Conception Kilisesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Vinanti Restaurant",
+      15.500582,
+      73.82787,
+      "Restoran · Immaculate Conception Kilisesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Clube Nacional",
+      15.500353,
+      73.828874,
+      "Restoran · Immaculate Conception Kilisesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Sher-e-Punjab",
+      15.499937,
+      73.827889,
+      "Restoran · Immaculate Conception Kilisesi ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Central",
+      15.497941,
+      73.826979,
+      "Kafe · Immaculate Conception Kilisesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Cafe Alfandega",
+      15.500922,
+      73.82816,
+      "Kafe · Immaculate Conception Kilisesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Cremeux",
+      15.500547,
+      73.82836,
+      "Kafe · Immaculate Conception Kilisesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Udupi Coffee House",
+      15.499906,
+      73.826822,
+      "Kafe · Immaculate Conception Kilisesi ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Dona Paula İskelesi",
+      15.450934,
+      73.803409,
+      "Seyir noktası · Immaculate Conception Kilisesi ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Miramar Plajı",
+      15.48289,
+      73.806725,
+      "Plaj · Immaculate Conception Kilisesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Candolim Plajı",
+      15.516413,
+      73.763275,
+      "Plaj · Immaculate Conception Kilisesi ile arası yürüyerek 9,6 km."
+     ],
+     [
+      "Calangute Plajı",
+      15.543865,
+      73.755148,
+      "Plaj · Immaculate Conception Kilisesi ile arası arabayla 14,8 km."
+     ],
+     [
+      "Baga Plajı",
+      15.557753,
+      73.750585,
+      "Plaj · Immaculate Conception Kilisesi ile arası arabayla 16,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Garcia de Orta Bahçesi",
+      15.499657,
+      73.828306,
+      "Bahçe · Immaculate Conception Kilisesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Salim Ali Kuş Alanı",
+      15.516421,
+      73.854548,
+      "Doğa alanı · Immaculate Conception Kilisesi ile kuş uçuşu yaklaşık 3,3 km mesafede."
+     ],
+     [
+      "Mangrov Yürüyüş Yolu",
+      15.493523,
+      73.832618,
+      "Park · Immaculate Conception Kilisesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Panaji Sanat Parkı",
+      15.498888,
+      73.819157,
+      "Park · Immaculate Conception Kilisesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Panjim Belediye Pazarı",
+      15.499072,
+      73.822116,
+      "Pazar · Immaculate Conception Kilisesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Singbal Book House",
+      15.498518,
+      73.828647,
+      "Kitapçı · Immaculate Conception Kilisesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Lawandes Kaju",
+      15.500184,
+      73.82692,
+      "Şekerleme dükkânı · Immaculate Conception Kilisesi ile arası yürüyerek 410 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kochi",
+  "about": "Çin ağları, baharat depoları ve sömürge sokaklarıyla Kerala’nın tarihî liman kenti.",
+  "tour": [
+   "Çin Balıkçı Ağları",
+   "Santa Cruz Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Çin Balıkçı Ağları",
+      9.968191,
+      76.242168,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "St Francis Kilisesi, Kochi",
+      9.965943,
+      76.241056,
+      "İbadethane · Çin Balıkçı Ağları ile arası yürüyerek 290 m."
+     ],
+     [
+      "Mattancherry Sarayı",
+      9.958383,
+      76.259153,
+      "Tarihî yapı · Çin Balıkçı Ağları ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Paradesi Sinagogu",
+      9.957483,
+      76.259302,
+      "İbadethane · Çin Balıkçı Ağları ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Santa Cruz Bazilikası",
+      9.96484,
+      76.242796,
+      "İbadethane · Çin Balıkçı Ağları ile arası yürüyerek 550 m."
+     ],
+     [
+      "Hint-Portekiz Müzesi",
+      9.962314,
+      76.240272,
+      "Müze · Çin Balıkçı Ağları ile arası yürüyerek 760 m."
+     ],
+     [
+      "Kerala Folklor Müzesi",
+      9.93302,
+      76.299151,
+      "Müze · Çin Balıkçı Ağları ile arası arabayla 10,4 km."
+     ],
+     [
+      "Kerala Kathakali Merkezi",
+      9.963891,
+      76.242808,
+      "Gezi noktası · Çin Balıkçı Ağları ile arası yürüyerek 680 m."
+     ],
+     [
+      "Aspinwall House",
+      9.968623,
+      76.246532,
+      "Gezi noktası · Çin Balıkçı Ağları ile arası yürüyerek 560 m."
+     ],
+     [
+      "Hint Donanması Müzesi",
+      9.958239,
+      76.238842,
+      "Müze · Çin Balıkçı Ağları ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bolgatty Sarayı",
+      9.985138,
+      76.267593,
+      "Tarihî yapı · Çin Balıkçı Ağları ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Bastion Bungalow",
+      9.967457,
+      76.241173,
+      "Gezi noktası · Çin Balıkçı Ağları ile arası yürüyerek 180 m."
+     ],
+     [
+      "St Mary Bazilikası, Kochi",
+      9.982978,
+      76.275827,
+      "İbadethane · Çin Balıkçı Ağları ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Hill Palace Müzesi",
+      9.952639,
+      76.364167,
+      "Müze · Çin Balıkçı Ağları ile arası arabayla 18,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fusion Bay",
+      9.965603,
+      76.243599,
+      "Restoran · Çin Balıkçı Ağları ile arası yürüyerek 530 m."
+     ],
+     [
+      "Talk of the Town",
+      9.965241,
+      76.243693,
+      "Restoran · Çin Balıkçı Ağları ile arası yürüyerek 510 m."
+     ],
+     [
+      "Krishna Kripa Seafood",
+      9.964788,
+      76.243436,
+      "Restoran · Çin Balıkçı Ağları ile arası yürüyerek 560 m."
+     ],
+     [
+      "Spice Root Restaurant",
+      9.964441,
+      76.243054,
+      "Restoran · Çin Balıkçı Ağları ile arası yürüyerek 600 m."
+     ],
+     [
+      "Annapurna",
+      9.967551,
+      76.244559,
+      "Restoran · Çin Balıkçı Ağları ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Loafers Corner Cafe",
+      9.9659,
+      76.242071,
+      "Kafe · Çin Balıkçı Ağları ile arası yürüyerek 330 m."
+     ],
+     [
+      "Chez Teapot",
+      9.96539,
+      76.24192,
+      "Kafe · Çin Balıkçı Ağları ile arası yürüyerek 390 m."
+     ],
+     [
+      "Oy’s Café",
+      9.966556,
+      76.242835,
+      "Kafe · Çin Balıkçı Ağları ile arası yürüyerek 260 m."
+     ],
+     [
+      "Kashi Art Café",
+      9.96667,
+      76.243063,
+      "Kafe · Çin Balıkçı Ağları ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Marine Drive",
+      9.978478,
+      76.275773,
+      "Seyir noktası · Çin Balıkçı Ağları ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Fort Kochi Sahili",
+      9.967092,
+      76.239812,
+      "Plaj · Çin Balıkçı Ağları ile arası yürüyerek 290 m."
+     ],
+     [
+      "Vypin Sahil Yolu",
+      9.972689,
+      76.242015,
+      "Seyir noktası · Çin Balıkçı Ağları ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Cherai Plajı",
+      10.143753,
+      76.177601,
+      "Plaj · Çin Balıkçı Ağları ile arası arabayla 23,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mangalavanam Kuş Alanı",
+      9.988786,
+      76.273517,
+      "Park · Çin Balıkçı Ağları ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Nehru Çocuk Parkı",
+      9.967671,
+      76.242696,
+      "Park · Çin Balıkçı Ağları ile arası yürüyerek 80 m."
+     ],
+     [
+      "Vasco da Gama Meydanı",
+      9.967956,
+      76.242433,
+      "Park · Çin Balıkçı Ağları ile arası yürüyerek 50 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sinagog Sokağı (Jew Town)",
+      9.956935,
+      76.259711,
+      "Alışveriş · Çin Balıkçı Ağları ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Broadway Çarşısı",
+      9.978659,
+      76.277498,
+      "Alışveriş · Çin Balıkçı Ağları ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Idiom Booksellers",
+      9.965907,
+      76.241584,
+      "Kitapçı · Çin Balıkçı Ağları ile arası yürüyerek 290 m."
+     ],
+     [
+      "Pepper House",
+      9.968852,
+      76.250303,
+      "Hediyelik eşya · Çin Balıkçı Ağları ile arası yürüyerek 950 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Amritsar",
+  "about": "Altın Tapınak’ın gece gündüz yaşadığı, Pencap mutfağıyla ünlü Sihlerin kutsal kenti.",
+  "tour": [
+   "Altın Tapınak (Harmandir Sahib)",
+   "Jallianwala Bagh"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Altın Tapınak (Harmandir Sahib)",
+      31.619971,
+      74.876536,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jallianwala Bagh",
+      31.620565,
+      74.880301,
+      "Anıt · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 730 m."
+     ],
+     [
+      "Bölünme Müzesi",
+      31.625702,
+      74.87905,
+      "Müze · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Akal Takht",
+      31.620682,
+      74.875388,
+      "İbadethane · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 550 m."
+     ],
+     [
+      "Merkez Sih Müzesi",
+      31.620627,
+      74.877166,
+      "Müze · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 260 m."
+     ],
+     [
+      "Gobindgarh Kalesi",
+      31.627112,
+      74.860408,
+      "Tarihî yapı · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Durgiana Tapınağı",
+      31.627224,
+      74.867414,
+      "İbadethane · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Maharaja Ranjit Singh Panoraması",
+      31.640568,
+      74.876424,
+      "Müze · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Şehitler Galerisi",
+      31.621165,
+      74.880471,
+      "Gezi noktası · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 730 m."
+     ],
+     [
+      "Amritsar Altın Kapısı",
+      31.605755,
+      74.93317,
+      "Gezi noktası · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Wagah Sınır Töreni",
+      31.60464,
+      74.5731,
+      "Gezi noktası · Altın Tapınak (Harmandir Sahib) ile arası arabayla 30,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kesar Da Dhaba",
+      31.624196,
+      74.872824,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Brother’s Amritsari Dhaba",
+      31.622468,
+      74.87957,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 680 m."
+     ],
+     [
+      "Makhan Fish Corner",
+      31.643403,
+      74.884398,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Beera Chicken House",
+      31.642186,
+      74.884036,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Unique Kulcha Land",
+      31.622463,
+      74.878173,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 640 m."
+     ],
+     [
+      "Khalsa Kulchya Wale",
+      31.61252,
+      74.879512,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Bade Bhai Ka Brothers’ Dhaba",
+      31.625835,
+      74.877619,
+      "Restoran · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "A One Kulfa",
+      31.63569,
+      74.875025,
+      "Dondurmacı · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Crafty Bean",
+      31.65729,
+      74.855244,
+      "Kafe · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Novelty Sweets",
+      31.641562,
+      74.875427,
+      "Şekerleme dükkânı · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Kanha Sweets",
+      31.64627,
+      74.878043,
+      "Şekerleme dükkânı · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ram Bagh Bahçesi",
+      31.638537,
+      74.878984,
+      "Bahçe · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Maharaja Ranjit Singh Parkı",
+      31.638156,
+      74.878288,
+      "Park · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Liçi Parkı",
+      31.638908,
+      74.882485,
+      "Park · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hall Kapısı ve Çarşısı",
+      31.631209,
+      74.874339,
+      "Alışveriş · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "CD Mehra & Sons Kitabevi",
+      31.626699,
+      74.878167,
+      "Kitapçı · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Goenka’s",
+      31.622394,
+      74.878354,
+      "Şekerleme dükkânı · Altın Tapınak (Harmandir Sahib) ile arası yürüyerek 660 m."
      ]
     ]
    ]

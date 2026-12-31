@@ -1,3 +1,5 @@
 [
-{"name":"Tô Lịch Nehri bisiklet yolu","kind":"Bisiklet","place":"Hanoi","km":2.9,"loop":false,"note":"Tô Lịch Nehri kıyısındaki kısa bisiklet yolu.","file":"to-lich-nehri-bisiklet-yolu.gpx","osm":[18360577],"near":{"Hanoi":4.5},"yol":{"Hanoi":6.4}}
+{"name":"Tô Lịch Nehri bisiklet yolu","kind":"Bisiklet","place":"Hanoi","km":2.9,"loop":false,"note":"Tô Lịch Nehri kıyısındaki kısa bisiklet yolu.","file":"to-lich-nehri-bisiklet-yolu.gpx","osm":[18360577],"near":{"Hanoi":4.5},"yol":{"Hanoi":6.4}},
+{"name":"Free Trail","kind":"Yürüyüş","place":"Sapa","km":2.2,"loop":false,"note":"Rotanın kesintisiz ana bölümü. Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"free-trail.gpx","osm":[21865855],"near":{"Sapa":0.4},"yol":{"Sapa":3.3}},
+{"name":"Hàm Rồng Trail","kind":"Yürüyüş","place":"Sapa","km":2.9,"loop":false,"note":"Rotanın kesintisiz ana bölümü. Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"ham-rong-trail.gpx","osm":[21865858],"near":{"Sapa":1.7},"yol":{"Sapa":11.8}}
 ]

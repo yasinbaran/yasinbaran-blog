@@ -1,5 +1,14 @@
 [
 {"name": "Ide-cho Outdoor Activity Center Taishoike Green Park", "kind": "Kamp", "at": [34.81197, 135.85549], "near": {"Kyoto": 23.6, "Nara": 14.3}, "yol": {"Kyoto": 31.3, "Nara": 19.6}},
 {"name": "Tsurumi Ryokuchi Campsite", "kind": "Kamp", "at": [34.71129, 135.56951], "near": {"Osaka": 6.4, "Nara": 24.6}, "yol": {"Nara": 29.6, "Osaka": 8.3}},
-{"name": "Yamahachi Campground", "kind": "Kamp", "at": [34.76334, 135.89639], "near": {"Nara": 10.4}, "yol": {"Nara": 14.9}}
+{"name": "Yamahachi Campground", "kind": "Kamp", "at": [34.76334, 135.89639], "near": {"Nara": 10.4}, "yol": {"Nara": 14.9}},
+{"name": "Nokonoshima Camp", "kind": "Kamp", "at": [33.62965, 130.30712], "near": {"Fukuoka": 9.7}, "yol": {"Fukuoka": 15.3}},
+{"name": "Aburayama Camp", "kind": "Kamp", "at": [33.51273, 130.37472], "near": {"Fukuoka": 9.2}, "yol": {"Fukuoka": 13.6}},
+{"name": "RV Park Glagana", "kind": "Kamp", "at": [33.54318, 130.49901], "near": {"Fukuoka": 10.5}, "yol": {"Fukuoka": 12.5}},
+{"name": "Auto Resort Takino", "kind": "Karavan", "at": [42.91326, 141.39059], "near": {"Sapporo": 16.6}, "yol": {"Sapporo": 22.1}},
+{"name": "Sapporo Teine Camp Resort Horippa", "kind": "Kamp", "at": [43.14733, 141.24609], "near": {"Sapporo": 13.0}, "yol": {"Sapporo": 16.7}},
+{"name": "Ebetsu RV Park", "kind": "Kamp", "at": [43.11748, 141.47109], "near": {"Sapporo": 11.6}, "yol": {"Sapporo": 13.2}},
+{"name": "Baratogawa Camp", "kind": "Kamp", "at": [43.17451, 141.40161], "near": {"Sapporo": 13.4}, "yol": {"Sapporo": 21.8}},
+{"name": "Umikkoland Nanatsuka Camp", "kind": "Kamp", "at": [36.71398, 136.68293], "near": {"Kanazawa": 16.8}, "yol": {"Kanazawa": 20.9}},
+{"name": "Shimin no Mori Camp", "kind": "Kamp", "at": [32.7018, 129.89215], "near": {"Nagasaki": 5.2}, "yol": {"Nagasaki": 8.1}}
 ]

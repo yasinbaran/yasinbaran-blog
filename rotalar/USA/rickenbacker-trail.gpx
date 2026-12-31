@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Rickenbacker Trail</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Rickenbacker Trail</name><src>https://www.openstreetmap.org/relation/1820322</src><trkseg>
+<trkpt lat="25.74839" lon="-80.20275"/>
+<trkpt lat="25.74748" lon="-80.20168"/>
+<trkpt lat="25.74696" lon="-80.20088"/>
+<trkpt lat="25.74670" lon="-80.20035"/>
+<trkpt lat="25.74602" lon="-80.19891"/>
+<trkpt lat="25.74601" lon="-80.19882"/>
+<trkpt lat="25.74607" lon="-80.19898"/>
+<trkpt lat="25.74592" lon="-80.19849"/>
+<trkpt lat="25.74592" lon="-80.19842"/>
+<trkpt lat="25.74595" lon="-80.19860"/>
+<trkpt lat="25.74578" lon="-80.19731"/>
+<trkpt lat="25.74574" lon="-80.19655"/>
+<trkpt lat="25.74579" lon="-80.19391"/>
+<trkpt lat="25.74580" lon="-80.19385"/>
+<trkpt lat="25.74579" lon="-80.19403"/>
+<trkpt lat="25.74585" lon="-80.19331"/>
+<trkpt lat="25.74585" lon="-80.19129"/>
+<trkpt lat="25.74588" lon="-80.19124"/>
+<trkpt lat="25.74620" lon="-80.19120"/>
+<trkpt lat="25.74624" lon="-80.19072"/>
+<trkpt lat="25.74641" lon="-80.17882"/>
+<trkpt lat="25.74627" lon="-80.17776"/>
+<trkpt lat="25.74601" lon="-80.17761"/>
+<trkpt lat="25.74578" lon="-80.17664"/>
+<trkpt lat="25.74530" lon="-80.17574"/>
+<trkpt lat="25.74151" lon="-80.17156"/>
+<trkpt lat="25.74161" lon="-80.17162"/>
+<trkpt lat="25.74163" lon="-80.17167"/>
+<trkpt lat="25.74129" lon="-80.17135"/>
+<trkpt lat="25.74124" lon="-80.17124"/>
+<trkpt lat="25.74135" lon="-80.17138"/>
+<trkpt lat="25.73984" lon="-80.16962"/>
+<trkpt lat="25.73771" lon="-80.16730"/>
+<trkpt lat="25.73814" lon="-80.16684"/>
+<trkpt lat="25.73816" lon="-80.16670"/>
+<trkpt lat="25.73801" lon="-80.16654"/>
+<trkpt lat="25.73779" lon="-80.16655"/>
+<trkpt lat="25.73666" lon="-80.16530"/>
+<trkpt lat="25.73640" lon="-80.16513"/>
+<trkpt lat="25.73630" lon="-80.16491"/>
+<trkpt lat="25.73543" lon="-80.16402"/>
+<trkpt lat="25.73430" lon="-80.16270"/>
+<trkpt lat="25.73404" lon="-80.16227"/>
+<trkpt lat="25.73408" lon="-80.16213"/>
+<trkpt lat="25.73380" lon="-80.16183"/>
+<trkpt lat="25.73367" lon="-80.16177"/>
+<trkpt lat="25.73336" lon="-80.16175"/>
+<trkpt lat="25.73300" lon="-80.16147"/>
+<trkpt lat="25.73254" lon="-80.16096"/>
+</trkseg></trk>
+</gpx>

@@ -942,5 +942,499 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Tanca",
+  "about": "Akdeniz ile Atlas Okyanusu’nun buluştuğu burunda, medinası ve yazarların kahveleriyle Fas’ın kapısı.",
+  "tour": [
+   "Kasbah Müzesi",
+   "Grand Socco"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kasbah Müzesi",
+      35.788326,
+      -5.812541,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Amerikan Elçiliği Müzesi",
+      35.783863,
+      -5.810884,
+      "Müze · Kasbah Müzesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Herkül Mağaraları",
+      35.759808,
+      -5.939143,
+      "Mağara · Achakar Plajı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "St Andrew Kilisesi, Tanca",
+      35.78497,
+      -5.823084,
+      "İbadethane · Kasbah Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Cervantes Tiyatrosu",
+      35.782005,
+      -5.810702,
+      "Gezi noktası · Kasbah Müzesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Sidi Bou Abib Camii",
+      35.784093,
+      -5.81386,
+      "İbadethane · Kasbah Müzesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Tarık bin Ziyad Camii",
+      35.766109,
+      -5.82357,
+      "İbadethane · Kasbah Müzesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Kasbah Camii",
+      35.788167,
+      -5.812634,
+      "İbadethane · Kasbah Müzesi ile arası yürüyerek 30 m."
+     ],
+     [
+      "Borj en-Naam",
+      35.789107,
+      -5.814409,
+      "Müze · Kasbah Müzesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Lorin Vakfı Müzesi",
+      35.784474,
+      -5.811699,
+      "Müze · Kasbah Müzesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Villa Harris Müzesi",
+      35.782743,
+      -5.763933,
+      "Müze · Kasbah Müzesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Grand Socco",
+      35.784627,
+      -5.812916,
+      "Gezi noktası · Kasbah Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Petit Socco",
+      35.785559,
+      -5.810367,
+      "Gezi noktası · Kasbah Müzesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Fenike Mezarları",
+      35.790834,
+      -5.820123,
+      "Tarihî kalıntılar · Kasbah Müzesi ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kebdani Restaurant",
+      35.786457,
+      -5.809481,
+      "Restoran · Kasbah Müzesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Le Nabab",
+      35.786986,
+      -5.811134,
+      "Restoran · Kasbah Müzesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Dard’Bagh",
+      35.785594,
+      -5.808946,
+      "Restoran · Kasbah Müzesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Al Maimouni",
+      35.785669,
+      -5.809022,
+      "Restoran · Kasbah Müzesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Abou Tayssir",
+      35.786471,
+      -5.813484,
+      "Restoran · Kasbah Müzesi ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Hafa",
+      35.7914,
+      -5.821976,
+      "Kafe · Kasbah Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Café Tinjis",
+      35.785484,
+      -5.810825,
+      "Kafe · Kasbah Müzesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Gran Café de Paris",
+      35.781124,
+      -5.812605,
+      "Kafe · Kasbah Müzesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Bayt Tarab",
+      35.783349,
+      -5.813791,
+      "Kafe · Kasbah Müzesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "My Délices",
+      35.768516,
+      -5.817108,
+      "Şekerleme dükkânı · Kasbah Müzesi ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Spartel Burnu Feneri",
+      35.791041,
+      -5.923676,
+      "Deniz feneri · Achakar Plajı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Tembeller Terası",
+      35.780862,
+      -5.811794,
+      "Seyir noktası · Kasbah Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Deniz Kapısı (Bab el-Bahr)",
+      35.788917,
+      -5.812027,
+      "Seyir noktası · Kasbah Müzesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Tanca Şehir Plajı",
+      35.778316,
+      -5.795322,
+      "Plaj · Kasbah Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Achakar Plajı",
+      35.767946,
+      -5.935286,
+      "Plaj · Kasbah Müzesi ile arası arabayla 17,1 km."
+     ],
+     [
+      "Malabata Burnu",
+      35.816866,
+      -5.749813,
+      "Seyir noktası · Kasbah Müzesi ile arası arabayla 13,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mendoubia Bahçeleri",
+      35.785141,
+      -5.81445,
+      "Bahçe · Kasbah Müzesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Perdicaris Parkı",
+      35.787807,
+      -5.886719,
+      "Park · Achakar Plajı ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Ain Ktiouet Parkı",
+      35.777409,
+      -5.818799,
+      "Park · Kasbah Müzesi ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tanca Merkez Balık Pazarı",
+      35.783991,
+      -5.811643,
+      "Pazar · Kasbah Müzesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Librairie des Colonnes",
+      35.779903,
+      -5.809361,
+      "Kitapçı · Kasbah Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Les Insolites",
+      35.781062,
+      -5.810302,
+      "Kitapçı · Kasbah Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Fondouk Chejra",
+      35.78279,
+      -5.81177,
+      "Pazar · Kasbah Müzesi ile arası yürüyerek 830 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Agadir",
+  "about": "Uzun kumsalı, tepedeki kasbahı ve Atlas eteklerine açılan yollarıyla Fas’ın Atlantik tatil kenti.",
+  "tour": [
+   "Amazigh Kültürü Müzesi",
+   "Lübnan Camii"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Amazigh Kültürü Müzesi",
+      30.416033,
+      -9.597123,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Agadir Oufella Kasbahı",
+      30.429137,
+      -9.625081,
+      "Tarihî yapı · Amazigh Kültürü Müzesi ile arası arabayla 6,0 km."
+     ],
+     [
+      "Agadir Medinası (Polizzi)",
+      30.378491,
+      -9.572454,
+      "Müze · Amazigh Kültürü Müzesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Jeoloji Müzesi",
+      30.444348,
+      -9.655175,
+      "Müze · Amazigh Kültürü Müzesi ile arası arabayla 8,2 km."
+     ],
+     [
+      "Anza Dinozor İzleri",
+      30.446252,
+      -9.661169,
+      "Gezi noktası · Amazigh Kültürü Müzesi ile arası arabayla 8,8 km."
+     ],
+     [
+      "Crocoparc",
+      30.389379,
+      -9.484029,
+      "Hayvanat bahçesi · Amazigh Kültürü Müzesi ile arası arabayla 13,2 km."
+     ],
+     [
+      "Lübnan Camii",
+      30.423583,
+      -9.60058,
+      "İbadethane · Amazigh Kültürü Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "V. Muhammed Camii, Agadir",
+      30.422111,
+      -9.592592,
+      "İbadethane · Amazigh Kültürü Müzesi ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "L’Ardoise Gourmande",
+      30.422902,
+      -9.602728,
+      "Restoran · Amazigh Kültürü Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Bab Agadir",
+      30.415994,
+      -9.5966,
+      "Restoran · Amazigh Kültürü Müzesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Carrito",
+      30.42233,
+      -9.59337,
+      "Restoran · Amazigh Kültürü Müzesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Rotisserie Marché",
+      30.424419,
+      -9.593483,
+      "Restoran · Amazigh Kültürü Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bamboo Thaï",
+      30.423467,
+      -9.605203,
+      "Restoran · Amazigh Kültürü Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Caverna Pizzeria",
+      30.418975,
+      -9.597885,
+      "Restoran · Amazigh Kültürü Müzesi ile arası yürüyerek 500 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Fontaine",
+      30.416192,
+      -9.595596,
+      "Kafe · Amazigh Kültürü Müzesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "La Veranda",
+      30.41823,
+      -9.596952,
+      "Kafe · Amazigh Kültürü Müzesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Tafarnout",
+      30.417359,
+      -9.596245,
+      "Kafe · Amazigh Kültürü Müzesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "I Gabbiani",
+      30.417587,
+      -9.60513,
+      "Kafe · Amazigh Kültürü Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "L’Anice",
+      30.417779,
+      -9.595812,
+      "Kafe · Amazigh Kültürü Müzesi ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Agadir Plajı",
+      30.399536,
+      -9.604026,
+      "Plaj · Amazigh Kültürü Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Agadir Marinası",
+      30.424903,
+      -9.612846,
+      "Seyir noktası · Amazigh Kültürü Müzesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Taghazout Plajı",
+      30.568363,
+      -9.744564,
+      "Plaj · Amazigh Kültürü Müzesi ile arası arabayla 27,9 km."
+     ],
+     [
+      "Agadir Teleferiği",
+      30.427996,
+      -9.61451,
+      "Seyir noktası · Amazigh Kültürü Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Imourane Plajı",
+      30.515019,
+      -9.688394,
+      "Plaj · Amazigh Kültürü Müzesi ile arası arabayla 16,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kuşlar Vadisi",
+      30.419713,
+      -9.602037,
+      "Hayvanat bahçesi · Amazigh Kültürü Müzesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Olhão Bahçesi",
+      30.424735,
+      -9.597103,
+      "Bahçe · Amazigh Kültürü Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "İbn Zeydun Bahçesi",
+      30.41914,
+      -9.592761,
+      "Bahçe · Amazigh Kültürü Müzesi ile arası yürüyerek 690 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Souk El Had Çarşısı",
+      30.41251,
+      -9.57975,
+      "Alışveriş · Amazigh Kültürü Müzesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Agadir Belediye Çarşısı",
+      30.421747,
+      -9.600168,
+      "Pazar · Amazigh Kültürü Müzesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Argan Yağı Atölyesi",
+      30.406516,
+      -9.597948,
+      "Hediyelik eşya · Amazigh Kültürü Müzesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Ala Wai Park Trail</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Ala Wai Park Trail</name><src>https://www.openstreetmap.org/relation/14503902</src><trkseg>
+<trkpt lat="21.28932" lon="-157.83226"/>
+<trkpt lat="21.28921" lon="-157.83195"/>
+<trkpt lat="21.28905" lon="-157.83184"/>
+<trkpt lat="21.28903" lon="-157.83152"/>
+<trkpt lat="21.28896" lon="-157.83135"/>
+<trkpt lat="21.28838" lon="-157.83099"/>
+<trkpt lat="21.28832" lon="-157.83099"/>
+<trkpt lat="21.28785" lon="-157.83146"/>
+<trkpt lat="21.28772" lon="-157.83143"/>
+<trkpt lat="21.28630" lon="-157.82981"/>
+<trkpt lat="21.28609" lon="-157.82948"/>
+<trkpt lat="21.28569" lon="-157.82910"/>
+<trkpt lat="21.28553" lon="-157.82881"/>
+<trkpt lat="21.28552" lon="-157.82867"/>
+<trkpt lat="21.28533" lon="-157.82843"/>
+<trkpt lat="21.28533" lon="-157.82826"/>
+<trkpt lat="21.28527" lon="-157.82811"/>
+<trkpt lat="21.28496" lon="-157.82807"/>
+<trkpt lat="21.28332" lon="-157.82619"/>
+<trkpt lat="21.28338" lon="-157.82302"/>
+<trkpt lat="21.28349" lon="-157.82243"/>
+<trkpt lat="21.28387" lon="-157.82170"/>
+<trkpt lat="21.28492" lon="-157.82063"/>
+<trkpt lat="21.28470" lon="-157.82039"/>
+<trkpt lat="21.28461" lon="-157.82042"/>
+<trkpt lat="21.27975" lon="-157.81482"/>
+<trkpt lat="21.27947" lon="-157.81454"/>
+<trkpt lat="21.27915" lon="-157.81454"/>
+<trkpt lat="21.27880" lon="-157.81444"/>
+<trkpt lat="21.27792" lon="-157.81454"/>
+<trkpt lat="21.27739" lon="-157.81479"/>
+<trkpt lat="21.27705" lon="-157.81474"/>
+<trkpt lat="21.27645" lon="-157.81500"/>
+<trkpt lat="21.27607" lon="-157.81531"/>
+<trkpt lat="21.27567" lon="-157.81547"/>
+<trkpt lat="21.27465" lon="-157.81610"/>
+</trkseg></trk>
+</gpx>

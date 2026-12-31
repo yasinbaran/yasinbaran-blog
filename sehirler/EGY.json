@@ -888,5 +888,255 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Şarm El-Şeyh",
+  "about": "Mercan resifleri, dalış noktaları ve çöl dağlarıyla Sina’nın ucunda bir Kızıldeniz tatil kenti.",
+  "tour": [
+   "Tutankhamun Müzesi, Şarm El-Şeyh",
+   "Naama Körfezi Sahil Yolu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tutankhamun Müzesi, Şarm El-Şeyh",
+      27.907478,
+      34.318814,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Es-Sahabe Camii",
+      27.866571,
+      34.295213,
+      "İbadethane · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Göksel Katedral (Kıpti Kilisesi)",
+      27.850409,
+      34.305699,
+      "İbadethane · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Binbir Gece Sarayı",
+      27.858733,
+      34.310319,
+      "Tarihî yapı · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Soho Square",
+      27.962728,
+      34.393915,
+      "Gezi noktası · Köpekbalığı Koyu ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Şarm El-Şeyh Müzesi",
+      27.931858,
+      34.34545,
+      "Müze · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 5,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ibn El Balad",
+      27.885444,
+      34.300139,
+      "Restoran · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Fares Seafood",
+      27.900858,
+      34.309877,
+      "Restoran · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Tabboula",
+      27.911734,
+      34.32034,
+      "Restoran · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Shish Bish",
+      27.856101,
+      34.315657,
+      "Restoran · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Moon Light",
+      27.85005,
+      34.310857,
+      "Restoran · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Kanabesh",
+      27.90971,
+      34.326732,
+      "Restoran · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Le Café",
+      27.871926,
+      34.298939,
+      "Kafe · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Don Panino",
+      27.90927,
+      34.325109,
+      "Kafe · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Ledelice",
+      27.923527,
+      34.345072,
+      "Şekerleme dükkânı · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Gelateria",
+      27.865024,
+      34.295602,
+      "Dondurmacı · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Naama Körfezi Sahil Yolu",
+      27.915022,
+      34.33292,
+      "Seyir noktası · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Ras Umm Sid Resifi",
+      27.847261,
+      34.31648,
+      "Seyir noktası · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Ras Katy",
+      27.849204,
+      34.301272,
+      "Plaj · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "El Fanar Plajı",
+      27.848253,
+      34.314182,
+      "Plaj · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Near Garden Resifi",
+      27.908104,
+      34.346712,
+      "Seyir noktası · Tutankhamun Müzesi, Şarm El-Şeyh ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Middle Garden Resifi",
+      27.91296,
+      34.351121,
+      "Seyir noktası · Tutankhamun Müzesi, Şarm El-Şeyh ile kuş uçuşu yaklaşık 3,2 km mesafede."
+     ],
+     [
+      "Far Garden Resifi",
+      27.915005,
+      34.358875,
+      "Seyir noktası · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Kaplumbağa Koyu",
+      27.864462,
+      34.32296,
+      "Seyir noktası · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Köpekbalığı Koyu",
+      27.952147,
+      34.385242,
+      "Plaj · Tutankhamun Müzesi, Şarm El-Şeyh ile arası arabayla 13,0 km."
+     ],
+     [
+      "Ras Ghozlani Resifi",
+      27.789444,
+      34.261943,
+      "Seyir noktası · Göksel Katedral (Kıpti Kilisesi) ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ],
+     [
+      "Marsa Bareika",
+      27.786602,
+      34.21778,
+      "Seyir noktası · Göksel Katedral (Kıpti Kilisesi) ile kuş uçuşu yaklaşık 11,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ras Muhammed Milli Parkı",
+      27.814063,
+      34.258034,
+      "Park · Göksel Katedral (Kıpti Kilisesi) ile kuş uçuşu yaklaşık 6,2 km mesafede."
+     ],
+     [
+      "El Bostan Parkı",
+      27.915211,
+      34.333781,
+      "Park · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Barış Parkı, Şarm El-Şeyh",
+      27.944771,
+      34.358368,
+      "Bahçe · Köpekbalığı Koyu ile arası yürüyerek 5,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Şarm Eski Çarşısı",
+      27.865955,
+      34.294841,
+      "Alışveriş merkezi · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Il Mercato",
+      27.863364,
+      34.310587,
+      "Alışveriş merkezi · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Genena City",
+      27.908246,
+      34.314909,
+      "Alışveriş merkezi · Tutankhamun Müzesi, Şarm El-Şeyh ile arası yürüyerek 430 m."
+     ],
+     [
+      "Family Spices",
+      27.867222,
+      34.294135,
+      "Hediyelik eşya · Göksel Katedral (Kıpti Kilisesi) ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

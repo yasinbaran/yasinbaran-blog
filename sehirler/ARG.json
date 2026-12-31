@@ -906,5 +906,445 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Puerto Iguazú",
+  "about": "Iguazú Şelaleleri’nin Arjantin kapısı; üç ülkenin buluştuğu, yağmur ormanıyla çevrili bir kasaba.",
+  "tour": [
+   "Sinekkuşu Bahçesi",
+   "Mirador Escondido"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sinekkuşu Bahçesi",
+      -25.600157,
+      -54.56861,
+      "Bahçe · Şehir turunun başlangıcı."
+     ],
+     [
+      "Şeytan Boğazı",
+      -25.694489,
+      -54.437314,
+      "Gezi noktası · Sinekkuşu Bahçesi ile kuş uçuşu yaklaşık 16,8 km mesafede."
+     ],
+     [
+      "Dos Hermanas Şelalesi",
+      -25.683846,
+      -54.445785,
+      "Gezi noktası · Sinekkuşu Bahçesi ile arası arabayla 19,5 km."
+     ],
+     [
+      "San Martín Şelalesi",
+      -25.687945,
+      -54.443954,
+      "Gezi noktası · Sinekkuşu Bahçesi ile arası arabayla 25,7 km."
+     ],
+     [
+      "Arrechea Şelalesi",
+      -25.655216,
+      -54.457396,
+      "Gezi noktası · Sinekkuşu Bahçesi ile kuş uçuşu yaklaşık 12,7 km mesafede."
+     ],
+     [
+      "Iguaçu Şelalesi, Brezilya Yakası",
+      -25.692524,
+      -54.43422,
+      "Gezi noktası · Şeytan Boğazı ile kuş uçuşu yaklaşık 380 m mesafede."
+     ],
+     [
+      "Kuş Parkı",
+      -25.615122,
+      -54.484149,
+      "Hayvanat bahçesi · Sinekkuşu Bahçesi ile arası arabayla 14,4 km."
+     ],
+     [
+      "La Aripuca",
+      -25.618414,
+      -54.558346,
+      "Gezi noktası · Sinekkuşu Bahçesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Şişe Ev",
+      -25.624613,
+      -54.554116,
+      "Müze · Sinekkuşu Bahçesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Orman Heykelleri Müzesi",
+      -25.625361,
+      -54.547871,
+      "Müze · Sinekkuşu Bahçesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Chen Tien Budist Tapınağı",
+      -25.47461,
+      -54.599082,
+      "İbadethane · Sinekkuşu Bahçesi ile arası arabayla 21,6 km."
+     ],
+     [
+      "Monday Şelaleleri",
+      -25.562752,
+      -54.63237,
+      "Gezi noktası · Sinekkuşu Bahçesi ile arası arabayla 14,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Misionerita",
+      -25.598845,
+      -54.574244,
+      "Restoran · Sinekkuşu Bahçesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Bambú Restobar",
+      -25.596814,
+      -54.575068,
+      "Restoran · Sinekkuşu Bahçesi ile arası yürüyerek 970 m."
+     ],
+     [
+      "Tatu Carreta",
+      -25.602453,
+      -54.571551,
+      "Restoran · Sinekkuşu Bahçesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "La República del Taco",
+      -25.598926,
+      -54.575199,
+      "Restoran · Sinekkuşu Bahçesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Te Amaré Maitena",
+      -25.59631,
+      -54.575097,
+      "Restoran · Sinekkuşu Bahçesi ile arası yürüyerek 970 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cremolatti",
+      -25.599744,
+      -54.574832,
+      "Dondurmacı · Sinekkuşu Bahçesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Lemongrass Cafe",
+      -25.596985,
+      -54.572874,
+      "Kafe · Sinekkuşu Bahçesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "El Árbol Real",
+      -25.59827,
+      -54.570362,
+      "Kafe · Sinekkuşu Bahçesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Luz Marina",
+      -25.597984,
+      -54.574261,
+      "Şekerleme dükkânı · Sinekkuşu Bahçesi ile arası yürüyerek 830 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Üç Sınır Anıtı",
+      -25.594862,
+      -54.590729,
+      "Seyir noktası · Sinekkuşu Bahçesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Mirador Escondido",
+      -25.592941,
+      -54.576925,
+      "Seyir noktası · Sinekkuşu Bahçesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Bossetti Seyir Terası",
+      -25.685549,
+      -54.445929,
+      "Seyir noktası · Sinekkuşu Bahçesi ile arası arabayla 17,8 km."
+     ],
+     [
+      "Iguaçu Seyir Terası",
+      -25.687082,
+      -54.439648,
+      "Seyir noktası · Sinekkuşu Bahçesi ile arası arabayla 25,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaza San Martín",
+      -25.597201,
+      -54.577126,
+      "Park · Sinekkuşu Bahçesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Luis Honorio Rolón Doğa Parkı",
+      -25.594832,
+      -54.575551,
+      "Park · Sinekkuşu Bahçesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Paseo de la Identidad",
+      -25.597659,
+      -54.577418,
+      "Park · Sinekkuşu Bahçesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Puerto Iguazú Pazarı",
+      -25.594104,
+      -54.574046,
+      "Pazar · Sinekkuşu Bahçesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "El Yaguareté",
+      -25.599591,
+      -54.57451,
+      "Hediyelik eşya · Sinekkuşu Bahçesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Cultura Argentina",
+      -25.599391,
+      -54.57474,
+      "Hediyelik eşya · Sinekkuşu Bahçesi ile arası yürüyerek 800 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "El Calafate",
+  "about": "Perito Moreno Buzulu’na gidilen, turkuaz Lago Argentino kıyısında bir Patagonya kasabası.",
+  "tour": [
+   "Arjantin Oyuncak Müzesi",
+   "Calafate Tarih Yorum Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Arjantin Oyuncak Müzesi",
+      -50.338372,
+      -72.262464,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Glaciarium Buzul Müzesi",
+      -50.336603,
+      -72.339834,
+      "Müze · Arjantin Oyuncak Müzesi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Calafate Tarih Yorum Merkezi",
+      -50.331209,
+      -72.265186,
+      "Müze · Arjantin Oyuncak Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Punta Walichu Mağara Resimleri",
+      -50.29483,
+      -72.202568,
+      "Müze · Arjantin Oyuncak Müzesi ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "El Calafate Tabelası",
+      -50.339288,
+      -72.289748,
+      "Gezi noktası · Arjantin Oyuncak Müzesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Toldería",
+      -50.338419,
+      -72.265877,
+      "Restoran · Arjantin Oyuncak Müzesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "La Vieja Terminal",
+      -50.339388,
+      -72.264494,
+      "Restoran · Arjantin Oyuncak Müzesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Kau Kaleshen",
+      -50.336937,
+      -72.267544,
+      "Restoran · Arjantin Oyuncak Müzesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Mi Rancho",
+      -50.335244,
+      -72.265403,
+      "Restoran · Arjantin Oyuncak Müzesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Bokado Pizza",
+      -50.336384,
+      -72.26521,
+      "Restoran · Arjantin Oyuncak Müzesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "El Gaita Pizza Bar",
+      -50.336035,
+      -72.264886,
+      "Restoran · Arjantin Oyuncak Müzesi ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Miles Coffee House",
+      -50.337666,
+      -72.266281,
+      "Kafe · Arjantin Oyuncak Müzesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Elba",
+      -50.337435,
+      -72.264597,
+      "Kafe · Arjantin Oyuncak Müzesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Sapori Helados",
+      -50.33838,
+      -72.261044,
+      "Dondurmacı · Arjantin Oyuncak Müzesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Koonek Alfajores",
+      -50.338625,
+      -72.26817,
+      "Şekerleme dükkânı · Arjantin Oyuncak Müzesi ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Laguna Nimez Kuş Alanı",
+      -50.324852,
+      -72.268451,
+      "Seyir noktası · Arjantin Oyuncak Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Göl Balkonu Seyir Noktası",
+      -50.313991,
+      -72.34754,
+      "Seyir noktası · Arjantin Oyuncak Müzesi ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Göl Kapısı Seyir Noktası",
+      -50.321784,
+      -72.269972,
+      "Seyir noktası · Arjantin Oyuncak Müzesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Redonda Koyu",
+      -50.339985,
+      -72.276534,
+      "Seyir noktası · Arjantin Oyuncak Müzesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Paseo del Bosque",
+      -50.339391,
+      -72.27193,
+      "Park · Arjantin Oyuncak Müzesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Plazoleta Perito Moreno",
+      -50.338142,
+      -72.260934,
+      "Park · Arjantin Oyuncak Müzesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Plaza de Los Pioneros",
+      -50.338383,
+      -72.256578,
+      "Park · Arjantin Oyuncak Müzesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Parque Manuel Belgrano",
+      -50.341763,
+      -72.267172,
+      "Park · Arjantin Oyuncak Müzesi ile arası yürüyerek 680 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "La Aldea de los Gnomos",
+      -50.338384,
+      -72.263134,
+      "Alışveriş merkezi · Arjantin Oyuncak Müzesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "El Calafate El Sanatları Pazarı",
+      -50.338004,
+      -72.266674,
+      "Hediyelik eşya · Arjantin Oyuncak Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Boutique del Libro",
+      -50.338143,
+      -72.263405,
+      "Kitapçı · Arjantin Oyuncak Müzesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Paseo de los Pájaros",
+      -50.337356,
+      -72.264491,
+      "Alışveriş merkezi · Arjantin Oyuncak Müzesi ile arası yürüyerek 510 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

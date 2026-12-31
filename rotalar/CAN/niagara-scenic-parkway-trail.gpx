@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Niagara Scenic Parkway Trail</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Niagara Scenic Parkway Trail</name><src>https://www.openstreetmap.org/relation/9766982</src><trkseg>
+<trkpt lat="43.13926" lon="-79.04009"/>
+<trkpt lat="43.13669" lon="-79.04130"/>
+<trkpt lat="43.13627" lon="-79.04160"/>
+<trkpt lat="43.13584" lon="-79.04204"/>
+<trkpt lat="43.13371" lon="-79.04525"/>
+<trkpt lat="43.13321" lon="-79.04650"/>
+<trkpt lat="43.13318" lon="-79.04671"/>
+<trkpt lat="43.13331" lon="-79.04720"/>
+<trkpt lat="43.13284" lon="-79.04856"/>
+<trkpt lat="43.13242" lon="-79.04914"/>
+<trkpt lat="43.13213" lon="-79.04934"/>
+<trkpt lat="43.13143" lon="-79.05021"/>
+<trkpt lat="43.12784" lon="-79.05293"/>
+<trkpt lat="43.12696" lon="-79.05373"/>
+<trkpt lat="43.12633" lon="-79.05447"/>
+<trkpt lat="43.12524" lon="-79.05632"/>
+<trkpt lat="43.12419" lon="-79.05872"/>
+<trkpt lat="43.12339" lon="-79.06025"/>
+<trkpt lat="43.12287" lon="-79.06105"/>
+<trkpt lat="43.12195" lon="-79.06202"/>
+<trkpt lat="43.12096" lon="-79.06258"/>
+<trkpt lat="43.12038" lon="-79.06274"/>
+<trkpt lat="43.11965" lon="-79.06281"/>
+<trkpt lat="43.11903" lon="-79.06258"/>
+<trkpt lat="43.11816" lon="-79.06214"/>
+<trkpt lat="43.11764" lon="-79.06179"/>
+<trkpt lat="43.11632" lon="-79.06054"/>
+<trkpt lat="43.11583" lon="-79.05983"/>
+<trkpt lat="43.11579" lon="-79.05959"/>
+<trkpt lat="43.11533" lon="-79.05875"/>
+<trkpt lat="43.11497" lon="-79.05854"/>
+<trkpt lat="43.11451" lon="-79.05842"/>
+<trkpt lat="43.11354" lon="-79.05789"/>
+</trkseg></trk>
+</gpx>

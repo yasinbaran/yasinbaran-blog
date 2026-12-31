@@ -2,5 +2,8 @@
 {"name": "Safira Parque de Lazer - Camping", "kind": "Kamp", "at": [-23.43298, -46.79493], "near": {"São Paulo": 20.6}, "yol": {"São Paulo": 30.2}},
 {"name": "Camping Ecologico de Itapúa", "kind": "Kamp ve karavan", "at": [-12.94738, -38.34091], "near": {"Salvador": 18.8}, "yol": {"Salvador": 24.2}},
 {"name": "Área de Camping", "kind": "Kamp", "at": [-12.88655, -38.67488], "near": {"Salvador": 20.2}, "yol": {"Salvador": 30.4}},
-{"name": "Estacionamento de motorhomes", "kind": "Karavan", "at": [-15.78691, -47.83802], "near": {"Brasília": 5.2}, "yol": {"Brasília": 8.5}}
+{"name": "Estacionamento de motorhomes", "kind": "Karavan", "at": [-15.78691, -47.83802], "near": {"Brasília": 5.2}, "yol": {"Brasília": 8.5}},
+{"name": "Camping Parque Estadual do Rio Vermelho", "kind": "Kamp", "at": [-27.55942, -48.43683], "near": {"Florianópolis": 11.8}, "yol": {"Florianópolis": 22.7}},
+{"name": "Daniel Camping", "kind": "Kamp", "at": [-27.68528, -48.48184], "near": {"Florianópolis": 11.9}, "yol": {"Florianópolis": 14.5}},
+{"name": "Green Eco Camping", "kind": "Kamp", "at": [-27.69893, -48.50551], "near": {"Florianópolis": 12.2}, "yol": {"Florianópolis": 16.1}}
 ]

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Park to Bay Link</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Park to Bay Link</name><src>https://www.openstreetmap.org/relation/13768050</src><trkseg>
+<trkpt lat="32.72555" lon="-117.15072"/>
+<trkpt lat="32.72316" lon="-117.15189"/>
+<trkpt lat="32.72239" lon="-117.15242"/>
+<trkpt lat="32.72100" lon="-117.15372"/>
+<trkpt lat="32.72069" lon="-117.15389"/>
+<trkpt lat="32.72027" lon="-117.15400"/>
+<trkpt lat="32.71695" lon="-117.15390"/>
+<trkpt lat="32.71595" lon="-117.15391"/>
+<trkpt lat="32.71586" lon="-117.15403"/>
+<trkpt lat="32.71584" lon="-117.15373"/>
+<trkpt lat="32.71568" lon="-117.15372"/>
+<trkpt lat="32.70805" lon="-117.15367"/>
+<trkpt lat="32.70795" lon="-117.15400"/>
+<trkpt lat="32.70574" lon="-117.15653"/>
+<trkpt lat="32.70535" lon="-117.15670"/>
+<trkpt lat="32.70501" lon="-117.15702"/>
+<trkpt lat="32.70476" lon="-117.15741"/>
+<trkpt lat="32.70452" lon="-117.15796"/>
+<trkpt lat="32.70440" lon="-117.15839"/>
+<trkpt lat="32.70406" lon="-117.15874"/>
+<trkpt lat="32.70379" lon="-117.15914"/>
+<trkpt lat="32.70324" lon="-117.15965"/>
+</trkseg></trk>
+</gpx>

@@ -17,5 +17,11 @@
 {"name": "Camping Papi Lalo", "kind": "Kamp", "at": [-24.66231, -65.38385], "near": {"Salta": 14.2}, "yol": {"Salta": 17.2}},
 {"name": "Camping Kelenkeskes", "kind": "Kamp", "at": [-54.76975, -68.27834], "near": {"Ushuaia": 4.3}, "yol": {"Ushuaia": 6.2}},
 {"name": "Campamento Agreste", "kind": "Kamp", "at": [-54.75872, -68.44532], "near": {"Ushuaia": 10.5}, "yol": {"Ushuaia": null}},
-{"name": "Campanento Salvaje", "kind": "Kamp", "at": [-54.68619, -68.10637], "near": {"Ushuaia": 18.4}, "yol": {"Ushuaia": null}}
+{"name": "Campanento Salvaje", "kind": "Kamp", "at": [-54.68619, -68.10637], "near": {"Ushuaia": 18.4}, "yol": {"Ushuaia": null}},
+{"name": "Camping Ecológico Eterno Reverdecer", "kind": "Kamp", "at": [-25.62812, -54.55948], "near": {"Puerto Iguazú": 3.5}, "yol": {"Puerto Iguazú": 4.5}},
+{"name": "Camping Agreste Costa Ramón", "kind": "Kamp ve karavan", "at": [-25.61975, -54.59399], "near": {"Puerto Iguazú": 3.0}, "yol": {"Puerto Iguazú": 4.6}},
+{"name": "Camping Tierra Roja", "kind": "Kamp", "at": [-25.63903, -54.57489], "near": {"Puerto Iguazú": 4.4}, "yol": {"Puerto Iguazú": 4.9}},
+{"name": "Camping El Ovejero", "kind": "Kamp", "at": [-50.33726, -72.25892], "near": {"El Calafate": 0.5}, "yol": {"El Calafate": 1.0}},
+{"name": "Camping AMSA", "kind": "Kamp", "at": [-50.33954, -72.25868], "near": {"El Calafate": 0.5}, "yol": {"El Calafate": 1.0}},
+{"name": "Camping El Niriguao", "kind": "Kamp ve karavan", "at": [-50.33367, -72.25862], "near": {"El Calafate": 0.7}, "yol": {"El Calafate": 1.2}}
 ]

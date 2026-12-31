@@ -776,5 +776,2005 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Los Angeles",
+  "about": "Hollywood tepeleri, müzeleri, sahilleri ve dünya mutfaklarıyla geniş bir alana yayılan Pasifik metropolü.",
+  "tour": [
+   "The Broad",
+   "Walt Disney Konser Salonu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "The Broad",
+      34.054458,
+      -118.250594,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Griffith Gözlemevi",
+      34.118254,
+      -118.300348,
+      "Müze · The Broad ile arası arabayla 11,2 km."
+     ],
+     [
+      "Hollywood Şöhret Kaldırımı",
+      34.10144,
+      -118.332511,
+      "Gezi noktası · Griffith Gözlemevi ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Walt Disney Konser Salonu",
+      34.055397,
+      -118.249949,
+      "Gezi noktası · The Broad ile arası yürüyerek 320 m."
+     ],
+     [
+      "MOCA Çağdaş Sanat Müzesi",
+      34.053293,
+      -118.250539,
+      "Müze · The Broad ile arası yürüyerek 140 m."
+     ],
+     [
+      "El Pueblo de Los Angeles",
+      34.056851,
+      -118.238556,
+      "Gezi noktası · The Broad ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Angels Flight Füniküleri",
+      34.051136,
+      -118.24989,
+      "Gezi noktası · The Broad ile arası yürüyerek 510 m."
+     ],
+     [
+      "Union Station",
+      34.056074,
+      -118.235799,
+      "Gezi noktası · The Broad ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "La Brea Katran Çukurları",
+      34.063223,
+      -118.356387,
+      "Gezi noktası · The Broad ile arası arabayla 14,7 km."
+     ],
+     [
+      "LACMA",
+      34.063702,
+      -118.358973,
+      "Müze · La Brea Katran Çukurları ile arası yürüyerek 300 m."
+     ],
+     [
+      "Academy Sinema Müzesi",
+      34.063591,
+      -118.360829,
+      "Müze · La Brea Katran Çukurları ile arası yürüyerek 450 m."
+     ],
+     [
+      "Los Angeles Doğa Tarihi Müzesi",
+      34.016972,
+      -118.288768,
+      "Müze · The Broad ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Hollyhock House",
+      34.099968,
+      -118.29436,
+      "Müze · Griffith Gözlemevi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Bradbury Building",
+      34.050537,
+      -118.247866,
+      "Tarihî yapı · The Broad ile arası yürüyerek 780 m."
+     ],
+     [
+      "Japon Amerikalıları Ulusal Müzesi",
+      34.049655,
+      -118.238596,
+      "Müze · The Broad ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Getty Merkezi",
+      34.077273,
+      -118.474137,
+      "Müze · La Brea Katran Çukurları ile arası arabayla 14,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Philippe The Original",
+      34.059674,
+      -118.236941,
+      "Restoran · The Broad ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Cole’s French Dip",
+      34.044834,
+      -118.249558,
+      "Restoran · The Broad ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Bavel",
+      34.041442,
+      -118.232719,
+      "Restoran · The Broad ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Sonoratown",
+      34.041563,
+      -118.252172,
+      "Restoran · The Broad ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Daikokuya",
+      34.049971,
+      -118.240083,
+      "Restoran · The Broad ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Original Pantry",
+      34.046372,
+      -118.262898,
+      "Restoran · The Broad ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Dulce",
+      34.048847,
+      -118.240448,
+      "Fırın · The Broad ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Midori Matcha",
+      34.04996,
+      -118.242078,
+      "Kafe · The Broad ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Bottega Louie",
+      34.047039,
+      -118.256567,
+      "Kafe · The Broad ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "La Huerta",
+      34.050953,
+      -118.248859,
+      "Şekerleme dükkânı · The Broad ile arası yürüyerek 680 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hollywood Yazısı",
+      34.134062,
+      -118.321654,
+      "Seyir noktası · Griffith Gözlemevi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Santa Monica İskelesi",
+      34.009008,
+      -118.497375,
+      "Seyir noktası · La Brea Katran Çukurları ile arası arabayla 16,4 km."
+     ],
+     [
+      "Venice Plajı",
+      33.979866,
+      -118.469401,
+      "Plaj · La Brea Katran Çukurları ile arası arabayla 14,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Griffith Park",
+      34.136036,
+      -118.299593,
+      "Doğa alanı · Griffith Gözlemevi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Echo Park",
+      34.073328,
+      -118.260538,
+      "Park · The Broad ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Grand Park",
+      34.055464,
+      -118.245604,
+      "Park · The Broad ile arası yürüyerek 690 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Central Market",
+      34.050862,
+      -118.248997,
+      "Pazar · The Broad ile arası yürüyerek 630 m."
+     ],
+     [
+      "Weller Court",
+      34.050091,
+      -118.242247,
+      "Alışveriş merkezi · The Broad ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "The Last Bookstore",
+      34.047668,
+      -118.249723,
+      "Kitapçı · The Broad ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Las Vegas",
+  "about": "Neon ışıklı Strip’i, gösterileri ve hemen dışındaki kızıl kayalıklarıyla çölün ortasında bir eğlence kenti.",
+  "tour": [
+   "Bellagio Çeşmeleri",
+   "High Roller Dönme Dolabı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bellagio Çeşmeleri",
+      36.112786,
+      -115.173975,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Sphere",
+      36.121244,
+      -115.162067,
+      "Gezi noktası · Bellagio Çeşmeleri ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Mafya Müzesi",
+      36.172784,
+      -115.141279,
+      "Müze · Fremont Caddesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Neon Müzesi",
+      36.176728,
+      -115.135254,
+      "Müze · Fremont Caddesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Fremont Caddesi",
+      36.170559,
+      -115.143488,
+      "Gezi noktası · Bellagio Çeşmeleri ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Las Vegas Karşılama Tabelası",
+      36.082059,
+      -115.172774,
+      "Gezi noktası · Bellagio Çeşmeleri ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Venetian Gondolları",
+      36.123545,
+      -115.168985,
+      "Gezi noktası · Bellagio Çeşmeleri ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Atom Müzesi",
+      36.11402,
+      -115.148385,
+      "Müze · Bellagio Çeşmeleri ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Omega Mart",
+      36.13234,
+      -115.18192,
+      "Müze · Bellagio Çeşmeleri ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Pinball Müzesi",
+      36.084807,
+      -115.170816,
+      "Müze · Bellagio Çeşmeleri ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Shark Reef Akvaryumu",
+      36.088557,
+      -115.176332,
+      "Müze · Bellagio Çeşmeleri ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Discovery Çocuk Müzesi",
+      36.168699,
+      -115.152583,
+      "Müze · Fremont Caddesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Nevada Eyalet Müzesi",
+      36.172226,
+      -115.190255,
+      "Müze · Fremont Caddesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Las Vegas Doğa Tarihi Müzesi",
+      36.179939,
+      -115.133792,
+      "Müze · Fremont Caddesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Punk Rock Müzesi",
+      36.154336,
+      -115.160637,
+      "Müze · Fremont Caddesi ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bacchanal Buffet",
+      36.115958,
+      -115.176293,
+      "Restoran · Bellagio Çeşmeleri ile arası yürüyerek 530 m."
+     ],
+     [
+      "Battista’s Hole in the Wall",
+      36.115417,
+      -115.168346,
+      "Restoran · Bellagio Çeşmeleri ile arası yürüyerek 970 m."
+     ],
+     [
+      "Mott 32",
+      36.124766,
+      -115.167877,
+      "Restoran · Bellagio Çeşmeleri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Delmonico Steakhouse",
+      36.123156,
+      -115.168696,
+      "Restoran · Bellagio Çeşmeleri ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Crossroads Kitchen",
+      36.134316,
+      -115.167415,
+      "Restoran · Bellagio Çeşmeleri ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Wing Lei",
+      36.125407,
+      -115.165685,
+      "Restoran · Bellagio Çeşmeleri ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Yogurtland",
+      36.127499,
+      -115.169042,
+      "Dondurmacı · Bellagio Çeşmeleri ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Capital One Café",
+      36.127627,
+      -115.169741,
+      "Kafe · Bellagio Çeşmeleri ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "IT’SUGAR",
+      36.127506,
+      -115.170995,
+      "Şekerleme dükkânı · Bellagio Çeşmeleri ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Mothership Coffee",
+      36.160334,
+      -115.151995,
+      "Kafe · Fremont Caddesi ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "High Roller Dönme Dolabı",
+      36.117604,
+      -115.168163,
+      "Seyir noktası · Bellagio Çeşmeleri ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Paris Las Vegas Eyfel Kulesi",
+      36.112467,
+      -115.172136,
+      "Seyir noktası · Bellagio Çeşmeleri ile arası yürüyerek 420 m."
+     ],
+     [
+      "Strat Kulesi",
+      36.147409,
+      -115.15552,
+      "Seyir noktası · Fremont Caddesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Red Rock Kanyonu",
+      36.135568,
+      -115.427925,
+      "Doğa alanı · Fremont Caddesi ile arası arabayla 29,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Flamingo Bahçesi",
+      36.116713,
+      -115.171285,
+      "Bahçe · Bellagio Çeşmeleri ile arası yürüyerek 770 m."
+     ],
+     [
+      "Springs Preserve",
+      36.172319,
+      -115.187459,
+      "Park · Fremont Caddesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Sunset Park",
+      36.065394,
+      -115.113359,
+      "Park · Bellagio Çeşmeleri ile arası arabayla 10,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fashion Show Mall",
+      36.127338,
+      -115.171639,
+      "Alışveriş merkezi · Bellagio Çeşmeleri ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Bauman Rare Books",
+      36.1238,
+      -115.167811,
+      "Kitapçı · Bellagio Çeşmeleri ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Çin Mahallesi Çarşısı",
+      36.125735,
+      -115.196081,
+      "Pazar · Bellagio Çeşmeleri ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Miami",
+  "about": "Art Deco cepheleri, Küba mahallesi, duvar resimleri ve okyanus sahilleriyle Florida’nın sıcak yüzü.",
+  "tour": [
+   "Pérez Sanat Müzesi",
+   "Frost Bilim Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pérez Sanat Müzesi",
+      25.786034,
+      -80.186289,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wynwood Duvarları",
+      25.80119,
+      -80.199705,
+      "Gezi noktası · Pérez Sanat Müzesi ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Frost Bilim Müzesi",
+      25.785255,
+      -80.187845,
+      "Müze · Pérez Sanat Müzesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Vizcaya Müzesi ve Bahçeleri",
+      25.74438,
+      -80.210489,
+      "Müze · Pérez Sanat Müzesi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "HistoryMiami Müzesi",
+      25.774563,
+      -80.196601,
+      "Müze · Pérez Sanat Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Özgürlük Kulesi",
+      25.780291,
+      -80.189712,
+      "Gezi noktası · Pérez Sanat Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Art Deco Müzesi",
+      25.78031,
+      -80.13039,
+      "Müze · South Pointe İskelesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "The Wolfsonian",
+      25.780917,
+      -80.132463,
+      "Müze · South Pointe İskelesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "The Bass",
+      25.797584,
+      -80.130088,
+      "Müze · South Pointe İskelesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Küçük Havana ve Calle Ocho",
+      25.765644,
+      -80.219973,
+      "Gezi noktası · Pérez Sanat Müzesi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Rubell Müzesi",
+      25.798697,
+      -80.214319,
+      "Müze · Pérez Sanat Müzesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "ICA Miami",
+      25.814356,
+      -80.194299,
+      "Müze · Pérez Sanat Müzesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Venetian Havuzu",
+      25.7458,
+      -80.273163,
+      "Gezi noktası · Pérez Sanat Müzesi ile arası arabayla 13,7 km."
+     ],
+     [
+      "Española Way",
+      25.786839,
+      -80.135323,
+      "Gezi noktası · South Pointe İskelesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Coral Gables Müzesi",
+      25.750659,
+      -80.260413,
+      "Müze · Venetian Havuzu ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Versailles Restaurant",
+      25.764989,
+      -80.252768,
+      "Restoran · Venetian Havuzu ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "CVI.CHE 105",
+      25.775441,
+      -80.188466,
+      "Restoran · Pérez Sanat Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Stubborn Seed",
+      25.770132,
+      -80.134892,
+      "Restoran · South Pointe İskelesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Joe’s Stone Crab",
+      25.768408,
+      -80.13524,
+      "Restoran · South Pointe İskelesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Camila’s Restaurant",
+      25.772739,
+      -80.191676,
+      "Restoran · Pérez Sanat Müzesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Papillon",
+      25.777098,
+      -80.188529,
+      "Kafe · Pérez Sanat Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Rigattis Cafe",
+      25.773219,
+      -80.193904,
+      "Kafe · Pérez Sanat Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Segafredo",
+      25.777731,
+      -80.186305,
+      "Kafe · Pérez Sanat Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "La Province",
+      25.774401,
+      -80.189072,
+      "Kafe · Pérez Sanat Müzesi ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "South Beach Plajı",
+      25.774429,
+      -80.133242,
+      "Plaj · South Pointe İskelesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "South Pointe İskelesi",
+      25.763809,
+      -80.130195,
+      "Seyir noktası · Pérez Sanat Müzesi ile arası yürüyerek 9,6 km."
+     ],
+     [
+      "Miami Nehir Yürüyüş Yolu",
+      25.768946,
+      -80.195898,
+      "Seyir noktası · Pérez Sanat Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Virginia Key Plajı",
+      25.737127,
+      -80.155763,
+      "Plaj · Pérez Sanat Müzesi ile arası arabayla 11,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bayfront Park",
+      25.775333,
+      -80.186235,
+      "Park · Pérez Sanat Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Miami Beach Botanik Bahçesi",
+      25.795593,
+      -80.135497,
+      "Plaj · South Pointe İskelesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Flamingo Park",
+      25.783971,
+      -80.137865,
+      "Park · South Pointe İskelesi ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bayside Marketplace",
+      25.778379,
+      -80.186508,
+      "Alışveriş merkezi · Pérez Sanat Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Brickell City Centre",
+      25.7672,
+      -80.193332,
+      "Alışveriş merkezi · Pérez Sanat Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Miami Design District",
+      25.812794,
+      -80.192333,
+      "Alışveriş merkezi · Pérez Sanat Müzesi ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Boston",
+  "about": "Özgürlük Yolu, tuğla mahalleleri, üniversiteleri ve limanıyla Amerika’nın en eski kentlerinden biri.",
+  "tour": [
+   "Eski Eyalet Binası",
+   "Paul Revere Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eski Eyalet Binası",
+      42.35873,
+      -71.057468,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Özgürlük Yolu",
+      42.36426,
+      -71.05904,
+      "Gezi noktası · Eski Eyalet Binası ile arası yürüyerek 790 m."
+     ],
+     [
+      "Paul Revere Evi",
+      42.363734,
+      -71.05369,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 760 m."
+     ],
+     [
+      "Granary Mezarlığı",
+      42.357407,
+      -71.061762,
+      "Gezi noktası · Eski Eyalet Binası ile arası yürüyerek 590 m."
+     ],
+     [
+      "Boston Güzel Sanatlar Müzesi",
+      42.339486,
+      -71.094151,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Isabella Stewart Gardner Müzesi",
+      42.338315,
+      -71.099033,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "USS Constitution",
+      42.372445,
+      -71.056559,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Faneuil Hall",
+      42.360034,
+      -71.056234,
+      "Tarihî yapı · Eski Eyalet Binası ile arası yürüyerek 320 m."
+     ],
+     [
+      "Massachusetts Eyalet Meclisi",
+      42.358602,
+      -71.063875,
+      "Tarihî yapı · Eski Eyalet Binası ile arası yürüyerek 770 m."
+     ],
+     [
+      "Boston Bilim Müzesi",
+      42.367402,
+      -71.070979,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "John F. Kennedy Kütüphanesi",
+      42.316213,
+      -71.033987,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Harvard Sanat Müzeleri",
+      42.374138,
+      -71.114134,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Mapparium",
+      42.345207,
+      -71.086177,
+      "Gezi noktası · Eski Eyalet Binası ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "New England Akvaryumu",
+      42.359206,
+      -71.049275,
+      "Müze · Eski Eyalet Binası ile arası yürüyerek 780 m."
+     ],
+     [
+      "Trinity Kilisesi, Boston",
+      42.350024,
+      -71.075462,
+      "İbadethane · Eski Eyalet Binası ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Union Oyster House",
+      42.361275,
+      -71.056953,
+      "Restoran · Eski Eyalet Binası ile arası yürüyerek 400 m."
+     ],
+     [
+      "Marliave",
+      42.356907,
+      -71.060242,
+      "Restoran · Eski Eyalet Binası ile arası yürüyerek 460 m."
+     ],
+     [
+      "Luke’s Lobster",
+      42.357403,
+      -71.058187,
+      "Restoran · Eski Eyalet Binası ile arası yürüyerek 240 m."
+     ],
+     [
+      "South Street Diner",
+      42.349866,
+      -71.057749,
+      "Restoran · Eski Eyalet Binası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sumiao Hunan Kitchen",
+      42.365873,
+      -71.082114,
+      "Restoran · Eski Eyalet Binası ile arası yürüyerek 2,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffé Vittoria",
+      42.364068,
+      -71.054375,
+      "Kafe · Eski Eyalet Binası ile arası yürüyerek 810 m."
+     ],
+     [
+      "Mike’s Pastry",
+      42.364188,
+      -71.054241,
+      "Fırın · Eski Eyalet Binası ile arası yürüyerek 820 m."
+     ],
+     [
+      "J.P. Licks",
+      42.350691,
+      -71.079194,
+      "Dondurmacı · Eski Eyalet Binası ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Intelligentsia",
+      42.356064,
+      -71.054546,
+      "Kafe · Eski Eyalet Binası ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Acorn Sokağı",
+      42.357532,
+      -71.069244,
+      "Seyir noktası · Eski Eyalet Binası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Boston Liman Yürüyüş Yolu",
+      42.367357,
+      -71.060068,
+      "Seyir noktası · Eski Eyalet Binası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bunker Hill Anıtı",
+      42.376352,
+      -71.060767,
+      "Seyir noktası · Eski Eyalet Binası ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Boston Common",
+      42.355111,
+      -71.065706,
+      "Park · Eski Eyalet Binası ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Boston Public Garden",
+      42.354053,
+      -71.070027,
+      "Park · Eski Eyalet Binası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Kuğu Tekneleri",
+      42.354037,
+      -71.069655,
+      "Park · Eski Eyalet Binası ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Quincy Market",
+      42.360217,
+      -71.054804,
+      "Pazar · Eski Eyalet Binası ile arası yürüyerek 440 m."
+     ],
+     [
+      "Boston Public Market",
+      42.362123,
+      -71.05754,
+      "Pazar · Eski Eyalet Binası ile arası yürüyerek 620 m."
+     ],
+     [
+      "Brattle Book Shop",
+      42.354679,
+      -71.062032,
+      "Kitapçı · Eski Eyalet Binası ile arası yürüyerek 730 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Seattle",
+  "about": "Pazarı, feribotları, kahvesi ve ardındaki karlı dağlarıyla Kuzeybatı Pasifik’in liman kenti.",
+  "tour": [
+   "Pike Place Pazarı",
+   "Seattle Merkez Kütüphanesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pike Place Pazarı",
+      47.60954,
+      -122.341639,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Chihuly Cam Bahçesi",
+      47.620551,
+      -122.350206,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "MoPOP Pop Kültür Müzesi",
+      47.621484,
+      -122.348229,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Seattle Sanat Müzesi",
+      47.607701,
+      -122.338557,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 350 m."
+     ],
+     [
+      "Seattle Merkez Kütüphanesi",
+      47.606688,
+      -122.332663,
+      "Gezi noktası · Pike Place Pazarı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Tarih ve Sanayi Müzesi",
+      47.627511,
+      -122.336751,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Pioneer Meydanı",
+      47.601851,
+      -122.333926,
+      "Gezi noktası · Pike Place Pazarı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Wing Luke Müzesi",
+      47.598246,
+      -122.322871,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Seattle Asya Sanatı Müzesi",
+      47.630298,
+      -122.314202,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Klondike Altın Hücumu Müzesi",
+      47.599381,
+      -122.331864,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Uçuş Müzesi",
+      47.518232,
+      -122.296111,
+      "Müze · Pike Place Pazarı ile arası arabayla 15,3 km."
+     ],
+     [
+      "Ulusal İskandinav Müzesi",
+      47.668298,
+      -122.391836,
+      "Müze · Pike Place Pazarı ile arası yürüyerek 8,6 km."
+     ],
+     [
+      "Ballard Kanal Havuzları",
+      47.666019,
+      -122.397751,
+      "Tarihî yapı · Ulusal İskandinav Müzesi ile arası yürüyerek 720 m."
+     ],
+     [
+      "Yeraltı Seattle Turu",
+      47.602351,
+      -122.333723,
+      "Gezi noktası · Pike Place Pazarı ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Matt’s in the Market",
+      47.608856,
+      -122.340566,
+      "Restoran · Pike Place Pazarı ile arası yürüyerek 120 m."
+     ],
+     [
+      "The Athenian Seafood",
+      47.608815,
+      -122.341299,
+      "Restoran · Pike Place Pazarı ile arası yürüyerek 340 m."
+     ],
+     [
+      "Post Alley Pizza",
+      47.60572,
+      -122.338135,
+      "Restoran · Pike Place Pazarı ile arası yürüyerek 580 m."
+     ],
+     [
+      "Purple Cafe",
+      47.607964,
+      -122.334907,
+      "Restoran · Pike Place Pazarı ile arası yürüyerek 730 m."
+     ],
+     [
+      "Musubi Kai",
+      47.608074,
+      -122.338876,
+      "Restoran · Pike Place Pazarı ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Crumpet Shop",
+      47.608968,
+      -122.34039,
+      "Kafe · Pike Place Pazarı ile arası yürüyerek 150 m."
+     ],
+     [
+      "Honor Coffee & Tea",
+      47.608063,
+      -122.336577,
+      "Kafe · Pike Place Pazarı ile arası yürüyerek 570 m."
+     ],
+     [
+      "Ladro",
+      47.607076,
+      -122.337201,
+      "Kafe · Pike Place Pazarı ile arası yürüyerek 540 m."
+     ],
+     [
+      "Fran’s Chocolates",
+      47.607636,
+      -122.339196,
+      "Şekerleme dükkânı · Pike Place Pazarı ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Space Needle",
+      47.620506,
+      -122.349304,
+      "Seyir noktası · Pike Place Pazarı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Smith Tower",
+      47.602021,
+      -122.331868,
+      "Seyir noktası · Pike Place Pazarı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kerry Park",
+      47.629363,
+      -122.359895,
+      "Seyir noktası · Pike Place Pazarı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Seattle Dönme Dolabı",
+      47.606167,
+      -122.3425,
+      "Seyir noktası · Pike Place Pazarı ile arası yürüyerek 670 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Olimpik Heykel Parkı",
+      47.616341,
+      -122.355583,
+      "Park · Pike Place Pazarı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Seattle Japon Bahçesi",
+      47.629874,
+      -122.297151,
+      "Bahçe · Pike Place Pazarı ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Gas Works Park",
+      47.645764,
+      -122.335126,
+      "Park · Ulusal İskandinav Müzesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Discovery Park",
+      47.660833,
+      -122.416287,
+      "Park · Ulusal İskandinav Müzesi ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Metsker Maps of Seattle",
+      47.609131,
+      -122.340531,
+      "Kitapçı · Pike Place Pazarı ile arası yürüyerek 130 m."
+     ],
+     [
+      "Left Bank Books",
+      47.608878,
+      -122.340419,
+      "Kitapçı · Pike Place Pazarı ile arası yürüyerek 140 m."
+     ],
+     [
+      "Elliott Bay Book Company",
+      47.614666,
+      -122.319677,
+      "Kitapçı · Pike Place Pazarı ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Diego",
+  "about": "Balboa Parkı, sahil kasabaları, deniz müzeleri ve yıl boyu ılıman havasıyla Kaliforniya’nın güney ucu.",
+  "tour": [
+   "USS Midway Müzesi",
+   "San Diego Denizcilik Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "USS Midway Müzesi",
+      32.713761,
+      -117.175114,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "San Diego Denizcilik Müzesi",
+      32.720821,
+      -117.174156,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "San Diego Hayvanat Bahçesi",
+      32.735857,
+      -117.150982,
+      "Hayvanat bahçesi · USS Midway Müzesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "San Diego Sanat Müzesi",
+      32.732169,
+      -117.15045,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Mingei Müzesi",
+      32.731012,
+      -117.151031,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "San Diego Doğa Tarihi Müzesi",
+      32.732082,
+      -117.147366,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Museum of Us",
+      32.731536,
+      -117.152488,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "San Diego Hava ve Uzay Müzesi",
+      32.726238,
+      -117.154389,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "İspanyol Köyü Sanat Merkezi",
+      32.733707,
+      -117.147554,
+      "Gezi noktası · USS Midway Müzesi ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Gaslamp Müzesi",
+      32.710565,
+      -117.160651,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Whaley Evi",
+      32.752823,
+      -117.194614,
+      "Müze · USS Midway Müzesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Eski Kent Tarih Parkı",
+      32.754346,
+      -117.197856,
+      "Gezi noktası · USS Midway Müzesi ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Botanik Binası",
+      32.732506,
+      -117.149234,
+      "Gezi noktası · USS Midway Müzesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "San Diego de Alcalá Misyonu",
+      32.78484,
+      -117.106312,
+      "İbadethane · USS Midway Müzesi ile arası arabayla 15,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gaslamp Fish House",
+      32.715536,
+      -117.160873,
+      "Restoran · USS Midway Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Crab Hut",
+      32.715855,
+      -117.159791,
+      "Restoran · USS Midway Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Tacos El Gordo",
+      32.713473,
+      -117.15993,
+      "Restoran · USS Midway Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Lucy’s Taco Shop",
+      32.716549,
+      -117.164019,
+      "Restoran · USS Midway Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Fogo de Chão",
+      32.71244,
+      -117.159421,
+      "Restoran · USS Midway Müzesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Old Gallery Coffee House",
+      32.717692,
+      -117.158702,
+      "Kafe · USS Midway Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Chiefy Cafe",
+      32.713056,
+      -117.159072,
+      "Kafe · USS Midway Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Ghirardelli",
+      32.712191,
+      -117.15994,
+      "Dondurmacı · USS Midway Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Dallmann Fine Chocolate",
+      32.710962,
+      -117.16997,
+      "Şekerleme dükkânı · USS Midway Müzesi ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cabrillo Ulusal Anıtı",
+      32.67233,
+      -117.241468,
+      "Seyir noktası · USS Midway Müzesi ile arası arabayla 14,5 km."
+     ],
+     [
+      "Coronado Plajı",
+      32.683545,
+      -117.187504,
+      "Plaj · USS Midway Müzesi ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Sunset Cliffs Kayalıkları",
+      32.717772,
+      -117.255149,
+      "Seyir noktası · USS Midway Müzesi ile arası arabayla 10,9 km."
+     ],
+     [
+      "La Jolla Cove",
+      32.850447,
+      -117.272987,
+      "Plaj · USS Midway Müzesi ile arası arabayla 22,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Balboa Park",
+      32.731644,
+      -117.145953,
+      "Park · USS Midway Müzesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Japon Dostluk Bahçesi",
+      32.729558,
+      -117.149335,
+      "Bahçe · USS Midway Müzesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Waterfront Park",
+      32.722042,
+      -117.1721,
+      "Park · USS Midway Müzesi ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Little Italy",
+      32.723457,
+      -117.168398,
+      "Alışveriş · USS Midway Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Seaport Market",
+      32.708574,
+      -117.169024,
+      "Hediyelik eşya · USS Midway Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Upstart Crow",
+      32.709003,
+      -117.169869,
+      "Kitapçı · USS Midway Müzesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Philadelphia",
+  "about": "Bağımsızlık Bildirgesi’nin imzalandığı, tarih ve sanat müzeleriyle dolu, sandviçiyle meşhur kent.",
+  "tour": [
+   "Bağımsızlık Salonu",
+   "Philadelphia Belediye Binası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bağımsızlık Salonu",
+      39.948904,
+      -75.150028,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Özgürlük Çanı",
+      39.949465,
+      -75.150282,
+      "Gezi noktası · Bağımsızlık Salonu ile arası yürüyerek 310 m."
+     ],
+     [
+      "Philadelphia Sanat Müzesi",
+      39.965676,
+      -75.181057,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Rocky Merdivenleri",
+      39.964945,
+      -75.18008,
+      "Gezi noktası · Bağımsızlık Salonu ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Barnes Vakfı",
+      39.960621,
+      -75.172735,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Rodin Müzesi, Philadelphia",
+      39.961929,
+      -75.173951,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Eastern State Hapishanesi",
+      39.968342,
+      -75.172662,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Elfreth’s Alley",
+      39.952772,
+      -75.142381,
+      "Gezi noktası · Bağımsızlık Salonu ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Philadelphia Sihirli Bahçeleri",
+      39.942752,
+      -75.1594,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Franklin Enstitüsü",
+      39.958275,
+      -75.173123,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Amerikan Devrimi Müzesi",
+      39.948371,
+      -75.145845,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 540 m."
+     ],
+     [
+      "Betsy Ross Evi",
+      39.952284,
+      -75.144636,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 990 m."
+     ],
+     [
+      "Mütter Müzesi",
+      39.953275,
+      -75.176547,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Penn Müzesi",
+      39.949188,
+      -75.191435,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Pensilvanya Güzel Sanatlar Akademisi",
+      39.955238,
+      -75.163667,
+      "Müze · Bağımsızlık Salonu ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Philadelphia Belediye Binası",
+      39.953036,
+      -75.163538,
+      "Tarihî yapı · Bağımsızlık Salonu ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pat’s King of Steaks",
+      39.933193,
+      -75.159253,
+      "Restoran · Bağımsızlık Salonu ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Vedge",
+      39.947902,
+      -75.161387,
+      "Restoran · Bağımsızlık Salonu ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "El Vez",
+      39.949702,
+      -75.161896,
+      "Restoran · Bağımsızlık Salonu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Oyster House",
+      39.950302,
+      -75.166539,
+      "Restoran · Bağımsızlık Salonu ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Amma’s South Indian",
+      39.951068,
+      -75.166394,
+      "Restoran · Bağımsızlık Salonu ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bower Cafe",
+      39.94909,
+      -75.161311,
+      "Kafe · Bağımsızlık Salonu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Dilworth Park Café",
+      39.953206,
+      -75.164376,
+      "Kafe · Bağımsızlık Salonu ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Saxbys",
+      39.962427,
+      -75.166237,
+      "Kafe · Bağımsızlık Salonu ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Mueller Chocolate",
+      39.953025,
+      -75.159273,
+      "Şekerleme dükkânı · Bağımsızlık Salonu ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "One Liberty Observation Deck",
+      39.952604,
+      -75.168391,
+      "Seyir noktası · Bağımsızlık Salonu ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Race Street Pier",
+      39.953098,
+      -75.138662,
+      "Seyir noktası · Bağımsızlık Salonu ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Boathouse Row",
+      39.969395,
+      -75.18716,
+      "Seyir noktası · Bağımsızlık Salonu ile arası yürüyerek 4,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rittenhouse Square",
+      39.949479,
+      -75.171888,
+      "Park · Bağımsızlık Salonu ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Washington Meydanı",
+      39.947047,
+      -75.152317,
+      "Park · Bağımsızlık Salonu ile arası yürüyerek 320 m."
+     ],
+     [
+      "Shofuso Japon Evi ve Bahçesi",
+      39.981296,
+      -75.212779,
+      "Bahçe · Bağımsızlık Salonu ile arası yürüyerek 7,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Reading Terminal Market",
+      39.953148,
+      -75.159048,
+      "Pazar · Bağımsızlık Salonu ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "İtalyan Pazarı",
+      39.939009,
+      -75.157835,
+      "Pazar · Bağımsızlık Salonu ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "The Shops at Liberty Place",
+      39.951873,
+      -75.167899,
+      "Alışveriş merkezi · Bağımsızlık Salonu ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Honolulu",
+  "about": "Waikiki sahili, volkanik kraterleri ve kraliyet sarayıyla Hawaii’nin başkenti.",
+  "tour": [
+   "Iolani Sarayı",
+   "Misyon Evleri Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Iolani Sarayı",
+      21.306815,
+      -157.858765,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bishop Müzesi",
+      21.333015,
+      -157.870849,
+      "Müze · Iolani Sarayı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Honolulu Sanat Müzesi",
+      21.304156,
+      -157.848572,
+      "Müze · Iolani Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Kawaiahaʻo Kilisesi",
+      21.304346,
+      -157.857816,
+      "İbadethane · Iolani Sarayı ile arası yürüyerek 400 m."
+     ],
+     [
+      "Misyon Evleri Müzesi",
+      21.303794,
+      -157.856788,
+      "Müze · Iolani Sarayı ile arası yürüyerek 490 m."
+     ],
+     [
+      "Kraliçe Emma Yazlık Sarayı",
+      21.335825,
+      -157.839468,
+      "Müze · Iolani Sarayı ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "USS Arizona Anıtı",
+      21.36484,
+      -157.950163,
+      "Gezi noktası · Pearl Harbor ziyaretçi merkezinden tekneyle gidilir."
+     ],
+     [
+      "USS Bowfin Denizaltısı",
+      21.368735,
+      -157.939457,
+      "Müze · Iolani Sarayı ile arası arabayla 14,6 km."
+     ],
+     [
+      "Shangri La",
+      21.256933,
+      -157.794907,
+      "Müze · Diamond Head Krateri ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Capitol Modern",
+      21.308862,
+      -157.858257,
+      "Müze · Iolani Sarayı ile arası yürüyerek 320 m."
+     ],
+     [
+      "Hawaii Ordu Müzesi",
+      21.278991,
+      -157.83386,
+      "Müze · Diamond Head Krateri ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Aloha Kulesi",
+      21.30706,
+      -157.866012,
+      "Tarihî yapı · Iolani Sarayı ile arası yürüyerek 970 m."
+     ],
+     [
+      "Waikiki Akvaryumu",
+      21.265675,
+      -157.821717,
+      "Müze · Diamond Head Krateri ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Helena’s Hawaiian Food",
+      21.330886,
+      -157.865245,
+      "Restoran · Iolani Sarayı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Yanagi Sushi",
+      21.300884,
+      -157.854055,
+      "Restoran · Iolani Sarayı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Bac Nam",
+      21.300125,
+      -157.845388,
+      "Restoran · Iolani Sarayı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Rainbow Drive-In",
+      21.275954,
+      -157.81456,
+      "Restoran · Diamond Head Krateri ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Kyung’s Seafood",
+      21.299122,
+      -157.842591,
+      "Restoran · Iolani Sarayı ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Patisserie La Palme D’Or",
+      21.291717,
+      -157.843715,
+      "Fırın · Iolani Sarayı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Liliha Bakery",
+      21.290586,
+      -157.841298,
+      "Kafe · Iolani Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Lonohana Chocolate",
+      21.298127,
+      -157.86137,
+      "Şekerleme dükkânı · Iolani Sarayı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Nalu Health Bar",
+      21.293285,
+      -157.850665,
+      "Kafe · Iolani Sarayı ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Diamond Head Krateri",
+      21.259752,
+      -157.811677,
+      "Tepe · Iolani Sarayı ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Waikiki Plajı",
+      21.274519,
+      -157.825471,
+      "Plaj · Diamond Head Krateri ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Manoa Şelalesi",
+      21.342232,
+      -157.799343,
+      "Seyir noktası · Iolani Sarayı ile arası yürüyerek 10,0 km."
+     ],
+     [
+      "Nuʻuanu Pali Seyir Noktası",
+      21.367009,
+      -157.793017,
+      "Seyir noktası · Manoa Şelalesi ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Hanauma Koyu",
+      21.269621,
+      -157.693806,
+      "Plaj · Manoa Şelalesi ile arası arabayla 21,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ala Moana Beach Park",
+      21.288631,
+      -157.847878,
+      "Plaj · Iolani Sarayı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Foster Botanik Bahçesi",
+      21.316387,
+      -157.85779,
+      "Bahçe · Iolani Sarayı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Kapiʻolani Parkı",
+      21.271139,
+      -157.82196,
+      "Park · Diamond Head Krateri ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Lyon Arboretumu",
+      21.333382,
+      -157.803387,
+      "Bahçe · Manoa Şelalesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ala Moana Center",
+      21.291303,
+      -157.843672,
+      "Alışveriş merkezi · Iolani Sarayı ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "South Shore Market",
+      21.293402,
+      -157.851266,
+      "Alışveriş merkezi · Iolani Sarayı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Kakaʻako Çiftçi Pazarı",
+      21.294617,
+      -157.858742,
+      "Pazar · Iolani Sarayı ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

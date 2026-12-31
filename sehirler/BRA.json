@@ -954,5 +954,499 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Florianópolis",
+  "about": "Kırktan fazla plajı, lagünü ve Azor mirası köyleriyle Brezilya’nın güneyinde bir ada kenti.",
+  "tour": [
+   "Florianópolis Katedrali",
+   "Santa Catarina Tarih Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Florianópolis Katedrali",
+      -27.596436,
+      -48.54928,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hercílio Luz Köprüsü",
+      -27.593922,
+      -48.565963,
+      "Tarihî yapı · Florianópolis Katedrali ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Santa Catarina Tarih Müzesi",
+      -27.596885,
+      -48.550275,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 170 m."
+     ],
+     [
+      "Victor Meirelles Müzesi",
+      -27.597997,
+      -48.548923,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Eski Gümrük Binası",
+      -27.597636,
+      -48.55184,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Rosário Kilisesi, Florianópolis",
+      -27.595142,
+      -48.549453,
+      "İbadethane · Florianópolis Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "Santana Kalesi Silah Müzesi",
+      -27.593037,
+      -48.563257,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Arkeoloji ve Etnoloji Müzesi",
+      -27.602345,
+      -48.523926,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Santa Catarina Sanat Müzesi",
+      -27.577802,
+      -48.525852,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "TAMAR Kaplumbağa Merkezi",
+      -27.572084,
+      -48.427776,
+      "Gezi noktası · Florianópolis Katedrali ile arası arabayla 21,6 km."
+     ],
+     [
+      "Ponta Grossa Kalesi",
+      -27.431535,
+      -48.517905,
+      "Müze · Florianópolis Katedrali ile arası arabayla 26,4 km."
+     ],
+     [
+      "Santa Catarina Okul Müzesi",
+      -27.598023,
+      -48.5484,
+      "Müze · Florianópolis Katedrali ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Silvestre",
+      -27.596583,
+      -48.55386,
+      "Restoran · Florianópolis Katedrali ile arası yürüyerek 640 m."
+     ],
+     [
+      "Colher de Pau",
+      -27.597195,
+      -48.552764,
+      "Restoran · Florianópolis Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "Mozza Pizzeria",
+      -27.591645,
+      -48.549437,
+      "Restoran · Florianópolis Katedrali ile arası yürüyerek 660 m."
+     ],
+     [
+      "Casa na Brasa",
+      -27.595821,
+      -48.555001,
+      "Restoran · Florianópolis Katedrali ile arası yürüyerek 760 m."
+     ],
+     [
+      "Restaurante Vida",
+      -27.594548,
+      -48.547566,
+      "Restoran · Florianópolis Katedrali ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Floripa Pão e Café",
+      -27.597898,
+      -48.554881,
+      "Kafe · Florianópolis Katedrali ile arası yürüyerek 840 m."
+     ],
+     [
+      "Stazione Café",
+      -27.597354,
+      -48.553172,
+      "Kafe · Florianópolis Katedrali ile arası yürüyerek 580 m."
+     ],
+     [
+      "Bendito Fruto",
+      -27.594432,
+      -48.551273,
+      "Kafe · Florianópolis Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Recanto dos Pães",
+      -27.598392,
+      -48.549638,
+      "Kafe · Florianópolis Katedrali ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Joaquina Plajı",
+      -27.63352,
+      -48.453234,
+      "Plaj · Florianópolis Katedrali ile arası arabayla 18,0 km."
+     ],
+     [
+      "Campeche Plajı",
+      -27.688486,
+      -48.483111,
+      "Plaj · Florianópolis Katedrali ile arası arabayla 15,3 km."
+     ],
+     [
+      "Lagoa da Conceição",
+      -27.600911,
+      -48.48131,
+      "Seyir noktası · Florianópolis Katedrali ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Mole Plajı",
+      -27.602142,
+      -48.432966,
+      "Plaj · Florianópolis Katedrali ile arası arabayla 18,1 km."
+     ],
+     [
+      "Moçambique Plajı",
+      -27.525267,
+      -48.414236,
+      "Plaj · Florianópolis Katedrali ile arası arabayla 27,8 km."
+     ],
+     [
+      "Matadeiro Plajı",
+      -27.754586,
+      -48.498637,
+      "Plaj · Florianópolis Katedrali ile arası arabayla 22,3 km."
+     ],
+     [
+      "Beira-Mar İskelesi",
+      -27.586628,
+      -48.557177,
+      "Seyir noktası · Florianópolis Katedrali ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "XV de Novembro Meydanı",
+      -27.597524,
+      -48.549792,
+      "Park · Florianópolis Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Parque da Luz",
+      -27.592508,
+      -48.560443,
+      "Park · Florianópolis Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Florianópolis Botanik Bahçesi",
+      -27.579594,
+      -48.507656,
+      "Bahçe · Florianópolis Katedrali ile arası yürüyerek 7,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Florianópolis Belediye Pazarı",
+      -27.597339,
+      -48.552772,
+      "Pazar · Florianópolis Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "Sebos Mafalda",
+      -27.598248,
+      -48.548997,
+      "Kitapçı · Florianópolis Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Pé de Moleque",
+      -27.596404,
+      -48.550551,
+      "Şekerleme dükkânı · Florianópolis Katedrali ile arası yürüyerek 180 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Recife",
+  "about": "Nehir ağızları, köprüleri, sömürge kiliseleri ve bitişiğindeki Olinda ile Brezilya’nın kuzeydoğusu.",
+  "tour": [
+   "Paço do Frevo",
+   "Altın Şapel"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Paço do Frevo",
+      -8.061472,
+      -34.871596,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cais do Sertão Müzesi",
+      -8.060653,
+      -34.870083,
+      "Müze · Paço do Frevo ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Altın Şapel",
+      -8.06252,
+      -34.877397,
+      "İbadethane · Paço do Frevo ile arası yürüyerek 870 m."
+     ],
+     [
+      "Kahal Zur Israel Sinagogu",
+      -8.061757,
+      -34.871404,
+      "İbadethane · Paço do Frevo ile arası yürüyerek 90 m."
+     ],
+     [
+      "Santa Isabel Tiyatrosu",
+      -8.060697,
+      -34.878389,
+      "Gezi noktası · Paço do Frevo ile arası yürüyerek 880 m."
+     ],
+     [
+      "Cinco Pontas Kalesi",
+      -8.071736,
+      -34.880883,
+      "Müze · Paço do Frevo ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Brum Kalesi",
+      -8.052842,
+      -34.870882,
+      "Müze · Paço do Frevo ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "São Pedro dos Clérigos Kilisesi",
+      -8.067511,
+      -34.879314,
+      "İbadethane · Paço do Frevo ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Madre de Deus Kilisesi",
+      -8.064273,
+      -34.873916,
+      "İbadethane · Paço do Frevo ile arası yürüyerek 520 m."
+     ],
+     [
+      "Carmo Bazilikası",
+      -8.066026,
+      -34.88002,
+      "İbadethane · Paço do Frevo ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Dev Kuklalar Müzesi, Recife",
+      -8.061986,
+      -34.871521,
+      "Müze · Paço do Frevo ile arası yürüyerek 120 m."
+     ],
+     [
+      "Ricardo Brennand Enstitüsü",
+      -8.055591,
+      -34.959014,
+      "Müze · Paço do Frevo ile arası arabayla 12,8 km."
+     ],
+     [
+      "Francisco Brennand Seramik Atölyesi",
+      -8.052464,
+      -34.974199,
+      "Müze · Ricardo Brennand Enstitüsü ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Kuzeydoğu İnsanı Müzesi",
+      -8.030897,
+      -34.925436,
+      "Müze · Ricardo Brennand Enstitüsü ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Pernambuco Kutsal Sanat Müzesi",
+      -8.013335,
+      -34.850257,
+      "Müze · Paço do Frevo ile arası yürüyerek 8,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bodega de Velo",
+      -8.062759,
+      -34.873076,
+      "Restoran · Paço do Frevo ile arası yürüyerek 270 m."
+     ],
+     [
+      "Seu Boteco",
+      -8.063759,
+      -34.871304,
+      "Restoran · Paço do Frevo ile arası yürüyerek 370 m."
+     ],
+     [
+      "Armazem Rio Branco",
+      -8.062801,
+      -34.872881,
+      "Restoran · Paço do Frevo ile arası yürüyerek 210 m."
+     ],
+     [
+      "Casa dos Banhos",
+      -8.069846,
+      -34.871822,
+      "Restoran · Paço do Frevo ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Capitão Lima",
+      -8.054151,
+      -34.877777,
+      "Restoran · Paço do Frevo ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Babylon Station",
+      -8.065183,
+      -34.873645,
+      "Kafe · Paço do Frevo ile arası yürüyerek 590 m."
+     ],
+     [
+      "Café do Brejo",
+      -8.054546,
+      -34.877189,
+      "Kafe · Paço do Frevo ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Cacau Show",
+      -8.062963,
+      -34.872266,
+      "Şekerleme dükkânı · Paço do Frevo ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Alto da Sé, Olinda",
+      -8.013572,
+      -34.850306,
+      "Seyir noktası · Paço do Frevo ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Boa Viagem Plajı",
+      -8.125896,
+      -34.896274,
+      "Plaj · Paço do Frevo ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Marco Zero",
+      -8.063152,
+      -34.870829,
+      "Seyir noktası · Paço do Frevo ile arası yürüyerek 420 m."
+     ],
+     [
+      "Recife Deniz Feneri",
+      -8.054546,
+      -34.865286,
+      "Deniz feneri · Paço do Frevo ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jaqueira Parkı",
+      -8.036906,
+      -34.904822,
+      "Park · Paço do Frevo ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Cumhuriyet Meydanı, Recife",
+      -8.060999,
+      -34.876851,
+      "Park · Paço do Frevo ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Recife Botanik Bahçesi",
+      -8.076254,
+      -34.959739,
+      "Bahçe · Ricardo Brennand Enstitüsü ile kuş uçuşu yaklaşık 2,3 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kültür Evi Çarşısı",
+      -8.066131,
+      -34.883303,
+      "Alışveriş · Paço do Frevo ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "São José Pazarı",
+      -8.068471,
+      -34.877684,
+      "Pazar · Paço do Frevo ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Pernambuco El Sanatları Merkezi",
+      -8.062268,
+      -34.870695,
+      "Hediyelik eşya · Paço do Frevo ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -20,7 +20,8 @@ SERVER = 'https://routing.openstreetmap.de/routed-foot/table/v1/foot/'
 ROADS = 'https://routing.openstreetmap.de/routed-car/table/v1/driving/'
 FAR = 400  # Yola bundan (m) uzak durak için yol mesafesi yanıltır, boş bırakılır.
 FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve patikaya araba giremez.
-CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
+CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD', 'GBR', 'USA', 'CAN', 'MEX', 'BRA', 'ARG', 'JPN', 'CHN',
+        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
 DRIVE = 10000  # Kimse bundan (m) uzağa yürümez.
 LONG = 3000  # Yürüyerek bundan (m) uzaksa durağa daha yakın bir komşu aranır.
 DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası (?:yürüyerek|arabayla) [\d,]+ k?m)\.')
@@ -167,6 +168,9 @@ def describe(groups, m, drives=None, need=None):
             road = (drives or {}).get('%d-%d' % (i, near))
             if road:
                 place[3] = place[3][:found.start()] + found[1] + names[near] + ' ile arası arabayla ' + told(road) + '.' + place[3][found.end():]
+                continue
+            if drives is not None:  # Yaya köprüsü, feribot veya büyük dolanma: ne yürünür ne arabayla ölçülür.
+                place[3] = place[3][:found.start()] + found[1] + names[near] + ' ile kuş uçuşu yaklaşık ' + told(air(places[i][1:3], places[near][1:3])) + ' mesafede.' + place[3][found.end():]
                 continue
         if away is not None:
             place[3] = place[3][:found.start()] + found[1] + names[near] + ' ile arası yürüyerek ' + told(away) + '.' + place[3][found.end():]

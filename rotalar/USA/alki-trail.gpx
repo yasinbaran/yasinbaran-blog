@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Alki Trail</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Alki Trail</name><src>https://www.openstreetmap.org/relation/6553975</src><trkseg>
+<trkpt lat="47.57180" lon="-122.37044"/>
+<trkpt lat="47.57187" lon="-122.37059"/>
+<trkpt lat="47.57619" lon="-122.37102"/>
+<trkpt lat="47.57703" lon="-122.37135"/>
+<trkpt lat="47.57872" lon="-122.37231"/>
+<trkpt lat="47.57912" lon="-122.37240"/>
+<trkpt lat="47.58025" lon="-122.37232"/>
+<trkpt lat="47.58105" lon="-122.37259"/>
+<trkpt lat="47.58211" lon="-122.37310"/>
+<trkpt lat="47.58370" lon="-122.37441"/>
+<trkpt lat="47.58601" lon="-122.37649"/>
+<trkpt lat="47.58821" lon="-122.37960"/>
+<trkpt lat="47.58835" lon="-122.37961"/>
+<trkpt lat="47.58882" lon="-122.38033"/>
+<trkpt lat="47.58888" lon="-122.38054"/>
+<trkpt lat="47.58944" lon="-122.38125"/>
+<trkpt lat="47.58988" lon="-122.38158"/>
+<trkpt lat="47.59053" lon="-122.38187"/>
+<trkpt lat="47.59062" lon="-122.38199"/>
+<trkpt lat="47.59417" lon="-122.38360"/>
+<trkpt lat="47.59456" lon="-122.38394"/>
+<trkpt lat="47.59488" lon="-122.38442"/>
+<trkpt lat="47.59499" lon="-122.38466"/>
+<trkpt lat="47.59522" lon="-122.38565"/>
+<trkpt lat="47.59525" lon="-122.38666"/>
+<trkpt lat="47.59504" lon="-122.38762"/>
+<trkpt lat="47.59396" lon="-122.38984"/>
+<trkpt lat="47.59365" lon="-122.39033"/>
+<trkpt lat="47.59072" lon="-122.39286"/>
+<trkpt lat="47.58288" lon="-122.40195"/>
+<trkpt lat="47.58188" lon="-122.40402"/>
+<trkpt lat="47.57963" lon="-122.40919"/>
+<trkpt lat="47.57772" lon="-122.41587"/>
+<trkpt lat="47.57761" lon="-122.41592"/>
+</trkseg></trk>
+</gpx>

@@ -27,5 +27,20 @@
 {"name": "Brighton Beachfront Holiday Park", "kind": "Karavan", "at": [-35.03703, 138.51687], "near": {"Adelaide": 14.6}, "yol": {"Adelaide": 18.9}},
 {"name": "Belair National Park Caravan Park", "kind": "Kamp", "at": [-35.01148, 138.63462], "near": {"Adelaide": 10.0}, "yol": {"Adelaide": 12.6}},
 {"name": "Levi Park Caravan Park", "kind": "Karavan", "at": [-34.89048, 138.62664], "near": {"Adelaide": 4.5}, "yol": {"Adelaide": 5.9}},
-{"name": "Adelaide Caravan Park", "kind": "Karavan", "at": [-34.909, 138.61483], "near": {"Adelaide": 2.2}, "yol": {"Adelaide": 3.2}}
+{"name": "Adelaide Caravan Park", "kind": "Karavan", "at": [-34.909, 138.61483], "near": {"Adelaide": 2.2}, "yol": {"Adelaide": 3.2}},
+{"name": "Cairns Sunland Leisure Park", "kind": "Karavan", "at": [-16.91706, 145.73926], "near": {"Cairns": 3.5}, "yol": {"Cairns": 5.2}},
+{"name": "Cool Waters Holiday Park", "kind": "Karavan", "at": [-16.90401, 145.70803], "near": {"Cairns": 7.0}, "yol": {"Cairns": 8.5}},
+{"name": "Crystal Cascades Holiday Park", "kind": "Karavan", "at": [-16.92696, 145.69642], "near": {"Cairns": 8.1}, "yol": {"Cairns": 14.8}},
+{"name": "Lake Placid Tourist Park", "kind": "Kamp ve karavan", "at": [-16.86881, 145.67482], "near": {"Cairns": 11.7}, "yol": {"Cairns": 15.3}},
+{"name": "Cairns Coconut Holiday Resort", "kind": "Karavan", "at": [-16.96951, 145.74347], "near": {"Cairns": 6.4}, "yol": {"Cairns": 8.1}},
+{"name": "Hobart Showground Motorhome Park", "kind": "Karavan", "at": [-42.82956, 147.28608], "near": {"Hobart": 7.0}, "yol": {"Hobart": 8.6}},
+{"name": "Discovery Parks Hobart", "kind": "Karavan", "at": [-42.81485, 147.33756], "near": {"Hobart": 7.6}, "yol": {"Hobart": 10.3}},
+{"name": "BIG4 Hobart Airport Tourist Park", "kind": "Karavan", "at": [-42.83123, 147.49372], "near": {"Hobart": 14.5}, "yol": {"Hobart": 17.5}},
+{"name": "Barilla Holiday Park", "kind": "Karavan", "at": [-42.83265, 147.44534], "near": {"Hobart": 10.9}, "yol": {"Hobart": 13.3}},
+{"name": "Richmond Caravan Park", "kind": "Karavan", "at": [-42.7373, 147.42535], "near": {"Hobart": 18.0}, "yol": {"Hobart": 26.7}},
+{"name": "Alivio Tourist Park", "kind": "Karavan", "at": [-35.25699, 149.10511], "near": {"Canberra": 4.6}, "yol": {"Canberra": 6.8}},
+{"name": "Canberra Holiday Village", "kind": "Karavan", "at": [-35.33389, 149.1634], "near": {"Canberra": 5.5}, "yol": {"Canberra": 7.2}},
+{"name": "Exhibition Park Campground", "kind": "Kamp ve karavan", "at": [-35.22984, 149.1453], "near": {"Canberra": 7.1}, "yol": {"Canberra": 7.8}},
+{"name": "Capital Country Holiday Park", "kind": "Karavan", "at": [-35.19759, 149.22605], "near": {"Canberra": 13.7}, "yol": {"Canberra": 16.4}},
+{"name": "Cotter Campground", "kind": "Kamp ve karavan", "at": [-35.32593, 148.94764], "near": {"Canberra": 16.9}, "yol": {"Canberra": 21.9}}
 ]

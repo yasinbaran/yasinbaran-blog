@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Rocky Mountain Legacy Trail</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Rocky Mountain Legacy Trail</name><src>https://www.openstreetmap.org/relation/9759244</src><trkseg>
+<trkpt lat="51.16920" lon="-115.65551"/>
+<trkpt lat="51.16914" lon="-115.65528"/>
+<trkpt lat="51.16919" lon="-115.65511"/>
+<trkpt lat="51.17072" lon="-115.65380"/>
+<trkpt lat="51.17112" lon="-115.65279"/>
+<trkpt lat="51.17255" lon="-115.65054"/>
+<trkpt lat="51.17280" lon="-115.65003"/>
+<trkpt lat="51.17289" lon="-115.64943"/>
+<trkpt lat="51.17346" lon="-115.64849"/>
+<trkpt lat="51.17402" lon="-115.64728"/>
+<trkpt lat="51.17473" lon="-115.64516"/>
+<trkpt lat="51.17510" lon="-115.64441"/>
+<trkpt lat="51.17535" lon="-115.64366"/>
+<trkpt lat="51.17550" lon="-115.64266"/>
+<trkpt lat="51.17512" lon="-115.64220"/>
+<trkpt lat="51.17485" lon="-115.64170"/>
+<trkpt lat="51.17453" lon="-115.64008"/>
+<trkpt lat="51.17452" lon="-115.63909"/>
+<trkpt lat="51.17475" lon="-115.63810"/>
+<trkpt lat="51.17544" lon="-115.63650"/>
+<trkpt lat="51.17651" lon="-115.63558"/>
+<trkpt lat="51.17670" lon="-115.63534"/>
+<trkpt lat="51.17683" lon="-115.63499"/>
+<trkpt lat="51.17690" lon="-115.63418"/>
+<trkpt lat="51.17674" lon="-115.63292"/>
+<trkpt lat="51.17673" lon="-115.63109"/>
+<trkpt lat="51.17697" lon="-115.62936"/>
+<trkpt lat="51.17708" lon="-115.62784"/>
+<trkpt lat="51.17735" lon="-115.62624"/>
+<trkpt lat="51.17729" lon="-115.62464"/>
+<trkpt lat="51.17733" lon="-115.62407"/>
+<trkpt lat="51.17798" lon="-115.62192"/>
+<trkpt lat="51.17831" lon="-115.62117"/>
+<trkpt lat="51.17865" lon="-115.61998"/>
+<trkpt lat="51.17866" lon="-115.61908"/>
+<trkpt lat="51.17806" lon="-115.61754"/>
+<trkpt lat="51.17758" lon="-115.61475"/>
+<trkpt lat="51.17754" lon="-115.61389"/>
+<trkpt lat="51.17772" lon="-115.61206"/>
+<trkpt lat="51.17800" lon="-115.61139"/>
+<trkpt lat="51.17849" lon="-115.61051"/>
+<trkpt lat="51.17926" lon="-115.60953"/>
+<trkpt lat="51.17962" lon="-115.60895"/>
+<trkpt lat="51.17982" lon="-115.60822"/>
+<trkpt lat="51.18010" lon="-115.60675"/>
+<trkpt lat="51.18048" lon="-115.60618"/>
+<trkpt lat="51.18106" lon="-115.60572"/>
+<trkpt lat="51.18120" lon="-115.60548"/>
+<trkpt lat="51.18155" lon="-115.60447"/>
+<trkpt lat="51.18163" lon="-115.60275"/>
+<trkpt lat="51.18180" lon="-115.60192"/>
+<trkpt lat="51.18236" lon="-115.60114"/>
+<trkpt lat="51.18296" lon="-115.60052"/>
+<trkpt lat="51.18316" lon="-115.60024"/>
+<trkpt lat="51.18330" lon="-115.59988"/>
+<trkpt lat="51.18343" lon="-115.59920"/>
+<trkpt lat="51.18365" lon="-115.59730"/>
+<trkpt lat="51.18365" lon="-115.59627"/>
+<trkpt lat="51.18373" lon="-115.59554"/>
+<trkpt lat="51.18430" lon="-115.59293"/>
+</trkseg></trk>
+</gpx>

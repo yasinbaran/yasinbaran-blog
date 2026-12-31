@@ -419,5 +419,11 @@
 "GRC/Mikonos": ["Mykonos", "Miconos", "Mykonos", "Míconos", "Mykonos"],
 "GRC/Korfu": ["Corfu", "Corfú", "Korfu", "Corfu", "Corfù"],
 "GRC/Kandiye": ["Heraklion", "Heraclión", "Heraklion", "Heraclião", "Heraklion"],
-"GRC/Yanya": ["Ioannina", "Ioánina", "Ioannina", "Janina", "Giannina"]
+"GRC/Yanya": ["Ioannina", "Ioánina", "Ioannina", "Janina", "Giannina"],
+"USA/Los Angeles": ["Los Angeles", "Los Ángeles", "Los Angeles", "Los Angeles", "Los Angeles"],
+"USA/Philadelphia": ["Philadelphia", "Filadelfia", "Philadelphia", "Filadélfia", "Filadelfia"],
+"CHN/Guangzhou": ["Guangzhou", "Cantón", "Guangzhou", "Cantão", "Canton"],
+"VNM/Sapa": ["Sapa", "Sapa", "Sa Pa", "Sapa", "Sapa"],
+"EGY/Şarm El-Şeyh": ["Sharm El Sheikh", "Sharm el-Sheij", "Scharm El-Scheich", "Sharm el-Sheikh", "Sharm el-Sheikh"],
+"MAR/Tanca": ["Tangier", "Tánger", "Tanger", "Tânger", "Tangeri"]
 }

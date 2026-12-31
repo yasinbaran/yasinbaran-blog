@@ -556,5 +556,993 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Manchester",
+  "about": "Sanayi devriminin depoları, kanalları, müziği ve futboluyla İngiltere’nin kuzeydeki büyük kenti.",
+  "tour": [
+   "Manchester Sanat Galerisi",
+   "John Rylands Kütüphanesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Manchester Sanat Galerisi",
+      53.478656,
+      -2.241392,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "John Rylands Kütüphanesi",
+      53.480405,
+      -2.249165,
+      "Gezi noktası · Manchester Sanat Galerisi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Manchester Katedrali",
+      53.485225,
+      -2.244409,
+      "İbadethane · Manchester Sanat Galerisi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Bilim ve Sanayi Müzesi",
+      53.477259,
+      -2.254701,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Ulusal Futbol Müzesi",
+      53.485812,
+      -2.2422,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Halk Tarihi Müzesi",
+      53.481371,
+      -2.253141,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Manchester Belediye Binası",
+      53.484245,
+      -2.25904,
+      "Tarihî yapı · Manchester Sanat Galerisi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Mamucium Roma Kalesi",
+      53.475146,
+      -2.254591,
+      "Tarihî kalıntılar · Manchester Sanat Galerisi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Manchester Müzesi",
+      53.466407,
+      -2.234243,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Elizabeth Gaskell’in Evi",
+      53.46356,
+      -2.221209,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Çin Mahallesi Kapısı",
+      53.478369,
+      -2.239822,
+      "Gezi noktası · Manchester Sanat Galerisi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Kuzey İmparatorluk Savaş Müzesi",
+      53.469693,
+      -2.299155,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Old Trafford ve Manchester United Müzesi",
+      53.463992,
+      -2.291147,
+      "Müze · Manchester Sanat Galerisi ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Aviva Studios",
+      53.478179,
+      -2.257692,
+      "Gezi noktası · Manchester Sanat Galerisi ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Old Wellington Inn",
+      53.484684,
+      -2.244038,
+      "Restoran · Manchester Sanat Galerisi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Rajdoot Tandoori",
+      53.478894,
+      -2.245577,
+      "Restoran · Manchester Sanat Galerisi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Armenian Taverna",
+      53.480109,
+      -2.244787,
+      "Restoran · Manchester Sanat Galerisi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Tampopo",
+      53.478918,
+      -2.245844,
+      "Restoran · Manchester Sanat Galerisi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Red’s True Barbecue",
+      53.478963,
+      -2.246323,
+      "Restoran · Manchester Sanat Galerisi ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bold Street Coffee",
+      53.480448,
+      -2.244921,
+      "Kafe · Manchester Sanat Galerisi ile arası yürüyerek 390 m."
+     ],
+     [
+      "The Vienna Coffee House",
+      53.478902,
+      -2.242124,
+      "Kafe · Manchester Sanat Galerisi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Station South",
+      53.440781,
+      -2.188285,
+      "Kafe · Manchester Sanat Galerisi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Insomnia Cookies",
+      53.48284,
+      -2.244066,
+      "Fırın · Manchester Sanat Galerisi ile arası yürüyerek 680 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Castlefield Viyadük Parkı",
+      53.474979,
+      -2.2572,
+      "Seyir noktası · Manchester Sanat Galerisi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Trinity Köprüsü",
+      53.482614,
+      -2.250976,
+      "Tarihî yapı · Manchester Sanat Galerisi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Heaton Hall",
+      53.536255,
+      -2.252921,
+      "Seyir noktası · Manchester Sanat Galerisi ile arası yürüyerek 7,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sackville Gardens",
+      53.476723,
+      -2.236054,
+      "Park · Manchester Sanat Galerisi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Angel Meadow",
+      53.489323,
+      -2.235441,
+      "Park · Manchester Sanat Galerisi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Cathedral Gardens",
+      53.485808,
+      -2.242563,
+      "Park · Manchester Sanat Galerisi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Corn Exchange",
+      53.484993,
+      -2.243123,
+      "Alışveriş · Manchester Sanat Galerisi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Waterstones",
+      53.481666,
+      -2.247269,
+      "Kitapçı · Manchester Sanat Galerisi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Selfridges",
+      53.483962,
+      -2.243736,
+      "Alışveriş merkezi · Manchester Sanat Galerisi ile arası yürüyerek 820 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Glasgow",
+  "about": "Mackintosh mimarisi, ücretsiz müzeleri ve canlı müzik sahnesiyle İskoçya’nın en büyük kenti.",
+  "tour": [
+   "Modern Sanat Galerisi (GoMA)",
+   "Glasgow Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Modern Sanat Galerisi (GoMA)",
+      55.860179,
+      -4.252639,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kelvingrove Sanat Galerisi ve Müzesi",
+      55.868586,
+      -4.290619,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Riverside Müzesi",
+      55.865156,
+      -4.306317,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Glasgow Katedrali",
+      55.863007,
+      -4.234555,
+      "İbadethane · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "St Mungo Din Müzesi",
+      55.86247,
+      -4.236295,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Provand’s Lordship",
+      55.862359,
+      -4.236925,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "The Lighthouse",
+      55.859648,
+      -4.255467,
+      "Gezi noktası · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 250 m."
+     ],
+     [
+      "The Tenement House",
+      55.868181,
+      -4.26843,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Hunterian Müzesi",
+      55.871779,
+      -4.288335,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "People’s Palace",
+      55.851336,
+      -4.237032,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Glasgow Bilim Merkezi",
+      55.858667,
+      -4.294413,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Glenlee Yelkenlisi",
+      55.864594,
+      -4.307543,
+      "Gezi noktası · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Burrell Koleksiyonu",
+      55.830911,
+      -4.307597,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "House for an Art Lover",
+      55.847369,
+      -4.31385,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Ulusal Gayda Merkezi",
+      55.867131,
+      -4.256568,
+      "Müze · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Tolbooth Steeple",
+      55.856824,
+      -4.243606,
+      "Tarihî yapı · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 910 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Alston Bar & Beef",
+      55.860382,
+      -4.257608,
+      "Restoran · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 360 m."
+     ],
+     [
+      "Cafe Andaluz",
+      55.860884,
+      -4.252432,
+      "Restoran · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 80 m."
+     ],
+     [
+      "Dishoom",
+      55.861804,
+      -4.254402,
+      "Restoran · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 310 m."
+     ],
+     [
+      "Panang",
+      55.861113,
+      -4.254583,
+      "Restoran · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 240 m."
+     ],
+     [
+      "Di Maggio’s",
+      55.859977,
+      -4.253202,
+      "Restoran · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mackintosh at the Willow",
+      55.864989,
+      -4.260847,
+      "Kafe · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Willow Tea Rooms",
+      55.859971,
+      -4.254524,
+      "Kafe · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 160 m."
+     ],
+     [
+      "Off the Rails",
+      55.862059,
+      -4.252563,
+      "Kafe · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 260 m."
+     ],
+     [
+      "Tempo Tea Bar",
+      55.85964,
+      -4.252223,
+      "Kafe · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 130 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Glasgow Nekropolü",
+      55.862712,
+      -4.230764,
+      "Seyir noktası · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Finnieston Vinci",
+      55.858252,
+      -4.284532,
+      "Seyir noktası · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Tradeston Yaya Köprüsü",
+      55.85609,
+      -4.26364,
+      "Tarihî yapı · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Glasgow Green",
+      55.848054,
+      -4.236841,
+      "Park · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Kelvingrove Park",
+      55.86913,
+      -4.28596,
+      "Park · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Glasgow Botanik Bahçesi",
+      55.879606,
+      -4.291342,
+      "Bahçe · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Princes Square",
+      55.859217,
+      -4.253877,
+      "Alışveriş merkezi · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 310 m."
+     ],
+     [
+      "Barras Pazarı",
+      55.854894,
+      -4.237744,
+      "Pazar · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Buchanan Galleries",
+      55.863812,
+      -4.251984,
+      "Alışveriş merkezi · Modern Sanat Galerisi (GoMA) ile arası yürüyerek 660 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Oxford",
+  "about": "Kolej avluları, kütüphaneleri ve nehir çayırlarıyla dünyanın en eski üniversite kentlerinden biri.",
+  "tour": [
+   "Radcliffe Camera",
+   "Christ Church"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Radcliffe Camera",
+      51.753434,
+      -1.253992,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bodleian Kütüphanesi",
+      51.754056,
+      -1.254358,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 180 m."
+     ],
+     [
+      "Christ Church",
+      51.75019,
+      -1.255266,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 570 m."
+     ],
+     [
+      "Ashmolean Müzesi",
+      51.755491,
+      -1.260411,
+      "Müze · Radcliffe Camera ile arası yürüyerek 720 m."
+     ],
+     [
+      "Oxford Doğa Tarihi Müzesi",
+      51.758634,
+      -1.255634,
+      "Müze · Radcliffe Camera ile arası yürüyerek 730 m."
+     ],
+     [
+      "Pitt Rivers Müzesi",
+      51.758767,
+      -1.255067,
+      "Müze · Radcliffe Camera ile arası yürüyerek 960 m."
+     ],
+     [
+      "Sheldonian Tiyatrosu",
+      51.754316,
+      -1.255021,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 300 m."
+     ],
+     [
+      "İç Çekişler Köprüsü",
+      51.754486,
+      -1.253779,
+      "Tarihî yapı · Radcliffe Camera ile arası yürüyerek 230 m."
+     ],
+     [
+      "Magdalen College",
+      51.754019,
+      -1.242708,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "New College",
+      51.754152,
+      -1.250777,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 420 m."
+     ],
+     [
+      "Merton College",
+      51.751167,
+      -1.250938,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 400 m."
+     ],
+     [
+      "Divinity School",
+      51.753975,
+      -1.254913,
+      "Gezi noktası · Radcliffe Camera ile arası yürüyerek 310 m."
+     ],
+     [
+      "Oxford Kalesi ve Hapishanesi",
+      51.751677,
+      -1.262689,
+      "Tarihî yapı · Radcliffe Camera ile arası yürüyerek 800 m."
+     ],
+     [
+      "Bilim Tarihi Müzesi",
+      51.754274,
+      -1.255455,
+      "Müze · Radcliffe Camera ile arası yürüyerek 340 m."
+     ],
+     [
+      "Story Museum",
+      51.750734,
+      -1.25789,
+      "Müze · Radcliffe Camera ile arası yürüyerek 610 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gee’s",
+      51.764306,
+      -1.261208,
+      "Restoran · Radcliffe Camera ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Cherwell Boathouse",
+      51.769587,
+      -1.25374,
+      "Restoran · Radcliffe Camera ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Tse Noodle",
+      51.753791,
+      -1.257464,
+      "Restoran · Radcliffe Camera ile arası yürüyerek 380 m."
+     ],
+     [
+      "Pieminister",
+      51.752853,
+      -1.25679,
+      "Restoran · Radcliffe Camera ile arası yürüyerek 360 m."
+     ],
+     [
+      "La Taberna",
+      51.751883,
+      -1.256892,
+      "Restoran · Radcliffe Camera ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Missing Bean",
+      51.753082,
+      -1.256188,
+      "Kafe · Radcliffe Camera ile arası yürüyerek 280 m."
+     ],
+     [
+      "Queen’s Lane Coffee House",
+      51.752739,
+      -1.250456,
+      "Kafe · Radcliffe Camera ile arası yürüyerek 290 m."
+     ],
+     [
+      "George And Danver",
+      51.750534,
+      -1.25709,
+      "Kafe · Radcliffe Camera ile arası yürüyerek 530 m."
+     ],
+     [
+      "Georgina’s",
+      51.752639,
+      -1.256657,
+      "Kafe · Radcliffe Camera ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Carfax Kulesi",
+      51.751954,
+      -1.258157,
+      "Seyir noktası · Radcliffe Camera ile arası yürüyerek 400 m."
+     ],
+     [
+      "Azize Meryem Kilisesi Kulesi",
+      51.752775,
+      -1.253786,
+      "Seyir noktası · Radcliffe Camera ile arası yürüyerek 130 m."
+     ],
+     [
+      "Port Meadow",
+      51.771484,
+      -1.284446,
+      "Doğa alanı · Radcliffe Camera ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Christ Church Çayırı",
+      51.746935,
+      -1.251182,
+      "Park · Radcliffe Camera ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Oxford Botanik Bahçesi",
+      51.75069,
+      -1.247742,
+      "Bahçe · Radcliffe Camera ile arası yürüyerek 630 m."
+     ],
+     [
+      "University Parks",
+      51.761697,
+      -1.253084,
+      "Park · Radcliffe Camera ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Oxford Kapalı Çarşısı",
+      51.752674,
+      -1.256696,
+      "Alışveriş merkezi · Radcliffe Camera ile arası yürüyerek 320 m."
+     ],
+     [
+      "Blackwell’s",
+      51.754634,
+      -1.255509,
+      "Kitapçı · Radcliffe Camera ile arası yürüyerek 350 m."
+     ],
+     [
+      "Oxfam Bookshop",
+      51.75314,
+      -1.256242,
+      "Kitapçı · Radcliffe Camera ile arası yürüyerek 270 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cambridge",
+  "about": "Cam Nehri’ne sırtını veren kolejleri, kürekli tekneleri ve bisikletleriyle sakin bir üniversite kenti.",
+  "tour": [
+   "King’s College Şapeli",
+   "Fitzwilliam Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "King’s College Şapeli",
+      52.204782,
+      0.116552,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Trinity College",
+      52.207437,
+      0.117375,
+      "İbadethane · King’s College Şapeli ile arası yürüyerek 420 m."
+     ],
+     [
+      "St John’s College",
+      52.208278,
+      0.117694,
+      "İbadethane · King’s College Şapeli ile arası yürüyerek 490 m."
+     ],
+     [
+      "Queens’ College",
+      52.20291,
+      0.115893,
+      "İbadethane · King’s College Şapeli ile arası yürüyerek 580 m."
+     ],
+     [
+      "Fitzwilliam Müzesi",
+      52.199823,
+      0.119766,
+      "Müze · King’s College Şapeli ile arası yürüyerek 870 m."
+     ],
+     [
+      "Great St Mary’s Kilisesi",
+      52.205342,
+      0.118268,
+      "İbadethane · King’s College Şapeli ile arası yürüyerek 290 m."
+     ],
+     [
+      "Yuvarlak Kilise",
+      52.208462,
+      0.118973,
+      "İbadethane · King’s College Şapeli ile arası yürüyerek 580 m."
+     ],
+     [
+      "Sedgwick Yer Bilimleri Müzesi",
+      52.203069,
+      0.121969,
+      "Müze · King’s College Şapeli ile arası yürüyerek 670 m."
+     ],
+     [
+      "Zooloji Müzesi",
+      52.203233,
+      0.120666,
+      "Müze · King’s College Şapeli ile arası yürüyerek 590 m."
+     ],
+     [
+      "Arkeoloji ve Antropoloji Müzesi",
+      52.202799,
+      0.120972,
+      "Müze · King’s College Şapeli ile arası yürüyerek 730 m."
+     ],
+     [
+      "Kettle’s Yard",
+      52.210919,
+      0.114561,
+      "Müze · King’s College Şapeli ile arası yürüyerek 920 m."
+     ],
+     [
+      "Whipple Bilim Tarihi Müzesi",
+      52.202883,
+      0.119484,
+      "Müze · King’s College Şapeli ile arası yürüyerek 600 m."
+     ],
+     [
+      "Cambridge Müzesi",
+      52.210793,
+      0.114755,
+      "Müze · King’s College Şapeli ile arası yürüyerek 900 m."
+     ],
+     [
+      "Kutup Müzesi",
+      52.198447,
+      0.126269,
+      "Müze · King’s College Şapeli ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Bilgisayar Tarihi Merkezi",
+      52.207829,
+      0.149029,
+      "Müze · King’s College Şapeli ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Cambridge Chop House",
+      52.203894,
+      0.117737,
+      "Restoran · King’s College Şapeli ile arası yürüyerek 420 m."
+     ],
+     [
+      "Steak and Honour",
+      52.204321,
+      0.119432,
+      "Restoran · King’s College Şapeli ile arası yürüyerek 460 m."
+     ],
+     [
+      "Agora at The Copper Kettle",
+      52.204082,
+      0.117721,
+      "Restoran · King’s College Şapeli ile arası yürüyerek 370 m."
+     ],
+     [
+      "Mercado Central",
+      52.206426,
+      0.118649,
+      "Restoran · King’s College Şapeli ile arası yürüyerek 330 m."
+     ],
+     [
+      "Yori",
+      52.206784,
+      0.119688,
+      "Restoran · King’s College Şapeli ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fitzbillies",
+      52.202042,
+      0.118085,
+      "Kafe · King’s College Şapeli ile arası yürüyerek 600 m."
+     ],
+     [
+      "The Locker",
+      52.207318,
+      0.123628,
+      "Kafe · King’s College Şapeli ile arası yürüyerek 720 m."
+     ],
+     [
+      "La Raza",
+      52.206224,
+      0.118835,
+      "Kafe · King’s College Şapeli ile arası yürüyerek 330 m."
+     ],
+     [
+      "Aromi",
+      52.204485,
+      0.118758,
+      "Dondurmacı · King’s College Şapeli ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Matematik Köprüsü",
+      52.202214,
+      0.115048,
+      "Tarihî yapı · King’s College Şapeli ile arası yürüyerek 740 m."
+     ],
+     [
+      "Clare Köprüsü",
+      52.205002,
+      0.114036,
+      "Tarihî yapı · King’s College Şapeli ile arası yürüyerek 340 m."
+     ],
+     [
+      "İç Çekişler Köprüsü, Cambridge",
+      52.20841,
+      0.115779,
+      "Tarihî yapı · King’s College Şapeli ile arası yürüyerek 860 m."
+     ],
+     [
+      "Castle Mound",
+      52.212123,
+      0.114543,
+      "Seyir noktası · King’s College Şapeli ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "The Backs",
+      52.204785,
+      0.112798,
+      "Park · King’s College Şapeli ile arası yürüyerek 580 m."
+     ],
+     [
+      "Jesus Green",
+      52.211833,
+      0.12277,
+      "Park · King’s College Şapeli ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Parker’s Piece",
+      52.202033,
+      0.128054,
+      "Park · King’s College Şapeli ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Cambridge Botanik Bahçesi",
+      52.193603,
+      0.127362,
+      "Bahçe · King’s College Şapeli ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cambridge Pazar Meydanı",
+      52.205371,
+      0.119027,
+      "Pazar · King’s College Şapeli ile arası yürüyerek 290 m."
+     ],
+     [
+      "G. David",
+      52.204825,
+      0.118353,
+      "Kitapçı · King’s College Şapeli ile arası yürüyerek 380 m."
+     ],
+     [
+      "The Haunted Book Shop",
+      52.204527,
+      0.118121,
+      "Kitapçı · King’s College Şapeli ile arası yürüyerek 350 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

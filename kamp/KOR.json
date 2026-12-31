@@ -1,0 +1,6 @@
+[
+{"name": "Wangsong Lake Camping", "kind": "Kamp", "at": [37.30593, 126.95259], "near": {"Suwon": 6.2}, "yol": {"Suwon": 8.0}},
+{"name": "Gwanggyo Auto Camping", "kind": "Kamp", "at": [37.27427, 127.06539], "near": {"Suwon": 4.4}, "yol": {"Suwon": 6.0}},
+{"name": "Maesong Camping", "kind": "Kamp", "at": [37.25798, 126.91603], "near": {"Suwon": 9.3}, "yol": {"Suwon": 13.0}},
+{"name": "Byeongmogan Camping", "kind": "Kamp", "at": [37.38257, 126.91033], "near": {"Suwon": 14.5}, "yol": {"Suwon": 18.8}}
+]

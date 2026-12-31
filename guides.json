@@ -12444,6 +12444,38 @@
           "Albert Dock",
           "Uluslararası Kölelik Müzesi"
         ]
+      },
+      {
+        "city": "Manchester",
+        "count": 32,
+        "top": [
+          "John Rylands Kütüphanesi",
+          "Bilim ve Sanayi Müzesi",
+          "Ulusal Futbol Müzesi",
+          "Manchester Katedrali",
+          "Castlefield Viyadük Parkı",
+          "Old Trafford ve Manchester United Müzesi"
+        ]
+      },
+      {
+        "city": "Glasgow",
+        "count": 34
+      },
+      {
+        "city": "Oxford",
+        "count": 33,
+        "top": [
+          "Radcliffe Camera",
+          "Bodleian Kütüphanesi",
+          "Christ Church",
+          "Ashmolean Müzesi",
+          "Oxford Doğa Tarihi Müzesi",
+          "Christ Church Çayırı"
+        ]
+      },
+      {
+        "city": "Cambridge",
+        "count": 35
       }
     ],
     "region": "Avrupa",
@@ -14383,6 +14415,14 @@
       {
         "city": "Ushuaia",
         "count": 23
+      },
+      {
+        "city": "Puerto Iguazú",
+        "count": 31
+      },
+      {
+        "city": "El Calafate",
+        "count": 27
       }
     ],
     "atlasFile": true,
@@ -14644,6 +14684,26 @@
           "Adelaide Botanik Bahçesi",
           "Adelaide Hayvanat Bahçesi"
         ]
+      },
+      {
+        "city": "Cairns",
+        "count": 31,
+        "top": [
+          "Cairns Sahil Lagünü",
+          "Skyrail Yağmur Ormanı Teleferiği",
+          "Kuranda Köyü",
+          "Cairns Botanik Bahçesi",
+          "Palm Cove Plajı",
+          "Green Adası"
+        ]
+      },
+      {
+        "city": "Hobart",
+        "count": 34
+      },
+      {
+        "city": "Canberra",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -15498,6 +15558,14 @@
       {
         "city": "Ouro Preto",
         "count": 23
+      },
+      {
+        "city": "Florianópolis",
+        "count": 34
+      },
+      {
+        "city": "Recife",
+        "count": 33
       }
     ],
     "atlasFile": true,
@@ -15948,6 +16016,14 @@
           "Kanada Tarih Müzesi",
           "Kanada Doğa Müzesi"
         ]
+      },
+      {
+        "city": "Niagara Falls",
+        "count": 33
+      },
+      {
+        "city": "Banff",
+        "count": 32
       }
     ],
     "atlasFile": true,
@@ -16127,6 +16203,42 @@
           "Yue Fei Tapınağı",
           "Lingyin Tapınağı"
         ]
+      },
+      {
+        "city": "Guangzhou",
+        "count": 33
+      },
+      {
+        "city": "Suzhou",
+        "count": 34,
+        "top": [
+          "Mütevazı Yönetici Bahçesi",
+          "Suzhou Müzesi",
+          "Oyalanma Bahçesi",
+          "Kaplan Tepesi ve Pagodası",
+          "Pingjiang Sokağı",
+          "Shantang Kanal Sokağı"
+        ]
+      },
+      {
+        "city": "Guilin",
+        "count": 28,
+        "top": [
+          "Fil Hortumu Tepesi",
+          "Kamış Flüt Mağarası",
+          "Güneş ve Ay Pagodaları",
+          "Jingjiang Prens Sarayı",
+          "Yedi Yıldız Parkı",
+          "Diecai Tepesi"
+        ]
+      },
+      {
+        "city": "Chongqing",
+        "count": 34
+      },
+      {
+        "city": "Lijiang",
+        "count": 28
       }
     ],
     "atlasFile": true,
@@ -17315,6 +17427,10 @@
       {
         "city": "Dahab",
         "count": 21
+      },
+      {
+        "city": "Şarm El-Şeyh",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -18763,6 +18879,42 @@
           "Aziz Pavlus Katedrali",
           "Victoria Anıtı"
         ]
+      },
+      {
+        "city": "Udaipur",
+        "count": 35,
+        "top": [
+          "Udaipur Şehir Sarayı",
+          "Jagdish Tapınağı",
+          "Ambrai Ghat",
+          "Sajjangarh Muson Sarayı",
+          "Saheliyon ki Bari Bahçesi",
+          "Gangaur Ghat"
+        ]
+      },
+      {
+        "city": "Jodhpur",
+        "count": 33
+      },
+      {
+        "city": "Goa (Panaji)",
+        "count": 37,
+        "top": [
+          "Fontainhas Mahallesi",
+          "Bom Jesus Bazilikası",
+          "Immaculate Conception Kilisesi",
+          "Sé Katedrali",
+          "Aguada Kalesi",
+          "Calangute Plajı"
+        ]
+      },
+      {
+        "city": "Kochi",
+        "count": 34
+      },
+      {
+        "city": "Amritsar",
+        "count": 28
       }
     ],
     "atlasFile": true,
@@ -19480,6 +19632,50 @@
           "Nara Parkı",
           "Kasuga Taisha Tapınağı"
         ]
+      },
+      {
+        "city": "Fukuoka",
+        "count": 33,
+        "top": [
+          "Kushida Mabedi",
+          "Ōhori Parkı",
+          "Fukuoka Kalesi Kalıntıları",
+          "Dazaifu Tenmangū",
+          "Nakasu Yatai Tezgâhları",
+          "Tōchō-ji Tapınağı"
+        ]
+      },
+      {
+        "city": "Sapporo",
+        "count": 34,
+        "top": [
+          "Ōdōri Parkı",
+          "Sapporo Saat Kulesi",
+          "Eski Hokkaido Hükümet Binası",
+          "Sapporo Bira Müzesi",
+          "Moiwa Dağı",
+          "Nijō Balık Pazarı"
+        ]
+      },
+      {
+        "city": "Kanazawa",
+        "count": 34,
+        "top": [
+          "Kenrokuen Bahçesi",
+          "Kanazawa Kalesi",
+          "Higashi Chaya Mahallesi",
+          "21. Yüzyıl Çağdaş Sanat Müzesi",
+          "Nagamachi Samuray Mahallesi",
+          "Ōmichō Pazarı"
+        ]
+      },
+      {
+        "city": "Takayama",
+        "count": 31
+      },
+      {
+        "city": "Nagasaki",
+        "count": 33
       }
     ],
     "atlasFile": true,
@@ -20030,12 +20226,17 @@
       {
         "city": "Jeju",
         "count": 23
+      },
+      {
+        "city": "Suwon",
+        "count": 32
       }
     ],
     "atlasFile": true,
     "voyage": "https://en.wikivoyage.org/wiki/Seoul",
     "reviewed": "2026-12-24",
-    "routes": true
+    "routes": true,
+    "camps": true
   },
   "KOS": {
     "name": "Kosova",
@@ -21091,6 +21292,22 @@
           "Essaouira Medinası",
           "Port of Essaouira"
         ]
+      },
+      {
+        "city": "Tanca",
+        "count": 37,
+        "top": [
+          "Kasbah Müzesi",
+          "Café Hafa",
+          "Grand Socco",
+          "Herkül Mağaraları",
+          "Spartel Burnu Feneri",
+          "Amerikan Elçiliği Müzesi"
+        ]
+      },
+      {
+        "city": "Agadir",
+        "count": 30
       }
     ],
     "atlasFile": true,
@@ -21492,6 +21709,22 @@
           "Amparo Müzesi",
           "Uluslararası Barok Müzesi"
         ]
+      },
+      {
+        "city": "Cancún",
+        "count": 31,
+        "top": [
+          "Delfines Plajı",
+          "Cancún Maya Müzesi",
+          "El Rey Maya Kalıntıları",
+          "Playa Norte, Isla Mujeres",
+          "Parque de las Palapas",
+          "Mercado 28"
+        ]
+      },
+      {
+        "city": "Tulum",
+        "count": 31
       }
     ],
     "atlasFile": true,
@@ -23441,6 +23674,10 @@
           "Poznań Fara Kilisesi",
           "Poznań Katedrali"
         ]
+      },
+      {
+        "city": "Toruń",
+        "count": 32
       }
     ],
     "atlasFile": true,
@@ -25181,6 +25418,34 @@
       {
         "city": "Chiang Rai",
         "count": 23
+      },
+      {
+        "city": "Krabi",
+        "count": 32,
+        "top": [
+          "Railay Batı Plajı",
+          "Phra Nang Plajı",
+          "Ao Nang Plajı",
+          "Kaplan Mağarası Tapınağı",
+          "Thale Waek Kum Yolu",
+          "Khao Khanap Nam Mağarası"
+        ]
+      },
+      {
+        "city": "Koh Samui",
+        "count": 35,
+        "top": [
+          "Chaweng Plajı",
+          "Büyük Buda Tapınağı",
+          "Wat Plai Laem",
+          "Balıkçı Köyü, Bophut",
+          "Lamai Plajı",
+          "Na Muang Şelalesi"
+        ]
+      },
+      {
+        "city": "Pattaya",
+        "count": 33
       }
     ],
     "atlasFile": true,
@@ -26577,6 +26842,70 @@
           "French Market",
           "Ulusal İkinci Dünya Savaşı Müzesi"
         ]
+      },
+      {
+        "city": "Los Angeles",
+        "count": 35,
+        "top": [
+          "Griffith Gözlemevi",
+          "Hollywood Şöhret Kaldırımı",
+          "The Broad",
+          "Getty Merkezi",
+          "Santa Monica İskelesi",
+          "Grand Central Market"
+        ]
+      },
+      {
+        "city": "Las Vegas",
+        "count": 35,
+        "top": [
+          "Bellagio Çeşmeleri",
+          "High Roller Dönme Dolabı",
+          "Neon Müzesi",
+          "Mafya Müzesi",
+          "Fremont Caddesi",
+          "Red Rock Kanyonu"
+        ]
+      },
+      {
+        "city": "Miami",
+        "count": 34,
+        "top": [
+          "South Beach Plajı",
+          "Wynwood Duvarları",
+          "Vizcaya Müzesi ve Bahçeleri",
+          "Küçük Havana ve Calle Ocho",
+          "Pérez Sanat Müzesi",
+          "Art Deco Müzesi"
+        ]
+      },
+      {
+        "city": "Boston",
+        "count": 33,
+        "top": [
+          "Özgürlük Yolu",
+          "Boston Public Garden",
+          "Paul Revere Evi",
+          "Boston Güzel Sanatlar Müzesi",
+          "Acorn Sokağı",
+          "Quincy Market"
+        ]
+      },
+      {
+        "city": "Seattle",
+        "count": 34
+      },
+      {
+        "city": "San Diego",
+        "count": 33
+      },
+      {
+        "city": "Philadelphia",
+        "count": 34
+      },
+      {
+        "city": "Honolulu",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -26904,6 +27233,38 @@
           "Trần Thị Lý Köprüsü",
           "Mermer Dağları"
         ]
+      },
+      {
+        "city": "Ha Long",
+        "count": 29,
+        "top": [
+          "Sửng Sốt Mağarası",
+          "Ti Tốp Adası",
+          "Thiên Cung Mağarası",
+          "Quảng Ninh Müzesi",
+          "Bãi Cháy Plajı",
+          "Long Tiên Tapınağı"
+        ]
+      },
+      {
+        "city": "Ninh Binh",
+        "count": 29,
+        "top": [
+          "Tràng An Kayık Turu",
+          "Múa Mağarası ve Ejder Tepesi",
+          "Tam Cốc",
+          "Hoa Lư Eski Başkenti",
+          "Bái Đính Tapınağı",
+          "Bích Động Tapınağı"
+        ]
+      },
+      {
+        "city": "Sapa",
+        "count": 30
+      },
+      {
+        "city": "Nha Trang",
+        "count": 30
       }
     ],
     "atlasFile": true,

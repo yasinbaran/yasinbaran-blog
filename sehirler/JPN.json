@@ -788,5 +788,1225 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Fukuoka",
+  "about": "Akşam kurulan yatai tezgâhları, tonkotsu rameni ve tapınaklarıyla Japonya’nın rahat güney kenti.",
+  "tour": [
+   "Kushida Mabedi",
+   "Shōfuku-ji Tapınağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kushida Mabedi",
+      33.593042,
+      130.410671,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tōchō-ji Tapınağı",
+      33.595209,
+      130.413934,
+      "İbadethane · Kushida Mabedi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Shōfuku-ji Tapınağı",
+      33.597295,
+      130.414038,
+      "İbadethane · Kushida Mabedi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Fukuoka Kalesi Kalıntıları",
+      33.584541,
+      130.382587,
+      "Tarihî yapı · Kushida Mabedi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Hakata Machiya Halk Müzesi",
+      33.593654,
+      130.411506,
+      "Müze · Kushida Mabedi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Fukuoka Asya Sanatı Müzesi",
+      33.594969,
+      130.405817,
+      "Müze · Kushida Mabedi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Fukuoka Kent Müzesi",
+      33.589762,
+      130.353068,
+      "Müze · Kushida Mabedi ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Fukuoka Sanat Müzesi",
+      33.583892,
+      130.379577,
+      "Müze · Kushida Mabedi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Sumiyoshi Mabedi",
+      33.585808,
+      130.413811,
+      "İbadethane · Kushida Mabedi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Akarenga Kültür Merkezi",
+      33.593134,
+      130.401873,
+      "Tarihî yapı · Kushida Mabedi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "teamLab Forest",
+      33.595475,
+      130.363707,
+      "Gezi noktası · Kushida Mabedi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Suikyō Tenmangū",
+      33.59257,
+      130.401837,
+      "İbadethane · Kushida Mabedi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Dazaifu Tenmangū",
+      33.521389,
+      130.535,
+      "İbadethane · Kushida Mabedi ile arası arabayla 18,0 km."
+     ],
+     [
+      "Kyushu Ulusal Müzesi",
+      33.518219,
+      130.538463,
+      "Müze · Kushida Mabedi ile arası arabayla 18,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ichiran",
+      33.593209,
+      130.404562,
+      "Restoran · Kushida Mabedi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Ganso Nagahamaya",
+      33.592439,
+      130.386615,
+      "Restoran · Kushida Mabedi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Hakata Ikkousha",
+      33.588245,
+      130.417078,
+      "Restoran · Kushida Mabedi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Chikae",
+      33.587739,
+      130.392126,
+      "Restoran · Kushida Mabedi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Nakasu Yatai Tezgâhları",
+      33.594511,
+      130.403596,
+      "Restoran · Kushida Mabedi ile arası yürüyerek 920 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "REC COFFEE",
+      33.591161,
+      130.39952,
+      "Kafe · Kushida Mabedi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Maccha House",
+      33.58855,
+      130.400633,
+      "Kafe · Kushida Mabedi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Nakasu Zenzai",
+      33.592287,
+      130.410086,
+      "Kafe · Kushida Mabedi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Blue Bottle Coffee",
+      33.587392,
+      130.399596,
+      "Kafe · Kushida Mabedi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Fukuoka Kulesi",
+      33.593313,
+      130.351484,
+      "Seyir noktası · Kushida Mabedi ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Hakata Liman Kulesi",
+      33.604301,
+      130.39776,
+      "Seyir noktası · Kushida Mabedi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Momochi Plajı",
+      33.594975,
+      130.35129,
+      "Plaj · Kushida Mabedi ile arası yürüyerek 6,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ōhori Parkı",
+      33.585996,
+      130.376523,
+      "Park · Kushida Mabedi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Maizuru Parkı",
+      33.586544,
+      130.383073,
+      "Park · Kushida Mabedi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Rakusuien Bahçesi",
+      33.586555,
+      130.413268,
+      "Bahçe · Kushida Mabedi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Nokonoshima Ada Parkı",
+      33.632521,
+      130.30108,
+      "Park · Meinohama iskelesinden feribotla gidilir."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kawabata Çarşısı",
+      33.593398,
+      130.408671,
+      "Alışveriş · Kushida Mabedi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Tenjin Yeraltı Çarşısı",
+      33.590077,
+      130.399475,
+      "Alışveriş · Kushida Mabedi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Canal City Hakata",
+      33.589672,
+      130.411141,
+      "Alışveriş merkezi · Kushida Mabedi ile arası yürüyerek 530 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sapporo",
+  "about": "Kar festivali, miso rameni, birası ve geniş parklarıyla Hokkaido’nun merkezi.",
+  "tour": [
+   "Sapporo Saat Kulesi",
+   "Eski Hokkaido Hükümet Binası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sapporo Saat Kulesi",
+      43.062567,
+      141.353621,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eski Hokkaido Hükümet Binası",
+      43.063966,
+      141.348024,
+      "Tarihî yapı · Sapporo Saat Kulesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Sapporo Bira Müzesi",
+      43.071551,
+      141.368941,
+      "Müze · Sapporo Saat Kulesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Hokkaido Jingū Mabedi",
+      43.054692,
+      141.309175,
+      "İbadethane · Sapporo Saat Kulesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Hokkaido Modern Sanat Müzesi",
+      43.060071,
+      141.330426,
+      "Müze · Sapporo Saat Kulesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Hokkaido Üniversitesi Müzesi",
+      43.072613,
+      141.341944,
+      "Müze · Sapporo Saat Kulesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Hōheikan",
+      43.046282,
+      141.352579,
+      "Tarihî yapı · Sapporo Saat Kulesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Sapporo Fushimi Inari Mabedi",
+      43.034966,
+      141.32537,
+      "İbadethane · Sapporo Saat Kulesi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Shiroi Koibito Park",
+      43.08869,
+      141.27168,
+      "Müze · Sapporo Saat Kulesi ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Sapporo Kış Sporları Müzesi",
+      43.051837,
+      141.290893,
+      "Müze · Sapporo Saat Kulesi ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Hokkaido Tarih Köyü",
+      43.048195,
+      141.496995,
+      "Müze · Sapporo Saat Kulesi ile arası arabayla 15,0 km."
+     ],
+     [
+      "Migishi Kōtarō Müzesi",
+      43.06157,
+      141.332875,
+      "Müze · Sapporo Saat Kulesi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aji no Tokeidai",
+      43.062496,
+      141.351858,
+      "Restoran · Sapporo Saat Kulesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Ajino Sanpei",
+      43.058795,
+      141.353592,
+      "Restoran · Sapporo Saat Kulesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Matsuo Jingisukan",
+      43.059025,
+      141.35163,
+      "Restoran · Sapporo Saat Kulesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "Shiki Hanamaru",
+      43.062982,
+      141.353661,
+      "Restoran · Sapporo Saat Kulesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Hokkaido Cuisine Kamuy",
+      43.060517,
+      141.355941,
+      "Restoran · Sapporo Saat Kulesi ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Miyakoshiya Coffee",
+      43.037163,
+      141.324898,
+      "Kafe · Sapporo Saat Kulesi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Ishiya",
+      43.061155,
+      141.351671,
+      "Şekerleme dükkânı · Sapporo Saat Kulesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Kitakarō",
+      43.061905,
+      141.348831,
+      "Şekerleme dükkânı · Sapporo Saat Kulesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Sapporo Senshūan",
+      43.056865,
+      141.353373,
+      "Şekerleme dükkânı · Sapporo Saat Kulesi ile arası yürüyerek 760 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sapporo Televizyon Kulesi",
+      43.061113,
+      141.356448,
+      "Seyir noktası · Sapporo Saat Kulesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "JR Kulesi Seyir Katı",
+      43.068218,
+      141.352382,
+      "Seyir noktası · Sapporo Saat Kulesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Ōkurayama Seyir Terası",
+      43.050763,
+      141.285857,
+      "Seyir noktası · Sapporo Saat Kulesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Moiwa Dağı",
+      43.022395,
+      141.322338,
+      "Tepe · Sapporo Saat Kulesi ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Asahiyama Parkı",
+      43.038969,
+      141.313822,
+      "Seyir noktası · Sapporo Saat Kulesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Hitsujigaoka Tepesi",
+      42.998455,
+      141.394808,
+      "Seyir noktası · Sapporo Saat Kulesi ile arası yürüyerek 9,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ōdōri Parkı",
+      43.059743,
+      141.346368,
+      "Park · Sapporo Saat Kulesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Nakajima Parkı",
+      43.043967,
+      141.354387,
+      "Park · Sapporo Saat Kulesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Hokkaido Üniversitesi Botanik Bahçesi",
+      43.063926,
+      141.344276,
+      "Bahçe · Sapporo Saat Kulesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Moerenuma Parkı",
+      43.122028,
+      141.428547,
+      "Park · Sapporo Saat Kulesi ile arası arabayla 11,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nijō Balık Pazarı",
+      43.058371,
+      141.35862,
+      "Pazar · Sapporo Saat Kulesi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Tanukikōji Çarşısı",
+      43.057187,
+      141.352181,
+      "Alışveriş merkezi · Sapporo Saat Kulesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Akarenga Terrace",
+      43.063861,
+      141.350432,
+      "Alışveriş merkezi · Sapporo Saat Kulesi ile arası yürüyerek 440 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Kanazawa",
+  "about": "Kenrokuen Bahçesi, samuray ve geyşa mahalleleriyle Japon Denizi kıyısında iyi korunmuş bir kale kenti.",
+  "tour": [
+   "Kanazawa Kalesi",
+   "Kenrokuen Bahçesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kanazawa Kalesi",
+      36.565652,
+      136.659574,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "21. Yüzyıl Çağdaş Sanat Müzesi",
+      36.560846,
+      136.65821,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Higashi Chaya Mahallesi",
+      36.572556,
+      136.666676,
+      "Gezi noktası · Kanazawa Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Nagamachi Samuray Mahallesi",
+      36.563989,
+      136.649927,
+      "Gezi noktası · Kanazawa Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Nomura Samuray Evi",
+      36.564081,
+      136.649918,
+      "Gezi noktası · Kanazawa Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Oyama Mabedi",
+      36.565898,
+      136.655519,
+      "İbadethane · Kanazawa Kalesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Myōryū-ji (Ninja Tapınağı)",
+      36.555361,
+      136.649038,
+      "İbadethane · Kanazawa Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "D. T. Suzuki Müzesi",
+      36.55772,
+      136.661369,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Seisonkaku Köşkü",
+      36.56103,
+      136.663245,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Ishikawa Sanat Müzesi",
+      36.56019,
+      136.661191,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Ulusal Zanaat Müzesi",
+      36.559087,
+      136.661771,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Yasue Altın Varak Müzesi",
+      36.573757,
+      136.665987,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Fonograf Müzesi",
+      36.571275,
+      136.662697,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Nishi Chaya Müzesi",
+      36.55671,
+      136.647429,
+      "Müze · Kanazawa Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Shima Geyşa Evi",
+      36.572565,
+      136.666867,
+      "Gezi noktası · Kanazawa Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Tsuzumi-mon Kapısı",
+      36.577782,
+      136.649115,
+      "Gezi noktası · Kanazawa Kalesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tsubomi",
+      36.560389,
+      136.656486,
+      "Restoran · Kanazawa Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Onigiri Mitsuya",
+      36.557281,
+      136.659189,
+      "Restoran · Kanazawa Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Itaru Honten",
+      36.561592,
+      136.652884,
+      "Restoran · Kanazawa Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Gyoza Kacchan",
+      36.561744,
+      136.653242,
+      "Restoran · Kanazawa Kalesi ile arası yürüyerek 970 m."
+     ],
+     [
+      "Kisuke Kanazawa",
+      36.561275,
+      136.65295,
+      "Restoran · Kanazawa Kalesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Shigure-tei",
+      36.561937,
+      136.661489,
+      "Kafe · Kanazawa Kalesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Sway Coffee Roastery",
+      36.56518,
+      136.663037,
+      "Kafe · Kanazawa Kalesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Mansei-tei",
+      36.563983,
+      136.661869,
+      "Kafe · Kanazawa Kalesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Morihachi",
+      36.569445,
+      136.663911,
+      "Şekerleme dükkânı · Kanazawa Kalesi ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kazuemachi Chaya Mahallesi",
+      36.572303,
+      136.663629,
+      "Seyir noktası · Kanazawa Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Sakura Köprüsü",
+      36.553458,
+      136.655461,
+      "Tarihî yapı · Kanazawa Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Utatsuyama Tepesi",
+      36.570291,
+      136.672603,
+      "Seyir noktası · Kanazawa Kalesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kenrokuen Bahçesi",
+      36.564351,
+      136.662054,
+      "Bahçe · Kanazawa Kalesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Gyokusen’inmaru Bahçesi",
+      36.565348,
+      136.657333,
+      "Bahçe · Kanazawa Kalesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Shiinoki Kültür Evi ve Parkı",
+      36.562451,
+      136.657845,
+      "Park · Kanazawa Kalesi ile arası yürüyerek 660 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ōmichō Pazarı",
+      36.571866,
+      136.655778,
+      "Pazar · Kanazawa Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Hakuichi",
+      36.565327,
+      136.663096,
+      "Hediyelik eşya · Kanazawa Kalesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Ishikawa Yerel Ürünler Evi",
+      36.564953,
+      136.663239,
+      "Hediyelik eşya · Kanazawa Kalesi ile arası yürüyerek 490 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Takayama",
+  "about": "Ahşap tüccar evleri, sake imalathaneleri ve sabah pazarlarıyla Japon Alpleri’nde bir dağ kasabası.",
+  "tour": [
+   "Sanmachi Suji Eski Mahallesi",
+   "Yoshijima Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sanmachi Suji Eski Mahallesi",
+      36.141492,
+      137.259911,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Takayama Jin’ya Hükümet Evi",
+      36.139618,
+      137.257611,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Hida Halk Köyü",
+      36.131733,
+      137.235723,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Yoshijima Evi",
+      36.14664,
+      137.258433,
+      "Gezi noktası · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Kusakabe Halk Müzesi",
+      36.146435,
+      137.258459,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Takayama Festival Arabaları Salonu",
+      36.148399,
+      137.260134,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sakurayama Hachimangū Mabedi",
+      36.148252,
+      137.260435,
+      "İbadethane · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Hida Kokubun-ji Tapınağı",
+      36.143501,
+      137.253842,
+      "İbadethane · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Takayama Shōwa Müzesi",
+      36.144056,
+      137.260024,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Festival Ormanı Müzesi",
+      36.11939,
+      137.248852,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Hirata Halk Sanatı Müzesi",
+      36.142487,
+      137.25993,
+      "Müze · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Sakurayama Nikkōkan",
+      36.147839,
+      137.260144,
+      "Gezi noktası · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Sōyū-ji Tapınağı",
+      36.141461,
+      137.266806,
+      "İbadethane · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 740 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ebisu Soba",
+      36.143273,
+      137.259632,
+      "Restoran · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Tofu Cuisine Noguchiya",
+      36.141988,
+      137.25931,
+      "Restoran · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Takumi-ya",
+      36.143626,
+      137.259472,
+      "Restoran · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Tenaga Ashinaga",
+      36.143396,
+      137.257294,
+      "Restoran · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Mikoto Sushi Bar",
+      36.141461,
+      137.254467,
+      "Restoran · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Manpuku-Tei",
+      36.141819,
+      137.258175,
+      "Restoran · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ondo",
+      36.14541,
+      137.259021,
+      "Kafe · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Brasserie Zinya",
+      36.140443,
+      137.260199,
+      "Kafe · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "Takayama Pudding-Tei",
+      36.141319,
+      137.259809,
+      "Şekerleme dükkânı · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 20 m."
+     ],
+     [
+      "Japon Tatlıları Dükkânı",
+      36.141645,
+      137.255613,
+      "Kafe · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Matsukura Kalesi Kalıntıları",
+      36.12618,
+      137.234044,
+      "Seyir noktası · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Higashiyama Tapınak Yolu",
+      36.146079,
+      137.265287,
+      "Seyir noktası · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 970 m."
+     ],
+     [
+      "Nakabashi Köprüsü",
+      36.14001,
+      137.259205,
+      "Tarihî yapı · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shiroyama Parkı",
+      36.13696,
+      137.262732,
+      "Park · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 820 m."
+     ],
+     [
+      "Kawakami Evi Parkı",
+      36.141168,
+      137.265128,
+      "Park · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Miyagawa Sabah Pazarı",
+      36.144694,
+      137.257852,
+      "Pazar · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Jin’ya Önü Sabah Pazarı",
+      36.1395,
+      137.259121,
+      "Pazar · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "San Ai Handmade",
+      36.142319,
+      137.259336,
+      "Hediyelik eşya · Sanmachi Suji Eski Mahallesi ile arası yürüyerek 140 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nagasaki",
+  "about": "Barış Parkı, eski Hollanda adası Dejima ve tepelere tırmanan sokaklarıyla dünyaya açılmış bir liman.",
+  "tour": [
+   "Dejima",
+   "Megane Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dejima",
+      32.74349,
+      129.872939,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nagasaki Atom Bombası Müzesi",
+      32.7727,
+      129.864435,
+      "Müze · Dejima ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Ōura Kilisesi",
+      32.734145,
+      129.870154,
+      "İbadethane · Dejima ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Glover Bahçesi",
+      32.733434,
+      129.869119,
+      "Bahçe · Dejima ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Megane Köprüsü",
+      32.747293,
+      129.879989,
+      "Tarihî yapı · Dejima ile arası yürüyerek 900 m."
+     ],
+     [
+      "Sōfuku-ji Tapınağı",
+      32.742494,
+      129.883392,
+      "İbadethane · Dejima ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Kōfuku-ji Tapınağı",
+      32.747866,
+      129.883902,
+      "İbadethane · Dejima ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "26 Şehit Müzesi",
+      32.75451,
+      129.871629,
+      "Müze · Dejima ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Nagasaki Tarih ve Kültür Müzesi",
+      32.752954,
+      129.879479,
+      "Müze · Dejima ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Nagasaki Sanat Müzesi",
+      32.741732,
+      129.870487,
+      "Müze · Dejima ile arası yürüyerek 660 m."
+     ],
+     [
+      "Konfüçyüs Tapınağı",
+      32.735613,
+      129.87248,
+      "İbadethane · Dejima ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Urakami Katedrali",
+      32.776164,
+      129.868401,
+      "İbadethane · Dejima ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Suwa Mabedi",
+      32.75418,
+      129.881871,
+      "İbadethane · Dejima ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Sannō Mabedi (tek ayaklı torii)",
+      32.7674,
+      129.868542,
+      "İbadethane · Dejima ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Gunkanjima Dijital Müzesi",
+      32.736037,
+      129.86912,
+      "Müze · Dejima ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Patlama Merkezi Parkı",
+      32.773407,
+      129.863168,
+      "Gezi noktası · Dejima ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kōzanrō",
+      32.741264,
+      129.875817,
+      "Restoran · Dejima ile arası yürüyerek 470 m."
+     ],
+     [
+      "Kakukaku",
+      32.745736,
+      129.879844,
+      "Restoran · Dejima ile arası yürüyerek 880 m."
+     ],
+     [
+      "Taichi Sushi",
+      32.743183,
+      129.876361,
+      "Restoran · Dejima ile arası yürüyerek 430 m."
+     ],
+     [
+      "Tomato Ramen Hiiragi",
+      32.743333,
+      129.877656,
+      "Restoran · Dejima ile arası yürüyerek 550 m."
+     ],
+     [
+      "Iwasaki Honpo",
+      32.742017,
+      129.876625,
+      "Restoran · Dejima ile arası yürüyerek 660 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kariomons Coffee",
+      32.747081,
+      129.872877,
+      "Kafe · Dejima ile arası yürüyerek 870 m."
+     ],
+     [
+      "NGS Coffee",
+      32.753597,
+      129.871232,
+      "Kafe · Dejima ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Fukusaya",
+      32.741602,
+      129.879392,
+      "Şekerleme dükkânı · Dejima ile arası yürüyerek 730 m."
+     ],
+     [
+      "Bunmeidō",
+      32.745564,
+      129.872298,
+      "Şekerleme dükkânı · Dejima ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Inasa Dağı Seyir Terası",
+      32.75262,
+      129.849508,
+      "Seyir noktası · Dejima ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Hollanda Yokuşu",
+      32.738245,
+      129.873136,
+      "Seyir noktası · Dejima ile arası yürüyerek 840 m."
+     ],
+     [
+      "Kazagashira Parkı",
+      32.746467,
+      129.885977,
+      "Seyir noktası · Dejima ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nagasaki Barış Parkı",
+      32.775908,
+      129.863477,
+      "Park · Dejima ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Nagasaki Sahil Parkı",
+      32.74097,
+      129.868871,
+      "Park · Dejima ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Shinchi Çin Mahallesi",
+      32.741509,
+      129.875329,
+      "Pazar · Dejima ile arası yürüyerek 410 m."
+     ],
+     [
+      "Glass Road 1571",
+      32.735061,
+      129.870021,
+      "Alışveriş · Dejima ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Amu Plaza",
+      32.75167,
+      129.870968,
+      "Alışveriş merkezi · Dejima ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

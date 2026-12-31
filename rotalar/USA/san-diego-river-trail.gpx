@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>San Diego River Trail</name><desc>Rotanın kesintisiz ana bölümü. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>San Diego River Trail</name><src>https://www.openstreetmap.org/relation/3284834</src><trkseg>
+<trkpt lat="32.76036" lon="-117.17263"/>
+<trkpt lat="32.75977" lon="-117.17525"/>
+<trkpt lat="32.75956" lon="-117.17699"/>
+<trkpt lat="32.75982" lon="-117.18536"/>
+<trkpt lat="32.75994" lon="-117.18588"/>
+<trkpt lat="32.76031" lon="-117.18668"/>
+<trkpt lat="32.76055" lon="-117.18695"/>
+<trkpt lat="32.76102" lon="-117.18714"/>
+<trkpt lat="32.76115" lon="-117.18733"/>
+<trkpt lat="32.76065" lon="-117.18991"/>
+<trkpt lat="32.76046" lon="-117.19020"/>
+<trkpt lat="32.76058" lon="-117.19115"/>
+<trkpt lat="32.76069" lon="-117.19159"/>
+<trkpt lat="32.76098" lon="-117.19225"/>
+<trkpt lat="32.76112" lon="-117.19314"/>
+<trkpt lat="32.76149" lon="-117.19317"/>
+<trkpt lat="32.76151" lon="-117.19373"/>
+<trkpt lat="32.76141" lon="-117.19390"/>
+<trkpt lat="32.76114" lon="-117.19397"/>
+<trkpt lat="32.76109" lon="-117.19412"/>
+<trkpt lat="32.76073" lon="-117.19789"/>
+<trkpt lat="32.76064" lon="-117.19818"/>
+<trkpt lat="32.76039" lon="-117.20054"/>
+<trkpt lat="32.76037" lon="-117.20114"/>
+<trkpt lat="32.76043" lon="-117.20160"/>
+<trkpt lat="32.76028" lon="-117.20216"/>
+<trkpt lat="32.76031" lon="-117.20245"/>
+<trkpt lat="32.76022" lon="-117.20289"/>
+<trkpt lat="32.76012" lon="-117.20413"/>
+<trkpt lat="32.75993" lon="-117.20482"/>
+<trkpt lat="32.75883" lon="-117.21434"/>
+<trkpt lat="32.75846" lon="-117.21711"/>
+<trkpt lat="32.75782" lon="-117.22265"/>
+<trkpt lat="32.75784" lon="-117.22360"/>
+<trkpt lat="32.75767" lon="-117.22465"/>
+<trkpt lat="32.75755" lon="-117.22499"/>
+<trkpt lat="32.75685" lon="-117.23047"/>
+<trkpt lat="32.75640" lon="-117.23423"/>
+<trkpt lat="32.75643" lon="-117.23499"/>
+<trkpt lat="32.75623" lon="-117.23570"/>
+<trkpt lat="32.75436" lon="-117.25122"/>
+<trkpt lat="32.75429" lon="-117.25161"/>
+<trkpt lat="32.75407" lon="-117.25159"/>
+</trkseg></trk>
+</gpx>

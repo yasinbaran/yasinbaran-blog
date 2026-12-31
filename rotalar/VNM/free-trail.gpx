@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Free Trail</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Free Trail</name><src>https://www.openstreetmap.org/relation/21865855</src><trkseg>
+<trkpt lat="22.33146" lon="103.84450"/>
+<trkpt lat="22.33157" lon="103.84448"/>
+<trkpt lat="22.33160" lon="103.84461"/>
+<trkpt lat="22.33152" lon="103.84469"/>
+<trkpt lat="22.33147" lon="103.84490"/>
+<trkpt lat="22.33125" lon="103.84518"/>
+<trkpt lat="22.33117" lon="103.84568"/>
+<trkpt lat="22.33122" lon="103.84651"/>
+<trkpt lat="22.33112" lon="103.84721"/>
+<trkpt lat="22.33102" lon="103.84731"/>
+<trkpt lat="22.33096" lon="103.84776"/>
+<trkpt lat="22.33080" lon="103.84779"/>
+<trkpt lat="22.33058" lon="103.84796"/>
+<trkpt lat="22.33080" lon="103.84833"/>
+<trkpt lat="22.33076" lon="103.84853"/>
+<trkpt lat="22.33085" lon="103.84870"/>
+<trkpt lat="22.33126" lon="103.84880"/>
+<trkpt lat="22.33158" lon="103.84945"/>
+<trkpt lat="22.33160" lon="103.84959"/>
+<trkpt lat="22.33172" lon="103.84963"/>
+<trkpt lat="22.33184" lon="103.84979"/>
+<trkpt lat="22.33194" lon="103.85020"/>
+<trkpt lat="22.33239" lon="103.85065"/>
+<trkpt lat="22.33262" lon="103.85075"/>
+<trkpt lat="22.33306" lon="103.85084"/>
+<trkpt lat="22.33323" lon="103.85096"/>
+<trkpt lat="22.33341" lon="103.85159"/>
+<trkpt lat="22.33363" lon="103.85187"/>
+<trkpt lat="22.33362" lon="103.85249"/>
+<trkpt lat="22.33367" lon="103.85292"/>
+<trkpt lat="22.33375" lon="103.85309"/>
+<trkpt lat="22.33382" lon="103.85421"/>
+<trkpt lat="22.33372" lon="103.85438"/>
+<trkpt lat="22.33365" lon="103.85577"/>
+<trkpt lat="22.33409" lon="103.85678"/>
+<trkpt lat="22.33434" lon="103.85696"/>
+<trkpt lat="22.33442" lon="103.85711"/>
+<trkpt lat="22.33451" lon="103.85792"/>
+<trkpt lat="22.33439" lon="103.85825"/>
+<trkpt lat="22.33420" lon="103.85834"/>
+<trkpt lat="22.33420" lon="103.85862"/>
+<trkpt lat="22.33409" lon="103.85892"/>
+<trkpt lat="22.33407" lon="103.85923"/>
+<trkpt lat="22.33395" lon="103.85936"/>
+<trkpt lat="22.33387" lon="103.85922"/>
+<trkpt lat="22.33350" lon="103.85892"/>
+<trkpt lat="22.33344" lon="103.85884"/>
+<trkpt lat="22.33344" lon="103.85865"/>
+<trkpt lat="22.33317" lon="103.85840"/>
+<trkpt lat="22.33317" lon="103.85799"/>
+<trkpt lat="22.33291" lon="103.85687"/>
+</trkseg></trk>
+</gpx>

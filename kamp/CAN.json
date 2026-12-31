@@ -22,5 +22,15 @@
 {"name": "Wesley Clover Parks Campground", "kind": "Kamp", "at": [45.33196, -75.86674], "near": {"Ottawa": 17.1}, "yol": {"Ottawa": 20.0}},
 {"name": "Camp Hither Hills", "kind": "Kamp", "at": [45.29142, -75.57401], "near": {"Ottawa": 17.5}, "yol": {"Ottawa": 25.1}},
 {"name": "Poplar Grove Campground", "kind": "Kamp", "at": [45.25894, -75.55258], "near": {"Ottawa": 21.5}, "yol": {"Ottawa": 29.8}},
-{"name": "Sleepy Cedars Family Campground", "kind": "Kamp", "at": [45.21928, -75.59568], "near": {"Ottawa": 24.1}, "yol": {"Ottawa": 29.9}}
+{"name": "Sleepy Cedars Family Campground", "kind": "Kamp", "at": [45.21928, -75.59568], "near": {"Ottawa": 24.1}, "yol": {"Ottawa": 29.9}},
+{"name": "Niagara Falls KOA Holiday Campground", "kind": "Kamp ve karavan", "at": [43.09078, -79.14152], "near": {"Niagara Falls": 5.4}, "yol": {"Niagara Falls": 7.8}},
+{"name": "Yogi Bear’s Jellystone Park Camp and Resort", "kind": "Karavan", "at": [43.04951, -79.12006], "near": {"Niagara Falls": 5.5}, "yol": {"Niagara Falls": 8.5}},
+{"name": "Scotts Tent & Trailer Park", "kind": "Kamp", "at": [43.08944, -79.14645], "near": {"Niagara Falls": 5.8}, "yol": {"Niagara Falls": 7.9}},
+{"name": "Campark Resorts Camping", "kind": "Kamp", "at": [43.0869, -79.1529], "near": {"Niagara Falls": 6.3}, "yol": {"Niagara Falls": 8.6}},
+{"name": "Branches of Niagara Campground & Resort", "kind": "Kamp", "at": [43.02568, -78.99239], "near": {"Niagara Falls": 9.6}, "yol": {"Niagara Falls": 16.5}},
+{"name": "Tunnel Mountain Village II", "kind": "Kamp ve karavan", "at": [51.18785, -115.54394], "near": {"Banff": 2.3}, "yol": {"Banff": 3.3}},
+{"name": "Tunnel Mountain Trailer Court", "kind": "Karavan", "at": [51.19059, -115.53447], "near": {"Banff": 3.0}, "yol": {"Banff": 3.4}},
+{"name": "Tunnel Mountain Village I Campground", "kind": "Kamp ve karavan", "at": [51.1942, -115.52307], "near": {"Banff": 3.9}, "yol": {"Banff": 5.2}},
+{"name": "Two Jack Lakeside Campground", "kind": "Kamp", "at": [51.22407, -115.50054], "near": {"Banff": 7.2}, "yol": {"Banff": 10.7}},
+{"name": "Two Jack Main Campground", "kind": "Karavan", "at": [51.22993, -115.5088], "near": {"Banff": 7.3}, "yol": {"Banff": 12.2}}
 ]

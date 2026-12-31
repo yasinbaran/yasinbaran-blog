@@ -12,5 +12,8 @@
 {"name": "Camp Aire Dar Ch'Tis", "kind": "Kamp", "at": [31.40023, -9.70876], "near": {"Essaouira": 13.8}, "yol": {"Essaouira": 16.4}},
 {"name": "Camping Esprit Nature - jakady", "kind": "Kamp", "at": [31.55363, -9.62405], "near": {"Essaouira": 14.7}, "yol": {"Essaouira": 20.6}},
 {"name": "Camp Sidi Kaouki Beach", "kind": "Kamp", "at": [31.35087, -9.79469], "near": {"Essaouira": 18.1}, "yol": {"Essaouira": 26.2}},
-{"name": "Camping Les Oliviers", "kind": "Kamp", "at": [31.53265, -9.54753], "near": {"Essaouira": 21.3}, "yol": {"Essaouira": 24.6}}
+{"name": "Camping Les Oliviers", "kind": "Kamp", "at": [31.53265, -9.54753], "near": {"Essaouira": 21.3}, "yol": {"Essaouira": 24.6}},
+{"name": "Camping Miramonte", "kind": "Kamp", "at": [35.79126, -5.83232], "near": {"Tanca": 1.9}, "yol": {"Tanca": 2.3}},
+{"name": "Camping Aourir", "kind": "Kamp", "at": [30.49495, -9.62299], "near": {"Agadir": 8.5}, "yol": {"Agadir": 18.4}},
+{"name": "Camping Paradis Nomade", "kind": "Kamp", "at": [30.47535, -9.46557], "near": {"Agadir": 14.0}, "yol": {"Agadir": 20.6}}
 ]

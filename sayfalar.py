@@ -247,7 +247,7 @@ YAKIN = {('Ayla', 'Sharif Hussein bin Ali Mosque, Aqaba')}
 
 # Araba girmeyen köyden trenle ya da teleferikle çıkılan duraklar.
 TREN = {'Gornergrat', 'Riffelsee', 'Matterhorn glacier paradise'}
-BOAT = {'If Kalesi', 'Kampong Ayer', 'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri'), ('Gorée Adası', 'Théodore Monod Afrika Sanatı Müzesi'), ('Gorée Adası', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Gorée Adası'), ('Afrika Rönesansı Anıtı', 'Gorée Adası'), ('Köle Evi', 'Théodore Monod Afrika Sanatı Müzesi'), ('Köle Evi', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Köle Evi'), ('Afrika Rönesansı Anıtı', 'Köle Evi')}
+BOAT = {'If Kalesi', 'Playa Norte, Isla Mujeres', 'Railay Batı Plajı', 'Phra Nang Plajı', 'Thale Waek Kum Yolu', 'Khao Khanap Nam Mağarası', 'Sửng Sốt Mağarası', 'Thiên Cung Mağarası', 'Ti Tốp Adası', 'Green Adası', 'Kampong Ayer', 'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri'), ('Gorée Adası', 'Théodore Monod Afrika Sanatı Müzesi'), ('Gorée Adası', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Gorée Adası'), ('Afrika Rönesansı Anıtı', 'Gorée Adası'), ('Köle Evi', 'Théodore Monod Afrika Sanatı Müzesi'), ('Köle Evi', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Köle Evi'), ('Afrika Rönesansı Anıtı', 'Köle Evi')}
 
 
 def city_article(code, guide, city, groups, dil):
@@ -267,7 +267,9 @@ def city_article(code, guide, city, groups, dil):
     lead = t('Bu sırayla toplam {km}: {time}.', km=far_text(sum(walked), dil), time=time_text(sum(walked), dil)) if len(walked) == len(legs) else t('Bu sırayla yürünecek bölümler toplam {km}: {time}. Uzak duraklar arasında araç gerekir.', km=far_text(sum(walked), dil), time=time_text(sum(walked), dil)) if walked else t('Duraklar birbirinden uzak, aralarında araç gerekir.')
 
     def onward(i):
-        if {order[i], order[i + 1], tuple(sorted(order[i:i + 2]))} & BOAT:
+        # İkisi de tekneyle gidilen ama yan yana duran duraklar (Railay ve Phra Nang) arasında yürünür.
+        near = set(order[i:i + 2]) <= BOAT and legs[i] is not None and legs[i] <= WALK
+        if {order[i], order[i + 1], tuple(sorted(order[i:i + 2]))} & BOAT and not near:
             return t('Sonraki durağa tekneyle geçilir')
         if set(order[i:i + 2]) & PATIKA:
             return t('Sonraki durağa patikadan yürünür')

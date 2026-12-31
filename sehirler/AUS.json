@@ -782,5 +782,737 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Cairns",
+  "about": "Büyük Set Resifi teknelerinin ve yağmur ormanı yollarının başladığı tropik Queensland kenti.",
+  "tour": [
+   "Cairns Akvaryumu",
+   "Cairns Sanat Galerisi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cairns Akvaryumu",
+      -16.918601,
+      145.773644,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cairns Sanat Galerisi",
+      -16.921271,
+      145.777261,
+      "Müze · Cairns Akvaryumu ile arası yürüyerek 620 m."
+     ],
+     [
+      "Cairns Müzesi",
+      -16.922192,
+      145.775304,
+      "Müze · Cairns Akvaryumu ile arası yürüyerek 570 m."
+     ],
+     [
+      "Skyrail Yağmur Ormanı Teleferiği",
+      -16.847656,
+      145.695051,
+      "Gezi noktası · Cairns Akvaryumu ile arası arabayla 13,0 km."
+     ],
+     [
+      "Avustralya Zırh ve Topçu Müzesi",
+      -16.850442,
+      145.694913,
+      "Müze · Skyrail Yağmur Ormanı Teleferiği ile arası yürüyerek 320 m."
+     ],
+     [
+      "Tanks Sanat Merkezi",
+      -16.899108,
+      145.749776,
+      "Gezi noktası · Cairns Akvaryumu ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Resif Tekneleri Terminali",
+      -16.92166,
+      145.780413,
+      "Gezi noktası · Cairns Akvaryumu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Kuranda Köyü",
+      -16.818872,
+      145.633757,
+      "Gezi noktası · Skyrail Yağmur Ormanı Teleferiği ile arası arabayla 16,9 km."
+     ],
+     [
+      "Kuranda Manzara Treni",
+      -16.881198,
+      145.709549,
+      "Gezi noktası · Skyrail Yağmur Ormanı Teleferiği ile arası yürüyerek 6,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dawg Boys",
+      -16.919885,
+      145.77022,
+      "Restoran · Cairns Akvaryumu ile arası yürüyerek 470 m."
+     ],
+     [
+      "Wawawa Japanese Kitchen",
+      -16.92161,
+      145.775622,
+      "Restoran · Cairns Akvaryumu ile arası yürüyerek 460 m."
+     ],
+     [
+      "Pho Viet",
+      -16.923176,
+      145.771805,
+      "Restoran · Cairns Akvaryumu ile arası yürüyerek 770 m."
+     ],
+     [
+      "The Rotti Shack",
+      -16.921999,
+      145.77544,
+      "Restoran · Cairns Akvaryumu ile arası yürüyerek 520 m."
+     ],
+     [
+      "Hecho En Mexico",
+      -16.918486,
+      145.775881,
+      "Restoran · Cairns Akvaryumu ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cairns Burger Cafe",
+      -16.920835,
+      145.774199,
+      "Kafe · Cairns Akvaryumu ile arası yürüyerek 350 m."
+     ],
+     [
+      "Goose Specialty Coffee",
+      -16.916996,
+      145.768268,
+      "Kafe · Cairns Akvaryumu ile arası yürüyerek 780 m."
+     ],
+     [
+      "Cafe Fika",
+      -16.922695,
+      145.774345,
+      "Kafe · Cairns Akvaryumu ile arası yürüyerek 640 m."
+     ],
+     [
+      "Yo My Goodness",
+      -16.921034,
+      145.776396,
+      "Dondurmacı · Cairns Akvaryumu ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Palm Cove Plajı",
+      -16.754669,
+      145.671984,
+      "Plaj · Skyrail Yağmur Ormanı Teleferiği ile arası arabayla 13,2 km."
+     ],
+     [
+      "Crystal Cascades",
+      -16.96316,
+      145.677706,
+      "Seyir noktası · Skyrail Yağmur Ormanı Teleferiği ile arası arabayla 15,0 km."
+     ],
+     [
+      "Barron Şelalesi",
+      -16.833601,
+      145.643419,
+      "Seyir noktası · Skyrail Yağmur Ormanı Teleferiği ile arası arabayla 19,6 km."
+     ],
+     [
+      "Trinity Plajı",
+      -16.791667,
+      145.695849,
+      "Plaj · Skyrail Yağmur Ormanı Teleferiği ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Green Adası",
+      -16.76024,
+      145.974037,
+      "Doğa alanı · Cairns’tan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cairns Sahil Lagünü",
+      -16.91964,
+      145.777976,
+      "Park · Cairns Akvaryumu ile arası yürüyerek 790 m."
+     ],
+     [
+      "Cairns Botanik Bahçesi",
+      -16.900403,
+      145.750394,
+      "Bahçe · Cairns Akvaryumu ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Whitfield Dağı Koruma Alanı",
+      -16.886874,
+      145.732577,
+      "Park · Cairns Akvaryumu ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Munro Martin Parkı",
+      -16.919071,
+      145.770646,
+      "Park · Cairns Akvaryumu ile arası yürüyerek 470 m."
+     ],
+     [
+      "Cattana Sulak Alanı",
+      -16.831131,
+      145.703035,
+      "Doğa alanı · Skyrail Yağmur Ormanı Teleferiği ile arası yürüyerek 6,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Rusty’s Pazarı",
+      -16.924457,
+      145.774966,
+      "Pazar · Cairns Akvaryumu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Cairns Gece Pazarı",
+      -16.919889,
+      145.777007,
+      "Pazar · Cairns Akvaryumu ile arası yürüyerek 560 m."
+     ],
+     [
+      "The Crystal Caves",
+      -16.923243,
+      145.776487,
+      "Hediyelik eşya · Cairns Akvaryumu ile arası yürüyerek 690 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Hobart",
+  "about": "Kumtaşı depoları, cumartesi pazarı, MONA ve kunanyi Dağı’yla Tazmanya’nın liman başkenti.",
+  "tour": [
+   "Tazmanya Müzesi ve Sanat Galerisi",
+   "Narryna Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tazmanya Müzesi ve Sanat Galerisi",
+      -42.881998,
+      147.331963,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "MONA Eski ve Yeni Sanat Müzesi",
+      -42.81268,
+      147.261227,
+      "Müze · Tazmanya Müzesi ve Sanat Galerisi ile arası arabayla 11,7 km."
+     ],
+     [
+      "Tazmanya Denizcilik Müzesi",
+      -42.882615,
+      147.331573,
+      "Müze · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Cascades Kadın Hapishanesi",
+      -42.893805,
+      147.299254,
+      "Tarihî yapı · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Mawson Kulübesi Müzesi",
+      -42.883102,
+      147.332272,
+      "Müze · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Narryna Evi",
+      -42.889266,
+      147.331554,
+      "Müze · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Hobart Kraliyet Tiyatrosu",
+      -42.879474,
+      147.331222,
+      "Gezi noktası · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 370 m."
+     ],
+     [
+      "St David Katedrali",
+      -42.883549,
+      147.328435,
+      "İbadethane · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Hobart Sinagogu",
+      -42.879645,
+      147.32809,
+      "İbadethane · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Battery Point",
+      -42.889237,
+      147.3365,
+      "Seyir noktası · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Arthur Circus",
+      -42.889,
+      147.335126,
+      "Gezi noktası · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Cascade Bira Fabrikası",
+      -42.896956,
+      147.293195,
+      "Tarihî yapı · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Shot Tower",
+      -42.957981,
+      147.337473,
+      "Tarihî yapı · Tazmanya Müzesi ve Sanat Galerisi ile arası arabayla 16,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Orient Bar",
+      -42.883859,
+      147.327961,
+      "Restoran · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Dave’s Noodle",
+      -42.880642,
+      147.3288,
+      "Restoran · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Yamashita Japanese",
+      -42.881363,
+      147.326039,
+      "Restoran · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Wok In",
+      -42.882039,
+      147.328525,
+      "Restoran · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Mures",
+      -42.88235,
+      147.334007,
+      "Restoran · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pilgrim Coffee",
+      -42.880377,
+      147.328564,
+      "Kafe · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Yellow Bernard",
+      -42.883165,
+      147.327322,
+      "Kafe · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Macquarie Soul",
+      -42.881378,
+      147.331713,
+      "Kafe · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Criterion Street Cafe",
+      -42.881599,
+      147.326169,
+      "Kafe · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 600 m."
+     ],
+     [
+      "Lilly & Rose",
+      -42.881977,
+      147.323904,
+      "Şekerleme dükkânı · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 830 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rosny Tepesi Seyir Noktası",
+      -42.870051,
+      147.358073,
+      "Seyir noktası · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "kunanyi (Wellington Dağı)",
+      -42.896007,
+      147.237305,
+      "Tepe · Tazmanya Müzesi ve Sanat Galerisi ile arası arabayla 20,6 km."
+     ],
+     [
+      "Kangaroo Bluff Bataryası",
+      -42.88169,
+      147.367179,
+      "Seyir noktası · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Nutgrove Plajı",
+      -42.908713,
+      147.352694,
+      "Plaj · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Nelson Dağı",
+      -42.924273,
+      147.344161,
+      "Tepe · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 6,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tazmanya Kraliyet Botanik Bahçesi",
+      -42.86452,
+      147.330812,
+      "Bahçe · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "St David Parkı",
+      -42.886308,
+      147.328784,
+      "Park · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Hobart Dere Parkı",
+      -42.889424,
+      147.319132,
+      "Park · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Salamanca Pazarı",
+      -42.886375,
+      147.33186,
+      "Pazar · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Fullers Bookshop",
+      -42.884147,
+      147.326045,
+      "Kitapçı · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 660 m."
+     ],
+     [
+      "The Hobart Book Shop",
+      -42.887194,
+      147.332557,
+      "Kitapçı · Tazmanya Müzesi ve Sanat Galerisi ile arası yürüyerek 810 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Canberra",
+  "about": "Ulusal müzeleri, göl kıyısı ve çevresindeki doğa alanlarıyla Avustralya’nın planlı başkenti.",
+  "tour": [
+   "Avustralya Ulusal Kütüphanesi",
+   "Avustralya Ulusal Galerisi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Avustralya Ulusal Kütüphanesi",
+      -35.296486,
+      149.129511,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Avustralya Parlamentosu",
+      -35.30756,
+      149.124604,
+      "Gezi noktası · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Avustralya Savaş Anıtı",
+      -35.280532,
+      149.149002,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Avustralya Ulusal Galerisi",
+      -35.301043,
+      149.136681,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Avustralya Ulusal Müzesi",
+      -35.292836,
+      149.119843,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Eski Parlamento ve Demokrasi Müzesi",
+      -35.302143,
+      149.129833,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Ulusal Portre Galerisi, Canberra",
+      -35.299838,
+      149.133891,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Questacon Bilim Merkezi",
+      -35.298472,
+      149.13136,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Ulusal Film ve Ses Arşivi",
+      -35.282864,
+      149.120954,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Avustralya Darphanesi",
+      -35.318857,
+      149.09302,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Ulusal Hayvanat Bahçesi ve Akvaryum",
+      -35.302976,
+      149.068529,
+      "Hayvanat bahçesi · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Canberra Müzesi",
+      -35.280662,
+      149.130633,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Canberra Cam Atölyesi",
+      -35.311578,
+      149.143771,
+      "Gezi noktası · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Canberra Uzay İletişim Merkezi",
+      -35.401389,
+      148.981667,
+      "Müze · Avustralya Ulusal Kütüphanesi ile arası arabayla 40,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rebel Rebel",
+      -35.284101,
+      149.124572,
+      "Restoran · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Koto",
+      -35.300289,
+      149.128692,
+      "Restoran · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Kiyo Izakaya",
+      -35.282404,
+      149.131075,
+      "Restoran · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Natural Nine",
+      -35.2833,
+      149.134404,
+      "Restoran · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Parlour",
+      -35.28491,
+      149.123969,
+      "Restoran · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tilley Devine’s",
+      -35.251905,
+      149.124384,
+      "Kafe · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Bookplate",
+      -35.296665,
+      149.13004,
+      "Kafe · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Curio Press Espresso Bar",
+      -35.293402,
+      149.142093,
+      "Kafe · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Margot Espresso Bar",
+      -35.296477,
+      149.133608,
+      "Kafe · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 550 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ainslie Dağı Seyir Terası",
+      -35.270288,
+      149.157904,
+      "Seyir noktası · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Telstra Kulesi",
+      -35.275535,
+      149.097773,
+      "Seyir noktası · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Captain Cook Su Jeti",
+      -35.291894,
+      149.129621,
+      "Seyir noktası · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Ulusal Çan Kulesi",
+      -35.298498,
+      149.141742,
+      "Seyir noktası · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ulusal Arboretum",
+      -35.291568,
+      149.067601,
+      "Bahçe · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Avustralya Ulusal Botanik Bahçesi",
+      -35.278282,
+      149.105902,
+      "Bahçe · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Commonwealth Park",
+      -35.289089,
+      149.132028,
+      "Park · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Tidbinbilla",
+      -35.446734,
+      148.890495,
+      "Doğa alanı · Avustralya Ulusal Kütüphanesi ile kuş uçuşu yaklaşık 27,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Old Bus Depot Pazarı",
+      -35.312704,
+      149.144205,
+      "Pazar · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Botanical Bookshop",
+      -35.278995,
+      149.108934,
+      "Kitapçı · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Canberra Centre",
+      -35.279922,
+      149.13406,
+      "Alışveriş merkezi · Avustralya Ulusal Kütüphanesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

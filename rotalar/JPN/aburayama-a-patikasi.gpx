@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Aburayama A patikası</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Aburayama A patikası</name><src>https://www.openstreetmap.org/relation/13544421</src><trkseg>
+<trkpt lat="33.51718" lon="130.37510"/>
+<trkpt lat="33.51724" lon="130.37491"/>
+<trkpt lat="33.51757" lon="130.37481"/>
+<trkpt lat="33.51779" lon="130.37486"/>
+<trkpt lat="33.51801" lon="130.37461"/>
+<trkpt lat="33.51830" lon="130.37463"/>
+<trkpt lat="33.51864" lon="130.37396"/>
+<trkpt lat="33.51869" lon="130.37365"/>
+<trkpt lat="33.51862" lon="130.37344"/>
+<trkpt lat="33.51828" lon="130.37305"/>
+<trkpt lat="33.51824" lon="130.37290"/>
+<trkpt lat="33.51818" lon="130.37231"/>
+<trkpt lat="33.51833" lon="130.37187"/>
+<trkpt lat="33.51805" lon="130.37134"/>
+<trkpt lat="33.51803" lon="130.37102"/>
+<trkpt lat="33.51812" lon="130.37062"/>
+<trkpt lat="33.51836" lon="130.37000"/>
+<trkpt lat="33.51888" lon="130.36936"/>
+<trkpt lat="33.51917" lon="130.36873"/>
+<trkpt lat="33.51946" lon="130.36827"/>
+<trkpt lat="33.51970" lon="130.36767"/>
+<trkpt lat="33.51977" lon="130.36717"/>
+<trkpt lat="33.51977" lon="130.36657"/>
+<trkpt lat="33.51961" lon="130.36642"/>
+<trkpt lat="33.51938" lon="130.36569"/>
+<trkpt lat="33.51797" lon="130.36527"/>
+<trkpt lat="33.51694" lon="130.36513"/>
+<trkpt lat="33.51500" lon="130.36546"/>
+<trkpt lat="33.51443" lon="130.36571"/>
+<trkpt lat="33.51368" lon="130.36581"/>
+<trkpt lat="33.51300" lon="130.36550"/>
+<trkpt lat="33.51261" lon="130.36520"/>
+<trkpt lat="33.51205" lon="130.36446"/>
+</trkseg></trk>
+</gpx>

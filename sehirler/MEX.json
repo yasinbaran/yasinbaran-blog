@@ -918,5 +918,469 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Cancún",
+  "about": "Beyaz kumlu otel şeridi, Maya kalıntıları ve karşısındaki Isla Mujeres adasıyla Karayip kıyısı.",
+  "tour": [
+   "Cancún Maya Müzesi",
+   "San Miguelito Kalıntıları"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cancún Maya Müzesi",
+      21.073871,
+      -86.777116,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "El Rey Maya Kalıntıları",
+      21.061154,
+      -86.781412,
+      "Tarihî kalıntılar · Cancún Maya Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "San Miguelito Kalıntıları",
+      21.071762,
+      -86.778541,
+      "Tarihî kalıntılar · Cancún Maya Müzesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Yamil Lu’um Tapınağı",
+      21.11045,
+      -86.760537,
+      "Tarihî kalıntılar · Cancún Maya Müzesi ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "MUSA Sualtı Müzesi",
+      21.076264,
+      -86.846196,
+      "Müze · Cancún’dan dalış veya şnorkel turuyla gidilir."
+     ],
+     [
+      "Cancún Manzara Kulesi",
+      21.143739,
+      -86.788242,
+      "Tarihî yapı · Tortugas Plajı ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Gökkuşağı Merdiveni",
+      21.226262,
+      -86.727079,
+      "Gezi noktası · Puerto Juárez’den Isla Mujeres feribotuyla gidilir."
+     ],
+     [
+      "Garrafón Parkı",
+      21.204064,
+      -86.714469,
+      "Park · Puerto Juárez’den Isla Mujeres feribotuyla gidilir."
+     ],
+     [
+      "Punta Sur, Isla Mujeres",
+      21.204013,
+      -86.713079,
+      "Gezi noktası · Puerto Juárez’den Isla Mujeres feribotuyla gidilir."
+     ],
+     [
+      "Casa Lima",
+      21.142204,
+      -86.836964,
+      "Müze · Parque de las Palapas ile arası yürüyerek 5,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Habichuela",
+      21.162121,
+      -86.828061,
+      "Restoran · Parque de las Palapas ile arası yürüyerek 110 m."
+     ],
+     [
+      "Restaurante Pipo’s",
+      21.162831,
+      -86.826903,
+      "Restoran · Parque de las Palapas ile arası yürüyerek 510 m."
+     ],
+     [
+      "El Poblano",
+      21.161298,
+      -86.825882,
+      "Restoran · Parque de las Palapas ile arası yürüyerek 320 m."
+     ],
+     [
+      "Mi Pueblito",
+      21.158373,
+      -86.825167,
+      "Restoran · Parque de las Palapas ile arası yürüyerek 700 m."
+     ],
+     [
+      "Picana & Grill",
+      21.161955,
+      -86.829091,
+      "Restoran · Parque de las Palapas ile arası yürüyerek 190 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ikire Coffee",
+      21.163365,
+      -86.826379,
+      "Kafe · Parque de las Palapas ile arası yürüyerek 440 m."
+     ],
+     [
+      "Zereno",
+      21.162746,
+      -86.82387,
+      "Kafe · Parque de las Palapas ile arası yürüyerek 660 m."
+     ],
+     [
+      "Onda Social Café",
+      21.161837,
+      -86.823014,
+      "Kafe · Parque de las Palapas ile arası yürüyerek 710 m."
+     ],
+     [
+      "Dulces Típicos",
+      21.162058,
+      -86.834034,
+      "Şekerleme dükkânı · Parque de las Palapas ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Delfines Plajı",
+      21.061964,
+      -86.778583,
+      "Plaj · Cancún Maya Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Tortugas Plajı",
+      21.139699,
+      -86.769079,
+      "Plaj · Parque de las Palapas ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Chac Mool Plajı",
+      21.128584,
+      -86.749223,
+      "Plaj · Tortugas Plajı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Langosta Plajı",
+      21.145184,
+      -86.781945,
+      "Plaj · Tortugas Plajı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Playa Norte, Isla Mujeres",
+      21.256847,
+      -86.751237,
+      "Plaj · Puerto Juárez’den Isla Mujeres feribotuyla gidilir."
+     ],
+     [
+      "Caracol Plajı",
+      21.137593,
+      -86.746706,
+      "Plaj · Tortugas Plajı ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de las Palapas",
+      21.161208,
+      -86.827571,
+      "Park · Tortugas Plajı ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Ombligo Verde Ekoloji Parkı",
+      21.158112,
+      -86.841769,
+      "Park · Parque de las Palapas ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Kabah Parkı",
+      21.143793,
+      -86.838393,
+      "Doğa alanı · Parque de las Palapas ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado 28",
+      21.161716,
+      -86.834156,
+      "Pazar · Parque de las Palapas ile arası yürüyerek 820 m."
+     ],
+     [
+      "Mercado 23",
+      21.167997,
+      -86.827863,
+      "Pazar · Parque de las Palapas ile arası yürüyerek 800 m."
+     ],
+     [
+      "Plaza Las Américas",
+      21.146417,
+      -86.82333,
+      "Alışveriş merkezi · Parque de las Palapas ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Tulum",
+  "about": "Denize bakan Maya surları, yeraltı suyu dolu cenoteleri ve uzun kumsalıyla Yucatán kıyısı.",
+  "tour": [
+   "Tulum Maya Kenti",
+   "Tulum Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tulum Maya Kenti",
+      20.214688,
+      -87.429383,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tulum Müzesi",
+      20.22683,
+      -87.438111,
+      "Müze · Tulum Maya Kenti ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Gran Cenote",
+      20.246558,
+      -87.464105,
+      "Mağara · Cenote Cristal ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Cenote Calavera",
+      20.229175,
+      -87.457272,
+      "Mağara · Tulum Maya Kenti ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Cenote Cristal",
+      20.200314,
+      -87.500601,
+      "Gezi noktası · Tulum Maya Kenti ile arası arabayla 9,4 km."
+     ],
+     [
+      "Cenote Escondido",
+      20.193874,
+      -87.498698,
+      "Mağara · Cenote Cristal ile kuş uçuşu yaklaşık 740 m mesafede."
+     ],
+     [
+      "Cenote Zacil-Ha",
+      20.27441,
+      -87.48831,
+      "Mağara · Cenote Cristal ile arası arabayla 12,7 km."
+     ],
+     [
+      "Casa Cenote",
+      20.26665,
+      -87.391578,
+      "Mağara · Tulum Maya Kenti ile kuş uçuşu yaklaşık 7,0 km mesafede."
+     ],
+     [
+      "Cenote Carwash",
+      20.274655,
+      -87.4863,
+      "Mağara · Cenote Cristal ile arası arabayla 12,4 km."
+     ],
+     [
+      "Cenote Corazón del Paraíso",
+      20.180225,
+      -87.512471,
+      "Mağara · Cenote Cristal ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "Cenote Dos Pisos",
+      20.189831,
+      -87.542119,
+      "Mağara · Cenote Cristal ile kuş uçuşu yaklaşık 4,5 km mesafede."
+     ],
+     [
+      "SFER IK",
+      20.178691,
+      -87.446159,
+      "Müze · Tulum Maya Kenti ile arası yürüyerek 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Taquerías El Ñero",
+      20.210701,
+      -87.464899,
+      "Restoran · Cenote Cristal ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "El Capitán",
+      20.210474,
+      -87.463708,
+      "Restoran · Cenote Cristal ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Bonita Burger Bar",
+      20.211099,
+      -87.461713,
+      "Restoran · Cenote Cristal ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "El Carboncito",
+      20.215014,
+      -87.467281,
+      "Restoran · Cenote Cristal ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "La Gloria de Don Pepe",
+      20.211133,
+      -87.46054,
+      "Restoran · Cenote Cristal ile arası yürüyerek 5,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Flor de Michoacán",
+      20.210261,
+      -87.464893,
+      "Kafe · Cenote Cristal ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Campanella",
+      20.210304,
+      -87.46601,
+      "Kafe · Cenote Cristal ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "El Grifo",
+      20.212005,
+      -87.460896,
+      "Kafe · Cenote Cristal ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Creamin",
+      20.207403,
+      -87.469516,
+      "Fırın · Cenote Cristal ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Paraíso Plajı",
+      20.20474,
+      -87.432085,
+      "Plaj · Tulum Maya Kenti ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Paraíso Seyir Noktası",
+      20.197965,
+      -87.437736,
+      "Seyir noktası · Tulum Maya Kenti ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Kaan Luum Lagünü",
+      20.16546,
+      -87.552579,
+      "Seyir noktası · Cenote Cristal ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "Tulum Kulesi",
+      20.21677,
+      -87.435711,
+      "Seyir noktası · Tulum Maya Kenti ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Caleta Tankah",
+      20.231678,
+      -87.418099,
+      "Plaj · Tulum Maya Kenti ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Dos Aguas",
+      20.210005,
+      -87.463145,
+      "Park · Cenote Cristal ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Maya Kültürü Parkı",
+      20.210619,
+      -87.462938,
+      "Park · Cenote Cristal ile arası yürüyerek 4,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Centro Tulum Shopping Mall",
+      20.204762,
+      -87.486555,
+      "Alışveriş merkezi · Cenote Cristal ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Bendita Tierra",
+      20.212274,
+      -87.458797,
+      "Hediyelik eşya · Cenote Cristal ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Viva México",
+      20.217182,
+      -87.435352,
+      "Hediyelik eşya · Tulum Maya Kenti ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

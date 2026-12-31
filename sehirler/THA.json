@@ -758,5 +758,743 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Krabi",
+  "about": "Denizden dik yükselen kireçtaşı kayalıkları, teknelerle gidilen koyları ve adalarıyla Andaman kıyısı.",
+  "tour": [
+   "Wat Kaew Korawaram",
+   "Krabi Kent Direği Mabedi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wat Kaew Korawaram",
+      8.063212,
+      98.914084,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kaplan Mağarası Tapınağı",
+      8.125146,
+      98.925909,
+      "İbadethane · Wat Kaew Korawaram ile arası arabayla 9,5 km."
+     ],
+     [
+      "Phra Nang Nai Mağarası",
+      8.013401,
+      98.841997,
+      "Mağara · Ao Nang’dan tekneyle gidilir."
+     ],
+     [
+      "Khao Khanap Nam Mağarası",
+      8.078329,
+      98.921093,
+      "Mağara · Krabi kasabasından tekneyle gidilir."
+     ],
+     [
+      "Fosil Kabuk Sahili",
+      8.022646,
+      98.885247,
+      "Plaj · Ao Nang Plajı ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Andaman Boncuk Müzesi",
+      8.070886,
+      98.913634,
+      "Müze · Wat Kaew Korawaram ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Andaman Sanat Müzesi",
+      8.070761,
+      98.913867,
+      "Müze · Wat Kaew Korawaram ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Dağ Budası Tapınağı",
+      8.038925,
+      98.844334,
+      "İbadethane · Ao Nang Plajı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Krabi Kent Direği Mabedi",
+      8.05961,
+      98.918013,
+      "İbadethane · Wat Kaew Korawaram ile arası yürüyerek 890 m."
+     ],
+     [
+      "Wat Sai Thai Yatan Budası",
+      8.081943,
+      98.86886,
+      "İbadethane · Wat Kaew Korawaram ile arası yürüyerek 7,7 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lae Lay Grill",
+      8.040102,
+      98.82292,
+      "Restoran · Ao Nang Plajı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Lung Pooh",
+      8.083963,
+      98.90418,
+      "Restoran · Wat Kaew Korawaram ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Family Thaifood",
+      8.03304,
+      98.824147,
+      "Restoran · Ao Nang Plajı ile arası yürüyerek 380 m."
+     ],
+     [
+      "Larb Koi Roi Et",
+      8.042089,
+      98.8394,
+      "Restoran · Ao Nang Plajı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "D&E Jungle Kitchen",
+      8.038333,
+      98.833075,
+      "Restoran · Ao Nang Plajı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Aree Baba",
+      8.034733,
+      98.830276,
+      "Restoran · Ao Nang Plajı ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Earth Cafe",
+      8.033955,
+      98.828212,
+      "Kafe · Ao Nang Plajı ile arası yürüyerek 820 m."
+     ],
+     [
+      "Cafe Milk and Sandal",
+      8.032635,
+      98.823746,
+      "Kafe · Ao Nang Plajı ile arası yürüyerek 310 m."
+     ],
+     [
+      "Cafetel",
+      8.041452,
+      98.838287,
+      "Kafe · Ao Nang Plajı ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Phra Nang Plajı",
+      8.005878,
+      98.83817,
+      "Plaj · Ao Nang’dan tekneyle gidilir."
+     ],
+     [
+      "Railay Batı Plajı",
+      8.011537,
+      98.837787,
+      "Plaj · Ao Nang’dan tekneyle gidilir."
+     ],
+     [
+      "Ao Nang Plajı",
+      8.03105,
+      98.821854,
+      "Plaj · Wat Kaew Korawaram ile arası arabayla 17,8 km."
+     ],
+     [
+      "Ton Sai Plajı",
+      8.017066,
+      98.833768,
+      "Plaj · Ao Nang’dan tekneyle gidilir."
+     ],
+     [
+      "Thale Waek Kum Yolu",
+      7.960767,
+      98.811264,
+      "Seyir noktası · Ao Nang’dan tekneyle gidilir."
+     ],
+     [
+      "Noppharat Thara Plajı",
+      8.044556,
+      98.801883,
+      "Plaj · Ao Nang Plajı ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Klong Muang Plajı",
+      8.050269,
+      98.756005,
+      "Plaj · Ao Nang Plajı ile arası arabayla 11,0 km."
+     ],
+     [
+      "Tup Kaek Plajı",
+      8.09224,
+      98.746822,
+      "Plaj · Ao Nang Plajı ile arası arabayla 16,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Krabi Mangrov Yolu",
+      8.076959,
+      98.918626,
+      "Park · Wat Kaew Korawaram ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Thara Parkı",
+      8.051703,
+      98.918381,
+      "Park · Wat Kaew Korawaram ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Krabi Yürüyüş Sokağı Pazarı",
+      8.063974,
+      98.916178,
+      "Pazar · Wat Kaew Korawaram ile arası yürüyerek 600 m."
+     ],
+     [
+      "Ao Nang Landmark Gece Pazarı",
+      8.042907,
+      98.812323,
+      "Pazar · Ao Nang Plajı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Maharaj Pazarı",
+      8.066536,
+      98.913164,
+      "Pazar · Wat Kaew Korawaram ile arası yürüyerek 980 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Koh Samui",
+  "about": "Hindistan cevizi ağaçları, uzun kumsalları ve tapınaklarıyla Tayland Körfezi’nin en bilinen adası.",
+  "tour": [
+   "Büyük Buda Tapınağı",
+   "Wat Plai Laem"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Büyük Buda Tapınağı",
+      9.570813,
+      100.060167,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wat Plai Laem",
+      9.571526,
+      100.067048,
+      "İbadethane · Büyük Buda Tapınağı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Hin Ta ve Hin Yai Kayaları",
+      9.452,
+      100.0397,
+      "Gezi noktası · Lamai Plajı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Wat Khunaram",
+      9.449771,
+      100.000651,
+      "İbadethane · Na Muang Şelalesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Gizli Buda Bahçesi",
+      9.482667,
+      99.99481,
+      "Bahçe · Na Muang Şelalesi ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Wat Lamai",
+      9.474145,
+      100.042473,
+      "İbadethane · Lamai Plajı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Wat Bo Phut",
+      9.555858,
+      100.032326,
+      "İbadethane · Büyük Buda Tapınağı ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Wat Sila Ngu",
+      9.451267,
+      100.030832,
+      "İbadethane · Lamai Plajı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Hindistan Cevizi Müzesi",
+      9.52578,
+      99.946287,
+      "Müze · Na Muang Şelalesi ile arası arabayla 12,2 km."
+     ],
+     [
+      "Koko Galerisi",
+      9.464216,
+      100.04361,
+      "Müze · Lamai Plajı ile arası yürüyerek 660 m."
+     ],
+     [
+      "Samui Elephant Home",
+      9.456087,
+      100.001267,
+      "Gezi noktası · Na Muang Şelalesi ile arası yürüyerek 3,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tropical Spice Restaurant",
+      9.522512,
+      100.057031,
+      "Restoran · Büyük Buda Tapınağı ile arası yürüyerek 7,0 km."
+     ],
+     [
+      "Crystal Thai Food",
+      9.52237,
+      100.057485,
+      "Restoran · Büyük Buda Tapınağı ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "The Cove",
+      9.517197,
+      100.056316,
+      "Restoran · Büyük Buda Tapınağı ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Manzano",
+      9.528791,
+      100.062062,
+      "Restoran · Büyük Buda Tapınağı ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "La Lanterna",
+      9.504027,
+      100.054188,
+      "Restoran · Lamai Plajı ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Sunshine Restaurant",
+      9.503057,
+      100.055697,
+      "Restoran · Lamai Plajı ile arası yürüyerek 6,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Izzy’s Specialty Coffee",
+      9.561498,
+      100.021323,
+      "Kafe · Büyük Buda Tapınağı ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Me Khwam Sook",
+      9.521921,
+      100.048348,
+      "Kafe · Büyük Buda Tapınağı ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Ter Coffee",
+      9.52111,
+      100.053166,
+      "Kafe · Büyük Buda Tapınağı ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Small Café",
+      9.517293,
+      100.049496,
+      "Kafe · Büyük Buda Tapınağı ile arası yürüyerek 7,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Chaweng Plajı",
+      9.524823,
+      100.062003,
+      "Plaj · Büyük Buda Tapınağı ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Lamai Plajı",
+      9.464741,
+      100.049001,
+      "Plaj · Na Muang Şelalesi ile arası arabayla 10,5 km."
+     ],
+     [
+      "Choeng Mon Plajı",
+      9.57262,
+      100.083479,
+      "Plaj · Büyük Buda Tapınağı ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Mae Nam Plajı",
+      9.57137,
+      100.011449,
+      "Plaj · Büyük Buda Tapınağı ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Bophut Plajı",
+      9.562639,
+      100.027058,
+      "Plaj · Büyük Buda Tapınağı ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Silver Plajı",
+      9.477405,
+      100.067306,
+      "Plaj · Lamai Plajı ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Overlap Stone Seyir Noktası",
+      9.455383,
+      100.022076,
+      "Seyir noktası · Lamai Plajı ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Lamai Seyir Noktası",
+      9.458754,
+      100.035552,
+      "Seyir noktası · Lamai Plajı ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Na Muang Şelalesi",
+      9.466551,
+      99.984053,
+      "Park · Lamai Plajı ile arası arabayla 9,8 km."
+     ],
+     [
+      "Hin Lat Şelalesi",
+      9.521216,
+      99.967088,
+      "Park · Na Muang Şelalesi ile arası arabayla 15,9 km."
+     ],
+     [
+      "Khun Si Şelalesi",
+      9.521736,
+      100.014055,
+      "Park · Lamai Plajı ile arası yürüyerek 9,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Balıkçı Köyü, Bophut",
+      9.558976,
+      100.031507,
+      "Alışveriş · Büyük Buda Tapınağı ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Lamai Gece Pazarı",
+      9.468937,
+      100.048188,
+      "Pazar · Lamai Plajı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Central Samui",
+      9.531603,
+      100.061243,
+      "Alışveriş merkezi · Büyük Buda Tapınağı ile arası yürüyerek 5,7 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pattaya",
+  "about": "Bangkok’a yakın sahilleri, ada tekneleri ve ahşap Hakikat Tapınağı’yla hareketli bir tatil kenti.",
+  "tour": [
+   "Wat Chaimongkhon",
+   "Pattaya Büyük Buda Tepesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wat Chaimongkhon",
+      12.926011,
+      100.877107,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hakikat Tapınağı",
+      12.972784,
+      100.889134,
+      "Müze · Wat Chaimongkhon ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Pattaya Yüzen Pazarı",
+      12.86788,
+      100.90481,
+      "Gezi noktası · Wat Chaimongkhon ile arası yürüyerek 9,1 km."
+     ],
+     [
+      "Pattaya Büyük Buda Tepesi",
+      12.914149,
+      100.868664,
+      "İbadethane · Wat Chaimongkhon ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Art in Paradise Müzesi",
+      12.94822,
+      100.889828,
+      "Müze · Wat Chaimongkhon ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Şişe Sanatı Müzesi",
+      12.929072,
+      100.90008,
+      "Müze · Wat Chaimongkhon ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Oyuncak Ayı Müzesi",
+      12.946648,
+      100.885038,
+      "Müze · Wat Chaimongkhon ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Nong Nooch Bahçesi",
+      12.764685,
+      100.936119,
+      "Bahçe · Khao Chi Chan Altın Budası ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Khao Chi Chan Altın Budası",
+      12.76439,
+      100.95592,
+      "Anıt · Pattaya Yüzen Pazarı ile arası arabayla 14,0 km."
+     ],
+     [
+      "Wat Yansangwararam",
+      12.788889,
+      100.958056,
+      "İbadethane · Khao Chi Chan Altın Budası ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Budist Sanatı Müzesi",
+      12.910435,
+      100.944207,
+      "Müze · Pattaya Yüzen Pazarı ile arası yürüyerek 8,6 km."
+     ],
+     [
+      "Anek Kusala Sala",
+      12.787863,
+      100.955201,
+      "Müze · Khao Chi Chan Altın Budası ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Ripley’s Believe It or Not!",
+      12.928761,
+      100.878571,
+      "Müze · Wat Chaimongkhon ile arası yürüyerek 790 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cucumber",
+      12.924257,
+      100.878099,
+      "Restoran · Wat Chaimongkhon ile arası yürüyerek 360 m."
+     ],
+     [
+      "Aroi Jung",
+      12.927357,
+      100.876836,
+      "Restoran · Wat Chaimongkhon ile arası yürüyerek 480 m."
+     ],
+     [
+      "Ruen Thai",
+      12.928767,
+      100.879936,
+      "Restoran · Wat Chaimongkhon ile arası yürüyerek 870 m."
+     ],
+     [
+      "Casa Fellini",
+      12.928463,
+      100.876548,
+      "Restoran · Wat Chaimongkhon ile arası yürüyerek 620 m."
+     ],
+     [
+      "Pak Bung Loy Fah",
+      12.927899,
+      100.887214,
+      "Restoran · Wat Chaimongkhon ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Coffee Club",
+      12.928858,
+      100.87878,
+      "Kafe · Wat Chaimongkhon ile arası yürüyerek 810 m."
+     ],
+     [
+      "Gafae",
+      12.924027,
+      100.878385,
+      "Kafe · Wat Chaimongkhon ile arası yürüyerek 410 m."
+     ],
+     [
+      "Swensen’s",
+      12.934739,
+      100.894309,
+      "Kafe · Wat Chaimongkhon ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pattaya Plajı",
+      12.937734,
+      100.881378,
+      "Plaj · Wat Chaimongkhon ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Jomtien Plajı",
+      12.877225,
+      100.883689,
+      "Plaj · Pattaya Yüzen Pazarı ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Pratumnak Seyir Noktası",
+      12.929658,
+      100.862361,
+      "Seyir noktası · Wat Chaimongkhon ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Tawaen Plajı, Koh Larn",
+      12.925041,
+      100.778125,
+      "Plaj · Pattaya’dan tekneyle gidilir."
+     ],
+     [
+      "Samae Plajı, Koh Larn",
+      12.912173,
+      100.76958,
+      "Plaj · Pattaya’dan tekneyle gidilir."
+     ],
+     [
+      "Wong Amat Plajı",
+      12.962201,
+      100.884195,
+      "Plaj · Wat Chaimongkhon ile arası yürüyerek 5,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Chaloem Phra Kiat Parkı",
+      12.915491,
+      100.868634,
+      "Park · Wat Chaimongkhon ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Pumin Meyve Bahçesi",
+      12.876541,
+      100.907881,
+      "Bahçe · Pattaya Yüzen Pazarı ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bua Khao Pazarı",
+      12.92461,
+      100.879852,
+      "Pazar · Wat Chaimongkhon ile arası yürüyerek 580 m."
+     ],
+     [
+      "Royal Garden Plaza",
+      12.929248,
+      100.878154,
+      "Alışveriş merkezi · Wat Chaimongkhon ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Pattaya Secondhand Books",
+      12.924367,
+      100.881024,
+      "Kitapçı · Wat Chaimongkhon ile arası yürüyerek 710 m."
+     ],
+     [
+      "Central Pattaya",
+      12.934627,
+      100.883579,
+      "Alışveriş merkezi · Wat Chaimongkhon ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

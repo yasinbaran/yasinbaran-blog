@@ -28,5 +28,18 @@
 {"name": "Willowbank Caravan Park", "kind": "Karavan", "at": [53.58736, -3.04509], "near": {"Liverpool": 20.7}, "yol": {"Liverpool": 24.2}},
 {"name": "Century House Camp Site", "kind": "Kamp", "at": [53.62019, -2.96443], "near": {"Liverpool": 24.0}, "yol": {"Liverpool": 29.4}},
 {"name": "Kings Acre", "kind": "Kamp", "at": [53.22236, -2.94003], "near": {"Liverpool": 20.5}, "yol": {"Liverpool": 25.7}},
-{"name": "Fair Oaks Caravan Site", "kind": "Kamp ve karavan", "at": [53.25612, -2.88568], "near": {"Liverpool": 17.8}, "yol": {"Liverpool": 24.6}}
+{"name": "Fair Oaks Caravan Site", "kind": "Kamp ve karavan", "at": [53.25612, -2.88568], "near": {"Liverpool": 17.8}, "yol": {"Liverpool": 24.6}},
+{"name": "Well-i-Hole Farm Caravan and Camping", "kind": "Kamp ve karavan", "at": [53.53261, -2.02294], "near": {"Manchester": 15.8}, "yol": {"Manchester": 18.9}},
+{"name": "Burrs Country Park Caravan Club", "kind": "Kamp", "at": [53.61162, -2.30541], "near": {"Manchester": 15.2}, "yol": {"Manchester": 19.1}},
+{"name": "Holly Bank Caravan Park", "kind": "Kamp", "at": [53.40944, -2.46428], "near": {"Manchester": 16.5}, "yol": {"Manchester": 21.3}},
+{"name": "Craigendmuir Holiday Park", "kind": "Kamp ve karavan", "at": [55.88435, -4.14111], "near": {"Glasgow": 7.5}, "yol": {"Glasgow": 8.8}},
+{"name": "Strathclyde Park Camping & Caravan Site", "kind": "Kamp ve karavan", "at": [55.80429, -4.04785], "near": {"Glasgow": 14.4}, "yol": {"Glasgow": 19.2}},
+{"name": "Valley Farm Campsite", "kind": "Kamp ve karavan", "at": [51.75758, -1.34315], "near": {"Oxford": 6.1}, "yol": {"Oxford": 8.1}},
+{"name": "Green Acres Farm Camp Site", "kind": "Kamp", "at": [51.74341, -1.16189], "near": {"Oxford": 6.5}, "yol": {"Oxford": 10.0}},
+{"name": "Barefoot Campsites", "kind": "Kamp", "at": [51.71509, -1.37607], "near": {"Oxford": 9.3}, "yol": {"Oxford": 15.0}},
+{"name": "Diamond Farm Caravan & Camping Park", "kind": "Kamp", "at": [51.84888, -1.25537], "near": {"Oxford": 10.6}, "yol": {"Oxford": 12.8}},
+{"name": "Highfield Farm Touring Park", "kind": "Kamp ve karavan", "at": [52.19504, 0.03616], "near": {"Cambridge": 5.7}, "yol": {"Cambridge": 9.6}},
+{"name": "Cambridge Cherry Hinton Caravan and Motorhome Club", "kind": "Karavan", "at": [52.17991, 0.16714], "near": {"Cambridge": 4.3}, "yol": {"Cambridge": 5.8}},
+{"name": "Cambridge Camping & Caravanning Club Site", "kind": "Kamp ve karavan", "at": [52.16461, 0.12528], "near": {"Cambridge": 4.5}, "yol": {"Cambridge": 5.2}},
+{"name": "Wicken Fen Wild Camping", "kind": "Kamp", "at": [52.26459, 0.23692], "near": {"Cambridge": 10.4}, "yol": {"Cambridge": 16.9}}
 ]

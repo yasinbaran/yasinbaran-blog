@@ -24,5 +24,6 @@
 {"name": "Wigwam", "kind": "Kamp ve karavan", "at": [52.45007, 17.16411], "near": {"Poznań": 16.3}, "yol": {"Poznań": 22.9}},
 {"name": "Camping Oaza Błonie", "kind": "Kamp ve karavan", "at": [52.24967, 17.07693], "near": {"Poznań": 20.2}, "yol": {"Poznań": 23.6}},
 {"name": "Stanica Leśna Wronczyn", "kind": "Kamp ve karavan", "at": [52.50856, 17.20001], "near": {"Poznań": 21.2}, "yol": {"Poznań": 28.2}},
-{"name": "Camping Malta", "kind": "Kamp", "at": [52.40349, 16.9831], "near": {"Poznań": 3.4}, "yol": {"Poznań": 5.6}}
+{"name": "Camping Malta", "kind": "Kamp", "at": [52.40349, 16.9831], "near": {"Poznań": 3.4}, "yol": {"Poznań": 5.6}},
+{"name": "Camping Tramp", "kind": "Kamp ve karavan", "at": [52.99963, 18.60681], "near": {"Toruń": 1.2}, "yol": {"Toruń": 3.6}}
 ]
