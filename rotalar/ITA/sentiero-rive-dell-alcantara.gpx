@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sentiero Rive dell’Alcantara</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sentiero Rive dell’Alcantara</name><src>https://www.openstreetmap.org/relation/11479835</src><trkseg>
+<trkpt lat="37.87188" lon="15.20540"/>
+<trkpt lat="37.87181" lon="15.20551"/>
+<trkpt lat="37.87154" lon="15.20556"/>
+<trkpt lat="37.87103" lon="15.20589"/>
+<trkpt lat="37.86978" lon="15.20594"/>
+<trkpt lat="37.86966" lon="15.20602"/>
+<trkpt lat="37.86926" lon="15.20658"/>
+<trkpt lat="37.86857" lon="15.20655"/>
+<trkpt lat="37.86759" lon="15.20726"/>
+<trkpt lat="37.86705" lon="15.20719"/>
+<trkpt lat="37.86607" lon="15.20746"/>
+<trkpt lat="37.86549" lon="15.20722"/>
+<trkpt lat="37.86452" lon="15.20742"/>
+<trkpt lat="37.86327" lon="15.20786"/>
+<trkpt lat="37.86282" lon="15.20788"/>
+<trkpt lat="37.86263" lon="15.20802"/>
+<trkpt lat="37.86238" lon="15.20782"/>
+<trkpt lat="37.86230" lon="15.20767"/>
+<trkpt lat="37.86210" lon="15.20616"/>
+<trkpt lat="37.86210" lon="15.20474"/>
+<trkpt lat="37.86201" lon="15.20295"/>
+<trkpt lat="37.86240" lon="15.20194"/>
+<trkpt lat="37.86259" lon="15.20156"/>
+<trkpt lat="37.86306" lon="15.20113"/>
+<trkpt lat="37.86446" lon="15.20099"/>
+<trkpt lat="37.86505" lon="15.20072"/>
+<trkpt lat="37.86587" lon="15.20010"/>
+<trkpt lat="37.86637" lon="15.19992"/>
+<trkpt lat="37.86644" lon="15.19980"/>
+<trkpt lat="37.86640" lon="15.19910"/>
+<trkpt lat="37.86660" lon="15.19849"/>
+</trkseg></trk>
+</gpx>

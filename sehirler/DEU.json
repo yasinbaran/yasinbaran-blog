@@ -2698,5 +2698,1393 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Potsdam",
+  "about": "Prusya krallarının sarayları ve göl kıyısındaki bahçeleriyle Berlin’in hemen yanındaki kent.",
+  "tour": [
+   "Sanssouci Sarayı",
+   "Hollanda Mahallesi, Potsdam"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sanssouci Sarayı",
+      52.404262,
+      13.03843,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Neues Palais",
+      52.401313,
+      13.015769,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Cecilienhof Sarayı",
+      52.419335,
+      13.070714,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Hollanda Mahallesi, Potsdam",
+      52.402994,
+      13.060552,
+      "Gezi noktası · Sanssouci Sarayı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Barberini Müzesi, Potsdam",
+      52.395249,
+      13.062178,
+      "Müze · Sanssouci Sarayı ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Glienicke Köprüsü",
+      52.41346,
+      13.090227,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Potsdam Nikolaikirche",
+      52.39629,
+      13.060948,
+      "İbadethane · Sanssouci Sarayı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Potsdam Brandenburg Kapısı",
+      52.399553,
+      13.048076,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Nauen Kapısı",
+      52.403494,
+      13.057917,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Çin Evi, Sanssouci",
+      52.400238,
+      13.032095,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 800 m."
+     ],
+     [
+      "Orangerie Sarayı, Potsdam",
+      52.405173,
+      13.029743,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 710 m."
+     ],
+     [
+      "Mermer Saray, Potsdam",
+      52.412769,
+      13.06953,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Sanssouci Resim Galerisi",
+      52.403912,
+      13.041087,
+      "Müze · Sanssouci Sarayı ile arası yürüyerek 440 m."
+     ],
+     [
+      "Potsdam Film Müzesi",
+      52.395238,
+      13.057772,
+      "Müze · Sanssouci Sarayı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Buhar Makinesi Evi (Potsdam Camisi)",
+      52.396244,
+      13.044456,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Babelsberg Sarayı",
+      52.40765,
+      13.093206,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Einstein Kulesi",
+      52.378845,
+      13.063861,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Alexandrowka Rus Mahallesi",
+      52.411713,
+      13.056875,
+      "Müze · Sanssouci Sarayı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Tarihî Değirmen, Sanssouci",
+      52.404143,
+      13.035689,
+      "Tarihî yapı · Sanssouci Sarayı ile arası yürüyerek 290 m."
+     ],
+     [
+      "Friedenskirche, Potsdam",
+      52.401222,
+      13.043602,
+      "İbadethane · Sanssouci Sarayı ile arası yürüyerek 670 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Drachenhaus",
+      52.406213,
+      13.021542,
+      "Restoran · Sanssouci Sarayı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Dreimäderlhaus",
+      52.400058,
+      13.049809,
+      "Restoran · Sanssouci Sarayı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "No. 15 Café-Restaurant",
+      52.40002,
+      13.0523,
+      "Restoran · Sanssouci Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Matador",
+      52.39936,
+      13.048731,
+      "Restoran · Sanssouci Sarayı ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Heider",
+      52.403089,
+      13.058126,
+      "Kafe · Sanssouci Sarayı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Havelbohne",
+      52.401172,
+      13.052437,
+      "Kafe · Sanssouci Sarayı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Eiscafé Boulevard",
+      52.399963,
+      13.050664,
+      "Dondurmacı · Sanssouci Sarayı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pfingstberg Belvedere",
+      52.41878,
+      13.059053,
+      "Seyir noktası · Sanssouci Sarayı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Klausberg Belvedere",
+      52.407094,
+      13.01934,
+      "Seyir noktası · Sanssouci Sarayı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Flatow Kulesi",
+      52.403141,
+      13.086592,
+      "Seyir noktası · Sanssouci Sarayı ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Sanssouci Parkı",
+      52.402465,
+      13.028768,
+      "Park · Sanssouci Sarayı ile arası yürüyerek 790 m."
+     ],
+     [
+      "Yeni Bahçe, Potsdam",
+      52.414365,
+      13.06953,
+      "Bahçe · Sanssouci Sarayı ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Babelsberg Parkı",
+      52.403607,
+      13.090645,
+      "Park · Sanssouci Sarayı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Freundschaftsinsel Bahçeleri",
+      52.39493,
+      13.06525,
+      "Bahçe · Sanssouci Sarayı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Potsdam Botanik Bahçesi",
+      52.403559,
+      13.024811,
+      "Bahçe · Sanssouci Sarayı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Potsdam Biosphäre Tropik Bahçesi",
+      52.418487,
+      13.048703,
+      "Bahçe · Sanssouci Sarayı ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Potsdam Haftalık Pazarı",
+      52.401541,
+      13.059398,
+      "Pazar · Sanssouci Sarayı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Wist Literaturladen",
+      52.400278,
+      13.053125,
+      "Kitapçı · Sanssouci Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Confiserie Felicitas",
+      52.401421,
+      13.056142,
+      "Şekerleme dükkânı · Sanssouci Sarayı ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Düsseldorf",
+  "about": "Ren kıyısındaki yürüyüş yolu, çağdaş sanat müzeleri ve Japon mahallesiyle Ruhr’un şık kenti.",
+  "tour": [
+   "Düsseldorf Eski Belediye Binası",
+   "K20 Sanat Koleksiyonu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Düsseldorf Eski Belediye Binası",
+      51.226158,
+      6.77183,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Düsseldorf Saray Kulesi",
+      51.227393,
+      6.771084,
+      "Tarihî yapı · Düsseldorf Eski Belediye Binası ile arası yürüyerek 240 m."
+     ],
+     [
+      "St. Lambertus Bazilikası, Düsseldorf",
+      51.228252,
+      6.771606,
+      "İbadethane · Düsseldorf Eski Belediye Binası ile arası yürüyerek 290 m."
+     ],
+     [
+      "K20 Sanat Koleksiyonu",
+      51.228504,
+      6.775932,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 500 m."
+     ],
+     [
+      "K21 Çağdaş Sanat Müzesi",
+      51.21664,
+      6.773972,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kunstpalast Müzesi",
+      51.234998,
+      6.773105,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Heinrich Heine Enstitüsü",
+      51.222192,
+      6.77302,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Neuer Zollhof (Gehry Binaları)",
+      51.216166,
+      6.757689,
+      "Tarihî yapı · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Düsseldorf Film Müzesi",
+      51.224106,
+      6.770739,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 390 m."
+     ],
+     [
+      "Hetjens Seramik Müzesi",
+      51.223832,
+      6.771095,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 390 m."
+     ],
+     [
+      "KIT Tünel Sanat Merkezi",
+      51.21982,
+      6.766711,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 920 m."
+     ],
+     [
+      "NRW-Forum Düsseldorf",
+      51.233209,
+      6.77207,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 900 m."
+     ],
+     [
+      "Goethe Müzesi, Düsseldorf",
+      51.230916,
+      6.787636,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Kaiserswerth İmparatorluk Kalesi",
+      51.299556,
+      6.731872,
+      "Tarihî yapı · Düsseldorf Eski Belediye Binası ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Benrath Sarayı",
+      51.161047,
+      6.870496,
+      "Tarihî yapı · Düsseldorf Eski Belediye Binası ile arası arabayla 12,9 km."
+     ],
+     [
+      "St. Andreas Kilisesi, Düsseldorf",
+      51.227436,
+      6.775156,
+      "İbadethane · Düsseldorf Eski Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Jan Wellem Heykeli",
+      51.225853,
+      6.771975,
+      "Anıt · Düsseldorf Eski Belediye Binası ile arası yürüyerek 80 m."
+     ],
+     [
+      "EKŌ Japon Kültür Evi",
+      51.239612,
+      6.745503,
+      "İbadethane · Düsseldorf Eski Belediye Binası ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Classic Remise Düsseldorf",
+      51.195028,
+      6.823599,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Düsseldorf Kent Müzesi",
+      51.222365,
+      6.769898,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Uerige",
+      51.224981,
+      6.772184,
+      "Restoran · Düsseldorf Eski Belediye Binası ile arası yürüyerek 140 m."
+     ],
+     [
+      "Schweine Janes",
+      51.226007,
+      6.772939,
+      "Restoran · Düsseldorf Eski Belediye Binası ile arası yürüyerek 80 m."
+     ],
+     [
+      "Takumi",
+      51.223595,
+      6.788841,
+      "Restoran · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Brauerei Schumacher",
+      51.221571,
+      6.785337,
+      "Restoran · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Im Füchschen",
+      51.22959,
+      6.775292,
+      "Restoran · Düsseldorf Eski Belediye Binası ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gut & Gerne",
+      51.226594,
+      6.77184,
+      "Şekerleme dükkânı · Düsseldorf Eski Belediye Binası ile arası yürüyerek 50 m."
+     ],
+     [
+      "Heinemann",
+      51.219895,
+      6.780817,
+      "Kafe · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Vecchio",
+      51.225312,
+      6.772595,
+      "Kafe · Düsseldorf Eski Belediye Binası ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ren Kulesi",
+      51.217938,
+      6.761546,
+      "Seyir noktası · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Ren Kıyısı Yürüyüş Yolu",
+      51.22168,
+      6.768058,
+      "Seyir noktası · Düsseldorf Eski Belediye Binası ile arası yürüyerek 690 m."
+     ],
+     [
+      "Königsallee",
+      51.226367,
+      6.779303,
+      "Gezi noktası · Düsseldorf Eski Belediye Binası ile arası yürüyerek 540 m."
+     ],
+     [
+      "Schneider Wibbel Saati",
+      51.225629,
+      6.773325,
+      "Seyir noktası · Düsseldorf Eski Belediye Binası ile arası yürüyerek 140 m."
+     ],
+     [
+      "Medienhafen",
+      51.217685,
+      6.75722,
+      "Seyir noktası · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hofgarten, Düsseldorf",
+      51.230278,
+      6.780175,
+      "Bahçe · Düsseldorf Eski Belediye Binası ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Nordpark ve Japon Bahçesi, Düsseldorf",
+      51.256952,
+      6.748033,
+      "Bahçe · Düsseldorf Eski Belediye Binası ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Düsseldorf Botanik Bahçesi",
+      51.187214,
+      6.802795,
+      "Bahçe · Düsseldorf Eski Belediye Binası ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Südpark, Düsseldorf",
+      51.199936,
+      6.805648,
+      "Park · Düsseldorf Eski Belediye Binası ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Aquazoo Löbbecke Müzesi",
+      51.25651,
+      6.749814,
+      "Müze · Düsseldorf Eski Belediye Binası ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Carlsplatz Pazarı",
+      51.22343,
+      6.77357,
+      "Pazar · Düsseldorf Eski Belediye Binası ile arası yürüyerek 370 m."
+     ],
+     [
+      "Müller & Böhm",
+      51.226179,
+      6.774886,
+      "Kitapçı · Düsseldorf Eski Belediye Binası ile arası yürüyerek 210 m."
+     ],
+     [
+      "Kö-Bogen",
+      51.227069,
+      6.781054,
+      "Alışveriş merkezi · Düsseldorf Eski Belediye Binası ile arası yürüyerek 690 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lübeck",
+  "about": "Yedi kulesi, tuğla gotiği ve badem ezmesiyle Hansa Birliği’nin eski kraliçesi.",
+  "tour": [
+   "Holstentor Kapısı",
+   "Meryem Ana Kilisesi, Lübeck"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Holstentor Kapısı",
+      53.86626,
+      10.679664,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Meryem Ana Kilisesi, Lübeck",
+      53.867788,
+      10.685075,
+      "İbadethane · Holstentor Kapısı ile arası yürüyerek 500 m."
+     ],
+     [
+      "Avrupa Hansa Müzesi",
+      53.873904,
+      10.689538,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kutsal Ruh Hastanesi, Lübeck",
+      53.871379,
+      10.689914,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Lübeck Belediye Binası",
+      53.867134,
+      10.685456,
+      "Tarihî yapı · Holstentor Kapısı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Buddenbrook Evi",
+      53.868354,
+      10.685792,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 660 m."
+     ],
+     [
+      "Günter Grass Evi",
+      53.869316,
+      10.690602,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 990 m."
+     ],
+     [
+      "Willy Brandt Evi, Lübeck",
+      53.869724,
+      10.689546,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 930 m."
+     ],
+     [
+      "Lübeck Katedrali",
+      53.860899,
+      10.685719,
+      "İbadethane · Holstentor Kapısı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Tuz Ambarları, Lübeck",
+      53.865868,
+      10.68021,
+      "Tarihî yapı · Holstentor Kapısı ile arası yürüyerek 170 m."
+     ],
+     [
+      "St. Jakobi Kilisesi, Lübeck",
+      53.870899,
+      10.688954,
+      "İbadethane · Holstentor Kapısı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "St. Aegidien Kilisesi, Lübeck",
+      53.863955,
+      10.68976,
+      "İbadethane · Holstentor Kapısı ile arası yürüyerek 850 m."
+     ],
+     [
+      "St. Annen Müzesi",
+      53.862746,
+      10.688871,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 930 m."
+     ],
+     [
+      "Behnhaus Drägerhaus Müzesi",
+      53.870247,
+      10.689793,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Burgtor Kapısı, Lübeck",
+      53.873906,
+      10.691189,
+      "Tarihî yapı · Holstentor Kapısı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "St. Katharinen Müze Kilisesi",
+      53.869186,
+      10.689678,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 930 m."
+     ],
+     [
+      "Kukla Tiyatrosu Müzesi, Lübeck",
+      53.865547,
+      10.682424,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 280 m."
+     ],
+     [
+      "Lübeck Doğa ve Çevre Müzesi",
+      53.860384,
+      10.685631,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Lübeck Müze Limanı",
+      53.871996,
+      10.682407,
+      "Müze · Holstentor Kapısı ile arası yürüyerek 770 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Schiffergesellschaft",
+      53.87115,
+      10.688149,
+      "Restoran · Holstentor Kapısı ile arası yürüyerek 980 m."
+     ],
+     [
+      "Wullenwever",
+      53.869558,
+      10.682197,
+      "Restoran · Holstentor Kapısı ile arası yürüyerek 600 m."
+     ],
+     [
+      "Klein’s Nudelhaus",
+      53.867052,
+      10.686714,
+      "Restoran · Holstentor Kapısı ile arası yürüyerek 560 m."
+     ],
+     [
+      "Café Erdapfel",
+      53.866871,
+      10.684462,
+      "Restoran · Holstentor Kapısı ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Niederegger",
+      53.866551,
+      10.685772,
+      "Şekerleme dükkânı · Holstentor Kapısı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Café Ulrich’s",
+      53.868027,
+      10.683966,
+      "Kafe · Holstentor Kapısı ile arası yürüyerek 510 m."
+     ],
+     [
+      "Spirit Space",
+      53.866016,
+      10.686964,
+      "Kafe · Holstentor Kapısı ile arası yürüyerek 550 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "St. Petri Kulesi",
+      53.865818,
+      10.683229,
+      "Seyir noktası · Holstentor Kapısı ile arası yürüyerek 300 m."
+     ],
+     [
+      "Hellgrüner Gang Geçidi",
+      53.872848,
+      10.686671,
+      "Seyir noktası · Holstentor Kapısı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Travemünde Plajı",
+      53.968574,
+      10.881447,
+      "Plaj · Holstentor Kapısı ile arası arabayla 23,7 km."
+     ],
+     [
+      "Travemünde Eski Deniz Feneri",
+      53.960635,
+      10.879326,
+      "Deniz feneri · Holstentor Kapısı ile arası arabayla 24,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bürgergärten, Lübeck",
+      53.870522,
+      10.690678,
+      "Bahçe · Holstentor Kapısı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Lübeck Kent Parkı",
+      53.87829,
+      10.703151,
+      "Park · Holstentor Kapısı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Drägerpark, Lübeck",
+      53.870211,
+      10.709011,
+      "Park · Holstentor Kapısı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Lübeck Sur Parkı",
+      53.863457,
+      10.677357,
+      "Park · Holstentor Kapısı ile arası yürüyerek 550 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Lübeck Pazar Meydanı",
+      53.866713,
+      10.685033,
+      "Pazar · Holstentor Kapısı ile arası yürüyerek 400 m."
+     ],
+     [
+      "Antiquariat Gerald Hermann",
+      53.866708,
+      10.688479,
+      "Kitapçı · Holstentor Kapısı ile arası yürüyerek 680 m."
+     ],
+     [
+      "Lübeck Laden",
+      53.86755,
+      10.685895,
+      "Hediyelik eşya · Holstentor Kapısı ile arası yürüyerek 560 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Regensburg",
+  "about": "Tuna üzerindeki taş köprüsü ve bozulmadan kalan Orta Çağ merkeziyle Bavyera’nın en eski kentlerinden biri.",
+  "tour": [
+   "Regensburg Katedrali",
+   "Taş Köprü, Regensburg"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Regensburg Katedrali",
+      49.019472,
+      12.098309,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Taş Köprü, Regensburg",
+      49.021215,
+      12.096951,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "Regensburg Eski Belediye Binası",
+      49.020324,
+      12.094546,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Thurn und Taxis Sarayı",
+      49.014479,
+      12.093322,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "St. Emmeram Bazilikası",
+      49.015349,
+      12.092856,
+      "İbadethane · Regensburg Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Porta Praetoria",
+      49.020132,
+      12.098584,
+      "Tarihî kalıntılar · Regensburg Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Bavyera Tarihi Müzesi",
+      49.020107,
+      12.102286,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "İmparatorluk Meclisi Müzesi",
+      49.020251,
+      12.094275,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "St. Jakob İskoç Kilisesi",
+      49.018614,
+      12.088351,
+      "İbadethane · Regensburg Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "Neupfarrplatz Yeraltı Müzesi",
+      49.018467,
+      12.096407,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Alte Kapelle Bazilikası",
+      49.018357,
+      12.100073,
+      "İbadethane · Regensburg Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Altın Kule, Regensburg",
+      49.019346,
+      12.095329,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Baumburger Kulesi",
+      49.019984,
+      12.096004,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 270 m."
+     ],
+     [
+      "Goliath Evi",
+      49.020179,
+      12.096553,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Regensburg Tarih Müzesi",
+      49.017756,
+      12.102371,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Dachshund Müzesi",
+      49.020532,
+      12.097701,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Regensburg Dünya Mirası Merkezi",
+      49.021075,
+      12.097375,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "Tuna Gemicilik Müzesi",
+      49.020905,
+      12.10041,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Kepler Evi, Regensburg",
+      49.021116,
+      12.093453,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 580 m."
+     ],
+     [
+      "Regensburg Katedral Hazinesi",
+      49.019794,
+      12.098581,
+      "Müze · Regensburg Katedrali ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Historische Wurstkuchl",
+      49.020916,
+      12.097555,
+      "Restoran · Regensburg Katedrali ile arası yürüyerek 300 m."
+     ],
+     [
+      "Kneitinger",
+      49.019718,
+      12.088818,
+      "Restoran · Regensburg Katedrali ile arası yürüyerek 820 m."
+     ],
+     [
+      "Storstad",
+      49.020094,
+      12.096645,
+      "Restoran · Regensburg Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Goliath am Dom",
+      49.020326,
+      12.096961,
+      "Restoran · Regensburg Katedrali ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Prinzess",
+      49.020103,
+      12.094896,
+      "Kafe · Regensburg Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Anton",
+      49.018142,
+      12.089291,
+      "Kafe · Regensburg Katedrali ile arası yürüyerek 840 m."
+     ],
+     [
+      "Eis am Dom",
+      49.019975,
+      12.097043,
+      "Dondurmacı · Regensburg Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "Moritz",
+      49.018541,
+      12.094907,
+      "Kafe · Regensburg Katedrali ile arası yürüyerek 390 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Walhalla",
+      49.031119,
+      12.224061,
+      "Tarihî yapı · Regensburg Katedrali ile arası arabayla 12,3 km."
+     ],
+     [
+      "Köprü Kulesi Müzesi",
+      49.0212,
+      12.097008,
+      "Tarihî yapı · Regensburg Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "Dreieinigkeitskirche Kulesi",
+      49.018413,
+      12.091801,
+      "Seyir noktası · Regensburg Katedrali ile arası yürüyerek 590 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Regensburg Kent Parkı",
+      49.019254,
+      12.080847,
+      "Park · Regensburg Katedrali ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Dörnbergpark",
+      49.015768,
+      12.085992,
+      "Park · Regensburg Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Herzogspark",
+      49.02293,
+      12.082035,
+      "Park · Regensburg Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Villapark, Regensburg",
+      49.018759,
+      12.108629,
+      "Park · Regensburg Katedrali ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Donaumarkt Pazarı",
+      49.0187,
+      12.100128,
+      "Pazar · Regensburg Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Bücher Pustet",
+      49.019383,
+      12.097025,
+      "Kitapçı · Regensburg Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Bayerisches Kaufhaus",
+      49.020705,
+      12.096699,
+      "Hediyelik eşya · Regensburg Katedrali ile arası yürüyerek 310 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bamberg",
+  "about": "Nehrin ortasındaki belediye binası, tepedeki katedrali ve isli birasıyla Frankonya’nın yedi tepeli kenti.",
+  "tour": [
+   "Bamberg Eski Belediye Binası",
+   "Bamberg Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bamberg Eski Belediye Binası",
+      49.89157,
+      10.88685,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bamberg Katedrali",
+      49.890709,
+      10.88252,
+      "İbadethane · Bamberg Eski Belediye Binası ile arası yürüyerek 390 m."
+     ],
+     [
+      "Neue Residenz, Bamberg",
+      49.891735,
+      10.881844,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 450 m."
+     ],
+     [
+      "Alte Hofhaltung, Bamberg",
+      49.891193,
+      10.881511,
+      "Tarihî yapı · Bamberg Eski Belediye Binası ile arası yürüyerek 440 m."
+     ],
+     [
+      "Michelsberg Manastırı",
+      49.893558,
+      10.876904,
+      "İbadethane · Bamberg Eski Belediye Binası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Küçük Venedik, Bamberg",
+      49.893614,
+      10.883862,
+      "Gezi noktası · Bamberg Eski Belediye Binası ile arası yürüyerek 560 m."
+     ],
+     [
+      "Bamberg Tarih Müzesi",
+      49.891003,
+      10.881977,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 440 m."
+     ],
+     [
+      "Bamberg Piskoposluk Müzesi",
+      49.890581,
+      10.883221,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "E.T.A. Hoffmann Evi",
+      49.889851,
+      10.890901,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 540 m."
+     ],
+     [
+      "Frankonya Bira Müzesi",
+      49.893761,
+      10.875932,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Bahçıvanlar ve Bağcılar Müzesi",
+      49.899439,
+      10.892816,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Obere Pfarre Kilisesi",
+      49.889361,
+      10.884448,
+      "İbadethane · Bamberg Eski Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "St. Martin Kilisesi, Bamberg",
+      49.893581,
+      10.88819,
+      "İbadethane · Bamberg Eski Belediye Binası ile arası yürüyerek 300 m."
+     ],
+     [
+      "Böttinger Konağı",
+      49.88919,
+      10.886137,
+      "Tarihî yapı · Bamberg Eski Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Geyerswörth Sarayı",
+      49.891176,
+      10.8879,
+      "Tarihî yapı · Bamberg Eski Belediye Binası ile arası yürüyerek 270 m."
+     ],
+     [
+      "Villa Dessauer",
+      49.890772,
+      10.892718,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 580 m."
+     ],
+     [
+      "Bamberg Doğa Tarihi Müzesi",
+      49.894313,
+      10.887909,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Bamberg Dünya Mirası Merkezi",
+      49.890559,
+      10.887528,
+      "Müze · Bamberg Eski Belediye Binası ile arası yürüyerek 210 m."
+     ],
+     [
+      "Gabelmann Çeşmesi",
+      49.892732,
+      10.888546,
+      "Anıt · Bamberg Eski Belediye Binası ile arası yürüyerek 200 m."
+     ],
+     [
+      "St. Stephan Kilisesi, Bamberg",
+      49.888342,
+      10.886216,
+      "İbadethane · Bamberg Eski Belediye Binası ile arası yürüyerek 500 m."
+     ],
+     [
+      "Seehof Sarayı",
+      49.926971,
+      10.947657,
+      "Tarihî yapı · Bamberg Eski Belediye Binası ile arası yürüyerek 7,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Schlenkerla",
+      49.891687,
+      10.885009,
+      "Restoran · Bamberg Eski Belediye Binası ile arası yürüyerek 170 m."
+     ],
+     [
+      "Brauerei Spezial",
+      49.896894,
+      10.892835,
+      "Restoran · Bamberg Eski Belediye Binası ile arası yürüyerek 820 m."
+     ],
+     [
+      "Mahrs Bräu",
+      49.889899,
+      10.906415,
+      "Restoran · Bamberg Eski Belediye Binası ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Zum Sternla",
+      49.891886,
+      10.891415,
+      "Restoran · Bamberg Eski Belediye Binası ile arası yürüyerek 370 m."
+     ],
+     [
+      "Klosterbräu",
+      49.889279,
+      10.887132,
+      "Restoran · Bamberg Eski Belediye Binası ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bamberger Kaffeerösterei",
+      49.892575,
+      10.887673,
+      "Kafe · Bamberg Eski Belediye Binası ile arası yürüyerek 180 m."
+     ],
+     [
+      "Café Kät",
+      49.891522,
+      10.886055,
+      "Kafe · Bamberg Eski Belediye Binası ile arası yürüyerek 90 m."
+     ],
+     [
+      "Storath Chocolatier",
+      49.892169,
+      10.89022,
+      "Şekerleme dükkânı · Bamberg Eski Belediye Binası ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Altenburg Kalesi, Bamberg",
+      49.880587,
+      10.869176,
+      "Tarihî yapı · Bamberg Eski Belediye Binası ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Am Kranen Rıhtımı",
+      49.892439,
+      10.886639,
+      "Seyir noktası · Bamberg Eski Belediye Binası ile arası yürüyerek 210 m."
+     ],
+     [
+      "Aslanlı Köprü, Bamberg",
+      49.897766,
+      10.887296,
+      "Tarihî yapı · Bamberg Eski Belediye Binası ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hain Parkı, Bamberg",
+      49.877643,
+      10.902231,
+      "Park · Bamberg Eski Belediye Binası ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Gül Bahçesi, Bamberg",
+      49.89206,
+      10.881654,
+      "Bahçe · Bamberg Eski Belediye Binası ile arası yürüyerek 510 m."
+     ],
+     [
+      "Harmonie Bahçesi, Bamberg",
+      49.890816,
+      10.892081,
+      "Bahçe · Bamberg Eski Belediye Binası ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Bamberg Haftalık Pazarı",
+      49.89312,
+      10.888606,
+      "Pazar · Bamberg Eski Belediye Binası ile arası yürüyerek 240 m."
+     ],
+     [
+      "Käthe Wohlfahrt",
+      49.89125,
+      10.886325,
+      "Hediyelik eşya · Bamberg Eski Belediye Binası ile arası yürüyerek 50 m."
+     ],
+     [
+      "Collibri",
+      49.89316,
+      10.887577,
+      "Kitapçı · Bamberg Eski Belediye Binası ile arası yürüyerek 240 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

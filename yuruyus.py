@@ -21,7 +21,7 @@ ROADS = 'https://routing.openstreetmap.de/routed-car/table/v1/driving/'
 FAR = 400  # Yola bundan (m) uzak durak için yol mesafesi yanıltır, boş bırakılır.
 FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve patikaya araba giremez.
 CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD', 'GBR', 'USA', 'CAN', 'MEX', 'BRA', 'ARG', 'JPN', 'CHN',
-        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL', 'AUT', 'CZE', 'BEL', 'ROU', 'HRV', 'BGR', 'IRL', 'NOR', 'GEO', 'MYS', 'PHL', 'LKA', 'TUN', 'PER', 'CRI', 'NZL'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
+        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL', 'AUT', 'CZE', 'BEL', 'ROU', 'HRV', 'BGR', 'IRL', 'NOR', 'GEO', 'MYS', 'PHL', 'LKA', 'TUN', 'PER', 'CRI', 'NZL', 'IDN', 'CHL', 'COL'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
 DRIVE = 10000  # Kimse bundan (m) uzağa yürümez.
 LONG = 3000  # Yürüyerek bundan (m) uzaksa durağa daha yakın bir komşu aranır.
 DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası (?:yürüyerek|arabayla) [\d,]+ k?m)\.')

@@ -1894,5 +1894,535 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Puerto Vallarta",
+  "about": "Heykelli sahil yolu, Arnavut kaldırımlı mahalleleri ve ormanla denizin buluştuğu koylarıyla Meksika’nın Pasifik kenti.",
+  "tour": [
+   "Guadalupe Meryem Kilisesi, Puerto Vallarta",
+   "Puerto Vallarta Malecón Sahili"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Guadalupe Meryem Kilisesi, Puerto Vallarta",
+      20.608225,
+      -105.234793,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Malecón Kemerleri",
+      20.608889,
+      -105.23611,
+      "Anıt · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 190 m."
+     ],
+     [
+      "Deniz Tarihi Müzesi, Puerto Vallarta",
+      20.608595,
+      -105.236345,
+      "Müze · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 180 m."
+     ],
+     [
+      "Papantla Uçanları Gösterisi",
+      20.613067,
+      -105.233761,
+      "Gezi noktası · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 840 m."
+     ],
+     [
+      "ChocoMuseo, Puerto Vallarta",
+      20.612132,
+      -105.233767,
+      "Müze · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 590 m."
+     ],
+     [
+      "Manuel Lepe Evi",
+      20.601768,
+      -105.231272,
+      "Müze · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 960 m."
+     ],
+     [
+      "Elizabeth Taylor Köprüsü",
+      20.606886,
+      -105.233345,
+      "Tarihî yapı · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 270 m."
+     ],
+     [
+      "Peter Gray Müzesi",
+      20.704821,
+      -105.221273,
+      "Müze · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası arabayla 12,3 km."
+     ],
+     [
+      "Puerto Vallarta Harfleri",
+      20.609345,
+      -105.235573,
+      "Gezi noktası · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Gaby’s",
+      20.609126,
+      -105.234218,
+      "Restoran · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 130 m."
+     ],
+     [
+      "El Barril",
+      20.607606,
+      -105.235491,
+      "Restoran · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 110 m."
+     ],
+     [
+      "La Cigale",
+      20.608686,
+      -105.234623,
+      "Restoran · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 50 m."
+     ],
+     [
+      "El Banquito",
+      20.607431,
+      -105.236032,
+      "Restoran · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 190 m."
+     ],
+     [
+      "Mariscos Cisneros",
+      20.603513,
+      -105.232758,
+      "Restoran · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 750 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Xocodiva",
+      20.605045,
+      -105.23388,
+      "Şekerleme dükkânı · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 480 m."
+     ],
+     [
+      "Sandy’s",
+      20.608636,
+      -105.234676,
+      "Kafe · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 50 m."
+     ],
+     [
+      "Leal’s Dulcería",
+      20.606787,
+      -105.237391,
+      "Şekerleme dükkânı · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 440 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Puerto Vallarta Malecón Sahili",
+      20.610365,
+      -105.235107,
+      "Seyir noktası · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 300 m."
+     ],
+     [
+      "La Cruz Seyir Noktası, Puerto Vallarta",
+      20.609808,
+      -105.229744,
+      "Seyir noktası · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 750 m."
+     ],
+     [
+      "Los Muertos Plajı, Puerto Vallarta",
+      20.597839,
+      -105.239546,
+      "Plaj · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Conchas Chinas Plajı",
+      20.592003,
+      -105.243862,
+      "Plaj · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Mismaloya Plajı",
+      20.532235,
+      -105.291983,
+      "Plaj · Boca de Tomatlán ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Los Arcos Kayalıkları Seyir Noktası",
+      20.541861,
+      -105.287923,
+      "Seyir noktası · Boca de Tomatlán ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Colomitos Plajı",
+      20.51204,
+      -105.32553,
+      "Plaj · Boca de Tomatlán’dan patikayla veya tekneyle gidilir."
+     ],
+     [
+      "Las Ánimas Plajı",
+      20.507254,
+      -105.345099,
+      "Plaj · Boca de Tomatlán’dan patikayla veya tekneyle gidilir."
+     ],
+     [
+      "Camarones Plajı",
+      20.618618,
+      -105.232459,
+      "Plaj · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Yelapa",
+      20.487647,
+      -105.447101,
+      "Seyir noktası · Boca de Tomatlán’dan tekneyle gidilir."
+     ],
+     [
+      "Matamoros Feneri",
+      20.609019,
+      -105.233596,
+      "Deniz feneri · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 200 m."
+     ],
+     [
+      "Quimixto Plajı",
+      20.505166,
+      -105.364976,
+      "Plaj · Boca de Tomatlán’dan tekneyle gidilir."
+     ],
+     [
+      "Boca de Tomatlán",
+      20.513572,
+      -105.320342,
+      "Seyir noktası · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası arabayla 16,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Río Cuale Adası",
+      20.605804,
+      -105.234704,
+      "Park · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 400 m."
+     ],
+     [
+      "Lázaro Cárdenas Parkı, Puerto Vallarta",
+      20.60291,
+      -105.237575,
+      "Park · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 960 m."
+     ],
+     [
+      "Vallarta Botanik Bahçesi",
+      20.465934,
+      -105.292814,
+      "Bahçe · Boca de Tomatlán ile arası yürüyerek 9,2 km."
+     ],
+     [
+      "Los Veranos Kanopi Parkuru",
+      20.47369,
+      -105.298944,
+      "Park · Boca de Tomatlán ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "El Salado Mangrov Alanı",
+      20.67059,
+      -105.237888,
+      "Doğa alanı · Guadalupe Meryem Kilisesi, Puerto Vallarta ile kuş uçuşu yaklaşık 6,9 km mesafede."
+     ],
+     [
+      "Puerto Vallarta Ana Meydanı",
+      20.608469,
+      -105.235579,
+      "Park · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 90 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Río Cuale Pazarı",
+      20.606255,
+      -105.235148,
+      "Pazar · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 290 m."
+     ],
+     [
+      "Olas Altas Cumartesi Pazarı",
+      20.602956,
+      -105.237381,
+      "Pazar · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 970 m."
+     ],
+     [
+      "Pueblo Viejo",
+      20.606993,
+      -105.236754,
+      "Pazar · Guadalupe Meryem Kilisesi, Puerto Vallarta ile arası yürüyerek 290 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Miguel de Allende",
+  "about": "Pembe taştan sivri kulesi, galerileri ve avlulu evleriyle Meksika’nın iç yaylasındaki sömürge kenti.",
+  "tour": [
+   "San Miguel Arcángel Kilisesi",
+   "Jardín Allende Meydanı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "San Miguel Arcángel Kilisesi",
+      20.913335,
+      -100.743756,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Allende Evi Müzesi",
+      20.913812,
+      -100.744197,
+      "Müze · San Miguel Arcángel Kilisesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Atotonilco Tapınağı",
+      21.004711,
+      -100.794064,
+      "İbadethane · San Miguel Arcángel Kilisesi ile arası arabayla 12,5 km."
+     ],
+     [
+      "La Esquina Oyuncak Müzesi",
+      20.914695,
+      -100.740138,
+      "Müze · San Miguel Arcángel Kilisesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Maske Müzesi, San Miguel de Allende",
+      20.916781,
+      -100.737492,
+      "Müze · San Miguel Arcángel Kilisesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Bellas Artes Kültür Merkezi, San Miguel de Allende",
+      20.914917,
+      -100.745582,
+      "Gezi noktası · San Miguel Arcángel Kilisesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "San Francisco Kilisesi, San Miguel de Allende",
+      20.915111,
+      -100.7422,
+      "İbadethane · San Miguel Arcángel Kilisesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "San Felipe Neri Oratoryosu",
+      20.91659,
+      -100.742086,
+      "İbadethane · San Miguel Arcángel Kilisesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Las Monjas Manastır Kilisesi",
+      20.914564,
+      -100.745818,
+      "İbadethane · San Miguel Arcángel Kilisesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Canal Konağı",
+      20.914334,
+      -100.744255,
+      "Müze · San Miguel Arcángel Kilisesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Ángela Peralta Tiyatrosu",
+      20.915353,
+      -100.745121,
+      "Tarihî yapı · San Miguel Arcángel Kilisesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Cañada de la Virgen Kalıntıları",
+      20.858255,
+      -100.928667,
+      "Tarihî kalıntılar · San Miguel Arcángel Kilisesi ile kuş uçuşu yaklaşık 20,2 km mesafede."
+     ],
+     [
+      "Instituto Allende",
+      20.909155,
+      -100.747067,
+      "Tarihî yapı · San Miguel Arcángel Kilisesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "San Miguel Kemeri",
+      20.913631,
+      -100.73603,
+      "Gezi noktası · San Miguel Arcángel Kilisesi ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Posadita",
+      20.913246,
+      -100.744049,
+      "Restoran · San Miguel Arcángel Kilisesi ile arası yürüyerek 30 m."
+     ],
+     [
+      "La Terraza",
+      20.913883,
+      -100.743328,
+      "Restoran · San Miguel Arcángel Kilisesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Mama Mia",
+      20.913938,
+      -100.744529,
+      "Restoran · San Miguel Arcángel Kilisesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Cumpanio",
+      20.913966,
+      -100.74219,
+      "Restoran · San Miguel Arcángel Kilisesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Berlin",
+      20.914019,
+      -100.74556,
+      "Restoran · San Miguel Arcángel Kilisesi ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "San Agustín",
+      20.914414,
+      -100.742047,
+      "Kafe · San Miguel Arcángel Kilisesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Santa Clara",
+      20.914488,
+      -100.742307,
+      "Dondurmacı · San Miguel Arcángel Kilisesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Mente Cacao",
+      20.915499,
+      -100.744366,
+      "Şekerleme dükkânı · San Miguel Arcángel Kilisesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Bagel Café",
+      20.913962,
+      -100.742535,
+      "Kafe · San Miguel Arcángel Kilisesi ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Miguel de Allende Seyir Noktası",
+      20.907818,
+      -100.738019,
+      "Seyir noktası · San Miguel Arcángel Kilisesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jardín Allende Meydanı",
+      20.914216,
+      -100.743797,
+      "Seyir noktası · San Miguel Arcángel Kilisesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Allende Barajı Gölü",
+      20.887963,
+      -100.794427,
+      "Su kıyısı · San Miguel Arcángel Kilisesi ile kuş uçuşu yaklaşık 6,0 km mesafede."
+     ],
+     [
+      "Aldama Sokağı Köşesi",
+      20.912707,
+      -100.743839,
+      "Seyir noktası · San Miguel Arcángel Kilisesi ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "El Charco del Ingenio Botanik Bahçesi",
+      20.918477,
+      -100.727746,
+      "Bahçe · San Miguel Arcángel Kilisesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Juárez Parkı, San Miguel de Allende",
+      20.908652,
+      -100.742864,
+      "Park · San Miguel Arcángel Kilisesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "El Chorro Çeşmeleri",
+      20.908824,
+      -100.741006,
+      "Park · San Miguel Arcángel Kilisesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Zeferino Gutiérrez Parkı",
+      20.926818,
+      -100.739088,
+      "Park · San Miguel Arcángel Kilisesi ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fábrica La Aurora Sanat Merkezi",
+      20.923329,
+      -100.740244,
+      "Alışveriş · San Miguel Arcángel Kilisesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Ignacio Ramírez Pazarı",
+      20.916696,
+      -100.74132,
+      "Pazar · San Miguel Arcángel Kilisesi ile arası yürüyerek 700 m."
+     ],
+     [
+      "San Miguel El Sanatları Pazarı",
+      20.916954,
+      -100.741311,
+      "Pazar · San Miguel Arcángel Kilisesi ile arası yürüyerek 710 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

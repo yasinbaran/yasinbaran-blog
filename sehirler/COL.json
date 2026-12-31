@@ -746,5 +746,261 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Salento",
+  "about": "Renkli balkonları, kahve çiftlikleri ve dev palmiyeli Cocora Vadisi’yle Kolombiya’nın dağ kasabası.",
+  "tour": [
+   "Salento Bolívar Meydanı",
+   "Alto de la Cruz Seyir Noktası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Salento Bolívar Meydanı",
+      4.63724,
+      -75.569818,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Calle Real Sokağı, Salento",
+      4.638332,
+      -75.568715,
+      "Alışveriş · Salento Bolívar Meydanı ile arası yürüyerek 270 m."
+     ],
+     [
+      "Carmen Kilisesi, Salento",
+      4.637507,
+      -75.569244,
+      "İbadethane · Salento Bolívar Meydanı ile arası yürüyerek 120 m."
+     ],
+     [
+      "El Ocaso Kahve Çiftliği",
+      4.625867,
+      -75.595653,
+      "Gezi noktası · Salento Bolívar Meydanı ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Don Elías Kahve Çiftliği",
+      4.624523,
+      -75.597311,
+      "Gezi noktası · Salento Bolívar Meydanı ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "La Arzacia Kahve Çiftliği",
+      4.62372,
+      -75.597126,
+      "Gezi noktası · Salento Bolívar Meydanı ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Quimbaya Altın Müzesi",
+      4.571014,
+      -75.64823,
+      "Müze · Salento Bolívar Meydanı ile arası arabayla 15,7 km."
+     ],
+     [
+      "Cipriano Echeverri Evi, Filandia",
+      4.620648,
+      -75.639369,
+      "Müze · Evrensel Sanat Müzesi, Circasia ile arası arabayla 17,8 km."
+     ],
+     [
+      "Evrensel Sanat Müzesi, Circasia",
+      4.674497,
+      -75.657393,
+      "Müze · Salento Bolívar Meydanı ile arası arabayla 20,5 km."
+     ],
+     [
+      "Sinek Kuşu Evi, Cocora",
+      4.625011,
+      -75.453248,
+      "Gezi noktası · Mum Palmiyeleri ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Los Amigos",
+      4.637153,
+      -75.570748,
+      "Restoran · Salento Bolívar Meydanı ile arası yürüyerek 110 m."
+     ],
+     [
+      "Palacio del Trucha",
+      4.636962,
+      -75.570134,
+      "Restoran · Salento Bolívar Meydanı ile arası yürüyerek 50 m."
+     ],
+     [
+      "La Sazón de la Abuela",
+      4.637165,
+      -75.570539,
+      "Restoran · Salento Bolívar Meydanı ile arası yürüyerek 90 m."
+     ],
+     [
+      "Carpa La Mona",
+      4.636968,
+      -75.569991,
+      "Restoran · Salento Bolívar Meydanı ile arası yürüyerek 40 m."
+     ],
+     [
+      "Yerbabuena",
+      4.638423,
+      -75.570813,
+      "Restoran · Salento Bolívar Meydanı ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mujer Café Salento",
+      4.636788,
+      -75.570262,
+      "Kafe · Salento Bolívar Meydanı ile arası yürüyerek 90 m."
+     ],
+     [
+      "Café Quindío",
+      4.637735,
+      -75.569831,
+      "Kafe · Salento Bolívar Meydanı ile arası yürüyerek 130 m."
+     ],
+     [
+      "La Postre",
+      4.638105,
+      -75.569178,
+      "Fırın · Salento Bolívar Meydanı ile arası yürüyerek 210 m."
+     ],
+     [
+      "Kaldi Cafe-Bar",
+      4.637345,
+      -75.570457,
+      "Kafe · Salento Bolívar Meydanı ile arası yürüyerek 70 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Alto de la Cruz Seyir Noktası",
+      4.639654,
+      -75.56647,
+      "Seyir noktası · Salento Bolívar Meydanı ile arası yürüyerek 570 m."
+     ],
+     [
+      "Salento Vadi Seyir Noktası",
+      4.640723,
+      -75.566847,
+      "Seyir noktası · Salento Bolívar Meydanı ile arası yürüyerek 750 m."
+     ],
+     [
+      "Cocora Vadisi",
+      4.637112,
+      -75.478334,
+      "Doğa alanı · Mum Palmiyeleri ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Mum Palmiyeleri",
+      4.636454,
+      -75.47235,
+      "Seyir noktası · Salento Bolívar Meydanı ile kuş uçuşu yaklaşık 10,8 km mesafede."
+     ],
+     [
+      "Cocora Seyir Noktası",
+      4.636726,
+      -75.476373,
+      "Seyir noktası · Mum Palmiyeleri ile arası yürüyerek 570 m."
+     ],
+     [
+      "Filandia Colina Iluminada Kulesi",
+      4.668955,
+      -75.665662,
+      "Seyir noktası · Evrensel Sanat Müzesi, Circasia ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Santa Rita Şelalesi",
+      4.661242,
+      -75.570783,
+      "Seyir noktası · Salento Bolívar Meydanı ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Morrogacho Tepesi",
+      4.621571,
+      -75.464821,
+      "Seyir noktası · Mum Palmiyeleri ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Filandia",
+      4.675077,
+      -75.657996,
+      "Gezi noktası · Evrensel Sanat Müzesi, Circasia ile arası yürüyerek 90 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kasaguadua Doğa Koruma Alanı",
+      4.62873,
+      -75.588384,
+      "Doğa alanı · Salento Bolívar Meydanı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Cocora Bulut Ormanı",
+      4.631396,
+      -75.460856,
+      "Park · Mum Palmiyeleri ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Barbas Bremen Doğa Koruma Alanı",
+      4.676607,
+      -75.621232,
+      "Doğa alanı · Evrensel Sanat Müzesi, Circasia ile arası arabayla 10,5 km."
+     ],
+     [
+      "Quindío Botanik Bahçesi",
+      4.510726,
+      -75.651186,
+      "Bahçe · Salento Bolívar Meydanı ile arası arabayla 23,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Zaguán El Sanatları Merkezi",
+      4.637027,
+      -75.569365,
+      "Alışveriş merkezi · Salento Bolívar Meydanı ile arası yürüyerek 70 m."
+     ],
+     [
+      "Casa Olier",
+      4.640582,
+      -75.570443,
+      "Şekerleme dükkânı · Salento Bolívar Meydanı ile arası yürüyerek 540 m."
+     ],
+     [
+      "Martha Ortiz",
+      4.637957,
+      -75.569202,
+      "Hediyelik eşya · Salento Bolívar Meydanı ile arası yürüyerek 210 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

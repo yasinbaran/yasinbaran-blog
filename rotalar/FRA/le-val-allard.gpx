@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Le Val Allard</name><desc>Büyük bölümü toprak veya taşlı zemin. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Le Val Allard</name><src>https://www.openstreetmap.org/relation/5442313</src><trkseg>
+<trkpt lat="49.48997" lon="1.09273"/>
+<trkpt lat="49.48999" lon="1.09292"/>
+<trkpt lat="49.48993" lon="1.09306"/>
+<trkpt lat="49.48880" lon="1.09277"/>
+<trkpt lat="49.48619" lon="1.09350"/>
+<trkpt lat="49.48555" lon="1.09442"/>
+<trkpt lat="49.48492" lon="1.09464"/>
+<trkpt lat="49.48484" lon="1.09412"/>
+<trkpt lat="49.48448" lon="1.09341"/>
+<trkpt lat="49.48401" lon="1.09325"/>
+<trkpt lat="49.48748" lon="1.09049"/>
+<trkpt lat="49.48801" lon="1.08956"/>
+<trkpt lat="49.48827" lon="1.08841"/>
+<trkpt lat="49.48822" lon="1.08699"/>
+<trkpt lat="49.48828" lon="1.08473"/>
+<trkpt lat="49.48818" lon="1.08256"/>
+<trkpt lat="49.48792" lon="1.08117"/>
+<trkpt lat="49.48795" lon="1.08058"/>
+<trkpt lat="49.48862" lon="1.07943"/>
+<trkpt lat="49.48902" lon="1.07846"/>
+<trkpt lat="49.48928" lon="1.07802"/>
+<trkpt lat="49.48977" lon="1.07402"/>
+<trkpt lat="49.49028" lon="1.07511"/>
+<trkpt lat="49.49073" lon="1.07810"/>
+<trkpt lat="49.49119" lon="1.07922"/>
+<trkpt lat="49.49111" lon="1.07986"/>
+<trkpt lat="49.49114" lon="1.08033"/>
+<trkpt lat="49.49143" lon="1.08398"/>
+<trkpt lat="49.49130" lon="1.08534"/>
+<trkpt lat="49.49014" lon="1.09155"/>
+<trkpt lat="49.49013" lon="1.09193"/>
+<trkpt lat="49.49029" lon="1.09268"/>
+<trkpt lat="49.48997" lon="1.09273"/>
+</trkseg></trk>
+</gpx>

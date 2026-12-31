@@ -2602,5 +2602,565 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Kos",
+  "about": "Hipokrat’ın doğduğu, antik kalıntıların kent içinde kumsallarla buluştuğu Bodrum karşısındaki ada.",
+  "tour": [
+   "Hipokrat Çınarı",
+   "Neratzia Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hipokrat Çınarı",
+      36.894758,
+      27.290951,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kos Asklepionu",
+      36.875771,
+      27.25731,
+      "Tarihî kalıntılar · Hipokrat Çınarı ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Neratzia Kalesi",
+      36.896204,
+      27.29018,
+      "Tarihî yapı · Hipokrat Çınarı ile arası yürüyerek 220 m."
+     ],
+     [
+      "Kos Antik Agorası",
+      36.893601,
+      27.290889,
+      "Tarihî kalıntılar · Hipokrat Çınarı ile arası yürüyerek 280 m."
+     ],
+     [
+      "Kos Arkeoloji Müzesi",
+      36.893607,
+      27.288529,
+      "Müze · Hipokrat Çınarı ile arası yürüyerek 330 m."
+     ],
+     [
+      "Casa Romana Roma Evi, Kos",
+      36.889942,
+      27.288584,
+      "Tarihî kalıntılar · Hipokrat Çınarı ile arası yürüyerek 620 m."
+     ],
+     [
+      "Kos Roma Odeonu",
+      36.889656,
+      27.284777,
+      "Tarihî kalıntılar · Hipokrat Çınarı ile arası yürüyerek 970 m."
+     ],
+     [
+      "Kos Antik Gymnasionu",
+      36.891001,
+      27.28499,
+      "Tarihî kalıntılar · Hipokrat Çınarı ile arası yürüyerek 780 m."
+     ],
+     [
+      "Dionysos Sunağı, Kos",
+      36.890835,
+      27.28969,
+      "Tarihî kalıntılar · Hipokrat Çınarı ile arası yürüyerek 530 m."
+     ],
+     [
+      "Defterdar Camii, Kos",
+      36.893326,
+      27.288811,
+      "İbadethane · Hipokrat Çınarı ile arası yürüyerek 270 m."
+     ],
+     [
+      "Atik Camii, Kos",
+      36.892655,
+      27.286393,
+      "İbadethane · Hipokrat Çınarı ile arası yürüyerek 540 m."
+     ],
+     [
+      "Eski Pyli Kalesi",
+      36.839112,
+      27.186401,
+      "Tarihî yapı · Tigaki Plajı ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Antimachia Kalesi",
+      36.803023,
+      27.128569,
+      "Tarihî yapı · Tigaki Plajı ile arası arabayla 16,0 km."
+     ],
+     [
+      "Antimachia Yel Değirmeni",
+      36.808089,
+      27.096087,
+      "Müze · Agios Stefanos Plajı ve Bazilikası ile arası arabayla 13,7 km."
+     ],
+     [
+      "Hipokrat Bahçesi Kültür Köyü",
+      36.810874,
+      27.055677,
+      "Müze · Agios Stefanos Plajı ve Bazilikası ile arası arabayla 20,4 km."
+     ],
+     [
+      "Antimachia Geleneksel Evi",
+      36.842349,
+      27.157432,
+      "Müze · Tigaki Plajı ile arası yürüyerek 8,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Otto e Meze",
+      36.891765,
+      27.286549,
+      "Restoran · Hipokrat Çınarı ile arası yürüyerek 580 m."
+     ],
+     [
+      "Fidelio",
+      36.894004,
+      27.290021,
+      "Restoran · Hipokrat Çınarı ile arası yürüyerek 130 m."
+     ],
+     [
+      "Agora Meze",
+      36.891291,
+      27.285789,
+      "Restoran · Hipokrat Çınarı ile arası yürüyerek 660 m."
+     ],
+     [
+      "Platanos",
+      36.894618,
+      27.291239,
+      "Restoran · Hipokrat Çınarı ile arası yürüyerek 50 m."
+     ],
+     [
+      "Sifis",
+      36.894276,
+      27.287716,
+      "Restoran · Hipokrat Çınarı ile arası yürüyerek 390 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Aenaos",
+      36.89318,
+      27.288816,
+      "Kafe · Hipokrat Çınarı ile arası yürüyerek 290 m."
+     ],
+     [
+      "Arvanitakis",
+      36.894429,
+      27.285506,
+      "Fırın · Hipokrat Çınarı ile arası yürüyerek 610 m."
+     ],
+     [
+      "Zero Cafe",
+      36.894698,
+      27.285789,
+      "Kafe · Hipokrat Çınarı ile arası yürüyerek 530 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Zia Köyü",
+      36.845841,
+      27.204672,
+      "Seyir noktası · Tigaki Plajı ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Therma Kaplıcası",
+      36.844595,
+      27.316531,
+      "Plaj · Hipokrat Çınarı ile arası arabayla 12,7 km."
+     ],
+     [
+      "Lambi Plajı",
+      36.905489,
+      27.267936,
+      "Plaj · Hipokrat Çınarı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Tigaki Plajı",
+      36.890346,
+      27.180916,
+      "Plaj · Hipokrat Çınarı ile arası arabayla 10,7 km."
+     ],
+     [
+      "Marmari Plajı, Kos",
+      36.882332,
+      27.151501,
+      "Plaj · Tigaki Plajı ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Agios Fokas Plajı",
+      36.858386,
+      27.352156,
+      "Plaj · Hipokrat Çınarı ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Psalidi Plajı",
+      36.887411,
+      27.332795,
+      "Plaj · Hipokrat Çınarı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Kefalos Köyü",
+      36.745022,
+      26.959521,
+      "Seyir noktası · Agios Stefanos Plajı ve Bazilikası ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Paradise Plajı, Kos",
+      36.75968,
+      27.006164,
+      "Plaj · Agios Stefanos Plajı ve Bazilikası ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Agios Stefanos Plajı ve Bazilikası",
+      36.753812,
+      26.990066,
+      "Plaj · Tigaki Plajı ile arası arabayla 28,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Plaka Ormanı Tavus Kuşları",
+      36.789794,
+      27.066409,
+      "Doğa alanı · Agios Stefanos Plajı ve Bazilikası ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "Alykes Tuz Gölü",
+      36.884658,
+      27.171333,
+      "Park · Tigaki Plajı ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kos Belediye Çarşısı",
+      36.892915,
+      27.288609,
+      "Pazar · Hipokrat Çınarı ile arası yürüyerek 320 m."
+     ],
+     [
+      "Kos Zeytinyağı Dükkânı",
+      36.869579,
+      27.174887,
+      "Hediyelik eşya · Tigaki Plajı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Kitabooks",
+      37.003666,
+      27.257894,
+      "Kitapçı · Hipokrat Çınarı ile arası arabayla 408,5 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Paros",
+  "about": "Beyaz köyleri, balıkçı limanı Naoussa ve sığ koylarıyla Kiklad Adaları’nın ortasındaki ada.",
+  "tour": [
+   "Panagia Ekatontapiliani Kilisesi",
+   "Paros Venedik Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Panagia Ekatontapiliani Kilisesi",
+      37.084935,
+      25.151948,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Paros Arkeoloji Müzesi",
+      37.084384,
+      25.152979,
+      "Müze · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Paros Venedik Kalesi",
+      37.084744,
+      25.147598,
+      "Tarihî yapı · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Paros Antik Mermer Ocakları",
+      37.082573,
+      25.200533,
+      "Gezi noktası · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Paros Asklepionu",
+      37.078266,
+      25.140765,
+      "Tarihî kalıntılar · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Archilocheion Kalıntıları",
+      37.088416,
+      25.166118,
+      "Tarihî kalıntılar · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Lefkes Halk Müzesi",
+      37.056058,
+      25.207602,
+      "Müze · Bizans Yolu, Paros ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Perantinos Heykel Müzesi",
+      37.045299,
+      25.247715,
+      "Müze · Bizans Yolu, Paros ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Longovarda Manastırı",
+      37.101154,
+      25.197862,
+      "İbadethane · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Skorpios Minyatür Müzesi",
+      36.994548,
+      25.136366,
+      "Müze · Panagia Ekatontapiliani Kilisesi ile arası arabayla 12,7 km."
+     ],
+     [
+      "Taxiarchon Manastırı",
+      37.106209,
+      25.181845,
+      "İbadethane · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Antiparos Kalesi",
+      37.040528,
+      25.079201,
+      "Tarihî yapı · Paros’tan feribotla geçilir."
+     ],
+     [
+      "Skiadas Sanat Müzesi, Marpissa",
+      37.006014,
+      25.132341,
+      "Müze · Skorpios Minyatür Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Naoussa Venedik Kulesi",
+      37.125747,
+      25.237422,
+      "Tarihî yapı · Kolymbithres Plajı ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Antiparos Mağarası",
+      36.990683,
+      25.059997,
+      "Mağara · Paros’tan feribotla geçilir."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bebop",
+      37.084261,
+      25.146829,
+      "Restoran · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "To Souvlaki Tou Pepe",
+      37.086994,
+      25.153606,
+      "Restoran · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Taberna Kali Orexi",
+      37.08755,
+      25.154885,
+      "Restoran · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Hibiscus",
+      37.083105,
+      25.146435,
+      "Restoran · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Salparo",
+      37.085777,
+      25.148372,
+      "Restoran · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 390 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Distrato",
+      37.084602,
+      25.149848,
+      "Kafe · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Kafepotopoleio Pinoklis",
+      37.084027,
+      25.146723,
+      "Kafe · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Chamilothoris",
+      37.120912,
+      25.230521,
+      "Şekerleme dükkânı · Kolymbithres Plajı ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Naoussa Limanı",
+      37.12352,
+      25.238741,
+      "Seyir noktası · Kolymbithres Plajı ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Kolymbithres Plajı",
+      37.130877,
+      25.215739,
+      "Plaj · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Lefkes Köyü",
+      37.055833,
+      25.207778,
+      "Seyir noktası · Bizans Yolu, Paros ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Golden Beach Plajı, Paros",
+      37.010351,
+      25.239848,
+      "Plaj · Bizans Yolu, Paros ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Santa Maria Plajı, Paros",
+      37.131443,
+      25.277034,
+      "Plaj · Kolymbithres Plajı ile arası yürüyerek 8,6 km."
+     ],
+     [
+      "Monastiri Plajı",
+      37.146377,
+      25.224506,
+      "Plaj · Kolymbithres Plajı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Faragas Plajı",
+      36.986367,
+      25.155812,
+      "Plaj · Skorpios Minyatür Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Piso Livadi Limanı",
+      37.03628,
+      25.258303,
+      "Su kıyısı · Bizans Yolu, Paros ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Livadia Plajı, Paros",
+      37.093563,
+      25.155194,
+      "Plaj · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Bizans Yolu, Paros",
+      37.059038,
+      25.223099,
+      "Seyir noktası · Panagia Ekatontapiliani Kilisesi ile arası arabayla 12,1 km."
+     ],
+     [
+      "Korakas Deniz Feneri Burnu",
+      37.154345,
+      25.224855,
+      "Deniz feneri · Kolymbithres Plajı ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Agios Fokas Kilisesi, Paros",
+      37.090885,
+      25.133698,
+      "İbadethane · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Paros Parkı",
+      37.145283,
+      25.224837,
+      "Park · Kolymbithres Plajı ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Paria Lexis",
+      37.123784,
+      25.237804,
+      "Kitapçı · Kolymbithres Plajı ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Melissa",
+      37.084723,
+      25.150961,
+      "Hediyelik eşya · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "Krystalia",
+      37.085794,
+      25.14972,
+      "Alışveriş merkezi · Panagia Ekatontapiliani Kilisesi ile arası yürüyerek 260 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

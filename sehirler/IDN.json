@@ -205,7 +205,7 @@
       "Neka Sanat Müzesi",
       -8.492112,
       115.25381,
-      "Müze · Pura Gunung Lebah ile arası yürüyerek 12,8 km."
+      "Müze · Pura Gunung Lebah ile arası arabayla 2,3 km."
      ],
      [
       "Ubud Maymun Ormanı",
@@ -217,13 +217,13 @@
       "Pura Gunung Lebah",
       -8.50531,
       115.26033,
-      "Gezi noktası · Goa Gajah (Fil Mağarası) ile arası yürüyerek 16,4 km."
+      "Gezi noktası · Goa Gajah (Fil Mağarası) ile arası arabayla 5,6 km."
      ],
      [
       "Blanco Renaissance Museum",
       -8.5058,
       115.2543,
-      "Müze · Pura Gunung Lebah ile arası yürüyerek 11,2 km."
+      "Müze · Pura Gunung Lebah ile arası arabayla 930 m."
      ],
      [
       "Puri Lukisan Müzesi",
@@ -793,7 +793,7 @@
       "Sakenan Tapınağı",
       -8.725129,
       115.2294,
-      "Gezi noktası · Sanur Beach ile arası yürüyerek 49,2 km."
+      "Gezi noktası · Sanur Beach ile arası arabayla 9,8 km."
      ]
     ]
    ],
@@ -908,6 +908,268 @@
       -8.675889,
       115.21681,
       "Pazar · Bali Müzesi ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Labuan Bajo",
+  "about": "Komodo ejderlerine ve pembe kumsallara giden teknelerin kalktığı Flores kasabası.",
+  "tour": [
+   "Kutsal Ruh Katedrali, Labuan Bajo",
+   "Stella Maris Kilisesi, Labuan Bajo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kutsal Ruh Katedrali, Labuan Bajo",
+      -8.497609,
+      119.887834,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rinca Köyü",
+      -8.618868,
+      119.785691,
+      "Köy · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Stella Maris Kilisesi, Labuan Bajo",
+      -8.49039,
+      119.877523,
+      "İbadethane · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Batu Cermin Mağarası",
+      -8.477261,
+      119.897007,
+      "Mağara · Kutsal Ruh Katedrali, Labuan Bajo ile arası arabayla 3,7 km."
+     ],
+     [
+      "Rinca Adası Komodo Merkezi",
+      -8.659271,
+      119.7256,
+      "Gezi noktası · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Komodo Adası, Loh Liang",
+      -8.568313,
+      119.506901,
+      "Doğa alanı · Labuan Bajo’dan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bajo Taco",
+      -8.496856,
+      119.879491,
+      "Restoran · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "La Cucina",
+      -8.496257,
+      119.878914,
+      "Restoran · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Warung Rahayu",
+      -8.499341,
+      119.881543,
+      "Restoran · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Osteria Del Mare",
+      -8.495512,
+      119.878717,
+      "Restoran · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kedia Mie Mama Tua",
+      -8.49668,
+      119.890439,
+      "Restoran · Kutsal Ruh Katedrali, Labuan Bajo ile arası arabayla 480 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Eleven Coffee",
+      -8.498596,
+      119.882663,
+      "Kafe · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 970 m."
+     ],
+     [
+      "Kokoa",
+      -8.495171,
+      119.878688,
+      "Dondurmacı · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kaffee KostBar",
+      -8.496269,
+      119.881191,
+      "Kafe · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Kopi Mane",
+      -8.493419,
+      119.886282,
+      "Kafe · Kutsal Ruh Katedrali, Labuan Bajo ile arası arabayla 670 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Padar Adası Seyir Noktası",
+      -8.657418,
+      119.569398,
+      "Seyir noktası · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Pembe Plaj, Komodo",
+      -8.635664,
+      119.616431,
+      "Plaj · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Rangko Mağarası",
+      -8.433085,
+      119.964095,
+      "Mağara · Kutsal Ruh Katedrali, Labuan Bajo ile kuş uçuşu yaklaşık 11,0 km mesafede."
+     ],
+     [
+      "Sylvia Tepesi",
+      -8.463613,
+      119.875784,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Amelia Tepesi",
+      -8.463125,
+      119.875851,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Aşk Tepesi, Labuan Bajo",
+      -8.461989,
+      119.876271,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Binongko Tepesi",
+      -8.4679,
+      119.878,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Waecicu Plajı",
+      -8.46396,
+      119.87214,
+      "Plaj · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Gili Lawa Seyir Noktası",
+      -8.473351,
+      119.559368,
+      "Seyir noktası · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Labuan Bajo Sahil Yolu",
+      -8.493395,
+      119.876501,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Kanawa Adası",
+      -8.4948,
+      119.758843,
+      "Plaj · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Kelor Adası",
+      -8.547247,
+      119.814586,
+      "Plaj · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Kalong Yarasa Adası",
+      -8.605198,
+      119.768306,
+      "Seyir noktası · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Batu Bolong Dalış Noktası",
+      -8.537002,
+      119.613565,
+      "Seyir noktası · Labuan Bajo’dan tekneyle gidilir."
+     ],
+     [
+      "Cunca Wulang Şelalesi",
+      -8.543258,
+      119.996415,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile kuş uçuşu yaklaşık 13,0 km mesafede."
+     ],
+     [
+      "Cunca Rami Şelalesi",
+      -8.625873,
+      119.997619,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası arabayla 41,1 km."
+     ],
+     [
+      "Labuan Bajo Pirinç Tarlaları",
+      -8.544699,
+      119.876131,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Puncak Waringin",
+      -8.49496,
+      119.8797,
+      "Seyir noktası · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Komodo Millî Parkı",
+      -8.633656,
+      119.560581,
+      "Park · Labuan Bajo’dan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pasar Baru Pazarı, Labuan Bajo",
+      -8.508897,
+      119.886018,
+      "Pazar · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Kado Bajo",
+      -8.488461,
+      119.88604,
+      "Hediyelik eşya · Kutsal Ruh Katedrali, Labuan Bajo ile arası yürüyerek 3,8 km."
      ]
     ]
    ]

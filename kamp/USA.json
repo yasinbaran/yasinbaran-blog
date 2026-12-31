@@ -31,5 +31,19 @@
 {"name": "Anderson Road Campground", "kind": "Kamp ve karavan", "at": [36.10701, -86.6073], "near": {"Nashville": 16.5}, "yol": {"Nashville": 20.6}},
 {"name": "Safe Harbor RV Resort", "kind": "Karavan", "at": [36.12902, -86.62143], "near": {"Nashville": 14.6}, "yol": {"Nashville": 20.0}},
 {"name": "Pecan Grove RV Park", "kind": "Karavan", "at": [30.26289, -97.7602], "near": {"Austin": 1.8}, "yol": {"Austin": 2.7}},
-{"name": "Oak Forest RV Resort", "kind": "Karavan", "at": [30.2834, -97.63559], "near": {"Austin": 10.4}, "yol": {"Austin": 12.7}}
+{"name": "Oak Forest RV Resort", "kind": "Karavan", "at": [30.2834, -97.63559], "near": {"Austin": 10.4}, "yol": {"Austin": 12.7}},
+{"name": "Traveler’s World RV Resort", "kind": "Karavan", "at": [29.37372, -98.48279], "near": {"San Antonio": 5.7}, "yol": {"San Antonio": 6.0}},
+{"name": "Mission City RV Park", "kind": "Karavan", "at": [29.43663, -98.41496], "near": {"San Antonio": 7.2}, "yol": {"San Antonio": 9.3}},
+{"name": "San Antonio KOA", "kind": "Kamp ve karavan", "at": [29.43387, -98.42252], "near": {"San Antonio": 6.4}, "yol": {"San Antonio": 8.6}},
+{"name": "Braunig Lake RV Resort", "kind": "Karavan", "at": [29.28441, -98.39184], "near": {"San Antonio": 18.2}, "yol": {"San Antonio": 20.2}},
+{"name": "Skidaway Island State Park Campground", "kind": "Kamp", "at": [31.95014, -81.05048], "near": {"Savannah": 14.7}, "yol": {"Savannah": 21.3}},
+{"name": "James Island County Park Campground", "kind": "Kamp ve karavan", "at": [32.73707, -79.99166], "near": {"Charleston": 7.4}, "yol": {"Charleston": 10.5}},
+{"name": "Charleston KOA", "kind": "Karavan", "at": [32.86531, -79.77632], "near": {"Charleston": 17.3}, "yol": {"Charleston": 21.6}},
+{"name": "Flying Saucer RV Park", "kind": "Karavan", "at": [39.65198, -105.01625], "near": {"Denver": 10.4}, "yol": {"Denver": 14.3}},
+{"name": "Cherry Creek State Park Campground", "kind": "Kamp", "at": [39.65, -104.8393], "near": {"Denver": 16.6}, "yol": {"Denver": 27.6}},
+{"name": "Skyview RV Park", "kind": "Karavan", "at": [39.74116, -104.80127], "near": {"Denver": 16.2}, "yol": {"Denver": 24.9}},
+{"name": "Columbia River RV Park", "kind": "Karavan", "at": [45.59987, -122.65451], "near": {"Portland": 9.1}, "yol": {"Portland": 13.1}},
+{"name": "Jantzen Beach RV Park", "kind": "Karavan", "at": [45.61634, -122.68856], "near": {"Portland": 10.8}, "yol": {"Portland": 12.4}},
+{"name": "Vancouver RV Park", "kind": "Karavan", "at": [45.67713, -122.65747], "near": {"Portland": 17.6}, "yol": {"Portland": 19.6}},
+{"name": "Roamers Rest RV Park", "kind": "Karavan", "at": [45.39278, -122.80192], "near": {"Portland": 17.1}, "yol": {"Portland": 21.4}}
 ]

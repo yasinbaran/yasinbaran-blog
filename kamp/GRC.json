@@ -32,5 +32,9 @@
 {"name": "Plaka Camping", "kind": "Kamp", "at": [37.05404, 25.36871], "near": {"Nakşa": 5.6}, "yol": {"Nakşa": 7.9}},
 {"name": "Camping Zante", "kind": "Kamp ve karavan", "at": [37.82448, 20.85045], "near": {"Zakintos": 6.5}, "yol": {"Zakintos": 8.5}},
 {"name": "Camping Paradise", "kind": "Kamp ve karavan", "at": [37.83653, 20.81483], "near": {"Zakintos": 9.7}, "yol": {"Zakintos": 16.6}},
-{"name": "Tartaruga Camping", "kind": "Kamp", "at": [37.69784, 20.83955], "near": {"Zakintos": 10.5}, "yol": {"Zakintos": 13.5}}
+{"name": "Tartaruga Camping", "kind": "Kamp", "at": [37.69784, 20.83955], "near": {"Zakintos": 10.5}, "yol": {"Zakintos": 13.5}},
+{"name": "Koula Camping", "kind": "Kamp ve karavan", "at": [37.09141, 25.15726], "near": {"Paros": 0.8}, "yol": {"Paros": 1.2}},
+{"name": "Krios Beach Camping", "kind": "Kamp ve karavan", "at": [37.0958, 25.14472], "near": {"Paros": 1.6}, "yol": {"Paros": 3.3}},
+{"name": "Camping Antiparos", "kind": "Kamp ve karavan", "at": [37.04829, 25.08181], "near": {"Paros": 7.7}, "yol": {"Paros": 10.8}},
+{"name": "Camping Santa Maria", "kind": "Kamp", "at": [37.13049, 25.27631], "near": {"Paros": 11.8}, "yol": {"Paros": 14.3}}
 ]

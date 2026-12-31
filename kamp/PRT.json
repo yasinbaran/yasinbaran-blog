@@ -1,13 +1,13 @@
 [
-{"name": "Lisboa Camping", "kind": "Kamp ve karavan", "at": [38.72405, -9.20572], "near": {"Lizbon": 5.9, "Sintra": 17.8}, "yol": {"Lizbon": 10.0, "Sintra": 22.5}},
-{"name": "Area Serviço Autocaravana Corroios", "kind": "Karavan", "at": [38.63253, -9.15547], "near": {"Lizbon": 9.0}, "yol": {"Lizbon": 17.1}},
+{"name": "Lisboa Camping", "kind": "Kamp ve karavan", "at": [38.72405, -9.20572], "near": {"Lizbon": 5.9, "Sintra": 17.8, "Cascais": 18.9}, "yol": {"Lizbon": 10.0, "Sintra": 22.5, "Cascais": 24.0}},
+{"name": "Area Serviço Autocaravana Corroios", "kind": "Karavan", "at": [38.63253, -9.15547], "near": {"Lizbon": 9.0, "Cascais": 24.2}, "yol": {"Lizbon": 17.1, "Cascais": 38.0}},
 {"name": "Parque de Campismo Piedense", "kind": "Kamp", "at": [38.62737, -9.22279], "near": {"Lizbon": 11.9, "Sintra": 23.7}, "yol": {"Lizbon": 20.0, "Sintra": 39.3}},
 {"name": "Parque de Campismo INATEL da Caparica", "kind": "Kamp", "at": [38.6547, -9.24284], "near": {"Lizbon": 11.0, "Sintra": 20.2}, "yol": {"Lizbon": 20.1, "Sintra": 39.3}},
 {"name": "Valbom", "kind": "Kamp", "at": [38.49133, -9.09378], "near": {"Lizbon": 24.9}, "yol": {"Lizbon": 35.9}},
-{"name": "Parque de Campismo Quinta do Pinheiro", "kind": "Kamp", "at": [38.63564, -9.22701], "near": {"Lizbon": 11.4}, "yol": {"Lizbon": 18.8}},
-{"name": "Orbitur Guincho", "kind": "Kamp ve karavan", "at": [38.7225, -9.46759], "near": {"Sintra": 10.7}, "yol": {"Sintra": 18.6}},
-{"name": "Stellplatz Santa Susana", "kind": "Karavan", "at": [38.91822, -9.38316], "near": {"Sintra": 13.6}, "yol": {"Sintra": 17.2}},
-{"name": "quinta 7 nomes", "kind": "Kamp", "at": [38.81327, -9.4602], "near": {"Sintra": 6.4}, "yol": {"Sintra": 12.2}},
+{"name": "Parque de Campismo Quinta do Pinheiro", "kind": "Kamp", "at": [38.63564, -9.22701], "near": {"Lizbon": 11.4, "Cascais": 18.2}, "yol": {"Lizbon": 18.8, "Cascais": 39.8}},
+{"name": "Orbitur Guincho", "kind": "Kamp ve karavan", "at": [38.7225, -9.46759], "near": {"Sintra": 10.7, "Cascais": 4.9}, "yol": {"Sintra": 18.6, "Cascais": 5.8}},
+{"name": "Stellplatz Santa Susana", "kind": "Karavan", "at": [38.91822, -9.38316], "near": {"Sintra": 13.6, "Cascais": 24.7}, "yol": {"Sintra": 17.2, "Cascais": 29.6}},
+{"name": "quinta 7 nomes", "kind": "Kamp", "at": [38.81327, -9.4602], "near": {"Sintra": 6.4, "Cascais": 13.2}, "yol": {"Sintra": 12.2, "Cascais": 20.7}},
 {"name": "Parque de Campismo de Salgueiros", "kind": "Kamp ve karavan", "at": [41.12048, -8.66082], "near": {"Porto": 4.8}, "yol": {"Porto": 10.3}},
 {"name": "Parque de Campismo Marisol", "kind": "Kamp ve karavan", "at": [41.11012, -8.66078], "near": {"Porto": 5.6}, "yol": {"Porto": 10.5}},
 {"name": "Parque de Autocaravanas do Parque Biológico de Gaia", "kind": "Karavan", "at": [41.09769, -8.55474], "near": {"Porto": 7.4}, "yol": {"Porto": 10.9}},
@@ -37,5 +37,8 @@
 {"name": "Área de autocaravanas de Lagos", "kind": "Karavan", "at": [37.07796, -8.77121], "near": {"Lagos (Algarve)": 9.1}, "yol": {"Lagos (Algarve)": 13.5}},
 {"name": "Montado do Pereiro", "kind": "Kamp", "at": [32.70492, -16.88956], "near": {"Funchal": 6.5}, "yol": {"Funchal": 15.1}},
 {"name": "Chão do Pasto", "kind": "Kamp", "at": [32.716, -16.84645], "near": {"Funchal": 9.5}, "yol": {"Funchal": 22.7}},
-{"name": "Parque de Campismo da Penha", "kind": "Kamp", "at": [41.42897, -8.26752], "near": {"Guimarães": 2.6, "Braga": 18.8}, "yol": {"Braga": 30.5, "Guimarães": 5.8}}
+{"name": "Parque de Campismo da Penha", "kind": "Kamp", "at": [41.42897, -8.26752], "near": {"Guimarães": 2.6, "Braga": 18.8}, "yol": {"Braga": 30.5, "Guimarães": 5.8}},
+{"name": "Faro Campervan Park", "kind": "Karavan", "at": [37.02911, -7.96996], "near": {"Faro": 3.6}, "yol": {"Faro": 6.6}},
+{"name": "Parque de Campismo da Ilha de Faro", "kind": "Kamp ve karavan", "at": [37.00567, -7.99057], "near": {"Faro": 5.2}, "yol": {"Faro": 10.9}},
+{"name": "Área Canto do Sol", "kind": "Karavan", "at": [37.0464, -7.83949], "near": {"Faro": 9.0}, "yol": {"Faro": 11.5}}
 ]

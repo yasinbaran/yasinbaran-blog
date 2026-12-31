@@ -54,5 +54,15 @@
 {"name": "Torvean Caravan Park", "kind": "Karavan", "at": [57.46542, -4.24581], "near": {"Inverness": 1.8}, "yol": {"Inverness": 2.1}},
 {"name": "Bunchrew Caravan Park", "kind": "Kamp ve karavan", "at": [57.48237, -4.30616], "near": {"Inverness": 4.8}, "yol": {"Inverness": 6.1}},
 {"name": "Auchnahillin Holiday Park", "kind": "Kamp ve karavan", "at": [57.42021, -4.09879], "near": {"Inverness": 9.9}, "yol": {"Inverness": 15.5}},
-{"name": "Culloden Moor Caravan Club Site", "kind": "Karavan", "at": [57.48657, -4.05731], "near": {"Inverness": 10.1}, "yol": {"Inverness": 11.5}}
+{"name": "Culloden Moor Caravan Club Site", "kind": "Karavan", "at": [57.48657, -4.05731], "near": {"Inverness": 10.1}, "yol": {"Inverness": 11.5}},
+{"name": "Chalky Downs Campsite", "kind": "Kamp", "at": [50.84237, -0.08334], "near": {"Brighton": 4.5}, "yol": {"Brighton": 6.3}},
+{"name": "Housedean Farm Campsite", "kind": "Kamp ve karavan", "at": [50.86824, -0.05637], "near": {"Brighton": 7.7}, "yol": {"Brighton": 8.9}},
+{"name": "Saddlescombe Campsite", "kind": "Kamp", "at": [50.88728, -0.19131], "near": {"Brighton": 8.1}, "yol": {"Brighton": 9.3}},
+{"name": "Stud Farm Campsite", "kind": "Kamp", "at": [50.81046, -0.00846], "near": {"Brighton": 9.3}, "yol": {"Brighton": 20.4}},
+{"name": "Southdown Way Caravan & Camping Park", "kind": "Kamp ve karavan", "at": [50.91627, -0.13223], "near": {"Brighton": 10.4}, "yol": {"Brighton": 13.2}},
+{"name": "Canterbury Camping and Caravanning Club Site", "kind": "Kamp ve karavan", "at": [51.27634, 1.11168], "near": {"Canterbury": 2.3}, "yol": {"Canterbury": 4.1}},
+{"name": "Sunnyside Farm", "kind": "Kamp ve karavan", "at": [51.22693, 1.09233], "near": {"Canterbury": 5.9}, "yol": {"Canterbury": 9.9}},
+{"name": "Braggs Lane Farm Camping and Caravan Site", "kind": "Kamp ve karavan", "at": [51.33871, 1.11264], "near": {"Canterbury": 6.9}, "yol": {"Canterbury": 9.6}},
+{"name": "Homing Park", "kind": "Kamp ve karavan", "at": [51.34074, 1.00424], "near": {"Canterbury": 8.6}, "yol": {"Canterbury": 12.4}},
+{"name": "Hampton Bay Park", "kind": "Kamp", "at": [51.36487, 1.09109], "near": {"Canterbury": 9.5}, "yol": {"Canterbury": 13.4}}
 ]

@@ -23,5 +23,9 @@
 {"name": "Camping Tierra Roja", "kind": "Kamp", "at": [-25.63903, -54.57489], "near": {"Puerto Iguazú": 4.4}, "yol": {"Puerto Iguazú": 4.9}},
 {"name": "Camping El Ovejero", "kind": "Kamp", "at": [-50.33726, -72.25892], "near": {"El Calafate": 0.5}, "yol": {"El Calafate": 1.0}},
 {"name": "Camping AMSA", "kind": "Kamp", "at": [-50.33954, -72.25868], "near": {"El Calafate": 0.5}, "yol": {"El Calafate": 1.0}},
-{"name": "Camping El Niriguao", "kind": "Kamp ve karavan", "at": [-50.33367, -72.25862], "near": {"El Calafate": 0.7}, "yol": {"El Calafate": 1.2}}
+{"name": "Camping El Niriguao", "kind": "Kamp ve karavan", "at": [-50.33367, -72.25862], "near": {"El Calafate": 0.7}, "yol": {"El Calafate": 1.2}},
+{"name": "Camping El Paredón", "kind": "Kamp", "at": [-49.32979, -72.88259], "near": {"El Chaltén": 0.4}, "yol": {"El Chaltén": 0.6}},
+{"name": "Camping La Torcida", "kind": "Kamp", "at": [-49.33111, -72.89446], "near": {"El Chaltén": 0.5}, "yol": {"El Chaltén": 0.7}},
+{"name": "Camping El Relincho", "kind": "Kamp ve karavan", "at": [-49.32578, -72.89017], "near": {"El Chaltén": 0.5}, "yol": {"El Chaltén": 0.5}},
+{"name": "Campamento de Agostini", "kind": "Kamp", "at": [-49.326, -72.9865], "near": {"El Chaltén": 7.2}, "yol": {"El Chaltén": null}}
 ]

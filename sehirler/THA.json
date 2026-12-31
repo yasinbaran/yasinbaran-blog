@@ -1496,5 +1496,261 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Hua Hin",
+  "about": "Kraliyet yazlıkları, uzun kumsalı ve gece pazarlarıyla Bangkokluların deniz kenti.",
+  "tour": [
+   "Hua Hin Tren Garı",
+   "Wat Hua Hin Tapınağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hua Hin Tren Garı",
+      12.568156,
+      99.956842,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mrigadayavan Sarayı",
+      12.697857,
+      99.963055,
+      "Tarihî yapı · Hua Hin Tren Garı ile arası arabayla 18,0 km."
+     ],
+     [
+      "Wat Huay Mongkol Tapınağı",
+      12.552731,
+      99.823673,
+      "İbadethane · Hua Hin Tren Garı ile arası arabayla 19,0 km."
+     ],
+     [
+      "Wat Khao Krailat Tapınağı",
+      12.519369,
+      99.974054,
+      "İbadethane · Wat Khao Takiab Tapınağı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Rajabhakti Parkı",
+      12.501403,
+      99.96509,
+      "Park · Wat Khao Takiab Tapınağı ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Hua Hin Sanatçılar Köyü",
+      12.577008,
+      99.920003,
+      "Gezi noktası · Hua Hin Tren Garı ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Wat Hua Hin Tapınağı",
+      12.570083,
+      99.957979,
+      "İbadethane · Hua Hin Tren Garı ile arası yürüyerek 640 m."
+     ],
+     [
+      "Wat Khao Takiab Tapınağı",
+      12.51661,
+      99.981931,
+      "İbadethane · Hua Hin Tren Garı ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Wat Khao Tao Tapınağı",
+      12.462045,
+      99.97571,
+      "İbadethane · Wat Khao Takiab Tapınağı ile arası yürüyerek 9,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Jek Pia",
+      12.571656,
+      99.957242,
+      "Restoran · Hua Hin Tren Garı ile arası yürüyerek 720 m."
+     ],
+     [
+      "Lo Stivale",
+      12.570519,
+      99.959954,
+      "Restoran · Hua Hin Tren Garı ile arası yürüyerek 520 m."
+     ],
+     [
+      "On’s Cafe",
+      12.567591,
+      99.957893,
+      "Restoran · Hua Hin Tren Garı ile arası yürüyerek 830 m."
+     ],
+     [
+      "Ayuthaya Boat Noodle",
+      12.568111,
+      99.956235,
+      "Restoran · Hua Hin Tren Garı ile arası yürüyerek 70 m."
+     ],
+     [
+      "Hua Hin Vegan",
+      12.565181,
+      99.959046,
+      "Restoran · Hua Hin Tren Garı ile arası yürüyerek 850 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Amazon",
+      12.568615,
+      99.959491,
+      "Kafe · Hua Hin Tren Garı ile arası yürüyerek 300 m."
+     ],
+     [
+      "The Chocolate Factory",
+      12.564891,
+      99.959918,
+      "Kafe · Hua Hin Tren Garı ile arası yürüyerek 820 m."
+     ],
+     [
+      "À La Mer",
+      12.567285,
+      99.959997,
+      "Kafe · Hua Hin Tren Garı ile arası yürüyerek 520 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hua Hin Plajı",
+      12.555991,
+      99.964358,
+      "Plaj · Hua Hin Tren Garı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Khao Takiab Plajı",
+      12.529518,
+      99.972253,
+      "Plaj · Wat Khao Takiab Tapınağı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Khao Hin Lek Fai Seyir Noktası",
+      12.565483,
+      99.943691,
+      "Seyir noktası · Hua Hin Tren Garı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Sai Noi Plajı",
+      12.45352,
+      99.981644,
+      "Plaj · Wat Khao Tao Tapınağı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Suan Son Pradiphat Plajı",
+      12.499826,
+      99.975039,
+      "Plaj · Wat Khao Takiab Tapınağı ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Khao Tao Plajı",
+      12.458147,
+      99.979374,
+      "Plaj · Wat Khao Tao Tapınağı ile arası yürüyerek 950 m."
+     ],
+     [
+      "Hua Don Plajı",
+      12.512367,
+      99.97937,
+      "Plaj · Wat Khao Takiab Tapınağı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Hua Hin İskelesi",
+      12.575645,
+      99.960632,
+      "Seyir noktası · Hua Hin Tren Garı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pone Kingpetch Parkı",
+      12.567671,
+      99.95688,
+      "Park · Hua Hin Tren Garı ile arası yürüyerek 120 m."
+     ],
+     [
+      "Black Mountain Su Parkı",
+      12.603763,
+      99.88978,
+      "Park · Hua Hin Tren Garı ile arası arabayla 10,8 km."
+     ],
+     [
+      "Hutsadin Fil Vakfı",
+      12.581936,
+      99.927982,
+      "Park · Hua Hin Tren Garı ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Khao Sam Roi Yot Millî Parkı",
+      12.201236,
+      99.941813,
+      "Doğa alanı · Wat Khao Tao Tapınağı ile kuş uçuşu yaklaşık 29,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hua Hin Gece Pazarı",
+      12.571002,
+      99.95518,
+      "Pazar · Hua Hin Tren Garı ile arası yürüyerek 450 m."
+     ],
+     [
+      "Cicada Pazarı",
+      12.53439,
+      99.966286,
+      "Pazar · Wat Khao Takiab Tapınağı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Chatchai Pazarı, Hua Hin",
+      12.571859,
+      99.955849,
+      "Pazar · Hua Hin Tren Garı ile arası yürüyerek 600 m."
+     ],
+     [
+      "Hua Hin Market Village",
+      12.55764,
+      99.959183,
+      "Alışveriş merkezi · Hua Hin Tren Garı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Sam Phan Nam Yüzen Pazarı",
+      12.501571,
+      99.915007,
+      "Pazar · Hua Hin Tren Garı ile arası yürüyerek 9,6 km."
+     ],
+     [
+      "Blúport Hua Hin",
+      12.547918,
+      99.961565,
+      "Alışveriş merkezi · Hua Hin Tren Garı ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

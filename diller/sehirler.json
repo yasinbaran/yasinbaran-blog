@@ -438,5 +438,18 @@
 "CHN/Nanjing": ["Nanjing", "Nankín", "Nanjing", "Nanquim", "Nanchino"],
 "MAR/Meknes": ["Meknes", "Mequinez", "Meknès", "Mequinez", "Meknès"],
 "TUN/Cerbe": ["Djerba", "Yerba", "Djerba", "Djerba", "Gerba"],
-"CAN/Victoria (Kanada)": ["Victoria (Canada)", "Victoria (Canadá)", "Victoria (Kanada)", "Victoria (Canadá)", "Victoria (Canada)"]
+"CAN/Victoria (Kanada)": ["Victoria (Canada)", "Victoria (Canadá)", "Victoria (Kanada)", "Victoria (Canadá)", "Victoria (Canada)"],
+"ITA/Ravenna": ["Ravenna", "Rávena", "Ravenna", "Ravena", "Ravenna"],
+"ITA/Bergamo": ["Bergamo", "Bérgamo", "Bergamo", "Bérgamo", "Bergamo"],
+"ITA/Perugia": ["Perugia", "Perugia", "Perugia", "Perúgia", "Perugia"],
+"ESP/Segovia": ["Segovia", "Segovia", "Segovia", "Segóvia", "Segovia"],
+"ESP/İbiza": ["Ibiza", "Ibiza", "Ibiza", "Ibiza", "Ibiza"],
+"FRA/Dijon": ["Dijon", "Dijon", "Dijon", "Dijon", "Digione"],
+"FRA/Rouen": ["Rouen", "Ruan", "Rouen", "Ruão", "Rouen"],
+"DEU/Lübeck": ["Lübeck", "Lübeck", "Lübeck", "Lübeck", "Lubecca"],
+"DEU/Regensburg": ["Regensburg", "Ratisbona", "Regensburg", "Ratisbona", "Ratisbona"],
+"DEU/Bamberg": ["Bamberg", "Bamberg", "Bamberg", "Bamberg", "Bamberga"],
+"GRC/Kos": ["Kos", "Cos", "Kos", "Kos", "Coo"],
+"JPN/Nagoya": ["Nagoya", "Nagoya", "Nagoya", "Nagoia", "Nagoya"],
+"IND/Bengaluru": ["Bengaluru", "Bangalore", "Bengaluru", "Bangalore", "Bangalore"]
 }

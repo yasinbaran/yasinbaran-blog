@@ -2442,5 +2442,505 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Qingdao",
+  "about": "Alman döneminden kalma kırmızı çatıları, kumsalları ve birasıyla Sarı Deniz kıyısındaki kent.",
+  "tour": [
+   "St Michael Katedrali, Qingdao",
+   "Zhanqiao İskelesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St Michael Katedrali, Qingdao",
+      36.068012,
+      120.315602,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tsingtao Bira Müzesi",
+      36.078974,
+      120.341679,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Alman Vali Konağı Müzesi",
+      36.064726,
+      120.32793,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Qingdao Protestan Kilisesi",
+      36.065116,
+      120.323116,
+      "İbadethane · St Michael Katedrali, Qingdao ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Çin Donanma Müzesi, Qingdao",
+      36.054737,
+      120.323863,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Badaguan Köşkler Bölgesi",
+      36.052859,
+      120.346062,
+      "Gezi noktası · St Michael Katedrali, Qingdao ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Tianhou Tapınağı, Qingdao",
+      36.061472,
+      120.322238,
+      "İbadethane · St Michael Katedrali, Qingdao ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Huashi Köşkü",
+      36.049989,
+      120.348398,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Alman Hapishanesi Müzesi, Qingdao",
+      36.061384,
+      120.323709,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Zhanshan Tapınağı",
+      36.06438,
+      120.359357,
+      "İbadethane · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Qingdao Birinci Dünya Savaşı Müzesi",
+      36.068509,
+      120.339937,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Qingdao Kent Müzesi",
+      36.1017,
+      120.468009,
+      "Müze · Qingdao Olimpik Yelken Merkezi ile arası arabayla 10,1 km."
+     ],
+     [
+      "Qingdao Sualtı Dünyası",
+      36.05578,
+      120.329489,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Kelebek Köşkü, Qingdao",
+      36.049685,
+      120.341043,
+      "Tarihî yapı · St Michael Katedrali, Qingdao ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Qingdao Posta ve Telekom Müzesi",
+      36.063326,
+      120.316614,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 670 m."
+     ],
+     [
+      "Jiaoji Demiryolu Müzesi",
+      36.063369,
+      120.30849,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Qingdao Deniz Bilimleri Müzesi",
+      36.057462,
+      120.330288,
+      "Müze · St Michael Katedrali, Qingdao ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Kutsal Ruh Manastırı, Qingdao",
+      36.068093,
+      120.314894,
+      "Tarihî yapı · St Michael Katedrali, Qingdao ile arası yürüyerek 130 m."
+     ],
+     [
+      "Qingdao Gözlemevi",
+      36.069858,
+      120.321092,
+      "Tarihî yapı · St Michael Katedrali, Qingdao ile arası yürüyerek 850 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Luyu",
+      36.06647,
+      120.372366,
+      "Restoran · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Haidilao",
+      36.066319,
+      120.385966,
+      "Restoran · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Sushi Express",
+      36.066023,
+      120.373495,
+      "Restoran · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Heytea",
+      36.06622,
+      120.373128,
+      "Kafe · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Romeo",
+      36.064112,
+      120.385697,
+      "Fırın · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Easy Coffee",
+      36.063095,
+      120.375163,
+      "Kafe · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Zhanqiao İskelesi",
+      36.059706,
+      120.31492,
+      "Seyir noktası · St Michael Katedrali, Qingdao ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Qingdao Olimpik Yelken Merkezi",
+      36.055703,
+      120.39114,
+      "Seyir noktası · St Michael Katedrali, Qingdao ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "4 Mayıs Meydanı",
+      36.064116,
+      120.378819,
+      "Seyir noktası · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Küçük Qingdao Deniz Feneri",
+      36.053303,
+      120.318759,
+      "Deniz feneri · St Michael Katedrali, Qingdao ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Qingdao Televizyon Kulesi",
+      36.068861,
+      120.350247,
+      "Seyir noktası · St Michael Katedrali, Qingdao ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "1 Numaralı Plaj, Qingdao",
+      36.056605,
+      120.337248,
+      "Plaj · St Michael Katedrali, Qingdao ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Laoshan Dağı",
+      36.196807,
+      120.629681,
+      "Doğa alanı · Qingdao Olimpik Yelken Merkezi ile kuş uçuşu yaklaşık 26,6 km mesafede."
+     ],
+     [
+      "Shilaoren Plajı",
+      36.090649,
+      120.463397,
+      "Plaj · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 8,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zhongshan Parkı, Qingdao",
+      36.066077,
+      120.348526,
+      "Park · St Michael Katedrali, Qingdao ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Signal Hill Parkı",
+      36.066302,
+      120.326545,
+      "Park · St Michael Katedrali, Qingdao ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Xiaoyushan Parkı",
+      36.058713,
+      120.331306,
+      "Park · St Michael Katedrali, Qingdao ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Lu Xun Parkı, Qingdao",
+      36.055251,
+      120.328782,
+      "Park · St Michael Katedrali, Qingdao ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Taidong Gece Pazarı",
+      36.083495,
+      120.35039,
+      "Pazar · St Michael Katedrali, Qingdao ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Qingdao Bira Sokağı",
+      36.078678,
+      120.34234,
+      "Alışveriş · St Michael Katedrali, Qingdao ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "MixC Qingdao",
+      36.066894,
+      120.372533,
+      "Alışveriş merkezi · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Marina City",
+      36.05952,
+      120.388779,
+      "Alışveriş merkezi · Qingdao Olimpik Yelken Merkezi ile arası yürüyerek 870 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zhangjiajie",
+  "about": "Sisin içinden yükselen kum taşı sütunları ve dağlara asılı cam yollarıyla Hunan’ın doğa kenti.",
+  "tour": [
+   "Wulingyuan Kasabası",
+   "On Mil Galerisi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wulingyuan Kasabası",
+      29.349403,
+      110.495732,
+      "Köy · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tianmen Dağı",
+      29.051363,
+      110.482737,
+      "Tepe · Zhangjiajie merkezinden teleferikle çıkılır."
+     ],
+     [
+      "Bailong Asansörü",
+      29.35118,
+      110.461172,
+      "Gezi noktası · Dünyanın Bir Numaralı Köprüsü ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Zhangjiajie Cam Köprüsü",
+      29.399049,
+      110.697988,
+      "Tarihî yapı · Puguang Tapınağı ile arası arabayla 59,9 km."
+     ],
+     [
+      "Charming Xiangxi Gösterisi",
+      29.347878,
+      110.537273,
+      "Gezi noktası · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 116,0 km."
+     ],
+     [
+      "Zhangjiajie Müzesi",
+      29.134798,
+      110.449698,
+      "Müze · Puguang Tapınağı ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Puguang Tapınağı",
+      29.127286,
+      110.484605,
+      "İbadethane · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 97,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mountain Valley Village",
+      29.307336,
+      110.496122,
+      "Restoran · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 121,9 km."
+     ],
+     [
+      "Jinshi Beef Noodle",
+      29.110536,
+      110.479313,
+      "Restoran · Puguang Tapınağı ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Yuanji Yunjiao",
+      29.348125,
+      110.547651,
+      "Kafe · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 104,9 km."
+     ],
+     [
+      "Luckin Coffee",
+      29.38361,
+      110.491015,
+      "Kafe · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 17,6 km."
+     ],
+     [
+      "Mixue",
+      29.114231,
+      110.477196,
+      "Kafe · Puguang Tapınağı ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Yuanjiajie Seyir Terası",
+      29.345192,
+      110.437217,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası yürüyerek 600 m."
+     ],
+     [
+      "Tianzi Dağı",
+      29.383531,
+      110.488593,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 17,4 km."
+     ],
+     [
+      "Altın Kırbaç Deresi",
+      29.345542,
+      110.465541,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "On Mil Galerisi",
+      29.36715,
+      110.48288,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası yürüyerek 9,0 km."
+     ],
+     [
+      "İmparatorun Fırçası Kayaları",
+      29.382289,
+      110.491266,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 17,7 km."
+     ],
+     [
+      "Dünyanın Bir Numaralı Köprüsü",
+      29.347517,
+      110.433181,
+      "Tarihî yapı · Puguang Tapınağı ile arası arabayla 69,2 km."
+     ],
+     [
+      "Uçurum Yolu, Zhangjiajie",
+      29.350239,
+      110.416567,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Huanglong Mağarası",
+      29.368031,
+      110.614666,
+      "Mağara · Wulingyuan Kasabası ile kuş uçuşu yaklaşık 11,7 km mesafede."
+     ],
+     [
+      "Dört Su Kapısı",
+      29.345769,
+      110.467074,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Beş Parmak Tepesi, Zhangjiajie",
+      29.332247,
+      110.427402,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile kuş uçuşu yaklaşık 1,8 km mesafede."
+     ],
+     [
+      "Yaozizhai",
+      29.335341,
+      110.444291,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile kuş uçuşu yaklaşık 1,7 km mesafede."
+     ],
+     [
+      "Shentang Körfezi",
+      29.386172,
+      110.478466,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 16,0 km."
+     ],
+     [
+      "Batı Denizi Kaya Ormanı",
+      29.383229,
+      110.489188,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 17,7 km."
+     ],
+     [
+      "Tianzi Köşkü",
+      29.381491,
+      110.491128,
+      "Seyir noktası · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 17,7 km."
+     ],
+     [
+      "Baofeng Gölü",
+      29.325758,
+      110.54692,
+      "Su kıyısı · Wulingyuan Kasabası ile kuş uçuşu yaklaşık 5,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Xibu Çarşısı",
+      29.347245,
+      110.552511,
+      "Alışveriş · Dünyanın Bir Numaralı Köprüsü ile arası arabayla 104,2 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

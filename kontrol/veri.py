@@ -84,7 +84,9 @@ def guides():
 
 
 # Şehrin asıl gezilme nedeni olan, bilerek eklenmiş uzak duraklar.
-UZAK = {'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük', 'Akumal Plajı'}
+UZAK = {'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük', 'Akumal Plajı', 'Tianmen Dağı', 'Kefalos Köyü',
+        'Agios Stefanos Plajı ve Bazilikası', 'Khao Sam Roi Yot Millî Parkı', 'Laoshan Dağı', 'Desierto Gölü', 'Padar Adası Seyir Noktası',
+        'Pembe Plaj, Komodo', 'Komodo Adası, Loh Liang', 'Gili Lawa Seyir Noktası', 'Batu Bolong Dalış Noktası', 'Komodo Millî Parkı'}
 
 
 def cities(code, guide, where):

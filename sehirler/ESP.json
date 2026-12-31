@@ -2680,5 +2680,1053 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Segovia",
+  "about": "Kenti boydan boya geçen Roma su kemeri ve masal kitabından çıkmış kalesiyle Madrid’in yakınındaki kent.",
+  "tour": [
+   "Segovia Su Kemeri",
+   "Segovia Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Segovia Su Kemeri",
+      40.942038,
+      -4.109888,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Segovia Alcázar’ı",
+      40.952515,
+      -4.132523,
+      "Müze · Segovia Su Kemeri ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Segovia Katedrali",
+      40.950084,
+      -4.125529,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Segovia Plaza Mayor",
+      40.950329,
+      -4.123986,
+      "Gezi noktası · Segovia Su Kemeri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Vera Cruz Kilisesi, Segovia",
+      40.955699,
+      -4.132242,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "La Granja Sarayı",
+      40.898167,
+      -4.004525,
+      "Tarihî yapı · Segovia Su Kemeri ile arası arabayla 10,7 km."
+     ],
+     [
+      "Sivri Taşlı Ev, Segovia",
+      40.948097,
+      -4.120368,
+      "Tarihî yapı · Segovia Su Kemeri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Antonio Machado Evi, Segovia",
+      40.95167,
+      -4.12592,
+      "Müze · Segovia Su Kemeri ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Segovia Kraliyet Darphanesi",
+      40.954342,
+      -4.128561,
+      "Tarihî yapı · Segovia Su Kemeri ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Parral Manastırı",
+      40.955798,
+      -4.126413,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "San José Manastırı, Segovia",
+      40.951468,
+      -4.126737,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Segovia Müzesi",
+      40.950275,
+      -4.128856,
+      "Müze · Segovia Su Kemeri ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Segovia Yahudi Mahallesi Merkezi",
+      40.949462,
+      -4.124449,
+      "Müze · Segovia Su Kemeri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Esteban Vicente Çağdaş Sanat Müzesi",
+      40.949301,
+      -4.121106,
+      "Müze · Segovia Su Kemeri ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Zuloaga Müzesi, Segovia",
+      40.950841,
+      -4.117013,
+      "Müze · Segovia Su Kemeri ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "San Martín Kilisesi, Segovia",
+      40.948981,
+      -4.121868,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "San Esteban Kilisesi, Segovia",
+      40.952001,
+      -4.124832,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "San Millán Kilisesi, Segovia",
+      40.945664,
+      -4.120822,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Santa Cruz la Real Manastırı",
+      40.952903,
+      -4.119205,
+      "İbadethane · Segovia Su Kemeri ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mesón de Cándido",
+      40.947658,
+      -4.117886,
+      "Restoran · Segovia Su Kemeri ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Narizotas",
+      40.948648,
+      -4.121456,
+      "Restoran · Segovia Su Kemeri ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "El Secreto de San Clemente",
+      40.946928,
+      -4.119282,
+      "Restoran · Segovia Su Kemeri ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "David Guijarro",
+      40.947606,
+      -4.120464,
+      "Restoran · Segovia Su Kemeri ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Borgonesse",
+      40.948632,
+      -4.121835,
+      "Dondurmacı · Segovia Su Kemeri ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Confitería El Alcázar",
+      40.949971,
+      -4.124161,
+      "Şekerleme dükkânı · Segovia Su Kemeri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Farggi",
+      40.947644,
+      -4.118041,
+      "Kafe · Segovia Su Kemeri ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Marcos Çayırı Seyir Noktası",
+      40.954444,
+      -4.134161,
+      "Seyir noktası · Segovia Su Kemeri ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Segovia Surları",
+      40.951224,
+      -4.125805,
+      "Tarihî yapı · Segovia Su Kemeri ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "San Andrés Kapısı, Segovia",
+      40.949866,
+      -4.127162,
+      "Tarihî yapı · Segovia Su Kemeri ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Şairler Bahçesi, Segovia",
+      40.953118,
+      -4.128162,
+      "Bahçe · Segovia Su Kemeri ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Parral Korusu",
+      40.954791,
+      -4.122667,
+      "Park · Segovia Su Kemeri ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Segovia Plaza Mayor Pazarı",
+      40.95018,
+      -4.124388,
+      "Pazar · Segovia Su Kemeri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Intempestivos",
+      40.947113,
+      -4.117394,
+      "Kitapçı · Segovia Su Kemeri ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Aquefarte",
+      40.95122,
+      -4.126526,
+      "Hediyelik eşya · Segovia Su Kemeri ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Girona",
+  "about": "Nehre yaslanan renkli evleri, surları ve Orta Çağ Yahudi mahallesiyle Barselona’nın kuzeyindeki kent.",
+  "tour": [
+   "Girona Katedrali",
+   "Girona Surları"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Girona Katedrali",
+      41.987435,
+      2.826297,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Girona Surları",
+      41.985975,
+      2.828524,
+      "Seyir noktası · Girona Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Girona Yahudi Mahallesi",
+      41.986444,
+      2.825197,
+      "Gezi noktası · Girona Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Girona Yahudi Tarihi Müzesi",
+      41.986003,
+      2.825372,
+      "Müze · Girona Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "Arap Hamamı, Girona",
+      41.988066,
+      2.8257,
+      "Müze · Girona Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Sant Feliu Bazilikası",
+      41.987962,
+      2.824945,
+      "İbadethane · Girona Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "Girona Sanat Müzesi",
+      41.986975,
+      2.826724,
+      "Müze · Girona Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "Girona Sinema Müzesi",
+      41.983567,
+      2.822352,
+      "Müze · Girona Katedrali ile arası yürüyerek 650 m."
+     ],
+     [
+      "Casa Masó, Girona",
+      41.986054,
+      2.824744,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Sant Pere de Galligants Müzesi",
+      41.988562,
+      2.826498,
+      "Müze · Girona Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Girona Tarih Müzesi",
+      41.986872,
+      2.825083,
+      "Müze · Girona Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Farinera Teixidor",
+      41.981457,
+      2.816189,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Casa de la Punxa, Girona",
+      41.980629,
+      2.815217,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "CaixaForum Girona",
+      41.984484,
+      2.825507,
+      "Müze · Girona Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Casa Pastors",
+      41.987489,
+      2.824933,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "Sant Martí Sacosta Kilisesi",
+      41.98504,
+      2.826574,
+      "İbadethane · Girona Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "La Mercè Kültür Merkezi",
+      41.981818,
+      2.825588,
+      "Gezi noktası · Girona Katedrali ile arası yürüyerek 670 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Celler de Can Roca",
+      41.993389,
+      2.807867,
+      "Restoran · Girona Katedrali ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Casa Marieta",
+      41.985776,
+      2.823248,
+      "Restoran · Girona Katedrali ile arası yürüyerek 600 m."
+     ],
+     [
+      "Divinum",
+      41.984997,
+      2.825509,
+      "Restoran · Girona Katedrali ile arası yürüyerek 300 m."
+     ],
+     [
+      "Draps",
+      41.984833,
+      2.825605,
+      "Restoran · Girona Katedrali ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "El Xuixo de Can Castelló",
+      41.984777,
+      2.824456,
+      "Fırın · Girona Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Gelateria Madonna",
+      41.984459,
+      2.824267,
+      "Dondurmacı · Girona Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Originem",
+      41.985493,
+      2.825216,
+      "Kafe · Girona Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Rocambolesc",
+      41.984792,
+      2.823531,
+      "Dondurmacı · Girona Katedrali ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eiffel Köprüsü, Girona",
+      41.98455,
+      2.823895,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Taş Köprü, Girona",
+      41.982737,
+      2.823334,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 640 m."
+     ],
+     [
+      "Sant Feliu Köprüsü",
+      41.988077,
+      2.823449,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Cornèlia Kulesi",
+      41.987893,
+      2.826098,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "Girona Montjuïc Kalesi",
+      41.9936,
+      2.831609,
+      "Tarihî yapı · Girona Katedrali ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "La Devesa Parkı",
+      41.987347,
+      2.817058,
+      "Park · Girona Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Francesa Bahçeleri, Girona",
+      41.987431,
+      2.827081,
+      "Bahçe · Girona Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "Almanlar Bahçesi, Girona",
+      41.986685,
+      2.829046,
+      "Bahçe · Girona Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Migdia Parkı",
+      41.973302,
+      2.817964,
+      "Park · Girona Katedrali ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Llibreria 22",
+      41.984416,
+      2.822142,
+      "Kitapçı · Girona Katedrali ile arası yürüyerek 600 m."
+     ],
+     [
+      "Lleó Pazarı, Girona",
+      41.979584,
+      2.822845,
+      "Pazar · Girona Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Recorda-te’n!",
+      41.985469,
+      2.825346,
+      "Hediyelik eşya · Girona Katedrali ile arası yürüyerek 250 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Ronda",
+  "about": "Derin bir boğazın iki yakasını birleştiren köprüsüyle Endülüs dağlarının uçurum kenti.",
+  "tour": [
+   "Ronda Boğa Güreşi Arenası",
+   "Puente Nuevo Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ronda Boğa Güreşi Arenası",
+      36.742349,
+      -5.167088,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ronda Arap Hamamı",
+      36.739028,
+      -5.16276,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 690 m."
+     ],
+     [
+      "Mondragón Sarayı",
+      36.737578,
+      -5.166787,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 620 m."
+     ],
+     [
+      "Santa María la Mayor Kilisesi, Ronda",
+      36.737566,
+      -5.165401,
+      "İbadethane · Ronda Boğa Güreşi Arenası ile arası yürüyerek 620 m."
+     ],
+     [
+      "Mağribi Kralın Evi, Ronda",
+      36.739815,
+      -5.163945,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 460 m."
+     ],
+     [
+      "Lara Müzesi",
+      36.739365,
+      -5.165158,
+      "Müze · Ronda Boğa Güreşi Arenası ile arası yürüyerek 460 m."
+     ],
+     [
+      "Don Bosco Evi, Ronda",
+      36.739134,
+      -5.166466,
+      "Müze · Ronda Boğa Güreşi Arenası ile arası yürüyerek 430 m."
+     ],
+     [
+      "Dev Evi, Ronda",
+      36.738335,
+      -5.165602,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 520 m."
+     ],
+     [
+      "Almocábar Kapısı",
+      36.7346,
+      -5.164494,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 960 m."
+     ],
+     [
+      "San Sebastián Minaresi",
+      36.738061,
+      -5.164597,
+      "İbadethane · Ronda Boğa Güreşi Arenası ile arası yürüyerek 550 m."
+     ],
+     [
+      "Espíritu Santo Kilisesi, Ronda",
+      36.734971,
+      -5.163883,
+      "İbadethane · Ronda Boğa Güreşi Arenası ile arası yürüyerek 980 m."
+     ],
+     [
+      "Socorro Kilisesi, Ronda",
+      36.743176,
+      -5.165498,
+      "İbadethane · Ronda Boğa Güreşi Arenası ile arası yürüyerek 190 m."
+     ],
+     [
+      "Santo Domingo Manastırı, Ronda",
+      36.740203,
+      -5.165351,
+      "İbadethane · Ronda Boğa Güreşi Arenası ile arası yürüyerek 300 m."
+     ],
+     [
+      "Salvatierra Markisi Sarayı",
+      36.739235,
+      -5.16374,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 520 m."
+     ],
+     [
+      "Acinipo Antik Kenti",
+      36.831776,
+      -5.239358,
+      "Tarihî kalıntılar · Ronda Boğa Güreşi Arenası ile arası arabayla 19,6 km."
+     ],
+     [
+      "Peinado Müzesi",
+      36.73837,
+      -5.165795,
+      "Müze · Ronda Boğa Güreşi Arenası ile arası yürüyerek 530 m."
+     ],
+     [
+      "Sekiz Musluklu Çeşme, Ronda",
+      36.740279,
+      -5.162802,
+      "Anıt · Ronda Boğa Güreşi Arenası ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tragatá",
+      36.741452,
+      -5.165974,
+      "Restoran · Ronda Boğa Güreşi Arenası ile arası yürüyerek 140 m."
+     ],
+     [
+      "Pedro Romero",
+      36.742768,
+      -5.166639,
+      "Restoran · Ronda Boğa Güreşi Arenası ile arası yürüyerek 60 m."
+     ],
+     [
+      "El Lechuguita",
+      36.741451,
+      -5.164662,
+      "Restoran · Ronda Boğa Güreşi Arenası ile arası yürüyerek 290 m."
+     ],
+     [
+      "Casa Santa Pola",
+      36.739971,
+      -5.16492,
+      "Restoran · Ronda Boğa Güreşi Arenası ile arası yürüyerek 370 m."
+     ],
+     [
+      "Puerta Grande",
+      36.741544,
+      -5.16582,
+      "Restoran · Ronda Boğa Güreşi Arenası ile arası yürüyerek 150 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "El Artesano",
+      36.742449,
+      -5.165676,
+      "Dondurmacı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 130 m."
+     ],
+     [
+      "Confitería Daver",
+      36.742319,
+      -5.165309,
+      "Fırın · Ronda Boğa Güreşi Arenası ile arası yürüyerek 180 m."
+     ],
+     [
+      "Tejeringo’s Coffee",
+      36.741498,
+      -5.166495,
+      "Kafe · Ronda Boğa Güreşi Arenası ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Puente Nuevo Köprüsü",
+      36.740719,
+      -5.165881,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 210 m."
+     ],
+     [
+      "Aldehuela Seyir Noktası",
+      36.740549,
+      -5.165274,
+      "Seyir noktası · Ronda Boğa Güreşi Arenası ile arası yürüyerek 290 m."
+     ],
+     [
+      "Puente Viejo Köprüsü, Ronda",
+      36.739795,
+      -5.163248,
+      "Tarihî yapı · Ronda Boğa Güreşi Arenası ile arası yürüyerek 570 m."
+     ],
+     [
+      "Hoya del Tajo Seyir Noktası",
+      36.739249,
+      -5.16918,
+      "Seyir noktası · Ronda Boğa Güreşi Arenası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Setenil de las Bodegas Köyü",
+      36.862184,
+      -5.1787,
+      "Gezi noktası · Ronda Boğa Güreşi Arenası ile arası arabayla 18,2 km."
+     ],
+     [
+      "Kedi Mağarası, Ronda",
+      36.727507,
+      -5.238481,
+      "Mağara · Ronda Boğa Güreşi Arenası ile arası yürüyerek 9,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alameda del Tajo Parkı",
+      36.743384,
+      -5.1681,
+      "Park · Ronda Boğa Güreşi Arenası ile arası yürüyerek 260 m."
+     ],
+     [
+      "Cuenca Bahçeleri, Ronda",
+      36.740402,
+      -5.163943,
+      "Bahçe · Ronda Boğa Güreşi Arenası ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "San Cristóbal Pazarı, Ronda",
+      36.746678,
+      -5.159685,
+      "Alışveriş merkezi · Ronda Boğa Güreşi Arenası ile arası yürüyerek 900 m."
+     ],
+     [
+      "El Pensamiento",
+      36.742304,
+      -5.165891,
+      "Hediyelik eşya · Ronda Boğa Güreşi Arenası ile arası yürüyerek 110 m."
+     ],
+     [
+      "Artesanías Medina",
+      36.742605,
+      -5.165643,
+      "Hediyelik eşya · Ronda Boğa Güreşi Arenası ile arası yürüyerek 130 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "İbiza",
+  "about": "Surlu eski kenti, çamlı koyları ve gece hayatıyla Balear Adaları’nın en ünlüsü.",
+  "tour": [
+   "Dalt Vila Surları",
+   "Puig des Molins Nekropolü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dalt Vila Surları",
+      38.907485,
+      1.436062,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "İbiza Katedrali",
+      38.906685,
+      1.436706,
+      "İbadethane · Dalt Vila Surları ile arası yürüyerek 200 m."
+     ],
+     [
+      "Puig des Molins Nekropolü",
+      38.906152,
+      1.430086,
+      "Tarihî kalıntılar · Dalt Vila Surları ile arası yürüyerek 740 m."
+     ],
+     [
+      "İbiza Kalesi",
+      38.90641,
+      1.435828,
+      "Tarihî yapı · Dalt Vila Surları ile arası yürüyerek 300 m."
+     ],
+     [
+      "İbiza Çağdaş Sanat Müzesi",
+      38.908329,
+      1.436296,
+      "Müze · Dalt Vila Surları ile arası yürüyerek 310 m."
+     ],
+     [
+      "Puget Müzesi, İbiza",
+      38.907052,
+      1.435025,
+      "Müze · Dalt Vila Surları ile arası yürüyerek 150 m."
+     ],
+     [
+      "Casa Broner Müzesi",
+      38.90872,
+      1.439598,
+      "Müze · Dalt Vila Surları ile arası yürüyerek 630 m."
+     ],
+     [
+      "İbiza Etnografya Müzesi",
+      38.983781,
+      1.529936,
+      "Müze · Dalt Vila Surları ile arası arabayla 15,5 km."
+     ],
+     [
+      "Pereyra Tiyatrosu",
+      38.909086,
+      1.43471,
+      "Tarihî yapı · Dalt Vila Surları ile arası yürüyerek 450 m."
+     ],
+     [
+      "Jesús Kilisesi, İbiza",
+      38.931019,
+      1.449688,
+      "İbadethane · Dalt Vila Surları ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Sant Rafel Kilisesi",
+      38.960506,
+      1.401787,
+      "İbadethane · Dalt Vila Surları ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Sant Jordi Kilisesi, İbiza",
+      38.890904,
+      1.396024,
+      "İbadethane · Dalt Vila Surları ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Ses Taules Kapısı",
+      38.908729,
+      1.435829,
+      "Tarihî yapı · Dalt Vila Surları ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Brasa",
+      38.908776,
+      1.434706,
+      "Restoran · Dalt Vila Surları ile arası yürüyerek 420 m."
+     ],
+     [
+      "Can Costa",
+      38.909861,
+      1.436088,
+      "Restoran · Dalt Vila Surları ile arası yürüyerek 540 m."
+     ],
+     [
+      "La Torreta",
+      38.908385,
+      1.435415,
+      "Restoran · Dalt Vila Surları ile arası yürüyerek 250 m."
+     ],
+     [
+      "La Dispensa",
+      38.908228,
+      1.435053,
+      "Restoran · Dalt Vila Surları ile arası yürüyerek 250 m."
+     ],
+     [
+      "Es Moll",
+      38.910141,
+      1.436294,
+      "Restoran · Dalt Vila Surları ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Los Valencianos",
+      38.911211,
+      1.434395,
+      "Kafe · Dalt Vila Surları ile arası yürüyerek 660 m."
+     ],
+     [
+      "Café Mar y Sol",
+      38.91012,
+      1.434996,
+      "Kafe · Dalt Vila Surları ile arası yürüyerek 510 m."
+     ],
+     [
+      "Vilacakes",
+      38.908161,
+      1.432433,
+      "Şekerleme dükkânı · Dalt Vila Surları ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Es Vedrà Seyir Noktası",
+      38.885972,
+      1.225659,
+      "Seyir noktası · Ses Salines Tuz Havuzları ile arası arabayla 23,9 km."
+     ],
+     [
+      "Cala Comte Plajı",
+      38.954973,
+      1.218213,
+      "Plaj · Dalt Vila Surları ile arası arabayla 27,6 km."
+     ],
+     [
+      "Botafoc Deniz Feneri",
+      38.904161,
+      1.453823,
+      "Deniz feneri · Dalt Vila Surları ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Ses Salines Plajı, İbiza",
+      38.841522,
+      1.389506,
+      "Plaj · Ses Salines Tuz Havuzları ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Talamanca Plajı",
+      38.915959,
+      1.453816,
+      "Plaj · Dalt Vila Surları ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Platja d’en Bossa Plajı",
+      38.884797,
+      1.407008,
+      "Plaj · Dalt Vila Surları ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Es Cavallet Plajı",
+      38.8447,
+      1.402496,
+      "Plaj · Ses Salines Tuz Havuzları ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Benirràs Plajı",
+      39.089444,
+      1.453923,
+      "Plaj · Dalt Vila Surları ile arası arabayla 24,9 km."
+     ],
+     [
+      "Cala Llonga Plajı",
+      38.952483,
+      1.519665,
+      "Plaj · Dalt Vila Surları ile arası arabayla 12,4 km."
+     ],
+     [
+      "Ses Portes Kulesi",
+      38.832198,
+      1.405831,
+      "Tarihî yapı · Ses Salines Tuz Havuzları ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Figueretes Plajı",
+      38.903908,
+      1.421932,
+      "Plaj · Dalt Vila Surları ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ses Salines Tuz Havuzları",
+      38.857536,
+      1.382802,
+      "Park · Dalt Vila Surları ile arası yürüyerek 9,2 km."
+     ],
+     [
+      "Barış Parkı, İbiza",
+      38.909097,
+      1.425275,
+      "Park · Dalt Vila Surları ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Las Dalias Pazarı",
+      39.028317,
+      1.557949,
+      "Pazar · Dalt Vila Surları ile arası arabayla 20,6 km."
+     ],
+     [
+      "Mercat Nou Pazarı, İbiza",
+      38.909073,
+      1.426622,
+      "Pazar · Dalt Vila Surları ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Mercat Vell Eski Pazar",
+      38.908928,
+      1.436699,
+      "Pazar · Dalt Vila Surları ile arası yürüyerek 350 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

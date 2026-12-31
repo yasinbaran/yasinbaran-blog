@@ -584,7 +584,7 @@ body.dark-theme .weekly-table tr.is-selected { background: var(--sage-wash); }
 #regions {gap:7px}
 #regions button {padding:9px 14px}
 .day-summary {color:var(--sage-dark);font-size:14px;font-weight:600;margin:12px 0}
-#guide h1, #cards h3 {overflow-wrap:anywhere}
+#guide h1, #cards h3 {overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
 #cards a {content-visibility:auto;contain-intrinsic-size:auto 330px}
 #cards img {background:var(--sage-wash)}
 

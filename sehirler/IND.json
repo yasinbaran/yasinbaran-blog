@@ -2638,5 +2638,589 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Chennai",
+  "about": "Tapınakları, uzun kumsalı ve klasik müzik geleneğiyle Güney Hindistan’ın kapısı.",
+  "tour": [
+   "Kapaleeshwarar Tapınağı",
+   "San Thome Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kapaleeshwarar Tapınağı",
+      13.033488,
+      80.268985,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fort St. George Kalesi",
+      13.08034,
+      80.285251,
+      "Tarihî yapı · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Chennai Devlet Müzesi",
+      13.071266,
+      80.256779,
+      "Müze · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "San Thome Bazilikası",
+      13.033606,
+      80.277799,
+      "İbadethane · Kapaleeshwarar Tapınağı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Parthasarathy Tapınağı",
+      13.053974,
+      80.276394,
+      "İbadethane · Kapaleeshwarar Tapınağı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Vivekananda Evi",
+      13.049508,
+      80.280334,
+      "Müze · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Fort St. George Müzesi",
+      13.080732,
+      80.287608,
+      "Müze · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Valluvar Kottam Anıtı",
+      13.054266,
+      80.241778,
+      "Anıt · Kapaleeshwarar Tapınağı ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Luz Kilisesi, Chennai",
+      13.038176,
+      80.262368,
+      "İbadethane · Kapaleeshwarar Tapınağı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Bin Işık Camii",
+      13.055007,
+      80.255194,
+      "İbadethane · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Ermeni Kilisesi, Chennai",
+      13.089198,
+      80.287321,
+      "İbadethane · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Chennai Demiryolu Müzesi",
+      13.100433,
+      80.208732,
+      "Müze · Madras Yüksek Mahkemesi Müzesi ile arası arabayla 11,7 km."
+     ],
+     [
+      "Madras Yüksek Mahkemesi Müzesi",
+      13.086094,
+      80.286587,
+      "Müze · Kapaleeshwarar Tapınağı ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Ashtalakshmi Tapınağı",
+      12.992537,
+      80.270369,
+      "İbadethane · Kapaleeshwarar Tapınağı ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "St Andrew Kilisesi, Chennai",
+      13.079555,
+      80.264073,
+      "İbadethane · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Chepauk Sarayı",
+      13.063648,
+      80.281667,
+      "Tarihî yapı · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Birla Planetaryumu, Chennai",
+      13.011959,
+      80.244016,
+      "Gezi noktası · Kapaleeshwarar Tapınağı ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Aziz Thomas Tepesi",
+      13.005121,
+      80.193549,
+      "İbadethane · Kapaleeshwarar Tapınağı ile arası arabayla 12,4 km."
+     ],
+     [
+      "Emeğin Zaferi Heykeli",
+      13.064112,
+      80.283748,
+      "Anıt · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Kalakshetra Dans Okulu",
+      12.988574,
+      80.262433,
+      "Gezi noktası · Kapaleeshwarar Tapınağı ile arası yürüyerek 6,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Annapurna",
+      13.07473,
+      80.262624,
+      "Restoran · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Murugan Idli",
+      13.089111,
+      80.287858,
+      "Restoran · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 850 m."
+     ],
+     [
+      "Ratna Cafe",
+      13.007951,
+      80.259399,
+      "Restoran · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Mathsya",
+      13.075036,
+      80.258167,
+      "Restoran · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Vasanta Bhavan",
+      13.077072,
+      80.261137,
+      "Restoran · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Writer’s Cafe",
+      13.05429,
+      80.257389,
+      "Kafe · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Bombay Halwa House",
+      13.068869,
+      80.271755,
+      "Kafe · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Amethyst",
+      13.057334,
+      80.259754,
+      "Kafe · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Marina Plajı, Chennai",
+      13.054221,
+      80.283887,
+      "Plaj · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Chennai Deniz Feneri",
+      13.039631,
+      80.279417,
+      "Deniz feneri · Kapaleeshwarar Tapınağı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Elliot Plajı",
+      13.000379,
+      80.272883,
+      "Plaj · Kapaleeshwarar Tapınağı ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Napier Köprüsü",
+      13.068766,
+      80.284465,
+      "Tarihî yapı · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Guindy Millî Parkı",
+      12.999481,
+      80.227613,
+      "Park · Kapaleeshwarar Tapınağı ile arası arabayla 9,1 km."
+     ],
+     [
+      "Semmozhi Botanik Bahçesi",
+      13.050474,
+      80.251486,
+      "Bahçe · Kapaleeshwarar Tapınağı ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Chennai Yılan Parkı",
+      13.00327,
+      80.238493,
+      "Park · Kapaleeshwarar Tapınağı ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Nageswara Rao Parkı",
+      13.03649,
+      80.263512,
+      "Park · Kapaleeshwarar Tapınağı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Teosofi Cemiyeti Bahçeleri",
+      13.007584,
+      80.270876,
+      "Bahçe · Kapaleeshwarar Tapınağı ile arası yürüyerek 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Higginbotham’s",
+      13.065276,
+      80.266419,
+      "Kitapçı · Madras Yüksek Mahkemesi Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Express Avenue",
+      13.058642,
+      80.264207,
+      "Alışveriş merkezi · Kapaleeshwarar Tapınağı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Spencer Plaza",
+      13.061637,
+      80.261082,
+      "Alışveriş merkezi · Kapaleeshwarar Tapınağı ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Pondy Bazaar",
+      13.040848,
+      80.238918,
+      "Pazar · Kapaleeshwarar Tapınağı ile arası yürüyerek 4,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bengaluru",
+  "about": "Bahçeleri, sarayları ve bira evleriyle Hindistan’ın yüksek yayladaki teknoloji kenti.",
+  "tour": [
+   "Vidhana Soudha",
+   "Visvesvaraya Teknoloji Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Vidhana Soudha",
+      12.979714,
+      77.590653,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bengaluru Sarayı",
+      12.998622,
+      77.591995,
+      "Tarihî yapı · Vidhana Soudha ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Tipu Sultan Yazlık Sarayı",
+      12.959432,
+      77.573759,
+      "Tarihî yapı · Vidhana Soudha ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Visvesvaraya Teknoloji Müzesi",
+      12.975218,
+      77.596406,
+      "Müze · Vidhana Soudha ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Ulusal Modern Sanat Galerisi, Bengaluru",
+      12.989442,
+      77.58811,
+      "Müze · Vidhana Soudha ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Sanat ve Fotoğraf Müzesi (MAP)",
+      12.97452,
+      77.59685,
+      "Müze · Vidhana Soudha ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Karnataka Devlet Müzesi",
+      12.974834,
+      77.59581,
+      "Müze · Vidhana Soudha ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Dodda Ganapathi Tapınağı",
+      12.941757,
+      77.568728,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "ISKCON Tapınağı, Bengaluru",
+      13.010087,
+      77.551179,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "St Mary Bazilikası, Bengaluru",
+      12.984396,
+      77.60425,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "HAL Havacılık Müzesi",
+      12.955609,
+      77.681279,
+      "Müze · Vidhana Soudha ile arası arabayla 13,2 km."
+     ],
+     [
+      "Bengaluru Kalesi",
+      12.962907,
+      77.575802,
+      "Tarihî yapı · Vidhana Soudha ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Kote Venkataramana Tapınağı",
+      12.952049,
+      77.577424,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Halasuru Someshwara Tapınağı",
+      12.9756,
+      77.623907,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Nehru Planetaryumu, Bengaluru",
+      12.984649,
+      77.589926,
+      "Gezi noktası · Vidhana Soudha ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Hint Kâğıt Parası Müzesi",
+      12.971336,
+      77.61411,
+      "Müze · Vidhana Soudha ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "St Mark Katedrali, Bengaluru",
+      12.976045,
+      77.600394,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Gavi Gangadhareshwara Mağara Tapınağı",
+      12.948234,
+      77.563022,
+      "İbadethane · Vidhana Soudha ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "NIMHANS Beyin Müzesi",
+      12.940668,
+      77.598709,
+      "Müze · Vidhana Soudha ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Özgürlük Parkı, Bengaluru",
+      12.977331,
+      77.582033,
+      "Gezi noktası · Vidhana Soudha ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Mavalli Tiffin Rooms",
+      12.955168,
+      77.585522,
+      "Restoran · Vidhana Soudha ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Vidyarthi Bhavan",
+      12.945006,
+      77.571472,
+      "Restoran · Vidhana Soudha ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Koshy’s",
+      12.975632,
+      77.601476,
+      "Restoran · Vidhana Soudha ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "CTR Shri Sagar",
+      12.998257,
+      77.569495,
+      "Restoran · Vidhana Soudha ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "High Court Canteen",
+      12.979048,
+      77.593525,
+      "Restoran · Vidhana Soudha ile arası yürüyerek 710 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Blue Tokai",
+      12.971744,
+      77.594397,
+      "Kafe · Vidhana Soudha ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Hatti Kappi",
+      12.970652,
+      77.597811,
+      "Kafe · Vidhana Soudha ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "K.C. Das",
+      12.975867,
+      77.601786,
+      "Şekerleme dükkânı · Vidhana Soudha ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "MAP Cafe",
+      12.974642,
+      77.596743,
+      "Kafe · Vidhana Soudha ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ulsoor Gölü",
+      12.985353,
+      77.622202,
+      "Seyir noktası · Vidhana Soudha ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "V. V. Puram Yemek Sokağı",
+      12.951344,
+      77.57742,
+      "Seyir noktası · Vidhana Soudha ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Sankey Gölü",
+      13.009646,
+      77.574012,
+      "Seyir noktası · Vidhana Soudha ile arası yürüyerek 5,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lalbagh Botanik Bahçesi",
+      12.948587,
+      77.585639,
+      "Bahçe · Vidhana Soudha ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Cubbon Parkı",
+      12.974571,
+      77.592437,
+      "Park · Vidhana Soudha ile arası yürüyerek 720 m."
+     ],
+     [
+      "Bannerghatta Biyoloji Parkı",
+      12.800803,
+      77.574539,
+      "Hayvanat bahçesi · Vidhana Soudha ile arası arabayla 23,8 km."
+     ],
+     [
+      "Bugle Rock Parkı",
+      12.94248,
+      77.569411,
+      "Park · Vidhana Soudha ile arası yürüyerek 5,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Blossom Book House",
+      12.974817,
+      77.605224,
+      "Kitapçı · Vidhana Soudha ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "UB City",
+      12.972237,
+      77.596035,
+      "Alışveriş merkezi · Vidhana Soudha ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "KR Market Çiçek Pazarı",
+      12.96089,
+      77.574682,
+      "Pazar · Vidhana Soudha ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Cauvery El Sanatları Mağazası",
+      12.967232,
+      77.589193,
+      "Hediyelik eşya · Vidhana Soudha ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Commercial Street",
+      12.982216,
+      77.608251,
+      "Alışveriş · Vidhana Soudha ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

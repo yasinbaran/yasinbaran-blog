@@ -12,5 +12,7 @@
 {"name": "Camping Baumbach", "kind": "Kamp", "at": [-41.24846, -73.00611], "near": {"Puerto Varas": 7.8}, "yol": {"Puerto Varas": 10.4}},
 {"name": "Camping Playa Venado", "kind": "Kamp", "at": [-41.26252, -72.8124], "near": {"Puerto Varas": 15.5}, "yol": {"Puerto Varas": 19.4}},
 {"name": "Camping La Gruta", "kind": "Kamp", "at": [-41.14145, -73.03241], "near": {"Puerto Varas": 19.9}, "yol": {"Puerto Varas": 31.5}},
-{"name": "Camping Pelluhuin", "kind": "Kamp", "at": [-41.49539, -72.89004], "near": {"Puerto Varas": 21.4}, "yol": {"Puerto Varas": 25.4}}
+{"name": "Camping Pelluhuin", "kind": "Kamp", "at": [-41.49539, -72.89004], "near": {"Puerto Varas": 21.4}, "yol": {"Puerto Varas": 25.4}},
+{"name": "Camping Josmar", "kind": "Kamp", "at": [-51.72597, -72.49144], "near": {"Puerto Natales": 1.1}, "yol": {"Puerto Natales": 1.4}},
+{"name": "Camping Güino", "kind": "Kamp ve karavan", "at": [-51.73058, -72.48966], "near": {"Puerto Natales": 1.3}, "yol": {"Puerto Natales": 1.9}}
 ]

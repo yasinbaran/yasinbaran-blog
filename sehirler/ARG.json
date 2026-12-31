@@ -1346,5 +1346,231 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "El Chaltén",
+  "about": "Fitz Roy’un eteğinde, patikaları kasabadan başlayan Arjantin’in yürüyüş başkenti.",
+  "tour": [
+   "Dağcılar Şapeli",
+   "El Chaltén Ziyaretçi Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Dağcılar Şapeli",
+      -49.330552,
+      -72.882002,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Madsen Çiftliği Müzesi",
+      -49.312906,
+      -72.889467,
+      "Müze · Dağcılar Şapeli ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "İlk Okul Müzesi, El Chaltén",
+      -49.332073,
+      -72.884529,
+      "Müze · Dağcılar Şapeli ile arası yürüyerek 250 m."
+     ],
+     [
+      "El Chaltén Ziyaretçi Merkezi",
+      -49.337538,
+      -72.881356,
+      "Gezi noktası · Dağcılar Şapeli ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pangea",
+      -49.331037,
+      -72.885561,
+      "Restoran · Dağcılar Şapeli ile arası yürüyerek 380 m."
+     ],
+     [
+      "La Cervecería",
+      -49.327664,
+      -72.889406,
+      "Restoran · Dağcılar Şapeli ile arası yürüyerek 840 m."
+     ],
+     [
+      "Como Vaca",
+      -49.330142,
+      -72.88422,
+      "Restoran · Dağcılar Şapeli ile arası yürüyerek 350 m."
+     ],
+     [
+      "Estepa",
+      -49.330625,
+      -72.889311,
+      "Restoran · Dağcılar Şapeli ile arası yürüyerek 740 m."
+     ],
+     [
+      "Laborum",
+      -49.330455,
+      -72.884698,
+      "Restoran · Dağcılar Şapeli ile arası yürüyerek 290 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Domo Blanco",
+      -49.329014,
+      -72.888021,
+      "Dondurmacı · Dağcılar Şapeli ile arası yürüyerek 670 m."
+     ],
+     [
+      "Coffee Station",
+      -49.333244,
+      -72.883431,
+      "Kafe · Dağcılar Şapeli ile arası yürüyerek 410 m."
+     ],
+     [
+      "Chaltén Alfajor Dükkânı",
+      -49.331313,
+      -72.886446,
+      "Şekerleme dükkânı · Dağcılar Şapeli ile arası yürüyerek 450 m."
+     ],
+     [
+      "Chocolates Patagonia",
+      -49.329962,
+      -72.891746,
+      "Şekerleme dükkânı · Dağcılar Şapeli ile arası yürüyerek 940 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Laguna de los Tres",
+      -49.279791,
+      -72.985718,
+      "Seyir noktası · Dağcılar Şapeli ile kuş uçuşu yaklaşık 9,4 km mesafede."
+     ],
+     [
+      "Laguna Torre",
+      -49.323183,
+      -73.002427,
+      "Seyir noktası · Dağcılar Şapeli ile kuş uçuşu yaklaşık 8,8 km mesafede."
+     ],
+     [
+      "Laguna Capri",
+      -49.302854,
+      -72.929679,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Fitz Roy Seyir Noktası",
+      -49.300226,
+      -72.920067,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Kondor Seyir Noktası",
+      -49.339524,
+      -72.880358,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Kartal Seyir Noktası, El Chaltén",
+      -49.350332,
+      -72.870988,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Chorrillo del Salto Şelalesi",
+      -49.295522,
+      -72.907707,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Cerro Torre Seyir Noktası",
+      -49.332777,
+      -72.9271,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Margarita Şelalesi Seyir Noktası",
+      -49.336178,
+      -72.904342,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Loma del Pliegue Tumbado",
+      -49.356787,
+      -72.959986,
+      "Seyir noktası · Dağcılar Şapeli ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Piedras Blancas Buzulu Seyir Noktası",
+      -49.275033,
+      -72.952705,
+      "Seyir noktası · Dağcılar Şapeli ile kuş uçuşu yaklaşık 8,0 km mesafede."
+     ],
+     [
+      "Maestri Seyir Noktası",
+      -49.318198,
+      -73.001757,
+      "Seyir noktası · Dağcılar Şapeli ile kuş uçuşu yaklaşık 8,8 km mesafede."
+     ],
+     [
+      "Vueltas Nehri Seyir Noktası",
+      -49.316452,
+      -72.898579,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "El Paredón Seyir Noktası",
+      -49.329823,
+      -72.878253,
+      "Seyir noktası · Dağcılar Şapeli ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Desierto Gölü",
+      -49.035819,
+      -72.863816,
+      "Su kıyısı · Dağcılar Şapeli ile kuş uçuşu yaklaşık 32,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marco Polo",
+      -49.33227,
+      -72.885189,
+      "Kitapçı · Dağcılar Şapeli ile arası yürüyerek 340 m."
+     ],
+     [
+      "Aires del Sur",
+      -49.330955,
+      -72.885564,
+      "Hediyelik eşya · Dağcılar Şapeli ile arası yürüyerek 370 m."
+     ],
+     [
+      "Chaltén Mágico",
+      -49.329841,
+      -72.887974,
+      "Hediyelik eşya · Dağcılar Şapeli ile arası yürüyerek 690 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -2586,5 +2586,571 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Brighton",
+  "about": "Çakıllı kumsalı, eğlence iskelesi ve Hint tarzı sarayıyla Londra’nın deniz kaçamağı.",
+  "tour": [
+   "Royal Pavilion",
+   "Brighton Palace İskelesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Royal Pavilion",
+      50.822409,
+      -0.137633,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Brighton Palace İskelesi",
+      50.816028,
+      -0.136929,
+      "Tarihî yapı · Royal Pavilion ile arası yürüyerek 870 m."
+     ],
+     [
+      "Brighton Müzesi",
+      50.823461,
+      -0.137888,
+      "Müze · Royal Pavilion ile arası yürüyerek 140 m."
+     ],
+     [
+      "Brighton West Pier Kalıntıları",
+      50.818993,
+      -0.152016,
+      "Tarihî kalıntılar · Royal Pavilion ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Brighton Dome",
+      50.823521,
+      -0.13841,
+      "Tarihî yapı · Royal Pavilion ile arası yürüyerek 190 m."
+     ],
+     [
+      "Booth Doğa Tarihi Müzesi",
+      50.837089,
+      -0.153052,
+      "Müze · Royal Pavilion ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Brighton Oyuncak Müzesi",
+      50.828709,
+      -0.140944,
+      "Müze · Royal Pavilion ile arası yürüyerek 990 m."
+     ],
+     [
+      "Hove Müzesi",
+      50.829692,
+      -0.18116,
+      "Müze · Royal Pavilion ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Volk’s Elektrikli Treni",
+      50.81678,
+      -0.121766,
+      "Gezi noktası · Royal Pavilion ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Preston Malikânesi",
+      50.84253,
+      -0.150327,
+      "Müze · Royal Pavilion ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Theatre Royal, Brighton",
+      50.823427,
+      -0.13985,
+      "Tarihî yapı · Royal Pavilion ile arası yürüyerek 190 m."
+     ],
+     [
+      "Eski Polis Hücreleri Müzesi, Brighton",
+      50.820783,
+      -0.140199,
+      "Müze · Royal Pavilion ile arası yürüyerek 300 m."
+     ],
+     [
+      "Brighton Balıkçılık Müzesi",
+      50.819949,
+      -0.142045,
+      "Müze · Royal Pavilion ile arası yürüyerek 500 m."
+     ],
+     [
+      "St Bartholomew’s Kilisesi, Brighton",
+      50.830876,
+      -0.137056,
+      "İbadethane · Royal Pavilion ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "West Blatchington Yel Değirmeni",
+      50.846574,
+      -0.185136,
+      "Müze · Royal Pavilion ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Duke of York’s Sineması",
+      50.833949,
+      -0.138618,
+      "Tarihî yapı · Royal Pavilion ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Sea Life Brighton",
+      50.819597,
+      -0.135973,
+      "Müze · Royal Pavilion ile arası yürüyerek 480 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "English’s",
+      50.821169,
+      -0.139476,
+      "Restoran · Royal Pavilion ile arası yürüyerek 210 m."
+     ],
+     [
+      "Burger & Lobster",
+      50.82128,
+      -0.139744,
+      "Restoran · Royal Pavilion ile arası yürüyerek 230 m."
+     ],
+     [
+      "Regency",
+      50.821966,
+      -0.151252,
+      "Restoran · Royal Pavilion ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Terre à Terre",
+      50.820195,
+      -0.139097,
+      "Restoran · Royal Pavilion ile arası yürüyerek 300 m."
+     ],
+     [
+      "The Milk Shed",
+      50.82258,
+      -0.135691,
+      "Restoran · Royal Pavilion ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Malo",
+      50.820551,
+      -0.132726,
+      "Kafe · Royal Pavilion ile arası yürüyerek 560 m."
+     ],
+     [
+      "Boho Gelato",
+      50.822454,
+      -0.141777,
+      "Dondurmacı · Royal Pavilion ile arası yürüyerek 390 m."
+     ],
+     [
+      "Vios Café",
+      50.821828,
+      -0.140124,
+      "Kafe · Royal Pavilion ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "The Lanes",
+      50.822187,
+      -0.140823,
+      "Alışveriş · Royal Pavilion ile arası yürüyerek 300 m."
+     ],
+     [
+      "Brighton i360",
+      50.821352,
+      -0.150917,
+      "Seyir noktası · Royal Pavilion ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Devil’s Dyke",
+      50.884625,
+      -0.206164,
+      "Seyir noktası · Royal Pavilion ile arası yürüyerek 10,0 km."
+     ],
+     [
+      "Ditchling Beacon Tepesi",
+      50.901722,
+      -0.107585,
+      "Tepe · Royal Pavilion ile arası arabayla 11,0 km."
+     ],
+     [
+      "Brighton Plajı",
+      50.816533,
+      -0.123063,
+      "Plaj · Royal Pavilion ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Undercliff Yürüyüş Yolu",
+      50.81119,
+      -0.088836,
+      "Seyir noktası · Royal Pavilion ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Brighton Marinası",
+      50.810426,
+      -0.098924,
+      "Su kıyısı · Royal Pavilion ile arası yürüyerek 3,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Preston Parkı",
+      50.840513,
+      -0.146511,
+      "Park · Royal Pavilion ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Pavilion Bahçeleri",
+      50.822685,
+      -0.137829,
+      "Bahçe · Royal Pavilion ile arası yürüyerek 30 m."
+     ],
+     [
+      "Stanmer Parkı",
+      50.866596,
+      -0.096652,
+      "Park · Royal Pavilion ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Queen’s Parkı, Brighton",
+      50.82465,
+      -0.125415,
+      "Park · Royal Pavilion ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Old Steine Bahçeleri",
+      50.820689,
+      -0.137346,
+      "Bahçe · Royal Pavilion ile arası yürüyerek 300 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "North Laine",
+      50.826267,
+      -0.138687,
+      "Alışveriş · Royal Pavilion ile arası yürüyerek 530 m."
+     ],
+     [
+      "Churchill Square",
+      50.822757,
+      -0.145989,
+      "Alışveriş merkezi · Royal Pavilion ile arası yürüyerek 780 m."
+     ],
+     [
+      "City Books",
+      50.825387,
+      -0.157595,
+      "Kitapçı · Royal Pavilion ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Brighton Açık Pazarı",
+      50.831447,
+      -0.135196,
+      "Pazar · Royal Pavilion ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Canterbury",
+  "about": "İngiltere kilisesinin merkezi olan katedrali ve hacıların yürüdüğü dar sokaklarıyla Kent’in tarihî kenti.",
+  "tour": [
+   "Canterbury Katedrali",
+   "Westgate Kuleleri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Canterbury Katedrali",
+      51.279803,
+      1.082866,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St Augustine Manastırı",
+      51.277963,
+      1.088493,
+      "Tarihî kalıntılar · Canterbury Katedrali ile arası yürüyerek 700 m."
+     ],
+     [
+      "Westgate Kuleleri",
+      51.281509,
+      1.075751,
+      "Tarihî yapı · Canterbury Katedrali ile arası yürüyerek 670 m."
+     ],
+     [
+      "St Martin Kilisesi, Canterbury",
+      51.278054,
+      1.093708,
+      "İbadethane · Canterbury Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Beaney Sanat ve Bilgi Evi",
+      51.279673,
+      1.079279,
+      "Müze · Canterbury Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Canterbury Roma Müzesi",
+      51.278632,
+      1.081504,
+      "Müze · Canterbury Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Eastbridge Hacı Konağı",
+      51.279817,
+      1.078297,
+      "Tarihî yapı · Canterbury Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Christ Church Kapısı",
+      51.279306,
+      1.081145,
+      "Tarihî yapı · Canterbury Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Canterbury Kalesi",
+      51.275663,
+      1.074582,
+      "Tarihî yapı · Canterbury Katedrali ile arası yürüyerek 800 m."
+     ],
+     [
+      "Marlowe Tiyatrosu",
+      51.28107,
+      1.078611,
+      "Tarihî yapı · Canterbury Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "Greyfriars Şapeli ve Bahçesi",
+      51.279966,
+      1.078212,
+      "İbadethane · Canterbury Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "St Dunstan Kilisesi, Canterbury",
+      51.283675,
+      1.070788,
+      "İbadethane · Canterbury Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Kent Masonluk Müzesi",
+      51.280959,
+      1.076034,
+      "Müze · Canterbury Katedrali ile arası yürüyerek 650 m."
+     ],
+     [
+      "Grand Jury Museum",
+      51.280306,
+      1.079379,
+      "Müze · Canterbury Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Whitstable Kalesi",
+      51.364259,
+      1.034753,
+      "Tarihî yapı · Canterbury Katedrali ile arası arabayla 13,2 km."
+     ],
+     [
+      "Whitstable Müzesi",
+      51.356776,
+      1.024645,
+      "Müze · Whitstable Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "St Mildred Kilisesi, Canterbury",
+      51.276494,
+      1.074066,
+      "İbadethane · Canterbury Katedrali ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Goods Shed",
+      51.284659,
+      1.076338,
+      "Restoran · Canterbury Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "The Fig",
+      51.28034,
+      1.079904,
+      "Restoran · Canterbury Katedrali ile arası yürüyerek 300 m."
+     ],
+     [
+      "The Ivy",
+      51.278162,
+      1.08102,
+      "Restoran · Canterbury Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "The Old Weavers",
+      51.280132,
+      1.07845,
+      "Restoran · Canterbury Katedrali ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Burgate Coffee House",
+      51.278979,
+      1.081526,
+      "Kafe · Canterbury Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "Lost Sheep Coffee",
+      51.279372,
+      1.081078,
+      "Kafe · Canterbury Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Garage Coffee",
+      51.279449,
+      1.080987,
+      "Kafe · Canterbury Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Fudge Kitchen",
+      51.279417,
+      1.080998,
+      "Şekerleme dükkânı · Canterbury Katedrali ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Canterbury Nehir Tekne Turu",
+      51.280022,
+      1.078392,
+      "Seyir noktası · Canterbury Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Dane John Tepesi",
+      51.274924,
+      1.07786,
+      "Seyir noktası · Canterbury Katedrali ile arası yürüyerek 920 m."
+     ],
+     [
+      "Whitstable Limanı",
+      51.3636,
+      1.02619,
+      "Su kıyısı · Whitstable Kalesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Tankerton Yamaçları",
+      51.365163,
+      1.046342,
+      "Seyir noktası · Whitstable Kalesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Reculver Kuleleri",
+      51.379536,
+      1.199749,
+      "Tarihî kalıntılar · Whitstable Kalesi ile arası arabayla 13,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dane John Bahçeleri",
+      51.27533,
+      1.078131,
+      "Bahçe · Canterbury Katedrali ile arası yürüyerek 790 m."
+     ],
+     [
+      "Westgate Bahçeleri",
+      51.280155,
+      1.073626,
+      "Bahçe · Canterbury Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "Howletts Vahşi Hayvan Parkı",
+      51.26876,
+      1.150588,
+      "Hayvanat bahçesi · Canterbury Katedrali ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Larkey Valley Ormanı",
+      51.256927,
+      1.04473,
+      "Doğa alanı · Canterbury Katedrali ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Wildwood Kent",
+      51.332607,
+      1.116187,
+      "Hayvanat bahçesi · Canterbury Katedrali ile arası yürüyerek 8,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Canterbury Gift Shop",
+      51.27882,
+      1.080549,
+      "Hediyelik eşya · Canterbury Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Waterstones",
+      51.277889,
+      1.080542,
+      "Kitapçı · Canterbury Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Heritage of Canterbury",
+      51.278945,
+      1.080931,
+      "Hediyelik eşya · Canterbury Katedrali ile arası yürüyerek 170 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Kanare Nehri Yeşil Yolu</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Kanare Nehri Yeşil Yolu</name><src>https://www.openstreetmap.org/relation/11833981</src><trkseg>
+<trkpt lat="35.18957" lon="136.96964"/>
+<trkpt lat="35.18969" lon="136.97032"/>
+<trkpt lat="35.18963" lon="136.97268"/>
+<trkpt lat="35.18940" lon="136.97501"/>
+<trkpt lat="35.18926" lon="136.97573"/>
+<trkpt lat="35.18817" lon="136.97905"/>
+<trkpt lat="35.18818" lon="136.97923"/>
+<trkpt lat="35.18774" lon="136.98177"/>
+<trkpt lat="35.18745" lon="136.98434"/>
+<trkpt lat="35.18719" lon="136.98498"/>
+<trkpt lat="35.18730" lon="136.98532"/>
+<trkpt lat="35.18735" lon="136.98616"/>
+<trkpt lat="35.18773" lon="136.98734"/>
+<trkpt lat="35.18849" lon="136.98940"/>
+<trkpt lat="35.18875" lon="136.99054"/>
+<trkpt lat="35.18901" lon="136.99265"/>
+<trkpt lat="35.18900" lon="136.99373"/>
+<trkpt lat="35.18841" lon="136.99834"/>
+<trkpt lat="35.18845" lon="136.99916"/>
+<trkpt lat="35.18861" lon="136.99981"/>
+<trkpt lat="35.18885" lon="137.00037"/>
+<trkpt lat="35.18951" lon="137.00142"/>
+<trkpt lat="35.19013" lon="137.00225"/>
+<trkpt lat="35.19043" lon="137.00313"/>
+<trkpt lat="35.19055" lon="137.00396"/>
+<trkpt lat="35.19056" lon="137.00468"/>
+<trkpt lat="35.19043" lon="137.00533"/>
+<trkpt lat="35.19001" lon="137.00641"/>
+<trkpt lat="35.18987" lon="137.00755"/>
+<trkpt lat="35.19004" lon="137.00838"/>
+<trkpt lat="35.19035" lon="137.00837"/>
+<trkpt lat="35.19018" lon="137.00774"/>
+<trkpt lat="35.19018" lon="137.00713"/>
+<trkpt lat="35.19027" lon="137.00662"/>
+<trkpt lat="35.19065" lon="137.00561"/>
+<trkpt lat="35.19084" lon="137.00482"/>
+<trkpt lat="35.19084" lon="137.00361"/>
+<trkpt lat="35.19073" lon="137.00288"/>
+<trkpt lat="35.19051" lon="137.00224"/>
+<trkpt lat="35.18920" lon="137.00033"/>
+<trkpt lat="35.18888" lon="136.99950"/>
+<trkpt lat="35.18872" lon="136.99894"/>
+<trkpt lat="35.18875" lon="136.99780"/>
+<trkpt lat="35.18924" lon="136.99428"/>
+<trkpt lat="35.18934" lon="136.99274"/>
+<trkpt lat="35.18904" lon="136.99034"/>
+<trkpt lat="35.18886" lon="136.98944"/>
+<trkpt lat="35.18776" lon="136.98630"/>
+<trkpt lat="35.18765" lon="136.98574"/>
+<trkpt lat="35.18816" lon="136.98118"/>
+<trkpt lat="35.18842" lon="136.97968"/>
+</trkseg></trk>
+</gpx>

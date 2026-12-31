@@ -318,5 +318,16 @@
 "GEO/Stepantsminda – Gergeti Kilisesi": ["Stepantsminda – Gergeti Church", "Stepantsminda – Iglesia de Gergeti", "Stepantsminda – Kirche von Gergeti", "Stepantsminda – Igreja de Gergeti", "Stepantsminda – Chiesa di Gergeti"],
 "JPN/Yamate – Sankeien – Honmoku yürüyüşü": ["Yamate – Sankeien – Honmoku Walk", "Paseo Yamate – Sankeien – Honmoku", "Spaziergang Yamate – Sankeien – Honmoku", "Passeio Yamate – Sankeien – Honmoku", "Passeggiata Yamate – Sankeien – Honmoku"],
 "JPN/Tarihi Yokohama Yolu": ["Historic Yokohama Road", "Camino histórico de Yokohama", "Historischer Yokohama-Weg", "Caminho histórico de Yokohama", "Antica via di Yokohama"],
-"CRI/Selvatura asma köprüleri": ["Selvatura Hanging Bridges", "Puentes colgantes de Selvatura", "Selvatura-Hängebrücken", "Pontes suspensas de Selvatura", "Ponti sospesi di Selvatura"]
+"CRI/Selvatura asma köprüleri": ["Selvatura Hanging Bridges", "Puentes colgantes de Selvatura", "Selvatura-Hängebrücken", "Pontes suspensas de Selvatura", "Ponti sospesi di Selvatura"],
+"JPN/Ten’en Yürüyüş Parkuru": ["Ten’en Hiking Course", "Ruta de senderismo Ten’en", "Wanderweg Ten’en", "Percurso pedestre Ten’en", "Percorso escursionistico Ten’en"],
+"JPN/Büyük Buda Yürüyüş Parkuru": ["Daibutsu Hiking Course", "Ruta de senderismo Daibutsu", "Wanderweg Daibutsu", "Percurso pedestre Daibutsu", "Percorso escursionistico Daibutsu"],
+"JPN/Sengenyama Yürüyüş Parkuru": ["Sengenyama Hiking Course", "Ruta de senderismo Sengenyama", "Wanderweg Sengenyama", "Percurso pedestre Sengenyama", "Percorso escursionistico Sengenyama"],
+"JPN/Inamuragasaki Kıyı Yolu": ["Inamuragasaki Shore Path", "Sendero costero de Inamuragasaki", "Küstenweg Inamuragasaki", "Trilho costeiro de Inamuragasaki", "Sentiero costiero di Inamuragasaki"],
+"JPN/Shonan Sahil Yolu": ["Shonan Beach Path", "Sendero de la playa de Shonan", "Strandweg Shonan", "Trilho da praia de Shonan", "Sentiero della spiaggia di Shonan"],
+"JPN/Shonai Nehri Bisiklet Yolu": ["Shonai River Cycle Path", "Carril bici del río Shonai", "Radweg am Fluss Shonai", "Ciclovia do rio Shonai", "Ciclabile del fiume Shonai"],
+"JPN/Kanare Nehri Yeşil Yolu": ["Kanare River Greenway", "Vía verde del río Kanare", "Grünweg am Fluss Kanare", "Via verde do rio Kanare", "Via verde del fiume Kanare"],
+"JPN/Heiwa Parkı On Bin Adım Parkuru": ["Heiwa Park 10,000 Step Course", "Ruta de los 10 000 pasos del parque Heiwa", "10.000-Schritte-Weg im Heiwa-Park", "Percurso dos 10 000 passos do parque Heiwa", "Percorso dei 10.000 passi del parco Heiwa"],
+"IND/Bengaluru Çevre Yolu Bisiklet Yolu": ["Outer Ring Road Cycleway", "Carril bici Outer Ring Road", "Radweg Outer Ring Road", "Ciclovia Outer Ring Road", "Ciclabile Outer Ring Road"],
+"CHN/Taiping Tepesi Yeşil Yolu": ["Taiping Hill Greenway", "Vía verde del monte Taiping", "Grünweg am Berg Taiping", "Via verde do monte Taiping", "Via verde del monte Taiping"],
+"CHN/Qingdao Kıyı Yürüyüş Yolu": ["Qingdao Coastal Walkway", "Paseo costero de Qingdao", "Küstenweg Qingdao", "Passeio costeiro de Qingdao", "Passeggiata costiera di Qingdao"]
 }

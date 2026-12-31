@@ -1996,5 +1996,285 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Manaus",
+  "about": "Kauçuk zenginliğinin opera binası ve iki nehrin buluşmasıyla Amazon ormanının ortasındaki kent.",
+  "tour": [
+   "Amazonas Tiyatrosu",
+   "Rio Negro Sarayı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Amazonas Tiyatrosu",
+      -3.130268,
+      -60.023415,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Rio Negro Sarayı",
+      -3.135055,
+      -60.016771,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Amazon Müzesi (MUSA)",
+      -3.007124,
+      -59.939869,
+      "Müze · Amazonas Tiyatrosu ile arası arabayla 20,5 km."
+     ],
+     [
+      "Palacete Provincial Müzesi",
+      -3.135545,
+      -60.020997,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 830 m."
+     ],
+     [
+      "São Sebastião Kilisesi, Manaus",
+      -3.129755,
+      -60.022637,
+      "İbadethane · Amazonas Tiyatrosu ile arası yürüyerek 100 m."
+     ],
+     [
+      "Yerli Halklar Müzesi, Manaus",
+      -3.133329,
+      -60.011895,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Manaus Kent Müzesi",
+      -3.134329,
+      -60.028613,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Eduardo Ribeiro Evi",
+      -3.130762,
+      -60.025192,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 280 m."
+     ],
+     [
+      "Manaus Katedrali",
+      -3.135089,
+      -60.02545,
+      "İbadethane · Amazonas Tiyatrosu ile arası yürüyerek 920 m."
+     ],
+     [
+      "Casa das Artes, Manaus",
+      -3.130125,
+      -60.022083,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 160 m."
+     ],
+     [
+      "Amazon Etnoloji Müzesi",
+      -3.128357,
+      -60.022126,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 330 m."
+     ],
+     [
+      "Seringal Kauçuk Müzesi",
+      -3.00982,
+      -60.175475,
+      "Müze · Manaus’tan tekneyle gidilir."
+     ],
+     [
+      "Manaus Gümrük Binası",
+      -3.13732,
+      -60.025552,
+      "Tarihî yapı · Amazonas Tiyatrosu ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Kuzey İnsanı Müzesi",
+      -3.133084,
+      -59.987322,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Galeria do Largo, Manaus",
+      -3.130279,
+      -60.022111,
+      "Müze · Amazonas Tiyatrosu ile arası yürüyerek 170 m."
+     ],
+     [
+      "Arena da Amazônia Stadyumu",
+      -3.083113,
+      -60.028005,
+      "Gezi noktası · Amazonas Tiyatrosu ile arası yürüyerek 6,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tacacaria Amazônia",
+      -3.129863,
+      -60.023085,
+      "Restoran · Amazonas Tiyatrosu ile arası yürüyerek 60 m."
+     ],
+     [
+      "Casa do Pensador",
+      -3.13094,
+      -60.02245,
+      "Restoran · Amazonas Tiyatrosu ile arası yürüyerek 220 m."
+     ],
+     [
+      "Da Terra Peixaria",
+      -3.137404,
+      -60.014745,
+      "Restoran · Amazonas Tiyatrosu ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Casa da Pamonha",
+      -3.131178,
+      -60.02324,
+      "Restoran · Amazonas Tiyatrosu ile arası yürüyerek 260 m."
+     ],
+     [
+      "Banzeiro",
+      -3.112273,
+      -60.016853,
+      "Restoran · Amazonas Tiyatrosu ile arası yürüyerek 2,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sorveteria Glacial",
+      -3.133864,
+      -60.020819,
+      "Dondurmacı · Amazonas Tiyatrosu ile arası yürüyerek 760 m."
+     ],
+     [
+      "Vinya Café",
+      -3.125926,
+      -60.015884,
+      "Kafe · Amazonas Tiyatrosu ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Cacau Show",
+      -3.13391,
+      -60.020544,
+      "Şekerleme dükkânı · Amazonas Tiyatrosu ile arası yürüyerek 760 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lúcia Almeida Seyir Terası",
+      -3.13424,
+      -60.030138,
+      "Seyir noktası · Amazonas Tiyatrosu ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Suların Buluşması",
+      -3.118851,
+      -59.892735,
+      "Seyir noktası · Manaus’tan tekneyle gidilir."
+     ],
+     [
+      "Ponta Negra Plajı",
+      -3.06247,
+      -60.103754,
+      "Plaj · Amazonas Tiyatrosu ile arası arabayla 14,6 km."
+     ],
+     [
+      "Rio Negro Köprüsü",
+      -3.119506,
+      -60.078936,
+      "Tarihî yapı · Amazonas Tiyatrosu ile arası arabayla 20,5 km."
+     ],
+     [
+      "São Sebastião Meydanı",
+      -3.130391,
+      -60.023147,
+      "Seyir noktası · Amazonas Tiyatrosu ile arası yürüyerek 130 m."
+     ],
+     [
+      "Lua Plajı",
+      -3.030578,
+      -60.137426,
+      "Plaj · Manaus’tan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bilim Ormanı, Manaus",
+      -3.097431,
+      -59.987732,
+      "Park · Amazonas Tiyatrosu ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Mindu Belediye Parkı",
+      -3.07812,
+      -60.006939,
+      "Park · Amazonas Tiyatrosu ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Jefferson Peres Parkı",
+      -3.135867,
+      -60.016778,
+      "Park · Amazonas Tiyatrosu ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Sumaúma Eyalet Parkı",
+      -3.032716,
+      -59.980369,
+      "Park · Amazonas Tiyatrosu ile arası arabayla 16,1 km."
+     ],
+     [
+      "Heliodoro Balbi Meydanı",
+      -3.134999,
+      -60.021529,
+      "Park · Amazonas Tiyatrosu ile arası yürüyerek 790 m."
+     ],
+     [
+      "CIGS Hayvanat Bahçesi",
+      -3.10062,
+      -60.044666,
+      "Hayvanat bahçesi · Amazonas Tiyatrosu ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Adolpho Lisboa Pazarı",
+      -3.13995,
+      -60.02355,
+      "Pazar · Amazonas Tiyatrosu ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Galeria Amazônica",
+      -3.130202,
+      -60.022153,
+      "Hediyelik eşya · Amazonas Tiyatrosu ile arası yürüyerek 160 m."
+     ],
+     [
+      "Manaus Moderna Pazarı",
+      -3.14113,
+      -60.022066,
+      "Pazar · Amazonas Tiyatrosu ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

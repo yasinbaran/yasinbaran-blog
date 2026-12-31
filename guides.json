@@ -1674,6 +1674,30 @@
           "Bochali Meydanı",
           "Dionysios Solomos Müzesi"
         ]
+      },
+      {
+        "city": "Kos",
+        "count": 39,
+        "top": [
+          "Kos Asklepionu",
+          "Hipokrat Çınarı",
+          "Neratzia Kalesi",
+          "Kos Antik Agorası",
+          "Zia Köyü",
+          "Therma Kaplıcası"
+        ]
+      },
+      {
+        "city": "Paros",
+        "count": 39,
+        "top": [
+          "Panagia Ekatontapiliani Kilisesi",
+          "Naoussa Limanı",
+          "Kolymbithres Plajı",
+          "Lefkes Köyü",
+          "Paros Venedik Kalesi",
+          "Paros Parkı"
+        ]
       }
     ],
     "routes": true,
@@ -2954,6 +2978,86 @@
       {
         "city": "Bari",
         "count": 30
+      },
+      {
+        "city": "Ravenna",
+        "count": 34,
+        "top": [
+          "San Vitale Bazilikası",
+          "Galla Placidia Mozolesi",
+          "Sant’Apollinare Nuovo Bazilikası",
+          "Neon Vaftizhanesi",
+          "Dante’nin Mezarı",
+          "Classe Sant’Apollinare Bazilikası"
+        ]
+      },
+      {
+        "city": "Bergamo",
+        "count": 33,
+        "top": [
+          "Piazza Vecchia",
+          "Santa Maria Maggiore Bazilikası, Bergamo",
+          "Colleoni Şapeli",
+          "Bergamo Venedik Surları",
+          "Accademia Carrara Müzesi",
+          "San Vigilio Kalesi"
+        ]
+      },
+      {
+        "city": "Trieste",
+        "count": 35,
+        "top": [
+          "Piazza Unità d’Italia",
+          "Miramare Kalesi",
+          "Trieste San Giusto Kalesi",
+          "Canal Grande, Trieste",
+          "Risiera di San Sabba",
+          "Grotta Gigante"
+        ]
+      },
+      {
+        "city": "Lecce",
+        "count": 34
+      },
+      {
+        "city": "Perugia",
+        "count": 34
+      },
+      {
+        "city": "Lucca",
+        "count": 33,
+        "top": [
+          "Lucca Surları",
+          "Guinigi Kulesi",
+          "Amfitiyatro Meydanı, Lucca",
+          "San Martino Katedrali, Lucca",
+          "San Michele in Foro Kilisesi",
+          "Puccini Müzesi"
+        ]
+      },
+      {
+        "city": "Taormina",
+        "count": 33,
+        "top": [
+          "Taormina Antik Tiyatrosu",
+          "Isola Bella Adası",
+          "Villa Comunale Bahçesi, Taormina",
+          "IX Aprile Meydanı",
+          "Castelmola Köyü",
+          "Alcantara Boğazı"
+        ]
+      },
+      {
+        "city": "Cagliari",
+        "count": 36,
+        "top": [
+          "Saint Remy Burcu",
+          "Fil Kulesi, Cagliari",
+          "Santa Maria Katedrali, Cagliari",
+          "Cagliari Roma Amfitiyatrosu",
+          "Poetto Plajı",
+          "Molentargius Parkı"
+        ]
       }
     ],
     "routes": true,
@@ -3531,6 +3635,22 @@
       {
         "city": "Guimarães",
         "count": 32
+      },
+      {
+        "city": "Faro",
+        "count": 37
+      },
+      {
+        "city": "Cascais",
+        "count": 38,
+        "top": [
+          "Boca do Inferno",
+          "Paula Rego Müzesi",
+          "Santa Marta Deniz Feneri",
+          "Condes de Castro Guimarães Müzesi",
+          "Guincho Plajı",
+          "Cascais Kalesi"
+        ]
       }
     ],
     "routes": true,
@@ -4472,6 +4592,54 @@
       {
         "city": "Santiago de Compostela",
         "count": 32
+      },
+      {
+        "city": "Segovia",
+        "count": 34,
+        "top": [
+          "Segovia Su Kemeri",
+          "Segovia Alcázar’ı",
+          "Segovia Katedrali",
+          "Segovia Plaza Mayor",
+          "Vera Cruz Kilisesi, Segovia",
+          "La Granja Sarayı"
+        ]
+      },
+      {
+        "city": "Girona",
+        "count": 37,
+        "top": [
+          "Girona Katedrali",
+          "Girona Surları",
+          "Girona Yahudi Mahallesi",
+          "Eiffel Köprüsü, Girona",
+          "Arap Hamamı, Girona",
+          "La Devesa Parkı"
+        ]
+      },
+      {
+        "city": "Ronda",
+        "count": 36,
+        "top": [
+          "Puente Nuevo Köprüsü",
+          "Ronda Boğa Güreşi Arenası",
+          "Ronda Arap Hamamı",
+          "Alameda del Tajo Parkı",
+          "Mondragón Sarayı",
+          "Setenil de las Bodegas Köyü"
+        ]
+      },
+      {
+        "city": "İbiza",
+        "count": 37,
+        "top": [
+          "Dalt Vila Surları",
+          "Es Vedrà Seyir Noktası",
+          "Cala Comte Plajı",
+          "Ses Salines Tuz Havuzları",
+          "Puig des Molins Nekropolü",
+          "Las Dalias Pazarı"
+        ]
       }
     ],
     "routes": true,
@@ -4911,6 +5079,70 @@
       {
         "city": "Nantes",
         "count": 33
+      },
+      {
+        "city": "Dijon",
+        "count": 36
+      },
+      {
+        "city": "Reims",
+        "count": 36,
+        "top": [
+          "Reims Notre-Dame Katedrali",
+          "Tau Sarayı",
+          "Saint-Remi Bazilikası",
+          "Pommery Şampanya Mahzenleri",
+          "Foujita Şapeli",
+          "Mars Kapısı, Reims"
+        ]
+      },
+      {
+        "city": "Rouen",
+        "count": 35,
+        "top": [
+          "Rouen Notre-Dame Katedrali",
+          "Gros-Horloge Saat Kulesi",
+          "Vieux-Marché Meydanı, Rouen",
+          "Rouen Güzel Sanatlar Müzesi",
+          "Saint-Maclou Kilisesi",
+          "Aître Saint-Maclou"
+        ]
+      },
+      {
+        "city": "Saint-Malo",
+        "count": 37,
+        "top": [
+          "Saint-Malo Surları",
+          "Grand Bé Adası",
+          "Ulusal Kale, Saint-Malo",
+          "Saint-Vincent Katedrali",
+          "Sillon Plajı",
+          "Solidor Kulesi"
+        ]
+      },
+      {
+        "city": "Cannes",
+        "count": 36,
+        "top": [
+          "La Croisette",
+          "Cannes Festival Sarayı",
+          "Le Suquet",
+          "Sainte-Marguerite Adası",
+          "Lérins Manastırı",
+          "Forville Pazarı"
+        ]
+      },
+      {
+        "city": "Chamonix",
+        "count": 35,
+        "top": [
+          "Aiguille du Midi",
+          "Mer de Glace Buzulu",
+          "Le Brévent",
+          "Lac Blanc",
+          "Balmat ve Saussure Anıtı",
+          "Mont Blanc Müzesi"
+        ]
       }
     ],
     "routes": true,
@@ -10305,6 +10537,34 @@
       {
         "city": "Rothenburg ob der Tauber",
         "count": 30
+      },
+      {
+        "city": "Potsdam",
+        "count": 39,
+        "top": [
+          "Sanssouci Sarayı",
+          "Neues Palais",
+          "Cecilienhof Sarayı",
+          "Hollanda Mahallesi, Potsdam",
+          "Barberini Müzesi, Potsdam",
+          "Glienicke Köprüsü"
+        ]
+      },
+      {
+        "city": "Düsseldorf",
+        "count": 41
+      },
+      {
+        "city": "Lübeck",
+        "count": 37
+      },
+      {
+        "city": "Regensburg",
+        "count": 38
+      },
+      {
+        "city": "Bamberg",
+        "count": 38
       }
     ],
     "routes": true,
@@ -12604,6 +12864,22 @@
           "Clava Mezar Höyükleri",
           "Chanonry Burnu"
         ]
+      },
+      {
+        "city": "Brighton",
+        "count": 41,
+        "top": [
+          "Royal Pavilion",
+          "Brighton Palace İskelesi",
+          "The Lanes",
+          "Brighton i360",
+          "Brighton Müzesi",
+          "Devil’s Dyke"
+        ]
+      },
+      {
+        "city": "Canterbury",
+        "count": 38
       }
     ],
     "region": "Avrupa",
@@ -14559,6 +14835,10 @@
       {
         "city": "El Calafate",
         "count": 27
+      },
+      {
+        "city": "El Chaltén",
+        "count": 31
       }
     ],
     "atlasFile": true,
@@ -15714,6 +15994,10 @@
       {
         "city": "Paraty",
         "count": 38
+      },
+      {
+        "city": "Manaus",
+        "count": 39
       }
     ],
     "atlasFile": true,
@@ -16253,6 +16537,10 @@
       {
         "city": "Puerto Varas",
         "count": 23
+      },
+      {
+        "city": "Puerto Natales",
+        "count": 30
       }
     ],
     "atlasFile": true,
@@ -16411,6 +16699,22 @@
       {
         "city": "Harbin",
         "count": 36
+      },
+      {
+        "city": "Qingdao",
+        "count": 41
+      },
+      {
+        "city": "Zhangjiajie",
+        "count": 28,
+        "top": [
+          "Tianmen Dağı",
+          "Yuanjiajie Seyir Terası",
+          "Bailong Asansörü",
+          "Altın Kırbaç Deresi",
+          "Tianzi Dağı",
+          "Zhangjiajie Cam Köprüsü"
+        ]
       }
     ],
     "atlasFile": true,
@@ -16743,6 +17047,10 @@
       {
         "city": "Santa Marta",
         "count": 23
+      },
+      {
+        "city": "Salento",
+        "count": 35
       }
     ],
     "atlasFile": true,
@@ -18974,6 +19282,10 @@
           "Le Mayeur Müzesi",
           "Sakenan Tapınağı"
         ]
+      },
+      {
+        "city": "Labuan Bajo",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -19127,6 +19439,14 @@
       {
         "city": "Rishikesh",
         "count": 31
+      },
+      {
+        "city": "Chennai",
+        "count": 41
+      },
+      {
+        "city": "Bengaluru",
+        "count": 41
       }
     ],
     "atlasFile": true,
@@ -19948,6 +20268,22 @@
           "Hakone Kontrol Noktası",
           "Sengokuhara Susuki Çayırı"
         ]
+      },
+      {
+        "city": "Kamakura",
+        "count": 40,
+        "top": [
+          "Kamakura Büyük Buda",
+          "Hase-dera Tapınağı",
+          "Tsurugaoka Hachimangu Mabedi",
+          "Hokoku-ji Tapınağı",
+          "Kencho-ji Tapınağı",
+          "Yuigahama Plajı"
+        ]
+      },
+      {
+        "city": "Nagoya",
+        "count": 42
       }
     ],
     "atlasFile": true,
@@ -22033,6 +22369,14 @@
       {
         "city": "San Cristóbal de las Casas",
         "count": 36
+      },
+      {
+        "city": "Puerto Vallarta",
+        "count": 39
+      },
+      {
+        "city": "San Miguel de Allende",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -25814,6 +26158,10 @@
       {
         "city": "Pattaya",
         "count": 33
+      },
+      {
+        "city": "Hua Hin",
+        "count": 35
       }
     ],
     "atlasFile": true,
@@ -27298,6 +27646,34 @@
       {
         "city": "Austin",
         "count": 38
+      },
+      {
+        "city": "San Antonio",
+        "count": 44,
+        "top": [
+          "Alamo",
+          "River Walk",
+          "San José Misyonu",
+          "San Fernando Katedrali, San Antonio",
+          "Pearl Bölgesi",
+          "San Antonio Botanik Bahçesi"
+        ]
+      },
+      {
+        "city": "Savannah",
+        "count": 44
+      },
+      {
+        "city": "Charleston",
+        "count": 43
+      },
+      {
+        "city": "Denver",
+        "count": 44
+      },
+      {
+        "city": "Portland",
+        "count": 44
       }
     ],
     "atlasFile": true,
@@ -27657,6 +28033,22 @@
       {
         "city": "Nha Trang",
         "count": 30
+      },
+      {
+        "city": "Da Lat",
+        "count": 42
+      },
+      {
+        "city": "Phu Quoc",
+        "count": 37,
+        "top": [
+          "Hon Thom Teleferiği",
+          "Sao Plajı",
+          "Phu Quoc Hapishanesi",
+          "Dinh Cau Tapınağı",
+          "Phu Quoc Gece Pazarı",
+          "Ho Quoc Pagodası"
+        ]
       }
     ],
     "atlasFile": true,

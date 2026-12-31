@@ -301,7 +301,7 @@
       "two upper sunset viewpoints",
       -22.91674,
       -68.25374,
-      "Seyir noktası · Pukará de Quitor ile kuş uçuşu yaklaşık 4,9 km mesafede."
+      "Seyir noktası · Pukará de Quitor ile arası arabayla 9,6 km."
      ],
      [
       "Cerro de la Guacha",
@@ -724,6 +724,232 @@
       -41.31686,
       -72.986893,
       "Mağaza · Casa Yunge ile arası yürüyerek 510 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Puerto Natales",
+  "about": "Torres del Paine’ye çıkanların hazırlandığı, fiyort kıyısında rüzgârlı bir Patagonya kasabası.",
+  "tour": [
+   "Puerto Natales Tarih Müzesi",
+   "Galpón Patagonia Kültür Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Puerto Natales Tarih Müzesi",
+      -51.728224,
+      -72.508579,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Milodón Mağarası",
+      -51.565259,
+      -72.619225,
+      "Mağara · Puerto Natales Tarih Müzesi ile arası arabayla 26,1 km."
+     ],
+     [
+      "Bories Soğuk Hava Fabrikası",
+      -51.692673,
+      -72.534395,
+      "Müze · Milodón Mağarası ile arası arabayla 21,8 km."
+     ],
+     [
+      "Galpón Patagonia Kültür Merkezi",
+      -51.723841,
+      -72.51003,
+      "Gezi noktası · Puerto Natales Tarih Müzesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "Última Esperanza Anıtı",
+      -51.68115,
+      -72.646028,
+      "Anıt · Puerto Natales Tarih Müzesi ile kuş uçuşu yaklaşık 10,8 km mesafede."
+     ],
+     [
+      "Milodón Heykeli",
+      -51.720978,
+      -72.507566,
+      "Anıt · Milodón Mağarası ile arası arabayla 24,7 km."
+     ],
+     [
+      "María Auxiliadora Kilisesi, Puerto Natales",
+      -51.72707,
+      -72.505287,
+      "İbadethane · Puerto Natales Tarih Müzesi ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Asador Patagonico",
+      -51.726107,
+      -72.505107,
+      "Restoran · Puerto Natales Tarih Müzesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Angélicas",
+      -51.727503,
+      -72.504707,
+      "Restoran · Puerto Natales Tarih Müzesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "La Picada de Carlitos",
+      -51.728476,
+      -72.502918,
+      "Restoran · Puerto Natales Tarih Müzesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Wild",
+      -51.727406,
+      -72.503833,
+      "Restoran · Puerto Natales Tarih Müzesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Espacio Ñandú",
+      -51.726851,
+      -72.504872,
+      "Restoran · Puerto Natales Tarih Müzesi ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Patagonia Dulce",
+      -51.727776,
+      -72.509974,
+      "Kafe · Puerto Natales Tarih Müzesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Helados Hechos en Casa",
+      -51.726619,
+      -72.504038,
+      "Dondurmacı · Puerto Natales Tarih Müzesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Café y Panadería La Unión",
+      -51.72823,
+      -72.506605,
+      "Kafe · Puerto Natales Tarih Müzesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "La Crepería",
+      -51.728055,
+      -72.509748,
+      "Kafe · Puerto Natales Tarih Müzesi ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eski İskele Seyir Noktası, Puerto Natales",
+      -51.724043,
+      -72.510964,
+      "Seyir noktası · Puerto Natales Tarih Müzesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Dorotea Tepesi",
+      -51.680878,
+      -72.438012,
+      "Seyir noktası · Milodón Mağarası ile kuş uçuşu yaklaşık 17,9 km mesafede."
+     ],
+     [
+      "Şeytanın Sandalyesi, Puerto Natales",
+      -51.576507,
+      -72.599936,
+      "Seyir noktası · Milodón Mağarası ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Paleolago Seyir Noktası",
+      -51.564984,
+      -72.618773,
+      "Seyir noktası · Milodón Mağarası ile arası yürüyerek 980 m."
+     ],
+     [
+      "Última Esperanza Fiyordu Seyir Noktası",
+      -51.566189,
+      -72.617675,
+      "Seyir noktası · Milodón Mağarası ile arası yürüyerek 590 m."
+     ],
+     [
+      "Ballena Tepesi Seyir Noktası",
+      -51.688906,
+      -72.652857,
+      "Seyir noktası · Puerto Natales Tarih Müzesi ile kuş uçuşu yaklaşık 10,9 km mesafede."
+     ],
+     [
+      "Kosten Seyir Noktası",
+      -51.731072,
+      -72.489159,
+      "Seyir noktası · Puerto Natales Tarih Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Orta Mağara, Puerto Natales",
+      -51.569969,
+      -72.602593,
+      "Mağara · Milodón Mağarası ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Puerto Natales Ana Meydanı",
+      -51.726292,
+      -72.506236,
+      "Park · Puerto Natales Tarih Müzesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Costanera Parkı, Puerto Natales",
+      -51.735298,
+      -72.50759,
+      "Park · Puerto Natales Tarih Müzesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mandala",
+      -51.728031,
+      -72.508117,
+      "Hediyelik eşya · Puerto Natales Tarih Müzesi ile arası yürüyerek 40 m."
+     ],
+     [
+      "Casa Orígenes de la Patagonia",
+      -51.728116,
+      -72.510217,
+      "Hediyelik eşya · Puerto Natales Tarih Müzesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Puerto Natales Üretici Pazarı",
+      -51.725634,
+      -72.501617,
+      "Pazar · Puerto Natales Tarih Müzesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Ex Libris",
+      -51.728262,
+      -72.50189,
+      "Kitapçı · Puerto Natales Tarih Müzesi ile arası yürüyerek 560 m."
      ]
     ]
    ]

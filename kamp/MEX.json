@@ -6,5 +6,6 @@
 {"name": "CAMPAMENTO HUERTO CHOLUL", "kind": "Kamp", "at": [21.04807, -89.55738], "near": {"Mérida": 11.1}, "yol": {"Mérida": 12.8}},
 {"name": "Trailer Park Camping", "kind": "Karavan", "at": [21.21202, -86.80351], "near": {"Cancún": 6.3}, "yol": {"Cancún": 7.3}},
 {"name": "Camping Chávez Tulum", "kind": "Kamp", "at": [20.14868, -87.45945], "near": {"Tulum": 6.9}, "yol": {"Tulum": 8.9}},
-{"name": "Las Canastas", "kind": "Kamp", "at": [16.73371, -92.60367], "near": {"San Cristóbal de las Casas": 3.6}, "yol": {"San Cristóbal de las Casas": 5.0}}
+{"name": "Las Canastas", "kind": "Kamp", "at": [16.73371, -92.60367], "near": {"San Cristóbal de las Casas": 3.6}, "yol": {"San Cristóbal de las Casas": 5.0}},
+{"name": "San Miguel RV Park", "kind": "Kamp ve karavan", "at": [20.90712, -100.74903], "near": {"San Miguel de Allende": 1.0}, "yol": {"San Miguel de Allende": 1.5}}
 ]

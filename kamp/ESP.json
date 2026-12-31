@@ -64,5 +64,19 @@
 {"name": "Camper Park Amencer Santiago", "kind": "Karavan", "at": [42.89445, -8.52465], "near": {"Santiago de Compostela": 2.2}, "yol": {"Santiago de Compostela": 2.9}},
 {"name": "Camping San Marcos", "kind": "Kamp ve karavan", "at": [42.89114, -8.4753], "near": {"Santiago de Compostela": 5.7}, "yol": {"Santiago de Compostela": 7.9}},
 {"name": "Área dos Salgueiriños", "kind": "Karavan", "at": [42.89458, -8.53305], "near": {"Santiago de Compostela": 1.8}, "yol": {"Santiago de Compostela": 2.5}},
-{"name": "Lavacolla Camper Park", "kind": "Karavan", "at": [42.89285, -8.482], "near": {"Santiago de Compostela": 5.2}, "yol": {"Santiago de Compostela": 6.5}}
+{"name": "Lavacolla Camper Park", "kind": "Karavan", "at": [42.89285, -8.482], "near": {"Santiago de Compostela": 5.2}, "yol": {"Santiago de Compostela": 6.5}},
+{"name": "Camping Acueducto", "kind": "Kamp ve karavan", "at": [40.93241, -4.08998], "near": {"Segovia": 3.5}, "yol": {"Segovia": 7.5}},
+{"name": "Área de Autocaravanas de Segovia", "kind": "Karavan", "at": [40.9407, -4.10788], "near": {"Segovia": 1.7}, "yol": {"Segovia": 2.4}},
+{"name": "Área de Autocaravanas El Sotillo", "kind": "Karavan", "at": [40.95874, -4.09941], "near": {"Segovia": 2.3}, "yol": {"Segovia": 3.5}},
+{"name": "Àrea d’Autocaravanes La Devesa", "kind": "Karavan", "at": [41.98394, 2.81408], "near": {"Girona": 0.9}, "yol": {"Girona": 2.0}},
+{"name": "Àrea d’Autocaravanes de Quart", "kind": "Karavan", "at": [41.93963, 2.83922], "near": {"Girona": 5.3}, "yol": {"Girona": 8.0}},
+{"name": "Càmping El Llac", "kind": "Kamp", "at": [42.1205, 2.74511], "near": {"Girona": 16.4}, "yol": {"Girona": 21.1}},
+{"name": "Càmping Rural Montori", "kind": "Kamp", "at": [42.03102, 3.02979], "near": {"Girona": 17.7}, "yol": {"Girona": 25.3}},
+{"name": "Camping El Sur", "kind": "Kamp ve karavan", "at": [36.72094, -5.17238], "near": {"Ronda": 2.2}, "yol": {"Ronda": 2.7}},
+{"name": "Área de Autocaravanas Ronda", "kind": "Karavan", "at": [36.75236, -5.14764], "near": {"Ronda": 2.1}, "yol": {"Ronda": 2.7}},
+{"name": "Camping El Cortijo", "kind": "Kamp", "at": [36.78311, -5.11735], "near": {"Ronda": 6.4}, "yol": {"Ronda": 7.1}},
+{"name": "Camping La Playa Ibiza", "kind": "Kamp", "at": [38.99115, 1.57548], "near": {"İbiza": 15.2}, "yol": {"İbiza": 19.5}},
+{"name": "Camping Cala Nova", "kind": "Kamp", "at": [39.00757, 1.57945], "near": {"İbiza": 16.6}, "yol": {"İbiza": 20.4}},
+{"name": "Camping San Antonio", "kind": "Kamp", "at": [38.97731, 1.31105], "near": {"İbiza": 13.2}, "yol": {"İbiza": 15.3}},
+{"name": "Camping Cala Bassa", "kind": "Kamp", "at": [38.96346, 1.24149], "near": {"İbiza": 17.8}, "yol": {"İbiza": 24.9}}
 ]

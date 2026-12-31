@@ -3074,5 +3074,589 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Kamakura",
+  "about": "Büyük Buda’sı, ormandaki tapınakları ve sörf kumsallarıyla Tokyo’dan bir saat uzaktaki eski başkent.",
+  "tour": [
+   "Tsurugaoka Hachimangu Mabedi",
+   "Kamakura Büyük Buda"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tsurugaoka Hachimangu Mabedi",
+      35.32504,
+      139.556072,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kamakura Büyük Buda",
+      35.316531,
+      139.53572,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Hase-dera Tapınağı",
+      35.312366,
+      139.533319,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Hokoku-ji Tapınağı",
+      35.319611,
+      139.568782,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Kencho-ji Tapınağı",
+      35.332106,
+      139.556068,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Engaku-ji Tapınağı",
+      35.337936,
+      139.54782,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Zeniarai Benten Mabedi",
+      35.325679,
+      139.54222,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Sugimoto-dera Tapınağı",
+      35.322629,
+      139.567441,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kamakura Ulusal Hazineler Müzesi",
+      35.324672,
+      139.557014,
+      "Müze · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Kamakura Edebiyat Müzesi",
+      35.315263,
+      139.539012,
+      "Müze · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Meigetsu-in Tapınağı",
+      35.334862,
+      139.551642,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Sasuke Inari Mabedi",
+      35.324354,
+      139.539191,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Jochi-ji Tapınağı",
+      35.333453,
+      139.546382,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Myohon-ji Tapınağı",
+      35.317179,
+      139.557226,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Kamakura-gu Mabedi",
+      35.325935,
+      139.566721,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Goryo Mabedi",
+      35.311232,
+      139.532844,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Egara Tenjin Mabedi",
+      35.325734,
+      139.564252,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Kamakura Tarih ve Kültür Müzesi",
+      35.322418,
+      139.547544,
+      "Müze · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Jufuku-ji Tapınağı",
+      35.324322,
+      139.550109,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Zuisen-ji Tapınağı",
+      35.327445,
+      139.575119,
+      "İbadethane · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Rooftops Burger",
+      35.319483,
+      139.551251,
+      "Restoran · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Ashinaya",
+      35.317846,
+      139.551164,
+      "Restoran · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Bistrot Orange",
+      35.317626,
+      139.549594,
+      "Restoran · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Osteria Gioia",
+      35.319974,
+      139.550206,
+      "Restoran · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chocolate Bank",
+      35.318461,
+      139.549788,
+      "Kafe · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Kamakura Caster",
+      35.319074,
+      139.551323,
+      "Kafe · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Cha Bakka Tea Parks",
+      35.318397,
+      139.549664,
+      "Kafe · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "310CAFE",
+      35.31721,
+      139.549418,
+      "Kafe · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Yuigahama Plajı",
+      35.309195,
+      139.540527,
+      "Plaj · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Slam Dunk Hemzemin Geçidi",
+      35.306601,
+      139.502092,
+      "Seyir noktası · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Enoshima Adası",
+      35.30034,
+      139.479845,
+      "Seyir noktası · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 9,1 km."
+     ],
+     [
+      "Inamuragasaki Burnu",
+      35.302459,
+      139.524957,
+      "Seyir noktası · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Zaimokuza Plajı",
+      35.304849,
+      139.550547,
+      "Plaj · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Shichirigahama Kıyısı",
+      35.303993,
+      139.514066,
+      "Plaj · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Genjiyama Parkı",
+      35.32623,
+      139.544516,
+      "Park · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kamakura Sahil Parkı",
+      35.309936,
+      139.543969,
+      "Park · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Hokoku-ji Bambu Bahçesi",
+      35.319716,
+      139.568747,
+      "Bahçe · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Komachi Çarşısı",
+      35.320776,
+      139.551961,
+      "Alışveriş · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Shimamori Bookstore",
+      35.318775,
+      139.552196,
+      "Kitapçı · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Kamakura Çiftçi Pazarı",
+      35.317103,
+      139.551065,
+      "Pazar · Tsurugaoka Hachimangu Mabedi ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nagoya",
+  "about": "Altın balıklı kalesi, sanayi müzeleri ve kendine özgü mutfağıyla Tokyo ile Osaka arasındaki büyük kent.",
+  "tour": [
+   "Nagoya Kalesi",
+   "Honmaru Sarayı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nagoya Kalesi",
+      35.18462,
+      136.900236,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Honmaru Sarayı",
+      35.184877,
+      136.899764,
+      "Tarihî yapı · Nagoya Kalesi ile arası yürüyerek 50 m."
+     ],
+     [
+      "Atsuta Mabedi",
+      35.125579,
+      136.909019,
+      "İbadethane · Nagoya Kalesi ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Tokugawa Sanat Müzesi",
+      35.183686,
+      136.933102,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Toyota Sanayi ve Teknoloji Müzesi",
+      35.182712,
+      136.876575,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Osu Kannon Tapınağı",
+      35.159635,
+      136.899341,
+      "İbadethane · Nagoya Kalesi ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Nagoya Bilim Müzesi",
+      35.164919,
+      136.899732,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Nagoya Kent Sanat Müzesi",
+      35.163915,
+      136.900978,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "SCMaglev Demiryolu Parkı",
+      35.048873,
+      136.851206,
+      "Müze · Atsuta Mabedi ile arası arabayla 13,1 km."
+     ],
+     [
+      "Noritake Müzesi",
+      35.178645,
+      136.879884,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Nagoya Limanı Akvaryumu",
+      35.09097,
+      136.878033,
+      "Müze · Atsuta Mabedi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Yamazaki Mazak Müzesi",
+      35.171057,
+      136.919896,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Futaba Konağı Müzesi",
+      35.180403,
+      136.918731,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Nagoya Kılıç Müzesi",
+      35.163254,
+      136.902807,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Nagoya Elektrik Müzesi",
+      35.167755,
+      136.899207,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Nagoya Toshogu Mabedi",
+      35.177543,
+      136.899303,
+      "İbadethane · Nagoya Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Nittai-ji Tapınağı",
+      35.171576,
+      136.95502,
+      "İbadethane · Nagoya Kalesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Aichi Havacılık Müzesi",
+      35.247386,
+      136.925012,
+      "Müze · Nagoya Kalesi ile arası yürüyerek 9,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Misokatsu Yabaton",
+      35.161671,
+      136.906228,
+      "Restoran · Nagoya Kalesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Atsuta Horaiken",
+      35.120145,
+      136.906895,
+      "Restoran · Atsuta Mabedi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Maizurukan",
+      35.170044,
+      136.903064,
+      "Restoran · Nagoya Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Trattoria Shigeta",
+      35.170519,
+      136.901534,
+      "Restoran · Nagoya Kalesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kannon Coffee",
+      35.167927,
+      136.899349,
+      "Kafe · Nagoya Kalesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Nagonoya",
+      35.176289,
+      136.891631,
+      "Kafe · Nagoya Kalesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Komeda",
+      35.143418,
+      136.914534,
+      "Kafe · Atsuta Mabedi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Gallery Café Blanka",
+      35.17586,
+      136.89359,
+      "Kafe · Nagoya Kalesi ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mirai Kulesi",
+      35.172297,
+      136.908334,
+      "Seyir noktası · Nagoya Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Oasis 21",
+      35.171025,
+      136.909661,
+      "Seyir noktası · Nagoya Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Sky Promenade",
+      35.170249,
+      136.885123,
+      "Seyir noktası · Nagoya Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Shikemichi Eski Sokağı",
+      35.174975,
+      136.892388,
+      "Seyir noktası · Nagoya Kalesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tokugawa Bahçesi",
+      35.184352,
+      136.932892,
+      "Bahçe · Nagoya Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Hisaya Odori Parkı",
+      35.170287,
+      136.908512,
+      "Park · Nagoya Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Higashiyama Hayvanat ve Botanik Bahçesi",
+      35.156302,
+      136.981061,
+      "Hayvanat bahçesi · Atsuta Mabedi ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "Meijo Parkı",
+      35.188493,
+      136.901789,
+      "Park · Nagoya Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Shirotori Bahçesi",
+      35.125879,
+      136.900791,
+      "Bahçe · Atsuta Mabedi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Noritake Bahçesi",
+      35.179489,
+      136.881293,
+      "Bahçe · Nagoya Kalesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Shirakawa Parkı",
+      35.164109,
+      136.900031,
+      "Park · Nagoya Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Tsuruma Parkı",
+      35.154935,
+      136.919887,
+      "Park · Atsuta Mabedi ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Osu Çarşısı",
+      35.159359,
+      136.901099,
+      "Alışveriş · Nagoya Kalesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Matsuzakaya",
+      35.165305,
+      136.907906,
+      "Alışveriş merkezi · Nagoya Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Yanagibashi Merkez Pazarı",
+      35.16993,
+      136.888124,
+      "Pazar · Nagoya Kalesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Maruzen",
+      35.16719,
+      136.905631,
+      "Kitapçı · Nagoya Kalesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

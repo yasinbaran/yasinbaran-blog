@@ -2,5 +2,8 @@
 {"name": "El Bosque Hostal & Campsite", "kind": "Kamp ve karavan", "at": [6.22934, -75.49002], "near": {"Medellín": 9.5}, "yol": {"Medellín": 18.2}},
 {"name": "Centro campestre mi Bohio", "kind": "Kamp", "at": [3.66299, -76.52577], "near": {"Cali": 23.6}, "yol": {"Cali": 33.6}},
 {"name": "Lucys camping", "kind": "Kamp", "at": [11.26975, -74.19082], "near": {"Santa Marta": 3.7}, "yol": {"Santa Marta": 5.7}},
-{"name": "Camping Cantamar", "kind": "Kamp", "at": [11.19161, -74.22959], "near": {"Santa Marta": 6.1}, "yol": {"Santa Marta": 7.9}}
+{"name": "Camping Cantamar", "kind": "Kamp", "at": [11.19161, -74.22959], "near": {"Santa Marta": 6.1}, "yol": {"Santa Marta": 7.9}},
+{"name": "Camping Monteroca", "kind": "Kamp", "at": [4.64387, -75.58426], "near": {"Salento": 1.7}, "yol": {"Salento": 3.7}},
+{"name": "Camping La Serrana", "kind": "Kamp ve karavan", "at": [4.63011, -75.58257], "near": {"Salento": 1.6}, "yol": {"Salento": 2.3}},
+{"name": "Camping Santa Rita", "kind": "Kamp", "at": [4.65692, -75.57316], "near": {"Salento": 2.2}, "yol": {"Salento": 6.0}}
 ]

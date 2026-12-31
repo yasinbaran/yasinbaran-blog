@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Île Sainte-Marguerite</name><desc>Rotanın kesintisiz ana bölümü. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Île Sainte-Marguerite</name><src>https://www.openstreetmap.org/relation/13495176</src><trkseg>
+<trkpt lat="43.52111" lon="7.04580"/>
+<trkpt lat="43.51806" lon="7.04835"/>
+<trkpt lat="43.51804" lon="7.04910"/>
+<trkpt lat="43.51797" lon="7.04941"/>
+<trkpt lat="43.51782" lon="7.04957"/>
+<trkpt lat="43.51633" lon="7.04954"/>
+<trkpt lat="43.51597" lon="7.04802"/>
+<trkpt lat="43.51594" lon="7.04771"/>
+<trkpt lat="43.51624" lon="7.04449"/>
+<trkpt lat="43.51627" lon="7.04307"/>
+<trkpt lat="43.51670" lon="7.04216"/>
+<trkpt lat="43.51692" lon="7.04100"/>
+<trkpt lat="43.51719" lon="7.04076"/>
+<trkpt lat="43.51791" lon="7.03877"/>
+<trkpt lat="43.51841" lon="7.03703"/>
+<trkpt lat="43.51824" lon="7.03649"/>
+<trkpt lat="43.51826" lon="7.03630"/>
+<trkpt lat="43.51843" lon="7.03595"/>
+<trkpt lat="43.51839" lon="7.03495"/>
+<trkpt lat="43.51855" lon="7.03478"/>
+<trkpt lat="43.51903" lon="7.03477"/>
+<trkpt lat="43.51972" lon="7.03453"/>
+<trkpt lat="43.52111" lon="7.03337"/>
+<trkpt lat="43.52130" lon="7.03306"/>
+<trkpt lat="43.52182" lon="7.03296"/>
+<trkpt lat="43.52222" lon="7.03319"/>
+<trkpt lat="43.52235" lon="7.03343"/>
+<trkpt lat="43.52236" lon="7.03384"/>
+<trkpt lat="43.52224" lon="7.03445"/>
+<trkpt lat="43.52232" lon="7.03455"/>
+<trkpt lat="43.52201" lon="7.03527"/>
+<trkpt lat="43.52175" lon="7.03692"/>
+<trkpt lat="43.52160" lon="7.03712"/>
+<trkpt lat="43.52155" lon="7.03744"/>
+<trkpt lat="43.52164" lon="7.03773"/>
+<trkpt lat="43.52186" lon="7.03921"/>
+<trkpt lat="43.52187" lon="7.03932"/>
+<trkpt lat="43.52176" lon="7.03932"/>
+<trkpt lat="43.52210" lon="7.04016"/>
+<trkpt lat="43.52212" lon="7.04049"/>
+<trkpt lat="43.52271" lon="7.04214"/>
+<trkpt lat="43.52252" lon="7.04222"/>
+<trkpt lat="43.52185" lon="7.04317"/>
+<trkpt lat="43.52170" lon="7.04433"/>
+<trkpt lat="43.52111" lon="7.04580"/>
+</trkseg></trk>
+</gpx>

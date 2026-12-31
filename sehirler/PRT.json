@@ -1752,5 +1752,547 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Faro",
+  "about": "Surlu eski kenti ve kum adalarıyla dolu lagünüyle Algarve’nin giriş kapısı.",
+  "tour": [
+   "Faro Katedrali",
+   "Carmo Kilisesi, Faro"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Faro Katedrali",
+      37.013333,
+      -7.934678,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Arco da Vila Kapısı",
+      37.01466,
+      -7.934822,
+      "Tarihî yapı · Faro Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Faro Belediye Müzesi",
+      37.012948,
+      -7.933838,
+      "Müze · Faro Katedrali ile arası yürüyerek 240 m."
+     ],
+     [
+      "Carmo Kilisesi, Faro",
+      37.020203,
+      -7.934726,
+      "İbadethane · Faro Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Faro Kemik Şapeli",
+      37.020376,
+      -7.934803,
+      "İbadethane · Faro Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Arco do Repouso Kapısı",
+      37.013444,
+      -7.933059,
+      "Tarihî yapı · Faro Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Milreu Roma Kalıntıları",
+      37.09524,
+      -7.904002,
+      "Tarihî kalıntılar · Faro Katedrali ile arası arabayla 11,5 km."
+     ],
+     [
+      "Algarve Bölge Müzesi",
+      37.016095,
+      -7.931022,
+      "Müze · Faro Katedrali ile arası yürüyerek 780 m."
+     ],
+     [
+      "São Pedro Kilisesi, Faro",
+      37.018707,
+      -7.934598,
+      "İbadethane · Faro Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "Faro Bilim Merkezi",
+      37.013305,
+      -7.936135,
+      "Müze · Faro Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Misericórdia Kilisesi, Faro",
+      37.014942,
+      -7.934487,
+      "İbadethane · Faro Katedrali ile arası yürüyerek 380 m."
+     ],
+     [
+      "Belmarço Köşkü",
+      37.01409,
+      -7.932902,
+      "Müze · Faro Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "Porta Nova Kapısı",
+      37.012602,
+      -7.935628,
+      "Tarihî yapı · Faro Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "Lethes Tiyatrosu",
+      37.018357,
+      -7.931764,
+      "Tarihî yapı · Faro Katedrali ile arası yürüyerek 890 m."
+     ],
+     [
+      "Faro Denizcilik Müzesi",
+      37.016373,
+      -7.937518,
+      "Müze · Faro Katedrali ile arası yürüyerek 740 m."
+     ],
+     [
+      "São Francisco Kilisesi, Faro",
+      37.012786,
+      -7.930828,
+      "İbadethane · Faro Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Olhão Belediye Müzesi",
+      37.025981,
+      -7.841026,
+      "Müze · Faro Katedrali ile arası arabayla 11,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aliança",
+      37.016134,
+      -7.934586,
+      "Restoran · Faro Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Taberna Modesto",
+      37.012093,
+      -7.934411,
+      "Restoran · Faro Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "A do Pinto",
+      37.015908,
+      -7.93293,
+      "Restoran · Faro Katedrali ile arası yürüyerek 610 m."
+     ],
+     [
+      "Restaurante Cidade Velha",
+      37.01362,
+      -7.934416,
+      "Restoran · Faro Katedrali ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pastelaria Gardy",
+      37.016096,
+      -7.932842,
+      "Fırın · Faro Katedrali ile arası yürüyerek 650 m."
+     ],
+     [
+      "Gelataria Welwitschia",
+      37.015413,
+      -7.931973,
+      "Dondurmacı · Faro Katedrali ile arası yürüyerek 630 m."
+     ],
+     [
+      "Chelsea",
+      37.015823,
+      -7.933305,
+      "Dondurmacı · Faro Katedrali ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Santa Maria Burnu",
+      36.959691,
+      -7.889608,
+      "Seyir noktası · Faro’dan tekneyle gidilir."
+     ],
+     [
+      "Faro Plajı",
+      37.000255,
+      -7.984449,
+      "Plaj · Faro Katedrali ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Ilha Deserta Plajı",
+      36.963305,
+      -7.878696,
+      "Plaj · Faro’dan tekneyle gidilir."
+     ],
+     [
+      "Santa Maria Deniz Feneri",
+      36.974584,
+      -7.864598,
+      "Deniz feneri · Faro’dan tekneyle gidilir."
+     ],
+     [
+      "Santo António Seyir Noktası, Faro",
+      37.019439,
+      -7.920333,
+      "Seyir noktası · Faro Katedrali ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Faro Marinası",
+      37.01524,
+      -7.935371,
+      "Su kıyısı · Faro Katedrali ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Manuel Bívar Bahçesi",
+      37.015419,
+      -7.935093,
+      "Bahçe · Faro Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "João de Deus Parkı",
+      37.015123,
+      -7.926755,
+      "Park · Faro Katedrali ile arası yürüyerek 990 m."
+     ],
+     [
+      "Faro Nehir Kıyısı Parkı",
+      37.025917,
+      -7.947649,
+      "Park · Faro Katedrali ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Ria Formosa Doğa Parkı",
+      37.0337,
+      -7.8207,
+      "Park · Olhão Belediye Müzesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Faro Belediye Pazarı",
+      37.020062,
+      -7.928077,
+      "Pazar · Faro Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Retalhos de Portugal",
+      37.015271,
+      -7.934708,
+      "Hediyelik eşya · Faro Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Olhão Pazarı",
+      37.023916,
+      -7.840698,
+      "Pazar · Olhão Belediye Müzesi ile arası yürüyerek 290 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cascais",
+  "about": "Küçük kumsalları, deniz fenerleri ve dalgalı Guincho kıyısıyla Lizbon’un yazlık kasabası.",
+  "tour": [
+   "Cascais Kalesi",
+   "Santa Marta Deniz Feneri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cascais Kalesi",
+      38.693651,
+      -9.41914,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Paula Rego Müzesi",
+      38.69522,
+      -9.424113,
+      "Müze · Cascais Kalesi ile arası yürüyerek 850 m."
+     ],
+     [
+      "Santa Marta Deniz Feneri",
+      38.690569,
+      -9.421187,
+      "Deniz feneri · Cascais Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Condes de Castro Guimarães Müzesi",
+      38.692084,
+      -9.421686,
+      "Müze · Cascais Kalesi ile arası yürüyerek 820 m."
+     ],
+     [
+      "Santa Maria Evi, Cascais",
+      38.691095,
+      -9.421351,
+      "Müze · Cascais Kalesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Cascais Deniz Müzesi",
+      38.695064,
+      -9.42343,
+      "Müze · Cascais Kalesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Cascais Kasaba Müzesi",
+      38.696772,
+      -9.420758,
+      "Müze · Cascais Kalesi ile arası yürüyerek 720 m."
+     ],
+     [
+      "Cascais Kültür Merkezi",
+      38.693934,
+      -9.421421,
+      "Müze · Cascais Kalesi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Portekiz Müziği Müzesi",
+      38.710078,
+      -9.405258,
+      "Müze · Cascais Kalesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Sürgün Mekânları Müzesi, Estoril",
+      38.70357,
+      -9.396264,
+      "Müze · Cascais Kalesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Cascais Ana Kilisesi",
+      38.695169,
+      -9.420925,
+      "İbadethane · Cascais Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Seixas Sarayı",
+      38.697541,
+      -9.418658,
+      "Tarihî yapı · Cascais Kalesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Poço Velho Mağaraları",
+      38.700416,
+      -9.421319,
+      "Mağara · Cascais Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Casa Sommer",
+      38.695053,
+      -9.421714,
+      "Müze · Cascais Kalesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "São Julião da Barra Kalesi",
+      38.674213,
+      -9.325208,
+      "Tarihî yapı · Cascais Kalesi ile arası arabayla 16,9 km."
+     ],
+     [
+      "Casino Estoril",
+      38.7072,
+      -9.397438,
+      "Gezi noktası · Cascais Kalesi ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casa dos Pescadores",
+      38.69598,
+      -9.422499,
+      "Restoran · Cascais Kalesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Tasca da Vila",
+      38.698352,
+      -9.420887,
+      "Restoran · Cascais Kalesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Manolo dos Frangos",
+      38.698387,
+      -9.420522,
+      "Restoran · Cascais Kalesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Bistro 19",
+      38.697027,
+      -9.421088,
+      "Restoran · Cascais Kalesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Mana",
+      38.697873,
+      -9.421981,
+      "Restoran · Cascais Kalesi ile arası yürüyerek 850 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Santini",
+      38.698554,
+      -9.420148,
+      "Dondurmacı · Cascais Kalesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Manteigaria",
+      38.699864,
+      -9.418806,
+      "Fırın · Cascais Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Bonjour",
+      38.715791,
+      -9.414685,
+      "Fırın · Cascais Kalesi ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Boca do Inferno",
+      38.691122,
+      -9.430861,
+      "Seyir noktası · Cascais Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Guincho Plajı",
+      38.732939,
+      -9.473052,
+      "Plaj · Cascais Kalesi ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Rainha Plajı",
+      38.699051,
+      -9.418075,
+      "Plaj · Cascais Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Duquesa Plajı",
+      38.700732,
+      -9.414948,
+      "Plaj · Cascais Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Guia Deniz Feneri, Cascais",
+      38.695611,
+      -9.446409,
+      "Deniz feneri · Cascais Kalesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Tamariz Plajı",
+      38.702694,
+      -9.399405,
+      "Plaj · Cascais Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Poça Plajı",
+      38.701863,
+      -9.391728,
+      "Plaj · Cascais Kalesi ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Marechal Carmona Parkı",
+      38.692901,
+      -9.422853,
+      "Park · Cascais Kalesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Palmela Parkı",
+      38.704971,
+      -9.413056,
+      "Park · Cascais Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Ribeira das Vinhas Yolu",
+      38.730694,
+      -9.43373,
+      "Park · Cascais Kalesi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Quinta da Marinha",
+      38.701889,
+      -9.456202,
+      "Doğa alanı · Cascais Kalesi ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cascais Belediye Pazarı",
+      38.702185,
+      -9.421566,
+      "Pazar · Cascais Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Déjà Lu",
+      38.694093,
+      -9.419549,
+      "Kitapçı · Cascais Kalesi ile arası yürüyerek 60 m."
+     ],
+     [
+      "Livraria Galileu",
+      38.699548,
+      -9.419272,
+      "Kitapçı · Cascais Kalesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

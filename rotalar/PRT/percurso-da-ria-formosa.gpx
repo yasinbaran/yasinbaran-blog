@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Percurso da Ria Formosa</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Percurso da Ria Formosa</name><src>https://www.openstreetmap.org/relation/11190399</src><trkseg>
+<trkpt lat="37.01788" lon="-7.99688"/>
+<trkpt lat="37.03066" lon="-7.99726"/>
+<trkpt lat="37.03084" lon="-7.99693"/>
+<trkpt lat="37.03460" lon="-7.98713"/>
+<trkpt lat="37.03479" lon="-7.98681"/>
+<trkpt lat="37.03482" lon="-7.98650"/>
+<trkpt lat="37.03472" lon="-7.98622"/>
+<trkpt lat="37.03384" lon="-7.98554"/>
+<trkpt lat="37.03374" lon="-7.98539"/>
+<trkpt lat="37.03372" lon="-7.98515"/>
+<trkpt lat="37.03388" lon="-7.98465"/>
+<trkpt lat="37.03409" lon="-7.98429"/>
+<trkpt lat="37.03430" lon="-7.98415"/>
+<trkpt lat="37.03485" lon="-7.98395"/>
+<trkpt lat="37.03512" lon="-7.98368"/>
+<trkpt lat="37.03526" lon="-7.98338"/>
+<trkpt lat="37.03542" lon="-7.98284"/>
+<trkpt lat="37.03544" lon="-7.98089"/>
+<trkpt lat="37.03541" lon="-7.98065"/>
+<trkpt lat="37.03528" lon="-7.98047"/>
+<trkpt lat="37.03501" lon="-7.98026"/>
+<trkpt lat="37.03477" lon="-7.98025"/>
+<trkpt lat="37.03443" lon="-7.98001"/>
+<trkpt lat="37.02940" lon="-7.97494"/>
+</trkseg></trk>
+</gpx>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>National Cycle Route 20: Pyecombe – Brighton</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>National Cycle Route 20: Pyecombe – Brighton</name><src>https://www.openstreetmap.org/relation/11507779</src><trkseg>
+<trkpt lat="50.89771" lon="-0.16750"/>
+<trkpt lat="50.89696" lon="-0.16599"/>
+<trkpt lat="50.89597" lon="-0.16468"/>
+<trkpt lat="50.89483" lon="-0.16355"/>
+<trkpt lat="50.89410" lon="-0.16308"/>
+<trkpt lat="50.89384" lon="-0.16305"/>
+<trkpt lat="50.89272" lon="-0.16332"/>
+<trkpt lat="50.89091" lon="-0.16329"/>
+<trkpt lat="50.88974" lon="-0.16347"/>
+<trkpt lat="50.88888" lon="-0.16380"/>
+<trkpt lat="50.88538" lon="-0.16550"/>
+<trkpt lat="50.88381" lon="-0.16590"/>
+<trkpt lat="50.88200" lon="-0.16595"/>
+<trkpt lat="50.88089" lon="-0.16578"/>
+<trkpt lat="50.87910" lon="-0.16524"/>
+<trkpt lat="50.87740" lon="-0.16462"/>
+<trkpt lat="50.87634" lon="-0.16407"/>
+<trkpt lat="50.87511" lon="-0.16318"/>
+<trkpt lat="50.87353" lon="-0.16176"/>
+<trkpt lat="50.87221" lon="-0.16078"/>
+<trkpt lat="50.87201" lon="-0.16143"/>
+<trkpt lat="50.87029" lon="-0.15996"/>
+<trkpt lat="50.86993" lon="-0.15944"/>
+<trkpt lat="50.86925" lon="-0.15906"/>
+<trkpt lat="50.86876" lon="-0.15890"/>
+<trkpt lat="50.86845" lon="-0.15898"/>
+<trkpt lat="50.86806" lon="-0.15938"/>
+<trkpt lat="50.86766" lon="-0.16019"/>
+<trkpt lat="50.86683" lon="-0.15925"/>
+<trkpt lat="50.86673" lon="-0.15935"/>
+<trkpt lat="50.86682" lon="-0.15944"/>
+<trkpt lat="50.86698" lon="-0.15941"/>
+<trkpt lat="50.86683" lon="-0.15925"/>
+<trkpt lat="50.86733" lon="-0.15792"/>
+<trkpt lat="50.86740" lon="-0.15691"/>
+<trkpt lat="50.86745" lon="-0.15688"/>
+<trkpt lat="50.86745" lon="-0.15675"/>
+<trkpt lat="50.86734" lon="-0.15674"/>
+<trkpt lat="50.86739" lon="-0.15730"/>
+<trkpt lat="50.86733" lon="-0.15558"/>
+<trkpt lat="50.86564" lon="-0.15332"/>
+<trkpt lat="50.86569" lon="-0.15323"/>
+<trkpt lat="50.86558" lon="-0.15308"/>
+<trkpt lat="50.86504" lon="-0.15248"/>
+<trkpt lat="50.86471" lon="-0.15222"/>
+<trkpt lat="50.86382" lon="-0.15191"/>
+<trkpt lat="50.85974" lon="-0.15201"/>
+<trkpt lat="50.85877" lon="-0.15235"/>
+<trkpt lat="50.85619" lon="-0.15409"/>
+<trkpt lat="50.85665" lon="-0.15395"/>
+<trkpt lat="50.85689" lon="-0.15378"/>
+<trkpt lat="50.85699" lon="-0.15358"/>
+</trkseg></trk>
+</gpx>
