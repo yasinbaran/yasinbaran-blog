@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Heiligenberg: bazilika turu</name><desc>Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Heiligenberg: bazilika turu</name><src>https://www.openstreetmap.org/relation/9235014</src><trkseg>
+<trkpt lat="49.42096" lon="8.70560"/>
+<trkpt lat="49.42079" lon="8.70550"/>
+<trkpt lat="49.42021" lon="8.70478"/>
+<trkpt lat="49.41986" lon="8.70401"/>
+<trkpt lat="49.41968" lon="8.70392"/>
+<trkpt lat="49.41966" lon="8.70404"/>
+<trkpt lat="49.41952" lon="8.70418"/>
+<trkpt lat="49.41969" lon="8.70458"/>
+<trkpt lat="49.41984" lon="8.70546"/>
+<trkpt lat="49.42023" lon="8.70691"/>
+<trkpt lat="49.42072" lon="8.70711"/>
+<trkpt lat="49.42155" lon="8.70648"/>
+<trkpt lat="49.42204" lon="8.70645"/>
+<trkpt lat="49.42232" lon="8.70647"/>
+<trkpt lat="49.42256" lon="8.70665"/>
+<trkpt lat="49.42335" lon="8.70686"/>
+<trkpt lat="49.42370" lon="8.70707"/>
+<trkpt lat="49.42474" lon="8.70726"/>
+<trkpt lat="49.42563" lon="8.70868"/>
+<trkpt lat="49.42631" lon="8.70925"/>
+<trkpt lat="49.42663" lon="8.70965"/>
+<trkpt lat="49.42716" lon="8.71013"/>
+<trkpt lat="49.42714" lon="8.70990"/>
+<trkpt lat="49.42749" lon="8.70807"/>
+<trkpt lat="49.42743" lon="8.70705"/>
+<trkpt lat="49.42728" lon="8.70615"/>
+<trkpt lat="49.42711" lon="8.70541"/>
+<trkpt lat="49.42689" lon="8.70490"/>
+<trkpt lat="49.42653" lon="8.70442"/>
+<trkpt lat="49.42614" lon="8.70408"/>
+<trkpt lat="49.42589" lon="8.70401"/>
+<trkpt lat="49.42565" lon="8.70409"/>
+<trkpt lat="49.42542" lon="8.70440"/>
+<trkpt lat="49.42515" lon="8.70498"/>
+<trkpt lat="49.42448" lon="8.70549"/>
+<trkpt lat="49.42418" lon="8.70561"/>
+<trkpt lat="49.42242" lon="8.70586"/>
+<trkpt lat="49.42096" lon="8.70560"/>
+</trkseg></trk>
+</gpx>

@@ -568,5 +568,689 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Basel",
+  "about": "Ren kıyısında üç ülkenin buluştuğu, müzeleriyle ünlü İsviçre kenti.",
+  "tour": [
+   "Basel Katedrali",
+   "Basel Sanat Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Basel Katedrali",
+      47.556431,
+      7.592301,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Basel Sanat Müzesi",
+      47.553903,
+      7.594294,
+      "Müze · Basel Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "Fondation Beyeler",
+      47.588048,
+      7.650993,
+      "Müze · Basel Katedrali ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Museum Tinguely",
+      47.559142,
+      7.61231,
+      "Müze · Basel Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Basel Belediye Binası",
+      47.558261,
+      7.588515,
+      "Tarihî yapı · Basel Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Spalentor",
+      47.55795,
+      7.581409,
+      "Tarihî yapı · Basel Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Oyuncak Dünyası Müzesi",
+      47.553993,
+      7.589093,
+      "Müze · Basel Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Antik Çağ Müzesi",
+      47.554356,
+      7.593141,
+      "Müze · Basel Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Basel Tarih Müzesi",
+      47.554665,
+      7.590103,
+      "Müze · Basel Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Kâğıt Değirmeni",
+      47.55461,
+      7.603309,
+      "Gezi noktası · Basel Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Kültürler Müzesi",
+      47.557197,
+      7.590281,
+      "Müze · Basel Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "St. Alban-Tor",
+      47.553236,
+      7.603208,
+      "Tarihî yapı · Basel Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Cartoonmuseum Basel",
+      47.554529,
+      7.596368,
+      "Müze · Basel Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Schaulager",
+      47.528428,
+      7.610461,
+      "Müze · Basel Katedrali ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Walliser Kanne",
+      47.555844,
+      7.58857,
+      "Restoran · Basel Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Restaurant Schlüsselzunft",
+      47.557171,
+      7.58926,
+      "Restoran · Basel Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Restaurant Löwenzorn",
+      47.556758,
+      7.586199,
+      "Restoran · Basel Katedrali ile arası yürüyerek 640 m."
+     ],
+     [
+      "Zum Braunen Mutz",
+      47.554345,
+      7.588727,
+      "Restoran · Basel Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "Rheinfelder Hof",
+      47.562527,
+      7.596759,
+      "Restoran · Basel Katedrali ile arası yürüyerek 940 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Confiserie Schiesser",
+      47.558084,
+      7.587386,
+      "Kafe · Basel Katedrali ile arası yürüyerek 560 m."
+     ],
+     [
+      "Bonne Maman",
+      47.555232,
+      7.589024,
+      "Kafe · Basel Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Café Wacker",
+      47.55751,
+      7.585928,
+      "Kafe · Basel Katedrali ile arası yürüyerek 750 m."
+     ],
+     [
+      "Gilgen",
+      47.557446,
+      7.586532,
+      "Fırın · Basel Katedrali ile arası yürüyerek 590 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mittlere Brücke",
+      47.560144,
+      7.589718,
+      "Tarihî yapı · Basel Katedrali ile arası yürüyerek 600 m."
+     ],
+     [
+      "Pfalz",
+      47.55687,
+      7.592846,
+      "Seyir noktası · Basel Katedrali ile arası yürüyerek 70 m."
+     ],
+     [
+      "Üç Ülke Köşesi",
+      47.588532,
+      7.589773,
+      "Seyir noktası · Basel Katedrali ile arası yürüyerek 4,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Zoo Basel",
+      47.546896,
+      7.577923,
+      "Hayvanat bahçesi · Basel Katedrali ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Basel Botanik Bahçesi",
+      47.53886,
+      7.614577,
+      "Bahçe · Basel Katedrali ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Kannenfeldpark",
+      47.565559,
+      7.570516,
+      "Park · Basel Katedrali ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Schützenmattpark",
+      47.552681,
+      7.574584,
+      "Park · Basel Katedrali ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Basler Stadtmarkt",
+      47.558252,
+      7.587718,
+      "Pazar · Basel Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Läckerli Huus",
+      47.555648,
+      7.58883,
+      "Şekerleme dükkânı · Basel Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "Comptoir by feinedinge",
+      47.556852,
+      7.588691,
+      "Hediyelik eşya · Basel Katedrali ile arası yürüyerek 380 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lozan",
+  "about": "Leman Gölü’ne inen dik sokaklar, gotik katedral ve Olimpiyat Müzesi.",
+  "tour": [
+   "Lozan Katedrali",
+   "Fondation de l’Hermitage"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lozan Katedrali",
+      46.52259,
+      6.635357,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Olimpiyat Müzesi",
+      46.508671,
+      6.634199,
+      "Müze · Lozan Katedrali ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Art Brut Koleksiyonu",
+      46.527316,
+      6.624692,
+      "Müze · Lozan Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Plateforme 10",
+      46.518398,
+      6.624432,
+      "Müze · Lozan Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Palais de Rumine",
+      46.523543,
+      6.633849,
+      "Müze · Lozan Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Fondation de l’Hermitage",
+      46.52815,
+      6.637228,
+      "Müze · Lozan Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Lozan Tarih Müzesi",
+      46.52222,
+      6.634924,
+      "Müze · Lozan Katedrali ile arası yürüyerek 50 m."
+     ],
+     [
+      "Place de la Palud",
+      46.521904,
+      6.633002,
+      "Gezi noktası · Lozan Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Château Saint-Maire",
+      46.524777,
+      6.635707,
+      "Tarihî yapı · Lozan Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Ouchy Şatosu",
+      46.506741,
+      6.627469,
+      "Tarihî yapı · Lozan Katedrali ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Église Saint-François",
+      46.519673,
+      6.633349,
+      "İbadethane · Lozan Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Lozan-Vidy Roma Müzesi",
+      46.518957,
+      6.598673,
+      "Müze · Lozan Katedrali ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Rolex Learning Center",
+      46.518352,
+      6.567615,
+      "Gezi noktası · Lozan Katedrali ile arası yürüyerek 6,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Pinte Besson",
+      46.523285,
+      6.629604,
+      "Restoran · Lozan Katedrali ile arası yürüyerek 600 m."
+     ],
+     [
+      "Café du Grütli",
+      46.521791,
+      6.633581,
+      "Restoran · Lozan Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "Crêperie la Chandeleur",
+      46.521598,
+      6.634786,
+      "Restoran · Lozan Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Café de l’Hôtel de Ville",
+      46.522227,
+      6.632307,
+      "Restoran · Lozan Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Le Saint-François",
+      46.519998,
+      6.633073,
+      "Restoran · Lozan Katedrali ile arası yürüyerek 510 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Mozart",
+      46.51858,
+      6.633661,
+      "Kafe · Lozan Katedrali ile arası yürüyerek 670 m."
+     ],
+     [
+      "Café Louve",
+      46.521268,
+      6.632348,
+      "Kafe · Lozan Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Chocolatier Blondel",
+      46.520258,
+      6.634172,
+      "Şekerleme dükkânı · Lozan Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "La Chocolatière",
+      46.521888,
+      6.633508,
+      "Şekerleme dükkânı · Lozan Katedrali ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Esplanade de Montbenon",
+      46.520074,
+      6.625913,
+      "Seyir noktası · Lozan Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Sauvabelin Tepesi",
+      46.530663,
+      6.639697,
+      "Seyir noktası · Lozan Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Sauvabelin Kulesi",
+      46.535263,
+      6.638539,
+      "Seyir noktası · Lozan Katedrali ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc de Mon-Repos",
+      46.519307,
+      6.643237,
+      "Park · Lozan Katedrali ile arası yürüyerek 790 m."
+     ],
+     [
+      "Parc de Milan",
+      46.514323,
+      6.622906,
+      "Park · Lozan Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Lozan Botanik Bahçesi",
+      46.513936,
+      6.622791,
+      "Bahçe · Lozan Katedrali ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Parc Bourget",
+      46.518761,
+      6.590395,
+      "Park · Lozan Katedrali ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Payot",
+      46.520999,
+      6.632088,
+      "Kitapçı · Lozan Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Lolipop",
+      46.520563,
+      6.633791,
+      "Şekerleme dükkânı · Lozan Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Nature et Découvertes",
+      46.520996,
+      6.632722,
+      "Hediyelik eşya · Lozan Katedrali ile arası yürüyerek 420 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zermatt",
+  "about": "Arabasız köyün üstünde Matterhorn, dişli trenler ve yazın bile karlı zirveler.",
+  "tour": [
+   "Matterhorn Müzesi",
+   "Kutsal Aile Şapeli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Matterhorn Müzesi",
+      46.019769,
+      7.746457,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Mauritius Kilisesi",
+      46.019489,
+      7.746544,
+      "İbadethane · Matterhorn Müzesi ile arası yürüyerek 60 m."
+     ],
+     [
+      "Hinterdorf",
+      46.020854,
+      7.747613,
+      "Gezi noktası · Matterhorn Müzesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Kutsal Aile Şapeli",
+      46.013083,
+      7.745282,
+      "İbadethane · Matterhorn Müzesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Gorner Kanyonu",
+      46.0088218,
+      7.739102,
+      "Gezi noktası · Matterhorn Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Ricola Bitki Bahçesi",
+      46.00765,
+      7.735334,
+      "Gezi noktası · Matterhorn Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Buzul Bahçesi",
+      45.995233,
+      7.730982,
+      "Gezi noktası · Matterhorn Müzesi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Kirchbrücke",
+      46.018912,
+      7.748057,
+      "Tarihî yapı · Matterhorn Müzesi ile arası yürüyerek 160 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Walliserkame Steakhouse",
+      46.021627,
+      7.7468,
+      "Restoran · Matterhorn Müzesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Whymper-Stube",
+      46.02033,
+      7.746235,
+      "Restoran · Matterhorn Müzesi ile arası yürüyerek 90 m."
+     ],
+     [
+      "Grampi’s",
+      46.020638,
+      7.746317,
+      "Restoran · Matterhorn Müzesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Schäferstube",
+      46.018417,
+      7.748708,
+      "Restoran · Matterhorn Müzesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Chez Heini",
+      46.024353,
+      7.754108,
+      "Restoran · Matterhorn Müzesi ile arası yürüyerek 860 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fuchs",
+      46.022248,
+      7.747113,
+      "Kafe · Matterhorn Müzesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Café Sérac",
+      46.021872,
+      7.748413,
+      "Kafe · Matterhorn Müzesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Café du Pont",
+      46.019112,
+      7.745742,
+      "Kafe · Matterhorn Müzesi ile arası yürüyerek 90 m."
+     ],
+     [
+      "Läderach",
+      46.023679,
+      7.748219,
+      "Şekerleme dükkânı · Matterhorn Müzesi ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gornergrat",
+      45.98331,
+      7.78463,
+      "Seyir noktası · Zermatt’tan dişli trenle çıkılır."
+     ],
+     [
+      "Matterhorn",
+      45.976426,
+      7.658602,
+      "Tepe · Köyden ve seyir noktalarından izlenir."
+     ],
+     [
+      "Furi Asma Köprüsü",
+      45.996707,
+      7.727879,
+      "Tarihî yapı · Matterhorn Müzesi ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Rothorn seyir noktası",
+      46.021098,
+      7.797441,
+      "Seyir noktası · Sunnegga ve Blauherd üzerinden teleferikle çıkılır."
+     ],
+     [
+      "Riffelsee",
+      45.983359,
+      7.762049,
+      "Su kıyısı · Gornergrat treninin Rotenboden durağından yürünür."
+     ],
+     [
+      "Stellisee",
+      46.013441,
+      7.800383,
+      "Su kıyısı · Blauherd teleferik istasyonundan yürünür."
+     ],
+     [
+      "Matterhorn glacier paradise",
+      45.93836,
+      7.729889,
+      "Seyir noktası · Zermatt’tan teleferikle çıkılır."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "ZAP*",
+      46.022155,
+      7.747726,
+      "Kitapçı · Matterhorn Müzesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Matterland",
+      46.022479,
+      7.747262,
+      "Hediyelik eşya · Matterhorn Müzesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Boutique Jasmin",
+      46.019082,
+      7.747607,
+      "Hediyelik eşya · Matterhorn Müzesi ile arası yürüyerek 120 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

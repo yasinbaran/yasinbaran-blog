@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Torre dello Ziro</name><desc>Rotanın kesintisiz ana bölümü. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Torre dello Ziro</name><src>https://www.openstreetmap.org/relation/17951481</src><trkseg>
+<trkpt lat="40.63596" lon="14.60567"/>
+<trkpt lat="40.63644" lon="14.60569"/>
+<trkpt lat="40.63689" lon="14.60538"/>
+<trkpt lat="40.63730" lon="14.60532"/>
+<trkpt lat="40.63808" lon="14.60555"/>
+<trkpt lat="40.63837" lon="14.60545"/>
+<trkpt lat="40.63839" lon="14.60540"/>
+<trkpt lat="40.63827" lon="14.60538"/>
+<trkpt lat="40.63839" lon="14.60532"/>
+<trkpt lat="40.63831" lon="14.60529"/>
+<trkpt lat="40.63805" lon="14.60536"/>
+<trkpt lat="40.63814" lon="14.60520"/>
+<trkpt lat="40.63806" lon="14.60517"/>
+<trkpt lat="40.63818" lon="14.60505"/>
+<trkpt lat="40.63839" lon="14.60499"/>
+<trkpt lat="40.63875" lon="14.60512"/>
+<trkpt lat="40.63902" lon="14.60502"/>
+<trkpt lat="40.63939" lon="14.60456"/>
+<trkpt lat="40.63959" lon="14.60445"/>
+<trkpt lat="40.63963" lon="14.60402"/>
+<trkpt lat="40.63975" lon="14.60391"/>
+<trkpt lat="40.63985" lon="14.60389"/>
+<trkpt lat="40.64006" lon="14.60411"/>
+<trkpt lat="40.64027" lon="14.60405"/>
+<trkpt lat="40.64030" lon="14.60397"/>
+<trkpt lat="40.64038" lon="14.60395"/>
+<trkpt lat="40.64039" lon="14.60402"/>
+<trkpt lat="40.64042" lon="14.60394"/>
+<trkpt lat="40.64040" lon="14.60404"/>
+<trkpt lat="40.64047" lon="14.60396"/>
+<trkpt lat="40.64044" lon="14.60405"/>
+<trkpt lat="40.64058" lon="14.60372"/>
+<trkpt lat="40.64088" lon="14.60372"/>
+<trkpt lat="40.64094" lon="14.60285"/>
+<trkpt lat="40.64109" lon="14.60265"/>
+<trkpt lat="40.64122" lon="14.60269"/>
+<trkpt lat="40.64151" lon="14.60296"/>
+<trkpt lat="40.64178" lon="14.60297"/>
+<trkpt lat="40.64205" lon="14.60289"/>
+<trkpt lat="40.64265" lon="14.60303"/>
+<trkpt lat="40.64299" lon="14.60318"/>
+<trkpt lat="40.64300" lon="14.60334"/>
+<trkpt lat="40.64318" lon="14.60351"/>
+<trkpt lat="40.64307" lon="14.60365"/>
+<trkpt lat="40.64273" lon="14.60359"/>
+<trkpt lat="40.64241" lon="14.60386"/>
+<trkpt lat="40.64192" lon="14.60401"/>
+<trkpt lat="40.64151" lon="14.60399"/>
+<trkpt lat="40.64083" lon="14.60372"/>
+</trkseg></trk>
+</gpx>

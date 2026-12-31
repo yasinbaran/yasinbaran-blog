@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Catania sahil bisiklet yolu</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Catania sahil bisiklet yolu</name><src>https://www.openstreetmap.org/relation/10716902</src><trkseg>
+<trkpt lat="37.51752" lon="15.10709"/>
+<trkpt lat="37.51759" lon="15.10714"/>
+<trkpt lat="37.51831" lon="15.10697"/>
+<trkpt lat="37.51877" lon="15.10705"/>
+<trkpt lat="37.51922" lon="15.10735"/>
+<trkpt lat="37.51977" lon="15.10803"/>
+<trkpt lat="37.52006" lon="15.10856"/>
+<trkpt lat="37.52023" lon="15.10901"/>
+<trkpt lat="37.52116" lon="15.11317"/>
+<trkpt lat="37.52140" lon="15.11387"/>
+<trkpt lat="37.52165" lon="15.11440"/>
+<trkpt lat="37.52249" lon="15.11579"/>
+<trkpt lat="37.52282" lon="15.11617"/>
+<trkpt lat="37.52317" lon="15.11636"/>
+<trkpt lat="37.52491" lon="15.11658"/>
+<trkpt lat="37.52801" lon="15.11588"/>
+<trkpt lat="37.52823" lon="15.11574"/>
+<trkpt lat="37.52850" lon="15.11545"/>
+<trkpt lat="37.52941" lon="15.11301"/>
+<trkpt lat="37.53001" lon="15.11231"/>
+<trkpt lat="37.53092" lon="15.11214"/>
+<trkpt lat="37.53113" lon="15.11197"/>
+<trkpt lat="37.53147" lon="15.11188"/>
+<trkpt lat="37.53172" lon="15.11191"/>
+<trkpt lat="37.53196" lon="15.11209"/>
+<trkpt lat="37.53271" lon="15.11369"/>
+<trkpt lat="37.53350" lon="15.11653"/>
+<trkpt lat="37.53424" lon="15.12058"/>
+<trkpt lat="37.53438" lon="15.12074"/>
+<trkpt lat="37.53485" lon="15.12453"/>
+<trkpt lat="37.53497" lon="15.12511"/>
+</trkseg></trk>
+</gpx>

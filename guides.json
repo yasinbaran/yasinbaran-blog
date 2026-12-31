@@ -674,6 +674,10 @@
           "Adriaan Yel Değirmeni",
           "Corrie ten Boom Evi"
         ]
+      },
+      {
+        "city": "Maastricht",
+        "count": 31
       }
     ],
     "routes": true,
@@ -1601,6 +1605,46 @@
           "Rodos Akropolisi",
           "Süleymaniye Camii",
           "Mandraki Limanı"
+        ]
+      },
+      {
+        "city": "Santorini",
+        "count": 32,
+        "top": [
+          "Akrotiri Antik Kenti",
+          "Oia Kalesi",
+          "Skaros Kayası",
+          "Kızıl Plaj",
+          "Tarih Öncesi Thera Müzesi",
+          "Pyrgos Kalesi"
+        ]
+      },
+      {
+        "city": "Mikonos",
+        "count": 28
+      },
+      {
+        "city": "Korfu",
+        "count": 31
+      },
+      {
+        "city": "Kandiye",
+        "count": 31
+      },
+      {
+        "city": "Yanya",
+        "count": 31
+      },
+      {
+        "city": "Kalambaka (Meteora)",
+        "count": 27,
+        "top": [
+          "Büyük Meteoron Manastırı",
+          "Varlaam Manastırı",
+          "Rousanou Manastırı",
+          "Aziz Nikolaos Anapausas Manastırı",
+          "Kutsal Üçlü Manastırı",
+          "Aziz Stefanos Manastırı"
         ]
       }
     ],
@@ -2802,6 +2846,86 @@
           "Napoli Katedrali",
           "Sant’Elmo Kalesi"
         ]
+      },
+      {
+        "city": "Bologna",
+        "count": 30,
+        "top": [
+          "Piazza Maggiore",
+          "Asinelli Kulesi",
+          "Archiginnasio ve Anatomi Tiyatrosu",
+          "Piazza Santo Stefano",
+          "San Petronio Bazilikası",
+          "San Luca Tapınağı"
+        ]
+      },
+      {
+        "city": "Verona",
+        "count": 31,
+        "top": [
+          "Verona Arenası",
+          "Juliet’in Evi",
+          "Piazza delle Erbe",
+          "Castelvecchio Müzesi",
+          "Castel San Pietro",
+          "San Zeno Bazilikası"
+        ]
+      },
+      {
+        "city": "Torino",
+        "count": 33,
+        "top": [
+          "Mole Antonelliana",
+          "Torino Mısır Müzesi",
+          "Torino Kraliyet Sarayı",
+          "Palazzo Madama",
+          "Parco del Valentino",
+          "Superga Bazilikası"
+        ]
+      },
+      {
+        "city": "Siena",
+        "count": 30,
+        "top": [
+          "Piazza del Campo",
+          "Torre del Mangia",
+          "Siena Katedrali",
+          "Il Facciatone",
+          "Santa Maria della Scala",
+          "San Domenico Bazilikası"
+        ]
+      },
+      {
+        "city": "Palermo",
+        "count": 33,
+        "top": [
+          "Norman Sarayı",
+          "Palermo Katedrali",
+          "Quattro Canti",
+          "Ballarò Pazarı",
+          "Teatro Massimo",
+          "Monreale Katedrali"
+        ]
+      },
+      {
+        "city": "Catania",
+        "count": 30
+      },
+      {
+        "city": "Cenova",
+        "count": 33
+      },
+      {
+        "city": "Matera",
+        "count": 31
+      },
+      {
+        "city": "Amalfi",
+        "count": 28
+      },
+      {
+        "city": "Bari",
+        "count": 30
       }
     ],
     "routes": true,
@@ -3343,6 +3467,42 @@
           "São Gonçalinho Şapeli",
           "Dairesel Yaya Köprüsü"
         ]
+      },
+      {
+        "city": "Braga",
+        "count": 32
+      },
+      {
+        "city": "Évora",
+        "count": 31
+      },
+      {
+        "city": "Lagos (Algarve)",
+        "count": 30,
+        "top": [
+          "Ponta da Piedade",
+          "Camilo Plajı",
+          "Dona Ana Plajı",
+          "Ponta da Bandeira Kalesi",
+          "Santo António Kilisesi",
+          "Meia Praia"
+        ]
+      },
+      {
+        "city": "Funchal",
+        "count": 34,
+        "top": [
+          "Funchal Teleferiği",
+          "Monte Palace Tropik Bahçesi",
+          "Mercado dos Lavradores",
+          "Funchal Katedrali",
+          "Madeira Botanik Bahçesi",
+          "São Tiago Kalesi"
+        ]
+      },
+      {
+        "city": "Guimarães",
+        "count": 32
       }
     ],
     "routes": true,
@@ -4216,6 +4376,74 @@
           "Torres de Serrano",
           "Museu de Belles Arts de València"
         ]
+      },
+      {
+        "city": "Bilbao",
+        "count": 32,
+        "top": [
+          "Guggenheim Müzesi",
+          "Zubizuri",
+          "Bilbao Güzel Sanatlar Müzesi",
+          "La Ribera Çarşısı",
+          "Bilbao Katedrali",
+          "Artxanda"
+        ]
+      },
+      {
+        "city": "San Sebastián",
+        "count": 32,
+        "top": [
+          "La Concha Plajı",
+          "Mota Kalesi",
+          "San Telmo Müzesi",
+          "Plaza de la Constitución",
+          "Rüzgârın Tarağı",
+          "Monte Igueldo"
+        ]
+      },
+      {
+        "city": "Córdoba",
+        "count": 32,
+        "top": [
+          "Kurtuba Camii",
+          "Córdoba Roma Köprüsü",
+          "Alcázar de los Reyes Cristianos",
+          "Calleja de las Flores",
+          "Viana Sarayı",
+          "Medinetüzzehra"
+        ]
+      },
+      {
+        "city": "Toledo",
+        "count": 31,
+        "top": [
+          "Toledo Katedrali",
+          "Toledo Alcázarı",
+          "Santo Tomé Kilisesi",
+          "Tránsito Sinagogu ve Sefarad Müzesi",
+          "San Juan de los Reyes Manastırı",
+          "Mirador del Valle"
+        ]
+      },
+      {
+        "city": "Zaragoza",
+        "count": 31
+      },
+      {
+        "city": "Salamanca",
+        "count": 32
+      },
+      {
+        "city": "Palma",
+        "count": 32
+      },
+      {
+        "city": "Cádiz",
+        "count": 31
+      },
+      {
+        "city": "Santiago de Compostela",
+        "count": 32
       }
     ],
     "routes": true,
@@ -4599,6 +4827,62 @@
           "Musée Matisse",
           "Nice Rus Ortodoks Katedrali"
         ]
+      },
+      {
+        "city": "Marsilya",
+        "count": 32,
+        "top": [
+          "Marsilya Eski Limanı",
+          "Notre-Dame de la Garde",
+          "MUCEM",
+          "La Vieille Charité",
+          "If Kalesi",
+          "Vallon des Auffes"
+        ]
+      },
+      {
+        "city": "Toulouse",
+        "count": 31
+      },
+      {
+        "city": "Avignon",
+        "count": 31,
+        "top": [
+          "Papalar Sarayı",
+          "Avignon Köprüsü",
+          "Rocher des Doms Bahçesi",
+          "Petit Palais Müzesi",
+          "Rue des Teinturiers",
+          "Saint-André Kalesi"
+        ]
+      },
+      {
+        "city": "Annecy",
+        "count": 30,
+        "top": [
+          "Palais de l’Isle",
+          "Annecy Kalesi",
+          "Aşıklar Köprüsü",
+          "Avrupa Bahçeleri",
+          "Le Pâquier",
+          "Fier Kanyonu"
+        ]
+      },
+      {
+        "city": "Lille",
+        "count": 32
+      },
+      {
+        "city": "Montpellier",
+        "count": 31
+      },
+      {
+        "city": "Carcassonne",
+        "count": 29
+      },
+      {
+        "city": "Nantes",
+        "count": 33
       }
     ],
     "routes": true,
@@ -8014,6 +8298,26 @@
           "Jardin Anglais",
           "Musée d'Art et d'Histoire"
         ]
+      },
+      {
+        "city": "Basel",
+        "count": 33
+      },
+      {
+        "city": "Lozan",
+        "count": 32
+      },
+      {
+        "city": "Zermatt",
+        "count": 27,
+        "top": [
+          "Matterhorn Müzesi",
+          "Hinterdorf",
+          "Gorner Kanyonu",
+          "Gornergrat",
+          "Riffelsee",
+          "Matterhorn glacier paradise"
+        ]
       }
     ],
     "routes": true,
@@ -9873,6 +10177,62 @@
           "Brühl Terası",
           "Grünes Gewölbe"
         ]
+      },
+      {
+        "city": "Frankfurt",
+        "count": 34,
+        "top": [
+          "Römer",
+          "Frankfurt Katedrali",
+          "Goethe Evi",
+          "Eiserner Steg",
+          "Städel Müzesi",
+          "Palmengarten"
+        ]
+      },
+      {
+        "city": "Heidelberg",
+        "count": 33,
+        "top": [
+          "Heidelberg Kalesi",
+          "Heiliggeistkirche",
+          "Eski Köprü, Heidelberg",
+          "Filozoflar Yolu",
+          "Öğrenci Hapishanesi",
+          "Königstuhl"
+        ]
+      },
+      {
+        "city": "Nürnberg",
+        "count": 33,
+        "top": [
+          "Nürnberg Kalesi",
+          "Albrecht Dürer Evi",
+          "Schöner Brunnen",
+          "St. Lorenz Kilisesi",
+          "Germen Ulusal Müzesi",
+          "Nazi Parti Alanı Belgeleme Merkezi"
+        ]
+      },
+      {
+        "city": "Stuttgart",
+        "count": 33
+      },
+      {
+        "city": "Leipzig",
+        "count": 33
+      },
+      {
+        "city": "Bremen",
+        "count": 33
+      },
+      {
+        "city": "Freiburg",
+        "count": 31
+      },
+      {
+        "city": "Rothenburg ob der Tauber",
+        "count": 30
       }
     ],
     "routes": true,

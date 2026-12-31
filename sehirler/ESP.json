@@ -556,5 +556,2129 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Bilbao",
+  "about": "Guggenheim’ın titanyum kıvrımları, Casco Viejo’nun pintxo barları ve nehir boyu yürüyüş.",
+  "tour": [
+   "Guggenheim Müzesi",
+   "Bilbao Güzel Sanatlar Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Guggenheim Müzesi",
+      43.268618,
+      -2.933787,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bilbao Güzel Sanatlar Müzesi",
+      43.265569,
+      -2.938038,
+      "Müze · Guggenheim Müzesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Bilbao Katedrali",
+      43.257194,
+      -2.923726,
+      "İbadethane · Guggenheim Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Bask Müzesi",
+      43.258006,
+      -2.921896,
+      "Müze · Guggenheim Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Arriaga Tiyatrosu",
+      43.259438,
+      -2.92499,
+      "Gezi noktası · Guggenheim Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Azkuna Zentroa",
+      43.25974,
+      -2.937115,
+      "Gezi noktası · Guggenheim Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Bizkaia Arkeoloji Müzesi",
+      43.25875,
+      -2.921284,
+      "Müze · Guggenheim Müzesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "San Antón Kilisesi",
+      43.255175,
+      -2.923122,
+      "İbadethane · Guggenheim Müzesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Itsasmuseum Bilbao",
+      43.2664,
+      -2.946203,
+      "Müze · Guggenheim Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Begoña Bazilikası",
+      43.258226,
+      -2.913667,
+      "İbadethane · Guggenheim Müzesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Athletic Club Müzesi",
+      43.264086,
+      -2.948179,
+      "Müze · Guggenheim Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Puppy",
+      43.267689,
+      -2.934521,
+      "Gezi noktası · Guggenheim Müzesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Maman",
+      43.26916,
+      -2.932953,
+      "Gezi noktası · Guggenheim Müzesi ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café Iruña",
+      43.262461,
+      -2.928092,
+      "Restoran · Guggenheim Müzesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Xukela",
+      43.2577,
+      -2.92494,
+      "Restoran · Guggenheim Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Berton Sasibil",
+      43.258219,
+      -2.924942,
+      "Restoran · Guggenheim Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "La Viña de San Francisco",
+      43.25529,
+      -2.927023,
+      "Restoran · Guggenheim Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Víctor Montes",
+      43.258903,
+      -2.922325,
+      "Restoran · Guggenheim Müzesi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bar Nervión",
+      43.258081,
+      -2.927836,
+      "Kafe · Guggenheim Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Arrese",
+      43.259643,
+      -2.923357,
+      "Fırın · Guggenheim Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Martina de Zuricalday",
+      43.264557,
+      -2.935748,
+      "Fırın · Guggenheim Müzesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Goxokiak",
+      43.256839,
+      -2.925708,
+      "Dondurmacı · Guggenheim Müzesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Zubizuri",
+      43.266083,
+      -2.928538,
+      "Tarihî yapı · Guggenheim Müzesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Artxanda",
+      43.274635,
+      -2.918713,
+      "Tepe · Guggenheim Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Arenal Köprüsü",
+      43.260184,
+      -2.925014,
+      "Tarihî yapı · Guggenheim Müzesi ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Doña Casilda Parkı",
+      43.265817,
+      -2.943544,
+      "Park · Guggenheim Müzesi ile arası yürüyerek 970 m."
+     ],
+     [
+      "Etxebarria Parkı",
+      43.262501,
+      -2.919545,
+      "Park · Guggenheim Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Albia Bahçeleri",
+      43.262927,
+      -2.928273,
+      "Bahçe · Guggenheim Müzesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Miribilla Parkı",
+      43.2529,
+      -2.928025,
+      "Park · Guggenheim Müzesi ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "La Ribera Çarşısı",
+      43.255551,
+      -2.924343,
+      "Pazar · Guggenheim Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Anti Liburudenda",
+      43.257995,
+      -2.927964,
+      "Kitapçı · Guggenheim Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Bilbao Ilusioa",
+      43.257583,
+      -2.924233,
+      "Hediyelik eşya · Guggenheim Müzesi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "San Sebastián",
+  "about": "Hilal biçimli La Concha koyu, iki tepe ve eski şehrin pintxo tezgâhları.",
+  "tour": [
+   "Plaza de la Constitución",
+   "San Telmo Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Plaza de la Constitución",
+      43.323595,
+      -1.984877,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "San Telmo Müzesi",
+      43.324918,
+      -1.985292,
+      "Müze · Plaza de la Constitución ile arası yürüyerek 230 m."
+     ],
+     [
+      "Santa María Bazilikası",
+      43.323964,
+      -1.986717,
+      "İbadethane · Plaza de la Constitución ile arası yürüyerek 190 m."
+     ],
+     [
+      "San Vicente Kilisesi",
+      43.324545,
+      -1.98411,
+      "İbadethane · Plaza de la Constitución ile arası yürüyerek 180 m."
+     ],
+     [
+      "Buen Pastor Katedrali",
+      43.316679,
+      -1.981547,
+      "İbadethane · Plaza de la Constitución ile arası yürüyerek 990 m."
+     ],
+     [
+      "Mota Kalesi",
+      43.325036,
+      -1.988934,
+      "Tarihî yapı · Plaza de la Constitución ile arası yürüyerek 940 m."
+     ],
+     [
+      "San Sebastián Akvaryumu",
+      43.322901,
+      -1.992119,
+      "Müze · Plaza de la Constitución ile arası yürüyerek 670 m."
+     ],
+     [
+      "Kursaal",
+      43.324458,
+      -1.979115,
+      "Gezi noktası · Plaza de la Constitución ile arası yürüyerek 750 m."
+     ],
+     [
+      "Victoria Eugenia Tiyatrosu",
+      43.3226,
+      -1.980962,
+      "Gezi noktası · Plaza de la Constitución ile arası yürüyerek 540 m."
+     ],
+     [
+      "Tabakalera",
+      43.316614,
+      -1.975902,
+      "Tarihî yapı · Plaza de la Constitución ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Miramar Sarayı",
+      43.314546,
+      -1.997725,
+      "Tarihî yapı · Plaza de la Constitución ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Bask Denizcilik Müzesi",
+      43.323006,
+      -1.991043,
+      "Müze · Plaza de la Constitución ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bideluze",
+      43.320415,
+      -1.983365,
+      "Restoran · Plaza de la Constitución ile arası yürüyerek 550 m."
+     ],
+     [
+      "Kokotxa",
+      43.32353,
+      -1.987074,
+      "Restoran · Plaza de la Constitución ile arası yürüyerek 240 m."
+     ],
+     [
+      "Txuleta",
+      43.324179,
+      -1.985902,
+      "Restoran · Plaza de la Constitución ile arası yürüyerek 160 m."
+     ],
+     [
+      "La Viña",
+      43.324391,
+      -1.984742,
+      "Restoran · Plaza de la Constitución ile arası yürüyerek 160 m."
+     ],
+     [
+      "Gandarias",
+      43.323886,
+      -1.986122,
+      "Restoran · Plaza de la Constitución ile arası yürüyerek 160 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Oiartzun",
+      43.322153,
+      -1.985499,
+      "Kafe · Plaza de la Constitución ile arası yürüyerek 230 m."
+     ],
+     [
+      "Rafa Gorrotxategi",
+      43.323087,
+      -1.98415,
+      "Fırın · Plaza de la Constitución ile arası yürüyerek 130 m."
+     ],
+     [
+      "Maitiana",
+      43.321315,
+      -1.983359,
+      "Şekerleme dükkânı · Plaza de la Constitución ile arası yürüyerek 510 m."
+     ],
+     [
+      "Panchito",
+      43.320484,
+      -1.982122,
+      "Kafe · Plaza de la Constitución ile arası yürüyerek 590 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "La Concha Plajı",
+      43.316515,
+      -1.9901,
+      "Plaj · Plaza de la Constitución ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Ondarreta",
+      43.316676,
+      -2.001992,
+      "Plaj · Plaza de la Constitución ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Zurriola Plajı",
+      43.32675,
+      -1.972895,
+      "Plaj · Plaza de la Constitución ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Rüzgârın Tarağı",
+      43.321694,
+      -2.005554,
+      "Seyir noktası · Plaza de la Constitución ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Monte Igueldo",
+      43.308827,
+      -2.036344,
+      "Seyir noktası · Plaza de la Constitución ile arası yürüyerek 6,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cristina Enea Parkı",
+      43.313823,
+      -1.975511,
+      "Park · Plaza de la Constitución ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Urgull",
+      43.324848,
+      -1.989422,
+      "Park · Plaza de la Constitución ile arası yürüyerek 930 m."
+     ],
+     [
+      "Araba Parkı",
+      43.312295,
+      -1.97986,
+      "Park · Plaza de la Constitución ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "San Martín Çarşısı",
+      43.318085,
+      -1.983017,
+      "Alışveriş merkezi · Plaza de la Constitución ile arası yürüyerek 830 m."
+     ],
+     [
+      "La Bretxa Pazarı",
+      43.323466,
+      -1.982741,
+      "Alışveriş merkezi · Plaza de la Constitución ile arası yürüyerek 250 m."
+     ],
+     [
+      "Elkar",
+      43.319586,
+      -1.980748,
+      "Kitapçı · Plaza de la Constitución ile arası yürüyerek 670 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Córdoba",
+  "about": "Sütun ormanı Mezquita, çiçekli avlular ve Guadalquivir üstündeki Roma köprüsü.",
+  "tour": [
+   "Kurtuba Camii",
+   "Alcázar de los Reyes Cristianos"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kurtuba Camii",
+      37.878877,
+      -4.77944,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Alcázar de los Reyes Cristianos",
+      37.87663,
+      -4.781396,
+      "Tarihî yapı · Kurtuba Camii ile arası yürüyerek 520 m."
+     ],
+     [
+      "Córdoba Roma Köprüsü",
+      37.876632,
+      -4.777888,
+      "Tarihî yapı · Kurtuba Camii ile arası yürüyerek 450 m."
+     ],
+     [
+      "Calahorra Kulesi",
+      37.87562,
+      -4.776606,
+      "Müze · Kurtuba Camii ile arası yürüyerek 590 m."
+     ],
+     [
+      "Córdoba Sinagogu",
+      37.87981,
+      -4.783384,
+      "İbadethane · Kurtuba Camii ile arası yürüyerek 600 m."
+     ],
+     [
+      "Córdoba Roma Tapınağı",
+      37.884798,
+      -4.776363,
+      "Tarihî kalıntılar · Kurtuba Camii ile arası yürüyerek 810 m."
+     ],
+     [
+      "Viana Sarayı",
+      37.888589,
+      -4.773891,
+      "Müze · Kurtuba Camii ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Plaza de la Corredera",
+      37.883551,
+      -4.774509,
+      "Gezi noktası · Kurtuba Camii ile arası yürüyerek 910 m."
+     ],
+     [
+      "Córdoba Arkeoloji Müzesi",
+      37.88196,
+      -4.778135,
+      "Müze · Kurtuba Camii ile arası yürüyerek 440 m."
+     ],
+     [
+      "Julio Romero de Torres Müzesi",
+      37.88124,
+      -4.774591,
+      "Müze · Kurtuba Camii ile arası yürüyerek 600 m."
+     ],
+     [
+      "Casa de Sefarad",
+      37.879871,
+      -4.783262,
+      "Müze · Kurtuba Camii ile arası yürüyerek 610 m."
+     ],
+     [
+      "Córdoba Güzel Sanatlar Müzesi",
+      37.881282,
+      -4.774858,
+      "Müze · Kurtuba Camii ile arası yürüyerek 620 m."
+     ],
+     [
+      "Medinetüzzehra",
+      37.88601,
+      -4.867419,
+      "Tarihî kalıntılar · Kurtuba Camii ile arası yürüyerek 9,8 km."
+     ],
+     [
+      "Posada del Potro",
+      37.880906,
+      -4.775077,
+      "Gezi noktası · Kurtuba Camii ile arası yürüyerek 620 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "El Caballo Rojo",
+      37.879985,
+      -4.780725,
+      "Restoran · Kurtuba Camii ile arası yürüyerek 280 m."
+     ],
+     [
+      "Taberna Los Deanes",
+      37.880096,
+      -4.781166,
+      "Restoran · Kurtuba Camii ile arası yürüyerek 300 m."
+     ],
+     [
+      "Taberna Ordóñez",
+      37.879098,
+      -4.781112,
+      "Restoran · Kurtuba Camii ile arası yürüyerek 150 m."
+     ],
+     [
+      "Casa El Pimpo",
+      37.880076,
+      -4.779405,
+      "Restoran · Kurtuba Camii ile arası yürüyerek 130 m."
+     ],
+     [
+      "Bodegas Campos",
+      37.881519,
+      -4.773568,
+      "Restoran · Kurtuba Camii ile arası yürüyerek 680 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gelateria Da Vinci",
+      37.880298,
+      -4.781001,
+      "Dondurmacı · Kurtuba Camii ile arası yürüyerek 320 m."
+     ],
+     [
+      "El Pastel Cordobés",
+      37.879801,
+      -4.781232,
+      "Fırın · Kurtuba Camii ile arası yürüyerek 350 m."
+     ],
+     [
+      "Sabor a España",
+      37.879662,
+      -4.780456,
+      "Şekerleme dükkânı · Kurtuba Camii ile arası yürüyerek 120 m."
+     ],
+     [
+      "Delatribu Zone",
+      37.880481,
+      -4.781193,
+      "Kafe · Kurtuba Camii ile arası yürüyerek 350 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Calleja de las Flores",
+      37.880353,
+      -4.779618,
+      "Seyir noktası · Kurtuba Camii ile arası yürüyerek 200 m."
+     ],
+     [
+      "Molino de la Albolafia",
+      37.876783,
+      -4.779982,
+      "Seyir noktası · Kurtuba Camii ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Córdoba Botanik Bahçesi",
+      37.869797,
+      -4.785241,
+      "Bahçe · Kurtuba Camii ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Jardines de la Victoria",
+      37.883897,
+      -4.785483,
+      "Bahçe · Kurtuba Camii ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Jardines de Vallellano",
+      37.877748,
+      -4.785639,
+      "Bahçe · Kurtuba Camii ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Alcázar Bahçeleri",
+      37.875533,
+      -4.782683,
+      "Bahçe · Kurtuba Camii ile arası yürüyerek 650 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado Victoria",
+      37.883838,
+      -4.785423,
+      "Pazar · Kurtuba Camii ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Artesanía Los Patios",
+      37.879708,
+      -4.780297,
+      "Hediyelik eşya · Kurtuba Camii ile arası yürüyerek 120 m."
+     ],
+     [
+      "El Mihrab",
+      37.880104,
+      -4.779267,
+      "Hediyelik eşya · Kurtuba Camii ile arası yürüyerek 140 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Toledo",
+  "about": "Tajo’nun sardığı tepede cami, sinagog ve katedrali yan yana duran eski başkent.",
+  "tour": [
+   "Toledo Katedrali",
+   "Toledo Alcázarı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Toledo Katedrali",
+      39.856908,
+      -4.024269,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Toledo Alcázarı",
+      39.857982,
+      -4.020513,
+      "Tarihî yapı · Toledo Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Santo Tomé Kilisesi",
+      39.856775,
+      -4.028167,
+      "İbadethane · Toledo Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "El Greco Müzesi",
+      39.855779,
+      -4.029015,
+      "Müze · Toledo Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Tránsito Sinagogu ve Sefarad Müzesi",
+      39.855861,
+      -4.029446,
+      "Müze · Toledo Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Santa María la Blanca Sinagogu",
+      39.856949,
+      -4.030423,
+      "İbadethane · Toledo Katedrali ile arası yürüyerek 590 m."
+     ],
+     [
+      "San Juan de los Reyes Manastırı",
+      39.857826,
+      -4.031697,
+      "İbadethane · Toledo Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Cristo de la Luz Camii",
+      39.860604,
+      -4.02417,
+      "İbadethane · Toledo Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Santa Cruz Müzesi",
+      39.860225,
+      -4.020421,
+      "Müze · Toledo Katedrali ile arası yürüyerek 560 m."
+     ],
+     [
+      "Bisagra Kapısı",
+      39.862427,
+      -4.025183,
+      "Tarihî yapı · Toledo Katedrali ile arası yürüyerek 790 m."
+     ],
+     [
+      "Puerta del Sol, Toledo",
+      39.861053,
+      -4.023957,
+      "Tarihî yapı · Toledo Katedrali ile arası yürüyerek 630 m."
+     ],
+     [
+      "San Ildefonso Kilisesi",
+      39.858334,
+      -4.026266,
+      "İbadethane · Toledo Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Tavera Hastanesi",
+      39.865503,
+      -4.024229,
+      "Anıt · Toledo Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Herkül Mağaraları",
+      39.858655,
+      -4.024349,
+      "Tarihî kalıntılar · Toledo Katedrali ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Adolfo",
+      39.857988,
+      -4.023993,
+      "Restoran · Toledo Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "La Mona Bar",
+      39.857973,
+      -4.022656,
+      "Restoran · Toledo Katedrali ile arası yürüyerek 270 m."
+     ],
+     [
+      "El Corralito de Don Diego",
+      39.858486,
+      -4.022456,
+      "Restoran · Toledo Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Ludeña",
+      39.858652,
+      -4.022288,
+      "Restoran · Toledo Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Mesón La Posta",
+      39.858186,
+      -4.021612,
+      "Restoran · Toledo Katedrali ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Santo Tomé",
+      39.859358,
+      -4.021005,
+      "Şekerleme dükkânı · Toledo Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Café El Torreón",
+      39.856777,
+      -4.02534,
+      "Kafe · Toledo Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "La Malquerida de la Trinidad",
+      39.857752,
+      -4.024684,
+      "Kafe · Toledo Katedrali ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mirador del Valle",
+      39.85037,
+      -4.022511,
+      "Seyir noktası · Toledo Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Alcántara Köprüsü",
+      39.86038,
+      -4.017476,
+      "Tarihî yapı · Toledo Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "San Martín Köprüsü",
+      39.856704,
+      -4.0341,
+      "Tarihî yapı · Toledo Katedrali ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque de la Vega",
+      39.863813,
+      -4.025727,
+      "Park · Toledo Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Jardines del Tránsito",
+      39.855053,
+      -4.028924,
+      "Bahçe · Toledo Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Parque Tres Culturas",
+      39.873238,
+      -4.031048,
+      "Park · Toledo Katedrali ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Artesanía Toledana",
+      39.858191,
+      -4.023424,
+      "Hediyelik eşya · Toledo Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Artesanía Zocodover",
+      39.85909,
+      -4.022578,
+      "Hediyelik eşya · Toledo Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Librería Hojablanca",
+      39.858188,
+      -4.023324,
+      "Kitapçı · Toledo Katedrali ile arası yürüyerek 250 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Zaragoza",
+  "about": "Ebro kıyısında Pilar Bazilikası, Endülüs sarayı Aljafería ve El Tubo’nun tapasları.",
+  "tour": [
+   "Pilar Bazilikası",
+   "La Seo Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pilar Bazilikası",
+      41.656771,
+      -0.878522,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "La Seo Katedrali",
+      41.654741,
+      -0.875694,
+      "İbadethane · Pilar Bazilikası ile arası yürüyerek 400 m."
+     ],
+     [
+      "Aljafería Sarayı",
+      41.656492,
+      -0.897056,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Caesaraugusta Tiyatrosu Müzesi",
+      41.652517,
+      -0.877389,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 710 m."
+     ],
+     [
+      "Goya Müzesi",
+      41.654814,
+      -0.878173,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 340 m."
+     ],
+     [
+      "Pablo Gargallo Müzesi",
+      41.654793,
+      -0.882619,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 700 m."
+     ],
+     [
+      "Lonja de Zaragoza",
+      41.655804,
+      -0.876606,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 270 m."
+     ],
+     [
+      "Caesaraugusta Forumu Müzesi",
+      41.655166,
+      -0.876284,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Alma Mater Museum",
+      41.655542,
+      -0.875469,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 290 m."
+     ],
+     [
+      "San Pablo Kilisesi",
+      41.656113,
+      -0.885932,
+      "İbadethane · Pilar Bazilikası ile arası yürüyerek 770 m."
+     ],
+     [
+      "Cripta de Santa Engracia",
+      41.648612,
+      -0.882811,
+      "İbadethane · Pilar Bazilikası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "CaixaForum Zaragoza",
+      41.652288,
+      -0.894104,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Patio de la Infanta",
+      41.646578,
+      -0.884468,
+      "Müze · Pilar Bazilikası ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casa Lac",
+      41.652751,
+      -0.880116,
+      "Restoran · Pilar Bazilikası ile arası yürüyerek 660 m."
+     ],
+     [
+      "Taberna Doña Casta",
+      41.65349,
+      -0.880139,
+      "Restoran · Pilar Bazilikası ile arası yürüyerek 600 m."
+     ],
+     [
+      "La Republicana",
+      41.653249,
+      -0.87872,
+      "Restoran · Pilar Bazilikası ile arası yürüyerek 570 m."
+     ],
+     [
+      "El Balcón del Tubo",
+      41.653599,
+      -0.880203,
+      "Restoran · Pilar Bazilikası ile arası yürüyerek 600 m."
+     ],
+     [
+      "Mesón Donde Siempre",
+      41.652861,
+      -0.879757,
+      "Restoran · Pilar Bazilikası ile arası yürüyerek 610 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fantoba",
+      41.653174,
+      -0.87858,
+      "Fırın · Pilar Bazilikası ile arası yürüyerek 580 m."
+     ],
+     [
+      "Gran Café Zaragoza",
+      41.65466,
+      -0.880676,
+      "Kafe · Pilar Bazilikası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Churrisimo",
+      41.654188,
+      -0.877354,
+      "Kafe · Pilar Bazilikası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Helados Italianos",
+      41.653506,
+      -0.87835,
+      "Dondurmacı · Pilar Bazilikası ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pilar Kulesi seyir noktası",
+      41.657242,
+      -0.878833,
+      "Seyir noktası · Pilar Bazilikası ile arası yürüyerek 60 m."
+     ],
+     [
+      "Taş Köprü (Puente de Piedra)",
+      41.657106,
+      -0.875403,
+      "Tarihî yapı · Pilar Bazilikası ile arası yürüyerek 350 m."
+     ],
+     [
+      "Torre del Agua",
+      41.669619,
+      -0.906133,
+      "Tarihî yapı · Pilar Bazilikası ile arası yürüyerek 3,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Grande José Antonio Labordeta",
+      41.633077,
+      -0.89576,
+      "Park · Pilar Bazilikası ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Parque del Agua",
+      41.670626,
+      -0.909726,
+      "Park · Pilar Bazilikası ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Parque Bruil",
+      41.65014,
+      -0.867881,
+      "Park · Pilar Bazilikası ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Zaragoza Merkez Çarşısı",
+      41.656104,
+      -0.882881,
+      "Pazar · Pilar Bazilikası ile arası yürüyerek 510 m."
+     ],
+     [
+      "El Rincón",
+      41.653639,
+      -0.87825,
+      "Şekerleme dükkânı · Pilar Bazilikası ile arası yürüyerek 530 m."
+     ],
+     [
+      "Capricho",
+      41.653424,
+      -0.87838,
+      "Şekerleme dükkânı · Pilar Bazilikası ile arası yürüyerek 570 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Salamanca",
+  "about": "Altın renkli taş, Avrupa’nın en eski üniversitelerinden biri ve İspanya’nın en güzel meydanı.",
+  "tour": [
+   "Plaza Mayor, Salamanca",
+   "Salamanca Üniversitesi cephesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Plaza Mayor, Salamanca",
+      40.965005,
+      -5.664071,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Salamanca Üniversitesi cephesi",
+      40.961468,
+      -5.667327,
+      "Anıt · Plaza Mayor, Salamanca ile arası yürüyerek 530 m."
+     ],
+     [
+      "Yeni Katedral, Salamanca",
+      40.96065,
+      -5.666016,
+      "İbadethane · Plaza Mayor, Salamanca ile arası yürüyerek 680 m."
+     ],
+     [
+      "Eski Katedral, Salamanca",
+      40.960496,
+      -5.66664,
+      "İbadethane · Plaza Mayor, Salamanca ile arası yürüyerek 760 m."
+     ],
+     [
+      "Casa de las Conchas",
+      40.962934,
+      -5.665771,
+      "Tarihî yapı · Plaza Mayor, Salamanca ile arası yürüyerek 310 m."
+     ],
+     [
+      "San Esteban Manastırı",
+      40.960216,
+      -5.662525,
+      "Anıt · Plaza Mayor, Salamanca ile arası yürüyerek 640 m."
+     ],
+     [
+      "Casa Lis",
+      40.959497,
+      -5.666831,
+      "Müze · Plaza Mayor, Salamanca ile arası yürüyerek 860 m."
+     ],
+     [
+      "Las Dueñas Manastırı",
+      40.961175,
+      -5.663632,
+      "Anıt · Plaza Mayor, Salamanca ile arası yürüyerek 460 m."
+     ],
+     [
+      "La Clerecía",
+      40.962743,
+      -5.666377,
+      "İbadethane · Plaza Mayor, Salamanca ile arası yürüyerek 370 m."
+     ],
+     [
+      "Salamanca Mağarası",
+      40.960055,
+      -5.664663,
+      "Anıt · Plaza Mayor, Salamanca ile arası yürüyerek 620 m."
+     ],
+     [
+      "İç Savaş Arşivi",
+      40.959587,
+      -5.667266,
+      "Müze · Plaza Mayor, Salamanca ile arası yürüyerek 700 m."
+     ],
+     [
+      "Salamanca Müzesi",
+      40.961901,
+      -5.668236,
+      "Müze · Plaza Mayor, Salamanca ile arası yürüyerek 570 m."
+     ],
+     [
+      "Torre del Clavero",
+      40.962781,
+      -5.663278,
+      "Tarihî yapı · Plaza Mayor, Salamanca ile arası yürüyerek 320 m."
+     ],
+     [
+      "Unamuno’nun Evi",
+      40.96119,
+      -5.667382,
+      "Müze · Plaza Mayor, Salamanca ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Café Novelty",
+      40.965362,
+      -5.663641,
+      "Restoran · Plaza Mayor, Salamanca ile arası yürüyerek 70 m."
+     ],
+     [
+      "La Vacavieja",
+      40.965742,
+      -5.665316,
+      "Restoran · Plaza Mayor, Salamanca ile arası yürüyerek 160 m."
+     ],
+     [
+      "El Pecado",
+      40.964081,
+      -5.663853,
+      "Restoran · Plaza Mayor, Salamanca ile arası yürüyerek 140 m."
+     ],
+     [
+      "Tapas 2.0",
+      40.963751,
+      -5.664403,
+      "Restoran · Plaza Mayor, Salamanca ile arası yürüyerek 170 m."
+     ],
+     [
+      "La Mantequería",
+      40.966108,
+      -5.664632,
+      "Restoran · Plaza Mayor, Salamanca ile arası yürüyerek 150 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Chocolatería Valor",
+      40.964454,
+      -5.662725,
+      "Şekerleme dükkânı · Plaza Mayor, Salamanca ile arası yürüyerek 180 m."
+     ],
+     [
+      "Confitería Santa Lucía",
+      40.96482,
+      -5.663579,
+      "Şekerleme dükkânı · Plaza Mayor, Salamanca ile arası yürüyerek 50 m."
+     ],
+     [
+      "La Marimorena",
+      40.964558,
+      -5.664018,
+      "Kafe · Plaza Mayor, Salamanca ile arası yürüyerek 50 m."
+     ],
+     [
+      "Livingstone",
+      40.965843,
+      -5.66493,
+      "Kafe · Plaza Mayor, Salamanca ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Salamanca Roma Köprüsü",
+      40.957685,
+      -5.670237,
+      "Tarihî yapı · Plaza Mayor, Salamanca ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Clerecía Kuleleri",
+      40.96299,
+      -5.666218,
+      "Seyir noktası · Plaza Mayor, Salamanca ile arası yürüyerek 300 m."
+     ],
+     [
+      "Ieronimus",
+      40.96044,
+      -5.666975,
+      "Seyir noktası · Plaza Mayor, Salamanca ile arası yürüyerek 600 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Calixto ve Melibea Bahçesi",
+      40.959445,
+      -5.665631,
+      "Bahçe · Plaza Mayor, Salamanca ile arası yürüyerek 750 m."
+     ],
+     [
+      "Campo de San Francisco",
+      40.966219,
+      -5.668591,
+      "Park · Plaza Mayor, Salamanca ile arası yürüyerek 500 m."
+     ],
+     [
+      "Parque Huerta de los Jesuitas",
+      40.961064,
+      -5.656038,
+      "Park · Plaza Mayor, Salamanca ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Merkez Çarşı, Salamanca",
+      40.964631,
+      -5.663102,
+      "Pazar · Plaza Mayor, Salamanca ile arası yürüyerek 90 m."
+     ],
+     [
+      "Artesanía Charra",
+      40.964065,
+      -5.664508,
+      "Hediyelik eşya · Plaza Mayor, Salamanca ile arası yürüyerek 130 m."
+     ],
+     [
+      "Víctor Jara",
+      40.964315,
+      -5.665502,
+      "Kitapçı · Plaza Mayor, Salamanca ile arası yürüyerek 170 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Palma",
+  "about": "Denize bakan dev katedral, Arap hamamları ve gölgeli avlularıyla Mallorca’nın başkenti.",
+  "tour": [
+   "Palma Katedrali",
+   "Es Baluard"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Palma Katedrali",
+      39.56747,
+      2.648318,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Almudaina Sarayı",
+      39.567891,
+      2.647138,
+      "Tarihî yapı · Palma Katedrali ile arası yürüyerek 110 m."
+     ],
+     [
+      "Bellver Kalesi",
+      39.563845,
+      2.619206,
+      "Tarihî yapı · Palma Katedrali ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Arap Hamamları, Palma",
+      39.566814,
+      2.650986,
+      "Gezi noktası · Palma Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Es Baluard",
+      39.570213,
+      2.641041,
+      "Müze · Palma Katedrali ile arası yürüyerek 850 m."
+     ],
+     [
+      "Sa Llotja",
+      39.568372,
+      2.644317,
+      "Gezi noktası · Palma Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Mallorca Müzesi",
+      39.567021,
+      2.650831,
+      "Müze · Palma Katedrali ile arası yürüyerek 400 m."
+     ],
+     [
+      "CaixaForum Palma",
+      39.571804,
+      2.6501,
+      "Müze · Palma Katedrali ile arası yürüyerek 770 m."
+     ],
+     [
+      "Miró Vakfı",
+      39.555053,
+      2.609483,
+      "Müze · Palma Katedrali ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Juan March Müzesi",
+      39.572194,
+      2.651994,
+      "Müze · Palma Katedrali ile arası yürüyerek 780 m."
+     ],
+     [
+      "Casal Balaguer",
+      39.571762,
+      2.647707,
+      "Müze · Palma Katedrali ile arası yürüyerek 690 m."
+     ],
+     [
+      "Santa Eulàlia",
+      39.569516,
+      2.65124,
+      "İbadethane · Palma Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Poble Espanyol, Palma",
+      39.572667,
+      2.627411,
+      "Gezi noktası · Palma Katedrali ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Sant Carles Kalesi",
+      39.546072,
+      2.622705,
+      "Tarihî yapı · Palma Katedrali ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cas Caparrut",
+      39.568484,
+      2.648093,
+      "Restoran · Palma Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "Can Blau",
+      39.571236,
+      2.675674,
+      "Restoran · Palma Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Bodega Morey",
+      39.568428,
+      2.650661,
+      "Restoran · Palma Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "O’Olivera",
+      39.569797,
+      2.649685,
+      "Restoran · Palma Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "Celler Sa Premsa",
+      39.575851,
+      2.650021,
+      "Restoran · Palma Katedrali ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Bar Bosch",
+      39.571275,
+      2.647417,
+      "Kafe · Palma Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Ca’n Joan de s’Aigo",
+      39.569911,
+      2.652621,
+      "Kafe · Palma Katedrali ile arası yürüyerek 710 m."
+     ],
+     [
+      "Rivareno",
+      39.568092,
+      2.647905,
+      "Dondurmacı · Palma Katedrali ile arası yürüyerek 150 m."
+     ],
+     [
+      "Cafè Plaça",
+      39.568678,
+      2.650774,
+      "Kafe · Palma Katedrali ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Baluard del Príncep",
+      39.565069,
+      2.655482,
+      "Seyir noktası · Palma Katedrali ile arası yürüyerek 950 m."
+     ],
+     [
+      "Can Pere Antoni",
+      39.562516,
+      2.661966,
+      "Plaj · Palma Katedrali ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc de la Mar",
+      39.565615,
+      2.649889,
+      "Park · Palma Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "S’Hort del Rei Bahçeleri",
+      39.567957,
+      2.646412,
+      "Bahçe · Palma Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Plaça de sa Feixina",
+      39.570756,
+      2.640334,
+      "Park · Palma Katedrali ile arası yürüyerek 970 m."
+     ],
+     [
+      "Jardí del Bisbe",
+      39.567349,
+      2.6497,
+      "Bahçe · Palma Katedrali ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Olivar Pazarı",
+      39.573823,
+      2.653414,
+      "Pazar · Palma Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Santa Catalina Pazarı",
+      39.571237,
+      2.638267,
+      "Pazar · Palma Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Típika",
+      39.568381,
+      2.65073,
+      "Hediyelik eşya · Palma Katedrali ile arası yürüyerek 340 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cádiz",
+  "about": "Üç yanı okyanus, altın kubbeli katedral ve gün batımıyla ünlü La Caleta.",
+  "tour": [
+   "Cádiz Katedrali",
+   "Torre Tavira"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Cádiz Katedrali",
+      36.529516,
+      -6.295103,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Torre Tavira",
+      36.531957,
+      -6.2984,
+      "Tarihî yapı · Cádiz Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "Cádiz Roma Tiyatrosu",
+      36.528277,
+      -6.293639,
+      "Tarihî kalıntılar · Cádiz Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Santa Catalina Kalesi",
+      36.532796,
+      -6.308001,
+      "Tarihî yapı · Cádiz Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "San Sebastián Kalesi",
+      36.528165,
+      -6.315446,
+      "Tarihî yapı · Cádiz Katedrali ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Cádiz Müzesi",
+      36.534954,
+      -6.296358,
+      "Müze · Cádiz Katedrali ile arası yürüyerek 820 m."
+     ],
+     [
+      "Oratorio de San Felipe Neri",
+      36.53285,
+      -6.299795,
+      "İbadethane · Cádiz Katedrali ile arası yürüyerek 650 m."
+     ],
+     [
+      "Oratorio de la Santa Cueva",
+      36.533359,
+      -6.295304,
+      "İbadethane · Cádiz Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Gran Teatro Falla",
+      36.533718,
+      -6.302406,
+      "Gezi noktası · Cádiz Katedrali ile arası yürüyerek 860 m."
+     ],
+     [
+      "1812 Anayasası Anıtı",
+      36.535132,
+      -6.293122,
+      "Anıt · Cádiz Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Cádiz Meclisi Müzesi",
+      36.532738,
+      -6.299621,
+      "Müze · Cádiz Katedrali ile arası yürüyerek 630 m."
+     ],
+     [
+      "Casa del Almirante",
+      36.529296,
+      -6.293886,
+      "Tarihî yapı · Cádiz Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Baluarte de la Candelaria",
+      36.537927,
+      -6.29942,
+      "Tarihî yapı · Cádiz Katedrali ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Gadir Arkeolojik Alanı",
+      36.528515,
+      -6.294904,
+      "Tarihî kalıntılar · Cádiz Katedrali ile arası yürüyerek 190 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casa Manteca",
+      36.530052,
+      -6.303593,
+      "Restoran · Cádiz Katedrali ile arası yürüyerek 830 m."
+     ],
+     [
+      "La Tapita de Plata",
+      36.531298,
+      -6.296741,
+      "Restoran · Cádiz Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "El Faro",
+      36.528583,
+      -6.303818,
+      "Restoran · Cádiz Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "Casa Lazo",
+      36.532471,
+      -6.296909,
+      "Restoran · Cádiz Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Bar Bodeguita El Adobo",
+      36.533991,
+      -6.295999,
+      "Restoran · Cádiz Katedrali ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Royalty",
+      36.530932,
+      -6.295517,
+      "Kafe · Cádiz Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Café de Levante",
+      36.532688,
+      -6.294896,
+      "Kafe · Cádiz Katedrali ile arası yürüyerek 460 m."
+     ],
+     [
+      "La Marina",
+      36.530897,
+      -6.297486,
+      "Kafe · Cádiz Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Gelateria Cioccolato",
+      36.529682,
+      -6.293288,
+      "Dondurmacı · Cádiz Katedrali ile arası yürüyerek 180 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "La Caleta Plajı",
+      36.529964,
+      -6.305973,
+      "Plaj · Cádiz Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Alameda de Apodaca",
+      36.537045,
+      -6.298349,
+      "Seyir noktası · Cádiz Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "La Victoria Plajı",
+      36.50449,
+      -6.2781,
+      "Plaj · Cádiz Katedrali ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parque Genovés",
+      36.535807,
+      -6.304206,
+      "Park · Cádiz Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Plaza de Mina",
+      36.53522,
+      -6.296988,
+      "Park · Cádiz Katedrali ile arası yürüyerek 830 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Cádiz Merkez Çarşısı",
+      36.530403,
+      -6.298214,
+      "Pazar · Cádiz Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Plaza de las Flores",
+      36.530975,
+      -6.297238,
+      "Alışveriş · Cádiz Katedrali ile arası yürüyerek 270 m."
+     ],
+     [
+      "Quorum Libros",
+      36.533285,
+      -6.297497,
+      "Kitapçı · Cádiz Katedrali ile arası yürüyerek 570 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santiago de Compostela",
+  "about": "Camino yolunun son durağı; katedral meydanı, granit sokaklar ve yeşil parklar.",
+  "tour": [
+   "Santiago Katedrali",
+   "Praza do Obradoiro"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Santiago Katedrali",
+      42.88044,
+      -8.544606,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Praza do Obradoiro",
+      42.8805,
+      -8.54576,
+      "Gezi noktası · Santiago Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Katedral Müzesi, Santiago",
+      42.88023,
+      -8.54512,
+      "Müze · Santiago Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Pazo de Xelmírez",
+      42.881001,
+      -8.545194,
+      "Tarihî yapı · Santiago Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "San Martiño Pinario",
+      42.881988,
+      -8.544505,
+      "İbadethane · Santiago Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Hostal dos Reis Católicos",
+      42.898027,
+      -8.530126,
+      "Gezi noktası · Santiago Katedrali ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Hac Yolları Müzesi",
+      42.879916,
+      -8.54396,
+      "Müze · Santiago Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "Galiçya Halk Müzesi",
+      42.882855,
+      -8.539081,
+      "Müze · Santiago Katedrali ile arası yürüyerek 610 m."
+     ],
+     [
+      "Centro Galego de Arte Contemporánea",
+      42.883029,
+      -8.539586,
+      "Müze · Santiago Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Igrexa de San Domingos de Bonaval",
+      42.882505,
+      -8.538643,
+      "İbadethane · Santiago Katedrali ile arası yürüyerek 790 m."
+     ],
+     [
+      "Casa da Troia",
+      42.881482,
+      -8.543405,
+      "Müze · Santiago Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Cidade da Cultura",
+      42.870936,
+      -8.528538,
+      "Müze · Santiago Katedrali ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Colexio de Fonseca",
+      42.879375,
+      -8.545505,
+      "Tarihî yapı · Santiago Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "San Francisco Manastırı, Santiago",
+      42.8838,
+      -8.545441,
+      "İbadethane · Santiago Katedrali ile arası yürüyerek 600 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurante Central",
+      42.87922,
+      -8.544681,
+      "Restoran · Santiago Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "A Curtidoría",
+      42.87983,
+      -8.54289,
+      "Restoran · Santiago Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Pulpería González",
+      42.879058,
+      -8.544819,
+      "Restoran · Santiago Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "María Castaña",
+      42.878677,
+      -8.544896,
+      "Restoran · Santiago Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "Casa Camilo",
+      42.8789,
+      -8.544953,
+      "Restoran · Santiago Katedrali ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Literarios",
+      42.880925,
+      -8.543889,
+      "Kafe · Santiago Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Retablo Café-Concerto",
+      42.879078,
+      -8.543415,
+      "Kafe · Santiago Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Airas Nunes",
+      42.879103,
+      -8.544285,
+      "Kafe · Santiago Katedrali ile arası yürüyerek 380 m."
+     ],
+     [
+      "Benediktin rahibeleri pastanesi",
+      42.880795,
+      -8.54287,
+      "Fırın · Santiago Katedrali ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Praza da Quintana",
+      42.88034,
+      -8.543786,
+      "Seyir noktası · Santiago Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Monte do Gozo",
+      42.885203,
+      -8.498782,
+      "Seyir noktası · Santiago Katedrali ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Paseo da Ferradura",
+      42.87833,
+      -8.548578,
+      "Seyir noktası · Santiago Katedrali ile arası yürüyerek 850 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alameda Parkı",
+      42.877584,
+      -8.54921,
+      "Park · Santiago Katedrali ile arası yürüyerek 880 m."
+     ],
+     [
+      "Bonaval Parkı",
+      42.88328,
+      -8.538118,
+      "Park · Santiago Katedrali ile arası yürüyerek 860 m."
+     ],
+     [
+      "Belvís Parkı",
+      42.87786,
+      -8.53858,
+      "Park · Santiago Katedrali ile arası yürüyerek 890 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Abastos Pazarı",
+      42.879975,
+      -8.541232,
+      "Pazar · Santiago Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Artesanía Ámboa",
+      42.881093,
+      -8.544101,
+      "Hediyelik eşya · Santiago Katedrali ile arası yürüyerek 110 m."
+     ],
+     [
+      "A Buxería",
+      42.879904,
+      -8.544961,
+      "Hediyelik eşya · Santiago Katedrali ile arası yürüyerek 300 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

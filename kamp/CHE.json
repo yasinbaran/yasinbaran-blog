@@ -26,5 +26,18 @@
 {"name": "TCS Camping Genève - Vésenaz", "kind": "Kamp ve karavan", "at": [46.24548, 6.19299], "near": {"Cenevre": 5.9}, "yol": {"Cenevre": 7.2}},
 {"name": "Camping du Val de l'Allondon", "kind": "Kamp ve karavan", "at": [46.21946, 6.00069], "near": {"Cenevre": 11.3}, "yol": {"Cenevre": 14.7}},
 {"name": "Camping du Bois-de-Bay", "kind": "Kamp", "at": [46.20125, 6.06766], "near": {"Cenevre": 6.0}, "yol": {"Cenevre": 9.4}},
-{"name": "Caravaning En Vendôme", "kind": "Kamp", "at": [46.38962, 6.13742], "near": {"Cenevre": 20.7}, "yol": {"Cenevre": 24.3}}
+{"name": "Caravaning En Vendôme", "kind": "Kamp", "at": [46.38962, 6.13742], "near": {"Cenevre": 20.7}, "yol": {"Cenevre": 24.3}},
+{"name": "Wohnmobilparkplatz Bäumlihofstrasse", "kind": "Karavan", "at": [47.56749, 7.62254], "near": {"Basel": 2.8}, "yol": {"Basel": 4.7}},
+{"name": "Stellplatz Laguna Badeland", "kind": "Karavan", "at": [47.58614, 7.61805], "near": {"Basel": 3.9}, "yol": {"Basel": 7.1}},
+{"name": "Camping Waldhort Reinach", "kind": "Kamp ve karavan", "at": [47.49978, 7.60235], "near": {"Basel": 6.4}, "yol": {"Basel": 7.2}},
+{"name": "Drei-Länder-Camp", "kind": "Kamp ve karavan", "at": [47.62463, 7.66338], "near": {"Basel": 9.4}, "yol": {"Basel": 19.2}},
+{"name": "Camping am Rhein", "kind": "Kamp ve karavan", "at": [47.53924, 7.71618], "near": {"Basel": 9.7}, "yol": {"Basel": 14.1}},
+{"name": "Camping de Vidy", "kind": "Karavan", "at": [46.51739, 6.59829], "near": {"Lozan": 2.7}, "yol": {"Lozan": 3.4}},
+{"name": "Camping Pra Collet", "kind": "Kamp", "at": [46.56054, 6.69466], "near": {"Lozan": 6.4}, "yol": {"Lozan": 9.4}},
+{"name": "TCS Camping Morges", "kind": "Kamp ve karavan", "at": [46.50374, 6.48933], "near": {"Lozan": 11.2}, "yol": {"Lozan": 15.6}},
+{"name": "Camping de La Pichette", "kind": "Kamp ve karavan", "at": [46.46991, 6.80923], "near": {"Lozan": 14.6}, "yol": {"Lozan": 19.9}},
+{"name": "Camping Zermatt", "kind": "Kamp", "at": [46.02615, 7.75012], "near": {"Zermatt": 0.8}, "yol": {"Zermatt": 0.8}},
+{"name": "Camping Alphubel", "kind": "Kamp ve karavan", "at": [46.0646, 7.77471], "near": {"Zermatt": 5.5}, "yol": {"Zermatt": 5.5}},
+{"name": "Camping Attermenzen", "kind": "Kamp ve karavan", "at": [46.08567, 7.78228], "near": {"Zermatt": 7.9}, "yol": {"Zermatt": 7.9}},
+{"name": "Stellplatz Saas-Fee", "kind": "Karavan", "at": [46.11085, 7.93368], "near": {"Zermatt": 17.7}, "yol": {"Zermatt": 43.6}}
 ]

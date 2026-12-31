@@ -746,5 +746,237 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Maastricht",
+  "about": "Roma temelleri, yer altı ocakları ve kiliseye kurulmuş kitapçısıyla Limburg’un başkenti.",
+  "tour": [
+   "Aziz Servatius Bazilikası",
+   "Meryem Ana Bazilikası, Maastricht"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Servatius Bazilikası",
+      50.848881,
+      5.687078,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Meryem Ana Bazilikası, Maastricht",
+      50.847448,
+      5.69367,
+      "İbadethane · Aziz Servatius Bazilikası ile arası yürüyerek 590 m."
+     ],
+     [
+      "Bonnefanten Müzesi",
+      50.84248,
+      5.701339,
+      "Müze · Aziz Servatius Bazilikası ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Helpoort",
+      50.845544,
+      5.694437,
+      "Tarihî yapı · Aziz Servatius Bazilikası ile arası yürüyerek 780 m."
+     ],
+     [
+      "Sint Pieter Kalesi",
+      50.83602,
+      5.684003,
+      "Tarihî yapı · Aziz Servatius Bazilikası ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Vrijthof Müzesi",
+      50.848354,
+      5.688755,
+      "Müze · Aziz Servatius Bazilikası ile arası yürüyerek 210 m."
+     ],
+     [
+      "Sint-Jan Kilisesi",
+      50.848389,
+      5.687579,
+      "İbadethane · Aziz Servatius Bazilikası ile arası yürüyerek 120 m."
+     ],
+     [
+      "Maastricht Doğa Tarihi Müzesi",
+      50.845043,
+      5.687805,
+      "Müze · Aziz Servatius Bazilikası ile arası yürüyerek 620 m."
+     ],
+     [
+      "Maastricht Belediye Binası",
+      50.851346,
+      5.691371,
+      "Tarihî yapı · Aziz Servatius Bazilikası ile arası yürüyerek 620 m."
+     ],
+     [
+      "Waldeck Kazamatları",
+      50.843404,
+      5.68033,
+      "Gezi noktası · Aziz Servatius Bazilikası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jekertoren",
+      50.845543,
+      5.694757,
+      "Tarihî yapı · Aziz Servatius Bazilikası ile arası yürüyerek 820 m."
+     ],
+     [
+      "Zonneberg Ocakları",
+      50.825731,
+      5.694668,
+      "Mağara · Aziz Servatius Bazilikası ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Marres",
+      50.851893,
+      5.685843,
+      "Müze · Aziz Servatius Bazilikası ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "In den Ouden Vogelstruys",
+      50.848853,
+      5.689273,
+      "Restoran · Aziz Servatius Bazilikası ile arası yürüyerek 200 m."
+     ],
+     [
+      "De Bóbbel",
+      50.848046,
+      5.692583,
+      "Restoran · Aziz Servatius Bazilikası ile arası yürüyerek 450 m."
+     ],
+     [
+      "D’n Ingel",
+      50.848978,
+      5.689308,
+      "Restoran · Aziz Servatius Bazilikası ile arası yürüyerek 220 m."
+     ],
+     [
+      "Vrijthof 9",
+      50.849193,
+      5.689346,
+      "Restoran · Aziz Servatius Bazilikası ile arası yürüyerek 240 m."
+     ],
+     [
+      "Bokes",
+      50.848735,
+      5.690106,
+      "Restoran · Aziz Servatius Bazilikası ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffeelovers",
+      50.850129,
+      5.690192,
+      "Kafe · Aziz Servatius Bazilikası ile arası yürüyerek 420 m."
+     ],
+     [
+      "Choca Mosa",
+      50.848719,
+      5.690706,
+      "Kafe · Aziz Servatius Bazilikası ile arası yürüyerek 340 m."
+     ],
+     [
+      "Pinky",
+      50.849916,
+      5.692239,
+      "Şekerleme dükkânı · Aziz Servatius Bazilikası ile arası yürüyerek 500 m."
+     ],
+     [
+      "Eclair Affair",
+      50.850121,
+      5.691464,
+      "Fırın · Aziz Servatius Bazilikası ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Aziz Servatius Köprüsü",
+      50.849418,
+      5.695953,
+      "Tarihî yapı · Aziz Servatius Bazilikası ile arası yürüyerek 700 m."
+     ],
+     [
+      "Hoge Brug",
+      50.84621,
+      5.697149,
+      "Tarihî yapı · Aziz Servatius Bazilikası ile arası yürüyerek 920 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Maastricht Şehir Parkı",
+      50.844234,
+      5.691306,
+      "Park · Aziz Servatius Bazilikası ile arası yürüyerek 740 m."
+     ],
+     [
+      "Jekerpark",
+      50.840105,
+      5.679563,
+      "Park · Aziz Servatius Bazilikası ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Frontenpark",
+      50.854996,
+      5.681889,
+      "Park · Aziz Servatius Bazilikası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Charles Eyck Park",
+      50.844812,
+      5.699856,
+      "Park · Aziz Servatius Bazilikası ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dominicanen Kitabevi",
+      50.85012,
+      5.689636,
+      "Kitapçı · Aziz Servatius Bazilikası ile arası yürüyerek 360 m."
+     ],
+     [
+      "De Tribune",
+      50.847254,
+      5.689713,
+      "Kitapçı · Aziz Servatius Bazilikası ile arası yürüyerek 300 m."
+     ],
+     [
+      "Peppernuts Maastricht",
+      50.849693,
+      5.689656,
+      "Şekerleme dükkânı · Aziz Servatius Bazilikası ile arası yürüyerek 320 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

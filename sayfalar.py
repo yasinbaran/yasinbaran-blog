@@ -245,7 +245,9 @@ PATIKA = {'Güneş Kapısı'}
 # Yürüyerek gidilen ama yol verisinde bağlantısı eksik aralar.
 YAKIN = {('Ayla', 'Sharif Hussein bin Ali Mosque, Aqaba')}
 
-BOAT = {'Kampong Ayer', 'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri'), ('Gorée Adası', 'Théodore Monod Afrika Sanatı Müzesi'), ('Gorée Adası', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Gorée Adası'), ('Afrika Rönesansı Anıtı', 'Gorée Adası'), ('Köle Evi', 'Théodore Monod Afrika Sanatı Müzesi'), ('Köle Evi', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Köle Evi'), ('Afrika Rönesansı Anıtı', 'Köle Evi')}
+# Araba girmeyen köyden trenle ya da teleferikle çıkılan duraklar.
+TREN = {'Gornergrat', 'Riffelsee', 'Matterhorn glacier paradise'}
+BOAT = {'If Kalesi', 'Kampong Ayer', 'Kayalıklar Meryem Ana Adası', 'Sveti Đorđe Adası', 'Alcatraz Adası', 'Lokrum Adası', 'Suomenlinna', 'Elefantin', 'Seheyl Adası', 'Kubbet el-Hawa', 'Toronto Adaları', 'Philae Tapınağı', 'Imagine Barış Kulesi', 'Munkholmen', 'Tal Barahi Tapınağı', 'Tunku Abdul Rahman Deniz Parkı', ('Luksor Tapınağı', 'Memnon Heykelleri'), ('Gorée Adası', 'Théodore Monod Afrika Sanatı Müzesi'), ('Gorée Adası', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Gorée Adası'), ('Afrika Rönesansı Anıtı', 'Gorée Adası'), ('Köle Evi', 'Théodore Monod Afrika Sanatı Müzesi'), ('Köle Evi', 'Siyah Medeniyetler Müzesi'), ('Dakar Ulu Camii', 'Köle Evi'), ('Afrika Rönesansı Anıtı', 'Köle Evi')}
 
 
 def city_article(code, guide, city, groups, dil):
@@ -271,6 +273,8 @@ def city_article(code, guide, city, groups, dil):
             return t('Sonraki durağa patikadan yürünür')
         if legs[i] is not None and legs[i] <= WALK:
             return t('Sonraki durağa {km} · {time}', km=far_text(legs[i], dil), time=time_text(legs[i], dil))
+        if set(order[i:i + 2]) & TREN:
+            return t('Sonraki durağa dağ treni veya teleferikle çıkılır')
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
         bird = round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10
         # Yürüyüş yolu çok dolanıyorsa araç başka yerden gider (Havana'da liman tüneli); o sayı araca uymaz.

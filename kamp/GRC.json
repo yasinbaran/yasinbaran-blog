@@ -14,5 +14,17 @@
 {"name": "Iria Beach Camping", "kind": "Kamp ve karavan", "at": [37.49714, 22.99124], "near": {"Nafplio": 18.6}, "yol": {"Nafplio": 22.7}},
 {"name": "Camping Mycenae", "kind": "Kamp ve karavan", "at": [37.71923, 22.74671], "near": {"Nafplio": 17.6}, "yol": {"Nafplio": 23.8}},
 {"name": "Kampigk Poseidon", "kind": "Kamp ve karavan", "at": [37.50531, 22.98667], "near": {"Nafplio": 17.9}, "yol": {"Nafplio": 21.8}},
-{"name": "Camping Chania", "kind": "Kamp ve karavan", "at": [35.51154, 23.98481], "near": {"Hanya": 3.0}, "yol": {"Hanya": 4.7}}
+{"name": "Camping Chania", "kind": "Kamp ve karavan", "at": [35.51154, 23.98481], "near": {"Hanya": 3.0}, "yol": {"Hanya": 4.7}},
+{"name": "Santorini Camping", "kind": "Kamp", "at": [36.41904, 25.43872], "near": {"Santorini": 0.7}, "yol": {"Santorini": 1.2}},
+{"name": "Mykonos Camping", "kind": "Kamp", "at": [37.4078, 25.3518], "near": {"Mikonos": 4.8}, "yol": {"Mikonos": 6.6}},
+{"name": "Paradise Camping", "kind": "Kamp", "at": [37.41113, 25.35591], "near": {"Mikonos": 4.7}, "yol": {"Mikonos": 6.5}},
+{"name": "Dionysus Camping Village", "kind": "Kamp ve karavan", "at": [39.66499, 19.84493], "near": {"Korfu": 8.0}, "yol": {"Korfu": 10.8}},
+{"name": "Karda Beach Camping", "kind": "Kamp ve karavan", "at": [39.68588, 19.83855], "near": {"Korfu": 9.9}, "yol": {"Korfu": 13.4}},
+{"name": "Camping Ipsos Beach", "kind": "Kamp", "at": [39.69593, 19.83743], "near": {"Korfu": 10.8}, "yol": {"Korfu": 14.6}},
+{"name": "Camping Paleokastritsa", "kind": "Kamp ve karavan", "at": [39.67685, 19.72526], "near": {"Korfu": 17.9}, "yol": {"Korfu": 23.8}},
+{"name": "Creta Camping", "kind": "Kamp", "at": [35.3328, 25.29218], "near": {"Kandiye": 14.4}, "yol": {"Kandiye": 19.0}},
+{"name": "Camping Limnopoula", "kind": "Kamp ve karavan", "at": [39.67746, 20.84357], "near": {"Yanya": 1.5}, "yol": {"Yanya": 2.4}},
+{"name": "Camping Vrachos Kastraki", "kind": "Kamp ve karavan", "at": [39.71258, 21.61387], "near": {"Kalambaka (Meteora)": 1.4}, "yol": {"Kalambaka (Meteora)": 2.0}},
+{"name": "Camping Meteora Garden", "kind": "Kamp", "at": [39.70868, 21.6095], "near": {"Kalambaka (Meteora)": 1.7}, "yol": {"Kalambaka (Meteora)": 2.6}},
+{"name": "Camping The Cave", "kind": "Kamp", "at": [39.72021, 21.61973], "near": {"Kalambaka (Meteora)": 1.5}, "yol": {"Kalambaka (Meteora)": 3.0}}
 ]

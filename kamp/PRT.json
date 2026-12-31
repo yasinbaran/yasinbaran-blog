@@ -25,5 +25,17 @@
 {"name": "Parque de Caravanas", "kind": "Karavan", "at": [40.64388, -8.65899], "near": {"Aveiro": 0.6}, "yol": {"Aveiro": 2.3}},
 {"name": "Parque de Campismo da Torreira", "kind": "Kamp", "at": [40.76265, -8.70253], "near": {"Aveiro": 14.3}, "yol": {"Aveiro": 36.3}},
 {"name": "Parque de Campismo da Barra", "kind": "Kamp ve karavan", "at": [40.6391, -8.74372], "near": {"Aveiro": 7.5}, "yol": {"Aveiro": 10.5}},
-{"name": "Stellplatz São Salvador/Ilhávo", "kind": "Karavan", "at": [40.59678, -8.66206], "near": {"Aveiro": 4.8}, "yol": {"Aveiro": 6.1}}
+{"name": "Stellplatz São Salvador/Ilhávo", "kind": "Karavan", "at": [40.59678, -8.66206], "near": {"Aveiro": 4.8}, "yol": {"Aveiro": 6.1}},
+{"name": "Parque de Campismo de Braga", "kind": "Kamp ve karavan", "at": [41.53883, -8.42222], "near": {"Braga": 1.3, "Guimarães": 15.2}, "yol": {"Braga": 2.2, "Guimarães": 25.0}},
+{"name": "GarfePark Camping", "kind": "Kamp", "at": [41.53613, -8.24508], "near": {"Braga": 15.0, "Guimarães": 11.1}, "yol": {"Braga": 24.7, "Guimarães": 15.4}},
+{"name": "Évora Camping", "kind": "Kamp ve karavan", "at": [38.55749, -7.92651], "near": {"Évora": 2.2}, "yol": {"Évora": 4.3}},
+{"name": "Camping São Jorge", "kind": "Kamp", "at": [38.49558, -8.03383], "near": {"Évora": 13.8}, "yol": {"Évora": 16.9}},
+{"name": "Orbitur Valverde", "kind": "Kamp", "at": [37.10118, -8.71862], "near": {"Lagos (Algarve)": 4.0}, "yol": {"Lagos (Algarve)": 5.4}},
+{"name": "Camping Turiscampo", "kind": "Kamp ve karavan", "at": [37.10262, -8.73407], "near": {"Lagos (Algarve)": 5.4}, "yol": {"Lagos (Algarve)": 6.5}},
+{"name": "Parque de Campismo da Trindade", "kind": "Kamp ve karavan", "at": [37.09393, -8.6716], "near": {"Lagos (Algarve)": 0.9}, "yol": {"Lagos (Algarve)": 1.2}},
+{"name": "Parque de Campismo Dourada Alvor", "kind": "Kamp ve karavan", "at": [37.1345, -8.58899], "near": {"Lagos (Algarve)": 8.3}, "yol": {"Lagos (Algarve)": 19.2}},
+{"name": "Área de autocaravanas de Lagos", "kind": "Karavan", "at": [37.07796, -8.77121], "near": {"Lagos (Algarve)": 9.1}, "yol": {"Lagos (Algarve)": 13.5}},
+{"name": "Montado do Pereiro", "kind": "Kamp", "at": [32.70492, -16.88956], "near": {"Funchal": 6.5}, "yol": {"Funchal": 15.1}},
+{"name": "Chão do Pasto", "kind": "Kamp", "at": [32.716, -16.84645], "near": {"Funchal": 9.5}, "yol": {"Funchal": 22.7}},
+{"name": "Parque de Campismo da Penha", "kind": "Kamp", "at": [41.42897, -8.26752], "near": {"Guimarães": 2.6, "Braga": 18.8}, "yol": {"Braga": 30.5, "Guimarães": 5.8}}
 ]

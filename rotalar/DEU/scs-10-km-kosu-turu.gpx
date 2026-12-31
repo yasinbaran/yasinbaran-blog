@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>SCS 10 km koşu turu</name><desc>Rotanın kesintisiz ana bölümü. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>SCS 10 km koşu turu</name><src>https://www.openstreetmap.org/relation/3875058</src><trkseg>
+<trkpt lat="50.02743" lon="8.78067"/>
+<trkpt lat="50.03113" lon="8.77811"/>
+<trkpt lat="50.03123" lon="8.77798"/>
+<trkpt lat="50.03109" lon="8.77717"/>
+<trkpt lat="50.03085" lon="8.77654"/>
+<trkpt lat="50.03082" lon="8.77620"/>
+<trkpt lat="50.03091" lon="8.77506"/>
+<trkpt lat="50.03118" lon="8.77372"/>
+<trkpt lat="50.03274" lon="8.77560"/>
+<trkpt lat="50.03549" lon="8.77852"/>
+<trkpt lat="50.03612" lon="8.77957"/>
+<trkpt lat="50.03688" lon="8.78128"/>
+<trkpt lat="50.03753" lon="8.78196"/>
+<trkpt lat="50.03790" lon="8.78248"/>
+<trkpt lat="50.03818" lon="8.78271"/>
+<trkpt lat="50.03872" lon="8.78347"/>
+<trkpt lat="50.04277" lon="8.78093"/>
+<trkpt lat="50.04393" lon="8.78028"/>
+<trkpt lat="50.04400" lon="8.78040"/>
+<trkpt lat="50.04565" lon="8.77735"/>
+<trkpt lat="50.04628" lon="8.77825"/>
+<trkpt lat="50.04983" lon="8.77429"/>
+<trkpt lat="50.05004" lon="8.77419"/>
+<trkpt lat="50.05301" lon="8.77467"/>
+<trkpt lat="50.05517" lon="8.77113"/>
+<trkpt lat="50.05593" lon="8.76978"/>
+<trkpt lat="50.05472" lon="8.76833"/>
+<trkpt lat="50.05153" lon="8.76487"/>
+<trkpt lat="50.05225" lon="8.76410"/>
+<trkpt lat="50.05237" lon="8.76283"/>
+<trkpt lat="50.04919" lon="8.76341"/>
+<trkpt lat="50.04347" lon="8.76368"/>
+<trkpt lat="50.04574" lon="8.77108"/>
+<trkpt lat="50.04329" lon="8.77366"/>
+<trkpt lat="50.04237" lon="8.77498"/>
+<trkpt lat="50.04170" lon="8.77549"/>
+<trkpt lat="50.04065" lon="8.77674"/>
+<trkpt lat="50.03930" lon="8.77857"/>
+<trkpt lat="50.03800" lon="8.78052"/>
+<trkpt lat="50.03729" lon="8.78175"/>
+</trkseg></trk>
+</gpx>

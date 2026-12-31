@@ -770,5 +770,1933 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Frankfurt",
+  "about": "Gökdelenlerin dibinde yeniden kurulan eski şehir, müze kıyısı ve elma şarabı meyhaneleri.",
+  "tour": [
+   "Römer",
+   "Frankfurt Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Römer",
+      50.110469,
+      8.681659,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Frankfurt Katedrali",
+      50.110667,
+      8.685351,
+      "İbadethane · Römer ile arası yürüyerek 360 m."
+     ],
+     [
+      "Goethe Evi",
+      50.111216,
+      8.677575,
+      "Gezi noktası · Römer ile arası yürüyerek 890 m."
+     ],
+     [
+      "Städel Müzesi",
+      50.103295,
+      8.673858,
+      "Müze · Römer ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Paulskirche",
+      50.111193,
+      8.680757,
+      "İbadethane · Römer ile arası yürüyerek 750 m."
+     ],
+     [
+      "Alte Oper",
+      50.116035,
+      8.67198,
+      "Gezi noktası · Römer ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Schirn Kunsthalle",
+      50.110291,
+      8.683696,
+      "Müze · Römer ile arası yürüyerek 410 m."
+     ],
+     [
+      "Modern Sanat Müzesi (MMK)",
+      50.112032,
+      8.684856,
+      "Müze · Römer ile arası yürüyerek 340 m."
+     ],
+     [
+      "Senckenberg Doğa Tarihi Müzesi",
+      50.117531,
+      8.651495,
+      "Müze · Römer ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Liebieghaus",
+      50.101665,
+      8.671748,
+      "Müze · Römer ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Frankfurt Tarih Müzesi",
+      50.109603,
+      8.682443,
+      "Müze · Römer ile arası yürüyerek 580 m."
+     ],
+     [
+      "Frankfurt Yahudi Müzesi",
+      50.107245,
+      8.674227,
+      "Müze · Römer ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Eschenheimer Turm",
+      50.116946,
+      8.679693,
+      "Tarihî yapı · Römer ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Alman Mimarlık Müzesi",
+      50.104975,
+      8.677314,
+      "Müze · Römer ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Fichtekränzi",
+      50.104622,
+      8.689049,
+      "Restoran · Römer ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Apfelweinwirtschaft Wagner",
+      50.100607,
+      8.682251,
+      "Restoran · Römer ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Zum Gemalten Haus",
+      50.100704,
+      8.681857,
+      "Restoran · Römer ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Zum Standesämtchen",
+      50.110258,
+      8.682677,
+      "Restoran · Römer ile arası yürüyerek 480 m."
+     ],
+     [
+      "Zum Alten Frankfurter",
+      50.112121,
+      8.68226,
+      "Restoran · Römer ile arası yürüyerek 530 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Laumer",
+      50.118049,
+      8.662448,
+      "Kafe · Römer ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Bitter & Zart",
+      50.111497,
+      8.683685,
+      "Şekerleme dükkânı · Römer ile arası yürüyerek 330 m."
+     ],
+     [
+      "Das Herz von Frankfurt",
+      50.111084,
+      8.683098,
+      "Kafe · Römer ile arası yürüyerek 370 m."
+     ],
+     [
+      "Café Hauptwache",
+      50.113454,
+      8.678753,
+      "Kafe · Römer ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eiserner Steg",
+      50.108046,
+      8.682141,
+      "Tarihî yapı · Römer ile arası yürüyerek 800 m."
+     ],
+     [
+      "Main Tower",
+      50.112408,
+      8.672174,
+      "Seyir noktası · Römer ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Goetheturm",
+      50.088993,
+      8.711373,
+      "Seyir noktası · Römer ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Palmengarten",
+      50.123525,
+      8.65581,
+      "Bahçe · Römer ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Nizza",
+      50.106936,
+      8.674947,
+      "Bahçe · Römer ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Grüneburgpark",
+      50.127135,
+      8.661136,
+      "Park · Römer ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Bethmannpark",
+      50.118975,
+      8.690955,
+      "Park · Römer ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kleinmarkthalle",
+      50.112724,
+      8.683098,
+      "Alışveriş merkezi · Römer ile arası yürüyerek 650 m."
+     ],
+     [
+      "Atomax",
+      50.111504,
+      8.684716,
+      "Hediyelik eşya · Römer ile arası yürüyerek 290 m."
+     ],
+     [
+      "Töpferei Bauer",
+      50.110719,
+      8.684218,
+      "Hediyelik eşya · Römer ile arası yürüyerek 360 m."
+     ],
+     [
+      "Lebkuchen Schmidt",
+      50.11329,
+      8.680608,
+      "Şekerleme dükkânı · Römer ile arası yürüyerek 720 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Heidelberg",
+  "about": "Neckar’a bakan kale harabesi, eski köprü ve Almanya’nın en eski üniversitesi.",
+  "tour": [
+   "Heidelberg Kalesi",
+   "Eski Köprü, Heidelberg"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Heidelberg Kalesi",
+      49.410387,
+      8.715217,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Heiliggeistkirche",
+      49.412104,
+      8.709661,
+      "İbadethane · Heidelberg Kalesi ile arası yürüyerek 760 m."
+     ],
+     [
+      "Eski Köprü, Heidelberg",
+      49.414239,
+      8.709554,
+      "Tarihî yapı · Heidelberg Kalesi ile arası yürüyerek 970 m."
+     ],
+     [
+      "Büyük Fıçı",
+      49.410947,
+      8.714648,
+      "Gezi noktası · Heidelberg Kalesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "Öğrenci Hapishanesi",
+      49.411281,
+      8.706395,
+      "Müze · Heidelberg Kalesi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Kurpfalz Müzesi",
+      49.411367,
+      8.702896,
+      "Müze · Heidelberg Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Alman Eczacılık Müzesi",
+      49.410904,
+      8.715811,
+      "Müze · Heidelberg Kalesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Jesuitenkirche",
+      49.410818,
+      8.707705,
+      "İbadethane · Heidelberg Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Üniversite Kütüphanesi",
+      49.409925,
+      8.705827,
+      "Gezi noktası · Heidelberg Kalesi ile arası yürüyerek 890 m."
+     ],
+     [
+      "St. Michael Manastırı",
+      49.425847,
+      8.7064,
+      "Tarihî kalıntılar · Heidelberg Kalesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Thingstätte",
+      49.423781,
+      8.706384,
+      "Gezi noktası · Heidelberg Kalesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Hexenturm",
+      49.40995,
+      8.706724,
+      "Tarihî yapı · Heidelberg Kalesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Friedrich Ebert Evi",
+      49.412478,
+      8.708317,
+      "Müze · Heidelberg Kalesi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Sammlung Prinzhorn",
+      49.409803,
+      8.688756,
+      "Müze · Heidelberg Kalesi ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zum Roten Ochsen",
+      49.412787,
+      8.7134,
+      "Restoran · Heidelberg Kalesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Zum Seppl",
+      49.412756,
+      8.713182,
+      "Restoran · Heidelberg Kalesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Schnookeloch",
+      49.412924,
+      8.708935,
+      "Restoran · Heidelberg Kalesi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Weisser Schwan",
+      49.411768,
+      8.706592,
+      "Restoran · Heidelberg Kalesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Brasserie Heidelberg",
+      49.411741,
+      8.708323,
+      "Restoran · Heidelberg Kalesi ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Knösel",
+      49.412363,
+      8.709034,
+      "Kafe · Heidelberg Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Diller Schneeballenträume",
+      49.411806,
+      8.707673,
+      "Şekerleme dükkânı · Heidelberg Kalesi ile arası yürüyerek 860 m."
+     ],
+     [
+      "La Fée",
+      49.412293,
+      8.708402,
+      "Kafe · Heidelberg Kalesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Chocolaterie YilliY",
+      49.41258,
+      8.709174,
+      "Kafe · Heidelberg Kalesi ile arası yürüyerek 820 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Filozoflar Yolu",
+      49.420828,
+      8.71953,
+      "Seyir noktası · Heidelberg Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Scheffelterrasse",
+      49.412118,
+      8.718059,
+      "Seyir noktası · Heidelberg Kalesi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Königstuhl",
+      49.40266,
+      8.729788,
+      "Tepe · Heidelberg Kalesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Heidelberg Botanik Bahçesi",
+      49.414892,
+      8.668509,
+      "Bahçe · Heidelberg Kalesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Neckarwiese",
+      49.413185,
+      8.694146,
+      "Park · Heidelberg Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Zoo Heidelberg",
+      49.4144,
+      8.662256,
+      "Hayvanat bahçesi · Heidelberg Kalesi ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Philosophengärtchen",
+      49.415104,
+      8.700552,
+      "Bahçe · Heidelberg Kalesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Käthe Wohlfahrt",
+      49.411529,
+      8.705525,
+      "Hediyelik eşya · Heidelberg Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Unishop",
+      49.411348,
+      8.706692,
+      "Hediyelik eşya · Heidelberg Kalesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Antiquariat Hatry",
+      49.411539,
+      8.704752,
+      "Kitapçı · Heidelberg Kalesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nürnberg",
+  "about": "İmparatorluk kalesi, Dürer’in evi, zencefilli kurabiye ve yakın tarihin ağır durakları.",
+  "tour": [
+   "Nürnberg Kalesi",
+   "Albrecht Dürer Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nürnberg Kalesi",
+      49.458079,
+      11.075391,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Albrecht Dürer Evi",
+      49.457158,
+      11.073788,
+      "Müze · Nürnberg Kalesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Germen Ulusal Müzesi",
+      49.448067,
+      11.075847,
+      "Müze · Nürnberg Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "St. Sebald Kilisesi",
+      49.455273,
+      11.076439,
+      "İbadethane · Nürnberg Kalesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "St. Lorenz Kilisesi",
+      49.450997,
+      11.078657,
+      "İbadethane · Nürnberg Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Frauenkirche, Nürnberg",
+      49.454051,
+      11.078199,
+      "İbadethane · Nürnberg Kalesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Schöner Brunnen",
+      49.454231,
+      11.077042,
+      "Anıt · Nürnberg Kalesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Nürnberg Duruşmaları Anıtı",
+      49.454932,
+      11.046012,
+      "Gezi noktası · Nürnberg Kalesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Nazi Parti Alanı Belgeleme Merkezi",
+      49.432413,
+      11.1127,
+      "Tarihî yapı · Nürnberg Kalesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Oyuncak Müzesi, Nürnberg",
+      49.454606,
+      11.074262,
+      "Müze · Nürnberg Kalesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Kaya mahzenleri",
+      49.456355,
+      11.075875,
+      "Gezi noktası · Nürnberg Kalesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Handwerkerhof",
+      49.447401,
+      11.081177,
+      "Gezi noktası · Nürnberg Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Yeni Müze, Nürnberg",
+      49.447671,
+      11.079956,
+      "Müze · Nürnberg Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "İnsan Hakları Yolu",
+      49.448882,
+      11.075247,
+      "Gezi noktası · Nürnberg Kalesi ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bratwurst Röslein",
+      49.454579,
+      11.077855,
+      "Restoran · Nürnberg Kalesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "Zu den 2 goldenen Hirschen",
+      49.47276,
+      11.066028,
+      "Restoran · Nürnberg Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Bratwursthäusle",
+      49.455005,
+      11.076658,
+      "Restoran · Nürnberg Kalesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Barockhäusle",
+      49.458604,
+      11.063711,
+      "Restoran · Nürnberg Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Essigbrätlein",
+      49.45506,
+      11.074916,
+      "Restoran · Nürnberg Kalesi ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Wicklein Lebkuchen",
+      49.453658,
+      11.076617,
+      "Şekerleme dükkânı · Nürnberg Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Café Maulbeere",
+      49.455655,
+      11.075885,
+      "Kafe · Nürnberg Kalesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Di Simo",
+      49.452895,
+      11.074454,
+      "Kafe · Nürnberg Kalesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Tante Noris",
+      49.454375,
+      11.077256,
+      "Kafe · Nürnberg Kalesi ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Henkersteg",
+      49.45311,
+      11.073059,
+      "Tarihî yapı · Nürnberg Kalesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Maxbrücke",
+      49.453427,
+      11.072559,
+      "Tarihî yapı · Nürnberg Kalesi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Weißgerbergasse",
+      49.45513,
+      11.072858,
+      "Seyir noktası · Nürnberg Kalesi ile arası yürüyerek 690 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hesperidengärten",
+      49.457884,
+      11.063594,
+      "Bahçe · Nürnberg Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Nürnberg Şehir Parkı",
+      49.464965,
+      11.092837,
+      "Park · Nürnberg Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Burggarten",
+      49.457917,
+      11.074512,
+      "Bahçe · Nürnberg Kalesi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Nürnberg Hayvanat Bahçesi",
+      49.447237,
+      11.145223,
+      "Hayvanat bahçesi · Nürnberg Kalesi ile arası yürüyerek 6,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wochenmarkt Hauptmarkt",
+      49.453926,
+      11.077444,
+      "Pazar · Nürnberg Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Fraunholz Lebkuchen",
+      49.456396,
+      11.075529,
+      "Şekerleme dükkânı · Nürnberg Kalesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Korn und Berg",
+      49.453786,
+      11.076628,
+      "Kitapçı · Nürnberg Kalesi ile arası yürüyerek 620 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Stuttgart",
+  "about": "Otomobil müzeleri, bağlarla çevrili tepeler ve geniş parklarla Swabya’nın merkezi.",
+  "tour": [
+   "Schlossplatz",
+   "Staatsgalerie Stuttgart"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Schlossplatz",
+      48.778475,
+      9.179773,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mercedes-Benz Müzesi",
+      48.788176,
+      9.233927,
+      "Müze · Schlossplatz ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Porsche Müzesi",
+      48.834223,
+      9.152559,
+      "Müze · Schlossplatz ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Staatsgalerie Stuttgart",
+      48.780216,
+      9.187011,
+      "Müze · Schlossplatz ile arası yürüyerek 780 m."
+     ],
+     [
+      "Stuttgart Sanat Müzesi",
+      48.778314,
+      9.177568,
+      "Müze · Schlossplatz ile arası yürüyerek 620 m."
+     ],
+     [
+      "Württemberg Eyalet Müzesi",
+      48.776968,
+      9.179616,
+      "Müze · Schlossplatz ile arası yürüyerek 250 m."
+     ],
+     [
+      "Yeni Saray, Stuttgart",
+      48.778089,
+      9.18146,
+      "Tarihî yapı · Schlossplatz ile arası yürüyerek 130 m."
+     ],
+     [
+      "Weissenhof Müzesi",
+      48.799807,
+      9.177682,
+      "Müze · Schlossplatz ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Stiftskirche",
+      48.776693,
+      9.177946,
+      "İbadethane · Schlossplatz ile arası yürüyerek 290 m."
+     ],
+     [
+      "Linden-Museum",
+      48.782716,
+      9.170035,
+      "Müze · Schlossplatz ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Stuttgart Şehir Kütüphanesi",
+      48.790162,
+      9.183106,
+      "Gezi noktası · Schlossplatz ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Solitude Sarayı",
+      48.786673,
+      9.084147,
+      "Tarihî yapı · Schlossplatz ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "StadtPalais",
+      48.776056,
+      9.184114,
+      "Müze · Schlossplatz ile arası yürüyerek 510 m."
+     ],
+     [
+      "Baden-Württemberg Tarih Evi",
+      48.778802,
+      9.185988,
+      "Müze · Schlossplatz ile arası yürüyerek 670 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Weinstube Zur Kiste",
+      48.775115,
+      9.182997,
+      "Restoran · Schlossplatz ile arası yürüyerek 540 m."
+     ],
+     [
+      "Ochs’n Willi",
+      48.778059,
+      9.176983,
+      "Restoran · Schlossplatz ile arası yürüyerek 290 m."
+     ],
+     [
+      "Alte Kanzlei",
+      48.777459,
+      9.178748,
+      "Restoran · Schlossplatz ile arası yürüyerek 210 m."
+     ],
+     [
+      "Der Zauberlehrling",
+      48.774048,
+      9.184212,
+      "Restoran · Schlossplatz ile arası yürüyerek 710 m."
+     ],
+     [
+      "Brauhaus Schönbuch",
+      48.780282,
+      9.177976,
+      "Restoran · Schlossplatz ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Königsbau",
+      48.779067,
+      9.17852,
+      "Kafe · Schlossplatz ile arası yürüyerek 200 m."
+     ],
+     [
+      "Confiserie Selbach",
+      48.777562,
+      9.178142,
+      "Şekerleme dükkânı · Schlossplatz ile arası yürüyerek 260 m."
+     ],
+     [
+      "Old Bridge Gelateria",
+      48.780148,
+      9.177876,
+      "Dondurmacı · Schlossplatz ile arası yürüyerek 250 m."
+     ],
+     [
+      "Milchbar",
+      48.80676,
+      9.171282,
+      "Kafe · Schlossplatz ile arası yürüyerek 4,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Stuttgart Televizyon Kulesi",
+      48.75576,
+      9.190168,
+      "Seyir noktası · Schlossplatz ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Birkenkopf",
+      48.765345,
+      9.131644,
+      "Seyir noktası · Schlossplatz ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Eugensplatz",
+      48.777919,
+      9.190154,
+      "Seyir noktası · Schlossplatz ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Wilhelma",
+      48.806043,
+      9.203815,
+      "Hayvanat bahçesi · Schlossplatz ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Rosensteinpark",
+      48.803477,
+      9.198531,
+      "Park · Schlossplatz ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Oberer Schlossgarten",
+      48.780345,
+      9.182968,
+      "Bahçe · Schlossplatz ile arası yürüyerek 400 m."
+     ],
+     [
+      "Killesberg",
+      48.804571,
+      9.166747,
+      "Park · Schlossplatz ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Stuttgart Kapalı Çarşısı",
+      48.776144,
+      9.179321,
+      "Pazar · Schlossplatz ile arası yürüyerek 320 m."
+     ],
+     [
+      "Königsbau-Passagen",
+      48.779223,
+      9.177977,
+      "Alışveriş merkezi · Schlossplatz ile arası yürüyerek 250 m."
+     ],
+     [
+      "Flohmarkt Karlsplatz",
+      48.776501,
+      9.180814,
+      "Pazar · Schlossplatz ile arası yürüyerek 350 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Leipzig",
+  "about": "Bach’ın kilisesi, 1989’un barışçıl devrimi ve eski fabrikalardaki galeriler.",
+  "tour": [
+   "Eski Belediye Binası, Leipzig",
+   "Thomaskirche, Leipzig"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eski Belediye Binası, Leipzig",
+      51.340378,
+      12.375345,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Thomaskirche, Leipzig",
+      51.33934,
+      12.372612,
+      "İbadethane · Eski Belediye Binası, Leipzig ile arası yürüyerek 370 m."
+     ],
+     [
+      "Nikolaikirche, Leipzig",
+      51.340315,
+      12.37853,
+      "İbadethane · Eski Belediye Binası, Leipzig ile arası yürüyerek 250 m."
+     ],
+     [
+      "Bach Müzesi",
+      51.338787,
+      12.37233,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 370 m."
+     ],
+     [
+      "Leipzig Güzel Sanatlar Müzesi",
+      51.342355,
+      12.375764,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 270 m."
+     ],
+     [
+      "Milletler Savaşı Anıtı",
+      51.312324,
+      12.413317,
+      "Anıt · Eski Belediye Binası, Leipzig ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Stasi Müzesi (Runde Ecke)",
+      51.341752,
+      12.369998,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 440 m."
+     ],
+     [
+      "Mendelssohn Evi",
+      51.336172,
+      12.383395,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 930 m."
+     ],
+     [
+      "Çağdaş Tarih Forumu",
+      51.339789,
+      12.375729,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 90 m."
+     ],
+     [
+      "Grassi Müzesi",
+      51.33728,
+      12.388403,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Mädlerpassage",
+      51.339306,
+      12.375601,
+      "Gezi noktası · Eski Belediye Binası, Leipzig ile arası yürüyerek 150 m."
+     ],
+     [
+      "Gewandhaus",
+      51.337795,
+      12.380367,
+      "Gezi noktası · Eski Belediye Binası, Leipzig ile arası yürüyerek 650 m."
+     ],
+     [
+      "Spinnerei",
+      51.327364,
+      12.319954,
+      "Müze · Eski Belediye Binası, Leipzig ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Gohliser Schlösschen",
+      51.356724,
+      12.364273,
+      "Tarihî yapı · Eski Belediye Binası, Leipzig ile arası yürüyerek 2,7 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Auerbachs Keller",
+      51.339577,
+      12.375504,
+      "Restoran · Eski Belediye Binası, Leipzig ile arası yürüyerek 120 m."
+     ],
+     [
+      "Zills Tunnel",
+      51.340797,
+      12.373258,
+      "Restoran · Eski Belediye Binası, Leipzig ile arası yürüyerek 190 m."
+     ],
+     [
+      "Bayerischer Bahnhof",
+      51.329112,
+      12.381351,
+      "Restoran · Eski Belediye Binası, Leipzig ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Barthels Hof",
+      51.341228,
+      12.37351,
+      "Restoran · Eski Belediye Binası, Leipzig ile arası yürüyerek 210 m."
+     ],
+     [
+      "Ratskeller Leipzig",
+      51.336564,
+      12.373028,
+      "Restoran · Eski Belediye Binası, Leipzig ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffe Baum",
+      51.341094,
+      12.372875,
+      "Kafe · Eski Belediye Binası, Leipzig ile arası yürüyerek 230 m."
+     ],
+     [
+      "Café Luise",
+      51.340429,
+      12.368613,
+      "Kafe · Eski Belediye Binası, Leipzig ile arası yürüyerek 550 m."
+     ],
+     [
+      "Kümmel-Apotheke",
+      51.339194,
+      12.37555,
+      "Kafe · Eski Belediye Binası, Leipzig ile arası yürüyerek 160 m."
+     ],
+     [
+      "Café Central",
+      51.340075,
+      12.37684,
+      "Kafe · Eski Belediye Binası, Leipzig ile arası yürüyerek 130 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Panorama Tower",
+      51.338034,
+      12.378984,
+      "Seyir noktası · Eski Belediye Binası, Leipzig ile arası yürüyerek 560 m."
+     ],
+     [
+      "Sachsenbrücke",
+      51.330309,
+      12.354252,
+      "Tarihî yapı · Eski Belediye Binası, Leipzig ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Fockeberg",
+      51.317141,
+      12.362202,
+      "Tepe · Eski Belediye Binası, Leipzig ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Clara-Zetkin-Park",
+      51.330208,
+      12.356968,
+      "Park · Eski Belediye Binası, Leipzig ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Johannapark",
+      51.334801,
+      12.363346,
+      "Park · Eski Belediye Binası, Leipzig ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Zoo Leipzig",
+      51.351057,
+      12.36776,
+      "Hayvanat bahçesi · Eski Belediye Binası, Leipzig ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Leipzig Botanik Bahçesi",
+      51.328743,
+      12.391498,
+      "Bahçe · Eski Belediye Binası, Leipzig ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Specks Hof",
+      51.340375,
+      12.377391,
+      "Alışveriş · Eski Belediye Binası, Leipzig ile arası yürüyerek 160 m."
+     ],
+     [
+      "Connewitzer Verlagsbuchhandlung",
+      51.34049,
+      12.377615,
+      "Kitapçı · Eski Belediye Binası, Leipzig ile arası yürüyerek 190 m."
+     ],
+     [
+      "Goethe Chocolaterie",
+      51.340302,
+      12.374045,
+      "Şekerleme dükkânı · Eski Belediye Binası, Leipzig ile arası yürüyerek 90 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bremen",
+  "about": "Mızıkacılar, UNESCO listesindeki belediye binası ve Schnoor’un daracık evleri.",
+  "tour": [
+   "Bremen Belediye Binası",
+   "Roland Heykeli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bremen Belediye Binası",
+      53.076055,
+      8.808005,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Roland Heykeli",
+      53.075906,
+      8.807326,
+      "Anıt · Bremen Belediye Binası ile arası yürüyerek 80 m."
+     ],
+     [
+      "Bremen Mızıkacıları",
+      53.07621,
+      8.807527,
+      "Gezi noktası · Bremen Belediye Binası ile arası yürüyerek 40 m."
+     ],
+     [
+      "Bremen Katedrali",
+      53.075484,
+      8.809109,
+      "İbadethane · Bremen Belediye Binası ile arası yürüyerek 230 m."
+     ],
+     [
+      "Böttcherstraße",
+      53.075,
+      8.805671,
+      "Gezi noktası · Bremen Belediye Binası ile arası yürüyerek 240 m."
+     ],
+     [
+      "Schnoor",
+      53.07291,
+      8.809484,
+      "Gezi noktası · Bremen Belediye Binası ile arası yürüyerek 530 m."
+     ],
+     [
+      "Kunsthalle Bremen",
+      53.072749,
+      8.813484,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 720 m."
+     ],
+     [
+      "Übersee Müzesi",
+      53.083387,
+      8.810582,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Universum Bremen",
+      53.106728,
+      8.845005,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Focke-Museum",
+      53.092414,
+      8.864005,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Weserburg Modern Sanat Müzesi",
+      53.076509,
+      8.798767,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 800 m."
+     ],
+     [
+      "Paula Modersohn-Becker Müzesi",
+      53.075184,
+      8.806057,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 210 m."
+     ],
+     [
+      "Haus des Glockenspiels",
+      53.074927,
+      8.805707,
+      "Gezi noktası · Bremen Belediye Binası ile arası yürüyerek 250 m."
+     ],
+     [
+      "Schifferhaus",
+      53.073194,
+      8.808623,
+      "Müze · Bremen Belediye Binası ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bremer Ratskeller",
+      53.076087,
+      8.807377,
+      "Restoran · Bremen Belediye Binası ile arası yürüyerek 60 m."
+     ],
+     [
+      "Pannekoekschip",
+      53.075219,
+      8.802831,
+      "Restoran · Bremen Belediye Binası ile arası yürüyerek 460 m."
+     ],
+     [
+      "Katzen-Café",
+      53.072643,
+      8.809982,
+      "Restoran · Bremen Belediye Binası ile arası yürüyerek 580 m."
+     ],
+     [
+      "Schüttinger",
+      53.0749,
+      8.806601,
+      "Restoran · Bremen Belediye Binası ile arası yürüyerek 230 m."
+     ],
+     [
+      "Knurrhahn",
+      53.077549,
+      8.809171,
+      "Restoran · Bremen Belediye Binası ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Raths-Konditorei",
+      53.075941,
+      8.806703,
+      "Kafe · Bremen Belediye Binası ile arası yürüyerek 90 m."
+     ],
+     [
+      "Cafe Knigge",
+      53.091685,
+      8.847141,
+      "Kafe · Bremen Belediye Binası ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Hachez",
+      53.076239,
+      8.806731,
+      "Şekerleme dükkânı · Bremen Belediye Binası ile arası yürüyerek 110 m."
+     ],
+     [
+      "Bremer Bonbon Manufaktur",
+      53.075073,
+      8.80605,
+      "Şekerleme dükkânı · Bremen Belediye Binası ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Schlachte",
+      53.077068,
+      8.801093,
+      "Seyir noktası · Bremen Belediye Binası ile arası yürüyerek 610 m."
+     ],
+     [
+      "Osterdeich",
+      53.069094,
+      8.82316,
+      "Seyir noktası · Bremen Belediye Binası ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Teerhof",
+      53.076103,
+      8.801371,
+      "Tarihî yapı · Bremen Belediye Binası ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bürgerpark",
+      53.093738,
+      8.826514,
+      "Park · Bremen Belediye Binası ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Wallanlagen",
+      53.078668,
+      8.806457,
+      "Park · Bremen Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Rhododendron Parkı",
+      53.093007,
+      8.881442,
+      "Park · Bremen Belediye Binası ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Mühle am Wall",
+      53.080169,
+      8.806908,
+      "Park · Bremen Belediye Binası ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Made In Bremen",
+      53.076188,
+      8.809856,
+      "Alışveriş merkezi · Bremen Belediye Binası ile arası yürüyerek 240 m."
+     ],
+     [
+      "Wochenmarkt Domshof",
+      53.076238,
+      8.809227,
+      "Pazar · Bremen Belediye Binası ile arası yürüyerek 100 m."
+     ],
+     [
+      "Katharinen Passage",
+      53.077637,
+      8.808455,
+      "Alışveriş merkezi · Bremen Belediye Binası ile arası yürüyerek 250 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Freiburg",
+  "about": "Kaldırımlardan akan küçük kanallar, gotik katedral ve hemen arkasında Kara Orman.",
+  "tour": [
+   "Freiburg Katedrali",
+   "Martinstor"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Freiburg Katedrali",
+      47.995562,
+      7.852918,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tarihî Ticaret Evi",
+      47.994968,
+      7.852665,
+      "Tarihî yapı · Freiburg Katedrali ile arası yürüyerek 70 m."
+     ],
+     [
+      "Augustinermuseum",
+      47.993834,
+      7.852806,
+      "Müze · Freiburg Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Martinstor",
+      47.993714,
+      7.848946,
+      "Tarihî yapı · Freiburg Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "Schwabentor",
+      47.992915,
+      7.854112,
+      "Tarihî yapı · Freiburg Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Eski Belediye Binası, Freiburg",
+      47.996424,
+      7.849212,
+      "Gezi noktası · Freiburg Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Yeni Sanat Müzesi, Freiburg",
+      47.992767,
+      7.852318,
+      "Müze · Freiburg Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Doğa ve İnsan Müzesi",
+      47.993313,
+      7.851613,
+      "Müze · Freiburg Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Colombischlössle Arkeoloji Müzesi",
+      47.997732,
+      7.84616,
+      "Müze · Freiburg Katedrali ile arası yürüyerek 700 m."
+     ],
+     [
+      "Bertoldsbrunnen",
+      47.994887,
+      7.849859,
+      "Anıt · Freiburg Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Konviktstraße",
+      47.994082,
+      7.854611,
+      "Gezi noktası · Freiburg Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Zähringer Burg",
+      48.025306,
+      7.883997,
+      "Tarihî yapı · Freiburg Katedrali ile arası yürüyerek 5,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Greiffenegg-Schlössle",
+      47.992672,
+      7.855533,
+      "Restoran · Freiburg Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Hotel Oberkirch",
+      47.994914,
+      7.851998,
+      "Restoran · Freiburg Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Heiliggeist Stüble",
+      47.996092,
+      7.852947,
+      "Restoran · Freiburg Katedrali ile arası yürüyerek 170 m."
+     ],
+     [
+      "Grosser Meyerhof",
+      47.994185,
+      7.850139,
+      "Restoran · Freiburg Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Martinsbräu",
+      47.993692,
+      7.849528,
+      "Restoran · Freiburg Katedrali ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Schwarzwald Marie",
+      47.995134,
+      7.852195,
+      "Kafe · Freiburg Katedrali ile arası yürüyerek 70 m."
+     ],
+     [
+      "Sams Café",
+      47.996098,
+      7.852583,
+      "Kafe · Freiburg Katedrali ile arası yürüyerek 190 m."
+     ],
+     [
+      "Eiscafé Mona Lisa",
+      47.994525,
+      7.850209,
+      "Dondurmacı · Freiburg Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Choco & Co",
+      47.994644,
+      7.850373,
+      "Şekerleme dükkânı · Freiburg Katedrali ile arası yürüyerek 270 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Schlossbergturm",
+      47.995049,
+      7.862,
+      "Seyir noktası · Freiburg Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kanonenplatz",
+      47.993201,
+      7.857146,
+      "Seyir noktası · Freiburg Katedrali ile arası yürüyerek 790 m."
+     ],
+     [
+      "Schauinsland Teleferiği",
+      47.935997,
+      7.865334,
+      "Seyir noktası · Freiburg Katedrali ile arası yürüyerek 7,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Seepark",
+      48.01103,
+      7.818641,
+      "Park · Freiburg Katedrali ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Stadtgarten",
+      47.997964,
+      7.857621,
+      "Bahçe · Freiburg Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Freiburg Botanik Bahçesi",
+      48.009363,
+      7.857661,
+      "Bahçe · Freiburg Katedrali ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Colombipark",
+      47.997455,
+      7.846408,
+      "Park · Freiburg Katedrali ile arası yürüyerek 670 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Münstermarkt",
+      47.995312,
+      7.852517,
+      "Pazar · Freiburg Katedrali ile arası yürüyerek 40 m."
+     ],
+     [
+      "Buchhandlung zum Wetzstein",
+      47.994219,
+      7.852504,
+      "Kitapçı · Freiburg Katedrali ile arası yürüyerek 170 m."
+     ],
+     [
+      "Freiburgs Finest",
+      47.994692,
+      7.853106,
+      "Hediyelik eşya · Freiburg Katedrali ile arası yürüyerek 120 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Rothenburg ob der Tauber",
+  "about": "Surların üstünde yürünen, ahşap evleri bozulmadan kalmış orta çağ kasabası.",
+  "tour": [
+   "Rothenburg Belediye Binası",
+   "Plönlein"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Rothenburg Belediye Binası",
+      49.377229,
+      10.178539,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Plönlein",
+      49.374527,
+      10.180068,
+      "Gezi noktası · Rothenburg Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Marktplatz, Rothenburg",
+      49.377117,
+      10.179059,
+      "Gezi noktası · Rothenburg Belediye Binası ile arası yürüyerek 80 m."
+     ],
+     [
+      "St. Jakob Kilisesi",
+      49.377912,
+      10.177675,
+      "İbadethane · Rothenburg Belediye Binası ile arası yürüyerek 120 m."
+     ],
+     [
+      "Orta Çağ Suç Müzesi",
+      49.375691,
+      10.179235,
+      "Müze · Rothenburg Belediye Binası ile arası yürüyerek 230 m."
+     ],
+     [
+      "Alman Noel Müzesi",
+      49.376832,
+      10.178386,
+      "Müze · Rothenburg Belediye Binası ile arası yürüyerek 50 m."
+     ],
+     [
+      "Rothenburg Müzesi",
+      49.378419,
+      10.176228,
+      "Müze · Rothenburg Belediye Binası ile arası yürüyerek 290 m."
+     ],
+     [
+      "Markusturm",
+      49.377116,
+      10.1812,
+      "Tarihî yapı · Rothenburg Belediye Binası ile arası yürüyerek 230 m."
+     ],
+     [
+      "Eski Rothenburg Zanaatkâr Evi",
+      49.376645,
+      10.181424,
+      "Müze · Rothenburg Belediye Binası ile arası yürüyerek 300 m."
+     ],
+     [
+      "Topplerschlösschen",
+      49.376477,
+      10.168557,
+      "Gezi noktası · Rothenburg Belediye Binası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Franziskanerkirche",
+      49.376699,
+      10.176341,
+      "İbadethane · Rothenburg Belediye Binası ile arası yürüyerek 190 m."
+     ],
+     [
+      "Gerlachschmiede",
+      49.376329,
+      10.183652,
+      "Gezi noktası · Rothenburg Belediye Binası ile arası yürüyerek 500 m."
+     ],
+     [
+      "Tarih Mahzeni ve Zindan",
+      49.377087,
+      10.178461,
+      "Müze · Rothenburg Belediye Binası ile arası yürüyerek 20 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zum Schwan",
+      49.376219,
+      10.17964,
+      "Restoran · Rothenburg Belediye Binası ile arası yürüyerek 160 m."
+     ],
+     [
+      "Gasthof Glocke",
+      49.374506,
+      10.180327,
+      "Restoran · Rothenburg Belediye Binası ile arası yürüyerek 360 m."
+     ],
+     [
+      "Baumeisterhaus",
+      49.376743,
+      10.179475,
+      "Restoran · Rothenburg Belediye Binası ile arası yürüyerek 100 m."
+     ],
+     [
+      "Ratsstube",
+      49.377088,
+      10.17936,
+      "Restoran · Rothenburg Belediye Binası ile arası yürüyerek 110 m."
+     ],
+     [
+      "Gasthof Zum Ochsen",
+      49.378715,
+      10.182015,
+      "Restoran · Rothenburg Belediye Binası ile arası yürüyerek 390 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Diller Schneeballenträume",
+      49.376535,
+      10.179526,
+      "Kafe · Rothenburg Belediye Binası ile arası yürüyerek 130 m."
+     ],
+     [
+      "Bäckerei Friedel",
+      49.37773,
+      10.179219,
+      "Kafe · Rothenburg Belediye Binası ile arası yürüyerek 120 m."
+     ],
+     [
+      "Eiscafé D’Isep",
+      49.37707,
+      10.180613,
+      "Dondurmacı · Rothenburg Belediye Binası ile arası yürüyerek 190 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sur üstü yürüyüş yolu",
+      49.376232,
+      10.179672,
+      "Seyir noktası · Rothenburg Belediye Binası ile arası yürüyerek 160 m."
+     ],
+     [
+      "Doppelbrücke",
+      49.372822,
+      10.176204,
+      "Tarihî yapı · Rothenburg Belediye Binası ile arası yürüyerek 820 m."
+     ],
+     [
+      "Rödertor",
+      49.376869,
+      10.183987,
+      "Seyir noktası · Rothenburg Belediye Binası ile arası yürüyerek 440 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kale Bahçesi, Rothenburg",
+      49.375921,
+      10.17346,
+      "Bahçe · Rothenburg Belediye Binası ile arası yürüyerek 450 m."
+     ],
+     [
+      "Klostergarten",
+      49.377922,
+      10.175915,
+      "Bahçe · Rothenburg Belediye Binası ile arası yürüyerek 280 m."
+     ],
+     [
+      "Klingentorbastei",
+      49.380642,
+      10.175931,
+      "Park · Rothenburg Belediye Binası ile arası yürüyerek 500 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Käthe Wohlfahrt",
+      49.377023,
+      10.178195,
+      "Hediyelik eşya · Rothenburg Belediye Binası ile arası yürüyerek 60 m."
+     ],
+     [
+      "Teddyland",
+      49.377024,
+      10.177383,
+      "Hediyelik eşya · Rothenburg Belediye Binası ile arası yürüyerek 130 m."
+     ],
+     [
+      "Die Waffenkammer",
+      49.376428,
+      10.179574,
+      "Hediyelik eşya · Rothenburg Belediye Binası ile arası yürüyerek 140 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

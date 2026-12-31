@@ -948,5 +948,1867 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Marsilya",
+  "about": "Eski Liman, tepedeki Notre-Dame de la Garde ve şehrin hemen dışındaki Calanques koyları.",
+  "tour": [
+   "Marsilya Eski Limanı",
+   "MUCEM"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Marsilya Eski Limanı",
+      43.29458,
+      5.369281,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Notre-Dame de la Garde",
+      43.283944,
+      5.371242,
+      "İbadethane · Marsilya Eski Limanı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "MUCEM",
+      43.296728,
+      5.361025,
+      "Müze · Marsilya Eski Limanı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "La Major Katedrali",
+      43.299811,
+      5.3649,
+      "İbadethane · Marsilya Eski Limanı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "La Vieille Charité",
+      43.300581,
+      5.367901,
+      "Gezi noktası · Marsilya Eski Limanı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Fort Saint-Jean",
+      43.295461,
+      5.362032,
+      "Tarihî yapı · Marsilya Eski Limanı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Fort Saint-Nicolas",
+      43.291807,
+      5.362524,
+      "Gezi noktası · Marsilya Eski Limanı ile arası yürüyerek 860 m."
+     ],
+     [
+      "Saint-Victor Manastırı",
+      43.290319,
+      5.365538,
+      "İbadethane · Marsilya Eski Limanı ile arası yürüyerek 760 m."
+     ],
+     [
+      "Marsilya Tarih Müzesi",
+      43.297557,
+      5.375686,
+      "Müze · Marsilya Eski Limanı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Longchamp Sarayı",
+      43.30429,
+      5.39453,
+      "Anıt · Marsilya Eski Limanı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Musée Cantini",
+      43.292198,
+      5.378213,
+      "Müze · Marsilya Eski Limanı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "If Kalesi",
+      43.279863,
+      5.325156,
+      "Tarihî yapı · Eski Liman’dan tekneyle gidilir."
+     ],
+     [
+      "Cosquer Mağarası",
+      43.297261,
+      5.361994,
+      "Müze · Marsilya Eski Limanı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "La Cité Radieuse",
+      43.261882,
+      5.396279,
+      "Gezi noktası · Marsilya Eski Limanı ile arası yürüyerek 5,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Caravelle",
+      43.296495,
+      5.372047,
+      "Restoran · Marsilya Eski Limanı ile arası yürüyerek 740 m."
+     ],
+     [
+      "L’Hyppocampe",
+      43.296529,
+      5.373065,
+      "Restoran · Marsilya Eski Limanı ile arası yürüyerek 870 m."
+     ],
+     [
+      "La Kahena",
+      43.296475,
+      5.374197,
+      "Restoran · Marsilya Eski Limanı ile arası yürüyerek 860 m."
+     ],
+     [
+      "Chez Étienne",
+      43.30008,
+      5.369961,
+      "Restoran · Marsilya Eski Limanı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Chez Fonfon",
+      43.285541,
+      5.351429,
+      "Restoran · Marsilya Eski Limanı ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Lulli",
+      43.293834,
+      5.377131,
+      "Kafe · Marsilya Eski Limanı ile arası yürüyerek 930 m."
+     ],
+     [
+      "Maison Journo",
+      43.295294,
+      5.376419,
+      "Fırın · Marsilya Eski Limanı ile arası yürüyerek 820 m."
+     ],
+     [
+      "La Samaritaine",
+      43.296329,
+      5.373859,
+      "Kafe · Marsilya Eski Limanı ile arası yürüyerek 820 m."
+     ],
+     [
+      "Navettes",
+      43.297121,
+      5.366263,
+      "Fırın · Marsilya Eski Limanı ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Catalans Plajı",
+      43.290707,
+      5.355469,
+      "Plaj · Marsilya Eski Limanı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Vallon des Auffes",
+      43.285132,
+      5.352215,
+      "Seyir noktası · Marsilya Eski Limanı ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Ombrière du Vieux Port",
+      43.294644,
+      5.374136,
+      "Seyir noktası · Marsilya Eski Limanı ile arası yürüyerek 590 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parc Longchamp",
+      43.305326,
+      5.396212,
+      "Park · Marsilya Eski Limanı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Jardin du Pharo",
+      43.292436,
+      5.36136,
+      "Bahçe · Marsilya Eski Limanı ile arası yürüyerek 810 m."
+     ],
+     [
+      "Borély Parkı",
+      43.259984,
+      5.381977,
+      "Park · Marsilya Eski Limanı ile arası yürüyerek 5,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Balık Pazarı, Marsilya",
+      43.295166,
+      5.373876,
+      "Pazar · Marsilya Eski Limanı ile arası yürüyerek 650 m."
+     ],
+     [
+      "Capucins Pazarı",
+      43.296443,
+      5.38003,
+      "Pazar · Marsilya Eski Limanı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "La Cure Gourmande",
+      43.296183,
+      5.376624,
+      "Şekerleme dükkânı · Marsilya Eski Limanı ile arası yürüyerek 940 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Toulouse",
+  "about": "Pembe tuğladan sokaklar, Garonne kıyısı ve havacılık tarihiyle güneybatının öğrenci kenti.",
+  "tour": [
+   "Toulouse Capitole’ü",
+   "Saint-Sernin Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Toulouse Capitole’ü",
+      43.604423,
+      1.444256,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Saint-Sernin Bazilikası",
+      43.608379,
+      1.441927,
+      "İbadethane · Toulouse Capitole’ü ile arası yürüyerek 670 m."
+     ],
+     [
+      "Jakobenler Manastırı",
+      43.603483,
+      1.440224,
+      "Müze · Toulouse Capitole’ü ile arası yürüyerek 530 m."
+     ],
+     [
+      "Saint-Étienne Katedrali, Toulouse",
+      43.599892,
+      1.450487,
+      "İbadethane · Toulouse Capitole’ü ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Fondation Bemberg",
+      43.600199,
+      1.442046,
+      "Müze · Toulouse Capitole’ü ile arası yürüyerek 700 m."
+     ],
+     [
+      "Musée des Augustins",
+      43.601032,
+      1.446336,
+      "Müze · Toulouse Capitole’ü ile arası yürüyerek 600 m."
+     ],
+     [
+      "Musée Saint-Raymond",
+      43.60783,
+      1.44112,
+      "Müze · Toulouse Capitole’ü ile arası yürüyerek 600 m."
+     ],
+     [
+      "Uzay Kenti (Cité de l’espace)",
+      43.586096,
+      1.492883,
+      "Gezi noktası · Toulouse Capitole’ü ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Toulouse Doğa Tarihi Müzesi",
+      43.593363,
+      1.449529,
+      "Müze · Toulouse Capitole’ü ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Les Abattoirs",
+      43.600918,
+      1.429599,
+      "Müze · Toulouse Capitole’ü ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Halle de la Machine",
+      43.572762,
+      1.478109,
+      "Gezi noktası · Toulouse Capitole’ü ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Notre-Dame de la Daurade",
+      43.600959,
+      1.439854,
+      "İbadethane · Toulouse Capitole’ü ile arası yürüyerek 620 m."
+     ],
+     [
+      "Hôtel-Dieu Saint-Jacques",
+      43.599768,
+      1.436586,
+      "Gezi noktası · Toulouse Capitole’ü ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Bibent",
+      43.60378,
+      1.443445,
+      "Restoran · Toulouse Capitole’ü ile arası yürüyerek 160 m."
+     ],
+     [
+      "Le Bouillon Capitole",
+      43.603831,
+      1.444169,
+      "Restoran · Toulouse Capitole’ü ile arası yürüyerek 110 m."
+     ],
+     [
+      "Les Caves de la Maréchale",
+      43.602555,
+      1.444183,
+      "Restoran · Toulouse Capitole’ü ile arası yürüyerek 340 m."
+     ],
+     [
+      "Ma Biche Sur Le Toit",
+      43.603775,
+      1.446346,
+      "Restoran · Toulouse Capitole’ü ile arası yürüyerek 220 m."
+     ],
+     [
+      "La Côte de Boeuf",
+      43.602937,
+      1.442758,
+      "Restoran · Toulouse Capitole’ü ile arası yürüyerek 290 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Maison Pillon",
+      43.603816,
+      1.443788,
+      "Fırın · Toulouse Capitole’ü ile arası yürüyerek 110 m."
+     ],
+     [
+      "Le Bellini Glacier",
+      43.604008,
+      1.442804,
+      "Dondurmacı · Toulouse Capitole’ü ile arası yürüyerek 200 m."
+     ],
+     [
+      "Tôt ou tard",
+      43.603929,
+      1.444704,
+      "Kafe · Toulouse Capitole’ü ile arası yürüyerek 100 m."
+     ],
+     [
+      "Côté cour",
+      43.603066,
+      1.442577,
+      "Kafe · Toulouse Capitole’ü ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pont Neuf, Toulouse",
+      43.599342,
+      1.43908,
+      "Tarihî yapı · Toulouse Capitole’ü ile arası yürüyerek 890 m."
+     ],
+     [
+      "Port de la Daurade",
+      43.601416,
+      1.439014,
+      "Seyir noktası · Toulouse Capitole’ü ile arası yürüyerek 690 m."
+     ],
+     [
+      "Prairie des Filtres",
+      43.5955,
+      1.436849,
+      "Seyir noktası · Toulouse Capitole’ü ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Toulouse Botanik Bahçesi",
+      43.592872,
+      1.451287,
+      "Bahçe · Toulouse Capitole’ü ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Japon Bahçesi, Toulouse",
+      43.611926,
+      1.432152,
+      "Bahçe · Toulouse Capitole’ü ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Jardin Royal",
+      43.595576,
+      1.450018,
+      "Bahçe · Toulouse Capitole’ü ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Victor Hugo Pazarı",
+      43.60651,
+      1.44665,
+      "Pazar · Toulouse Capitole’ü ile arası yürüyerek 420 m."
+     ],
+     [
+      "Les Trésors de Violette",
+      43.603809,
+      1.444428,
+      "Şekerleme dükkânı · Toulouse Capitole’ü ile arası yürüyerek 130 m."
+     ],
+     [
+      "Marché Saint-Cyprien",
+      43.59755,
+      1.430203,
+      "Pazar · Toulouse Capitole’ü ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Avignon",
+  "about": "Surların içinde papaların gotik sarayı, yarım kalan köprü ve yaz festivali.",
+  "tour": [
+   "Papalar Sarayı",
+   "Avignon Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Papalar Sarayı",
+      43.950754,
+      4.807558,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Avignon Köprüsü",
+      43.953804,
+      4.804927,
+      "Tarihî yapı · Papalar Sarayı ile arası yürüyerek 580 m."
+     ],
+     [
+      "Notre-Dame des Doms Katedrali",
+      43.951583,
+      4.80769,
+      "İbadethane · Papalar Sarayı ile arası yürüyerek 150 m."
+     ],
+     [
+      "Petit Palais Müzesi",
+      43.952747,
+      4.806344,
+      "Müze · Papalar Sarayı ile arası yürüyerek 360 m."
+     ],
+     [
+      "Musée Calvet",
+      43.946967,
+      4.80363,
+      "Müze · Papalar Sarayı ile arası yürüyerek 720 m."
+     ],
+     [
+      "Musée Angladon",
+      43.946095,
+      4.806997,
+      "Müze · Papalar Sarayı ile arası yürüyerek 700 m."
+     ],
+     [
+      "Collection Lambert",
+      43.944764,
+      4.804305,
+      "Müze · Papalar Sarayı ile arası yürüyerek 830 m."
+     ],
+     [
+      "Musée Lapidaire",
+      43.945891,
+      4.806025,
+      "Müze · Papalar Sarayı ile arası yürüyerek 690 m."
+     ],
+     [
+      "Place de l’Horloge",
+      43.949361,
+      4.805989,
+      "Gezi noktası · Papalar Sarayı ile arası yürüyerek 240 m."
+     ],
+     [
+      "Saint-André Kalesi",
+      43.966238,
+      4.801031,
+      "Tarihî yapı · Papalar Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Tour Philippe le Bel",
+      43.958586,
+      4.797592,
+      "Tarihî yapı · Papalar Sarayı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Val-de-Bénédiction Manastırı",
+      43.966515,
+      4.79758,
+      "Müze · Papalar Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Saint-Pierre Bazilikası",
+      43.949207,
+      4.808125,
+      "İbadethane · Papalar Sarayı ile arası yürüyerek 390 m."
+     ],
+     [
+      "Palais du Roure",
+      43.948436,
+      4.805375,
+      "Tarihî yapı · Papalar Sarayı ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Fourchette",
+      43.950244,
+      4.804871,
+      "Restoran · Papalar Sarayı ile arası yürüyerek 380 m."
+     ],
+     [
+      "Restaurant Christian Etienne",
+      43.950098,
+      4.80692,
+      "Restoran · Papalar Sarayı ile arası yürüyerek 140 m."
+     ],
+     [
+      "Le 46",
+      43.95154,
+      4.805796,
+      "Restoran · Papalar Sarayı ile arası yürüyerek 170 m."
+     ],
+     [
+      "L’Epicerie",
+      43.949394,
+      4.807771,
+      "Restoran · Papalar Sarayı ile arası yürüyerek 290 m."
+     ],
+     [
+      "La vieille fontaine",
+      43.950371,
+      4.803458,
+      "Restoran · Papalar Sarayı ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Tropézienne",
+      43.948937,
+      4.803763,
+      "Fırın · Papalar Sarayı ile arası yürüyerek 490 m."
+     ],
+     [
+      "Régal glacé",
+      43.948644,
+      4.806122,
+      "Dondurmacı · Papalar Sarayı ile arası yürüyerek 340 m."
+     ],
+     [
+      "La Princière",
+      43.944532,
+      4.807816,
+      "Kafe · Papalar Sarayı ile arası yürüyerek 850 m."
+     ],
+     [
+      "Navette et macaron",
+      43.950843,
+      4.805762,
+      "Kafe · Papalar Sarayı ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Rue des Teinturiers",
+      43.945197,
+      4.812973,
+      "Seyir noktası · Papalar Sarayı ile arası yürüyerek 970 m."
+     ],
+     [
+      "Pont Édouard Daladier",
+      43.951435,
+      4.800123,
+      "Tarihî yapı · Papalar Sarayı ile arası yürüyerek 780 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rocher des Doms Bahçesi",
+      43.952672,
+      4.80795,
+      "Bahçe · Papalar Sarayı ile arası yürüyerek 310 m."
+     ],
+     [
+      "Saint-André Manastırı Bahçeleri",
+      43.966417,
+      4.801818,
+      "Bahçe · Papalar Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Square Agricol Perdiguier",
+      43.944613,
+      4.806373,
+      "Park · Papalar Sarayı ile arası yürüyerek 850 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Avignon Kapalı Çarşısı",
+      43.947639,
+      4.810267,
+      "Pazar · Papalar Sarayı ile arası yürüyerek 630 m."
+     ],
+     [
+      "Brin de Mistral",
+      43.95077,
+      4.805472,
+      "Hediyelik eşya · Papalar Sarayı ile arası yürüyerek 170 m."
+     ],
+     [
+      "Lou en Provence",
+      43.951683,
+      4.805801,
+      "Hediyelik eşya · Papalar Sarayı ile arası yürüyerek 190 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Annecy",
+  "about": "Kanallı eski şehir, berrak göl ve çevresindeki dağlarla Alplerin kapısı.",
+  "tour": [
+   "Palais de l’Isle",
+   "Visitation Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Palais de l’Isle",
+      45.898575,
+      6.127006,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Annecy Kalesi",
+      45.897627,
+      6.12609,
+      "Tarihî yapı · Palais de l’Isle ile arası yürüyerek 130 m."
+     ],
+     [
+      "Annecy Katedrali",
+      45.899298,
+      6.125472,
+      "İbadethane · Palais de l’Isle ile arası yürüyerek 170 m."
+     ],
+     [
+      "Église Notre-Dame-de-Liesse",
+      45.90005,
+      6.125388,
+      "İbadethane · Palais de l’Isle ile arası yürüyerek 350 m."
+     ],
+     [
+      "Visitation Bazilikası",
+      45.892552,
+      6.127607,
+      "İbadethane · Palais de l’Isle ile arası yürüyerek 830 m."
+     ],
+     [
+      "Animasyon Filmi Müzesi",
+      45.904944,
+      6.126627,
+      "Müze · Palais de l’Isle ile arası yürüyerek 930 m."
+     ],
+     [
+      "Église Saint-Maurice",
+      45.899331,
+      6.12789,
+      "İbadethane · Palais de l’Isle ile arası yürüyerek 200 m."
+     ],
+     [
+      "Porte Sainte-Claire",
+      45.897984,
+      6.123562,
+      "Tarihî yapı · Palais de l’Isle ile arası yürüyerek 300 m."
+     ],
+     [
+      "Pont Perrière",
+      45.898497,
+      6.127801,
+      "Tarihî yapı · Palais de l’Isle ile arası yürüyerek 100 m."
+     ],
+     [
+      "Fier Kanyonu",
+      45.89564,
+      6.038168,
+      "Gezi noktası · Palais de l’Isle ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Menthon Kalesi",
+      45.863974,
+      6.203517,
+      "Tarihî yapı · Palais de l’Isle ile arası yürüyerek 8,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Ramoneur Savoyard",
+      45.899108,
+      6.126938,
+      "Restoran · Palais de l’Isle ile arası yürüyerek 80 m."
+     ],
+     [
+      "La Bolée",
+      45.898204,
+      6.12641,
+      "Restoran · Palais de l’Isle ile arası yürüyerek 60 m."
+     ],
+     [
+      "1er Mets",
+      45.898949,
+      6.12734,
+      "Restoran · Palais de l’Isle ile arası yürüyerek 120 m."
+     ],
+     [
+      "Brasserie Savoyarde",
+      45.898103,
+      6.128285,
+      "Restoran · Palais de l’Isle ile arası yürüyerek 280 m."
+     ],
+     [
+      "Bon Pain Bon Vin",
+      45.899343,
+      6.126437,
+      "Restoran · Palais de l’Isle ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Le Palais des Glaces",
+      45.898186,
+      6.126738,
+      "Dondurmacı · Palais de l’Isle ile arası yürüyerek 50 m."
+     ],
+     [
+      "Glacier des Alpes",
+      45.898028,
+      6.127398,
+      "Dondurmacı · Palais de l’Isle ile arası yürüyerek 100 m."
+     ],
+     [
+      "Les Délices de Manon",
+      45.898968,
+      6.127013,
+      "Fırın · Palais de l’Isle ile arası yürüyerek 90 m."
+     ],
+     [
+      "Ambiance Cacao",
+      45.900071,
+      6.126162,
+      "Şekerleme dükkânı · Palais de l’Isle ile arası yürüyerek 180 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Aşıklar Köprüsü",
+      45.900196,
+      6.131356,
+      "Tarihî yapı · Palais de l’Isle ile arası yürüyerek 550 m."
+     ],
+     [
+      "Impérial Plajı",
+      45.902801,
+      6.14265,
+      "Plaj · Palais de l’Isle ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Albigny Plajı",
+      45.904329,
+      6.147443,
+      "Plaj · Palais de l’Isle ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Avrupa Bahçeleri",
+      45.899134,
+      6.131065,
+      "Bahçe · Palais de l’Isle ile arası yürüyerek 430 m."
+     ],
+     [
+      "Le Pâquier",
+      45.901551,
+      6.131748,
+      "Park · Palais de l’Isle ile arası yürüyerek 700 m."
+     ],
+     [
+      "Parc Charles Bosson",
+      45.903663,
+      6.143244,
+      "Park · Palais de l’Isle ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Île des Cygnes",
+      45.899186,
+      6.133274,
+      "Park · Palais de l’Isle ile arası yürüyerek 520 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Christophe Arechala",
+      45.900526,
+      6.126843,
+      "Şekerleme dükkânı · Palais de l’Isle ile arası yürüyerek 240 m."
+     ],
+     [
+      "L’héritage du palais",
+      45.89896,
+      6.127111,
+      "Hediyelik eşya · Palais de l’Isle ile arası yürüyerek 100 m."
+     ],
+     [
+      "Souvenir Annecien",
+      45.898967,
+      6.12459,
+      "Hediyelik eşya · Palais de l’Isle ile arası yürüyerek 190 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lille",
+  "about": "Flaman cepheleri, büyük güzel sanatlar müzesi ve waffle dükkânlarıyla kuzeyin başkenti.",
+  "tour": [
+   "Grand Place, Lille",
+   "Lille Güzel Sanatlar Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grand Place, Lille",
+      50.636931,
+      3.063806,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Vieille Bourse",
+      50.637046,
+      3.064281,
+      "Gezi noktası · Grand Place, Lille ile arası yürüyerek 100 m."
+     ],
+     [
+      "Lille Güzel Sanatlar Müzesi",
+      50.63045,
+      3.062836,
+      "Müze · Grand Place, Lille ile arası yürüyerek 920 m."
+     ],
+     [
+      "Musée de l’Hospice Comtesse",
+      50.641933,
+      3.063171,
+      "Müze · Grand Place, Lille ile arası yürüyerek 670 m."
+     ],
+     [
+      "Lille Hisarı",
+      50.640937,
+      3.04456,
+      "Tarihî yapı · Grand Place, Lille ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Notre-Dame de la Treille Katedrali",
+      50.640203,
+      3.062714,
+      "İbadethane · Grand Place, Lille ile arası yürüyerek 500 m."
+     ],
+     [
+      "Lille Çan Kulesi",
+      50.630621,
+      3.069808,
+      "Tarihî yapı · Grand Place, Lille ile arası yürüyerek 950 m."
+     ],
+     [
+      "De Gaulle’ün doğduğu ev",
+      50.645843,
+      3.058778,
+      "Müze · Grand Place, Lille ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Lille Doğa Tarihi Müzesi",
+      50.626717,
+      3.066846,
+      "Müze · Grand Place, Lille ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Porte de Paris",
+      50.629656,
+      3.0688,
+      "Tarihî yapı · Grand Place, Lille ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Le Tripostal",
+      50.636664,
+      3.072804,
+      "Müze · Grand Place, Lille ile arası yürüyerek 710 m."
+     ],
+     [
+      "Opéra de Lille",
+      50.637667,
+      3.065273,
+      "Gezi noktası · Grand Place, Lille ile arası yürüyerek 150 m."
+     ],
+     [
+      "Hôtel Bidé de la Grandville",
+      50.643726,
+      3.065385,
+      "Gezi noktası · Grand Place, Lille ile arası yürüyerek 900 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Petit Bouillon Alcide",
+      50.637696,
+      3.063017,
+      "Restoran · Grand Place, Lille ile arası yürüyerek 110 m."
+     ],
+     [
+      "Bernard et Léon",
+      50.638195,
+      3.064804,
+      "Restoran · Grand Place, Lille ile arası yürüyerek 190 m."
+     ],
+     [
+      "Les Compagnons de la Grappe",
+      50.63865,
+      3.063174,
+      "Restoran · Grand Place, Lille ile arası yürüyerek 240 m."
+     ],
+     [
+      "Estaminet Chez la Vieille",
+      50.642739,
+      3.066897,
+      "Restoran · Grand Place, Lille ile arası yürüyerek 740 m."
+     ],
+     [
+      "Le Beffroi",
+      50.637502,
+      3.064118,
+      "Restoran · Grand Place, Lille ile arası yürüyerek 120 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Méert",
+      50.637689,
+      3.061809,
+      "Kafe · Grand Place, Lille ile arası yürüyerek 180 m."
+     ],
+     [
+      "Laura Todd",
+      50.636898,
+      3.064333,
+      "Fırın · Grand Place, Lille ile arası yürüyerek 100 m."
+     ],
+     [
+      "Notting Hill Coffee",
+      50.636523,
+      3.06414,
+      "Kafe · Grand Place, Lille ile arası yürüyerek 70 m."
+     ],
+     [
+      "Aux Merveilleux",
+      50.641321,
+      3.062167,
+      "Fırın · Grand Place, Lille ile arası yürüyerek 620 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Quai du Wault",
+      50.637735,
+      3.05406,
+      "Seyir noktası · Grand Place, Lille ile arası yürüyerek 990 m."
+     ],
+     [
+      "Pont Napoléon",
+      50.642859,
+      3.052461,
+      "Tarihî yapı · Grand Place, Lille ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Rang de Beauregard",
+      50.637508,
+      3.063995,
+      "Seyir noktası · Grand Place, Lille ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lille Hayvanat Bahçesi",
+      50.637943,
+      3.046115,
+      "Hayvanat bahçesi · Grand Place, Lille ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Jardin Vauban",
+      50.636682,
+      3.049138,
+      "Bahçe · Grand Place, Lille ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Parc Jean-Baptiste Lebas",
+      50.626406,
+      3.069036,
+      "Park · Grand Place, Lille ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Lille Botanik Bahçesi",
+      50.615341,
+      3.06824,
+      "Bahçe · Grand Place, Lille ile arası yürüyerek 3,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wazemmes Pazarı",
+      50.626074,
+      3.049745,
+      "Pazar · Grand Place, Lille ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Furet du Nord",
+      50.636649,
+      3.062963,
+      "Kitapçı · Grand Place, Lille ile arası yürüyerek 140 m."
+     ],
+     [
+      "Maison Benoit",
+      50.637245,
+      3.064352,
+      "Şekerleme dükkânı · Grand Place, Lille ile arası yürüyerek 70 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Montpellier",
+  "about": "Güneşli Comédie meydanı, orta çağ sokakları ve Avrupa’nın en eski tıp fakültelerinden biri.",
+  "tour": [
+   "Orta Çağ Mikvesi",
+   "Musée Fabre"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Orta Çağ Mikvesi",
+      43.611227,
+      3.875488,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Musée Fabre",
+      43.611727,
+      3.879897,
+      "Müze · Orta Çağ Mikvesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Montpellier Katedrali",
+      43.613328,
+      3.874033,
+      "İbadethane · Orta Çağ Mikvesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Montpellier Zafer Takı",
+      43.611129,
+      3.872406,
+      "Gezi noktası · Orta Çağ Mikvesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Üç Güzeller Çeşmesi",
+      43.60847,
+      3.8795,
+      "Anıt · Orta Çağ Mikvesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Musée Languedocien",
+      43.60954,
+      3.879138,
+      "Müze · Orta Çağ Mikvesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "MO.CO.",
+      43.606437,
+      3.879414,
+      "Müze · Orta Çağ Mikvesi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Pavillon Populaire",
+      43.610225,
+      3.882162,
+      "Müze · Orta Çağ Mikvesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Opéra Comédie",
+      43.607811,
+      3.878707,
+      "Gezi noktası · Orta Çağ Mikvesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Tour de la Babote",
+      43.606436,
+      3.877354,
+      "Tarihî yapı · Orta Çağ Mikvesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Art Brut Müzesi",
+      43.61845,
+      3.882281,
+      "Müze · Orta Çağ Mikvesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Planet Ocean Montpellier",
+      43.603194,
+      3.916605,
+      "Gezi noktası · Orta Çağ Mikvesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Église Saint-Roch",
+      43.608696,
+      3.87587,
+      "İbadethane · Orta Çağ Mikvesi ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Réserve Rimbaud",
+      43.616965,
+      3.892932,
+      "Restoran · Orta Çağ Mikvesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Le Tapas",
+      43.609871,
+      3.876475,
+      "Restoran · Orta Çağ Mikvesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Brasserie Régis",
+      43.610103,
+      3.878104,
+      "Restoran · Orta Çağ Mikvesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Binom",
+      43.610977,
+      3.877644,
+      "Restoran · Orta Çağ Mikvesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Chez Rosalie",
+      43.610315,
+      3.876276,
+      "Restoran · Orta Çağ Mikvesi ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Les Demoiselles de Montpellier",
+      43.611734,
+      3.878111,
+      "Kafe · Orta Çağ Mikvesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Café de la Mer",
+      43.611596,
+      3.877813,
+      "Kafe · Orta Çağ Mikvesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Caffè Panis",
+      43.611667,
+      3.877466,
+      "Kafe · Orta Çağ Mikvesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Chocolatier Puyricard",
+      43.610701,
+      3.87719,
+      "Şekerleme dükkânı · Orta Çağ Mikvesi ile arası yürüyerek 190 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Peyrou Gezinti Terası",
+      43.611312,
+      3.870036,
+      "Seyir noktası · Orta Çağ Mikvesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Saint-Clément Su Kemeri",
+      43.651444,
+      3.854449,
+      "Seyir noktası · Orta Çağ Mikvesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Le Corum",
+      43.613157,
+      3.88216,
+      "Seyir noktası · Orta Çağ Mikvesi ile arası yürüyerek 860 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Montpellier Botanik Bahçesi",
+      43.614175,
+      3.871854,
+      "Bahçe · Orta Çağ Mikvesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Esplanade Charles de Gaulle",
+      43.611152,
+      3.881184,
+      "Park · Orta Çağ Mikvesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Lunaret Hayvanat Bahçesi",
+      43.642463,
+      3.879263,
+      "Hayvanat bahçesi · Orta Çağ Mikvesi ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Halles Castellane",
+      43.610151,
+      3.876802,
+      "Pazar · Orta Çağ Mikvesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Gibert Joseph",
+      43.610607,
+      3.876844,
+      "Kitapçı · Orta Çağ Mikvesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "L’Impressionniste",
+      43.611249,
+      3.878645,
+      "Hediyelik eşya · Orta Çağ Mikvesi ile arası yürüyerek 330 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Carcassonne",
+  "about": "Çift sıra surları ve elliden fazla kulesiyle ayakta kalan orta çağ kalesi.",
+  "tour": [
+   "Carcassonne Surlu Kenti",
+   "Kont Şatosu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Carcassonne Surlu Kenti",
+      43.20644,
+      2.363689,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kont Şatosu",
+      43.207202,
+      2.363194,
+      "Tarihî yapı · Carcassonne Surlu Kenti ile arası yürüyerek 190 m."
+     ],
+     [
+      "Saint-Nazaire Bazilikası",
+      43.205253,
+      2.362885,
+      "İbadethane · Carcassonne Surlu Kenti ile arası yürüyerek 160 m."
+     ],
+     [
+      "Porte Narbonnaise",
+      43.206873,
+      2.365489,
+      "Gezi noktası · Carcassonne Surlu Kenti ile arası yürüyerek 180 m."
+     ],
+     [
+      "Porte d’Aude",
+      43.207541,
+      2.362885,
+      "Gezi noktası · Carcassonne Surlu Kenti ile arası yürüyerek 200 m."
+     ],
+     [
+      "Saint-Michel Katedrali",
+      43.210979,
+      2.351123,
+      "İbadethane · Carcassonne Surlu Kenti ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Carcassonne Güzel Sanatlar Müzesi",
+      43.212482,
+      2.355296,
+      "Müze · Carcassonne Surlu Kenti ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Saint-Vincent Kilisesi",
+      43.214827,
+      2.350737,
+      "İbadethane · Carcassonne Surlu Kenti ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Okul Müzesi",
+      43.205293,
+      2.363909,
+      "Müze · Carcassonne Surlu Kenti ile arası yürüyerek 150 m."
+     ],
+     [
+      "Portail des Jacobins",
+      43.210855,
+      2.352507,
+      "Anıt · Carcassonne Surlu Kenti ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Engizisyon Müzesi",
+      43.207704,
+      2.364328,
+      "Müze · Carcassonne Surlu Kenti ile arası yürüyerek 200 m."
+     ],
+     [
+      "Église Saint-Gimer",
+      43.207211,
+      2.361927,
+      "İbadethane · Carcassonne Surlu Kenti ile arası yürüyerek 370 m."
+     ],
+     [
+      "Chapelle Notre-Dame-de-Santé",
+      43.210373,
+      2.358109,
+      "İbadethane · Carcassonne Surlu Kenti ile arası yürüyerek 940 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Jardin de la Tour",
+      43.20651,
+      2.363272,
+      "Restoran · Carcassonne Surlu Kenti ile arası yürüyerek 30 m."
+     ],
+     [
+      "Au Four Saint-Louis",
+      43.205933,
+      2.363203,
+      "Restoran · Carcassonne Surlu Kenti ile arası yürüyerek 90 m."
+     ],
+     [
+      "Le 37",
+      43.209141,
+      2.36249,
+      "Restoran · Carcassonne Surlu Kenti ile arası yürüyerek 640 m."
+     ],
+     [
+      "Le Saint-Jean",
+      43.20784,
+      2.363551,
+      "Restoran · Carcassonne Surlu Kenti ile arası yürüyerek 250 m."
+     ],
+     [
+      "L’Escargot",
+      43.207296,
+      2.364074,
+      "Restoran · Carcassonne Surlu Kenti ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Rémi Touja",
+      43.212763,
+      2.353974,
+      "Fırın · Carcassonne Surlu Kenti ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "L’Accolade",
+      43.211211,
+      2.355903,
+      "Kafe · Carcassonne Surlu Kenti ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Le Relais Comtal",
+      43.207417,
+      2.363167,
+      "Kafe · Carcassonne Surlu Kenti ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pont Vieux, Carcassonne",
+      43.210358,
+      2.358626,
+      "Tarihî yapı · Carcassonne Surlu Kenti ile arası yürüyerek 910 m."
+     ],
+     [
+      "Surlar arasındaki Lices yolu",
+      43.204517,
+      2.361605,
+      "Seyir noktası · Carcassonne Surlu Kenti ile arası yürüyerek 360 m."
+     ],
+     [
+      "Canal du Midi",
+      43.234343,
+      2.360587,
+      "Seyir noktası · Carcassonne Surlu Kenti ile arası yürüyerek 5,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Jardin du Calvaire",
+      43.210813,
+      2.34756,
+      "Bahçe · Carcassonne Surlu Kenti ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Square André Chénier",
+      43.216804,
+      2.350366,
+      "Park · Carcassonne Surlu Kenti ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Halles Prosper Montagné",
+      43.212169,
+      2.350986,
+      "Pazar · Carcassonne Surlu Kenti ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Maison du Sud",
+      43.206559,
+      2.363447,
+      "Hediyelik eşya · Carcassonne Surlu Kenti ile arası yürüyerek 30 m."
+     ],
+     [
+      "Mémoire des Siècles",
+      43.206681,
+      2.364443,
+      "Hediyelik eşya · Carcassonne Surlu Kenti ile arası yürüyerek 90 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Nantes",
+  "about": "Mekanik fil, Bretanya düklerinin kalesi ve Loire kıyısında sanat rotası.",
+  "tour": [
+   "Bretanya Dükleri Kalesi",
+   "Nantes Sanat Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Bretanya Dükleri Kalesi",
+      47.216206,
+      -1.549276,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Les Machines de l’île",
+      47.206037,
+      -1.56462,
+      "Gezi noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Nantes Sanat Müzesi",
+      47.219514,
+      -1.547638,
+      "Müze · Bretanya Dükleri Kalesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Nantes Katedrali",
+      47.218373,
+      -1.550189,
+      "İbadethane · Bretanya Dükleri Kalesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Passage Pommeraye",
+      47.2135,
+      -1.559717,
+      "Gezi noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 920 m."
+     ],
+     [
+      "Köleliğin Kaldırılması Anıtı",
+      47.209441,
+      -1.564577,
+      "Anıt · Bretanya Dükleri Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Jules Verne Müzesi",
+      47.201621,
+      -1.57737,
+      "Müze · Bretanya Dükleri Kalesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Tour LU",
+      47.215466,
+      -1.546197,
+      "Gezi noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Le Lieu Unique",
+      47.215322,
+      -1.54568,
+      "Gezi noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Nantes Doğa Tarihi Müzesi",
+      47.21261,
+      -1.56481,
+      "Müze · Bretanya Dükleri Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Musée Dobrée",
+      47.212417,
+      -1.566457,
+      "Müze · Bretanya Dükleri Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Carrousel des Mondes Marins",
+      47.205903,
+      -1.567784,
+      "Gezi noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Saint-Nicolas Bazilikası",
+      47.215508,
+      -1.557777,
+      "İbadethane · Bretanya Dükleri Kalesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Maillé-Brézé",
+      47.206688,
+      -1.571683,
+      "Müze · Bretanya Dükleri Kalesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Cigale",
+      47.212761,
+      -1.56211,
+      "Restoran · Bretanya Dükleri Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Le Reflet",
+      47.216847,
+      -1.554807,
+      "Restoran · Bretanya Dükleri Kalesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "O Deck",
+      47.206907,
+      -1.568642,
+      "Restoran · Bretanya Dükleri Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Vieux Quimper",
+      47.215204,
+      -1.553193,
+      "Restoran · Bretanya Dükleri Kalesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Le Cochon qui fume",
+      47.216352,
+      -1.551712,
+      "Restoran · Bretanya Dükleri Kalesi ile arası yürüyerek 190 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Les Rigolettes Nantaises",
+      47.217009,
+      -1.552493,
+      "Şekerleme dükkânı · Bretanya Dükleri Kalesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "La Fraiseraie",
+      47.215754,
+      -1.553885,
+      "Dondurmacı · Bretanya Dükleri Kalesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Café du Cinéma",
+      47.216608,
+      -1.551443,
+      "Kafe · Bretanya Dükleri Kalesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Le Pilori",
+      47.216234,
+      -1.552735,
+      "Kafe · Bretanya Dükleri Kalesi ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Trentemoult",
+      47.195249,
+      -1.577789,
+      "Seyir noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Butte Sainte-Anne",
+      47.201617,
+      -1.577611,
+      "Seyir noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Hangar à bananes",
+      47.20077,
+      -1.573279,
+      "Seyir noktası · Bretanya Dükleri Kalesi ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Nantes Botanik Bahçesi",
+      47.219734,
+      -1.542898,
+      "Bahçe · Bretanya Dükleri Kalesi ile arası yürüyerek 890 m."
+     ],
+     [
+      "Île de Versailles",
+      47.225912,
+      -1.554381,
+      "Park · Bretanya Dükleri Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Cours Cambronne",
+      47.211961,
+      -1.563168,
+      "Park · Bretanya Dükleri Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Jardin extraordinaire",
+      47.200656,
+      -1.580163,
+      "Bahçe · Bretanya Dükleri Kalesi ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Talensac Pazarı",
+      47.221204,
+      -1.557917,
+      "Pazar · Bretanya Dükleri Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Le Comptoir Canadien",
+      47.216211,
+      -1.551857,
+      "Hediyelik eşya · Bretanya Dükleri Kalesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "La Mystérieuse Librairie",
+      47.214568,
+      -1.554194,
+      "Kitapçı · Bretanya Dükleri Kalesi ile arası yürüyerek 540 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

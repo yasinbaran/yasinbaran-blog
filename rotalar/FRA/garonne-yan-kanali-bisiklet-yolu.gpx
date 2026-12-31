@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Garonne Yan Kanalı bisiklet yolu</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Garonne Yan Kanalı bisiklet yolu</name><src>https://www.openstreetmap.org/relation/13328586</src><trkseg>
+<trkpt lat="43.61149" lon="1.41862"/>
+<trkpt lat="43.61139" lon="1.41850"/>
+<trkpt lat="43.61140" lon="1.41815"/>
+<trkpt lat="43.61146" lon="1.41803"/>
+<trkpt lat="43.61161" lon="1.41799"/>
+<trkpt lat="43.61825" lon="1.41904"/>
+<trkpt lat="43.63401" lon="1.42113"/>
+<trkpt lat="43.63420" lon="1.42107"/>
+<trkpt lat="43.63531" lon="1.42130"/>
+<trkpt lat="43.64264" lon="1.42230"/>
+<trkpt lat="43.64312" lon="1.42206"/>
+<trkpt lat="43.64411" lon="1.42189"/>
+<trkpt lat="43.64672" lon="1.42190"/>
+<trkpt lat="43.64714" lon="1.42208"/>
+<trkpt lat="43.64773" lon="1.42253"/>
+<trkpt lat="43.64778" lon="1.42270"/>
+<trkpt lat="43.64775" lon="1.42303"/>
+<trkpt lat="43.65059" lon="1.42347"/>
+<trkpt lat="43.65144" lon="1.42345"/>
+<trkpt lat="43.65198" lon="1.42327"/>
+<trkpt lat="43.65284" lon="1.42274"/>
+<trkpt lat="43.66688" lon="1.41071"/>
+<trkpt lat="43.66752" lon="1.41029"/>
+<trkpt lat="43.68493" lon="1.39999"/>
+<trkpt lat="43.70648" lon="1.38796"/>
+<trkpt lat="43.73345" lon="1.37470"/>
+<trkpt lat="43.73465" lon="1.37393"/>
+<trkpt lat="43.73534" lon="1.37337"/>
+<trkpt lat="43.74014" lon="1.36862"/>
+<trkpt lat="43.74170" lon="1.36724"/>
+<trkpt lat="43.74257" lon="1.36653"/>
+<trkpt lat="43.74396" lon="1.36559"/>
+<trkpt lat="43.74483" lon="1.36511"/>
+<trkpt lat="43.76574" lon="1.35573"/>
+<trkpt lat="43.76650" lon="1.35586"/>
+<trkpt lat="43.76706" lon="1.35635"/>
+</trkseg></trk>
+</gpx>

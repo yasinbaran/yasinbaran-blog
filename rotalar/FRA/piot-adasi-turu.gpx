@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Piot Adası turu</name><desc>Büyük bölümü sert zeminli. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2026</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Piot Adası turu</name><src>https://www.openstreetmap.org/relation/17675023</src><trkseg>
+<trkpt lat="43.95090" lon="4.79857"/>
+<trkpt lat="43.94970" lon="4.79782"/>
+<trkpt lat="43.94888" lon="4.79720"/>
+<trkpt lat="43.94736" lon="4.79580"/>
+<trkpt lat="43.94569" lon="4.79467"/>
+<trkpt lat="43.94573" lon="4.79455"/>
+<trkpt lat="43.94590" lon="4.79442"/>
+<trkpt lat="43.94606" lon="4.79402"/>
+<trkpt lat="43.94629" lon="4.79251"/>
+<trkpt lat="43.94645" lon="4.79202"/>
+<trkpt lat="43.94686" lon="4.79137"/>
+<trkpt lat="43.94715" lon="4.79108"/>
+<trkpt lat="43.94705" lon="4.79075"/>
+<trkpt lat="43.94716" lon="4.79053"/>
+<trkpt lat="43.94733" lon="4.79048"/>
+<trkpt lat="43.94797" lon="4.79100"/>
+<trkpt lat="43.94985" lon="4.79198"/>
+<trkpt lat="43.95121" lon="4.79283"/>
+<trkpt lat="43.95074" lon="4.79380"/>
+<trkpt lat="43.95114" lon="4.79423"/>
+<trkpt lat="43.95106" lon="4.79440"/>
+<trkpt lat="43.95108" lon="4.79452"/>
+<trkpt lat="43.95185" lon="4.79519"/>
+<trkpt lat="43.95218" lon="4.79562"/>
+<trkpt lat="43.95229" lon="4.79595"/>
+<trkpt lat="43.95226" lon="4.79613"/>
+<trkpt lat="43.95207" lon="4.79645"/>
+<trkpt lat="43.95211" lon="4.79684"/>
+<trkpt lat="43.95192" lon="4.79737"/>
+<trkpt lat="43.95124" lon="4.79771"/>
+<trkpt lat="43.95091" lon="4.79857"/>
+</trkseg></trk>
+</gpx>

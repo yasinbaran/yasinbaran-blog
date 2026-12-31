@@ -289,7 +289,7 @@
       "Monte Bisbino",
       45.87366,
       9.06647,
-      "Tepe · Tempio Voltiano ile arası yürüyerek 10,9 km."
+      "Tepe · Tempio Voltiano ile arası arabayla 19,2 km."
      ]
     ]
    ],
@@ -718,6 +718,2320 @@
       40.850297,
       14.267932,
       "Alışveriş · Napoli Ulusal Arkeoloji Müzesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bologna",
+  "about": "Kilometrelerce revak, orta çağ kuleleri ve İtalya’nın en iddialı mutfağı.",
+  "tour": [
+   "Piazza Maggiore",
+   "Asinelli Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Piazza Maggiore",
+      44.493689,
+      11.343113,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Neptün Çeşmesi",
+      44.494265,
+      11.34266,
+      "Anıt · Piazza Maggiore ile arası yürüyerek 110 m."
+     ],
+     [
+      "Asinelli Kulesi",
+      44.494199,
+      11.346767,
+      "Tarihî yapı · Piazza Maggiore ile arası yürüyerek 410 m."
+     ],
+     [
+      "Garisenda Kulesi",
+      44.494361,
+      11.346779,
+      "Tarihî yapı · Piazza Maggiore ile arası yürüyerek 420 m."
+     ],
+     [
+      "San Petronio Bazilikası",
+      44.492743,
+      11.343037,
+      "İbadethane · Piazza Maggiore ile arası yürüyerek 120 m."
+     ],
+     [
+      "Archiginnasio ve Anatomi Tiyatrosu",
+      44.491983,
+      11.343525,
+      "Gezi noktası · Piazza Maggiore ile arası yürüyerek 230 m."
+     ],
+     [
+      "San Domenico Bazilikası",
+      44.489495,
+      11.344689,
+      "İbadethane · Piazza Maggiore ile arası yürüyerek 660 m."
+     ],
+     [
+      "Piazza Santo Stefano",
+      44.492163,
+      11.348272,
+      "Gezi noktası · Piazza Maggiore ile arası yürüyerek 490 m."
+     ],
+     [
+      "Museo Civico Archeologico",
+      44.492715,
+      11.34386,
+      "Müze · Piazza Maggiore ile arası yürüyerek 160 m."
+     ],
+     [
+      "Bologna Ulusal Resim Galerisi",
+      44.497899,
+      11.35328,
+      "Müze · Piazza Maggiore ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "MAMbo",
+      44.502583,
+      11.33686,
+      "Müze · Piazza Maggiore ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Museo di Palazzo Poggi",
+      44.496614,
+      11.352599,
+      "Müze · Piazza Maggiore ile arası yürüyerek 980 m."
+     ],
+     [
+      "San Luca Tapınağı",
+      44.479108,
+      11.298143,
+      "İbadethane · Piazza Maggiore ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zerocinquantello",
+      44.493725,
+      11.344124,
+      "Restoran · Piazza Maggiore ile arası yürüyerek 240 m."
+     ],
+     [
+      "Trattoria Battibecco",
+      44.493363,
+      11.341387,
+      "Restoran · Piazza Maggiore ile arası yürüyerek 170 m."
+     ],
+     [
+      "Osteria Da Fortunata",
+      44.495115,
+      11.345091,
+      "Restoran · Piazza Maggiore ile arası yürüyerek 360 m."
+     ],
+     [
+      "Tamburini",
+      44.493806,
+      11.345305,
+      "Restoran · Piazza Maggiore ile arası yürüyerek 240 m."
+     ],
+     [
+      "Osteria dell’Orsa",
+      44.497091,
+      11.347433,
+      "Restoran · Piazza Maggiore ile arası yürüyerek 720 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Torinese",
+      44.494202,
+      11.343442,
+      "Kafe · Piazza Maggiore ile arası yürüyerek 160 m."
+     ],
+     [
+      "Il Gelato di Carducci",
+      44.493958,
+      11.344411,
+      "Dondurmacı · Piazza Maggiore ile arası yürüyerek 250 m."
+     ],
+     [
+      "Cremeria Santo Stefano",
+      44.488078,
+      11.3523,
+      "Dondurmacı · Piazza Maggiore ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Antico Caffe Scaletto",
+      44.495315,
+      11.341019,
+      "Kafe · Piazza Maggiore ile arası yürüyerek 350 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Finestrella (kanal penceresi)",
+      44.498573,
+      11.345165,
+      "Seyir noktası · Piazza Maggiore ile arası yürüyerek 820 m."
+     ],
+     [
+      "San Michele in Bosco",
+      44.481994,
+      11.341897,
+      "Seyir noktası · Piazza Maggiore ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Giardini Margherita",
+      44.482448,
+      11.35278,
+      "Bahçe · Piazza Maggiore ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Parco della Montagnola",
+      44.502497,
+      11.346593,
+      "Park · Piazza Maggiore ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Orto Botanico",
+      44.499755,
+      11.352751,
+      "Bahçe · Piazza Maggiore ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercato di Mezzo",
+      44.493402,
+      11.344859,
+      "Pazar · Piazza Maggiore ile arası yürüyerek 160 m."
+     ],
+     [
+      "Mercato delle Erbe",
+      44.496091,
+      11.338285,
+      "Pazar · Piazza Maggiore ile arası yürüyerek 640 m."
+     ],
+     [
+      "Gamberini",
+      44.493121,
+      11.342084,
+      "Hediyelik eşya · Piazza Maggiore ile arası yürüyerek 120 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Verona",
+  "about": "Arena’sı, Adige kıyısı ve Juliet’in balkonuyla yürüyerek gezilen romantik kent.",
+  "tour": [
+   "Verona Arenası",
+   "Juliet’in Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Verona Arenası",
+      45.438995,
+      10.994408,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Juliet’in Evi",
+      45.442005,
+      10.998619,
+      "Gezi noktası · Verona Arenası ile arası yürüyerek 610 m."
+     ],
+     [
+      "Piazza delle Erbe",
+      45.443031,
+      10.997201,
+      "Gezi noktası · Verona Arenası ile arası yürüyerek 710 m."
+     ],
+     [
+      "Piazza dei Signori",
+      45.443459,
+      10.998064,
+      "Gezi noktası · Verona Arenası ile arası yürüyerek 800 m."
+     ],
+     [
+      "Lamberti Kulesi",
+      45.442971,
+      10.997723,
+      "Tarihî yapı · Verona Arenası ile arası yürüyerek 760 m."
+     ],
+     [
+      "Arche Scaligere",
+      45.443615,
+      10.998969,
+      "Anıt · Verona Arenası ile arası yürüyerek 850 m."
+     ],
+     [
+      "Castelvecchio Müzesi",
+      45.439954,
+      10.987865,
+      "Müze · Verona Arenası ile arası yürüyerek 700 m."
+     ],
+     [
+      "Ponte Scaligero",
+      45.440484,
+      10.987251,
+      "Tarihî yapı · Verona Arenası ile arası yürüyerek 810 m."
+     ],
+     [
+      "Porta Borsari",
+      45.441939,
+      10.993387,
+      "Tarihî yapı · Verona Arenası ile arası yürüyerek 440 m."
+     ],
+     [
+      "Verona Katedrali",
+      45.447251,
+      10.997073,
+      "İbadethane · Verona Arenası ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Sant’Anastasia",
+      45.445352,
+      11.000108,
+      "İbadethane · Verona Arenası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "San Zeno Bazilikası",
+      45.442574,
+      10.979226,
+      "İbadethane · Verona Arenası ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Roma Tiyatrosu, Verona",
+      45.447564,
+      11.001768,
+      "Tarihî kalıntılar · Verona Arenası ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Juliet’in Mezarı",
+      45.433615,
+      10.997549,
+      "Gezi noktası · Verona Arenası ile arası yürüyerek 980 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trattoria Tre Marchetti",
+      45.439841,
+      10.99429,
+      "Restoran · Verona Arenası ile arası yürüyerek 250 m."
+     ],
+     [
+      "Torcolo",
+      45.4396,
+      10.991985,
+      "Restoran · Verona Arenası ile arası yürüyerek 300 m."
+     ],
+     [
+      "Olivo 1939",
+      45.439102,
+      10.992126,
+      "Restoran · Verona Arenası ile arası yürüyerek 250 m."
+     ],
+     [
+      "Osteria al Duca",
+      45.443451,
+      10.999386,
+      "Restoran · Verona Arenası ile arası yürüyerek 830 m."
+     ],
+     [
+      "La Pissa de Verona",
+      45.437129,
+      10.993911,
+      "Restoran · Verona Arenası ile arası yürüyerek 450 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffè degli Artisti",
+      45.438597,
+      10.995381,
+      "Kafe · Verona Arenası ile arası yürüyerek 320 m."
+     ],
+     [
+      "Gelatist",
+      45.440496,
+      10.994588,
+      "Dondurmacı · Verona Arenası ile arası yürüyerek 290 m."
+     ],
+     [
+      "Savoia",
+      45.438433,
+      10.991145,
+      "Dondurmacı · Verona Arenası ile arası yürüyerek 350 m."
+     ],
+     [
+      "Pasticceria Flego",
+      45.441298,
+      10.998158,
+      "Fırın · Verona Arenası ile arası yürüyerek 500 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ponte Pietra",
+      45.447552,
+      10.999663,
+      "Tarihî yapı · Verona Arenası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Castel San Pietro",
+      45.448042,
+      11.002954,
+      "Seyir noktası · Verona Arenası ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Giardino Giusti",
+      45.443672,
+      11.007506,
+      "Bahçe · Verona Arenası ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Giardini Lidia Poët",
+      45.431796,
+      10.993669,
+      "Bahçe · Verona Arenası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Parco delle Colombare",
+      45.453395,
+      11.006396,
+      "Park · Verona Arenası ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Libreria Gulliver",
+      45.441237,
+      10.997749,
+      "Kitapçı · Verona Arenası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Pasticceria Miozzi",
+      45.442264,
+      10.992505,
+      "Şekerleme dükkânı · Verona Arenası ile arası yürüyerek 490 m."
+     ],
+     [
+      "Captain Candy",
+      45.439846,
+      10.993797,
+      "Şekerleme dükkânı · Verona Arenası ile arası yürüyerek 200 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Torino",
+  "about": "Revaklı bulvarları, Mısır Müzesi ve tarihî kahveleriyle Alplerin eteğindeki eski başkent.",
+  "tour": [
+   "Mole Antonelliana",
+   "Torino Mısır Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Mole Antonelliana",
+      45.06901,
+      7.693223,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Torino Mısır Müzesi",
+      45.068435,
+      7.684351,
+      "Müze · Mole Antonelliana ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Ulusal Sinema Müzesi",
+      45.069106,
+      7.69297,
+      "Müze · Mole Antonelliana ile arası yürüyerek 120 m."
+     ],
+     [
+      "Torino Kraliyet Sarayı",
+      45.073,
+      7.686366,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Palazzo Madama",
+      45.070959,
+      7.6858,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 960 m."
+     ],
+     [
+      "Palazzo Carignano",
+      45.068943,
+      7.685644,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 850 m."
+     ],
+     [
+      "Torino Katedrali",
+      45.07333,
+      7.685434,
+      "İbadethane · Mole Antonelliana ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Porta Palatina",
+      45.07501,
+      7.684671,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Santuario della Consolata",
+      45.076715,
+      7.679061,
+      "İbadethane · Mole Antonelliana ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Gran Madre di Dio",
+      45.062341,
+      7.699185,
+      "İbadethane · Mole Antonelliana ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Borgo Medievale",
+      45.04865,
+      7.684569,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "GAM Modern Sanat Galerisi",
+      45.064825,
+      7.669184,
+      "Müze · Mole Antonelliana ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Superga Bazilikası",
+      45.080838,
+      7.768049,
+      "İbadethane · Mole Antonelliana ile arası yürüyerek 9,1 km."
+     ],
+     [
+      "Lingotto",
+      45.032336,
+      7.665548,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 5,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Osteria Il Torchio",
+      45.081668,
+      7.654131,
+      "Restoran · Mole Antonelliana ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "L’articiocc",
+      45.072144,
+      7.684329,
+      "Restoran · Mole Antonelliana ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Focacceria San Francesco",
+      45.069016,
+      7.684425,
+      "Restoran · Mole Antonelliana ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "La Via del Sale",
+      45.068487,
+      7.688899,
+      "Restoran · Mole Antonelliana ile arası yürüyerek 520 m."
+     ],
+     [
+      "Porto di Savona",
+      45.065698,
+      7.693361,
+      "Restoran · Mole Antonelliana ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffè Al Bicerin",
+      45.076236,
+      7.678984,
+      "Kafe · Mole Antonelliana ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Caffè Baratti e Milano",
+      45.069721,
+      7.686606,
+      "Kafe · Mole Antonelliana ile arası yürüyerek 720 m."
+     ],
+     [
+      "Caffè Mulassano",
+      45.069846,
+      7.686808,
+      "Kafe · Mole Antonelliana ile arası yürüyerek 700 m."
+     ],
+     [
+      "Caffè Fiorio",
+      45.069362,
+      7.688081,
+      "Dondurmacı · Mole Antonelliana ile arası yürüyerek 570 m."
+     ],
+     [
+      "Pepino",
+      45.069097,
+      7.684585,
+      "Kafe · Mole Antonelliana ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Monte dei Cappuccini",
+      45.059579,
+      7.697455,
+      "Tepe · Mole Antonelliana ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Parco Villa Genero",
+      45.057174,
+      7.710121,
+      "Seyir noktası · Mole Antonelliana ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Piazza Vittorio Veneto",
+      45.06496,
+      7.695168,
+      "Seyir noktası · Mole Antonelliana ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parco del Valentino",
+      45.052898,
+      7.685893,
+      "Park · Mole Antonelliana ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Giardini Reali",
+      45.072432,
+      7.689205,
+      "Bahçe · Mole Antonelliana ile arası yürüyerek 710 m."
+     ],
+     [
+      "Parco Europa",
+      45.030605,
+      7.684382,
+      "Park · Mole Antonelliana ile arası yürüyerek 5,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Galleria Subalpina",
+      45.069466,
+      7.686463,
+      "Tarihî yapı · Mole Antonelliana ile arası yürüyerek 750 m."
+     ],
+     [
+      "Porta Palazzo",
+      45.076656,
+      7.683552,
+      "Pazar · Mole Antonelliana ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Luxemburg",
+      45.069266,
+      7.686246,
+      "Kitapçı · Mole Antonelliana ile arası yürüyerek 780 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Siena",
+  "about": "Yelpaze biçimli meydanı, çizgili katedrali ve Palio yarışıyla Toskana’nın orta çağ kenti.",
+  "tour": [
+   "Piazza del Campo",
+   "Siena Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Piazza del Campo",
+      43.318491,
+      11.33164,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Torre del Mangia",
+      43.318289,
+      11.332198,
+      "Tarihî yapı · Piazza del Campo ile arası yürüyerek 50 m."
+     ],
+     [
+      "Palazzo Pubblico",
+      43.317981,
+      11.332283,
+      "Tarihî yapı · Piazza del Campo ile arası yürüyerek 150 m."
+     ],
+     [
+      "Siena Katedrali",
+      43.317802,
+      11.329007,
+      "İbadethane · Piazza del Campo ile arası yürüyerek 260 m."
+     ],
+     [
+      "Museo Opera del Duomo",
+      43.317579,
+      11.329659,
+      "Müze · Piazza del Campo ile arası yürüyerek 300 m."
+     ],
+     [
+      "San Giovanni Vaftizhanesi",
+      43.318123,
+      11.329281,
+      "Müze · Piazza del Campo ile arası yürüyerek 300 m."
+     ],
+     [
+      "Santa Maria della Scala",
+      43.317189,
+      11.327971,
+      "Müze · Piazza del Campo ile arası yürüyerek 450 m."
+     ],
+     [
+      "Siena Ulusal Resim Galerisi",
+      43.315689,
+      11.330475,
+      "Müze · Piazza del Campo ile arası yürüyerek 410 m."
+     ],
+     [
+      "San Francesco Bazilikası",
+      43.322472,
+      11.33475,
+      "İbadethane · Piazza del Campo ile arası yürüyerek 650 m."
+     ],
+     [
+      "Azize Caterina’nın Evi",
+      43.319929,
+      11.328631,
+      "Müze · Piazza del Campo ile arası yürüyerek 430 m."
+     ],
+     [
+      "San Domenico Bazilikası",
+      43.319807,
+      11.326778,
+      "İbadethane · Piazza del Campo ile arası yürüyerek 610 m."
+     ],
+     [
+      "Palazzo Salimbeni",
+      43.321386,
+      11.330924,
+      "Tarihî yapı · Piazza del Campo ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Osteria Il Bargello",
+      43.31789,
+      11.330754,
+      "Restoran · Piazza del Campo ile arası yürüyerek 130 m."
+     ],
+     [
+      "Il Bandierino",
+      43.318807,
+      11.332401,
+      "Restoran · Piazza del Campo ile arası yürüyerek 80 m."
+     ],
+     [
+      "L’Osteria del Bigelli",
+      43.318954,
+      11.332061,
+      "Restoran · Piazza del Campo ile arası yürüyerek 110 m."
+     ],
+     [
+      "Ristorante Mugolone",
+      43.318392,
+      11.3302,
+      "Restoran · Piazza del Campo ile arası yürüyerek 200 m."
+     ],
+     [
+      "Osteria Pizzeria Il Vicolo",
+      43.318354,
+      11.333415,
+      "Restoran · Piazza del Campo ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nannini",
+      43.327728,
+      11.324863,
+      "Kafe · Piazza del Campo ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Gelateria Nice",
+      43.318856,
+      11.332637,
+      "Dondurmacı · Piazza del Campo ile arası yürüyerek 90 m."
+     ],
+     [
+      "Bar Il Palio",
+      43.318959,
+      11.331437,
+      "Kafe · Piazza del Campo ile arası yürüyerek 170 m."
+     ],
+     [
+      "La Casa del Caffè",
+      43.318886,
+      11.329861,
+      "Kafe · Piazza del Campo ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Il Facciatone",
+      43.317328,
+      11.329821,
+      "Seyir noktası · Piazza del Campo ile arası yürüyerek 310 m."
+     ],
+     [
+      "Fortezza Medicea",
+      43.322264,
+      11.323382,
+      "Seyir noktası · Piazza del Campo ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Fontebranda",
+      43.319352,
+      11.327669,
+      "Seyir noktası · Piazza del Campo ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Orto Botanico",
+      43.312603,
+      11.330549,
+      "Bahçe · Piazza del Campo ile arası yürüyerek 830 m."
+     ],
+     [
+      "Orto de’ Pecci",
+      43.314594,
+      11.335667,
+      "Bahçe · Piazza del Campo ile arası yürüyerek 550 m."
+     ],
+     [
+      "La Lizza",
+      43.323539,
+      11.326251,
+      "Park · Piazza del Campo ile arası yürüyerek 910 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Antica Siena",
+      43.318365,
+      11.330837,
+      "Hediyelik eşya · Piazza del Campo ile arası yürüyerek 140 m."
+     ],
+     [
+      "Panificio Senese",
+      43.317742,
+      11.330785,
+      "Şekerleme dükkânı · Piazza del Campo ile arası yürüyerek 130 m."
+     ],
+     [
+      "Drago Rosso",
+      43.318345,
+      11.330262,
+      "Hediyelik eşya · Piazza del Campo ile arası yürüyerek 200 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Palermo",
+  "about": "Arap-Norman yapıları, gürültülü pazarları ve sokak lezzetleriyle Sicilya’nın başkenti.",
+  "tour": [
+   "Quattro Canti",
+   "Palermo Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Quattro Canti",
+      38.115684,
+      13.36146,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Palermo Katedrali",
+      38.114328,
+      13.355986,
+      "İbadethane · Quattro Canti ile arası yürüyerek 620 m."
+     ],
+     [
+      "Norman Sarayı",
+      38.111073,
+      13.353343,
+      "Tarihî yapı · Quattro Canti ile arası yürüyerek 950 m."
+     ],
+     [
+      "Cappella Palatina",
+      38.11088,
+      13.353509,
+      "Müze · Quattro Canti ile arası yürüyerek 960 m."
+     ],
+     [
+      "Fontana Pretoria",
+      38.115483,
+      13.36208,
+      "Anıt · Quattro Canti ile arası yürüyerek 60 m."
+     ],
+     [
+      "La Martorana",
+      38.114745,
+      13.36288,
+      "İbadethane · Quattro Canti ile arası yürüyerek 170 m."
+     ],
+     [
+      "San Cataldo",
+      38.114752,
+      13.36247,
+      "İbadethane · Quattro Canti ile arası yürüyerek 140 m."
+     ],
+     [
+      "Teatro Massimo",
+      38.120156,
+      13.357136,
+      "Gezi noktası · Quattro Canti ile arası yürüyerek 780 m."
+     ],
+     [
+      "Palermo Arkeoloji Müzesi",
+      38.120891,
+      13.36087,
+      "Müze · Quattro Canti ile arası yürüyerek 710 m."
+     ],
+     [
+      "Palazzo Abatellis",
+      38.116592,
+      13.371176,
+      "Müze · Quattro Canti ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Kapuçin Yeraltı Mezarları",
+      38.111828,
+      13.339244,
+      "Gezi noktası · Quattro Canti ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Kukla Müzesi",
+      38.11854,
+      13.370556,
+      "Müze · Quattro Canti ile arası yürüyerek 920 m."
+     ],
+     [
+      "Monreale Katedrali",
+      38.082037,
+      13.292287,
+      "İbadethane · Quattro Canti ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Palazzo Butera",
+      38.118783,
+      13.371074,
+      "Müze · Quattro Canti ile arası yürüyerek 970 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Antica Focacceria San Francesco",
+      38.116333,
+      13.366144,
+      "Restoran · Quattro Canti ile arası yürüyerek 500 m."
+     ],
+     [
+      "Bisso Bistrot",
+      38.115791,
+      13.361314,
+      "Restoran · Quattro Canti ile arası yürüyerek 20 m."
+     ],
+     [
+      "Trattoria Al Vecchio Club Rosanero",
+      38.117554,
+      13.359768,
+      "Restoran · Quattro Canti ile arası yürüyerek 310 m."
+     ],
+     [
+      "Timilia",
+      38.116205,
+      13.36126,
+      "Restoran · Quattro Canti ile arası yürüyerek 60 m."
+     ],
+     [
+      "Trattoria da Toto",
+      38.11767,
+      13.363706,
+      "Restoran · Quattro Canti ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "I segreti del chiostro",
+      38.115375,
+      13.362871,
+      "Fırın · Quattro Canti ile arası yürüyerek 210 m."
+     ],
+     [
+      "Gelateria Al Cassaro",
+      38.116674,
+      13.364083,
+      "Dondurmacı · Quattro Canti ile arası yürüyerek 260 m."
+     ],
+     [
+      "Cannoli & Co.",
+      38.117656,
+      13.360105,
+      "Fırın · Quattro Canti ile arası yürüyerek 250 m."
+     ],
+     [
+      "Cappadonia",
+      38.122822,
+      13.36966,
+      "Dondurmacı · Quattro Canti ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Porta Felice",
+      38.119659,
+      13.371262,
+      "Seyir noktası · Quattro Canti ile arası yürüyerek 970 m."
+     ],
+     [
+      "Mondello",
+      38.206214,
+      13.324552,
+      "Plaj · Quattro Canti ile arası arabayla 12,1 km."
+     ],
+     [
+      "Foro Italico",
+      38.117103,
+      13.37521,
+      "Seyir noktası · Quattro Canti ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Palermo Botanik Bahçesi",
+      38.111496,
+      13.37388,
+      "Bahçe · Quattro Canti ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Villa Giulia",
+      38.113489,
+      13.375607,
+      "Park · Quattro Canti ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Giardino Inglese",
+      38.131251,
+      13.352295,
+      "Bahçe · Quattro Canti ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Villa Garibaldi",
+      38.131425,
+      13.350843,
+      "Bahçe · Quattro Canti ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ballarò Pazarı",
+      38.111834,
+      13.36076,
+      "Pazar · Quattro Canti ile arası yürüyerek 560 m."
+     ],
+     [
+      "Capo Pazarı",
+      38.119147,
+      13.35374,
+      "Pazar · Quattro Canti ile arası yürüyerek 950 m."
+     ],
+     [
+      "Vucciria Pazarı",
+      38.117946,
+      13.363198,
+      "Pazar · Quattro Canti ile arası yürüyerek 420 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Catania",
+  "about": "Etna’nın eteğinde siyah lav taşından barok sokaklar ve canlı bir balık pazarı.",
+  "tour": [
+   "Catania Katedrali",
+   "Catania Roma Amfitiyatrosu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Catania Katedrali",
+      37.502473,
+      15.088282,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Fil Çeşmesi",
+      37.502491,
+      15.087091,
+      "Anıt · Catania Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "Catania Roma Tiyatrosu",
+      37.502877,
+      15.083546,
+      "Tarihî kalıntılar · Catania Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Catania Roma Amfitiyatrosu",
+      37.507404,
+      15.085456,
+      "Tarihî kalıntılar · Catania Katedrali ile arası yürüyerek 710 m."
+     ],
+     [
+      "Castello Ursino",
+      37.498959,
+      15.084622,
+      "Tarihî yapı · Catania Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "San Nicolò l’Arena",
+      37.504241,
+      15.080094,
+      "İbadethane · Catania Katedrali ile arası yürüyerek 910 m."
+     ],
+     [
+      "Badia di Sant’Agata",
+      37.503104,
+      15.088077,
+      "İbadethane · Catania Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "Palazzo Biscari",
+      37.502065,
+      15.090552,
+      "Müze · Catania Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Terme Achilliane",
+      37.502161,
+      15.087669,
+      "Tarihî kalıntılar · Catania Katedrali ile arası yürüyerek 110 m."
+     ],
+     [
+      "Bellini Müzesi",
+      37.502596,
+      15.084387,
+      "Müze · Catania Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Porta Garibaldi",
+      37.499676,
+      15.073904,
+      "Tarihî yapı · Catania Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Teatro Massimo Bellini",
+      37.504176,
+      15.089869,
+      "Gezi noktası · Catania Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Sicilya Çıkarması Müzesi",
+      37.508758,
+      15.102577,
+      "Müze · Catania Katedrali ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Antica Marina",
+      37.501548,
+      15.086853,
+      "Restoran · Catania Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Trattoria La Canonica",
+      37.503057,
+      15.08782,
+      "Restoran · Catania Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "Vuciata",
+      37.501748,
+      15.086193,
+      "Restoran · Catania Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Il Bell’Antonio",
+      37.503853,
+      15.086322,
+      "Restoran · Catania Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "Katanursia",
+      37.501744,
+      15.086098,
+      "Restoran · Catania Katedrali ile arası yürüyerek 270 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Prestipino",
+      37.502086,
+      15.087346,
+      "Kafe · Catania Katedrali ile arası yürüyerek 110 m."
+     ],
+     [
+      "Savia",
+      37.510829,
+      15.085635,
+      "Fırın · Catania Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Spinella",
+      37.510666,
+      15.085656,
+      "Fırın · Catania Katedrali ile arası yürüyerek 990 m."
+     ],
+     [
+      "Caffè del Duomo",
+      37.502382,
+      15.086787,
+      "Kafe · Catania Katedrali ile arası yürüyerek 150 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "San Giovanni Li Cuti",
+      37.519649,
+      15.108235,
+      "Seyir noktası · Catania Katedrali ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Via Crociferi",
+      37.50539,
+      15.084827,
+      "Gezi noktası · Catania Katedrali ile arası yürüyerek 620 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Villa Bellini",
+      37.511141,
+      15.083394,
+      "Bahçe · Catania Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Orto Botanico",
+      37.515528,
+      15.083475,
+      "Bahçe · Catania Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Villa Pacini",
+      37.501326,
+      15.088007,
+      "Park · Catania Katedrali ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Catania Balık Pazarı",
+      37.501601,
+      15.08716,
+      "Pazar · Catania Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Fera ’o Luni",
+      37.508805,
+      15.088533,
+      "Pazar · Catania Katedrali ile arası yürüyerek 820 m."
+     ],
+     [
+      "Marzapani",
+      37.50299,
+      15.087441,
+      "Şekerleme dükkânı · Catania Katedrali ile arası yürüyerek 120 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Cenova",
+  "about": "Dar caruggi sokakları, soylu sarayları ve Akdeniz’in en büyük akvaryumlarından biri.",
+  "tour": [
+   "San Lorenzo Katedrali",
+   "Cenova Akvaryumu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "San Lorenzo Katedrali",
+      44.407622,
+      8.931461,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cenova Akvaryumu",
+      44.410174,
+      8.926345,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Palazzo Rosso",
+      44.411144,
+      8.932075,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Palazzo Bianco",
+      44.411594,
+      8.931834,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Dükler Sarayı, Cenova",
+      44.407565,
+      8.932878,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "Palazzo San Giorgio",
+      44.409181,
+      8.928752,
+      "Tarihî yapı · San Lorenzo Katedrali ile arası yürüyerek 680 m."
+     ],
+     [
+      "Galata Deniz Müzesi",
+      44.414213,
+      8.923257,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Cenova Kraliyet Sarayı",
+      44.414759,
+      8.925955,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Palazzo Spinola",
+      44.410776,
+      8.93024,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Kristof Kolomb’un Evi",
+      44.405619,
+      8.935113,
+      "Anıt · San Lorenzo Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Porta Soprana",
+      44.405558,
+      8.934479,
+      "Tarihî yapı · San Lorenzo Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Villa del Principe",
+      44.416122,
+      8.917711,
+      "Müze · San Lorenzo Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Staglieno Anıt Mezarlığı",
+      44.430841,
+      8.950125,
+      "Gezi noktası · San Lorenzo Katedrali ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Cenova Deniz Feneri",
+      44.404546,
+      8.904638,
+      "Deniz feneri · San Lorenzo Katedrali ile arası yürüyerek 3,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trattoria San Carlo",
+      44.409216,
+      8.933737,
+      "Restoran · San Lorenzo Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "Il Genovese",
+      44.405622,
+      8.942799,
+      "Restoran · San Lorenzo Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sa Pesta",
+      44.407215,
+      8.929594,
+      "Restoran · San Lorenzo Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "Osteria San Matteo",
+      44.408226,
+      8.93269,
+      "Restoran · San Lorenzo Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Trattoria da Maria",
+      44.409715,
+      8.935312,
+      "Restoran · San Lorenzo Katedrali ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Klainguti",
+      44.409386,
+      8.931944,
+      "Fırın · San Lorenzo Katedrali ile arası yürüyerek 300 m."
+     ],
+     [
+      "Titilla Papilla",
+      44.408132,
+      8.929828,
+      "Dondurmacı · San Lorenzo Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Pietro Romanengo",
+      44.409326,
+      8.931707,
+      "Şekerleme dükkânı · San Lorenzo Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "Cremeria Buonafede",
+      44.409149,
+      8.931362,
+      "Dondurmacı · San Lorenzo Katedrali ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Spianata Castelletto",
+      44.412647,
+      8.93258,
+      "Seyir noktası · San Lorenzo Katedrali ile arası yürüyerek 770 m."
+     ],
+     [
+      "Bigo",
+      44.408872,
+      8.926573,
+      "Seyir noktası · San Lorenzo Katedrali ile arası yürüyerek 460 m."
+     ],
+     [
+      "Boccadasse",
+      44.38978,
+      8.974838,
+      "Seyir noktası · San Lorenzo Katedrali ile arası yürüyerek 4,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parchi di Nervi",
+      44.381512,
+      9.045659,
+      "Park · San Lorenzo Katedrali ile arası arabayla 11,5 km."
+     ],
+     [
+      "Villetta Di Negro",
+      44.411233,
+      8.936427,
+      "Park · San Lorenzo Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Acquasola",
+      44.408529,
+      8.940182,
+      "Park · San Lorenzo Katedrali ile arası yürüyerek 970 m."
+     ],
+     [
+      "Parco della Lanterna",
+      44.404752,
+      8.904419,
+      "Park · San Lorenzo Katedrali ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercato Orientale",
+      44.405794,
+      8.942004,
+      "Pazar · San Lorenzo Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Genova Experience",
+      44.407654,
+      8.930714,
+      "Hediyelik eşya · San Lorenzo Katedrali ile arası yürüyerek 60 m."
+     ],
+     [
+      "Libreria Antiquaria Dallai",
+      44.408835,
+      8.929488,
+      "Kitapçı · San Lorenzo Katedrali ile arası yürüyerek 260 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Matera",
+  "about": "Kayaya oyulmuş Sassi mahalleleri, mağara kiliseleri ve derin bir vadi.",
+  "tour": [
+   "Matera Katedrali",
+   "Palombaro Lungo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Matera Katedrali",
+      40.666806,
+      16.611329,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Matera Sassi",
+      40.666056,
+      16.611561,
+      "Gezi noktası · Matera Katedrali ile arası yürüyerek 100 m."
+     ],
+     [
+      "Palombaro Lungo",
+      40.666887,
+      16.606443,
+      "Gezi noktası · Matera Katedrali ile arası yürüyerek 600 m."
+     ],
+     [
+      "Santa Maria di Idris",
+      40.66408,
+      16.612092,
+      "İbadethane · Matera Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Santa Lucia alle Malve",
+      40.663199,
+      16.612482,
+      "İbadethane · Matera Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "San Pietro Barisano",
+      40.668751,
+      16.609255,
+      "Gezi noktası · Matera Katedrali ile arası yürüyerek 640 m."
+     ],
+     [
+      "Convicino Sant’Antonio",
+      40.661531,
+      16.612758,
+      "Gezi noktası · Matera Katedrali ile arası yürüyerek 760 m."
+     ],
+     [
+      "Madonna delle Virtù",
+      40.668418,
+      16.61122,
+      "İbadethane · Matera Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Casa Grotta",
+      40.662969,
+      16.610844,
+      "Gezi noktası · Matera Katedrali ile arası yürüyerek 590 m."
+     ],
+     [
+      "MUSMA",
+      40.666118,
+      16.612251,
+      "Müze · Matera Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Domenico Ridola Arkeoloji Müzesi",
+      40.663868,
+      16.609224,
+      "Müze · Matera Katedrali ile arası yürüyerek 460 m."
+     ],
+     [
+      "Casa Noha",
+      40.666342,
+      16.612136,
+      "Müze · Matera Katedrali ile arası yürüyerek 110 m."
+     ],
+     [
+      "Castello Tramontano",
+      40.663916,
+      16.605918,
+      "Tarihî yapı · Matera Katedrali ile arası yürüyerek 830 m."
+     ],
+     [
+      "San Francesco d’Assisi",
+      40.665493,
+      16.609309,
+      "İbadethane · Matera Katedrali ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Da Nonna Lina",
+      40.665541,
+      16.609667,
+      "Restoran · Matera Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Baccanti",
+      40.665614,
+      16.61247,
+      "Restoran · Matera Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Osteria Pico",
+      40.666536,
+      16.609166,
+      "Restoran · Matera Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "La Gatta Buia",
+      40.665814,
+      16.609639,
+      "Restoran · Matera Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Burro Salato",
+      40.665155,
+      16.607985,
+      "Restoran · Matera Katedrali ile arası yürüyerek 450 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffè Ridola",
+      40.663974,
+      16.60949,
+      "Kafe · Matera Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "I Vizi degli Angeli",
+      40.663604,
+      16.609545,
+      "Dondurmacı · Matera Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "Cremes Bureau",
+      40.666004,
+      16.608773,
+      "Dondurmacı · Matera Katedrali ile arası yürüyerek 290 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Murgia Timone Seyir Terası",
+      40.664026,
+      16.617793,
+      "Seyir noktası · Matera Katedrali ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Gravina Asma Köprüsü",
+      40.665704,
+      16.61471,
+      "Tarihî yapı · Matera Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Piazza Vittorio Veneto, Matera",
+      40.666741,
+      16.606445,
+      "Seyir noktası · Matera Katedrali ile arası yürüyerek 560 m."
+     ],
+     [
+      "Belvedere Piazza Pascoli",
+      40.663245,
+      16.610314,
+      "Seyir noktası · Matera Katedrali ile arası yürüyerek 600 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Murgia Materana Parkı",
+      40.67236,
+      16.629294,
+      "Doğa alanı · Matera Katedrali ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Parco del Castello",
+      40.663798,
+      16.606004,
+      "Park · Matera Katedrali ile arası yürüyerek 840 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Sassi Book Store",
+      40.662976,
+      16.608491,
+      "Kitapçı · Matera Katedrali ile arası yürüyerek 630 m."
+     ],
+     [
+      "Ekmek Müzesi",
+      40.663774,
+      16.610742,
+      "Alışveriş · Matera Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Piccianello Pazarı",
+      40.676803,
+      16.599415,
+      "Pazar · Matera Katedrali ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Amalfi",
+  "about": "Dik yamaçlara tutunan kasabalar, limon bahçeleri ve Ravello’nun villaları.",
+  "tour": [
+   "Amalfi Katedrali",
+   "Kâğıt Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Amalfi Katedrali",
+      40.634459,
+      14.603413,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kâğıt Müzesi",
+      40.639729,
+      14.599692,
+      "Müze · Amalfi Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Amalfi Tersanesi",
+      40.633809,
+      14.602051,
+      "Müze · Amalfi Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Villa Rufolo",
+      40.648665,
+      14.612688,
+      "Gezi noktası · Amalfi Katedrali ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Villa Cimbrone",
+      40.643399,
+      14.610386,
+      "Gezi noktası · Amalfi Katedrali ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Ravello Katedrali",
+      40.649367,
+      14.612031,
+      "İbadethane · Amalfi Katedrali ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Auditorium Oscar Niemeyer",
+      40.650847,
+      14.614349,
+      "Gezi noktası · Amalfi Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Santa Maria Maddalena, Atrani",
+      40.635905,
+      14.609925,
+      "İbadethane · Amalfi Katedrali ile arası yürüyerek 730 m."
+     ],
+     [
+      "Santa Trofimena, Minori",
+      40.650384,
+      14.627941,
+      "İbadethane · Amalfi Katedrali ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Roma Villası, Minori",
+      40.65051,
+      14.626252,
+      "Gezi noktası · Amalfi Katedrali ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Zümrüt Mağarası",
+      40.614925,
+      14.567589,
+      "Mağara · Amalfi Katedrali ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Santa Maria Assunta, Positano",
+      40.628323,
+      14.486999,
+      "İbadethane · Amalfi Katedrali ile arası arabayla 19,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Da Gemma",
+      40.634516,
+      14.602057,
+      "Restoran · Amalfi Katedrali ile arası yürüyerek 170 m."
+     ],
+     [
+      "Pizzeria Da Maria",
+      40.634647,
+      14.602367,
+      "Restoran · Amalfi Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Cuoppo d’Amalfi",
+      40.634368,
+      14.602062,
+      "Restoran · Amalfi Katedrali ile arası yürüyerek 160 m."
+     ],
+     [
+      "Da Memè",
+      40.636187,
+      14.601752,
+      "Restoran · Amalfi Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Donna Stella",
+      40.636468,
+      14.602436,
+      "Restoran · Amalfi Katedrali ile arası yürüyerek 350 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Pasticceria Pansa",
+      40.634216,
+      14.602748,
+      "Fırın · Amalfi Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "Cioccolato Andrea Pansa",
+      40.634601,
+      14.60216,
+      "Dondurmacı · Amalfi Katedrali ile arası yürüyerek 150 m."
+     ],
+     [
+      "Sal De Riso",
+      40.649498,
+      14.627109,
+      "Şekerleme dükkânı · Amalfi Katedrali ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Pasticceria Savoia",
+      40.633914,
+      14.602656,
+      "Şekerleme dükkânı · Amalfi Katedrali ile arası yürüyerek 120 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Furore Fiyordu",
+      40.614618,
+      14.554953,
+      "Plaj · Amalfi Katedrali ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Torre dello Ziro",
+      40.635908,
+      14.60569,
+      "Seyir noktası · Amalfi Katedrali ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Spiaggia Grande, Positano",
+      40.627608,
+      14.487746,
+      "Plaj · Amalfi Katedrali ile arası arabayla 19,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Valle delle Ferriere",
+      40.647057,
+      14.589117,
+      "Park · Amalfi Katedrali ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Carta Vintage Shop",
+      40.633893,
+      14.601855,
+      "Hediyelik eşya · Amalfi Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Cobalto",
+      40.634264,
+      14.602754,
+      "Hediyelik eşya · Amalfi Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "Nino and Friends",
+      40.635511,
+      14.602034,
+      "Şekerleme dükkânı · Amalfi Katedrali ile arası yürüyerek 250 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Bari",
+  "about": "San Nicola’nın bazilikası, evlerin önünde makarna yapılan eski şehir ve uzun sahil.",
+  "tour": [
+   "San Nicola Bazilikası",
+   "Bari Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "San Nicola Bazilikası",
+      41.130314,
+      16.87017,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bari Katedrali",
+      41.128542,
+      16.869085,
+      "İbadethane · San Nicola Bazilikası ile arası yürüyerek 340 m."
+     ],
+     [
+      "Bari Kalesi",
+      41.128423,
+      16.866503,
+      "Tarihî yapı · San Nicola Bazilikası ile arası yürüyerek 630 m."
+     ],
+     [
+      "Teatro Petruzzelli",
+      41.123563,
+      16.873145,
+      "Gezi noktası · San Nicola Bazilikası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Teatro Margherita",
+      41.126393,
+      16.872849,
+      "Gezi noktası · San Nicola Bazilikası ile arası yürüyerek 600 m."
+     ],
+     [
+      "Fortino Sant’Antonio",
+      41.128255,
+      16.873731,
+      "Tarihî yapı · San Nicola Bazilikası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Santa Scolastica Arkeoloji Müzesi",
+      41.132152,
+      16.87096,
+      "Müze · San Nicola Bazilikası ile arası yürüyerek 320 m."
+     ],
+     [
+      "Corrado Giaquinto Resim Galerisi",
+      41.121393,
+      16.88123,
+      "Müze · San Nicola Bazilikası ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Palazzo Mincuzzi",
+      41.123191,
+      16.869351,
+      "Tarihî yapı · San Nicola Bazilikası ile arası yürüyerek 960 m."
+     ],
+     [
+      "Bari Kent Müzesi",
+      41.127379,
+      16.869201,
+      "Müze · San Nicola Bazilikası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Succorpo Cattedrale",
+      41.128545,
+      16.868865,
+      "Tarihî kalıntılar · San Nicola Bazilikası ile arası yürüyerek 330 m."
+     ],
+     [
+      "Arco Alto",
+      41.127498,
+      16.867266,
+      "Gezi noktası · San Nicola Bazilikası ile arası yürüyerek 560 m."
+     ],
+     [
+      "Palazzo Fizzarotti",
+      41.125893,
+      16.86347,
+      "Tarihî yapı · San Nicola Bazilikası ile arası yürüyerek 960 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "L’Osteria del Borgo Antico",
+      41.127748,
+      16.871415,
+      "Restoran · San Nicola Bazilikası ile arası yürüyerek 380 m."
+     ],
+     [
+      "Locanda dell’Elfo",
+      41.128569,
+      16.871045,
+      "Restoran · San Nicola Bazilikası ile arası yürüyerek 290 m."
+     ],
+     [
+      "La Cecchina",
+      41.12811,
+      16.871317,
+      "Restoran · San Nicola Bazilikası ile arası yürüyerek 330 m."
+     ],
+     [
+      "Al Pescatore",
+      41.128906,
+      16.86766,
+      "Restoran · San Nicola Bazilikası ile arası yürüyerek 360 m."
+     ],
+     [
+      "MastroCiccio",
+      41.126269,
+      16.871107,
+      "Restoran · San Nicola Bazilikası ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Stefy’s Cathedral Coffee",
+      41.128711,
+      16.868608,
+      "Kafe · San Nicola Bazilikası ile arası yürüyerek 330 m."
+     ],
+     [
+      "Caffè Barucchelli",
+      41.126893,
+      16.871708,
+      "Kafe · San Nicola Bazilikası ile arası yürüyerek 520 m."
+     ],
+     [
+      "Pasticceria Mercantile",
+      41.126293,
+      16.871451,
+      "Fırın · San Nicola Bazilikası ile arası yürüyerek 600 m."
+     ],
+     [
+      "Martinucci",
+      41.127912,
+      16.871926,
+      "Kafe · San Nicola Bazilikası ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lungomare",
+      41.128866,
+      16.872577,
+      "Seyir noktası · San Nicola Bazilikası ile arası yürüyerek 380 m."
+     ],
+     [
+      "Pane e Pomodoro",
+      41.118329,
+      16.891791,
+      "Plaj · San Nicola Bazilikası ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Punta San Cataldo Deniz Feneri",
+      41.139107,
+      16.84505,
+      "Deniz feneri · San Nicola Bazilikası ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Parco 2 Giugno",
+      41.102289,
+      16.874787,
+      "Park · San Nicola Bazilikası ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Pineta San Francesco",
+      41.133747,
+      16.831307,
+      "Park · San Nicola Bazilikası ile arası yürüyerek 4,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Puglia Ceramiche",
+      41.127256,
+      16.869023,
+      "Hediyelik eşya · San Nicola Bazilikası ile arası yürüyerek 490 m."
+     ],
+     [
+      "Made in Puglia",
+      41.128399,
+      16.868495,
+      "Hediyelik eşya · San Nicola Bazilikası ile arası yürüyerek 380 m."
+     ],
+     [
+      "Cioccolato Maglio",
+      41.125392,
+      16.868783,
+      "Şekerleme dükkânı · San Nicola Bazilikası ile arası yürüyerek 760 m."
      ]
     ]
    ]

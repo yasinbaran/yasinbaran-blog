@@ -23,5 +23,11 @@
 {"name": "Kampeerboerderij Blauhek", "kind": "Kamp ve karavan", "at": [52.39554, 4.68857], "near": {"Haarlem": 3.9}, "yol": {"Haarlem": 5.6}},
 {"name": "Camperpark N205", "kind": "Karavan", "at": [52.34359, 4.68278], "near": {"Haarlem": 5.1}, "yol": {"Haarlem": 9.8}},
 {"name": "Camping Caravanpark De Duinrand", "kind": "Karavan", "at": [52.39049, 4.53929], "near": {"Haarlem": 6.7}, "yol": {"Haarlem": 10.1}},
-{"name": "Op Hoop van Zegen", "kind": "Kamp ve karavan", "at": [52.2492, 4.46245], "near": {"Haarlem": 18.8}, "yol": {"Haarlem": 21.8}}
+{"name": "Op Hoop van Zegen", "kind": "Kamp ve karavan", "at": [52.2492, 4.46245], "near": {"Haarlem": 18.8}, "yol": {"Haarlem": 21.8}},
+{"name": "Hoeve De Ploeg", "kind": "Kamp ve karavan", "at": [50.87166, 5.68341], "near": {"Maastricht": 2.6}, "yol": {"Maastricht": 4.5}},
+{"name": "Maastricht Marina", "kind": "Karavan", "at": [50.82326, 5.70013], "near": {"Maastricht": 2.9}, "yol": {"Maastricht": 5.4}},
+{"name": "Camperplaats Maastricht", "kind": "Karavan", "at": [50.87446, 5.6813], "near": {"Maastricht": 3.0}, "yol": {"Maastricht": 5.0}},
+{"name": "Stadscamping Maastricht", "kind": "Kamp ve karavan", "at": [50.84153, 5.74406], "near": {"Maastricht": 3.9}, "yol": {"Maastricht": 5.7}},
+{"name": "Camping De Oosterdriessen", "kind": "Kamp ve karavan", "at": [50.80049, 5.70585], "near": {"Maastricht": 5.4}, "yol": {"Maastricht": 7.8}},
+{"name": "’t Geuldal", "kind": "Kamp ve karavan", "at": [50.87361, 5.77107], "near": {"Maastricht": 6.3}, "yol": {"Maastricht": 11.5}}
 ]

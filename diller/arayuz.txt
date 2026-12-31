@@ -304,6 +304,7 @@ Antikacı | Antique shop | Anticuario | Antiquitätenladen | Antiquário | Antiq
 Çok katlı mağaza | Department store | Grandes almacenes | Kaufhaus | Grandes armazéns | Grande magazzino
 Tarihî kalıntılar | Ruins | Ruinas | Ruinen | Ruínas | Rovine
 Tarihi kalıntılar | Ruins | Ruinas | Ruinen | Ruínas | Rovine
+Mağara | Cave | Cueva | Höhle | Gruta | Grotta
 Su kıyısı | Waterfront | Paseo junto al agua | Uferbereich | Zona ribeirinha | Lungomare o riva
 Plaj | Beach | Playa | Strand | Praia | Spiaggia
 Hızlı yemek | Fast food | Comida rápida | Schnellimbiss | Comida rápida | Fast food
@@ -560,3 +561,13 @@ Harita görüntüsü şu an gelmiyor. İğneler, liste ve rotan çalışır. | T
 Sonraki durağa tekneyle geçilir | Take a boat to the next stop | A la siguiente parada se llega en barco | Zur nächsten Station geht es mit dem Boot | Vai-se de barco para a próxima paragem | La prossima tappa si raggiunge in barca
 Sonraki durak kuş uçuşu {km} uzakta | Next stop is {km} away in a straight line | La siguiente parada está a {km} en línea recta | Die nächste Station liegt {km} Luftlinie entfernt | A próxima paragem fica a {km} em linha reta | La prossima tappa dista {km} in linea d’aria
 Sonraki durağa patikadan yürünür | Walk the trail to the next stop | A la siguiente parada se va a pie por el sendero | Zur nächsten Station führt ein Wanderpfad | Vai-se a pé pelo trilho para a próxima paragem | La prossima tappa si raggiunge a piedi sul sentiero
+Eski Liman’dan tekneyle gidilir. | Reached by boat from the Old Port. | Se llega en barco desde el Puerto Viejo. | Mit dem Boot ab dem Alten Hafen erreichbar. | Chega-se de barco a partir do Porto Velho. | Si raggiunge in battello dal Porto Vecchio.
+Mikonos limanından tekneyle gidilir. | Reached by boat from Mykonos harbour. | Se llega en barco desde el puerto de Miconos. | Mit dem Boot ab dem Hafen von Mykonos erreichbar. | Chega-se de barco a partir do porto de Míconos. | Si raggiunge in battello dal porto di Mykonos.
+Kanoni’den tekneyle gidilir. | Reached by boat from Kanoni. | Se llega en barco desde Kanoni. | Mit dem Boot ab Kanoni erreichbar. | Chega-se de barco a partir de Kanoni. | Si raggiunge in barca da Kanoni.
+Zermatt’tan dişli trenle çıkılır. | Reached by rack railway from Zermatt. | Se sube en tren cremallera desde Zermatt. | Mit der Zahnradbahn ab Zermatt erreichbar. | Sobe-se de comboio de cremalheira a partir de Zermatt. | Si sale con il treno a cremagliera da Zermatt.
+Köyden ve seyir noktalarından izlenir. | Seen from the village and the viewpoints. | Se contempla desde el pueblo y los miradores. | Vom Dorf und den Aussichtspunkten zu sehen. | Vê-se da aldeia e dos miradouros. | Si ammira dal villaggio e dai punti panoramici.
+Sunnegga ve Blauherd üzerinden teleferikle çıkılır. | Reached by cable car via Sunnegga and Blauherd. | Se sube en teleférico por Sunnegga y Blauherd. | Mit der Seilbahn über Sunnegga und Blauherd erreichbar. | Sobe-se de teleférico por Sunnegga e Blauherd. | Si sale in funivia via Sunnegga e Blauherd.
+Gornergrat treninin Rotenboden durağından yürünür. | A short walk from Rotenboden station on the Gornergrat railway. | A un paseo de la parada Rotenboden del tren del Gornergrat. | Kurzer Fußweg ab der Station Rotenboden der Gornergratbahn. | A uma curta caminhada da estação Rotenboden do comboio do Gornergrat. | Breve passeggiata dalla fermata Rotenboden del treno del Gornergrat.
+Blauherd teleferik istasyonundan yürünür. | A walk from Blauherd cable car station. | A un paseo de la estación de teleférico Blauherd. | Fußweg ab der Seilbahnstation Blauherd. | A uma caminhada da estação de teleférico Blauherd. | Passeggiata dalla stazione della funivia Blauherd.
+Zermatt’tan teleferikle çıkılır. | Reached by cable car from Zermatt. | Se sube en teleférico desde Zermatt. | Mit der Seilbahn ab Zermatt erreichbar. | Sobe-se de teleférico a partir de Zermatt. | Si sale in funivia da Zermatt.
+Sonraki durağa dağ treni veya teleferikle çıkılır | Take the mountain railway or cable car to the next stop | A la siguiente parada se sube en tren de montaña o teleférico | Zur nächsten Station geht es mit Bergbahn oder Seilbahn | Para a paragem seguinte sobe-se de comboio de montanha ou teleférico | Alla prossima tappa si sale con il treno di montagna o la funivia

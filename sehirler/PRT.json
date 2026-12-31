@@ -568,5 +568,1189 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Braga",
+  "about": "Portekiz’in dinî merkezi; barok merdivenli Bom Jesus ve öğrencilerle dolu meydanlar.",
+  "tour": [
+   "Braga Katedrali",
+   "Arco da Porta Nova"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Braga Katedrali",
+      41.549994,
+      -8.427002,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Bom Jesus do Monte",
+      41.554475,
+      -8.377812,
+      "İbadethane · Braga Katedrali ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Sameiro Tapınağı",
+      41.541801,
+      -8.369506,
+      "İbadethane · Braga Katedrali ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Arco da Porta Nova",
+      41.550241,
+      -8.429325,
+      "Tarihî yapı · Braga Katedrali ile arası yürüyerek 240 m."
+     ],
+     [
+      "Eski Başpiskoposluk Sarayı",
+      41.550989,
+      -8.426601,
+      "Tarihî yapı · Braga Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Museu dos Biscainhos",
+      41.55118,
+      -8.429702,
+      "Müze · Braga Katedrali ile arası yürüyerek 400 m."
+     ],
+     [
+      "Palácio do Raio",
+      41.548344,
+      -8.422698,
+      "Müze · Braga Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "Alto da Cividade Roma Hamamları",
+      41.546255,
+      -8.429583,
+      "Tarihî kalıntılar · Braga Katedrali ile arası yürüyerek 660 m."
+     ],
+     [
+      "D. Diogo de Sousa Arkeoloji Müzesi",
+      41.546096,
+      -8.427057,
+      "Müze · Braga Katedrali ile arası yürüyerek 580 m."
+     ],
+     [
+      "Fonte do Ídolo",
+      41.548551,
+      -8.42185,
+      "Müze · Braga Katedrali ile arası yürüyerek 630 m."
+     ],
+     [
+      "Igreja de Santa Cruz",
+      41.549183,
+      -8.424282,
+      "İbadethane · Braga Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "Casa dos Crivos",
+      41.55039,
+      -8.42351,
+      "Gezi noktası · Braga Katedrali ile arası yürüyerek 400 m."
+     ],
+     [
+      "Tibães Manastırı",
+      41.55593,
+      -8.478343,
+      "İbadethane · Braga Katedrali ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Theatro Circo",
+      41.549669,
+      -8.422601,
+      "Gezi noktası · Braga Katedrali ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cozinha da Sé",
+      41.549266,
+      -8.428368,
+      "Restoran · Braga Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Caldo Entornado",
+      41.549936,
+      -8.426127,
+      "Restoran · Braga Katedrali ile arası yürüyerek 110 m."
+     ],
+     [
+      "Donna Sé",
+      41.550478,
+      -8.426512,
+      "Restoran · Braga Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Arco",
+      41.550389,
+      -8.428564,
+      "Restoran · Braga Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Taberna Belga",
+      41.560757,
+      -8.420395,
+      "Restoran · Braga Katedrali ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "A Brasileira",
+      41.550839,
+      -8.423566,
+      "Kafe · Braga Katedrali ile arası yürüyerek 380 m."
+     ],
+     [
+      "Café Vianna",
+      41.551321,
+      -8.423422,
+      "Kafe · Braga Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Natas D’Ouro",
+      41.550565,
+      -8.422809,
+      "Fırın · Braga Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Pastelaria Brígida",
+      41.55102,
+      -8.424169,
+      "Fırın · Braga Katedrali ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Bom Jesus Füniküleri",
+      41.554672,
+      -8.380793,
+      "Seyir noktası · Braga Katedrali ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Braga Kale Kulesi",
+      41.551347,
+      -8.423885,
+      "Seyir noktası · Braga Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "Picoto",
+      41.537862,
+      -8.41419,
+      "Tepe · Braga Katedrali ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Santa Bárbara Bahçesi",
+      41.551383,
+      -8.425902,
+      "Bahçe · Braga Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Avenida Central",
+      41.551489,
+      -8.420932,
+      "Bahçe · Braga Katedrali ile arası yürüyerek 620 m."
+     ],
+     [
+      "Parque da Ponte",
+      41.541177,
+      -8.419837,
+      "Park · Braga Katedrali ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Braga Belediye Pazarı",
+      41.554249,
+      -8.427684,
+      "Pazar · Braga Katedrali ile arası yürüyerek 680 m."
+     ],
+     [
+      "Livraria Bracara",
+      41.549579,
+      -8.426298,
+      "Kitapçı · Braga Katedrali ile arası yürüyerek 90 m."
+     ],
+     [
+      "Loja do Paco",
+      41.550512,
+      -8.426302,
+      "Hediyelik eşya · Braga Katedrali ile arası yürüyerek 150 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Évora",
+  "about": "Roma tapınağı, kemiklerle kaplı şapel ve Alentejo’nun beyaz sokakları.",
+  "tour": [
+   "Évora Roma Tapınağı",
+   "Kemikler Şapeli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Évora Roma Tapınağı",
+      38.572635,
+      -7.907339,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kemikler Şapeli",
+      38.568753,
+      -7.908371,
+      "Müze · Évora Roma Tapınağı ile arası yürüyerek 590 m."
+     ],
+     [
+      "Évora Katedrali",
+      38.571817,
+      -7.906592,
+      "İbadethane · Évora Roma Tapınağı ile arası yürüyerek 140 m."
+     ],
+     [
+      "São Francisco Kilisesi",
+      38.568886,
+      -7.908531,
+      "İbadethane · Évora Roma Tapınağı ile arası yürüyerek 570 m."
+     ],
+     [
+      "Évora Ulusal Müzesi",
+      38.572036,
+      -7.907058,
+      "Müze · Évora Roma Tapınağı ile arası yürüyerek 100 m."
+     ],
+     [
+      "Cadaval Dükleri Sarayı",
+      38.573304,
+      -7.907408,
+      "Müze · Évora Roma Tapınağı ile arası yürüyerek 90 m."
+     ],
+     [
+      "Évora Üniversitesi",
+      38.573335,
+      -7.904745,
+      "İbadethane · Évora Roma Tapınağı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Água de Prata Su Kemeri",
+      38.571245,
+      -7.909736,
+      "Tarihî yapı · Évora Roma Tapınağı ile arası yürüyerek 320 m."
+     ],
+     [
+      "Évora Roma Hamamları",
+      38.572432,
+      -7.909365,
+      "Tarihî kalıntılar · Évora Roma Tapınağı ile arası yürüyerek 290 m."
+     ],
+     [
+      "Igreja de São João Evangelista",
+      38.572958,
+      -7.90693,
+      "İbadethane · Évora Roma Tapınağı ile arası yürüyerek 60 m."
+     ],
+     [
+      "Almendres Taş Çemberi",
+      38.55749,
+      -8.061186,
+      "Tarihî kalıntılar · Évora Roma Tapınağı ile arası arabayla 18,9 km."
+     ],
+     [
+      "Palácio de Dom Manuel",
+      38.567795,
+      -7.909249,
+      "Müze · Évora Roma Tapınağı ile arası yürüyerek 790 m."
+     ],
+     [
+      "Ermida de São Brás",
+      38.564946,
+      -7.90715,
+      "İbadethane · Évora Roma Tapınağı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Igreja de Santo Antão",
+      38.571348,
+      -7.910089,
+      "İbadethane · Évora Roma Tapınağı ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "A Choupana",
+      38.570634,
+      -7.909962,
+      "Restoran · Évora Roma Tapınağı ile arası yürüyerek 400 m."
+     ],
+     [
+      "Medieval",
+      38.570086,
+      -7.910201,
+      "Restoran · Évora Roma Tapınağı ile arası yürüyerek 450 m."
+     ],
+     [
+      "O Antão",
+      38.571667,
+      -7.910242,
+      "Restoran · Évora Roma Tapınağı ile arası yürüyerek 350 m."
+     ],
+     [
+      "Momentos",
+      38.571386,
+      -7.908069,
+      "Restoran · Évora Roma Tapınağı ile arası yürüyerek 200 m."
+     ],
+     [
+      "Origens",
+      38.571473,
+      -7.908722,
+      "Restoran · Évora Roma Tapınağı ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Queens",
+      38.570121,
+      -7.907317,
+      "Kafe · Évora Roma Tapınağı ile arası yürüyerek 390 m."
+     ],
+     [
+      "Pastelaria Alabaça",
+      38.571678,
+      -7.910141,
+      "Fırın · Évora Roma Tapınağı ile arası yürüyerek 440 m."
+     ],
+     [
+      "Cafetaria São Francisco",
+      38.569976,
+      -7.909826,
+      "Kafe · Évora Roma Tapınağı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Gema D´Évora",
+      38.571215,
+      -7.909518,
+      "Fırın · Évora Roma Tapınağı ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Giraldo Meydanı",
+      38.571047,
+      -7.909676,
+      "Seyir noktası · Évora Roma Tapınağı ile arası yürüyerek 360 m."
+     ],
+     [
+      "São Bento Tepesi",
+      38.580697,
+      -7.938158,
+      "Seyir noktası · Évora Roma Tapınağı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Jardim Diana",
+      38.573066,
+      -7.907833,
+      "Seyir noktası · Évora Roma Tapınağı ile arası yürüyerek 60 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Évora Halk Bahçesi",
+      38.567376,
+      -7.91032,
+      "Bahçe · Évora Roma Tapınağı ile arası yürüyerek 950 m."
+     ],
+     [
+      "Jardim do Paço",
+      38.573054,
+      -7.907072,
+      "Bahçe · Évora Roma Tapınağı ile arası yürüyerek 60 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Évora Belediye Pazarı",
+      38.568543,
+      -7.909503,
+      "Pazar · Évora Roma Tapınağı ile arası yürüyerek 680 m."
+     ],
+     [
+      "Artesanato Casa Barata",
+      38.571481,
+      -7.90795,
+      "Hediyelik eşya · Évora Roma Tapınağı ile arası yürüyerek 190 m."
+     ],
+     [
+      "Fonte de Letras",
+      38.57179,
+      -7.908339,
+      "Kitapçı · Évora Roma Tapınağı ile arası yürüyerek 150 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Lagos (Algarve)",
+  "about": "Altın renkli kayalıklar, küçük koylar ve keşifler çağından kalma surlu liman.",
+  "tour": [
+   "Ponta da Bandeira Kalesi",
+   "Santo António Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ponta da Bandeira Kalesi",
+      37.099019,
+      -8.668246,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santo António Kilisesi",
+      37.099585,
+      -8.67133,
+      "İbadethane · Ponta da Bandeira Kalesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Dr. José Formosinho Müzesi",
+      37.099475,
+      -8.671315,
+      "Müze · Ponta da Bandeira Kalesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Eski Köle Pazarı",
+      37.10062,
+      -8.671213,
+      "Müze · Ponta da Bandeira Kalesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Lagos Surları",
+      37.09987,
+      -8.673501,
+      "Tarihî yapı · Ponta da Bandeira Kalesi ile arası yürüyerek 700 m."
+     ],
+     [
+      "Santa Maria Kilisesi",
+      37.100052,
+      -8.67057,
+      "İbadethane · Ponta da Bandeira Kalesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Lagos Bilim Merkezi",
+      37.104117,
+      -8.673388,
+      "Müze · Ponta da Bandeira Kalesi ile arası yürüyerek 820 m."
+     ],
+     [
+      "Boa Esperança Karaveli",
+      37.10615,
+      -8.673327,
+      "Gezi noktası · Ponta da Bandeira Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Meia Praia Kalesi",
+      37.117451,
+      -8.647337,
+      "Plaj · Ponta da Bandeira Kalesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Igreja de São Sebastião",
+      37.103955,
+      -8.67374,
+      "İbadethane · Ponta da Bandeira Kalesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Monte Molião Arkeolojik Alanı",
+      37.114736,
+      -8.674673,
+      "Tarihî kalıntılar · Ponta da Bandeira Kalesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cantinho Algarvio",
+      37.102469,
+      -8.672467,
+      "Restoran · Ponta da Bandeira Kalesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "O Charco",
+      37.102184,
+      -8.672318,
+      "Restoran · Ponta da Bandeira Kalesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Vagabundo do Mar",
+      37.101406,
+      -8.673035,
+      "Restoran · Ponta da Bandeira Kalesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "O Mexilhão",
+      37.102742,
+      -8.673539,
+      "Restoran · Ponta da Bandeira Kalesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Estúdio Vegetariano",
+      37.101541,
+      -8.674306,
+      "Restoran · Ponta da Bandeira Kalesi ile arası yürüyerek 830 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mimar Café",
+      37.101821,
+      -8.673943,
+      "Kafe · Ponta da Bandeira Kalesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Casa da Nata",
+      37.102355,
+      -8.673873,
+      "Kafe · Ponta da Bandeira Kalesi ile arası yürüyerek 760 m."
+     ],
+     [
+      "Adoce a Vida",
+      37.102037,
+      -8.674157,
+      "Kafe · Ponta da Bandeira Kalesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Crema di Gelato",
+      37.101882,
+      -8.673042,
+      "Dondurmacı · Ponta da Bandeira Kalesi ile arası yürüyerek 700 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ponta da Piedade",
+      37.079786,
+      -8.668753,
+      "Seyir noktası · Ponta da Bandeira Kalesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Camilo Plajı",
+      37.087315,
+      -8.668432,
+      "Plaj · Ponta da Bandeira Kalesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Dona Ana Plajı",
+      37.092153,
+      -8.668845,
+      "Plaj · Ponta da Bandeira Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Meia Praia",
+      37.110928,
+      -8.65695,
+      "Plaj · Ponta da Bandeira Kalesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Praia dos Estudantes",
+      37.096489,
+      -8.667535,
+      "Plaj · Ponta da Bandeira Kalesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Ponta da Piedade Feneri",
+      37.080613,
+      -8.669419,
+      "Deniz feneri · Ponta da Bandeira Kalesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Júdice Cabral Parkı",
+      37.099364,
+      -8.67542,
+      "Park · Ponta da Bandeira Kalesi ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Lagos Belediye Pazarı",
+      37.104052,
+      -8.673031,
+      "Pazar · Ponta da Bandeira Kalesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "The Owl Story",
+      37.100787,
+      -8.674388,
+      "Kitapçı · Ponta da Bandeira Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "MQ Craft and More",
+      37.10209,
+      -8.673587,
+      "Hediyelik eşya · Ponta da Bandeira Kalesi ile arası yürüyerek 770 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Funchal",
+  "about": "Okyanusa inen teraslar, tropik bahçeler ve teleferikle çıkılan Monte.",
+  "tour": [
+   "Funchal Katedrali",
+   "Museu CR7"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Funchal Katedrali",
+      32.648199,
+      -16.90821,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Museu CR7",
+      32.644118,
+      -16.913847,
+      "Müze · Funchal Katedrali ile arası yürüyerek 820 m."
+     ],
+     [
+      "Funchal Kutsal Sanat Müzesi",
+      32.649309,
+      -16.908415,
+      "Müze · Funchal Katedrali ile arası yürüyerek 240 m."
+     ],
+     [
+      "São Tiago Kalesi",
+      32.646639,
+      -16.898651,
+      "Tarihî yapı · Funchal Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "São Lourenço Kalesi",
+      32.647198,
+      -16.910224,
+      "Tarihî yapı · Funchal Katedrali ile arası yürüyerek 250 m."
+     ],
+     [
+      "Quinta das Cruzes Müzesi",
+      32.651046,
+      -16.913874,
+      "Müze · Funchal Katedrali ile arası yürüyerek 730 m."
+     ],
+     [
+      "Casa Museu Frederico de Freitas",
+      32.64989,
+      -16.912345,
+      "Müze · Funchal Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Blandy’s Wine Lodge",
+      32.647827,
+      -16.910578,
+      "Müze · Funchal Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Madeira Story Centre",
+      32.647859,
+      -16.902498,
+      "Müze · Funchal Katedrali ile arası yürüyerek 700 m."
+     ],
+     [
+      "Monte Kilisesi",
+      32.676046,
+      -16.902464,
+      "İbadethane · Funchal Katedrali ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Museu da Fotografia",
+      32.648893,
+      -16.910292,
+      "Müze · Funchal Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "Teatro Municipal Baltazar Dias",
+      32.646941,
+      -16.911416,
+      "Gezi noktası · Funchal Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Pico Kalesi",
+      32.650876,
+      -16.916393,
+      "Tarihî yapı · Funchal Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Igreja do Colégio",
+      32.649877,
+      -16.908887,
+      "İbadethane · Funchal Katedrali ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "O Calhau",
+      32.648397,
+      -16.907686,
+      "Restoran · Funchal Katedrali ile arası yürüyerek 100 m."
+     ],
+     [
+      "Golden Gate",
+      32.647735,
+      -16.909603,
+      "Restoran · Funchal Katedrali ile arası yürüyerek 160 m."
+     ],
+     [
+      "Adega da Queimada",
+      32.648938,
+      -16.908082,
+      "Restoran · Funchal Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "Londres",
+      32.649009,
+      -16.910754,
+      "Restoran · Funchal Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "O Visconde",
+      32.64784,
+      -16.907587,
+      "Restoran · Funchal Katedrali ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Fábrica Santo António",
+      32.649653,
+      -16.907412,
+      "Şekerleme dükkânı · Funchal Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Uau Cacau",
+      32.648707,
+      -16.908679,
+      "Şekerleme dükkânı · Funchal Katedrali ile arası yürüyerek 160 m."
+     ],
+     [
+      "O Leque",
+      32.64926,
+      -16.909041,
+      "Kafe · Funchal Katedrali ile arası yürüyerek 240 m."
+     ],
+     [
+      "Nata7",
+      32.649457,
+      -16.908038,
+      "Kafe · Funchal Katedrali ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Funchal Teleferiği",
+      32.661339,
+      -16.901197,
+      "Seyir noktası · Funchal Katedrali ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Monte hasır kızakları",
+      32.675431,
+      -16.902596,
+      "Seyir noktası · Funchal Katedrali ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Cais do Funchal",
+      32.645894,
+      -16.909187,
+      "Seyir noktası · Funchal Katedrali ile arası yürüyerek 380 m."
+     ],
+     [
+      "Praia Formosa",
+      32.639422,
+      -16.95143,
+      "Plaj · Funchal Katedrali ile arası yürüyerek 5,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Monte Palace Tropik Bahçesi",
+      32.674082,
+      -16.902335,
+      "Bahçe · Funchal Katedrali ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Madeira Botanik Bahçesi",
+      32.663512,
+      -16.895731,
+      "Bahçe · Funchal Katedrali ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Funchal Belediye Bahçesi",
+      32.647832,
+      -16.91153,
+      "Bahçe · Funchal Katedrali ile arası yürüyerek 380 m."
+     ],
+     [
+      "Santa Catarina Parkı",
+      32.645314,
+      -16.914319,
+      "Park · Funchal Katedrali ile arası yürüyerek 780 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mercado dos Lavradores",
+      32.648668,
+      -16.903716,
+      "Pazar · Funchal Katedrali ile arası yürüyerek 550 m."
+     ],
+     [
+      "Livraria Esperança",
+      32.65071,
+      -16.909839,
+      "Kitapçı · Funchal Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Comur",
+      32.647867,
+      -16.908881,
+      "Hediyelik eşya · Funchal Katedrali ile arası yürüyerek 90 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Guimarães",
+  "about": "Portekiz’in doğduğu yer sayılan kale, düklerin sarayı ve taş revaklı küçük meydanlar.",
+  "tour": [
+   "Largo da Oliveira",
+   "Guimarães Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Largo da Oliveira",
+      41.442901,
+      -8.29287,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Guimarães Kalesi",
+      41.447907,
+      -8.290404,
+      "Tarihî yapı · Largo da Oliveira ile arası yürüyerek 740 m."
+     ],
+     [
+      "Bragança Dükleri Sarayı",
+      41.44646,
+      -8.291007,
+      "Tarihî yapı · Largo da Oliveira ile arası yürüyerek 520 m."
+     ],
+     [
+      "Igreja de São Miguel do Castelo",
+      41.447265,
+      -8.29099,
+      "İbadethane · Largo da Oliveira ile arası yürüyerek 600 m."
+     ],
+     [
+      "Oliveira Meryemi Kilisesi",
+      41.442933,
+      -8.292456,
+      "İbadethane · Largo da Oliveira ile arası yürüyerek 30 m."
+     ],
+     [
+      "Alberto Sampaio Müzesi",
+      41.442871,
+      -8.29221,
+      "Müze · Largo da Oliveira ile arası yürüyerek 110 m."
+     ],
+     [
+      "Martins Sarmento Müzesi",
+      41.442639,
+      -8.296651,
+      "Müze · Largo da Oliveira ile arası yürüyerek 390 m."
+     ],
+     [
+      "Santos Passos Kilisesi",
+      41.44086,
+      -8.289697,
+      "İbadethane · Largo da Oliveira ile arası yürüyerek 400 m."
+     ],
+     [
+      "José de Guimarães Sanat Merkezi",
+      41.442723,
+      -8.297572,
+      "Gezi noktası · Largo da Oliveira ile arası yürüyerek 500 m."
+     ],
+     [
+      "São Francisco Kilisesi, Guimarães",
+      41.440607,
+      -8.292346,
+      "İbadethane · Largo da Oliveira ile arası yürüyerek 310 m."
+     ],
+     [
+      "Centro Cultural Vila Flor",
+      41.437323,
+      -8.295046,
+      "Tarihî yapı · Largo da Oliveira ile arası yürüyerek 930 m."
+     ],
+     [
+      "Paços Municipais de Guimarães",
+      41.443156,
+      -8.293022,
+      "Tarihî yapı · Largo da Oliveira ile arası yürüyerek 70 m."
+     ],
+     [
+      "Igreja de São Pedro",
+      41.441609,
+      -8.296083,
+      "İbadethane · Largo da Oliveira ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Histórico by Papa Boa",
+      41.443326,
+      -8.294252,
+      "Restoran · Largo da Oliveira ile arası yürüyerek 190 m."
+     ],
+     [
+      "Solar do Arco",
+      41.443891,
+      -8.292731,
+      "Restoran · Largo da Oliveira ile arası yürüyerek 120 m."
+     ],
+     [
+      "A Cozinha",
+      41.442855,
+      -8.294229,
+      "Restoran · Largo da Oliveira ile arası yürüyerek 190 m."
+     ],
+     [
+      "Buxa",
+      41.443056,
+      -8.293104,
+      "Restoran · Largo da Oliveira ile arası yürüyerek 70 m."
+     ],
+     [
+      "Dona Maria",
+      41.444274,
+      -8.293767,
+      "Restoran · Largo da Oliveira ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Confeitaria Clarinha",
+      41.443806,
+      -8.292722,
+      "Fırın · Largo da Oliveira ile arası yürüyerek 110 m."
+     ],
+     [
+      "Café Milenário",
+      41.441455,
+      -8.295203,
+      "Kafe · Largo da Oliveira ile arası yürüyerek 300 m."
+     ],
+     [
+      "Café Oscar",
+      41.442584,
+      -8.291298,
+      "Kafe · Largo da Oliveira ile arası yürüyerek 160 m."
+     ],
+     [
+      "Casa Costinhas",
+      41.444913,
+      -8.292533,
+      "Kafe · Largo da Oliveira ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Guimarães Teleferiği",
+      41.436792,
+      -8.278168,
+      "Seyir noktası · Largo da Oliveira ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Sur yürüyüşü",
+      41.442893,
+      -8.291822,
+      "Seyir noktası · Largo da Oliveira ile arası yürüyerek 180 m."
+     ],
+     [
+      "Penha Tapınağı",
+      41.431794,
+      -8.269848,
+      "Seyir noktası · Largo da Oliveira ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Penha Dağı",
+      41.429751,
+      -8.268603,
+      "Park · Largo da Oliveira ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Guimarães Şehir Parkı",
+      41.448138,
+      -8.276856,
+      "Park · Largo da Oliveira ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Colina Sagrada",
+      41.44687,
+      -8.29062,
+      "Park · Largo da Oliveira ile arası yürüyerek 580 m."
+     ],
+     [
+      "Jardim do Carmo",
+      41.445701,
+      -8.292801,
+      "Bahçe · Largo da Oliveira ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Loja do Júlio",
+      41.442597,
+      -8.293363,
+      "Kitapçı · Largo da Oliveira ile arası yürüyerek 80 m."
+     ],
+     [
+      "O Berço da Cortiça",
+      41.442246,
+      -8.293745,
+      "Hediyelik eşya · Largo da Oliveira ile arası yürüyerek 140 m."
+     ],
+     [
+      "Meia Tigela",
+      41.444024,
+      -8.292831,
+      "Hediyelik eşya · Largo da Oliveira ile arası yürüyerek 130 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]
