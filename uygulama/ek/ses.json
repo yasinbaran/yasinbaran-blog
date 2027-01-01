@@ -8398,5 +8398,280 @@
     "tr": "pol-zakopane-guba-owka-pazari-tr-1b81b757.mp3"
    }
   }
+ },
+ "JPN/Fukuoka": {
+  "bytes": {
+   "tr": 976512
+  },
+  "stops": {
+   "Kushida Mabedi": {
+    "tr": "jpn-fukuoka-kushida-mabedi-tr-5675a0d2.mp3"
+   },
+   "Ōhori Parkı": {
+    "tr": "jpn-fukuoka-ohori-parki-tr-f248d23a.mp3"
+   },
+   "Fukuoka Kalesi Kalıntıları": {
+    "tr": "jpn-fukuoka-fukuoka-kalesi-kalintilari-tr-93383336.mp3"
+   },
+   "Dazaifu Tenmangū": {
+    "tr": "jpn-fukuoka-dazaifu-tenmangu-tr-950a2459.mp3"
+   },
+   "Nakasu Yatai Tezgâhları": {
+    "tr": "jpn-fukuoka-nakasu-yatai-tezgahlari-tr-07b91689.mp3"
+   },
+   "Tōchō-ji Tapınağı": {
+    "tr": "jpn-fukuoka-tocho-ji-tapinagi-tr-30562c92.mp3"
+   }
+  }
+ },
+ "JPN/Sapporo": {
+  "bytes": {
+   "tr": 1052736
+  },
+  "stops": {
+   "Ōdōri Parkı": {
+    "tr": "jpn-sapporo-odori-parki-tr-acd708b3.mp3"
+   },
+   "Sapporo Saat Kulesi": {
+    "tr": "jpn-sapporo-sapporo-saat-kulesi-tr-cc5594d7.mp3"
+   },
+   "Eski Hokkaido Hükümet Binası": {
+    "tr": "jpn-sapporo-eski-hokkaido-hukumet-binasi-tr-890016a6.mp3"
+   },
+   "Sapporo Bira Müzesi": {
+    "tr": "jpn-sapporo-sapporo-bira-muzesi-tr-3fc9a526.mp3"
+   },
+   "Moiwa Dağı": {
+    "tr": "jpn-sapporo-moiwa-dagi-tr-2c642205.mp3"
+   },
+   "Nijō Balık Pazarı": {
+    "tr": "jpn-sapporo-nijo-balik-pazari-tr-9700a993.mp3"
+   }
+  }
+ },
+ "JPN/Kanazawa": {
+  "bytes": {
+   "tr": 1044768
+  },
+  "stops": {
+   "Kenrokuen Bahçesi": {
+    "tr": "jpn-kanazawa-kenrokuen-bahcesi-tr-5e34d51d.mp3"
+   },
+   "Kanazawa Kalesi": {
+    "tr": "jpn-kanazawa-kanazawa-kalesi-tr-9f105a62.mp3"
+   },
+   "Higashi Chaya Mahallesi": {
+    "tr": "jpn-kanazawa-higashi-chaya-mahallesi-tr-8472e5a5.mp3"
+   },
+   "21. Yüzyıl Çağdaş Sanat Müzesi": {
+    "tr": "jpn-kanazawa-21-yuzyil-cagdas-sanat-muzesi-tr-27bef89d.mp3"
+   },
+   "Nagamachi Samuray Mahallesi": {
+    "tr": "jpn-kanazawa-nagamachi-samuray-mahallesi-tr-8f1c9e00.mp3"
+   },
+   "Ōmichō Pazarı": {
+    "tr": "jpn-kanazawa-omicho-pazari-tr-c18e75d6.mp3"
+   }
+  }
+ },
+ "JPN/Yokohama": {
+  "bytes": {
+   "tr": 1078464
+  },
+  "stops": {
+   "Yokohama Kırmızı Tuğla Depoları": {
+    "tr": "jpn-yokohama-yokohama-kirmizi-tugla-depolari-tr-bfe81c2d.mp3"
+   },
+   "Yokohama Çin Mahallesi": {
+    "tr": "jpn-yokohama-yokohama-cin-mahallesi-tr-b3526952.mp3"
+   },
+   "Sankeien Bahçesi": {
+    "tr": "jpn-yokohama-sankeien-bahcesi-tr-f83f8b05.mp3"
+   },
+   "Cup Noodles Müzesi": {
+    "tr": "jpn-yokohama-cup-noodles-muzesi-tr-cad8fdc5.mp3"
+   },
+   "Cosmo Clock 21": {
+    "tr": "jpn-yokohama-cosmo-clock-21-tr-d6d3a58b.mp3"
+   },
+   "Osanbashi İskelesi": {
+    "tr": "jpn-yokohama-osanbashi-iskelesi-tr-350f211e.mp3"
+   }
+  }
+ },
+ "JPN/Kobe": {
+  "bytes": {
+   "tr": 1077792
+  },
+  "stops": {
+   "Kobe Liman Kulesi": {
+    "tr": "jpn-kobe-kobe-liman-kulesi-tr-967b2556.mp3"
+   },
+   "Nunobiki Bitki Bahçeleri": {
+    "tr": "jpn-kobe-nunobiki-bitki-bahceleri-tr-4eb080de.mp3"
+   },
+   "Rüzgâr Gülü Evi": {
+    "tr": "jpn-kobe-ruzgar-gulu-evi-tr-0f03c60d.mp3"
+   },
+   "Nankinmachi Çin Mahallesi": {
+    "tr": "jpn-kobe-nankinmachi-cin-mahallesi-tr-8413f1f8.mp3"
+   },
+   "Ikuta Tapınağı": {
+    "tr": "jpn-kobe-ikuta-tapinagi-tr-a351ff9d.mp3"
+   },
+   "Hakutsuru Sake Müzesi": {
+    "tr": "jpn-kobe-hakutsuru-sake-muzesi-tr-1902cf31.mp3"
+   }
+  }
+ },
+ "JPN/Nikko": {
+  "bytes": {
+   "tr": 1095936
+  },
+  "stops": {
+   "Toshogu Tapınağı": {
+    "tr": "jpn-nikko-toshogu-tapinagi-tr-65d9d1d8.mp3"
+   },
+   "Shinkyo Köprüsü": {
+    "tr": "jpn-nikko-shinkyo-koprusu-tr-c997b9dc.mp3"
+   },
+   "Kegon Şelalesi": {
+    "tr": "jpn-nikko-kegon-selalesi-tr-af016a58.mp3"
+   },
+   "Taiyuin Anıt Mezarı": {
+    "tr": "jpn-nikko-taiyuin-anit-mezari-tr-001706c2.mp3"
+   },
+   "Kanmangafuchi Uçurumu": {
+    "tr": "jpn-nikko-kanmangafuchi-ucurumu-tr-dc57e13f.mp3"
+   },
+   "Chuzenji Gölü": {
+    "tr": "jpn-nikko-chuzenji-golu-tr-90e99b12.mp3"
+   }
+  }
+ },
+ "JPN/Hakone": {
+  "bytes": {
+   "tr": 1052736
+  },
+  "stops": {
+   "Hakone Tapınağı": {
+    "tr": "jpn-hakone-hakone-tapinagi-tr-3a4ef7c2.mp3"
+   },
+   "Hakone Açık Hava Müzesi": {
+    "tr": "jpn-hakone-hakone-acik-hava-muzesi-tr-a7de38a6.mp3"
+   },
+   "Owakudani Volkanik Vadisi": {
+    "tr": "jpn-hakone-owakudani-volkanik-vadisi-tr-bd9aa73b.mp3"
+   },
+   "Ashi Gölü Gezi Tekneleri": {
+    "tr": "jpn-hakone-ashi-golu-gezi-tekneleri-tr-429b8d15.mp3"
+   },
+   "Hakone Kontrol Noktası": {
+    "tr": "jpn-hakone-hakone-kontrol-noktasi-tr-1e68beaa.mp3"
+   },
+   "Sengokuhara Susuki Çayırı": {
+    "tr": "jpn-hakone-sengokuhara-susuki-cayiri-tr-32224b8c.mp3"
+   }
+  }
+ },
+ "JPN/Kamakura": {
+  "bytes": {
+   "tr": 1087872
+  },
+  "stops": {
+   "Kamakura Büyük Buda": {
+    "tr": "jpn-kamakura-kamakura-buyuk-buda-tr-26148b96.mp3"
+   },
+   "Hase-dera Tapınağı": {
+    "tr": "jpn-kamakura-hase-dera-tapinagi-tr-b3de999d.mp3"
+   },
+   "Tsurugaoka Hachimangu Mabedi": {
+    "tr": "jpn-kamakura-tsurugaoka-hachimangu-mabedi-tr-975bbb53.mp3"
+   },
+   "Hokoku-ji Tapınağı": {
+    "tr": "jpn-kamakura-hokoku-ji-tapinagi-tr-7844dcdb.mp3"
+   },
+   "Kencho-ji Tapınağı": {
+    "tr": "jpn-kamakura-kencho-ji-tapinagi-tr-c59669fe.mp3"
+   },
+   "Yuigahama Plajı": {
+    "tr": "jpn-kamakura-yuigahama-plaji-tr-dff48a0d.mp3"
+   }
+  }
+ },
+ "KOR/Gyeongju": {
+  "bytes": {
+   "tr": 1109472
+  },
+  "stops": {
+   "Cheonmachong Mezarı": {
+    "tr": "kor-gyeongju-cheonmachong-mezari-tr-884ee208.mp3"
+   },
+   "Daereungwon Tümülüsleri": {
+    "tr": "kor-gyeongju-daereungwon-tumulusleri-tr-8f281ff5.mp3"
+   },
+   "Wolseong Sarayı Alanı": {
+    "tr": "kor-gyeongju-wolseong-sarayi-alani-tr-2402bbdf.mp3"
+   },
+   "Gyeongju Ulusal Müzesi": {
+    "tr": "kor-gyeongju-gyeongju-ulusal-muzesi-tr-5f42107f.mp3"
+   },
+   "Hwangnyongsa Tarih ve Kültür Merkezi": {
+    "tr": "kor-gyeongju-hwangnyongsa-tarih-ve-kultur-merkezi-tr-6be10b41.mp3"
+   },
+   "Bunhwangsa Tapınağı": {
+    "tr": "kor-gyeongju-bunhwangsa-tapinagi-tr-71c7db16.mp3"
+   }
+  }
+ },
+ "TWN/Kaohsiung": {
+  "bytes": {
+   "tr": 1103616
+  },
+  "stops": {
+   "Kaohsiung Konfüçyüs Tapınağı": {
+    "tr": "twn-kaohsiung-kaohsiung-konfucyus-tapinagi-tr-4850766c.mp3"
+   },
+   "Lotus Gölü": {
+    "tr": "twn-kaohsiung-lotus-golu-tr-db57aed2.mp3"
+   },
+   "Shoushan (Maymun Dağı)": {
+    "tr": "twn-kaohsiung-shoushan-maymun-dagi-tr-7d86a210.mp3"
+   },
+   "Kaohsiung Tarih Müzesi": {
+    "tr": "twn-kaohsiung-kaohsiung-tarih-muzesi-tr-0bcc508d.mp3"
+   },
+   "Kaohsiung Feneri": {
+    "tr": "twn-kaohsiung-kaohsiung-feneri-tr-cd798843.mp3"
+   },
+   "Cihou Kalesi": {
+    "tr": "twn-kaohsiung-cihou-kalesi-tr-a0e35f69.mp3"
+   }
+  }
+ },
+ "TWN/Taichung": {
+  "bytes": {
+   "tr": 1119744
+  },
+  "stops": {
+   "Luce Anma Şapeli": {
+    "tr": "twn-taichung-luce-anma-sapeli-tr-6c632c0a.mp3"
+   },
+   "Fengjia Gece Pazarı": {
+    "tr": "twn-taichung-fengjia-gece-pazari-tr-571f5228.mp3"
+   },
+   "Ulusal Taichung Tiyatrosu": {
+    "tr": "twn-taichung-ulusal-taichung-tiyatrosu-tr-7fc48ca4.mp3"
+   },
+   "Ulusal Tayvan Güzel Sanatlar Müzesi": {
+    "tr": "twn-taichung-ulusal-tayvan-guzel-sanatlar-muzesi-tr-663b03c1.mp3"
+   },
+   "Ulusal Doğa Bilimleri Müzesi": {
+    "tr": "twn-taichung-ulusal-doga-bilimleri-muzesi-tr-86cd927a.mp3"
+   },
+   "Taichung Parkı": {
+    "tr": "twn-taichung-taichung-parki-tr-38678523.mp3"
+   }
+  }
  }
 }
