@@ -1,0 +1,8 @@
+{
+ "private": true,
+ "type": "module",
+ "dependencies": {
+  "tz-lookup": "6.1.25",
+  "world-countries": "5.1.0"
+ }
+}
