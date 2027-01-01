@@ -722,5 +722,297 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Hermanus",
+  "about": "Balinaların kayalıkların dibine kadar sokulduğu Güney Afrika kıyı kasabası.",
+  "tour": [
+   "Eski Liman Müzesi, Hermanus",
+   "Klipgat Mağarası, Hermanus"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eski Liman Müzesi, Hermanus",
+      -34.420163,
+      19.243809,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Balina Müzesi, Hermanus",
+      -34.420143,
+      19.242746,
+      "Müze · Eski Liman Müzesi, Hermanus ile arası yürüyerek 330 m."
+     ],
+     [
+      "Fotoğraf Müzesi, Hermanus",
+      -34.420319,
+      19.242761,
+      "Müze · Eski Liman Müzesi, Hermanus ile arası yürüyerek 350 m."
+     ],
+     [
+      "Lemm’s Corner Heykel Parkı",
+      -34.420534,
+      19.242072,
+      "Anıt · Eski Liman Müzesi, Hermanus ile arası yürüyerek 470 m."
+     ],
+     [
+      "Eski Hermanus İstasyonu",
+      -34.417202,
+      19.243655,
+      "Tarihî yapı · Eski Liman Müzesi, Hermanus ile arası yürüyerek 450 m."
+     ],
+     [
+      "Klipgat Mağarası, Hermanus",
+      -34.414631,
+      19.24046,
+      "Mağara · Eski Liman Müzesi, Hermanus ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Hermanus Savaş Anıtı",
+      -34.420509,
+      19.243387,
+      "Anıt · Eski Liman Müzesi, Hermanus ile arası yürüyerek 80 m."
+     ],
+     [
+      "Creation Şarap Evi",
+      -34.331306,
+      19.326587,
+      "Gezi noktası · Eski Liman Müzesi, Hermanus ile arası arabayla 21,8 km."
+     ],
+     [
+      "Hamilton Russell Bağları",
+      -34.389716,
+      19.241958,
+      "Gezi noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Bouchard Finlayson Bağları",
+      -34.381596,
+      19.241744,
+      "Gezi noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Yeni Liman Balina Tekneleri",
+      -34.433672,
+      19.224787,
+      "Gezi noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Stony Point Penguen Kolonisi",
+      -34.371827,
+      18.894067,
+      "Doğa alanı · Eski Liman Müzesi, Hermanus ile arası arabayla 51,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Char’d grill and wine",
+      -34.419732,
+      19.243182,
+      "Restoran · Eski Liman Müzesi, Hermanus ile arası yürüyerek 300 m."
+     ],
+     [
+      "Perlemoen Seafood Restaurant",
+      -34.420442,
+      19.243684,
+      "Restoran · Eski Liman Müzesi, Hermanus ile arası yürüyerek 80 m."
+     ],
+     [
+      "Bientang’s Cave",
+      -34.419224,
+      19.244636,
+      "Restoran · Eski Liman Müzesi, Hermanus ile arası yürüyerek 140 m."
+     ],
+     [
+      "Pear Tree Bistro",
+      -34.419381,
+      19.243609,
+      "Restoran · Eski Liman Müzesi, Hermanus ile arası yürüyerek 160 m."
+     ],
+     [
+      "Rossi’s Italian Restaurant",
+      -34.418758,
+      19.242868,
+      "Restoran · Eski Liman Müzesi, Hermanus ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Mikro Coffee Co",
+      -34.418394,
+      19.240635,
+      "Kafe · Eski Liman Müzesi, Hermanus ile arası yürüyerek 650 m."
+     ],
+     [
+      "The Handmill Coffee Shop",
+      -34.420866,
+      19.242071,
+      "Kafe · Eski Liman Müzesi, Hermanus ile arası yürüyerek 440 m."
+     ],
+     [
+      "Groves Café",
+      -34.419907,
+      19.243631,
+      "Kafe · Eski Liman Müzesi, Hermanus ile arası yürüyerek 230 m."
+     ],
+     [
+      "Nibbly Bits",
+      -34.417565,
+      19.206368,
+      "Fırın · Eski Liman Müzesi, Hermanus ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gearing’s Point Balina Seyir Noktası",
+      -34.422151,
+      19.243935,
+      "Seyir noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 270 m."
+     ],
+     [
+      "Hermanus Uçurum Yolu",
+      -34.422156,
+      19.236602,
+      "Seyir noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sievers Point",
+      -34.411126,
+      19.264476,
+      "Seyir noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Kwaaiwater Kayalıkları",
+      -34.408776,
+      19.269844,
+      "Doğa alanı · Eski Liman Müzesi, Hermanus ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Grotto Plajı",
+      -34.412988,
+      19.287163,
+      "Plaj · Eski Liman Müzesi, Hermanus ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Voëlklip Plajı",
+      -34.41116,
+      19.281255,
+      "Plaj · Eski Liman Müzesi, Hermanus ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Kammabaai Plajı",
+      -34.410674,
+      19.279027,
+      "Plaj · Eski Liman Müzesi, Hermanus ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Onrus Plajı",
+      -34.419024,
+      19.180275,
+      "Plaj · Eski Liman Müzesi, Hermanus ile arası yürüyerek 8,2 km."
+     ],
+     [
+      "Rotary Way Seyir Yolu",
+      -34.410405,
+      19.217384,
+      "Seyir noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Kraal Kayası",
+      -34.412337,
+      19.257183,
+      "Seyir noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Hermanus Kaya Havuzu",
+      -34.427908,
+      19.231996,
+      "Seyir noktası · Eski Liman Müzesi, Hermanus ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Hoy’s Koppie Tepesi",
+      -34.414278,
+      19.240701,
+      "Doğa alanı · Eski Liman Müzesi, Hermanus ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Fernkloof Doğa Koruma Alanı",
+      -34.3948,
+      19.279107,
+      "Doğa alanı · Eski Liman Müzesi, Hermanus ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Swallow Parkı",
+      -34.420648,
+      19.238944,
+      "Park · Eski Liman Müzesi, Hermanus ile arası yürüyerek 760 m."
+     ],
+     [
+      "Balina Kuyruğu Parkı",
+      -34.419687,
+      19.244092,
+      "Park · Eski Liman Müzesi, Hermanus ile arası yürüyerek 80 m."
+     ],
+     [
+      "Walker Körfezi Doğa Alanı",
+      -34.482895,
+      19.37058,
+      "Doğa alanı · Eski Liman Müzesi, Hermanus ile kuş uçuşu yaklaşık 13,6 km mesafede."
+     ],
+     [
+      "Harold Porter Botanik Bahçesi",
+      -34.346504,
+      18.931682,
+      "Bahçe · Eski Liman Müzesi, Hermanus ile arası arabayla 46,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hermanus Köy Pazarı",
+      -34.407497,
+      19.243458,
+      "Pazar · Eski Liman Müzesi, Hermanus ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "The Book Cottage",
+      -34.418896,
+      19.242746,
+      "Kitapçı · Eski Liman Müzesi, Hermanus ile arası yürüyerek 480 m."
+     ],
+     [
+      "Eski Liman Pazarı, Hermanus",
+      -34.419915,
+      19.243004,
+      "Pazar · Eski Liman Müzesi, Hermanus ile arası yürüyerek 330 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

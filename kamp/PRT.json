@@ -39,6 +39,13 @@
 {"name": "Chão do Pasto", "kind": "Kamp", "at": [32.716, -16.84645], "near": {"Funchal": 9.5}, "yol": {"Funchal": 22.7}},
 {"name": "Parque de Campismo da Penha", "kind": "Kamp", "at": [41.42897, -8.26752], "near": {"Guimarães": 2.6, "Braga": 18.8}, "yol": {"Braga": 30.5, "Guimarães": 5.8}},
 {"name": "Faro Campervan Park", "kind": "Karavan", "at": [37.02911, -7.96996], "near": {"Faro": 3.6}, "yol": {"Faro": 6.6}},
-{"name": "Parque de Campismo da Ilha de Faro", "kind": "Kamp ve karavan", "at": [37.00567, -7.99057], "near": {"Faro": 5.2}, "yol": {"Faro": 10.9}},
-{"name": "Área Canto do Sol", "kind": "Karavan", "at": [37.0464, -7.83949], "near": {"Faro": 9.0}, "yol": {"Faro": 11.5}}
+{"name": "Parque de Campismo da Ilha de Faro", "kind": "Kamp ve karavan", "at": [37.00567, -7.99057], "near": {"Faro": 5.2, "Albufeira": 25.0}, "yol": {"Faro": 10.9, "Albufeira": 47.8}},
+{"name": "Área Canto do Sol", "kind": "Karavan", "at": [37.0464, -7.83949], "near": {"Faro": 9.0}, "yol": {"Faro": 11.5}},
+{"name": "Parque de Campismo Quinta das Laranjeiras", "kind": "Kamp", "at": [37.79871, -25.59038], "near": {"Ponta Delgada": 9.3}, "yol": {"Ponta Delgada": 11.3}},
+{"name": "Parque de Campismo das Sete Cidades", "kind": "Kamp", "at": [37.85317, -25.7917], "near": {"Ponta Delgada": 16.5}, "yol": {"Ponta Delgada": 25.1}},
+{"name": "Parque de Campismo de Albufeira", "kind": "Kamp ve karavan", "at": [37.10595, -8.25117], "near": {"Albufeira": 2.1}, "yol": {"Albufeira": 3.0}},
+{"name": "Sul Park", "kind": "Karavan", "at": [37.11943, -8.22668], "near": {"Albufeira": 4.3}, "yol": {"Albufeira": 7.1}},
+{"name": "Algarve Motorhome Park Falésia", "kind": "Karavan", "at": [37.08948, -8.16141], "near": {"Albufeira": 8.1}, "yol": {"Albufeira": 11.9}},
+{"name": "Parque de Campismo de Armação de Pêra", "kind": "Kamp ve karavan", "at": [37.10855, -8.35189], "near": {"Albufeira": 9.1}, "yol": {"Albufeira": 12.0}},
+{"name": "Parque de Campismo de Canelas", "kind": "Kamp ve karavan", "at": [37.12069, -8.35131], "near": {"Albufeira": 9.5}, "yol": {"Albufeira": 11.0}}
 ]

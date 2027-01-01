@@ -1228,5 +1228,315 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Leiden",
+  "about": "Rembrandt’ın doğduğu, kanalları ve müzeleriyle Amsterdam’dan daha sakin üniversite kenti.",
+  "tour": [
+   "Pieterskerk Kilisesi",
+   "De Lakenhal Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Pieterskerk Kilisesi",
+      52.157627,
+      4.487818,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ulusal Eski Eserler Müzesi, Leiden",
+      52.15844,
+      4.485624,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Naturalis Doğa Müzesi",
+      52.164915,
+      4.472888,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "De Lakenhal Müzesi",
+      52.162986,
+      4.487552,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Hooglandse Kilisesi",
+      52.157968,
+      4.494219,
+      "İbadethane · Pieterskerk Kilisesi ile arası yürüyerek 540 m."
+     ],
+     [
+      "Leiden Kalesi (De Burcht)",
+      52.158982,
+      4.492433,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "De Valk Değirmen Müzesi",
+      52.164558,
+      4.486379,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Dünya Müzesi, Leiden",
+      52.163314,
+      4.482444,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Boerhaave Bilim Tarihi Müzesi",
+      52.161534,
+      4.488904,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Siebold Evi Japon Müzesi",
+      52.159653,
+      4.48453,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Leiden Üniversitesi Akademi Binası",
+      52.157236,
+      4.485038,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Hacılar Müzesi",
+      52.157444,
+      4.488287,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 40 m."
+     ],
+     [
+      "Eski Gözlemevi, Leiden",
+      52.154847,
+      4.483863,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 540 m."
+     ],
+     [
+      "Leiden Tartı Evi",
+      52.159247,
+      4.490299,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Leiden Belediye Sarayı",
+      52.158193,
+      4.491215,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Marekerk Kilisesi",
+      52.161991,
+      4.490771,
+      "İbadethane · Pieterskerk Kilisesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "De Put Değirmeni",
+      52.161338,
+      4.481958,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Dokumacı Evi, Leiden",
+      52.159938,
+      4.498304,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 950 m."
+     ],
+     [
+      "Zijlpoort Kapısı",
+      52.161722,
+      4.504191,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Morspoort Kapısı",
+      52.162034,
+      4.482138,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Corpus İnsan Bedeni Müzesi",
+      52.170487,
+      4.453483,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Ulusal Dar Hat Tren Müzesi",
+      52.160838,
+      4.443683,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Thysiana Kütüphanesi",
+      52.159193,
+      4.484659,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Genç Rembrandt Atölyesi",
+      52.15757,
+      4.489836,
+      "Gezi noktası · Pieterskerk Kilisesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "Eski Yetimhane, Leiden",
+      52.158901,
+      4.494196,
+      "Müze · Pieterskerk Kilisesi ile arası yürüyerek 590 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Oudt Leyden",
+      52.162234,
+      4.484568,
+      "Restoran · Pieterskerk Kilisesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Scarlatti",
+      52.15998,
+      4.491081,
+      "Restoran · Pieterskerk Kilisesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "City Hall",
+      52.157928,
+      4.49103,
+      "Restoran · Pieterskerk Kilisesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "De Moerbei",
+      52.195249,
+      4.502811,
+      "Restoran · Pieterskerk Kilisesi ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Brasserie de Poort",
+      52.161532,
+      4.504169,
+      "Restoran · Pieterskerk Kilisesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Barista Cafe",
+      52.159471,
+      4.489707,
+      "Kafe · Pieterskerk Kilisesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Meneer Jansen",
+      52.158215,
+      4.492123,
+      "Kafe · Pieterskerk Kilisesi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Madaq",
+      52.159678,
+      4.491401,
+      "Şekerleme dükkânı · Pieterskerk Kilisesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "30ML",
+      52.157732,
+      4.491832,
+      "Kafe · Pieterskerk Kilisesi ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Koornbrug Köprüsü",
+      52.157971,
+      4.491998,
+      "Tarihî yapı · Pieterskerk Kilisesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Leiden Tarihî Limanı",
+      52.161239,
+      4.483811,
+      "Liman · Pieterskerk Kilisesi ile arası yürüyerek 830 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Leiden Botanik Bahçesi",
+      52.156052,
+      4.483905,
+      "Bahçe · Pieterskerk Kilisesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Van der Werf Parkı",
+      52.155493,
+      4.490655,
+      "Park · Pieterskerk Kilisesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Plantsoen Parkı",
+      52.153732,
+      4.499272,
+      "Park · Pieterskerk Kilisesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Singel Parkı",
+      52.154567,
+      4.485867,
+      "Park · Pieterskerk Kilisesi ile arası yürüyerek 500 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Leiden Haftalık Pazarı",
+      52.15905,
+      4.491056,
+      "Pazar · Pieterskerk Kilisesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Mayflower Bookshop",
+      52.159132,
+      4.489336,
+      "Kitapçı · Pieterskerk Kilisesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Leiden Made",
+      52.160024,
+      4.494262,
+      "Hediyelik eşya · Pieterskerk Kilisesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Antiquariaat Klikspaan",
+      52.158111,
+      4.493495,
+      "Kitapçı · Pieterskerk Kilisesi ile arası yürüyerek 480 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

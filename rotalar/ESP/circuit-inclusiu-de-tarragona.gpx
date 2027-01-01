@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Circuit inclusiu de Tarragona</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Circuit inclusiu de Tarragona</name><src>https://www.openstreetmap.org/relation/14209596</src><trkseg>
+<trkpt lat="41.07873" lon="1.21354"/>
+<trkpt lat="41.08360" lon="1.22043"/>
+<trkpt lat="41.08759" lon="1.22623"/>
+<trkpt lat="41.09466" lon="1.23164"/>
+<trkpt lat="41.09499" lon="1.23203"/>
+<trkpt lat="41.09526" lon="1.23256"/>
+<trkpt lat="41.10006" lon="1.24529"/>
+<trkpt lat="41.10046" lon="1.24603"/>
+<trkpt lat="41.10085" lon="1.24646"/>
+<trkpt lat="41.10141" lon="1.24680"/>
+<trkpt lat="41.10397" lon="1.24742"/>
+<trkpt lat="41.10442" lon="1.24782"/>
+<trkpt lat="41.10483" lon="1.24773"/>
+<trkpt lat="41.10735" lon="1.24992"/>
+<trkpt lat="41.10820" lon="1.25086"/>
+<trkpt lat="41.10892" lon="1.25151"/>
+<trkpt lat="41.10926" lon="1.25156"/>
+<trkpt lat="41.10954" lon="1.25171"/>
+<trkpt lat="41.11006" lon="1.25260"/>
+<trkpt lat="41.11004" lon="1.25274"/>
+<trkpt lat="41.11012" lon="1.25286"/>
+<trkpt lat="41.11028" lon="1.25279"/>
+<trkpt lat="41.11035" lon="1.25290"/>
+<trkpt lat="41.11267" lon="1.25656"/>
+<trkpt lat="41.11331" lon="1.25777"/>
+<trkpt lat="41.11407" lon="1.25974"/>
+</trkseg></trk>
+</gpx>

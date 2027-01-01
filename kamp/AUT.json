@@ -31,5 +31,11 @@
 {"name": "Campingplatz Pichlingersee", "kind": "Kamp ve karavan", "at": [48.23525, 14.37953], "near": {"Linz": 10.4}, "yol": {"Linz": 14.5}},
 {"name": "Camping Kaltenböck", "kind": "Kamp", "at": [48.31555, 14.16303], "near": {"Linz": 9.2}, "yol": {"Linz": 12.1}},
 {"name": "Campingdorf Ausee", "kind": "Kamp ve karavan", "at": [48.25112, 14.41556], "near": {"Linz": 11.3}, "yol": {"Linz": 14.4}},
-{"name": "Mountaincamp Pfenningberg", "kind": "Kamp", "at": [48.30546, 14.3743], "near": {"Linz": 6.4}, "yol": {"Linz": 16.1}}
+{"name": "Mountaincamp Pfenningberg", "kind": "Kamp", "at": [48.30546, 14.3743], "near": {"Linz": 6.4}, "yol": {"Linz": 16.1}},
+{"name": "Seecamp Zell am See", "kind": "Kamp ve karavan", "at": [47.33943, 12.81028], "near": {"Zell am See": 2.0}, "yol": {"Zell am See": 2.9}},
+{"name": "Panorama Camp Zell am See", "kind": "Kamp ve karavan", "at": [47.30186, 12.81535], "near": {"Zell am See": 2.7}, "yol": {"Zell am See": 6.6}},
+{"name": "Sportcamp Woferlgut", "kind": "Kamp ve karavan", "at": [47.28212, 12.81499], "near": {"Zell am See": 4.7}, "yol": {"Zell am See": 6.4}},
+{"name": "Campingplatz Glemmerhof", "kind": "Kamp ve karavan", "at": [47.36498, 12.76292], "near": {"Zell am See": 5.3}, "yol": {"Zell am See": 7.5}},
+{"name": "Camping zur Mühle", "kind": "Kamp ve karavan", "at": [47.26492, 12.74701], "near": {"Zell am See": 7.5}, "yol": {"Zell am See": 9.9}},
+{"name": "Fritzhof Almdorf Stellplatz", "kind": "Karavan", "at": [47.40819, 12.87417], "near": {"Zell am See": 11.1}, "yol": {"Zell am See": 17.3}}
 ]

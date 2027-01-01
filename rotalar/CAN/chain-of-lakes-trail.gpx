@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Chain of Lakes Trail</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Chain of Lakes Trail</name><src>https://www.openstreetmap.org/relation/2807083</src><trkseg>
+<trkpt lat="44.65180" lon="-63.63072"/>
+<trkpt lat="44.64758" lon="-63.63159"/>
+<trkpt lat="44.64676" lon="-63.63160"/>
+<trkpt lat="44.64617" lon="-63.63141"/>
+<trkpt lat="44.64585" lon="-63.63122"/>
+<trkpt lat="44.64266" lon="-63.62888"/>
+<trkpt lat="44.64191" lon="-63.62856"/>
+<trkpt lat="44.64076" lon="-63.62840"/>
+<trkpt lat="44.63999" lon="-63.62869"/>
+<trkpt lat="44.63932" lon="-63.62941"/>
+<trkpt lat="44.63882" lon="-63.63029"/>
+<trkpt lat="44.63813" lon="-63.63177"/>
+<trkpt lat="44.63783" lon="-63.63274"/>
+<trkpt lat="44.63775" lon="-63.63369"/>
+<trkpt lat="44.63786" lon="-63.63443"/>
+<trkpt lat="44.63804" lon="-63.63502"/>
+<trkpt lat="44.63852" lon="-63.63610"/>
+<trkpt lat="44.63874" lon="-63.63676"/>
+<trkpt lat="44.63912" lon="-63.63905"/>
+<trkpt lat="44.63979" lon="-63.64056"/>
+<trkpt lat="44.63999" lon="-63.64123"/>
+<trkpt lat="44.64011" lon="-63.64202"/>
+<trkpt lat="44.64012" lon="-63.64469"/>
+<trkpt lat="44.64041" lon="-63.64690"/>
+<trkpt lat="44.64040" lon="-63.64779"/>
+<trkpt lat="44.64004" lon="-63.65121"/>
+<trkpt lat="44.63991" lon="-63.65192"/>
+<trkpt lat="44.63945" lon="-63.65340"/>
+<trkpt lat="44.63937" lon="-63.65411"/>
+<trkpt lat="44.63939" lon="-63.66117"/>
+<trkpt lat="44.63947" lon="-63.66150"/>
+<trkpt lat="44.64009" lon="-63.66310"/>
+<trkpt lat="44.64153" lon="-63.66567"/>
+<trkpt lat="44.64254" lon="-63.66881"/>
+<trkpt lat="44.64349" lon="-63.67017"/>
+<trkpt lat="44.64384" lon="-63.67088"/>
+<trkpt lat="44.64399" lon="-63.67148"/>
+<trkpt lat="44.64406" lon="-63.67212"/>
+<trkpt lat="44.64402" lon="-63.67289"/>
+<trkpt lat="44.64378" lon="-63.67382"/>
+<trkpt lat="44.64049" lon="-63.68205"/>
+<trkpt lat="44.64019" lon="-63.68318"/>
+<trkpt lat="44.64006" lon="-63.68445"/>
+<trkpt lat="44.64022" lon="-63.68599"/>
+<trkpt lat="44.64059" lon="-63.68729"/>
+<trkpt lat="44.64106" lon="-63.68845"/>
+</trkseg></trk>
+</gpx>

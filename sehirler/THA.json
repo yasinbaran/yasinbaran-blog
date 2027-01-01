@@ -1752,5 +1752,511 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Kanchanaburi",
+  "about": "Kwai Köprüsü, savaş mezarlıkları ve nehir kıyısındaki yüzen evleriyle Bangkok’un batısındaki kent.",
+  "tour": [
+   "Kwai Köprüsü",
+   "Ölüm Demiryolu Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kwai Köprüsü",
+      14.041797,
+      99.504047,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ölüm Demiryolu Müzesi",
+      14.032341,
+      99.524787,
+      "Müze · Kwai Köprüsü ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Kanchanaburi Savaş Mezarlığı",
+      14.03131,
+      99.52565,
+      "Anıt · Kwai Köprüsü ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "JEATH Savaş Müzesi",
+      14.016302,
+      99.5306,
+      "Müze · Kwai Köprüsü ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "İkinci Dünya Savaşı Müzesi, Kanchanaburi",
+      14.039377,
+      99.503561,
+      "Müze · Kwai Köprüsü ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Kanchanaburi Kent Kapısı",
+      14.020125,
+      99.529704,
+      "Tarihî yapı · Kwai Köprüsü ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Wat Tham Khao Pun Mağara Tapınağı",
+      13.999932,
+      99.503383,
+      "İbadethane · Kwai Köprüsü ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Wat Tham Suea (Kaplan Mağarası Tapınağı)",
+      13.95396,
+      99.605063,
+      "İbadethane · Kwai Köprüsü ile arası arabayla 18,6 km."
+     ],
+     [
+      "Wat Tham Khao Noi",
+      13.953265,
+      99.605329,
+      "İbadethane · Wat Tham Suea (Kaplan Mağarası Tapınağı) ile arası yürüyerek 140 m."
+     ],
+     [
+      "Wat Chai Chumphon",
+      14.015127,
+      99.531558,
+      "İbadethane · Kwai Köprüsü ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Chungkai Savaş Mezarlığı",
+      14.005104,
+      99.514314,
+      "Anıt · Kwai Köprüsü ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Wat Tham Pu Wa",
+      13.985639,
+      99.402942,
+      "İbadethane · Kwai Köprüsü ile arası arabayla 24,1 km."
+     ],
+     [
+      "Wat Thewa Sangkharam",
+      14.027035,
+      99.526466,
+      "İbadethane · Kwai Köprüsü ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Eski Kâğıt Fabrikası, Kanchanaburi",
+      14.018297,
+      99.532027,
+      "Müze · Kwai Köprüsü ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Wat Ban Tham Ejderha Tapınağı",
+      13.970388,
+      99.57761,
+      "İbadethane · Wat Tham Suea (Kaplan Mağarası Tapınağı) ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Prasat Muang Sing",
+      14.039208,
+      99.243045,
+      "Tarihî kalıntılar · Kwai Köprüsü ile arası arabayla 36,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "On’s Thai-Issan",
+      14.03374,
+      99.519927,
+      "Restoran · Kwai Köprüsü ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Nut’s Restaurant",
+      14.032138,
+      99.52271,
+      "Restoran · Kwai Köprüsü ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Bell’s Pizzeria",
+      14.033842,
+      99.520042,
+      "Restoran · Kwai Köprüsü ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "The Pickled Fish",
+      14.038551,
+      99.514345,
+      "Restoran · Kwai Köprüsü ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Rabiang Fa",
+      14.024057,
+      99.526199,
+      "Restoran · Kwai Köprüsü ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gravite",
+      14.032571,
+      99.52313,
+      "Kafe · Kwai Köprüsü ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Tara Cafe",
+      14.034716,
+      99.51865,
+      "Kafe · Kwai Köprüsü ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Rim Bua Cafe",
+      13.949721,
+      99.608865,
+      "Kafe · Wat Tham Suea (Kaplan Mağarası Tapınağı) ile arası yürüyerek 850 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kanchanaburi Cam Terası",
+      14.021127,
+      99.527106,
+      "Seyir noktası · Kwai Köprüsü ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Khao Krachai Seyir Noktası",
+      14.041244,
+      99.545836,
+      "Seyir noktası · Kwai Köprüsü ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Chukkadon Nehir Plajı",
+      14.010086,
+      99.532765,
+      "Plaj · Kwai Köprüsü ile arası yürüyerek 5,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dev Yağmur Ağacı",
+      13.942364,
+      99.577543,
+      "Doğa alanı · Wat Tham Suea (Kaplan Mağarası Tapınağı) ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Ana Prenses Parkı",
+      14.03319,
+      99.525545,
+      "Park · Kwai Köprüsü ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "III. Rama Parkı",
+      14.020691,
+      99.52999,
+      "Park · Kwai Köprüsü ile arası yürüyerek 4,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "JJ Gece Pazarı",
+      14.033787,
+      99.524512,
+      "Pazar · Kwai Köprüsü ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Pak Phraek Yürüyüş Caddesi",
+      14.020197,
+      99.530017,
+      "Pazar · Kwai Köprüsü ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Wat Nuea Yüzen Pazarı",
+      14.025623,
+      99.524144,
+      "Pazar · Kwai Köprüsü ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sukhothai",
+  "about": "Nilüferli havuzların arasında duran Buda heykelleriyle ilk Tay krallığının başkenti.",
+  "tour": [
+   "Wat Mahathat, Sukhothai",
+   "Sukhothai Tarihî Parkı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wat Mahathat, Sukhothai",
+      17.016961,
+      99.70367,
+      "Tarihî kalıntılar · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wat Si Chum",
+      17.026856,
+      99.693207,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Sukhothai Tarihî Parkı",
+      17.021469,
+      99.701229,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 920 m."
+     ],
+     [
+      "Wat Sa Si",
+      17.019752,
+      99.701445,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 580 m."
+     ],
+     [
+      "Wat Si Sawai",
+      17.013765,
+      99.702286,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 710 m."
+     ],
+     [
+      "Wat Phra Phai Luang",
+      17.029212,
+      99.699282,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Ramkhamhaeng Ulusal Müzesi",
+      17.017491,
+      99.70762,
+      "Müze · Wat Mahathat, Sukhothai ile arası yürüyerek 590 m."
+     ],
+     [
+      "Wat Saphan Hin",
+      17.023165,
+      99.675143,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Wat Chang Lom, Sukhothai",
+      17.020041,
+      99.71952,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Wat Chetuphon",
+      16.997563,
+      99.70655,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Wat Traphang Ngoen",
+      17.016614,
+      99.699887,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 490 m."
+     ],
+     [
+      "Wat Traphang Thong",
+      17.016833,
+      99.709864,
+      "İbadethane · Wat Mahathat, Sukhothai ile arası yürüyerek 880 m."
+     ],
+     [
+      "Wat Chana Songkhram",
+      17.018617,
+      99.703745,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 460 m."
+     ],
+     [
+      "Wat Sorasak",
+      17.02417,
+      99.704442,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Wat Chang Rop",
+      17.018695,
+      99.673469,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Wat Chedi Sung",
+      17.015781,
+      99.723038,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Wat Pa Mamuang",
+      17.016684,
+      99.686688,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Kral Ramkhamhaeng Anıtı",
+      17.02,
+      99.704673,
+      "Anıt · Wat Mahathat, Sukhothai ile arası yürüyerek 540 m."
+     ],
+     [
+      "Wat Mangkon",
+      17.013607,
+      99.677258,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Wat Mae Chon",
+      17.026474,
+      99.702906,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Wat Chedi Ngam",
+      17.01422,
+      99.670159,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Wat Asokaram",
+      17.00594,
+      99.71328,
+      "Tarihî kalıntılar · Wat Mahathat, Sukhothai ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sinwana Restaurant",
+      17.01804,
+      99.714811,
+      "Restoran · Wat Mahathat, Sukhothai ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Jay Pao’s Kitchen",
+      17.016187,
+      99.809739,
+      "Restoran · Wat Mahathat, Sukhothai ile arası arabayla 12,0 km."
+     ],
+     [
+      "Janthong Restaurant",
+      17.018609,
+      99.708585,
+      "Restoran · Wat Mahathat, Sukhothai ile arası yürüyerek 760 m."
+     ],
+     [
+      "Thara",
+      17.018717,
+      99.707488,
+      "Restoran · Wat Mahathat, Sukhothai ile arası yürüyerek 640 m."
+     ],
+     [
+      "Na Khothai",
+      17.014473,
+      99.750018,
+      "Restoran · Wat Mahathat, Sukhothai ile arası yürüyerek 5,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The History Cafe",
+      17.018687,
+      99.711605,
+      "Kafe · Wat Mahathat, Sukhothai ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sweet Rice Café",
+      17.0198,
+      99.727855,
+      "Kafe · Wat Mahathat, Sukhothai ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "The Bua Loi Shop",
+      17.013875,
+      99.823101,
+      "Şekerleme dükkânı · Wat Mahathat, Sukhothai ile arası arabayla 13,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Wat Khao Phra Bat Noi",
+      17.018886,
+      99.671066,
+      "Seyir noktası · Wat Mahathat, Sukhothai ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Saritphong Barajı",
+      17.002726,
+      99.678275,
+      "Seyir noktası · Wat Mahathat, Sukhothai ile arası yürüyerek 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Traphang Thong Gölü",
+      17.017573,
+      99.709726,
+      "Doğa alanı · Wat Mahathat, Sukhothai ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Eski Kent Cumartesi Pazarı",
+      17.017319,
+      99.714334,
+      "Pazar · Wat Mahathat, Sukhothai ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Traphang Thong Sabah Pazarı",
+      17.018054,
+      99.710392,
+      "Pazar · Wat Mahathat, Sukhothai ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sukhothai Belediye Pazarı",
+      17.010771,
+      99.819807,
+      "Pazar · Wat Mahathat, Sukhothai ile arası arabayla 12,7 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

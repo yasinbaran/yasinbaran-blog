@@ -1038,5 +1038,267 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Svolvær",
+  "about": "Sivri dağların denize indiği, kırmızı balıkçı kulübeleriyle ünlü Lofoten adalarının merkezi.",
+  "tour": [
+   "Lofoten Savaş Müzesi",
+   "Svolvær Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lofoten Savaş Müzesi",
+      68.231156,
+      14.564825,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Svolvær Kilisesi",
+      68.233532,
+      14.563288,
+      "İbadethane · Lofoten Savaş Müzesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Vågan Kilisesi (Lofoten Katedrali)",
+      68.215645,
+      14.483753,
+      "İbadethane · Lofoten Savaş Müzesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Lofoten Müzesi",
+      68.206786,
+      14.45339,
+      "Müze · Lofoten Savaş Müzesi ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Lofoten Akvaryumu",
+      68.207567,
+      14.449459,
+      "Müze · Lofoten Savaş Müzesi ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Espolin Galerisi",
+      68.208139,
+      14.451465,
+      "Müze · Lofoten Savaş Müzesi ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Kunstholmen Sanat Adası",
+      68.208403,
+      14.482495,
+      "Gezi noktası · Lofoten Savaş Müzesi ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Kaviar Factory Sanat Galerisi",
+      68.15528,
+      14.201294,
+      "Müze · Lofoten Savaş Müzesi ile arası arabayla 23,7 km."
+     ],
+     [
+      "Henningsvær Kilisesi",
+      68.151808,
+      14.198377,
+      "İbadethane · Kaviar Factory Sanat Galerisi ile kuş uçuşu yaklaşık 400 m mesafede."
+     ],
+     [
+      "Sildpollnes Şapeli",
+      68.322352,
+      14.720084,
+      "İbadethane · Lofoten Savaş Müzesi ile arası arabayla 17,1 km."
+     ],
+     [
+      "Kuzey Norveç Sanatçılar Merkezi",
+      68.23173,
+      14.564958,
+      "Müze · Lofoten Savaş Müzesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Balıkçı Karısı Heykeli",
+      68.223793,
+      14.562496,
+      "Anıt · Lofoten Savaş Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Svolvær Rorbu Evleri",
+      68.23207,
+      14.575267,
+      "Tarihî yapı · Lofoten Savaş Müzesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Magic Ice Buz Galerisi",
+      68.229534,
+      14.566755,
+      "Sanat galerisi · Lofoten Savaş Müzesi ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Børsen Spiseri",
+      68.234476,
+      14.579409,
+      "Restoran · Lofoten Savaş Müzesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kjøkkenet",
+      68.233243,
+      14.570195,
+      "Restoran · Lofoten Savaş Müzesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Fellini",
+      68.232782,
+      14.565366,
+      "Restoran · Lofoten Savaş Müzesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Restaurant Nyvågar",
+      68.2084,
+      14.448793,
+      "Restoran · Lofoten Savaş Müzesi ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Fiskekrogen",
+      68.153719,
+      14.203389,
+      "Restoran · Kaviar Factory Sanat Galerisi ile kuş uçuşu yaklaşık 190 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jordbærpikene",
+      68.233537,
+      14.55957,
+      "Kafe · Lofoten Savaş Müzesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Klatrekaféen",
+      68.155267,
+      14.205489,
+      "Kafe · Kaviar Factory Sanat Galerisi ile kuş uçuşu yaklaşık 170 m mesafede."
+     ],
+     [
+      "Henningsvær Lysstøperi",
+      68.154463,
+      14.202071,
+      "Kafe · Kaviar Factory Sanat Galerisi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Svolvær Seyir Noktası",
+      68.227376,
+      14.524159,
+      "Seyir noktası · Lofoten Savaş Müzesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Djevelporten (Şeytan Kapısı)",
+      68.250838,
+      14.597979,
+      "Seyir noktası · Lofoten Savaş Müzesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Austnesfjord Seyir Noktası",
+      68.316954,
+      14.717012,
+      "Seyir noktası · Lofoten Savaş Müzesi ile arası arabayla 14,8 km."
+     ],
+     [
+      "Djeveltrappa Basamakları",
+      68.244955,
+      14.579592,
+      "Seyir noktası · Lofoten Savaş Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Skrova Feneri",
+      68.153044,
+      14.648927,
+      "Deniz feneri · Svolvær’den feribotla Skrova’ya geçilir."
+     ],
+     [
+      "Gimsøystraumen Köprüsü",
+      68.26254,
+      14.251892,
+      "Tarihî yapı · Lofoten Savaş Müzesi ile arası arabayla 25,7 km."
+     ],
+     [
+      "Svolvær Dağ Altı Plajı",
+      68.243337,
+      14.604566,
+      "Plaj · Lofoten Savaş Müzesi ile kuş uçuşu yaklaşık 2,1 km mesafede."
+     ],
+     [
+      "Henningsvær Futbol Sahası",
+      68.147991,
+      14.200726,
+      "Seyir noktası · Kaviar Factory Sanat Galerisi ile kuş uçuşu yaklaşık 810 m mesafede."
+     ],
+     [
+      "Svolværgeita Kayası",
+      68.246231,
+      14.588471,
+      "Tepe · Lofoten Savaş Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Fløya Tepesi",
+      68.248336,
+      14.601277,
+      "Tepe · Lofoten Savaş Müzesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Rørvik Plajı",
+      68.204867,
+      14.240941,
+      "Plaj · Kaviar Factory Sanat Galerisi ile arası arabayla 7,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Lofotenshop",
+      68.23245,
+      14.565499,
+      "Hediyelik eşya · Lofoten Savaş Müzesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Arctic Lights",
+      68.232395,
+      14.563432,
+      "Hediyelik eşya · Lofoten Savaş Müzesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Henningsvær Store",
+      68.154452,
+      14.202508,
+      "Hediyelik eşya · Kaviar Factory Sanat Galerisi ile kuş uçuşu yaklaşık 100 m mesafede."
+     ],
+     [
+      "Ark",
+      68.233414,
+      14.559098,
+      "Kitapçı · Lofoten Savaş Müzesi ile arası yürüyerek 400 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

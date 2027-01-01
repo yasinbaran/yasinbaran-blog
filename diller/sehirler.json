@@ -451,5 +451,16 @@
 "DEU/Bamberg": ["Bamberg", "Bamberg", "Bamberg", "Bamberg", "Bamberga"],
 "GRC/Kos": ["Kos", "Cos", "Kos", "Kos", "Coo"],
 "JPN/Nagoya": ["Nagoya", "Nagoya", "Nagoya", "Nagoia", "Nagoya"],
-"IND/Bengaluru": ["Bengaluru", "Bangalore", "Bengaluru", "Bangalore", "Bangalore"]
+"IND/Bengaluru": ["Bengaluru", "Bangalore", "Bengaluru", "Bangalore", "Bangalore"],
+"ITA/Siraküza": ["Syracuse", "Siracusa", "Syrakus", "Siracusa", "Siracusa"],
+"ITA/Sorrento": ["Sorrento", "Sorrento", "Sorrent", "Sorrento", "Sorrento"],
+"ITA/Padova": ["Padua", "Padua", "Padua", "Pádua", "Padova"],
+"ITA/Rimini": ["Rimini", "Rímini", "Rimini", "Rimini", "Rimini"],
+"FRA/Arles": ["Arles", "Arlés", "Arles", "Arles", "Arles"],
+"DEU/Trier": ["Trier", "Tréveris", "Trier", "Trier", "Treviri"],
+"DEU/Aachen": ["Aachen", "Aquisgrán", "Aachen", "Aachen", "Aquisgrana"],
+"GRC/Milos": ["Milos", "Milo", "Milos", "Milos", "Milo"],
+"HRV/Korčula": ["Korčula", "Korčula", "Korčula", "Korčula", "Curzola"],
+"NLD/Leiden": ["Leiden", "Leiden", "Leiden", "Leiden", "Leida"],
+"IND/Haydarabad": ["Hyderabad", "Hyderabad", "Hyderabad", "Hyderabad", "Hyderabad"]
 }

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Zlatorogova pravljična pot</name><desc>Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Zlatorogova pravljična pot</name><src>https://www.openstreetmap.org/relation/14168843</src><trkseg>
+<trkpt lat="46.28114" lon="13.82964"/>
+<trkpt lat="46.28214" lon="13.82896"/>
+<trkpt lat="46.28272" lon="13.82828"/>
+<trkpt lat="46.28366" lon="13.82694"/>
+<trkpt lat="46.28368" lon="13.82711"/>
+<trkpt lat="46.28341" lon="13.82836"/>
+<trkpt lat="46.28349" lon="13.82864"/>
+<trkpt lat="46.28402" lon="13.82969"/>
+<trkpt lat="46.28409" lon="13.83077"/>
+<trkpt lat="46.28415" lon="13.83093"/>
+<trkpt lat="46.28450" lon="13.83094"/>
+<trkpt lat="46.28393" lon="13.83092"/>
+<trkpt lat="46.28353" lon="13.83112"/>
+<trkpt lat="46.28326" lon="13.83144"/>
+<trkpt lat="46.28310" lon="13.83147"/>
+<trkpt lat="46.28216" lon="13.83144"/>
+<trkpt lat="46.28189" lon="13.83086"/>
+<trkpt lat="46.28150" lon="13.83026"/>
+<trkpt lat="46.28136" lon="13.82980"/>
+<trkpt lat="46.28114" lon="13.82964"/>
+<trkpt lat="46.28092" lon="13.82963"/>
+<trkpt lat="46.28061" lon="13.82944"/>
+<trkpt lat="46.28064" lon="13.83017"/>
+<trkpt lat="46.28054" lon="13.83060"/>
+<trkpt lat="46.28053" lon="13.83174"/>
+<trkpt lat="46.28069" lon="13.83213"/>
+<trkpt lat="46.27975" lon="13.83388"/>
+<trkpt lat="46.27924" lon="13.83442"/>
+<trkpt lat="46.27900" lon="13.83495"/>
+<trkpt lat="46.27888" lon="13.83417"/>
+<trkpt lat="46.27864" lon="13.83329"/>
+<trkpt lat="46.27853" lon="13.83245"/>
+<trkpt lat="46.27860" lon="13.83133"/>
+<trkpt lat="46.27876" lon="13.83040"/>
+<trkpt lat="46.27901" lon="13.82973"/>
+<trkpt lat="46.27914" lon="13.82960"/>
+<trkpt lat="46.28028" lon="13.82927"/>
+<trkpt lat="46.28061" lon="13.82944"/>
+</trkseg></trk>
+</gpx>

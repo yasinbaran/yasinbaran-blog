@@ -62,5 +62,7 @@
 {"name": "Cennet Camping Fethiye", "kind": "Kamp", "at": [36.4782, 29.16249], "near": {"Fethiye": 16.5}, "yol": {"Fethiye": 32.7}},
 {"name": "Ölüdeniz Doğa Kamp", "kind": "Kamp", "at": [36.56145, 29.11699], "near": {"Fethiye": 6.6}, "yol": {"Fethiye": 14.0}},
 {"name": "Eftelya Camping", "kind": "Kamp", "at": [36.63659, 29.166], "near": {"Fethiye": 5.2}, "yol": {"Fethiye": 5.9}},
-{"name": "Kelebekler Vadisi Kampı", "kind": "Kamp", "at": [36.49747, 29.12717], "near": {"Fethiye": 13.8}, "yol": {"Fethiye": 25.2}}
+{"name": "Kelebekler Vadisi Kampı", "kind": "Kamp", "at": [36.49747, 29.12717], "near": {"Fethiye": 13.8}, "yol": {"Fethiye": 25.2}},
+{"name": "Elit Camping", "kind": "Kamp", "at": [38.28971, 26.27173], "near": {"Çeşme": 4.8}, "yol": {"Çeşme": 7.4}},
+{"name": "Kalyoncu Camping", "kind": "Kamp", "at": [38.28399, 26.25068], "near": {"Çeşme": 6.5}, "yol": {"Çeşme": 9.3}}
 ]

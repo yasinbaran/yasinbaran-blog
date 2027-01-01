@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Cammino dei Giusti del Mondo</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Cammino dei Giusti del Mondo</name><src>https://www.openstreetmap.org/relation/16008942</src><trkseg>
+<trkpt lat="45.40901" lon="11.99873"/>
+<trkpt lat="45.40901" lon="11.99867"/>
+<trkpt lat="45.40919" lon="11.99850"/>
+<trkpt lat="45.40906" lon="11.99820"/>
+<trkpt lat="45.40867" lon="11.99862"/>
+<trkpt lat="45.40870" lon="11.99889"/>
+<trkpt lat="45.40856" lon="11.99976"/>
+<trkpt lat="45.40851" lon="11.99984"/>
+<trkpt lat="45.40852" lon="11.99854"/>
+<trkpt lat="45.40867" lon="11.99825"/>
+<trkpt lat="45.40914" lon="11.99773"/>
+<trkpt lat="45.40849" lon="11.99615"/>
+<trkpt lat="45.40841" lon="11.99574"/>
+<trkpt lat="45.40773" lon="11.96534"/>
+<trkpt lat="45.40781" lon="11.96313"/>
+<trkpt lat="45.40763" lon="11.96088"/>
+<trkpt lat="45.40747" lon="11.95355"/>
+<trkpt lat="45.40749" lon="11.94876"/>
+<trkpt lat="45.40748" lon="11.94861"/>
+<trkpt lat="45.40686" lon="11.94867"/>
+<trkpt lat="45.40688" lon="11.94848"/>
+<trkpt lat="45.40674" lon="11.94797"/>
+<trkpt lat="45.40682" lon="11.94721"/>
+<trkpt lat="45.40676" lon="11.94686"/>
+<trkpt lat="45.40685" lon="11.94666"/>
+<trkpt lat="45.40689" lon="11.94604"/>
+<trkpt lat="45.40687" lon="11.94399"/>
+<trkpt lat="45.40661" lon="11.93256"/>
+<trkpt lat="45.40656" lon="11.92807"/>
+<trkpt lat="45.40640" lon="11.92569"/>
+<trkpt lat="45.40608" lon="11.92449"/>
+<trkpt lat="45.40566" lon="11.92359"/>
+<trkpt lat="45.40504" lon="11.92270"/>
+<trkpt lat="45.40491" lon="11.92260"/>
+<trkpt lat="45.40458" lon="11.92252"/>
+<trkpt lat="45.40438" lon="11.92216"/>
+<trkpt lat="45.40441" lon="11.92200"/>
+<trkpt lat="45.40479" lon="11.92134"/>
+<trkpt lat="45.40466" lon="11.92129"/>
+<trkpt lat="45.40423" lon="11.92080"/>
+<trkpt lat="45.39912" lon="11.91476"/>
+<trkpt lat="45.39863" lon="11.91425"/>
+<trkpt lat="45.39811" lon="11.91383"/>
+<trkpt lat="45.39465" lon="11.91176"/>
+<trkpt lat="45.39482" lon="11.91115"/>
+<trkpt lat="45.39492" lon="11.91030"/>
+<trkpt lat="45.39483" lon="11.91018"/>
+<trkpt lat="45.39461" lon="11.91011"/>
+</trkseg></trk>
+</gpx>

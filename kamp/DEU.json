@@ -86,5 +86,21 @@
 {"name": "Stellplatz Heinrichsdamm", "kind": "Karavan", "at": [49.88635, 10.90281], "near": {"Bamberg": 1.3}, "yol": {"Bamberg": 1.9}},
 {"name": "Stellplatz Bambados", "kind": "Karavan", "at": [49.90114, 10.92559], "near": {"Bamberg": 2.9}, "yol": {"Bamberg": 3.8}},
 {"name": "Campinginsel Bug", "kind": "Kamp ve karavan", "at": [49.86111, 10.91694], "near": {"Bamberg": 4.0}, "yol": {"Bamberg": 6.4}},
-{"name": "Campingwelt Hofmann", "kind": "Karavan", "at": [49.86591, 11.02587], "near": {"Bamberg": 10.3}, "yol": {"Bamberg": 13.0}}
+{"name": "Campingwelt Hofmann", "kind": "Karavan", "at": [49.86591, 11.02587], "near": {"Bamberg": 10.3}, "yol": {"Bamberg": 13.0}},
+{"name": "Campingplatz Treviris", "kind": "Kamp ve karavan", "at": [49.74342, 6.62484], "near": {"Trier": 1.9}, "yol": {"Trier": 4.5}},
+{"name": "Reisemobilpark Treviris", "kind": "Karavan", "at": [49.74089, 6.62495], "near": {"Trier": 2.1}, "yol": {"Trier": 4.9}},
+{"name": "Camping Konz Saarmündung", "kind": "Kamp ve karavan", "at": [49.704, 6.57358], "near": {"Trier": 7.6}, "yol": {"Trier": 10.4}},
+{"name": "Campingplatz Igel", "kind": "Kamp ve karavan", "at": [49.70496, 6.55448], "near": {"Trier": 8.5}, "yol": {"Trier": 12.2}},
+{"name": "Camping Konz Könen", "kind": "Kamp ve karavan", "at": [49.68018, 6.56402], "near": {"Trier": 10.2}, "yol": {"Trier": 13.1}},
+{"name": "Wohnmobilpark Füssen", "kind": "Karavan", "at": [47.58203, 10.70212], "near": {"Füssen": 1.7}, "yol": {"Füssen": 2.5}},
+{"name": "Camping Hopfensee", "kind": "Kamp ve karavan", "at": [47.60028, 10.6842], "near": {"Füssen": 3.9}, "yol": {"Füssen": 5.5}},
+{"name": "Camping Brunnen", "kind": "Kamp ve karavan", "at": [47.5973, 10.73697], "near": {"Füssen": 4.3}, "yol": {"Füssen": 6.3}},
+{"name": "Camping Bannwaldsee", "kind": "Kamp ve karavan", "at": [47.59168, 10.77007], "near": {"Füssen": 5.9}, "yol": {"Füssen": 7.1}},
+{"name": "Wohnmobilpark Schwangau", "kind": "Karavan", "at": [47.59208, 10.77339], "near": {"Füssen": 6.1}, "yol": {"Füssen": 6.8}},
+{"name": "Stellplatz Bad Aachen", "kind": "Kamp ve karavan", "at": [50.76183, 6.10261], "near": {"Aachen": 1.9}, "yol": {"Aachen": 2.9}},
+{"name": "Hoeve De Gastmolen", "kind": "Kamp", "at": [50.78069, 6.0081], "near": {"Aachen": 5.4}, "yol": {"Aachen": 7.1}},
+{"name": "Boerderijcamping Schrouff", "kind": "Kamp", "at": [50.77693, 5.97845], "near": {"Aachen": 7.5}, "yol": {"Aachen": 10.2}},
+{"name": "Natur-Camping Hammerbrücke", "kind": "Kamp ve karavan", "at": [50.70302, 6.04411], "near": {"Aachen": 8.5}, "yol": {"Aachen": 11.1}},
+{"name": "Camping Kon Tiki", "kind": "Kamp", "at": [50.74991, 5.95366], "near": {"Aachen": 9.6}, "yol": {"Aachen": 12.6}},
+{"name": "Camping Cottesserhoeve", "kind": "Kamp ve karavan", "at": [50.76059, 5.94185], "near": {"Aachen": 10.2}, "yol": {"Aachen": 14.4}}
 ]

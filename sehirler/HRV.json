@@ -1526,5 +1526,255 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Korčula",
+  "about": "Balık kılçığı gibi dizilmiş sokakları ve Marco Polo söylencesiyle surlu bir Dalmaçya adası kenti.",
+  "tour": [
+   "Aziz Marko Katedrali, Korčula",
+   "Marco Polo’nun Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Marko Katedrali, Korčula",
+      42.96164,
+      17.136142,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Marco Polo’nun Evi",
+      42.96193,
+      17.136505,
+      "Tarihî yapı · Aziz Marko Katedrali, Korčula ile arası yürüyerek 100 m."
+     ],
+     [
+      "Veliki Revelin Kulesi",
+      42.960859,
+      17.135637,
+      "Tarihî yapı · Aziz Marko Katedrali, Korčula ile arası yürüyerek 110 m."
+     ],
+     [
+      "Korčula Kent Müzesi",
+      42.961538,
+      17.13582,
+      "Müze · Aziz Marko Katedrali, Korčula ile arası yürüyerek 40 m."
+     ],
+     [
+      "Başrahip Hazinesi, Korčula",
+      42.961442,
+      17.136109,
+      "Müze · Aziz Marko Katedrali, Korčula ile arası yürüyerek 50 m."
+     ],
+     [
+      "İkona Koleksiyonu, Korčula",
+      42.960998,
+      17.136629,
+      "Müze · Aziz Marko Katedrali, Korčula ile arası yürüyerek 160 m."
+     ],
+     [
+      "Tüm Azizler Kilisesi, Korčula",
+      42.960905,
+      17.136584,
+      "İbadethane · Aziz Marko Katedrali, Korčula ile arası yürüyerek 150 m."
+     ],
+     [
+      "Azizler Kulesi, Korčula",
+      42.960721,
+      17.136786,
+      "Tarihî yapı · Aziz Marko Katedrali, Korčula ile arası yürüyerek 190 m."
+     ],
+     [
+      "Aziz Mihail Kilisesi, Korčula",
+      42.960965,
+      17.13589,
+      "İbadethane · Aziz Marko Katedrali, Korčula ile arası yürüyerek 100 m."
+     ],
+     [
+      "Orebić Denizcilik Müzesi",
+      42.974118,
+      17.179439,
+      "Müze · Korčula’dan vapurla Orebić’e geçilir."
+     ],
+     [
+      "Melekler Meryemi Manastırı, Orebić",
+      42.97766,
+      17.153393,
+      "İbadethane · Korčula’dan vapurla Orebić’e geçilir."
+     ],
+     [
+      "Aziz Antun Şapeli, Korčula",
+      43.006804,
+      17.275288,
+      "İbadethane · Aziz Marko Katedrali, Korčula ile arası arabayla 28,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aterina",
+      42.961266,
+      17.135118,
+      "Restoran · Aziz Marko Katedrali, Korčula ile arası yürüyerek 140 m."
+     ],
+     [
+      "Konoba Mareta",
+      42.962064,
+      17.13617,
+      "Restoran · Aziz Marko Katedrali, Korčula ile arası yürüyerek 80 m."
+     ],
+     [
+      "Konoba Marco Polo",
+      42.961249,
+      17.136276,
+      "Restoran · Aziz Marko Katedrali, Korčula ile arası yürüyerek 90 m."
+     ],
+     [
+      "Pizzeria Tramonto",
+      42.96169,
+      17.135191,
+      "Restoran · Aziz Marko Katedrali, Korčula ile arası yürüyerek 110 m."
+     ],
+     [
+      "LD Restaurant",
+      42.961728,
+      17.136947,
+      "Restoran · Aziz Marko Katedrali, Korčula ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cukarin",
+      42.960037,
+      17.134511,
+      "Fırın · Aziz Marko Katedrali, Korčula ile arası yürüyerek 270 m."
+     ],
+     [
+      "Kolenda",
+      42.959744,
+      17.134685,
+      "Kafe · Aziz Marko Katedrali, Korčula ile arası yürüyerek 300 m."
+     ],
+     [
+      "Arula",
+      42.960534,
+      17.134885,
+      "Kafe · Aziz Marko Katedrali, Korčula ile arası yürüyerek 220 m."
+     ],
+     [
+      "Jagoda",
+      42.96054,
+      17.133982,
+      "Dondurmacı · Aziz Marko Katedrali, Korčula ile arası yürüyerek 350 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Zakerjan Kulesi",
+      42.962625,
+      17.136405,
+      "Tarihî yapı · Aziz Marko Katedrali, Korčula ile arası yürüyerek 150 m."
+     ],
+     [
+      "Banje Plajı",
+      42.956822,
+      17.137011,
+      "Plaj · Aziz Marko Katedrali, Korčula ile arası yürüyerek 720 m."
+     ],
+     [
+      "Vela Pržina Plajı",
+      42.917993,
+      17.18656,
+      "Plaj · Aziz Marko Katedrali, Korčula ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Bilin Žal Plajı",
+      42.922231,
+      17.184289,
+      "Plaj · Aziz Marko Katedrali, Korčula ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Trstenica Plajı, Orebić",
+      42.978666,
+      17.192749,
+      "Plaj · Korčula’dan vapurla Orebić’e geçilir."
+     ],
+     [
+      "Pavja Luka Koyu",
+      42.912504,
+      17.103596,
+      "Plaj · Aziz Marko Katedrali, Korčula ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Vaja Koyu",
+      42.975141,
+      17.004354,
+      "Plaj · Aziz Marko Katedrali, Korčula ile arası arabayla 16,0 km."
+     ],
+     [
+      "Sestrica Feneri",
+      42.962495,
+      17.207958,
+      "Deniz feneri · Korčula’dan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Badija Adası",
+      42.954309,
+      17.160868,
+      "Ada · Korčula’dan tekneyle gidilir."
+     ],
+     [
+      "Hober Parkı",
+      42.952629,
+      17.135073,
+      "Park · Aziz Marko Katedrali, Korčula ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Korčula Rotonda Pazarı",
+      42.96049,
+      17.135892,
+      "Pazar · Aziz Marko Katedrali, Korčula ile arası yürüyerek 170 m."
+     ],
+     [
+      "Atlas Suvenir",
+      42.960701,
+      17.134887,
+      "Hediyelik eşya · Aziz Marko Katedrali, Korčula ile arası yürüyerek 210 m."
+     ],
+     [
+      "Souvenirs Perla",
+      42.961364,
+      17.136041,
+      "Hediyelik eşya · Aziz Marko Katedrali, Korčula ile arası yürüyerek 40 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

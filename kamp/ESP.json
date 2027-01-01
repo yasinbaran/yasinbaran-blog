@@ -78,5 +78,19 @@
 {"name": "Camping La Playa Ibiza", "kind": "Kamp", "at": [38.99115, 1.57548], "near": {"İbiza": 15.2}, "yol": {"İbiza": 19.5}},
 {"name": "Camping Cala Nova", "kind": "Kamp", "at": [39.00757, 1.57945], "near": {"İbiza": 16.6}, "yol": {"İbiza": 20.4}},
 {"name": "Camping San Antonio", "kind": "Kamp", "at": [38.97731, 1.31105], "near": {"İbiza": 13.2}, "yol": {"İbiza": 15.3}},
-{"name": "Camping Cala Bassa", "kind": "Kamp", "at": [38.96346, 1.24149], "near": {"İbiza": 17.8}, "yol": {"İbiza": 24.9}}
+{"name": "Camping Cala Bassa", "kind": "Kamp", "at": [38.96346, 1.24149], "near": {"İbiza": 17.8}, "yol": {"İbiza": 24.9}},
+{"name": "Camping El Jardín", "kind": "Kamp", "at": [38.39214, -0.41572], "near": {"Alicante": 7.8}, "yol": {"Alicante": 10.4}},
+{"name": "Área Natur Playa Muchavista", "kind": "Karavan", "at": [38.39166, -0.41263], "near": {"Alicante": 8.0}, "yol": {"Alicante": 10.2}},
+{"name": "Camper Área Campello Beach", "kind": "Karavan", "at": [38.39472, -0.4105], "near": {"Alicante": 8.3}, "yol": {"Alicante": 10.7}},
+{"name": "Camping Costa Blanca", "kind": "Kamp", "at": [38.43551, -0.38837], "near": {"Alicante": 12.9}, "yol": {"Alicante": 16.3}},
+{"name": "Camping Platja Llarga", "kind": "Kamp ve karavan", "at": [41.13048, 1.30359], "near": {"Tarragona": 4.2}, "yol": {"Tarragona": 5.1}},
+{"name": "Camping Las Salinas", "kind": "Kamp ve karavan", "at": [41.12983, 1.30674], "near": {"Tarragona": 4.5}, "yol": {"Tarragona": 5.4}},
+{"name": "Camping Las Palmeras, Tarragona", "kind": "Kamp ve karavan", "at": [41.13036, 1.31807], "near": {"Tarragona": 5.4}, "yol": {"Tarragona": 6.4}},
+{"name": "Càmping Torre de la Móra", "kind": "Kamp ve karavan", "at": [41.12751, 1.34311], "near": {"Tarragona": 7.4}, "yol": {"Tarragona": 12.1}},
+{"name": "Càmping Tamarit Park", "kind": "Kamp", "at": [41.13241, 1.3631], "near": {"Tarragona": 9.1}, "yol": {"Tarragona": 12.8}},
+{"name": "Camping La Siesta Salou", "kind": "Kamp ve karavan", "at": [41.07836, 1.13902], "near": {"Tarragona": 10.7}, "yol": {"Tarragona": 12.5}},
+{"name": "Camping Fuentes Blancas", "kind": "Kamp ve karavan", "at": [42.34177, -3.65712], "near": {"Burgos": 3.8}, "yol": {"Burgos": 4.8}},
+{"name": "Área de Autocaravanas de Burgos", "kind": "Karavan", "at": [42.35054, -3.68044], "near": {"Burgos": 2.1}, "yol": {"Burgos": 2.5}},
+{"name": "Camping Quinta de Cavia", "kind": "Kamp", "at": [42.29296, -3.85145], "near": {"Burgos": 13.3}, "yol": {"Burgos": 19.0}},
+{"name": "Club de Camping y Caravaning Gran Canaria", "kind": "Karavan", "at": [27.97569, -15.3829], "near": {"Las Palmas": 16.5}, "yol": {"Las Palmas": 19.4}}
 ]

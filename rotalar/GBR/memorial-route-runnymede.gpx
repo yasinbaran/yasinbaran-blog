@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Memorial Route, Runnymede</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Memorial Route, Runnymede</name><src>https://www.openstreetmap.org/relation/19761173</src><trkseg>
+<trkpt lat="51.43765" lon="-0.56506"/>
+<trkpt lat="51.43676" lon="-0.56561"/>
+<trkpt lat="51.43663" lon="-0.56489"/>
+<trkpt lat="51.43678" lon="-0.56444"/>
+<trkpt lat="51.43763" lon="-0.56309"/>
+<trkpt lat="51.43770" lon="-0.56289"/>
+<trkpt lat="51.43804" lon="-0.56305"/>
+<trkpt lat="51.43851" lon="-0.56386"/>
+<trkpt lat="51.43874" lon="-0.56445"/>
+<trkpt lat="51.43911" lon="-0.56490"/>
+<trkpt lat="51.43968" lon="-0.56467"/>
+<trkpt lat="51.44022" lon="-0.56404"/>
+<trkpt lat="51.44063" lon="-0.56374"/>
+<trkpt lat="51.44096" lon="-0.56331"/>
+<trkpt lat="51.44210" lon="-0.56389"/>
+<trkpt lat="51.44254" lon="-0.56450"/>
+<trkpt lat="51.44304" lon="-0.56478"/>
+<trkpt lat="51.44384" lon="-0.56513"/>
+<trkpt lat="51.44450" lon="-0.56529"/>
+<trkpt lat="51.44460" lon="-0.56521"/>
+<trkpt lat="51.44473" lon="-0.56530"/>
+<trkpt lat="51.44647" lon="-0.56708"/>
+<trkpt lat="51.44793" lon="-0.56831"/>
+<trkpt lat="51.44816" lon="-0.56836"/>
+<trkpt lat="51.44839" lon="-0.56781"/>
+</trkseg></trk>
+</gpx>

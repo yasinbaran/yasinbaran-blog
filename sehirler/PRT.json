@@ -2294,5 +2294,583 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Ponta Delgada",
+  "about": "Krater gölleri, sıcak kaynakları ve çay bahçeleriyle yemyeşil São Miguel adasının kapısı.",
+  "tour": [
+   "Portas da Cidade Kapıları",
+   "São Brás Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Portas da Cidade Kapıları",
+      37.739509,
+      -25.668465,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "São Sebastião Kilisesi, Ponta Delgada",
+      37.740086,
+      -25.6682,
+      "İbadethane · Portas da Cidade Kapıları ile arası yürüyerek 120 m."
+     ],
+     [
+      "São Brás Kalesi",
+      37.736272,
+      -25.672627,
+      "Müze · Portas da Cidade Kapıları ile arası yürüyerek 610 m."
+     ],
+     [
+      "Carlos Machado Müzesi",
+      37.743217,
+      -25.667493,
+      "Müze · Portas da Cidade Kapıları ile arası yürüyerek 570 m."
+     ],
+     [
+      "Cizvit Koleji Kilisesi, Ponta Delgada",
+      37.743777,
+      -25.669953,
+      "İbadethane · Portas da Cidade Kapıları ile arası yürüyerek 540 m."
+     ],
+     [
+      "Esperança Manastırı",
+      37.73818,
+      -25.673212,
+      "İbadethane · Portas da Cidade Kapıları ile arası yürüyerek 530 m."
+     ],
+     [
+      "São José Kilisesi, Ponta Delgada",
+      37.737425,
+      -25.673931,
+      "İbadethane · Portas da Cidade Kapıları ile arası yürüyerek 630 m."
+     ],
+     [
+      "Conceição Sarayı",
+      37.740108,
+      -25.672384,
+      "Tarihî yapı · Portas da Cidade Kapıları ile arası yürüyerek 450 m."
+     ],
+     [
+      "Sahar Hassamaim Sinagogu",
+      37.739619,
+      -25.669885,
+      "Müze · Portas da Cidade Kapıları ile arası yürüyerek 190 m."
+     ],
+     [
+      "Azorlar Askerî Müzesi",
+      37.736594,
+      -25.672532,
+      "Müze · Portas da Cidade Kapıları ile arası yürüyerek 580 m."
+     ],
+     [
+      "Micaelense Tiyatrosu",
+      37.741796,
+      -25.666253,
+      "Tiyatro · Portas da Cidade Kapıları ile arası yürüyerek 410 m."
+     ],
+     [
+      "Carvão Mağarası",
+      37.748164,
+      -25.687069,
+      "Mağara · Portas da Cidade Kapıları ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Ananas Serası Augusto Arruda",
+      37.763119,
+      -25.641261,
+      "Gezi noktası · Portas da Cidade Kapıları ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Mãe de Deus Şapeli",
+      37.743899,
+      -25.660621,
+      "İbadethane · Portas da Cidade Kapıları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Ponta Delgada Belediye Sarayı",
+      37.739074,
+      -25.669368,
+      "Tarihî yapı · Portas da Cidade Kapıları ile arası yürüyerek 110 m."
+     ],
+     [
+      "Arquipélago Çağdaş Sanat Merkezi",
+      37.818995,
+      -25.529125,
+      "Müze · Portas da Cidade Kapıları ile arası arabayla 18,3 km."
+     ],
+     [
+      "Vieira Seramik Atölyesi",
+      37.745075,
+      -25.582809,
+      "Gezi noktası · Portas da Cidade Kapıları ile arası yürüyerek 8,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Taberna Açor",
+      37.740246,
+      -25.667005,
+      "Restoran · Portas da Cidade Kapıları ile arası yürüyerek 160 m."
+     ],
+     [
+      "A Tasca",
+      37.741,
+      -25.667416,
+      "Restoran · Portas da Cidade Kapıları ile arası yürüyerek 260 m."
+     ],
+     [
+      "Tasquinha Vieira",
+      37.740928,
+      -25.666991,
+      "Restoran · Portas da Cidade Kapıları ile arası yürüyerek 250 m."
+     ],
+     [
+      "Adega do Mestre André",
+      37.740355,
+      -25.669488,
+      "Restoran · Portas da Cidade Kapıları ile arası yürüyerek 140 m."
+     ],
+     [
+      "Casa Nostra Restaurante",
+      37.740677,
+      -25.668371,
+      "Restoran · Portas da Cidade Kapıları ile arası yürüyerek 160 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Louvre Michaelense",
+      37.740497,
+      -25.668718,
+      "Kafe · Portas da Cidade Kapıları ile arası yürüyerek 120 m."
+     ],
+     [
+      "Café Royal",
+      37.739828,
+      -25.667669,
+      "Kafe · Portas da Cidade Kapıları ile arası yürüyerek 110 m."
+     ],
+     [
+      "Trianon",
+      37.740289,
+      -25.668892,
+      "Kafe · Portas da Cidade Kapıları ile arası yürüyerek 100 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Vista do Rei Seyir Noktası",
+      37.839345,
+      -25.794874,
+      "Seyir noktası · Portas da Cidade Kapıları ile arası arabayla 19,9 km."
+     ],
+     [
+      "Lagoa do Fogo Gölü",
+      37.769416,
+      -25.488288,
+      "Doğa alanı · Portas da Cidade Kapıları ile arası arabayla 22,5 km."
+     ],
+     [
+      "Sete Cidades Gölleri",
+      37.864397,
+      -25.782939,
+      "Doğa alanı · Vista do Rei Seyir Noktası ile kuş uçuşu yaklaşık 3,0 km mesafede."
+     ],
+     [
+      "Mãe de Deus Tepesi",
+      37.743907,
+      -25.660799,
+      "Seyir noktası · Portas da Cidade Kapıları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Milícias Plajı",
+      37.751025,
+      -25.624655,
+      "Plaj · Portas da Cidade Kapıları ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Pópulo Plajı",
+      37.750625,
+      -25.618551,
+      "Plaj · Portas da Cidade Kapıları ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Vila Franca Adacığı",
+      37.705818,
+      -25.443687,
+      "Doğa alanı · Vila Franca do Campo’dan tekneyle gidilir."
+     ],
+     [
+      "Boca do Inferno Seyir Noktası",
+      37.842926,
+      -25.763611,
+      "Seyir noktası · Vista do Rei Seyir Noktası ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "António Borges Bahçesi",
+      37.743873,
+      -25.675983,
+      "Bahçe · Portas da Cidade Kapıları ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "José do Canto Bahçesi",
+      37.748707,
+      -25.670094,
+      "Bahçe · Portas da Cidade Kapıları ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sant’Ana Sarayı Bahçesi",
+      37.748714,
+      -25.672434,
+      "Bahçe · Portas da Cidade Kapıları ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Terra Nostra Parkı",
+      37.770649,
+      -25.312524,
+      "Park · Portas da Cidade Kapıları ile arası arabayla 41,9 km."
+     ],
+     [
+      "Caldeira Velha Sıcak Kaynakları",
+      37.782097,
+      -25.50048,
+      "Doğa alanı · Portas da Cidade Kapıları ile arası arabayla 23,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Graça Pazarı",
+      37.741887,
+      -25.664282,
+      "Pazar · Portas da Cidade Kapıları ile arası yürüyerek 630 m."
+     ],
+     [
+      "Livraria Letras Lavadas",
+      37.739742,
+      -25.668054,
+      "Kitapçı · Portas da Cidade Kapıları ile arası yürüyerek 50 m."
+     ],
+     [
+      "Loja Açores",
+      37.739145,
+      -25.662757,
+      "Hediyelik eşya · Portas da Cidade Kapıları ile arası yürüyerek 630 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Albufeira",
+  "about": "Altın rengi yarların altındaki koyları ve hareketli akşamlarıyla Algarve’ın tatil kenti.",
+  "tour": [
+   "Albufeira Ana Kilisesi",
+   "Albufeira Arkeoloji Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Albufeira Ana Kilisesi",
+      37.087552,
+      -8.25417,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Albufeira Arkeoloji Müzesi",
+      37.087074,
+      -8.252012,
+      "Müze · Albufeira Ana Kilisesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "São Sebastião Kilisesi, Albufeira",
+      37.086999,
+      -8.254043,
+      "İbadethane · Albufeira Ana Kilisesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Kutsal Sanat Müzesi, Albufeira",
+      37.087009,
+      -8.254053,
+      "Müze · Albufeira Ana Kilisesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Albufeira Kalesi Kalıntıları",
+      37.087896,
+      -8.251671,
+      "Tarihî kalıntılar · Albufeira Ana Kilisesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Travessa Kemeri",
+      37.087198,
+      -8.251147,
+      "Tarihî yapı · Albufeira Ana Kilisesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Saat Kulesi, Albufeira",
+      37.087147,
+      -8.252401,
+      "Tarihî yapı · Albufeira Ana Kilisesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Paderne Kalesi",
+      37.157105,
+      -8.200463,
+      "Tarihî yapı · Albufeira Ana Kilisesi ile arası arabayla 16,6 km."
+     ],
+     [
+      "Cerro da Vila Roma Kalıntıları",
+      37.080651,
+      -8.11991,
+      "Tarihî kalıntılar · Albufeira Ana Kilisesi ile arası arabayla 20,8 km."
+     ],
+     [
+      "Medronheira Kulesi",
+      37.08947,
+      -8.196027,
+      "Tarihî yapı · Albufeira Ana Kilisesi ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Zoomarine Su Parkı",
+      37.124584,
+      -8.315494,
+      "Gezi noktası · Salgados Plajı ile arası yürüyerek 7,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "O Cabaz da Praia",
+      37.086924,
+      -8.253746,
+      "Restoran · Albufeira Ana Kilisesi ile arası yürüyerek 100 m."
+     ],
+     [
+      "Casa da Fonte",
+      37.087294,
+      -8.253062,
+      "Restoran · Albufeira Ana Kilisesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Onda Azul",
+      37.088891,
+      -8.246858,
+      "Restoran · Albufeira Ana Kilisesi ile arası yürüyerek 970 m."
+     ],
+     [
+      "Ti Gracinda",
+      37.088463,
+      -8.249802,
+      "Restoran · Albufeira Ana Kilisesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Vila Joya",
+      37.079963,
+      -8.313794,
+      "Restoran · Salgados Plajı ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sapori di Gelato",
+      37.088124,
+      -8.249763,
+      "Dondurmacı · Albufeira Ana Kilisesi ile arası yürüyerek 540 m."
+     ],
+     [
+      "Riviera",
+      37.090614,
+      -8.2425,
+      "Kafe · Albufeira Ana Kilisesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Veneza",
+      37.167643,
+      -8.217427,
+      "Kafe · Albufeira Ana Kilisesi ile arası arabayla 10,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pescadores Plajı",
+      37.086485,
+      -8.24996,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Peneco Plajı",
+      37.086233,
+      -8.253683,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Pau da Bandeira Seyir Noktası",
+      37.086884,
+      -8.248133,
+      "Seyir noktası · Albufeira Ana Kilisesi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Falésia Plajı",
+      37.080345,
+      -8.148837,
+      "Plaj · Albufeira Ana Kilisesi ile arası arabayla 13,5 km."
+     ],
+     [
+      "São Rafael Plajı",
+      37.074772,
+      -8.280384,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Coelha Plajı",
+      37.073765,
+      -8.294,
+      "Plaj · Salgados Plajı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Oura Plajı",
+      37.085355,
+      -8.223151,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Arrifes Plajı",
+      37.075963,
+      -8.277532,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Castelo Plajı",
+      37.073193,
+      -8.29876,
+      "Plaj · Salgados Plajı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Evaristo Plajı",
+      37.074244,
+      -8.302812,
+      "Plaj · Salgados Plajı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Galé Plajı",
+      37.081998,
+      -8.318201,
+      "Plaj · Salgados Plajı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Olhos de Água Plajı",
+      37.089736,
+      -8.190777,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Salgados Plajı",
+      37.086482,
+      -8.325395,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Rossio Seyir Noktası",
+      37.084108,
+      -8.256806,
+      "Seyir noktası · Albufeira Ana Kilisesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Santa Eulália Plajı",
+      37.087922,
+      -8.213548,
+      "Plaj · Albufeira Ana Kilisesi ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Frutuoso da Silva Bahçesi",
+      37.086963,
+      -8.254706,
+      "Bahçe · Albufeira Ana Kilisesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Lúdico Parkı",
+      37.089631,
+      -8.258133,
+      "Park · Albufeira Ana Kilisesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Ribeiro Parkı",
+      37.096254,
+      -8.254832,
+      "Park · Albufeira Ana Kilisesi ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Albufeira Belediye Pazarı",
+      37.095472,
+      -8.24642,
+      "Pazar · Albufeira Ana Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Algarve Shopping",
+      37.127393,
+      -8.280492,
+      "Alışveriş merkezi · Albufeira Ana Kilisesi ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Albufeira Marinası",
+      37.086493,
+      -8.267013,
+      "Liman · Albufeira Ana Kilisesi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

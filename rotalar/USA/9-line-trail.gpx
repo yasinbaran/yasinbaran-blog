@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>9 Line Trail</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>9 Line Trail</name><src>https://www.openstreetmap.org/relation/14620961</src><trkseg>
+<trkpt lat="40.74979" lon="-111.85890"/>
+<trkpt lat="40.74958" lon="-111.85934"/>
+<trkpt lat="40.74960" lon="-111.85960"/>
+<trkpt lat="40.74969" lon="-111.85979"/>
+<trkpt lat="40.74971" lon="-111.86052"/>
+<trkpt lat="40.74966" lon="-111.86362"/>
+<trkpt lat="40.74971" lon="-111.86797"/>
+<trkpt lat="40.74966" lon="-111.87136"/>
+<trkpt lat="40.74972" lon="-111.87230"/>
+<trkpt lat="40.74967" lon="-111.87875"/>
+<trkpt lat="40.74970" lon="-111.89275"/>
+<trkpt lat="40.74963" lon="-111.89380"/>
+<trkpt lat="40.74962" lon="-111.89677"/>
+<trkpt lat="40.74967" lon="-111.90798"/>
+<trkpt lat="40.74966" lon="-111.90971"/>
+<trkpt lat="40.74959" lon="-111.91018"/>
+<trkpt lat="40.74959" lon="-111.91081"/>
+<trkpt lat="40.74948" lon="-111.91100"/>
+<trkpt lat="40.74951" lon="-111.91359"/>
+<trkpt lat="40.74947" lon="-111.91396"/>
+<trkpt lat="40.74941" lon="-111.91896"/>
+<trkpt lat="40.74946" lon="-111.91917"/>
+<trkpt lat="40.74987" lon="-111.91931"/>
+<trkpt lat="40.75025" lon="-111.91970"/>
+<trkpt lat="40.75031" lon="-111.91997"/>
+<trkpt lat="40.75031" lon="-111.92034"/>
+<trkpt lat="40.75009" lon="-111.92123"/>
+<trkpt lat="40.74991" lon="-111.92136"/>
+<trkpt lat="40.74974" lon="-111.92173"/>
+<trkpt lat="40.74946" lon="-111.92197"/>
+<trkpt lat="40.74945" lon="-111.93317"/>
+<trkpt lat="40.74949" lon="-111.93489"/>
+<trkpt lat="40.74964" lon="-111.93651"/>
+<trkpt lat="40.74998" lon="-111.93863"/>
+<trkpt lat="40.75006" lon="-111.93880"/>
+<trkpt lat="40.75017" lon="-111.93881"/>
+</trkseg></trk>
+</gpx>

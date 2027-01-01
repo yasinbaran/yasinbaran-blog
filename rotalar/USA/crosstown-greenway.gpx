@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Crosstown Greenway</name><desc>Rotanın kesintisiz ana bölümü. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Crosstown Greenway</name><src>https://www.openstreetmap.org/relation/19002077</src><trkseg>
+<trkpt lat="24.54922" lon="-81.79050"/>
+<trkpt lat="24.55429" lon="-81.78237"/>
+<trkpt lat="24.55494" lon="-81.78138"/>
+<trkpt lat="24.55503" lon="-81.78145"/>
+<trkpt lat="24.55881" lon="-81.77565"/>
+<trkpt lat="24.56044" lon="-81.77060"/>
+<trkpt lat="24.56111" lon="-81.77087"/>
+<trkpt lat="24.56261" lon="-81.76626"/>
+<trkpt lat="24.56274" lon="-81.76631"/>
+<trkpt lat="24.56281" lon="-81.76614"/>
+<trkpt lat="24.56293" lon="-81.76575"/>
+<trkpt lat="24.56294" lon="-81.76568"/>
+<trkpt lat="24.56288" lon="-81.76562"/>
+<trkpt lat="24.56280" lon="-81.76563"/>
+<trkpt lat="24.56261" lon="-81.76626"/>
+</trkseg></trk>
+</gpx>

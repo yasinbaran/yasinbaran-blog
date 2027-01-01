@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sentier Bord de Loire, Tours</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sentier Bord de Loire, Tours</name><src>https://www.openstreetmap.org/relation/16341208</src><trkseg>
+<trkpt lat="47.39108" lon="0.69357"/>
+<trkpt lat="47.39226" lon="0.69361"/>
+<trkpt lat="47.39268" lon="0.69350"/>
+<trkpt lat="47.39440" lon="0.69274"/>
+<trkpt lat="47.39447" lon="0.69286"/>
+<trkpt lat="47.39447" lon="0.69304"/>
+<trkpt lat="47.39472" lon="0.69345"/>
+<trkpt lat="47.39475" lon="0.69392"/>
+<trkpt lat="47.39747" lon="0.69284"/>
+<trkpt lat="47.40204" lon="0.69337"/>
+<trkpt lat="47.40203" lon="0.69325"/>
+<trkpt lat="47.40195" lon="0.69327"/>
+<trkpt lat="47.40192" lon="0.69316"/>
+<trkpt lat="47.40138" lon="0.68745"/>
+<trkpt lat="47.40089" lon="0.68487"/>
+<trkpt lat="47.40045" lon="0.68172"/>
+<trkpt lat="47.40030" lon="0.68103"/>
+<trkpt lat="47.40032" lon="0.68018"/>
+<trkpt lat="47.39985" lon="0.67728"/>
+<trkpt lat="47.39983" lon="0.67689"/>
+<trkpt lat="47.40013" lon="0.67788"/>
+<trkpt lat="47.40018" lon="0.67786"/>
+<trkpt lat="47.39967" lon="0.67545"/>
+<trkpt lat="47.39953" lon="0.67536"/>
+<trkpt lat="47.39811" lon="0.67609"/>
+<trkpt lat="47.39819" lon="0.67652"/>
+<trkpt lat="47.39823" lon="0.67725"/>
+<trkpt lat="47.39842" lon="0.67702"/>
+<trkpt lat="47.39850" lon="0.67722"/>
+<trkpt lat="47.39874" lon="0.67907"/>
+<trkpt lat="47.39874" lon="0.67949"/>
+<trkpt lat="47.39859" lon="0.68062"/>
+<trkpt lat="47.39858" lon="0.68138"/>
+<trkpt lat="47.39869" lon="0.68320"/>
+<trkpt lat="47.39862" lon="0.68354"/>
+<trkpt lat="47.39853" lon="0.68357"/>
+<trkpt lat="47.39843" lon="0.68338"/>
+<trkpt lat="47.39838" lon="0.68168"/>
+<trkpt lat="47.39822" lon="0.68060"/>
+<trkpt lat="47.39822" lon="0.67960"/>
+<trkpt lat="47.39795" lon="0.67833"/>
+<trkpt lat="47.39779" lon="0.67723"/>
+<trkpt lat="47.39780" lon="0.67683"/>
+<trkpt lat="47.39808" lon="0.67688"/>
+<trkpt lat="47.39819" lon="0.67652"/>
+<trkpt lat="47.39811" lon="0.67609"/>
+<trkpt lat="47.39599" lon="0.67713"/>
+<trkpt lat="47.39627" lon="0.67842"/>
+<trkpt lat="47.39636" lon="0.67838"/>
+<trkpt lat="47.39670" lon="0.67986"/>
+<trkpt lat="47.39676" lon="0.67944"/>
+<trkpt lat="47.39671" lon="0.67878"/>
+<trkpt lat="47.39647" lon="0.67885"/>
+</trkseg></trk>
+</gpx>

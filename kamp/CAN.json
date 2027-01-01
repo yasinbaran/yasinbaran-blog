@@ -38,5 +38,11 @@
 {"name": "Island View Beach Regional Park Campground", "kind": "Kamp ve karavan", "at": [48.57536, -123.36845], "near": {"Victoria (Kanada)": 16.7}, "yol": {"Victoria (Kanada)": 20.5}},
 {"name": "Pedder Bay RV Park", "kind": "Karavan", "at": [48.34899, -123.57317], "near": {"Victoria (Kanada)": 17.4}, "yol": {"Victoria (Kanada)": 29.2}},
 {"name": "Calgary West Campground", "kind": "Karavan", "at": [51.08368, -114.24017], "near": {"Calgary": 13.0}, "yol": {"Calgary": 16.0}},
-{"name": "Mountainview Camping", "kind": "Kamp ve karavan", "at": [51.06908, -113.86382], "near": {"Calgary": 14.2}, "yol": {"Calgary": 16.8}}
+{"name": "Mountainview Camping", "kind": "Kamp ve karavan", "at": [51.06908, -113.86382], "near": {"Calgary": 14.2}, "yol": {"Calgary": 16.8}},
+{"name": "Shubie Park Campground", "kind": "Kamp ve karavan", "at": [44.70631, -63.55368], "near": {"Halifax": 6.9}, "yol": {"Halifax": 10.9}},
+{"name": "Woodhaven Park Campground", "kind": "Kamp ve karavan", "at": [44.73542, -63.76596], "near": {"Halifax": 18.2}, "yol": {"Halifax": 23.3}},
+{"name": "Riverside Resort Campground", "kind": "Kamp", "at": [50.13834, -122.94949], "near": {"Whistler": 2.3}, "yol": {"Whistler": 2.8}},
+{"name": "Cal Cheak North Camp", "kind": "Kamp ve karavan", "at": [50.06437, -123.09491], "near": {"Whistler": 11.6}, "yol": {"Whistler": 16.4}},
+{"name": "Cal Cheak South Camp", "kind": "Kamp ve karavan", "at": [50.05947, -123.10068], "near": {"Whistler": 12.2}, "yol": {"Whistler": 16.5}},
+{"name": "Cal Cheak Callaghan Camp", "kind": "Kamp ve karavan", "at": [50.0639, -123.09993], "near": {"Whistler": 11.9}, "yol": {"Whistler": 15.9}}
 ]

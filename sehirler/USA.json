@@ -5118,5 +5118,1245 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Sedona",
+  "about": "Kızıl kaya kuleleri, patikaları ve sanat galerileriyle Arizona’nın çöl kasabası.",
+  "tour": [
+   "Sedona Sanat Merkezi",
+   "Tlaquepaque Sanat Köyü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sedona Sanat Merkezi",
+      34.87239,
+      -111.757619,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kutsal Haç Şapeli, Sedona",
+      34.831989,
+      -111.766758,
+      "İbadethane · Cathedral Rock ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Sedona Miras Müzesi",
+      34.878293,
+      -111.762725,
+      "Müze · Sedona Sanat Merkezi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Tlaquepaque Sanat Köyü",
+      34.862089,
+      -111.763044,
+      "Gezi noktası · Sedona Sanat Merkezi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Palatki Kaya Evleri",
+      34.915974,
+      -111.902215,
+      "Tarihî kalıntılar · Boynton Kanyonu ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Honanki Kaya Evleri",
+      34.936784,
+      -111.934413,
+      "Tarihî kalıntılar · Boynton Kanyonu ile arası arabayla 14,1 km."
+     ],
+     [
+      "Amitabha Stupası",
+      34.87557,
+      -111.808276,
+      "İbadethane · Sedona Sanat Merkezi ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Montezuma Kalesi",
+      34.613088,
+      -111.836666,
+      "Tarihî kalıntılar · Cathedral Rock ile arası arabayla 36,9 km."
+     ],
+     [
+      "Tuzigoot Ulusal Anıtı",
+      34.773396,
+      -112.028769,
+      "Tarihî kalıntılar · Boynton Kanyonu ile arası arabayla 39,9 km."
+     ],
+     [
+      "Midgley Köprüsü",
+      34.885351,
+      -111.742444,
+      "Tarihî yapı · Sedona Sanat Merkezi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Jerome Eyalet Tarih Parkı",
+      34.75397,
+      -112.11118,
+      "Müze · Cathedral Rock ile arası arabayla 52,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Elote Cafe",
+      34.871965,
+      -111.760891,
+      "Restoran · Sedona Sanat Merkezi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Sound Bites Grill",
+      34.866855,
+      -111.762877,
+      "Restoran · Sedona Sanat Merkezi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Javelina Cantina",
+      34.859214,
+      -111.762467,
+      "Restoran · Sedona Sanat Merkezi ile arası yürüyerek 8,9 km."
+     ],
+     [
+      "Heartline Cafe",
+      34.863585,
+      -111.788626,
+      "Restoran · Sedona Sanat Merkezi ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Canyon Breeze",
+      34.870616,
+      -111.759851,
+      "Restoran · Sedona Sanat Merkezi ile arası yürüyerek 290 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Black Cow Cafe",
+      34.869431,
+      -111.761402,
+      "Dondurmacı · Sedona Sanat Merkezi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Trailhead Tea",
+      34.863828,
+      -111.763457,
+      "Kafe · Sedona Sanat Merkezi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Black Potion",
+      34.855887,
+      -111.763687,
+      "Kafe · Sedona Sanat Merkezi ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "How Sweet Is It",
+      34.862347,
+      -111.763673,
+      "Şekerleme dükkânı · Sedona Sanat Merkezi ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cathedral Rock",
+      34.819315,
+      -111.791883,
+      "Doğa alanı · Sedona Sanat Merkezi ile arası arabayla 7,7 km."
+     ],
+     [
+      "Airport Mesa Seyir Noktası",
+      34.855804,
+      -111.779123,
+      "Seyir noktası · Sedona Sanat Merkezi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Şeytan Köprüsü, Sedona",
+      34.897663,
+      -111.807711,
+      "Tarihî yapı · Boynton Kanyonu ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Bell Rock",
+      34.800297,
+      -111.764598,
+      "Tepe · Cathedral Rock ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Courthouse Butte",
+      34.802796,
+      -111.754599,
+      "Tepe · Cathedral Rock ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Boynton Kanyonu",
+      34.911742,
+      -111.848234,
+      "Doğa alanı · Sedona Sanat Merkezi ile arası arabayla 14,0 km."
+     ],
+     [
+      "Birthing Mağarası",
+      34.913037,
+      -111.836172,
+      "Mağara · Boynton Kanyonu ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Yedi Kutsal Havuz",
+      34.890224,
+      -111.785865,
+      "Doğa alanı · Sedona Sanat Merkezi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Snoopy Kayası",
+      34.860276,
+      -111.751611,
+      "Tepe · Sedona Sanat Merkezi ile arası yürüyerek 9,8 km."
+     ],
+     [
+      "Oak Creek Seyir Noktası",
+      34.885214,
+      -111.741788,
+      "Seyir noktası · Sedona Sanat Merkezi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Fay Kanyonu Kemeri",
+      34.90968,
+      -111.861327,
+      "Doğa alanı · Boynton Kanyonu ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Chicken Point",
+      34.829027,
+      -111.754802,
+      "Seyir noktası · Cathedral Rock ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Yavapai Seyir Noktası",
+      34.805139,
+      -111.771188,
+      "Seyir noktası · Cathedral Rock ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Soldier Pass Mağarası",
+      34.900756,
+      -111.78558,
+      "Mağara · Sedona Sanat Merkezi ile arası yürüyerek 6,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Slide Rock Eyalet Parkı",
+      34.943846,
+      -111.753193,
+      "Park · Sedona Sanat Merkezi ile arası arabayla 11,0 km."
+     ],
+     [
+      "Red Rock Eyalet Parkı",
+      34.810282,
+      -111.828044,
+      "Doğa alanı · Cathedral Rock ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Crescent Moon Parkı",
+      34.826216,
+      -111.807139,
+      "Park · Cathedral Rock ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "West Fork Yolu, Oak Creek",
+      34.999622,
+      -111.756199,
+      "Doğa alanı · Sedona Sanat Merkezi ile kuş uçuşu yaklaşık 14,1 km mesafede."
+     ],
+     [
+      "Jordan Tarihî Parkı",
+      34.878419,
+      -111.762077,
+      "Park · Sedona Sanat Merkezi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Posse Grounds Parkı",
+      34.870882,
+      -111.78545,
+      "Park · Sedona Sanat Merkezi ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Shops at Hyatt Piñon Pointe",
+      34.867352,
+      -111.762445,
+      "Alışveriş merkezi · Sedona Sanat Merkezi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Hummingbird House",
+      34.864362,
+      -111.764927,
+      "Hediyelik eşya · Sedona Sanat Merkezi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Crazy Tony’s Uptown Market",
+      34.868396,
+      -111.762052,
+      "Hediyelik eşya · Sedona Sanat Merkezi ile arası yürüyerek 660 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Salt Lake City",
+  "about": "Mormon tapınağı, tuz gölü ve yarım saat uzaklıktaki kayak pistleriyle Utah’ın başkenti.",
+  "tour": [
+   "Tapınak Meydanı",
+   "Utah Eyalet Meclisi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Tapınak Meydanı",
+      40.77043,
+      -111.892534,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Salt Lake Tapınağı",
+      40.770736,
+      -111.891914,
+      "İbadethane · Tapınak Meydanı ile arası yürüyerek 270 m."
+     ],
+     [
+      "Salt Lake Tabernacle",
+      40.770432,
+      -111.893121,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 80 m."
+     ],
+     [
+      "Utah Eyalet Meclisi",
+      40.777409,
+      -111.888218,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Utah Doğa Tarihi Müzesi",
+      40.76413,
+      -111.82271,
+      "Müze · This Is the Place Tarih Parkı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Kilise Tarihi Müzesi",
+      40.770914,
+      -111.894428,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 240 m."
+     ],
+     [
+      "Beehive House",
+      40.769704,
+      -111.888644,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 470 m."
+     ],
+     [
+      "Madeleine Katedrali",
+      40.769892,
+      -111.881725,
+      "İbadethane · Tapınak Meydanı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Salt Lake City Belediye Binası",
+      40.759563,
+      -111.886796,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Utah Güzel Sanatlar Müzesi",
+      40.760243,
+      -111.84317,
+      "Müze · This Is the Place Tarih Parkı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Utah Çağdaş Sanat Müzesi",
+      40.76819,
+      -111.894389,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 410 m."
+     ],
+     [
+      "Öncüler Anıt Müzesi",
+      40.776695,
+      -111.891137,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 810 m."
+     ],
+     [
+      "Rio Grande Garı",
+      40.762807,
+      -111.904606,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Clark Planetaryumu",
+      40.766706,
+      -111.903143,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Aile Tarihi Kütüphanesi",
+      40.770189,
+      -111.89449,
+      "Gezi noktası · Tapınak Meydanı ile arası yürüyerek 340 m."
+     ],
+     [
+      "Lion House",
+      40.769784,
+      -111.888995,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 420 m."
+     ],
+     [
+      "Utah Vali Konağı",
+      40.769797,
+      -111.874088,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Konferans Merkezi, Salt Lake City",
+      40.772762,
+      -111.892409,
+      "Gezi noktası · Tapınak Meydanı ile arası yürüyerek 470 m."
+     ],
+     [
+      "Joseph Smith Anıt Binası",
+      40.769887,
+      -111.890512,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 380 m."
+     ],
+     [
+      "Salt Lake City Merkez Kütüphanesi",
+      40.759773,
+      -111.884699,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "This Is the Place Tarih Parkı",
+      40.753825,
+      -111.817065,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 8,6 km."
+     ],
+     [
+      "Fort Douglas Askerî Müzesi",
+      40.763899,
+      -111.83264,
+      "Müze · This Is the Place Tarih Parkı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Discovery Gateway Çocuk Müzesi",
+      40.767397,
+      -111.903884,
+      "Müze · Tapınak Meydanı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Union Pacific Garı",
+      40.769387,
+      -111.902967,
+      "Tarihî yapı · Tapınak Meydanı ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Copper Onion",
+      40.76306,
+      -111.887169,
+      "Restoran · Tapınak Meydanı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Takashi",
+      40.761883,
+      -111.891819,
+      "Restoran · Tapınak Meydanı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Red Iguana",
+      40.771852,
+      -111.912487,
+      "Restoran · Tapınak Meydanı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Eva",
+      40.762293,
+      -111.890825,
+      "Restoran · Tapınak Meydanı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Himalayan Kitchen",
+      40.761262,
+      -111.888525,
+      "Restoran · Tapınak Meydanı ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Rose Establishment",
+      40.764092,
+      -111.902231,
+      "Kafe · Tapınak Meydanı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Éclair",
+      40.768525,
+      -111.889848,
+      "Fırın · Tapınak Meydanı ile arası yürüyerek 480 m."
+     ],
+     [
+      "Beans & Brews Coffee House",
+      40.763113,
+      -111.888548,
+      "Kafe · Tapınak Meydanı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Crave",
+      40.755863,
+      -111.890781,
+      "Fırın · Tapınak Meydanı ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ensign Tepesi",
+      40.794374,
+      -111.890656,
+      "Tepe · Tapınak Meydanı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Antelope Adası",
+      40.972408,
+      -112.211243,
+      "Doğa alanı · Tapınak Meydanı ile kuş uçuşu yaklaşık 34,9 km mesafede."
+     ],
+     [
+      "Büyük Tuz Gölü Kıyı Parkı",
+      40.733033,
+      -112.208803,
+      "Park · Tapınak Meydanı ile arası arabayla 30,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Liberty Parkı",
+      40.745726,
+      -111.874037,
+      "Park · Tapınak Meydanı ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Red Butte Bahçesi",
+      40.768544,
+      -111.821396,
+      "Bahçe · This Is the Place Tarih Parkı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Gilgal Heykel Bahçesi",
+      40.759248,
+      -111.869445,
+      "Bahçe · Tapınak Meydanı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Hogle Hayvanat Bahçesi",
+      40.749674,
+      -111.816159,
+      "Hayvanat bahçesi · This Is the Place Tarih Parkı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Memory Grove Parkı",
+      40.777231,
+      -111.88483,
+      "Park · Tapınak Meydanı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Tracy Kuş Parkı",
+      40.743027,
+      -111.875121,
+      "Hayvanat bahçesi · Tapınak Meydanı ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Uluslararası Barış Bahçeleri",
+      40.747675,
+      -111.920618,
+      "Bahçe · Tapınak Meydanı ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Sugar House Parkı",
+      40.722613,
+      -111.848383,
+      "Park · This Is the Place Tarih Parkı ile arası yürüyerek 6,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "City Creek Center",
+      40.768299,
+      -111.891402,
+      "Alışveriş merkezi · Tapınak Meydanı ile arası yürüyerek 340 m."
+     ],
+     [
+      "Ken Sanders Rare Books",
+      40.758981,
+      -111.884858,
+      "Kitapçı · Tapınak Meydanı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Trolley Square",
+      40.757394,
+      -111.872533,
+      "Alışveriş merkezi · Tapınak Meydanı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "The Gateway",
+      40.767835,
+      -111.903843,
+      "Alışveriş merkezi · Tapınak Meydanı ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Key West",
+  "about": "Hemingway’in evi, ahşap konakları ve gün batımı kutlamalarıyla Florida adalarının son durağı.",
+  "tour": [
+   "Hemingway Evi",
+   "Key West Deniz Feneri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Hemingway Evi",
+      24.551198,
+      -81.800609,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Key West Deniz Feneri",
+      24.550628,
+      -81.800876,
+      "Deniz feneri · Hemingway Evi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Truman’ın Küçük Beyaz Sarayı",
+      24.556244,
+      -81.806898,
+      "Müze · Hemingway Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "En Güney Nokta Anıtı",
+      24.546511,
+      -81.797496,
+      "Anıt · Hemingway Evi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Mel Fisher Denizcilik Müzesi",
+      24.557941,
+      -81.806318,
+      "Müze · Hemingway Evi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Key West Sanat ve Tarih Müzesi (Gümrük Binası)",
+      24.558345,
+      -81.806941,
+      "Müze · Hemingway Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Audubon Evi ve Tropik Bahçesi",
+      24.558331,
+      -81.806081,
+      "Müze · Hemingway Evi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Batık Hazineleri Müzesi",
+      24.559049,
+      -81.806869,
+      "Müze · Hemingway Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "En Eski Ev Müzesi, Key West",
+      24.557324,
+      -81.804062,
+      "Müze · Hemingway Evi ile arası yürüyerek 930 m."
+     ],
+     [
+      "USCGC Ingham Müze Gemisi",
+      24.552212,
+      -81.807752,
+      "Müze · Hemingway Evi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Fort East Martello Müzesi",
+      24.552228,
+      -81.754828,
+      "Müze · Hemingway Evi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Key West Akvaryumu",
+      24.559074,
+      -81.80732,
+      "Müze · Hemingway Evi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Denizyıldızı Meryem Bazilikası",
+      24.553081,
+      -81.795451,
+      "İbadethane · Hemingway Evi ile arası yürüyerek 740 m."
+     ],
+     [
+      "Kelebek Serası, Key West",
+      24.547532,
+      -81.796932,
+      "Gezi noktası · Hemingway Evi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Key West Mezarlığı",
+      24.55652,
+      -81.794882,
+      "Gezi noktası · Hemingway Evi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Tennessee Williams Müzesi",
+      24.551492,
+      -81.798875,
+      "Müze · Hemingway Evi ile arası yürüyerek 290 m."
+     ],
+     [
+      "West Martello Kulesi Bahçesi",
+      24.547178,
+      -81.786067,
+      "Bahçe · Hemingway Evi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "San Carlos Enstitüsü",
+      24.555253,
+      -81.802631,
+      "Tarihî yapı · Hemingway Evi ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Blue Heaven",
+      24.551726,
+      -81.802762,
+      "Restoran · Hemingway Evi ile arası yürüyerek 300 m."
+     ],
+     [
+      "El Siboney",
+      24.552136,
+      -81.792838,
+      "Restoran · Hemingway Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Louie’s Backyard",
+      24.54736,
+      -81.792841,
+      "Restoran · Hemingway Evi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Sloppy Joe’s Bar",
+      24.559111,
+      -81.804957,
+      "Restoran · Hemingway Evi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Seven Fish",
+      24.553384,
+      -81.797557,
+      "Restoran · Hemingway Evi ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kermit’s Key Lime Shoppe",
+      24.560451,
+      -81.802768,
+      "Şekerleme dükkânı · Hemingway Evi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Cafelito",
+      24.550033,
+      -81.796835,
+      "Kafe · Hemingway Evi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Sandy’s Cafe",
+      24.555223,
+      -81.790792,
+      "Kafe · Hemingway Evi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "The Conch and the Cuban",
+      24.548045,
+      -81.795295,
+      "Kafe · Hemingway Evi ile arası yürüyerek 890 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mallory Meydanı",
+      24.559846,
+      -81.807634,
+      "Seyir noktası · Hemingway Evi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Smathers Plajı",
+      24.551439,
+      -81.771056,
+      "Plaj · Hemingway Evi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Higgs Plajı",
+      24.5472,
+      -81.785481,
+      "Plaj · Hemingway Evi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "South Plajı, Key West",
+      24.546988,
+      -81.795624,
+      "Plaj · Hemingway Evi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Sıfırıncı Mil Tabelası",
+      24.555281,
+      -81.804025,
+      "Seyir noktası · Hemingway Evi ile arası yürüyerek 600 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Fort Zachary Taylor",
+      24.546596,
+      -81.810521,
+      "Park · Hemingway Evi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Key West Tropik Ormanı ve Botanik Bahçesi",
+      24.575097,
+      -81.748326,
+      "Bahçe · Hemingway Evi ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Nancy Forrester’ın Gizli Bahçesi",
+      24.556619,
+      -81.800461,
+      "Bahçe · Hemingway Evi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Truman Kıyı Parkı",
+      24.551741,
+      -81.806866,
+      "Park · Hemingway Evi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Bayview Parkı",
+      24.556941,
+      -81.788816,
+      "Park · Hemingway Evi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mallory Meydanı Dükkânları",
+      24.558795,
+      -81.807059,
+      "Alışveriş · Hemingway Evi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Key West Pottery",
+      24.549237,
+      -81.797749,
+      "Hediyelik eşya · Hemingway Evi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Mel Fisher’s Treasures",
+      24.554558,
+      -81.801604,
+      "Hediyelik eşya · Hemingway Evi ile arası yürüyerek 530 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santa Fe",
+  "about": "Kerpiç mimarisi, Georgia O’Keeffe’i ve yüzlerce galerisiyle New Mexico’nun yüksek başkenti.",
+  "tour": [
+   "Valiler Sarayı",
+   "Georgia O’Keeffe Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Valiler Sarayı",
+      35.687919,
+      -105.938146,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Georgia O’Keeffe Müzesi",
+      35.689177,
+      -105.941178,
+      "Müze · Valiler Sarayı ile arası yürüyerek 470 m."
+     ],
+     [
+      "Loretto Şapeli",
+      35.685623,
+      -105.93754,
+      "Müze · Valiler Sarayı ile arası yürüyerek 400 m."
+     ],
+     [
+      "Assisili Aziz Francis Katedrali, Santa Fe",
+      35.686489,
+      -105.936144,
+      "İbadethane · Valiler Sarayı ile arası yürüyerek 410 m."
+     ],
+     [
+      "San Miguel Şapeli, Santa Fe",
+      35.683456,
+      -105.937569,
+      "İbadethane · Valiler Sarayı ile arası yürüyerek 650 m."
+     ],
+     [
+      "New Mexico Sanat Müzesi",
+      35.688248,
+      -105.939125,
+      "Müze · Valiler Sarayı ile arası yürüyerek 130 m."
+     ],
+     [
+      "New Mexico Tarih Müzesi",
+      35.688291,
+      -105.938018,
+      "Müze · Valiler Sarayı ile arası yürüyerek 40 m."
+     ],
+     [
+      "Uluslararası Halk Sanatları Müzesi",
+      35.664057,
+      -105.926534,
+      "Müze · Valiler Sarayı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Kızılderili Sanatları ve Kültürü Müzesi",
+      35.665089,
+      -105.924845,
+      "Müze · Valiler Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Wheelwright Müzesi",
+      35.662762,
+      -105.927022,
+      "Müze · Valiler Sarayı ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "İspanyol Sömürge Sanatı Müzesi",
+      35.66606,
+      -105.924127,
+      "Müze · Valiler Sarayı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Çağdaş Yerli Sanatları Müzesi",
+      35.687061,
+      -105.937046,
+      "Müze · Valiler Sarayı ile arası yürüyerek 300 m."
+     ],
+     [
+      "New Mexico Eyalet Meclisi",
+      35.682899,
+      -105.939301,
+      "Tarihî yapı · Valiler Sarayı ile arası yürüyerek 820 m."
+     ],
+     [
+      "En Eski Ev, Santa Fe",
+      35.683583,
+      -105.937421,
+      "Müze · Valiler Sarayı ile arası yürüyerek 660 m."
+     ],
+     [
+      "Guadalupe Tapınağı, Santa Fe",
+      35.686933,
+      -105.945127,
+      "İbadethane · Valiler Sarayı ile arası yürüyerek 880 m."
+     ],
+     [
+      "SITE Santa Fe Çağdaş Sanat Merkezi",
+      35.681332,
+      -105.949827,
+      "Müze · Valiler Sarayı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Meow Wolf Sanat Evi",
+      35.654648,
+      -105.996515,
+      "Müze · Valiler Sarayı ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Lensic Tiyatrosu",
+      35.6879,
+      -105.941065,
+      "Tiyatro · Valiler Sarayı ile arası yürüyerek 340 m."
+     ],
+     [
+      "Vladem Çağdaş Sanat Müzesi",
+      35.684684,
+      -105.946181,
+      "Müze · Valiler Sarayı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Santa Fe Tren İstasyonu",
+      35.671224,
+      -105.952731,
+      "Tarihî yapı · Valiler Sarayı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "New Mexico Askerî Müzesi",
+      35.673603,
+      -105.937105,
+      "Müze · Valiler Sarayı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Santa Fe Çocuk Müzesi",
+      35.673008,
+      -105.936943,
+      "Müze · Valiler Sarayı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Kırlangıçlar Çiftliği Açık Hava Müzesi",
+      35.57042,
+      -106.110736,
+      "Müze · Valiler Sarayı ile arası arabayla 25,1 km."
+     ],
+     [
+      "Kültür Müzesi, Santa Fe",
+      35.682483,
+      -105.94971,
+      "Müze · Valiler Sarayı ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cafe Pasqual’s",
+      35.686594,
+      -105.939652,
+      "Restoran · Valiler Sarayı ile arası yürüyerek 300 m."
+     ],
+     [
+      "The Shed",
+      35.687454,
+      -105.936991,
+      "Restoran · Valiler Sarayı ile arası yürüyerek 240 m."
+     ],
+     [
+      "Tia Sophia’s Restaurant",
+      35.687534,
+      -105.941036,
+      "Restoran · Valiler Sarayı ile arası yürüyerek 350 m."
+     ],
+     [
+      "Coyote Cafe",
+      35.686605,
+      -105.940539,
+      "Restoran · Valiler Sarayı ile arası yürüyerek 370 m."
+     ],
+     [
+      "La Fogata Grill",
+      35.687139,
+      -105.940208,
+      "Restoran · Valiler Sarayı ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kakawa Chocolate House",
+      35.681646,
+      -105.93462,
+      "Şekerleme dükkânı · Valiler Sarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "The French Pastry Shop",
+      35.686776,
+      -105.937775,
+      "Kafe · Valiler Sarayı ile arası yürüyerek 250 m."
+     ],
+     [
+      "Cafe des Artistes",
+      35.688805,
+      -105.938607,
+      "Kafe · Valiler Sarayı ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Şehitler Haçı Tepesi",
+      35.689543,
+      -105.932961,
+      "Anıt · Valiler Sarayı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Santa Fe Operası",
+      35.76404,
+      -105.947048,
+      "Tiyatro · Valiler Sarayı ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Santa Fe Kayak Merkezi",
+      35.791175,
+      -105.790229,
+      "Gezi noktası · Valiler Sarayı ile kuş uçuşu yaklaşık 17,6 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Santa Fe Plaza",
+      35.687421,
+      -105.938531,
+      "Park · Valiler Sarayı ile arası yürüyerek 140 m."
+     ],
+     [
+      "Santa Fe Botanik Bahçesi",
+      35.665679,
+      -105.927026,
+      "Bahçe · Valiler Sarayı ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Katedral Parkı, Santa Fe",
+      35.686963,
+      -105.936221,
+      "Park · Valiler Sarayı ile arası yürüyerek 350 m."
+     ],
+     [
+      "Railyard Parkı",
+      35.680168,
+      -105.95044,
+      "Park · Valiler Sarayı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Thomas Macaione Parkı",
+      35.688078,
+      -105.933197,
+      "Park · Valiler Sarayı ile arası yürüyerek 670 m."
+     ],
+     [
+      "Randall Davey Audubon Merkezi",
+      35.689539,
+      -105.888535,
+      "Doğa alanı · Valiler Sarayı ile arası yürüyerek 5,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Canyon Road Galerileri",
+      35.679075,
+      -105.913461,
+      "Sanat galerisi · Valiler Sarayı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Santa Fe Çiftçi Pazarı",
+      35.68212,
+      -105.949161,
+      "Pazar · Valiler Sarayı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Doodlet’s Gift Shop",
+      35.686626,
+      -105.939838,
+      "Hediyelik eşya · Valiler Sarayı ile arası yürüyerek 300 m."
+     ],
+     [
+      "Collected Works",
+      35.68675,
+      -105.941007,
+      "Kitapçı · Valiler Sarayı ile arası yürüyerek 400 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

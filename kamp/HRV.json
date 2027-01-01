@@ -39,5 +39,7 @@
 {"name": "Camp Vira", "kind": "Kamp ve karavan", "at": [43.19172, 16.43064], "near": {"Hvar": 2.3}, "yol": {"Hvar": 4.4}},
 {"name": "Camp Mala Milna", "kind": "Kamp", "at": [43.16245, 16.48527], "near": {"Hvar": 3.6}, "yol": {"Hvar": 5.4}},
 {"name": "Kamp Lili", "kind": "Kamp", "at": [43.13155, 16.61242], "near": {"Hvar": 14.5}, "yol": {"Hvar": 20.0}},
-{"name": "Auto Camp Paklina", "kind": "Kamp", "at": [43.12636, 16.64417], "near": {"Hvar": 17.1}, "yol": {"Hvar": 22.8}}
+{"name": "Auto Camp Paklina", "kind": "Kamp", "at": [43.12636, 16.64417], "near": {"Hvar": 17.1}, "yol": {"Hvar": 22.8}},
+{"name": "Kamp Vrbovica", "kind": "Kamp", "at": [42.96116, 17.10214], "near": {"Korčula": 2.8}, "yol": {"Korčula": 6.0}},
+{"name": "Autocamp Oskorušica", "kind": "Kamp ve karavan", "at": [42.96726, 17.07351], "near": {"Korčula": 5.1}, "yol": {"Korčula": 9.2}}
 ]

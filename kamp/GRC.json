@@ -36,5 +36,9 @@
 {"name": "Koula Camping", "kind": "Kamp ve karavan", "at": [37.09141, 25.15726], "near": {"Paros": 0.8}, "yol": {"Paros": 1.2}},
 {"name": "Krios Beach Camping", "kind": "Kamp ve karavan", "at": [37.0958, 25.14472], "near": {"Paros": 1.6}, "yol": {"Paros": 3.3}},
 {"name": "Camping Antiparos", "kind": "Kamp ve karavan", "at": [37.04829, 25.08181], "near": {"Paros": 7.7}, "yol": {"Paros": 10.8}},
-{"name": "Camping Santa Maria", "kind": "Kamp", "at": [37.13049, 25.27631], "near": {"Paros": 11.8}, "yol": {"Paros": 14.3}}
+{"name": "Camping Santa Maria", "kind": "Kamp", "at": [37.13049, 25.27631], "near": {"Paros": 11.8}, "yol": {"Paros": 14.3}},
+{"name": "Camping Batis", "kind": "Kamp", "at": [40.91535, 24.37761], "near": {"Kavala": 3.4}, "yol": {"Kavala": 5.1}},
+{"name": "Camping Alexandros", "kind": "Kamp", "at": [40.95883, 24.51611], "near": {"Kavala": 9.5}, "yol": {"Kavala": 11.7}},
+{"name": "Camping Paradiso, Kavala", "kind": "Kamp", "at": [40.87029, 24.31339], "near": {"Kavala": 10.7}, "yol": {"Kavala": 19.5}},
+{"name": "Camping Milos Achivadolimni", "kind": "Kamp ve karavan", "at": [36.68747, 24.44873], "near": {"Milos": 5.5}, "yol": {"Milos": 7.8}}
 ]

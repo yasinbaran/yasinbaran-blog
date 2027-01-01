@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>GrenzRouten: Route 7 – Orsbach</name><desc>Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>GrenzRouten: Route 7 – Orsbach</name><src>https://www.openstreetmap.org/relation/1434387</src><trkseg>
+<trkpt lat="50.79928" lon="5.99624"/>
+<trkpt lat="50.79830" lon="5.99611"/>
+<trkpt lat="50.79805" lon="5.99632"/>
+<trkpt lat="50.79768" lon="5.99687"/>
+<trkpt lat="50.79742" lon="5.99612"/>
+<trkpt lat="50.79661" lon="5.99540"/>
+<trkpt lat="50.79577" lon="5.99505"/>
+<trkpt lat="50.79527" lon="5.99533"/>
+<trkpt lat="50.79601" lon="5.99238"/>
+<trkpt lat="50.79606" lon="5.99231"/>
+<trkpt lat="50.79648" lon="5.99243"/>
+<trkpt lat="50.79399" lon="5.99032"/>
+<trkpt lat="50.79407" lon="5.98863"/>
+<trkpt lat="50.79503" lon="5.98460"/>
+<trkpt lat="50.79525" lon="5.98313"/>
+<trkpt lat="50.79560" lon="5.98148"/>
+<trkpt lat="50.79647" lon="5.97967"/>
+<trkpt lat="50.79803" lon="5.97679"/>
+<trkpt lat="50.79805" lon="5.97512"/>
+<trkpt lat="50.79824" lon="5.97504"/>
+<trkpt lat="50.79847" lon="5.97516"/>
+<trkpt lat="50.79929" lon="5.97521"/>
+<trkpt lat="50.80110" lon="5.97562"/>
+<trkpt lat="50.80190" lon="5.97561"/>
+<trkpt lat="50.80231" lon="5.97572"/>
+<trkpt lat="50.80279" lon="5.97604"/>
+<trkpt lat="50.80364" lon="5.97692"/>
+<trkpt lat="50.80506" lon="5.97789"/>
+<trkpt lat="50.80863" lon="5.98120"/>
+<trkpt lat="50.80879" lon="5.98172"/>
+<trkpt lat="50.80914" lon="5.98249"/>
+<trkpt lat="50.81027" lon="5.98447"/>
+<trkpt lat="50.81062" lon="5.98549"/>
+<trkpt lat="50.80998" lon="5.98681"/>
+<trkpt lat="50.80898" lon="5.98938"/>
+<trkpt lat="50.80876" lon="5.98920"/>
+<trkpt lat="50.80789" lon="5.99101"/>
+<trkpt lat="50.80694" lon="5.99232"/>
+<trkpt lat="50.80649" lon="5.99307"/>
+<trkpt lat="50.80395" lon="5.99877"/>
+<trkpt lat="50.80331" lon="5.99835"/>
+<trkpt lat="50.80248" lon="5.99759"/>
+<trkpt lat="50.80172" lon="5.99883"/>
+<trkpt lat="50.80022" lon="6.00071"/>
+<trkpt lat="50.80020" lon="5.99994"/>
+<trkpt lat="50.80008" lon="5.99888"/>
+<trkpt lat="50.79966" lon="5.99766"/>
+<trkpt lat="50.79969" lon="5.99698"/>
+<trkpt lat="50.79928" lon="5.99624"/>
+</trkseg></trk>
+</gpx>

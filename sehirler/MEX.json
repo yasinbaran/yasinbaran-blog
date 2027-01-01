@@ -2424,5 +2424,291 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Cabo San Lucas",
+  "about": "Çöl ile iki denizin buluştuğu, kaya kemeri ve balinalarıyla Baja California’nın ucu.",
+  "tour": [
+   "Amelia Wilkes Meydanı",
+   "Cabo San Lucas Doğa Tarihi Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Amelia Wilkes Meydanı",
+      22.882716,
+      -109.914461,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Cabo San Lucas Kemeri (El Arco)",
+      22.876024,
+      -109.894564,
+      "Doğa alanı · Marinadan tekneyle gidilir."
+     ],
+     [
+      "Cabo San Lucas Doğa Tarihi Müzesi",
+      22.882915,
+      -109.914681,
+      "Müze · Amelia Wilkes Meydanı ile arası yürüyerek 30 m."
+     ],
+     [
+      "San Lucas Kilisesi",
+      22.881815,
+      -109.914503,
+      "İbadethane · Amelia Wilkes Meydanı ile arası yürüyerek 180 m."
+     ],
+     [
+      "Cabo Falso Feneri",
+      22.87379,
+      -109.964051,
+      "Deniz feneri · Amelia Wilkes Meydanı ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Otoyol 1 Başlangıç Anıtı",
+      22.883083,
+      -109.914478,
+      "Anıt · Amelia Wilkes Meydanı ile arası yürüyerek 50 m."
+     ],
+     [
+      "San José del Cabo Misyonu",
+      23.062133,
+      -109.695838,
+      "İbadethane · Wirikuta Kaktüs Bahçesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "San José del Cabo Sanat Mahallesi",
+      23.055158,
+      -109.693956,
+      "Gezi noktası · Wirikuta Kaktüs Bahçesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Cabo Marina Yunus Merkezi",
+      22.878607,
+      -109.910643,
+      "Gezi noktası · Amelia Wilkes Meydanı ile arası yürüyerek 720 m."
+     ],
+     [
+      "Wirikuta Kaktüs Bahçesi",
+      23.050869,
+      -109.695838,
+      "Müze · Amelia Wilkes Meydanı ile arası arabayla 32,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Office on the Beach",
+      22.887048,
+      -109.904955,
+      "Restoran · Amelia Wilkes Meydanı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Las Guacamayas",
+      22.893573,
+      -109.915517,
+      "Restoran · Amelia Wilkes Meydanı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "La Fondita",
+      22.888505,
+      -109.911368,
+      "Restoran · Amelia Wilkes Meydanı ile arası yürüyerek 890 m."
+     ],
+     [
+      "Mariscos Mocambo",
+      22.889205,
+      -109.911562,
+      "Restoran · Amelia Wilkes Meydanı ile arası yürüyerek 990 m."
+     ],
+     [
+      "Tropical Kitchen",
+      22.890142,
+      -109.914425,
+      "Restoran · Amelia Wilkes Meydanı ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Cabo",
+      22.892948,
+      -109.914203,
+      "Kafe · Amelia Wilkes Meydanı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Cabo Coffee Company",
+      22.882451,
+      -109.914701,
+      "Kafe · Amelia Wilkes Meydanı ile arası yürüyerek 190 m."
+     ],
+     [
+      "Gourmet Express",
+      22.893513,
+      -109.914573,
+      "Kafe · Amelia Wilkes Meydanı ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "El Médano Plajı",
+      22.896912,
+      -109.886552,
+      "Plaj · Amelia Wilkes Meydanı ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Boşanma Plajı",
+      22.875714,
+      -109.897848,
+      "Plaj · Marinadan tekneyle gidilir."
+     ],
+     [
+      "Âşıklar Plajı",
+      22.876529,
+      -109.896404,
+      "Plaj · Marinadan tekneyle gidilir."
+     ],
+     [
+      "Santa María Plajı",
+      22.929892,
+      -109.815852,
+      "Plaj · Amelia Wilkes Meydanı ile arası arabayla 13,7 km."
+     ],
+     [
+      "Chileno Plajı",
+      22.949919,
+      -109.807029,
+      "Plaj · Wirikuta Kaktüs Bahçesi ile arası arabayla 18,9 km."
+     ],
+     [
+      "Monumentos Plajı",
+      22.898294,
+      -109.870425,
+      "Plaj · Amelia Wilkes Meydanı ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Las Viudas Plajı",
+      22.92303,
+      -109.823474,
+      "Plaj · Santa María Plajı ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Costa Azul Plajı",
+      23.031569,
+      -109.712765,
+      "Plaj · Wirikuta Kaktüs Bahçesi ile arası arabayla 4,7 km."
+     ],
+     [
+      "Palmilla Plajı",
+      23.013644,
+      -109.717212,
+      "Plaj · Wirikuta Kaktüs Bahçesi ile arası arabayla 7,3 km."
+     ],
+     [
+      "Acapulquito Plajı",
+      23.024037,
+      -109.716036,
+      "Plaj · Wirikuta Kaktüs Bahçesi ile arası arabayla 7,7 km."
+     ],
+     [
+      "Pedregal Plajı",
+      22.872401,
+      -109.927513,
+      "Plaj · Amelia Wilkes Meydanı ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Cabo San Lucas Marinası",
+      22.882514,
+      -109.9105,
+      "Liman · Amelia Wilkes Meydanı ile arası yürüyerek 560 m."
+     ],
+     [
+      "Cerro del Timbre Tepesi",
+      22.885723,
+      -109.913559,
+      "Seyir noktası · Amelia Wilkes Meydanı ile arası yürüyerek 620 m."
+     ],
+     [
+      "El Encanto Plajı",
+      22.903482,
+      -109.843257,
+      "Plaj · Amelia Wilkes Meydanı ile arası yürüyerek 9,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "El Arenal Parkı",
+      22.901189,
+      -109.915684,
+      "Park · Amelia Wilkes Meydanı ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "San José Lagünü",
+      23.054426,
+      -109.688659,
+      "Doğa alanı · Wirikuta Kaktüs Bahçesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "León Cota Meydanı",
+      22.896787,
+      -109.924528,
+      "Park · Amelia Wilkes Meydanı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Amakiri Parkı",
+      22.877246,
+      -109.935452,
+      "Park · Amelia Wilkes Meydanı ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Puerto Paraíso",
+      22.887083,
+      -109.909475,
+      "Alışveriş merkezi · Amelia Wilkes Meydanı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Luxury Avenue",
+      22.886194,
+      -109.908619,
+      "Alışveriş merkezi · Amelia Wilkes Meydanı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Papagallo’s El Sanatları Pazarı",
+      22.885328,
+      -109.912476,
+      "Pazar · Amelia Wilkes Meydanı ile arası yürüyerek 400 m."
+     ],
+     [
+      "Mariachi Meydanı",
+      22.883776,
+      -109.912714,
+      "Pazar · Amelia Wilkes Meydanı ile arası yürüyerek 290 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

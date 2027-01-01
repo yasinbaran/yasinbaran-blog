@@ -11,5 +11,8 @@
 {"name": "Franschhoek Camping", "kind": "Kamp ve karavan", "at": [-33.88028, 19.08227], "near": {"Stellenbosch": 21.6}, "yol": {"Stellenbosch": 27.5}},
 {"name": "Kuils River Caravan Park", "kind": "Kamp ve karavan", "at": [-33.94283, 18.69111], "near": {"Stellenbosch": 15.5}, "yol": {"Stellenbosch": 18.2}},
 {"name": "Kays Caravan Park", "kind": "Karavan", "at": [-34.10038, 18.82364], "near": {"Stellenbosch": 18.4}, "yol": {"Stellenbosch": 21.8}},
-{"name": "Winelands Camping", "kind": "Kamp", "at": [-33.73706, 18.8939], "near": {"Stellenbosch": 22.5}, "yol": {"Stellenbosch": 25.7}}
+{"name": "Winelands Camping", "kind": "Kamp", "at": [-33.73706, 18.8939], "near": {"Stellenbosch": 22.5}, "yol": {"Stellenbosch": 25.7}},
+{"name": "De Mond Caravan Park", "kind": "Karavan", "at": [-34.41467, 19.30117], "near": {"Hermanus": 5.4}, "yol": {"Hermanus": 6.4}},
+{"name": "Onrus Caravan Park", "kind": "Karavan", "at": [-34.4153, 19.17054], "near": {"Hermanus": 6.7}, "yol": {"Hermanus": 7.4}},
+{"name": "Hawston Caravan Park", "kind": "Kamp", "at": [-34.39617, 19.12777], "near": {"Hermanus": 10.9}, "yol": {"Hermanus": 12.8}}
 ]

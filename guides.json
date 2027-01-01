@@ -682,6 +682,10 @@
       {
         "city": "Delft",
         "count": 34
+      },
+      {
+        "city": "Leiden",
+        "count": 44
       }
     ],
     "routes": true,
@@ -1697,6 +1701,30 @@
           "Lefkes Köyü",
           "Paros Venedik Kalesi",
           "Paros Parkı"
+        ]
+      },
+      {
+        "city": "Kavala",
+        "count": 31,
+        "top": [
+          "Kavala Su Kemeri",
+          "Kavala Kalesi",
+          "İmaret, Kavala",
+          "Mehmet Ali Paşa’nın Evi",
+          "Filippi Antik Kenti",
+          "Kavala Arkeoloji Müzesi"
+        ]
+      },
+      {
+        "city": "Milos",
+        "count": 38,
+        "top": [
+          "Sarakiniko",
+          "Kleftiko",
+          "Klima Köyü",
+          "Plaka Venedik Kalesi",
+          "Milos Katakompları",
+          "Fyriplaka Plajı"
         ]
       }
     ],
@@ -3058,6 +3086,58 @@
           "Poetto Plajı",
           "Molentargius Parkı"
         ]
+      },
+      {
+        "city": "Siraküza",
+        "count": 33,
+        "top": [
+          "Siraküza Yunan Tiyatrosu",
+          "Dionysos’un Kulağı",
+          "Siraküza Katedrali",
+          "Aretusa Çeşmesi",
+          "Maniace Kalesi",
+          "Ortigia Pazarı"
+        ]
+      },
+      {
+        "city": "Sorrento",
+        "count": 33,
+        "top": [
+          "Tasso Meydanı",
+          "Villa Comunale Parkı, Sorrento",
+          "San Francesco Manastırı, Sorrento",
+          "Marina Grande Balıkçı Limanı",
+          "Correale Müzesi",
+          "Regina Giovanna Hamamları"
+        ]
+      },
+      {
+        "city": "Padova",
+        "count": 38,
+        "top": [
+          "Scrovegni Şapeli",
+          "Aziz Antonius Bazilikası, Padova",
+          "Prato della Valle",
+          "Palazzo della Ragione",
+          "Padova Botanik Bahçesi",
+          "Palazzo Bo"
+        ]
+      },
+      {
+        "city": "Rimini",
+        "count": 36
+      },
+      {
+        "city": "Parma",
+        "count": 40,
+        "top": [
+          "Parma Katedrali",
+          "Parma Vaftizhanesi",
+          "Pilotta Sarayı",
+          "Farnese Tiyatrosu",
+          "San Giovanni Evangelista Manastırı, Parma",
+          "Dükalık Parkı, Parma"
+        ]
       }
     ],
     "routes": true,
@@ -3651,6 +3731,22 @@
           "Guincho Plajı",
           "Cascais Kalesi"
         ]
+      },
+      {
+        "city": "Ponta Delgada",
+        "count": 41,
+        "top": [
+          "Portas da Cidade Kapıları",
+          "Vista do Rei Seyir Noktası",
+          "Lagoa do Fogo Gölü",
+          "Terra Nostra Parkı",
+          "Ananas Serası Augusto Arruda",
+          "São Sebastião Kilisesi, Ponta Delgada"
+        ]
+      },
+      {
+        "city": "Albufeira",
+        "count": 40
       }
     ],
     "routes": true,
@@ -4640,6 +4736,46 @@
           "Puig des Molins Nekropolü",
           "Las Dalias Pazarı"
         ]
+      },
+      {
+        "city": "Alicante",
+        "count": 38,
+        "top": [
+          "Santa Bárbara Kalesi",
+          "Postiguet Plajı",
+          "Santa Cruz Mahallesi",
+          "Explanada de España",
+          "Alicante Merkez Pazarı",
+          "Alicante Arkeoloji Müzesi (MARQ)"
+        ]
+      },
+      {
+        "city": "Tarragona",
+        "count": 39,
+        "top": [
+          "Tarragona Amfitiyatrosu",
+          "Tarragona Katedrali",
+          "Tarragona Roma Surları",
+          "Les Ferreres Su Kemeri",
+          "Tarragona Arkeoloji Müzesi",
+          "Akdeniz Balkonu"
+        ]
+      },
+      {
+        "city": "Burgos",
+        "count": 41,
+        "top": [
+          "Burgos Katedrali",
+          "İnsan Evrimi Müzesi",
+          "Santa María Kemeri",
+          "Las Huelgas Manastırı",
+          "Burgos Kalesi",
+          "Miraflores Manastırı"
+        ]
+      },
+      {
+        "city": "Las Palmas",
+        "count": 44
       }
     ],
     "routes": true,
@@ -5143,6 +5279,46 @@
           "Balmat ve Saussure Anıtı",
           "Mont Blanc Müzesi"
         ]
+      },
+      {
+        "city": "Biarritz",
+        "count": 37,
+        "top": [
+          "Grande Plage, Biarritz",
+          "Rocher de la Vierge",
+          "Biarritz Deniz Feneri",
+          "Port Vieux Plajı",
+          "Biarritz Akvaryumu",
+          "Biarritz Kapalı Pazarı"
+        ]
+      },
+      {
+        "city": "Aix-en-Provence",
+        "count": 40,
+        "top": [
+          "Cours Mirabeau",
+          "Granet Müzesi",
+          "Saint-Sauveur Katedrali",
+          "Cézanne’ın Atölyesi",
+          "Caumont Sanat Merkezi",
+          "Albertas Meydanı"
+        ]
+      },
+      {
+        "city": "Arles",
+        "count": 39,
+        "top": [
+          "Arles Arenası",
+          "Arles Antik Tiyatrosu",
+          "Saint-Trophime Kilisesi",
+          "Alyscamps Nekropolü",
+          "LUMA Arles",
+          "Arles Antik Müzesi"
+        ]
+      },
+      {
+        "city": "Tours",
+        "count": 38
       }
     ],
     "routes": true,
@@ -8606,6 +8782,10 @@
           "LAC Lugano Sanat ve Kültür Merkezi",
           "Swissminiatur"
         ]
+      },
+      {
+        "city": "St. Moritz",
+        "count": 42
       }
     ],
     "routes": true,
@@ -10565,6 +10745,34 @@
       {
         "city": "Bamberg",
         "count": 38
+      },
+      {
+        "city": "Trier",
+        "count": 44,
+        "top": [
+          "Porta Nigra",
+          "Trier Katedrali",
+          "İmparatorluk Hamamları, Trier",
+          "Konstantin Bazilikası, Trier",
+          "Karl Marx Evi",
+          "Trier Ana Meydanı"
+        ]
+      },
+      {
+        "city": "Füssen",
+        "count": 43,
+        "top": [
+          "Neuschwanstein Şatosu",
+          "Hohenschwangau Şatosu",
+          "Marienbrücke Köprüsü",
+          "Füssen Yüksek Kalesi",
+          "Lech Şelalesi",
+          "Alpsee Gölü"
+        ]
+      },
+      {
+        "city": "Aachen",
+        "count": 42
       }
     ],
     "routes": true,
@@ -11836,6 +12044,10 @@
       {
         "city": "Linz",
         "count": 32
+      },
+      {
+        "city": "Zell am See",
+        "count": 38
       }
     ],
     "routes": true,
@@ -12880,6 +13092,22 @@
       {
         "city": "Canterbury",
         "count": 38
+      },
+      {
+        "city": "Stratford-upon-Avon",
+        "count": 38,
+        "top": [
+          "Shakespeare’in Doğduğu Ev",
+          "Royal Shakespeare Tiyatrosu",
+          "Holy Trinity Kilisesi, Stratford",
+          "Anne Hathaway’in Evi",
+          "New Place",
+          "Shakespeare’in Okulu"
+        ]
+      },
+      {
+        "city": "Windsor",
+        "count": 39
       }
     ],
     "region": "Avrupa",
@@ -15998,6 +16226,10 @@
       {
         "city": "Manaus",
         "count": 39
+      },
+      {
+        "city": "Natal",
+        "count": 46
       }
     ],
     "atlasFile": true,
@@ -16464,6 +16696,14 @@
       {
         "city": "Calgary",
         "count": 36
+      },
+      {
+        "city": "Halifax",
+        "count": 50
+      },
+      {
+        "city": "Whistler",
+        "count": 44
       }
     ],
     "atlasFile": true,
@@ -16715,6 +16955,14 @@
           "Tianzi Dağı",
           "Zhangjiajie Cam Köprüsü"
         ]
+      },
+      {
+        "city": "Shenzhen",
+        "count": 41
+      },
+      {
+        "city": "Luoyang",
+        "count": 29
       }
     ],
     "atlasFile": true,
@@ -19098,6 +19346,18 @@
           "Dubovica Plajı",
           "Tvrdalj Kalesi"
         ]
+      },
+      {
+        "city": "Korčula",
+        "count": 34,
+        "top": [
+          "Aziz Marko Katedrali, Korčula",
+          "Marco Polo’nun Evi",
+          "Veliki Revelin Kulesi",
+          "Korčula Kent Müzesi",
+          "Badija Adası",
+          "Vela Pržina Plajı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -19446,6 +19706,22 @@
       },
       {
         "city": "Bengaluru",
+        "count": 41
+      },
+      {
+        "city": "Haydarabad",
+        "count": 45,
+        "top": [
+          "Charminar",
+          "Golconda Kalesi",
+          "Chowmahalla Sarayı",
+          "Salar Jung Müzesi",
+          "Kutub Şahi Türbeleri",
+          "Mekke Mescidi"
+        ]
+      },
+      {
+        "city": "Mysuru",
         "count": 41
       }
     ],
@@ -20284,6 +20560,34 @@
       {
         "city": "Nagoya",
         "count": 42
+      },
+      {
+        "city": "Himeji",
+        "count": 37,
+        "top": [
+          "Himeji Kalesi",
+          "Kokoen Bahçesi",
+          "Engyo-ji Tapınağı",
+          "Himeji Kent Sanat Müzesi",
+          "Hyogo Tarih Müzesi",
+          "Otokoyama Hachimangu Mabedi"
+        ]
+      },
+      {
+        "city": "Naha",
+        "count": 43,
+        "top": [
+          "Shuri Kalesi",
+          "Kokusai Caddesi",
+          "Makishi Halk Pazarı",
+          "Tsuboya Çömlekçiler Sokağı",
+          "Naminoue Mabedi",
+          "Shikinaen Bahçesi"
+        ]
+      },
+      {
+        "city": "Matsumoto",
+        "count": 35
       }
     ],
     "atlasFile": true,
@@ -22377,6 +22681,10 @@
       {
         "city": "San Miguel de Allende",
         "count": 34
+      },
+      {
+        "city": "Cabo San Lucas",
+        "count": 40
       }
     ],
     "atlasFile": true,
@@ -23446,6 +23754,10 @@
       {
         "city": "Ålesund",
         "count": 36
+      },
+      {
+        "city": "Svolvær",
+        "count": 37
       }
     ],
     "atlasFile": true,
@@ -23680,6 +23992,10 @@
       },
       {
         "city": "Dunedin",
+        "count": 37
+      },
+      {
+        "city": "Wanaka",
         "count": 37
       }
     ],
@@ -25716,6 +26032,18 @@
       {
         "city": "Ptuj",
         "count": 22
+      },
+      {
+        "city": "Bohinj",
+        "count": 33,
+        "top": [
+          "Bohinj Gölü",
+          "Savica Şelalesi",
+          "Vogel Teleferiği",
+          "Vaftizci Yahya Kilisesi, Bohinj",
+          "Mostnica Kanyonu",
+          "Studor Samanlıkları"
+        ]
       }
     ],
     "atlasFile": true,
@@ -26162,6 +26490,14 @@
       {
         "city": "Hua Hin",
         "count": 35
+      },
+      {
+        "city": "Kanchanaburi",
+        "count": 33
+      },
+      {
+        "city": "Sukhothai",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -27067,6 +27403,30 @@
       {
         "city": "Alanya",
         "count": 31
+      },
+      {
+        "city": "Van",
+        "count": 37,
+        "top": [
+          "Van Kalesi",
+          "Akdamar Kilisesi",
+          "Van Müzesi",
+          "Van Kedisi Evi",
+          "Çavuştepe Kalesi",
+          "Hoşap Kalesi"
+        ]
+      },
+      {
+        "city": "Çeşme",
+        "count": 34,
+        "top": [
+          "Çeşme Kalesi",
+          "Alaçatı Yel Değirmenleri",
+          "Alaçatı Pazar Yeri Camii",
+          "Ilıca Plajı",
+          "Altınkum Plajı",
+          "Erythrai Antik Kenti"
+        ]
       }
     ],
     "atlasFile": true,
@@ -27221,6 +27581,10 @@
       {
         "city": "Hualien",
         "count": 23
+      },
+      {
+        "city": "Jiufen",
+        "count": 39
       }
     ],
     "atlasFile": true,
@@ -27674,6 +28038,30 @@
       {
         "city": "Portland",
         "count": 44
+      },
+      {
+        "city": "Sedona",
+        "count": 43
+      },
+      {
+        "city": "Salt Lake City",
+        "count": 48
+      },
+      {
+        "city": "Key West",
+        "count": 40,
+        "top": [
+          "Hemingway Evi",
+          "Mallory Meydanı",
+          "En Güney Nokta Anıtı",
+          "Key West Deniz Feneri",
+          "Fort Zachary Taylor",
+          "Truman’ın Küçük Beyaz Sarayı"
+        ]
+      },
+      {
+        "city": "Santa Fe",
+        "count": 45
       }
     ],
     "atlasFile": true,
@@ -28326,6 +28714,10 @@
       {
         "city": "Stellenbosch",
         "count": 21
+      },
+      {
+        "city": "Hermanus",
+        "count": 41
       }
     ],
     "atlasFile": true,

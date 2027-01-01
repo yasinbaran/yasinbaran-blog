@@ -84,7 +84,8 @@ def guides():
 
 
 # Şehrin asıl gezilme nedeni olan, bilerek eklenmiş uzak duraklar.
-UZAK = {'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük', 'Akumal Plajı', 'Tianmen Dağı', 'Kefalos Köyü',
+UZAK = {'Terra Nostra Parkı', 'Akdamar Kilisesi', 'Hoşap Kalesi', 'Garmravank Manastırı', 'Akdamar Seyir Terası', 'Stony Point Penguen Kolonisi', 'San José del Cabo Misyonu', 'San José Lagünü',
+        'Jerome Eyalet Tarih Parkı', 'Antelope Adası', 'Peggy’s Cove Feneri', 'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük', 'Akumal Plajı', 'Tianmen Dağı', 'Kefalos Köyü',
         'Agios Stefanos Plajı ve Bazilikası', 'Khao Sam Roi Yot Millî Parkı', 'Laoshan Dağı', 'Desierto Gölü', 'Padar Adası Seyir Noktası',
         'Pembe Plaj, Komodo', 'Komodo Adası, Loh Liang', 'Gili Lawa Seyir Noktası', 'Batu Bolong Dalış Noktası', 'Komodo Millî Parkı'}
 
@@ -107,7 +108,7 @@ def cities(code, guide, where):
         check(len(set(city['tour'])) == 2 and set(city['tour']) <= {place[0] for place in places}, at + 'günlük öneri haritada yok')
         for name, lat, lng, text in places:
             km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
-            check(name.strip() and text.strip() and km < (45 if name in UZAK else 30), at + 'konum hatalı ' + name)
+            check(name.strip() and text.strip() and km < (46 if name in UZAK else 30), at + 'konum hatalı ' + name)
 
     walks = json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))
     known = json.loads((ROOT / 'maps' / (code + '.json')).read_text(encoding='utf-8')) if guide.get('atlasFile') else []

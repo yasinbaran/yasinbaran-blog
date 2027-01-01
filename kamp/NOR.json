@@ -27,5 +27,11 @@
 {"name": "Hjelsetgården bobilparkering", "kind": "Karavan", "at": [62.4766, 6.15953], "near": {"Ålesund": 0.5}, "yol": {"Ålesund": 0.7}},
 {"name": "Skjerva bobilparkering", "kind": "Karavan", "at": [62.46898, 6.13148], "near": {"Ålesund": 1.3}, "yol": {"Ålesund": 1.5}},
 {"name": "Godøy Småbåthavn", "kind": "Karavan", "at": [62.46926, 6.02194], "near": {"Ålesund": 6.9}, "yol": {"Ålesund": 18.8}},
-{"name": "Flø Feriesenter", "kind": "Kamp", "at": [62.40309, 5.8502], "near": {"Ålesund": 17.5}, "yol": {"Ålesund": 53.3}}
+{"name": "Flø Feriesenter", "kind": "Kamp", "at": [62.40309, 5.8502], "near": {"Ålesund": 17.5}, "yol": {"Ålesund": 53.3}},
+{"name": "Kabelvåg Feriehus & Camping", "kind": "Kamp ve karavan", "at": [68.21691, 14.4447], "near": {"Svolvær": 5.1}, "yol": {"Svolvær": 7.6}},
+{"name": "Sandvika Camping", "kind": "Kamp ve karavan", "at": [68.20504, 14.42575], "near": {"Svolvær": 6.3}, "yol": {"Svolvær": 8.8}},
+{"name": "Hammerstad Camping", "kind": "Kamp ve karavan", "at": [68.28013, 14.66444], "near": {"Svolvær": 6.9}, "yol": {"Svolvær": 9.5}},
+{"name": "Rystad Lofoten Camping", "kind": "Kamp ve karavan", "at": [68.27777, 14.3032], "near": {"Svolvær": 11.9}, "yol": {"Svolvær": 27.0}},
+{"name": "Sandsletta Camping", "kind": "Kamp ve karavan", "at": [68.33524, 14.49712], "near": {"Svolvær": 11.9}, "yol": {"Svolvær": 26.6}},
+{"name": "Lyngvær Lofoten Bobilcamping", "kind": "Kamp ve karavan", "at": [68.22421, 14.21642], "near": {"Svolvær": 14.3}, "yol": {"Svolvær": 19.5}}
 ]

@@ -20,5 +20,9 @@
 {"name": "Odawara Ikoi no Mori", "kind": "Kamp", "at": [35.26181, 139.1243], "near": {"Hakone": 7.3}, "yol": {"Hakone": 15.1}},
 {"name": "Biotopia Auto Camp", "kind": "Kamp", "at": [35.32768, 139.16476], "near": {"Hakone": 14.2}, "yol": {"Hakone": 24.4}},
 {"name": "CAMPiece Minamiashigara", "kind": "Kamp", "at": [35.3404, 139.06828], "near": {"Hakone": 10.9}, "yol": {"Hakone": 33.6}},
-{"name": "Chigasaki Yanagishima Campsite", "kind": "Kamp", "at": [35.31616, 139.37769], "near": {"Kamakura": 15.6}, "yol": {"Kamakura": 17.8}}
+{"name": "Chigasaki Yanagishima Campsite", "kind": "Kamp", "at": [35.31616, 139.37769], "near": {"Kamakura": 15.6}, "yol": {"Kamakura": 17.8}},
+{"name": "NEOS Outdoor Park Nanjo", "kind": "Kamp", "at": [26.14806, 127.80463], "near": {"Naha": 13.8}, "yol": {"Naha": 18.0}},
+{"name": "Misuzu Lake Campground", "kind": "Kamp", "at": [36.25925, 138.01027], "near": {"Matsumoto": 4.5}, "yol": {"Matsumoto": 9.1}},
+{"name": "Shisuien Auto Camp", "kind": "Kamp", "at": [36.2206, 137.88571], "near": {"Matsumoto": 7.8}, "yol": {"Matsumoto": 9.0}},
+{"name": "Hata River Park Campground", "kind": "Kamp", "at": [36.21696, 137.87526], "near": {"Matsumoto": 8.8}, "yol": {"Matsumoto": 11.2}}
 ]

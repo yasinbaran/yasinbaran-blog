@@ -3162,5 +3162,505 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Kavala",
+  "about": "Osmanlı su kemeri, kalesi ve Kavalalı Mehmet Ali Paşa’nın eviyle Türkiye’den arabayla gidilen Ege limanı.",
+  "tour": [
+   "İmaret, Kavala",
+   "Kavala Su Kemeri"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "İmaret, Kavala",
+      40.933303,
+      24.413736,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kavala Su Kemeri",
+      40.93707,
+      24.415705,
+      "Tarihî yapı · İmaret, Kavala ile arası yürüyerek 530 m."
+     ],
+     [
+      "Kavala Kalesi",
+      40.934368,
+      24.415356,
+      "Tarihî yapı · İmaret, Kavala ile arası yürüyerek 340 m."
+     ],
+     [
+      "Mehmet Ali Paşa’nın Evi",
+      40.931361,
+      24.414842,
+      "Müze · İmaret, Kavala ile arası yürüyerek 280 m."
+     ],
+     [
+      "Kavala Arkeoloji Müzesi",
+      40.935753,
+      24.403743,
+      "Müze · İmaret, Kavala ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Halil Bey Camii",
+      40.932565,
+      24.415175,
+      "Müze · İmaret, Kavala ile arası yürüyerek 170 m."
+     ],
+     [
+      "Aziz Nikola Kilisesi (İbrahim Paşa Camii), Kavala",
+      40.936102,
+      24.413365,
+      "İbadethane · İmaret, Kavala ile arası yürüyerek 410 m."
+     ],
+     [
+      "Filippi Antik Kenti",
+      41.01321,
+      24.284116,
+      "Tarihî kalıntılar · İmaret, Kavala ile arası arabayla 17,3 km."
+     ],
+     [
+      "Filippi Antik Tiyatrosu",
+      41.013072,
+      24.286703,
+      "Tarihî kalıntılar · Filippi Antik Kenti ile arası yürüyerek 250 m."
+     ],
+     [
+      "Filippi Arkeoloji Müzesi",
+      41.014843,
+      24.282781,
+      "Müze · Filippi Antik Kenti ile arası yürüyerek 310 m."
+     ],
+     [
+      "Kavala Belediye Sarayı",
+      40.933303,
+      24.413736,
+      "Tarihî yapı · İmaret, Kavala ile arası yürüyerek 10 m."
+     ],
+     [
+      "Dikili Taş Höyüğü",
+      41.010418,
+      24.308773,
+      "Tarihî kalıntılar · Filippi Antik Kenti ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Tütün Müzesi, Kavala",
+      40.938167,
+      24.406928,
+      "Müze · İmaret, Kavala ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Antisara Antik Kenti",
+      40.924102,
+      24.389406,
+      "Tarihî kalıntılar · İmaret, Kavala ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Orea Mitilini",
+      40.935157,
+      24.413069,
+      "Restoran · İmaret, Kavala ile arası yürüyerek 420 m."
+     ],
+     [
+      "Apiko",
+      40.9358,
+      24.412315,
+      "Restoran · İmaret, Kavala ile arası yürüyerek 410 m."
+     ],
+     [
+      "Philippeio",
+      41.021005,
+      24.294953,
+      "Restoran · Filippi Antik Kenti ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "La Rocca",
+      40.936565,
+      24.406363,
+      "Restoran · İmaret, Kavala ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Yalos",
+      40.934583,
+      24.395672,
+      "Restoran · İmaret, Kavala ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Black Drop",
+      40.938216,
+      24.40902,
+      "Kafe · İmaret, Kavala ile arası yürüyerek 840 m."
+     ],
+     [
+      "Paseo",
+      40.935445,
+      24.40722,
+      "Kafe · İmaret, Kavala ile arası yürüyerek 960 m."
+     ],
+     [
+      "Chillbox",
+      40.935486,
+      24.406558,
+      "Dondurmacı · İmaret, Kavala ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kalamitsa Plajı",
+      40.921307,
+      24.385027,
+      "Plaj · İmaret, Kavala ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Batis Plajı",
+      40.914979,
+      24.378977,
+      "Plaj · İmaret, Kavala ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Tosca Plajı",
+      40.90798,
+      24.367024,
+      "Plaj · İmaret, Kavala ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Rapsani Plajı, Kavala",
+      40.936218,
+      24.396499,
+      "Plaj · İmaret, Kavala ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pentakosion Korusu",
+      40.93891,
+      24.425981,
+      "Park · İmaret, Kavala ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Faliro Parkı, Kavala",
+      40.935522,
+      24.402797,
+      "Park · İmaret, Kavala ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kavala Belediye Pazarı",
+      40.938344,
+      24.4135,
+      "Pazar · İmaret, Kavala ile arası yürüyerek 790 m."
+     ],
+     [
+      "Rodini Cookies",
+      40.937114,
+      24.40972,
+      "Şekerleme dükkânı · İmaret, Kavala ile arası yürüyerek 680 m."
+     ],
+     [
+      "Omorfo spiti",
+      40.937587,
+      24.411046,
+      "Hediyelik eşya · İmaret, Kavala ile arası yürüyerek 660 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Milos",
+  "about": "Ay yüzeyi gibi beyaz kayaları, renkli balıkçı evleri ve onlarca koyuyla volkanik Kiklad adası.",
+  "tour": [
+   "Milos Madencilik Müzesi",
+   "Plaka Venedik Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Milos Madencilik Müzesi",
+      36.725533,
+      24.453561,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Milos Katakompları",
+      36.737314,
+      24.423693,
+      "Tarihî kalıntılar · Milos Madencilik Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Milos Antik Tiyatrosu",
+      36.737864,
+      24.421072,
+      "Tarihî kalıntılar · Milos Madencilik Müzesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Milo Venüsü’nün Bulunduğu Yer",
+      36.737832,
+      24.422874,
+      "Tarihî kalıntılar · Milos Madencilik Müzesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Plaka Venedik Kalesi",
+      36.74569,
+      24.422663,
+      "Tarihî yapı · Milos Madencilik Müzesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Milos Arkeoloji Müzesi",
+      36.743848,
+      24.423623,
+      "Müze · Milos Madencilik Müzesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Milos Halk ve Tarih Müzesi",
+      36.74341,
+      24.421672,
+      "Müze · Milos Madencilik Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Milos Kilise Müzesi",
+      36.725493,
+      24.446227,
+      "Müze · Milos Madencilik Müzesi ile arası yürüyerek 720 m."
+     ],
+     [
+      "Filakopi Antik Kenti",
+      36.754894,
+      24.504743,
+      "Tarihî kalıntılar · Pollonia Plajı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Kum Müzesi, Milos",
+      36.743701,
+      24.422572,
+      "Müze · Milos Madencilik Müzesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Eski Kükürt Madeni, Milos",
+      36.693774,
+      24.543884,
+      "Tarihî kalıntılar · Milos Madencilik Müzesi ile arası arabayla 12,0 km."
+     ],
+     [
+      "Panagia Korfiatissa Kilisesi",
+      36.743546,
+      24.42161,
+      "İbadethane · Milos Madencilik Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Klima Köyü",
+      36.735242,
+      24.420222,
+      "Köy · Milos Madencilik Müzesi ile arası yürüyerek 4,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Medousa",
+      36.751216,
+      24.446602,
+      "Restoran · Milos Madencilik Müzesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Barriello",
+      36.738042,
+      24.42684,
+      "Restoran · Milos Madencilik Müzesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Mikros Apoplous",
+      36.726197,
+      24.450671,
+      "Restoran · Milos Madencilik Müzesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Barko tavern",
+      36.728332,
+      24.446395,
+      "Restoran · Milos Madencilik Müzesi ile arası yürüyerek 890 m."
+     ],
+     [
+      "Bakalikon Galanis",
+      36.744066,
+      24.433769,
+      "Restoran · Milos Madencilik Müzesi ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kokkino",
+      36.743763,
+      24.421951,
+      "Kafe · Milos Madencilik Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Egoist",
+      36.724708,
+      24.445716,
+      "Kafe · Milos Madencilik Müzesi ile arası yürüyerek 870 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sarakiniko",
+      36.742761,
+      24.458311,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Kleftiko",
+      36.652223,
+      24.333031,
+      "Doğa alanı · Adamas’tan tekneyle gidilir."
+     ],
+     [
+      "Fyriplaka Plajı",
+      36.667177,
+      24.462974,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Tsigrado Plajı",
+      36.661958,
+      24.469244,
+      "Plaj · Fyriplaka Plajı ile arası yürüyerek 890 m."
+     ],
+     [
+      "Papafragas Koyu",
+      36.754305,
+      24.502657,
+      "Doğa alanı · Pollonia Plajı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Firopotamos Plajı",
+      36.757687,
+      24.427494,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Paleochori Plajı",
+      36.674858,
+      24.518093,
+      "Plaj · Fyriplaka Plajı ile arası yürüyerek 8,9 km."
+     ],
+     [
+      "Plathiena Plajı",
+      36.754034,
+      24.412799,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Provatas Plajı",
+      36.669646,
+      24.446854,
+      "Plaj · Fyriplaka Plajı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Agia Kiriaki Plajı",
+      36.67052,
+      24.498152,
+      "Plaj · Fyriplaka Plajı ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Pollonia Plajı",
+      36.764313,
+      24.52553,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 9,2 km."
+     ],
+     [
+      "Papikinou Plajı",
+      36.722215,
+      24.457884,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 550 m."
+     ],
+     [
+      "Achivadolimni Plajı",
+      36.689749,
+      24.448076,
+      "Plaj · Fyriplaka Plajı ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Lagada Plajı",
+      36.724925,
+      24.441932,
+      "Plaj · Milos Madencilik Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Mandrakia Köyü",
+      36.750018,
+      24.446217,
+      "Köy · Milos Madencilik Müzesi ile arası yürüyerek 3,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Magma Jewelry",
+      36.726668,
+      24.44691,
+      "Hediyelik eşya · Milos Madencilik Müzesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Votsalo",
+      36.724594,
+      24.44541,
+      "Hediyelik eşya · Milos Madencilik Müzesi ile arası yürüyerek 990 m."
+     ],
+     [
+      "Apricot",
+      36.72526,
+      24.446461,
+      "Hediyelik eşya · Milos Madencilik Müzesi ile arası yürüyerek 800 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -21,7 +21,7 @@ ROADS = 'https://routing.openstreetmap.de/routed-car/table/v1/driving/'
 FAR = 400  # Yola bundan (m) uzak durak için yol mesafesi yanıltır, boş bırakılır.
 FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve patikaya araba giremez.
 CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD', 'GBR', 'USA', 'CAN', 'MEX', 'BRA', 'ARG', 'JPN', 'CHN',
-        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL', 'AUT', 'CZE', 'BEL', 'ROU', 'HRV', 'BGR', 'IRL', 'NOR', 'GEO', 'MYS', 'PHL', 'LKA', 'TUN', 'PER', 'CRI', 'NZL', 'IDN', 'CHL', 'COL'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
+        'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL', 'AUT', 'CZE', 'BEL', 'ROU', 'HRV', 'BGR', 'IRL', 'NOR', 'GEO', 'MYS', 'PHL', 'LKA', 'TUN', 'PER', 'CRI', 'NZL', 'IDN', 'CHL', 'COL', 'SVN', 'ZAF', 'TWN'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
 DRIVE = 10000  # Kimse bundan (m) uzağa yürümez.
 LONG = 3000  # Yürüyerek bundan (m) uzaksa durağa daha yakın bir komşu aranır.
 DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası (?:yürüyerek|arabayla) [\d,]+ k?m)\.')
@@ -101,6 +101,7 @@ def roads():
             rows, code = json.loads(file.read_text(encoding='utf-8')), file.stem
             tracks = {} if folder == 'kamp' else {row['file']: [(float(lat), float(lng)) for lat, lng in re.findall(r'<trkpt lat="([\d.-]+)" lon="([\d.-]+)"', (file.parent / code / row['file']).read_text(encoding='utf-8'))] for row in rows}
             left = sorted({city for row in rows for city in row['near'] if city not in row.get('yol', {})})
+            alone = set()
             while left:
                 # Sunucu yavaş, ülkenin şehirleri sığdığı kadar tek istekte sorulur.
                 pairs, sources = [], []
@@ -108,14 +109,20 @@ def roads():
                     centre = centres[code, left[0]]
                     # Rotanın merkeze en yakın noktası ölçülür, "near" da öyledir.
                     new = [(left[0], row, tuple(row['at'] if folder == 'kamp' else min(tracks[row['file']], key=lambda point: air(point, centre)))) for row in rows if left[0] in row['near']]
-                    if sources and len(sources) + 1 + len({point for *_, point in pairs + new}) > 90:
+                    if sources and (alone & {left[0], sources[-1]} or len(sources) + 1 + len({point for *_, point in pairs + new}) > 90):
                         break
                     pairs += new
                     sources.append(left.pop(0))
                 points = list(dict.fromkeys(point for *_, point in pairs))
                 options = '&sources=%s&destinations=%s' % (';'.join(map(str, range(len(sources)))), ';'.join(str(len(sources) + i) for i in range(len(points))))
                 data = patient(lambda: ask(ROADS, [*(centres[code, city] for city in sources), *points], options), folder + ' ' + code)
+                # Ada ile anakara aynı istekte ölçülemez (Ponta Delgada, Las Palmas): adanın şehri tek başına yeniden sorulur.
+                lost = {city for city in sources if len(sources) > 1 and data['sources'][sources.index(city)]['distance'] > FAR_ROAD}
+                alone |= lost
+                left = sorted(lost) + left
                 for city, row, point in pairs:
+                    if city in lost:
+                        continue
                     a, b = sources.index(city), points.index(point)
                     length = data['distances'][a][b]
                     gone = length is None or data['sources'][a]['distance'] > FAR_ROAD or data['destinations'][b]['distance'] > FAR_ROAD
@@ -123,7 +130,7 @@ def roads():
                     row.setdefault('yol', {})[city] = None if gone else round(max(length, air(centres[code, city], point)) / 1000, 1)
                 look = {'separators': (', ', ': ') if folder == 'kamp' else (',', ':')}
                 file.write_text('[\n' + ',\n'.join(json.dumps(row, ensure_ascii=False, **look) for row in rows) + '\n]\n', encoding='utf-8')
-                print(folder, code, sources, [row['yol'][city] for city, row, _ in pairs], flush=True)
+                print(folder, code, sources, [row.get('yol', {}).get(city) for city, row, _ in pairs], flush=True)
 
 
 def notes():

@@ -5962,5 +5962,523 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Van",
+  "about": "Urartu kalesi, Akdamar Adası’ndaki kilisesi, gölü ve dillere destan kahvaltısıyla doğunun kenti.",
+  "tour": [
+   "Van Kalesi",
+   "Van Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Van Kalesi",
+      38.502901,
+      43.339402,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Van Müzesi",
+      38.503962,
+      43.343635,
+      "Müze · Van Kalesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Akdamar Kilisesi",
+      38.340328,
+      43.036985,
+      "İbadethane · Gevaş iskelesinden tekneyle gidilir."
+     ],
+     [
+      "Çavuştepe Kalesi",
+      38.352673,
+      43.459998,
+      "Tarihî yapı · Van Kalesi ile arası arabayla 30,1 km."
+     ],
+     [
+      "Hoşap Kalesi",
+      38.317154,
+      43.801774,
+      "Tarihî yapı · Van Kalesi ile arası arabayla 63,6 km."
+     ],
+     [
+      "Hüsrev Paşa Camii",
+      38.498158,
+      43.338697,
+      "İbadethane · Van Kalesi ile arası yürüyerek 860 m."
+     ],
+     [
+      "Kaya Çelebi Camii",
+      38.497853,
+      43.340744,
+      "İbadethane · Van Kalesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Eski Van Ulu Camii",
+      38.500886,
+      43.338896,
+      "İbadethane · Van Kalesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Meher Kapı",
+      38.517097,
+      43.38907,
+      "Tarihî kalıntılar · Van Kalesi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Yedi Kilise (Varagavank)",
+      38.449927,
+      43.461359,
+      "İbadethane · Van Kalesi ile arası arabayla 16,8 km."
+     ],
+     [
+      "Toprakkale (Rusahinili)",
+      38.509787,
+      43.406129,
+      "Tarihî kalıntılar · Van Kalesi ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Van Kedisi Evi",
+      38.50213,
+      43.351512,
+      "Gezi noktası · Van Kalesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Abbasağa Camii",
+      38.501874,
+      43.336334,
+      "İbadethane · Van Kalesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Dilkaya Höyüğü",
+      38.359865,
+      43.141461,
+      "Tarihî kalıntılar · Van Kalesi ile arası arabayla 30,9 km."
+     ],
+     [
+      "Surp Marinos Manastırı",
+      38.345681,
+      43.356588,
+      "Tarihî kalıntılar · Van Kalesi ile kuş uçuşu yaklaşık 17,5 km mesafede."
+     ],
+     [
+      "Garmravank Manastırı",
+      38.372435,
+      42.904096,
+      "Tarihî kalıntılar · Van Kalesi ile arası arabayla 66,9 km."
+     ],
+     [
+      "Süleyman Han Camii",
+      38.502915,
+      43.337992,
+      "İbadethane · Van Kalesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Gevaş Selçuklu Mezarlığı",
+      38.310658,
+      43.117233,
+      "Tarihî kalıntılar · Van Kalesi ile arası arabayla 38,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Aşiyan Ev Yemekleri",
+      38.500983,
+      43.371537,
+      "Restoran · Van Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Hanedan Sofrası",
+      38.501078,
+      43.37475,
+      "Restoran · Van Kalesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Güven Et Lokantası",
+      38.489504,
+      43.368885,
+      "Restoran · Van Kalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Safiye",
+      38.498654,
+      43.386795,
+      "Restoran · Van Kalesi ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Dicle Pide Lahmacun",
+      38.492835,
+      43.39729,
+      "Restoran · Van Kalesi ile arası yürüyerek 6,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Kahvaltıcılar Sokağı",
+      38.501363,
+      43.395031,
+      "Gezi noktası · Van Kalesi ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "İpek Pastanesi",
+      38.491796,
+      43.393835,
+      "Kafe · Van Kalesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Karasu Çay Evi",
+      38.50325,
+      43.394513,
+      "Kafe · Van Kalesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Bak Hele Bak Yusuf Konak",
+      38.50174,
+      43.376913,
+      "Kafe · Van Kalesi ile arası yürüyerek 4,2 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Edremit Halk Plajı",
+      38.387733,
+      43.183557,
+      "Plaj · Van Kalesi ile arası arabayla 24,3 km."
+     ],
+     [
+      "Kız Kalesi, Edremit",
+      38.419693,
+      43.266367,
+      "Tarihî yapı · Van Kalesi ile arası arabayla 15,8 km."
+     ],
+     [
+      "Akdamar Seyir Terası",
+      38.33972,
+      43.038873,
+      "Seyir noktası · Van Kalesi ile kuş uçuşu yaklaşık 31,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Atatürk Kültür Parkı, Van",
+      38.499887,
+      43.347695,
+      "Park · Van Kalesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Van Kent Parkı",
+      38.499772,
+      43.378422,
+      "Park · Van Kalesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Musa Anter Barış Parkı",
+      38.497751,
+      43.399304,
+      "Park · Van Kalesi ile arası yürüyerek 6,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Peynirciler Çarşısı",
+      38.501432,
+      43.39364,
+      "Pazar · Van Kalesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Book and More",
+      38.493286,
+      43.393317,
+      "Kitapçı · Van Kalesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Van AVM",
+      38.49288,
+      43.393863,
+      "Alışveriş merkezi · Van Kalesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Rus Pazarı, Van",
+      38.50497,
+      43.396266,
+      "Pazar · Van Kalesi ile arası yürüyerek 5,9 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Çeşme",
+  "about": "Kalesi, rüzgârı, taş evli Alaçatı’sı ve turkuaz koylarıyla İzmir’in yarımadası.",
+  "tour": [
+   "Çeşme Kalesi",
+   "Aya Haralambos Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Çeşme Kalesi",
+      38.323496,
+      26.30362,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Çeşme Müzesi",
+      38.323545,
+      26.303197,
+      "Müze · Çeşme Kalesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Aya Haralambos Kilisesi",
+      38.325259,
+      26.304324,
+      "İbadethane · Çeşme Kalesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Alaçatı Pazar Yeri Camii",
+      38.283661,
+      26.375257,
+      "İbadethane · Çeşme Kalesi ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "Alaçatı Yel Değirmenleri",
+      38.286169,
+      26.374032,
+      "Tarihî yapı · Alaçatı Pazar Yeri Camii ile arası yürüyerek 370 m."
+     ],
+     [
+      "Çeşme Kent Belleği",
+      38.324115,
+      26.302477,
+      "Müze · Çeşme Kalesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Arkas Sanat Alaçatı",
+      38.284789,
+      26.369762,
+      "Müze · Alaçatı Pazar Yeri Camii ile arası yürüyerek 610 m."
+     ],
+     [
+      "Erythrai Antik Kenti",
+      38.383601,
+      26.476831,
+      "Tarihî kalıntılar · Alaçatı Pazar Yeri Camii ile arası arabayla 17,5 km."
+     ],
+     [
+      "Çeşme Kervansarayı",
+      38.322575,
+      26.303589,
+      "Tarihî yapı · Çeşme Kalesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Cezayirli Hasan Paşa Anıtı",
+      38.323551,
+      26.302944,
+      "Anıt · Çeşme Kalesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Ilıca Sıcak Su Kaynağı",
+      38.31328,
+      26.360937,
+      "Doğa alanı · Alaçatı Pazar Yeri Camii ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kumrucu Çınar",
+      38.325848,
+      26.306754,
+      "Restoran · Çeşme Kalesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Ferdi Baba",
+      38.319995,
+      26.301146,
+      "Restoran · Çeşme Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Horasan Balıkçısı",
+      38.325218,
+      26.303454,
+      "Restoran · Çeşme Kalesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Ada Balık",
+      38.296522,
+      26.280764,
+      "Restoran · Çeşme Kalesi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Langusta Restaurant",
+      38.294372,
+      26.279111,
+      "Restoran · Çeşme Kalesi ile arası yürüyerek 5,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Veli Usta",
+      38.307758,
+      26.361175,
+      "Kafe · Alaçatı Pazar Yeri Camii ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Mille Feuilles",
+      38.322026,
+      26.297096,
+      "Kafe · Çeşme Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Mon Reve Patisserie",
+      38.284605,
+      26.369801,
+      "Kafe · Alaçatı Pazar Yeri Camii ile arası yürüyerek 630 m."
+     ],
+     [
+      "Teras Kafe",
+      38.323222,
+      26.302246,
+      "Kafe · Çeşme Kalesi ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ilıca Plajı",
+      38.308681,
+      26.374231,
+      "Plaj · Alaçatı Pazar Yeri Camii ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Altınkum Plajı",
+      38.270142,
+      26.259329,
+      "Plaj · Çeşme Kalesi ile arası yürüyerek 8,9 km."
+     ],
+     [
+      "Pırlanta Plajı",
+      38.284971,
+      26.25054,
+      "Plaj · Çeşme Kalesi ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Tekke Plajı",
+      38.328462,
+      26.297182,
+      "Plaj · Çeşme Kalesi ile arası yürüyerek 920 m."
+     ],
+     [
+      "Paşalimanı Plajı",
+      38.336971,
+      26.387531,
+      "Plaj · Alaçatı Pazar Yeri Camii ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "Alaçatı Sörf Koyu",
+      38.249178,
+      26.38545,
+      "Plaj · Alaçatı Pazar Yeri Camii ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Balıklı Koy",
+      38.428347,
+      26.334671,
+      "Plaj · Çeşme Kalesi ile kuş uçuşu yaklaşık 12,0 km mesafede."
+     ],
+     [
+      "Dalyanköy Limanı",
+      38.355845,
+      26.310384,
+      "Liman · Çeşme Kalesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Ardıç Plajı",
+      38.337611,
+      26.423089,
+      "Plaj · Alaçatı Pazar Yeri Camii ile arası arabayla 8,9 km."
+     ],
+     [
+      "Çeşme Marinası",
+      38.321555,
+      26.301146,
+      "Liman · Çeşme Kalesi ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alaçatı Sulak Alanı",
+      38.270877,
+      26.376657,
+      "Doğa alanı · Alaçatı Pazar Yeri Camii ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Çeşme Çarşısı",
+      38.326272,
+      26.306246,
+      "Alışveriş · Çeşme Kalesi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Çeşme Çiçek Pasajı",
+      38.32569,
+      26.306707,
+      "Alışveriş merkezi · Çeşme Kalesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Alaçatı Çarşısı",
+      38.284768,
+      26.374932,
+      "Alışveriş · Alaçatı Pazar Yeri Camii ile arası yürüyerek 160 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

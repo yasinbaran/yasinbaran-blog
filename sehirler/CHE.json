@@ -1746,5 +1746,303 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "St. Moritz",
+  "about": "Kış olimpiyatlarına iki kez ev sahipliği yapan, gölleri ve kırmızı trenleriyle Engadin’in dağ kasabası.",
+  "tour": [
+   "St. Moritz Eğik Kulesi",
+   "Engadin Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Moritz Eğik Kulesi",
+      46.499734,
+      9.841319,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Segantini Müzesi",
+      46.492698,
+      9.833309,
+      "Müze · St. Moritz Eğik Kulesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Engadin Müzesi",
+      46.493964,
+      9.835242,
+      "Müze · St. Moritz Eğik Kulesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Berry Müzesi",
+      46.496385,
+      9.837906,
+      "Müze · St. Moritz Eğik Kulesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Mili Weber Evi",
+      46.497464,
+      9.856032,
+      "Müze · St. Moritz Eğik Kulesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Ormandaki Fransız Kilisesi",
+      46.482822,
+      9.836292,
+      "İbadethane · St. Moritz Eğik Kulesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "St. Mauritius Kilisesi",
+      46.500911,
+      9.843775,
+      "İbadethane · St. Moritz Eğik Kulesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "San Gian Kilisesi, Celerina",
+      46.51329,
+      9.869853,
+      "İbadethane · St. Moritz Eğik Kulesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Santa Maria Kilisesi, Pontresina",
+      46.459518,
+      9.795287,
+      "İbadethane · Nietzsche Evi ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Spaniola Kulesi",
+      46.489362,
+      9.909762,
+      "Tarihî yapı · St. Moritz Eğik Kulesi ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Alpin Müzesi, Pontresina",
+      46.489485,
+      9.905835,
+      "Müze · St. Moritz Eğik Kulesi ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Nietzsche Evi",
+      46.428842,
+      9.76485,
+      "Müze · St. Moritz Eğik Kulesi ile arası arabayla 11,1 km."
+     ],
+     [
+      "Cresta Kızak Pisti",
+      46.502551,
+      9.844938,
+      "Gezi noktası · St. Moritz Eğik Kulesi ile arası yürüyerek 550 m."
+     ],
+     [
+      "Olimpik Bob Pisti, St. Moritz",
+      46.501389,
+      9.847884,
+      "Gezi noktası · St. Moritz Eğik Kulesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "San Lurench Kilisesi, Sils",
+      46.434638,
+      9.755082,
+      "İbadethane · Nietzsche Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Ricola Ot Bahçesi, Pontresina",
+      46.490013,
+      9.899334,
+      "Bahçe · St. Moritz Eğik Kulesi ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Kaplıca Kilisesi, St. Moritz",
+      46.491341,
+      9.83471,
+      "İbadethane · St. Moritz Eğik Kulesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "La Tuor Kulesi, Samedan",
+      46.534256,
+      9.869281,
+      "Müze · St. Moritz Eğik Kulesi ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Chesa Futura",
+      46.499208,
+      9.837569,
+      "Tarihî yapı · St. Moritz Eğik Kulesi ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Chesa Veglia",
+      46.498018,
+      9.840254,
+      "Restoran · St. Moritz Eğik Kulesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Engiadina",
+      46.497917,
+      9.849198,
+      "Restoran · St. Moritz Eğik Kulesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Restaurant Talvo by Dalsass",
+      46.478459,
+      9.811785,
+      "Restoran · St. Moritz Eğik Kulesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "La Stalla",
+      46.498912,
+      9.839993,
+      "Restoran · St. Moritz Eğik Kulesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Hotel Steffanie",
+      46.497364,
+      9.837538,
+      "Restoran · St. Moritz Eğik Kulesi ile arası yürüyerek 460 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hanselmann",
+      46.497659,
+      9.839136,
+      "Kafe · St. Moritz Eğik Kulesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Läderach",
+      46.497362,
+      9.839632,
+      "Şekerleme dükkânı · St. Moritz Eğik Kulesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Caffè Spettacolo",
+      46.497185,
+      9.844827,
+      "Kafe · St. Moritz Eğik Kulesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Segantini Kulübesi",
+      46.506082,
+      9.913679,
+      "Kafe · Muottas Muragl’dan patikayla yürünür."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Muottas Muragl",
+      46.523956,
+      9.909833,
+      "Tepe · Punt Muragl’dan füniküler trenle çıkılır."
+     ],
+     [
+      "Piz Nair",
+      46.506395,
+      9.78737,
+      "Tepe · Corviglia’dan teleferikle çıkılır."
+     ],
+     [
+      "Munt da San Murezzan Seyir Noktası",
+      46.505309,
+      9.800401,
+      "Seyir noktası · St. Moritz Eğik Kulesi ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Morteratsch Buzulu Seyir Noktası",
+      46.457127,
+      9.942737,
+      "Seyir noktası · St. Moritz Eğik Kulesi ile arası arabayla 13,3 km."
+     ],
+     [
+      "Olimpiyat Atlama Kulesi, St. Moritz",
+      46.475606,
+      9.823371,
+      "Seyir noktası · St. Moritz Eğik Kulesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Chünetta Seyir Noktası",
+      46.44563,
+      9.936224,
+      "Seyir noktası · St. Moritz Eğik Kulesi ile arası arabayla 13,8 km."
+     ],
+     [
+      "Marmorè Seyir Noktası",
+      46.41979,
+      9.770435,
+      "Seyir noktası · Nietzsche Evi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Corviglia",
+      46.506942,
+      9.812043,
+      "Seyir noktası · St. Moritz’ten füniküler trenle çıkılır."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "St. Moritz Gölü",
+      46.493324,
+      9.846363,
+      "Doğa alanı · St. Moritz Eğik Kulesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Staz Gölü",
+      46.496347,
+      9.868855,
+      "Doğa alanı · St. Moritz Eğik Kulesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Kaplıca Parkı, St. Moritz",
+      46.483417,
+      9.835803,
+      "Park · St. Moritz Eğik Kulesi ile arası yürüyerek 2,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Wega Buchhandlung",
+      46.497961,
+      9.838927,
+      "Kitapçı · St. Moritz Eğik Kulesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "The Souvenir",
+      46.496966,
+      9.838185,
+      "Hediyelik eşya · St. Moritz Eğik Kulesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Serletta Galerisi",
+      46.496488,
+      9.837193,
+      "Alışveriş merkezi · St. Moritz Eğik Kulesi ile arası yürüyerek 550 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

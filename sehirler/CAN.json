@@ -1806,5 +1806,661 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Halifax",
+  "about": "Yıldız biçimli kalesi, uzun iskele yolu ve Peggy’s Cove feneriyle Atlantik Kanada’sının limanı.",
+  "tour": [
+   "Halifax Kalesi",
+   "Atlantik Denizcilik Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Halifax Kalesi",
+      44.647306,
+      -63.58032,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Atlantik Denizcilik Müzesi",
+      44.647602,
+      -63.570925,
+      "Müze · Halifax Kalesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Göçmenlik Müzesi (Pier 21)",
+      44.638609,
+      -63.565182,
+      "Müze · Halifax Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Halifax Saat Kulesi",
+      44.647338,
+      -63.577677,
+      "Tarihî yapı · Halifax Kalesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Nova Scotia Sanat Galerisi",
+      44.648466,
+      -63.572913,
+      "Müze · Halifax Kalesi ile arası yürüyerek 700 m."
+     ],
+     [
+      "St Paul Kilisesi, Halifax",
+      44.647422,
+      -63.574568,
+      "İbadethane · Halifax Kalesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Nova Scotia Doğa Tarihi Müzesi",
+      44.645615,
+      -63.584877,
+      "Müze · Halifax Kalesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "HMCS Sackville Müze Gemisi",
+      44.647473,
+      -63.569288,
+      "Müze · Halifax Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "CSS Acadia Müze Gemisi",
+      44.647813,
+      -63.569566,
+      "Müze · Halifax Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Nova Scotia Meclis Binası",
+      44.647943,
+      -63.573428,
+      "Tarihî yapı · Halifax Kalesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Halifax Merkez Kütüphanesi",
+      44.642887,
+      -63.5753,
+      "Tarihî yapı · Halifax Kalesi ile arası yürüyerek 780 m."
+     ],
+     [
+      "Georges Adası Kalesi",
+      44.641204,
+      -63.5596,
+      "Tarihî yapı · Halifax’tan tekneyle gidilir."
+     ],
+     [
+      "Discovery Centre Bilim Müzesi",
+      44.64169,
+      -63.567826,
+      "Müze · Halifax Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Titanik Mezarları (Fairview Mezarlığı)",
+      44.649105,
+      -63.625604,
+      "Anıt · Halifax Kalesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Azize Meryem Katedral Bazilikası, Halifax",
+      44.644414,
+      -63.573261,
+      "İbadethane · Halifax Kalesi ile arası yürüyerek 880 m."
+     ],
+     [
+      "Halifax Deniz Kuvvetleri Müzesi",
+      44.659561,
+      -63.592772,
+      "Müze · Halifax Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Africville Müzesi",
+      44.67389,
+      -63.619498,
+      "Müze · Halifax Kalesi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "St George Yuvarlak Kilisesi",
+      44.653424,
+      -63.582892,
+      "İbadethane · Halifax Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Galler Prensi Kulesi",
+      44.621559,
+      -63.569684,
+      "Tarihî yapı · Halifax Kalesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Küçük Hollanda Kilisesi, Halifax",
+      44.655778,
+      -63.585564,
+      "İbadethane · Halifax Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "York Redoubt Tabyası",
+      44.596271,
+      -63.553976,
+      "Tarihî yapı · Halifax Kalesi ile arası arabayla 13,2 km."
+     ],
+     [
+      "Shearwater Havacılık Müzesi",
+      44.628068,
+      -63.514679,
+      "Müze · Halifax Kalesi ile arası yürüyerek 9,8 km."
+     ],
+     [
+      "Alexander Keith’s Bira Fabrikası",
+      44.644367,
+      -63.570274,
+      "Gezi noktası · Halifax Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Eski Mezarlık, Halifax",
+      44.64336,
+      -63.572703,
+      "Anıt · Halifax Kalesi ile arası yürüyerek 980 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Five Fishermen",
+      44.647847,
+      -63.575383,
+      "Restoran · Halifax Kalesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "The Bicycle Thief",
+      44.6436,
+      -63.568387,
+      "Restoran · Halifax Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Wooden Monkey",
+      44.647076,
+      -63.575303,
+      "Restoran · Halifax Kalesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Henry House",
+      44.640359,
+      -63.570791,
+      "Restoran · Halifax Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Lot Six Bar & Restaurant",
+      44.64673,
+      -63.574408,
+      "Restoran · Halifax Kalesi ile arası yürüyerek 610 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Lunette",
+      44.648743,
+      -63.571612,
+      "Kafe · Halifax Kalesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "World Tea House",
+      44.645851,
+      -63.574312,
+      "Kafe · Halifax Kalesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Freak Lunchbox",
+      44.647792,
+      -63.574214,
+      "Şekerleme dükkânı · Halifax Kalesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Peace By Chocolate",
+      44.64894,
+      -63.571348,
+      "Şekerleme dükkânı · Halifax Kalesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Café du Port",
+      44.646159,
+      -63.573405,
+      "Kafe · Halifax Kalesi ile arası yürüyerek 690 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Halifax Rıhtım Yolu",
+      44.64577,
+      -63.56921,
+      "Seyir noktası · Halifax Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Peggy’s Cove Feneri",
+      44.491821,
+      -63.918677,
+      "Deniz feneri · Halifax Kalesi ile arası arabayla 45,0 km."
+     ],
+     [
+      "Macdonald Köprüsü",
+      44.663892,
+      -63.584428,
+      "Tarihî yapı · Halifax Kalesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Dingle Kulesi",
+      44.630133,
+      -63.597536,
+      "Tarihî yapı · Halifax Kalesi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "McNabs Adası",
+      44.606606,
+      -63.518157,
+      "Ada · Halifax’tan tekneyle gidilir."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Halifax Halk Bahçeleri",
+      44.642586,
+      -63.582012,
+      "Bahçe · Halifax Kalesi ile arası yürüyerek 930 m."
+     ],
+     [
+      "Point Pleasant Parkı",
+      44.622988,
+      -63.568411,
+      "Park · Halifax Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Sir Sandford Fleming Parkı",
+      44.628675,
+      -63.602685,
+      "Park · Halifax Kalesi ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Victoria Parkı, Halifax",
+      44.640902,
+      -63.579545,
+      "Park · Halifax Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Crystal Crescent Plajı",
+      44.459338,
+      -63.619713,
+      "Plaj · Halifax Kalesi ile arası arabayla 28,6 km."
+     ],
+     [
+      "Shubie Parkı",
+      44.739816,
+      -63.559385,
+      "Park · Halifax Kalesi ile arası arabayla 17,7 km."
+     ],
+     [
+      "Grand Parade Meydanı",
+      44.648193,
+      -63.574964,
+      "Park · Halifax Kalesi ile arası yürüyerek 500 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Halifax Seaport Çiftçi Pazarı",
+      44.636366,
+      -63.565639,
+      "Pazar · Halifax Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Tarihî Depolar Çarşısı, Halifax",
+      44.650351,
+      -63.572825,
+      "Alışveriş merkezi · Halifax Kalesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Strange Adventures",
+      44.647768,
+      -63.571613,
+      "Kitapçı · Halifax Kalesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Bira Fabrikası Çiftçi Pazarı",
+      44.644367,
+      -63.570274,
+      "Pazar · Halifax Kalesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Whistler",
+  "about": "Kışın kayak, yazın dağ bisikleti ve göllerle Vancouver’ın kuzeyindeki dağ köyü.",
+  "tour": [
+   "Whistler Olimpiyat Meydanı",
+   "Squamish Lil’wat Kültür Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Whistler Olimpiyat Meydanı",
+      50.11871,
+      -122.954504,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Audain Sanat Müzesi",
+      50.118239,
+      -122.952684,
+      "Müze · Whistler Olimpiyat Meydanı ile arası yürüyerek 250 m."
+     ],
+     [
+      "Squamish Lil’wat Kültür Merkezi",
+      50.118745,
+      -122.947383,
+      "Müze · Whistler Olimpiyat Meydanı ile arası yürüyerek 700 m."
+     ],
+     [
+      "Whistler Müzesi",
+      50.117626,
+      -122.956897,
+      "Müze · Whistler Olimpiyat Meydanı ile arası yürüyerek 350 m."
+     ],
+     [
+      "Olimpiyat Halkaları, Whistler",
+      50.118387,
+      -122.955123,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 190 m."
+     ],
+     [
+      "Whistler Kızak Merkezi",
+      50.103749,
+      -122.938794,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Rainbow Lodge Tarihî Kulübeleri",
+      50.119563,
+      -122.984645,
+      "Tarihî yapı · Whistler Olimpiyat Meydanı ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Tren Enkazı, Whistler",
+      50.08156,
+      -123.055568,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası arabayla 9,8 km."
+     ],
+     [
+      "Whistler Olimpiyat Parkı",
+      50.141696,
+      -123.115305,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası arabayla 26,6 km."
+     ],
+     [
+      "Olimpiyat Meşalesi, Whistler",
+      50.119042,
+      -122.955212,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 100 m."
+     ],
+     [
+      "Vallea Lumina Gece Yürüyüşü",
+      50.171497,
+      -122.92214,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 9,8 km."
+     ],
+     [
+      "Maury Young Sanat Merkezi",
+      50.117742,
+      -122.954239,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 270 m."
+     ],
+     [
+      "Scandinave Spa",
+      50.13604,
+      -122.947937,
+      "Gezi noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Bearfoot Bistro",
+      50.113762,
+      -122.956949,
+      "Restoran · Whistler Olimpiyat Meydanı ile arası yürüyerek 820 m."
+     ],
+     [
+      "21 Steps Kitchen & Bar",
+      50.114989,
+      -122.954927,
+      "Restoran · Whistler Olimpiyat Meydanı ile arası yürüyerek 570 m."
+     ],
+     [
+      "Peaked Pies",
+      50.118266,
+      -122.957657,
+      "Restoran · Whistler Olimpiyat Meydanı ile arası yürüyerek 380 m."
+     ],
+     [
+      "Hunter Gatherer",
+      50.118557,
+      -122.957981,
+      "Restoran · Whistler Olimpiyat Meydanı ile arası yürüyerek 350 m."
+     ],
+     [
+      "Araxi",
+      50.114937,
+      -122.955813,
+      "Restoran · Whistler Olimpiyat Meydanı ile arası yürüyerek 650 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Purebread",
+      50.118471,
+      -122.955656,
+      "Kafe · Whistler Olimpiyat Meydanı ile arası yürüyerek 190 m."
+     ],
+     [
+      "Hot Buns Bakery",
+      50.114499,
+      -122.955555,
+      "Kafe · Whistler Olimpiyat Meydanı ile arası yürüyerek 720 m."
+     ],
+     [
+      "% Arabica",
+      50.115309,
+      -122.954245,
+      "Kafe · Whistler Olimpiyat Meydanı ile arası yürüyerek 570 m."
+     ],
+     [
+      "Rocky Mountain Chocolate Factory",
+      50.113147,
+      -122.954931,
+      "Şekerleme dükkânı · Whistler Olimpiyat Meydanı ile arası yürüyerek 870 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Peak 2 Peak Gondolu",
+      50.082566,
+      -122.923226,
+      "Seyir noktası · Whistler’dan teleferikle çıkılır."
+     ],
+     [
+      "Brandywine Şelalesi",
+      50.046881,
+      -123.117805,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile arası arabayla 16,7 km."
+     ],
+     [
+      "Rainbow Şelalesi",
+      50.130804,
+      -122.993087,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Alexander Şelalesi",
+      50.135078,
+      -123.128495,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile arası arabayla 24,1 km."
+     ],
+     [
+      "Whistler Bungee Köprüsü",
+      50.039954,
+      -123.10301,
+      "Tarihî yapı · Whistler Olimpiyat Meydanı ile arası arabayla 19,1 km."
+     ],
+     [
+      "Cheakamus Asma Köprüsü",
+      50.067113,
+      -123.032356,
+      "Tarihî yapı · Whistler Olimpiyat Meydanı ile arası arabayla 10,6 km."
+     ],
+     [
+      "Green Gölü Seyir Noktası",
+      50.144987,
+      -122.937749,
+      "Seyir noktası · Whistler Olimpiyat Meydanı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Whistler Zirvesi Asma Köprüsü",
+      50.059629,
+      -122.958718,
+      "Seyir noktası · Whistler’dan gondol ve telesiyejle çıkılır."
+     ],
+     [
+      "Nairn Şelaleleri",
+      50.292534,
+      -122.818121,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile arası arabayla 28,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lost Lake Parkı",
+      50.126532,
+      -122.935513,
+      "Park · Whistler Olimpiyat Meydanı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Rainbow Parkı",
+      50.120201,
+      -122.984107,
+      "Park · Whistler Olimpiyat Meydanı ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Lakeside Parkı",
+      50.107435,
+      -122.98087,
+      "Park · Whistler Olimpiyat Meydanı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Wayside Parkı",
+      50.104015,
+      -122.9871,
+      "Park · Whistler Olimpiyat Meydanı ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Rebagliati Parkı",
+      50.11576,
+      -122.95031,
+      "Park · Whistler Olimpiyat Meydanı ile arası yürüyerek 700 m."
+     ],
+     [
+      "Florence Petersen Parkı",
+      50.117898,
+      -122.956894,
+      "Park · Whistler Olimpiyat Meydanı ile arası yürüyerek 340 m."
+     ],
+     [
+      "Alta Gölü",
+      50.1134,
+      -122.9808,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Garibaldi Eyalet Parkı",
+      50.008598,
+      -122.918592,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile kuş uçuşu yaklaşık 12,5 km mesafede."
+     ],
+     [
+      "Blackcomb Buzulu Eyalet Parkı",
+      50.094266,
+      -122.872922,
+      "Doğa alanı · Whistler Olimpiyat Meydanı ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Armchair Books",
+      50.115137,
+      -122.95645,
+      "Kitapçı · Whistler Olimpiyat Meydanı ile arası yürüyerek 630 m."
+     ],
+     [
+      "The Trading Post",
+      50.11666,
+      -122.955309,
+      "Hediyelik eşya · Whistler Olimpiyat Meydanı ile arası yürüyerek 390 m."
+     ],
+     [
+      "Whistler Çiftçi Pazarı",
+      50.118402,
+      -122.94686,
+      "Pazar · Whistler Olimpiyat Meydanı ile arası yürüyerek 840 m."
+     ],
+     [
+      "The Nook of the North",
+      50.116633,
+      -122.955313,
+      "Hediyelik eşya · Whistler Olimpiyat Meydanı ile arası yürüyerek 390 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

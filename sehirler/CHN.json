@@ -2942,5 +2942,517 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Shenzhen",
+  "about": "Gökdelenleri, tasarım mahalleleri ve tema parklarıyla Hong Kong’un yanı başındaki genç dev.",
+  "tour": [
+   "Guan Shanyue Sanat Müzesi",
+   "Lianhua Dağı Parkı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Guan Shanyue Sanat Müzesi",
+      22.552087,
+      114.059097,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Shenzhen Tarih ve Halk Kültürü Müzesi",
+      22.546299,
+      114.056628,
+      "Müze · Guan Shanyue Sanat Müzesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Nantou Eski Kenti",
+      22.546196,
+      113.915998,
+      "Gezi noktası · Dünyanın Penceresi Parkı ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Dafen Yağlıboya Köyü",
+      22.612413,
+      114.131463,
+      "Gezi noktası · Guan Shanyue Sanat Müzesi ile arası arabayla 14,7 km."
+     ],
+     [
+      "Çağdaş Sanat ve Kent Planlama Müzesi, Shenzhen",
+      22.548508,
+      114.056777,
+      "Müze · Guan Shanyue Sanat Müzesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Dünyanın Penceresi Parkı",
+      22.537418,
+      113.968028,
+      "Gezi noktası · Guan Shanyue Sanat Müzesi ile arası arabayla 11,4 km."
+     ],
+     [
+      "Shenzhen Eski Sanatlar Müzesi",
+      22.545051,
+      114.096242,
+      "Müze · Guan Shanyue Sanat Müzesi ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Reform ve Dışa Açılma Sergi Salonu",
+      22.54808,
+      114.056854,
+      "Müze · Guan Shanyue Sanat Müzesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Gankeng Hakka Kasabası",
+      22.659247,
+      114.098794,
+      "Gezi noktası · Guan Shanyue Sanat Müzesi ile arası arabayla 19,0 km."
+     ],
+     [
+      "Minghua Gemisi, Sea World",
+      22.486328,
+      113.911924,
+      "Müze · Dünyanın Penceresi Parkı ile arası arabayla 12,7 km."
+     ],
+     [
+      "Dafen Sanat Müzesi",
+      22.612574,
+      114.133491,
+      "Müze · Guan Shanyue Sanat Müzesi ile arası arabayla 15,3 km."
+     ],
+     [
+      "Chiwan Tianhou Tapınağı",
+      22.480987,
+      113.8872,
+      "İbadethane · Minghua Gemisi, Sea World ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Hongfa Tapınağı",
+      22.580191,
+      114.177286,
+      "İbadethane · Guan Shanyue Sanat Müzesi ile arası arabayla 19,1 km."
+     ],
+     [
+      "Shenzhen Konser Salonu",
+      22.550137,
+      114.052003,
+      "Gezi noktası · Guan Shanyue Sanat Müzesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Deng Xiaoping Panosu",
+      22.544246,
+      114.098819,
+      "Gezi noktası · Guan Shanyue Sanat Müzesi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Sea World Kültür ve Sanat Merkezi",
+      22.483164,
+      113.912027,
+      "Müze · Minghua Gemisi, Sea World ile arası yürüyerek 590 m."
+     ],
+     [
+      "Çin Halk Kültürü Köyü",
+      22.533376,
+      113.98362,
+      "Gezi noktası · Dünyanın Penceresi Parkı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Muhteşem Çin Minyatür Parkı",
+      22.533737,
+      113.983901,
+      "Gezi noktası · Dünyanın Penceresi Parkı ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tanyu",
+      22.536501,
+      114.049263,
+      "Restoran · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Pang Gelia",
+      22.535781,
+      114.054445,
+      "Restoran · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Zi Du Concept",
+      22.538959,
+      114.048134,
+      "Restoran · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nayuki",
+      22.539252,
+      114.059956,
+      "Kafe · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Ah Ma Handmade",
+      22.537111,
+      114.050829,
+      "Kafe · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Tea’Stone",
+      22.534975,
+      114.050442,
+      "Kafe · Guan Shanyue Sanat Müzesi ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ping An Kulesi Seyir Terası",
+      22.536412,
+      114.050471,
+      "Seyir noktası · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "KK100 Kulesi",
+      22.545706,
+      114.101581,
+      "Seyir noktası · Guan Shanyue Sanat Müzesi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Diwang Kulesi",
+      22.545342,
+      114.105523,
+      "Seyir noktası · Guan Shanyue Sanat Müzesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Dameisha Plajı",
+      22.5953,
+      114.303792,
+      "Plaj · Guan Shanyue Sanat Müzesi ile arası arabayla 33,0 km."
+     ],
+     [
+      "Shekou Sea World",
+      22.488129,
+      113.910159,
+      "Gezi noktası · Minghua Gemisi, Sea World ile arası yürüyerek 780 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Lianhua Dağı Parkı",
+      22.556264,
+      114.05351,
+      "Park · Guan Shanyue Sanat Müzesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Shenzhen Körfez Parkı",
+      22.501432,
+      113.946493,
+      "Park · Minghua Gemisi, Sea World ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Peri Gölü Botanik Bahçesi",
+      22.580522,
+      114.174475,
+      "Bahçe · Guan Shanyue Sanat Müzesi ile arası arabayla 18,3 km."
+     ],
+     [
+      "Shenzhen Merkez Parkı",
+      22.547604,
+      114.072127,
+      "Park · Guan Shanyue Sanat Müzesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Wutong Dağı",
+      22.582268,
+      114.214667,
+      "Doğa alanı · Guan Shanyue Sanat Müzesi ile kuş uçuşu yaklaşık 16,3 km mesafede."
+     ],
+     [
+      "Shenzhen Yetenek Parkı",
+      22.513662,
+      113.944174,
+      "Park · Dünyanın Penceresi Parkı ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Lizhi Parkı",
+      22.547729,
+      114.097432,
+      "Park · Guan Shanyue Sanat Müzesi ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Huaqiangbei Elektronik Pazarı",
+      22.549269,
+      114.084143,
+      "Pazar · Guan Shanyue Sanat Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Dongmen Yaya Çarşısı",
+      22.549841,
+      114.116042,
+      "Alışveriş · Guan Shanyue Sanat Müzesi ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Shenzhen Kitap Kenti",
+      22.549245,
+      114.054475,
+      "Kitapçı · Guan Shanyue Sanat Müzesi ile arası yürüyerek 810 m."
+     ],
+     [
+      "COCO Park",
+      22.536281,
+      114.048883,
+      "Alışveriş merkezi · Guan Shanyue Sanat Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "OCT-LOFT Sanat Mahallesi",
+      22.541221,
+      113.988621,
+      "Alışveriş · Dünyanın Penceresi Parkı ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Luoyang",
+  "about": "Kayaya oyulmuş on binlerce Buda heykeli ve şakayıklarıyla on üç hanedana başkentlik etmiş kent.",
+  "tour": [
+   "Lijing Kapısı",
+   "Luoyang Davul Kulesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Lijing Kapısı",
+      34.682064,
+      112.465258,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Longmen Mağaraları",
+      34.558166,
+      112.470972,
+      "Tarihî kalıntılar · Lijing Kapısı ile arası arabayla 16,8 km."
+     ],
+     [
+      "Beyaz At Tapınağı",
+      34.723851,
+      112.598103,
+      "İbadethane · Lijing Kapısı ile arası arabayla 14,4 km."
+     ],
+     [
+      "Guanlin Tapınağı",
+      34.609106,
+      112.477322,
+      "İbadethane · Longmen Mağaraları ile arası yürüyerek 7,0 km."
+     ],
+     [
+      "Luoyang Müzesi",
+      34.644262,
+      112.445704,
+      "Müze · Lijing Kapısı ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Luoyang Antik Mezarlar Müzesi",
+      34.733924,
+      112.408194,
+      "Müze · Lijing Kapısı ile arası yürüyerek 9,2 km."
+     ],
+     [
+      "Altı Atlı Arabalar Müzesi",
+      34.674665,
+      112.436895,
+      "Müze · Lijing Kapısı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Fengxian Mağarası",
+      34.552734,
+      112.470184,
+      "Tarihî kalıntılar · Longmen Mağaraları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Xiangshan Tapınağı",
+      34.555792,
+      112.473951,
+      "İbadethane · Longmen Mağaraları ile arası yürüyerek 680 m."
+     ],
+     [
+      "Luoyang Davul Kulesi",
+      34.683812,
+      112.476989,
+      "Tarihî yapı · Lijing Kapısı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Sui ve Tang Saray Kenti Parkı",
+      34.677572,
+      112.454499,
+      "Tarihî yapı · Lijing Kapısı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Luoyi Antik Kenti",
+      34.681947,
+      112.478542,
+      "Gezi noktası · Lijing Kapısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Binyang Mağarası",
+      34.557017,
+      112.470666,
+      "Tarihî kalıntılar · Longmen Mağaraları ile arası yürüyerek 630 m."
+     ],
+     [
+      "On Bin Buda Mağarası",
+      34.553969,
+      112.470816,
+      "Tarihî kalıntılar · Longmen Mağaraları ile arası yürüyerek 830 m."
+     ],
+     [
+      "Erlitou Xia Başkenti Müzesi",
+      34.683264,
+      112.688665,
+      "Müze · Lijing Kapısı ile arası arabayla 24,4 km."
+     ],
+     [
+      "Yingtian Kapısı",
+      34.676995,
+      112.454576,
+      "Tarihî yapı · Lijing Kapısı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Luoyang Kent Planlama Salonu",
+      34.643181,
+      112.440223,
+      "Müze · Lijing Kapısı ile arası yürüyerek 7,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zoosteak",
+      34.671074,
+      112.42929,
+      "Restoran · Lijing Kapısı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Arc de Triomphe",
+      34.647359,
+      112.446216,
+      "Restoran · Lijing Kapısı ile arası yürüyerek 6,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Coffee Etcétera",
+      34.644142,
+      112.416541,
+      "Kafe · Lijing Kapısı ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Yunshang",
+      34.679682,
+      112.433476,
+      "Kafe · Lijing Kapısı ile arası yürüyerek 3,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Doğu Tepesi Mağaraları",
+      34.551189,
+      112.472377,
+      "Tarihî kalıntılar · Longmen Mağaraları ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Luopu Parkı",
+      34.654079,
+      112.433604,
+      "Park · Lijing Kapısı ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Sui ve Tang Botanik Bahçesi",
+      34.636316,
+      112.441731,
+      "Bahçe · Lijing Kapısı ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Zhouwangcheng Meydanı",
+      34.672424,
+      112.438307,
+      "Park · Lijing Kapısı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Wangcheng Şakayık Parkı",
+      34.667555,
+      112.414769,
+      "Park · Lijing Kapısı ile arası yürüyerek 6,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Luoyang Batı Caddesi",
+      34.682671,
+      112.469071,
+      "Alışveriş · Lijing Kapısı ile arası yürüyerek 360 m."
+     ],
+     [
+      "Wangfujing Shopping Center",
+      34.64553,
+      112.402432,
+      "Alışveriş merkezi · Lijing Kapısı ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "Xinhua Bookstore",
+      34.617446,
+      112.423921,
+      "Kitapçı · Lijing Kapısı ile arası arabayla 11,4 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

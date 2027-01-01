@@ -1020,5 +1020,273 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Wanaka",
+  "about": "Gölün içindeki yalnız ağacı ve Aspiring dağlarına açılan patikalarıyla Queenstown’ın sakin komşusu.",
+  "tour": [
+   "Take Kārara Göl Kıyısı",
+   "Wanaka Ağacı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Take Kārara Göl Kıyısı",
+      -44.704847,
+      169.133719,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Puzzling World Bilmece Parkı",
+      -44.696937,
+      169.161239,
+      "Gezi noktası · Take Kārara Göl Kıyısı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Savaş Uçakları ve Otomobiller Müzesi",
+      -44.724387,
+      169.243903,
+      "Müze · Take Kārara Göl Kıyısı ile arası arabayla 11,5 km."
+     ],
+     [
+      "Ulusal Ulaşım ve Oyuncak Müzesi",
+      -44.72265,
+      169.239821,
+      "Müze · Take Kārara Göl Kıyısı ile arası arabayla 11,0 km."
+     ],
+     [
+      "Büyük Labirent, Wanaka",
+      -44.697097,
+      169.161672,
+      "Gezi noktası · Take Kārara Göl Kıyısı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Cardrona Oteli",
+      -44.881519,
+      169.003382,
+      "Tarihî yapı · Take Kārara Göl Kıyısı ile arası arabayla 23,6 km."
+     ],
+     [
+      "Cardrona Damıtımevi",
+      -44.865348,
+      169.0185,
+      "Gezi noktası · Cardrona Oteli ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Cardrona Sutyen Çiti",
+      -44.863603,
+      169.018819,
+      "Gezi noktası · Cardrona Oteli ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Wanaka Savaş Anıtı",
+      -44.696437,
+      169.139383,
+      "Anıt · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Milenyum Yolu, Wanaka",
+      -44.694279,
+      169.139996,
+      "Gezi noktası · Take Kārara Göl Kıyısı ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kika",
+      -44.695458,
+      169.136466,
+      "Restoran · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Relishes Café",
+      -44.694788,
+      169.135535,
+      "Restoran · Take Kārara Göl Kıyısı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Muttonbird",
+      -44.694558,
+      169.139094,
+      "Restoran · Take Kārara Göl Kıyısı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Big Fig",
+      -44.695046,
+      169.135078,
+      "Restoran · Take Kārara Göl Kıyısı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Charlie Brown",
+      -44.697319,
+      169.135016,
+      "Restoran · Take Kārara Göl Kıyısı ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Doughbin Bakery & Cafe",
+      -44.695504,
+      169.134263,
+      "Kafe · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Curbside Coffee & Bagels",
+      -44.696318,
+      169.137295,
+      "Kafe · Take Kārara Göl Kıyısı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Alleyway Emporium",
+      -44.695804,
+      169.13448,
+      "Kafe · Take Kārara Göl Kıyısı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Patagonia Chocolates",
+      -44.696053,
+      169.13353,
+      "Çikolata dükkânı · Take Kārara Göl Kıyısı ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Wanaka Ağacı",
+      -44.698355,
+      169.117564,
+      "Seyir noktası · Take Kārara Göl Kıyısı ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Wanaka Gölü Seyir Noktası",
+      -44.697336,
+      169.129914,
+      "Seyir noktası · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Mount Iron Tepesi",
+      -44.693244,
+      169.165105,
+      "Tepe · Take Kārara Göl Kıyısı ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Roys Peak",
+      -44.693998,
+      169.048729,
+      "Tepe · Take Kārara Göl Kıyısı ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Diamond Gölü",
+      -44.651128,
+      168.959409,
+      "Doğa alanı · Take Kārara Göl Kıyısı ile arası arabayla 18,8 km."
+     ],
+     [
+      "Hawea Gölü",
+      -44.642359,
+      169.278177,
+      "Doğa alanı · Take Kārara Göl Kıyısı ile arası arabayla 19,4 km."
+     ],
+     [
+      "Rocky Mountain Tepesi",
+      -44.639692,
+      168.969514,
+      "Tepe · Take Kārara Göl Kıyısı ile kuş uçuşu yaklaşık 14,9 km mesafede."
+     ],
+     [
+      "Cardrona Kayak Merkezi",
+      -44.865704,
+      168.949793,
+      "Gezi noktası · Cardrona Oteli ile arası arabayla 15,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Wanaka Lavanta Çiftliği",
+      -44.703441,
+      169.186227,
+      "Park · Take Kārara Göl Kıyısı ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Wanaka Station Parkı",
+      -44.69909,
+      169.115877,
+      "Park · Take Kārara Göl Kıyısı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Eely Point Parkı",
+      -44.680359,
+      169.119456,
+      "Park · Take Kārara Göl Kıyısı ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Glendhu Koyu",
+      -44.670827,
+      169.009861,
+      "Doğa alanı · Take Kārara Göl Kıyısı ile arası arabayla 13,2 km."
+     ],
+     [
+      "Ruby Adası",
+      -44.681492,
+      169.10313,
+      "Ada · Wanaka’dan tekneyle gidilir."
+     ],
+     [
+      "Pembroke Parkı",
+      -44.698378,
+      169.131029,
+      "Park · Take Kārara Göl Kıyısı ile arası yürüyerek 890 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "The Next Chapter",
+      -44.697337,
+      169.135485,
+      "Kitapçı · Take Kārara Göl Kıyısı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Gifted",
+      -44.69556,
+      169.135181,
+      "Hediyelik eşya · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Originz",
+      -44.695542,
+      169.134511,
+      "Hediyelik eşya · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Paper Plus",
+      -44.695696,
+      169.135328,
+      "Kitapçı · Take Kārara Göl Kıyısı ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

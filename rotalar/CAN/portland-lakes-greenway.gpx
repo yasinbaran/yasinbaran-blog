@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Portland Lakes Greenway</name><desc>Rotanın kesintisiz ana bölümü. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Portland Lakes Greenway</name><src>https://www.openstreetmap.org/relation/2821784</src><trkseg>
+<trkpt lat="44.66444" lon="-63.52958"/>
+<trkpt lat="44.66434" lon="-63.52852"/>
+<trkpt lat="44.66422" lon="-63.52827"/>
+<trkpt lat="44.66401" lon="-63.52803"/>
+<trkpt lat="44.66433" lon="-63.52737"/>
+<trkpt lat="44.66527" lon="-63.52727"/>
+<trkpt lat="44.66627" lon="-63.52789"/>
+<trkpt lat="44.66673" lon="-63.52808"/>
+<trkpt lat="44.66682" lon="-63.52801"/>
+<trkpt lat="44.66688" lon="-63.52773"/>
+<trkpt lat="44.66701" lon="-63.52758"/>
+<trkpt lat="44.66809" lon="-63.52687"/>
+<trkpt lat="44.66841" lon="-63.52633"/>
+<trkpt lat="44.66847" lon="-63.52588"/>
+<trkpt lat="44.66808" lon="-63.52255"/>
+<trkpt lat="44.66790" lon="-63.52261"/>
+<trkpt lat="44.66788" lon="-63.52211"/>
+<trkpt lat="44.66745" lon="-63.52122"/>
+<trkpt lat="44.66719" lon="-63.52002"/>
+<trkpt lat="44.66743" lon="-63.51921"/>
+<trkpt lat="44.66705" lon="-63.51835"/>
+<trkpt lat="44.66689" lon="-63.51761"/>
+<trkpt lat="44.66675" lon="-63.51737"/>
+<trkpt lat="44.66549" lon="-63.51631"/>
+<trkpt lat="44.66516" lon="-63.51593"/>
+<trkpt lat="44.66470" lon="-63.51554"/>
+<trkpt lat="44.66451" lon="-63.51499"/>
+<trkpt lat="44.66455" lon="-63.51474"/>
+<trkpt lat="44.66468" lon="-63.51446"/>
+<trkpt lat="44.66465" lon="-63.51424"/>
+<trkpt lat="44.66406" lon="-63.51343"/>
+<trkpt lat="44.66389" lon="-63.51302"/>
+<trkpt lat="44.66412" lon="-63.51248"/>
+<trkpt lat="44.66413" lon="-63.51234"/>
+<trkpt lat="44.66376" lon="-63.51148"/>
+<trkpt lat="44.66346" lon="-63.51139"/>
+<trkpt lat="44.66305" lon="-63.51093"/>
+<trkpt lat="44.66280" lon="-63.51051"/>
+<trkpt lat="44.66281" lon="-63.51010"/>
+<trkpt lat="44.66311" lon="-63.50979"/>
+<trkpt lat="44.66319" lon="-63.50956"/>
+<trkpt lat="44.66307" lon="-63.50868"/>
+<trkpt lat="44.66304" lon="-63.50807"/>
+</trkseg></trk>
+</gpx>

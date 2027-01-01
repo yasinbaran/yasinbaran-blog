@@ -3152,5 +3152,559 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Stratford-upon-Avon",
+  "about": "Shakespeare’in doğduğu ev, okuduğu sınıf ve adına kurulan tiyatrolarla Avon kıyısında bir Tudor kasabası.",
+  "tour": [
+   "Shakespeare’in Doğduğu Ev",
+   "Holy Trinity Kilisesi, Stratford"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Shakespeare’in Doğduğu Ev",
+      52.193906,
+      -1.708011,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Holy Trinity Kilisesi, Stratford",
+      52.186573,
+      -1.707436,
+      "İbadethane · Shakespeare’in Doğduğu Ev ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Royal Shakespeare Tiyatrosu",
+      52.190518,
+      -1.703972,
+      "Tiyatro · Shakespeare’in Doğduğu Ev ile arası yürüyerek 610 m."
+     ],
+     [
+      "New Place",
+      52.190722,
+      -1.707575,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 430 m."
+     ],
+     [
+      "Anne Hathaway’in Evi",
+      52.190663,
+      -1.731567,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Shakespeare’in Okulu",
+      52.190485,
+      -1.707993,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 470 m."
+     ],
+     [
+      "Hall’s Croft",
+      52.188616,
+      -1.708662,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 730 m."
+     ],
+     [
+      "Harvard Evi",
+      52.19195,
+      -1.707015,
+      "Tarihî yapı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 280 m."
+     ],
+     [
+      "Lonca Şapeli",
+      52.190532,
+      -1.707739,
+      "İbadethane · Shakespeare’in Doğduğu Ev ile arası yürüyerek 460 m."
+     ],
+     [
+      "Nash’in Evi",
+      52.190805,
+      -1.707373,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 420 m."
+     ],
+     [
+      "Swan Tiyatrosu",
+      52.190269,
+      -1.704137,
+      "Tiyatro · Shakespeare’in Doğduğu Ev ile arası yürüyerek 640 m."
+     ],
+     [
+      "Mekanik Sanat Müzesi (MAD)",
+      52.193166,
+      -1.706868,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 120 m."
+     ],
+     [
+      "Tudor World Müzesi",
+      52.191733,
+      -1.705447,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 430 m."
+     ],
+     [
+      "Mary Arden’ın Çiftliği",
+      52.221962,
+      -1.761568,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "The Other Place Tiyatrosu",
+      52.189205,
+      -1.706789,
+      "Tiyatro · Shakespeare’in Doğduğu Ev ile arası yürüyerek 810 m."
+     ],
+     [
+      "Stratford Kelebek Çiftliği",
+      52.189509,
+      -1.700077,
+      "Gezi noktası · Shakespeare’in Doğduğu Ev ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Charlecote Park Malikânesi",
+      52.205354,
+      -1.622192,
+      "Tarihî yapı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Warwick Kalesi",
+      52.278208,
+      -1.587268,
+      "Tarihî yapı · Shakespeare’in Doğduğu Ev ile arası arabayla 14,0 km."
+     ],
+     [
+      "Stratford Silah Müzesi",
+      52.228446,
+      -1.726157,
+      "Müze · Shakespeare’in Doğduğu Ev ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Gower Anıtı",
+      52.192156,
+      -1.70236,
+      "Anıt · Shakespeare’in Doğduğu Ev ile arası yürüyerek 510 m."
+     ],
+     [
+      "Amerikan Çeşmesi",
+      52.192888,
+      -1.709807,
+      "Anıt · Shakespeare’in Doğduğu Ev ile arası yürüyerek 210 m."
+     ],
+     [
+      "Alveston St James Kilisesi",
+      52.204895,
+      -1.66204,
+      "İbadethane · Shakespeare’in Doğduğu Ev ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Lambs",
+      52.191451,
+      -1.705751,
+      "Restoran · Shakespeare’in Doğduğu Ev ile arası yürüyerek 410 m."
+     ],
+     [
+      "The Townhouse",
+      52.19049,
+      -1.708391,
+      "Restoran · Shakespeare’in Doğduğu Ev ile arası yürüyerek 490 m."
+     ],
+     [
+      "Sabai Sabai",
+      52.192656,
+      -1.708665,
+      "Restoran · Shakespeare’in Doğduğu Ev ile arası yürüyerek 210 m."
+     ],
+     [
+      "Corte Campana",
+      52.192,
+      -1.708125,
+      "Restoran · Shakespeare’in Doğduğu Ev ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hooray’s Gelato Kitchen",
+      52.191859,
+      -1.707029,
+      "Dondurmacı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 290 m."
+     ],
+     [
+      "Caffee Vineria",
+      52.192825,
+      -1.70691,
+      "Kafe · Shakespeare’in Doğduğu Ev ile arası yürüyerek 180 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Stratford Dönme Dolabı",
+      52.190268,
+      -1.70123,
+      "Seyir noktası · Shakespeare’in Doğduğu Ev ile arası yürüyerek 810 m."
+     ],
+     [
+      "Clopton Köprüsü",
+      52.191572,
+      -1.700284,
+      "Tarihî yapı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 650 m."
+     ],
+     [
+      "Eski Tramvay Köprüsü",
+      52.191062,
+      -1.701423,
+      "Tarihî yapı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 630 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bancroft Bahçeleri",
+      52.191445,
+      -1.703248,
+      "Bahçe · Shakespeare’in Doğduğu Ev ile arası yürüyerek 540 m."
+     ],
+     [
+      "Nehir Kıyısı Parkı, Stratford",
+      52.189006,
+      -1.702986,
+      "Park · Shakespeare’in Doğduğu Ev ile arası yürüyerek 970 m."
+     ],
+     [
+      "Welcombe Tepeleri",
+      52.209271,
+      -1.697159,
+      "Doğa alanı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Chaucer Head",
+      52.190895,
+      -1.707488,
+      "Kitapçı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 410 m."
+     ],
+     [
+      "Waterstones",
+      52.192309,
+      -1.706354,
+      "Kitapçı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 240 m."
+     ],
+     [
+      "The Stratford Sweet Shop",
+      52.19328,
+      -1.707485,
+      "Şekerleme dükkânı · Shakespeare’in Doğduğu Ev ile arası yürüyerek 80 m."
+     ],
+     [
+      "The Souvenir Shop",
+      52.193429,
+      -1.707322,
+      "Hediyelik eşya · Shakespeare’in Doğduğu Ev ile arası yürüyerek 70 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Windsor",
+  "about": "Kraliyet ailesinin yaşadığı kalesi, uzun ağaçlı yolu ve karşı kıyıdaki Eton’la Londra’dan kolay bir gün.",
+  "tour": [
+   "Windsor Kalesi",
+   "St George Şapeli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Windsor Kalesi",
+      51.483826,
+      -0.603928,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "St George Şapeli",
+      51.483668,
+      -0.6068,
+      "İbadethane · Windsor Kalesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Kraliçe Mary’nin Bebek Evi",
+      51.484452,
+      -0.602729,
+      "Müze · Windsor Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Yuvarlak Kule, Windsor",
+      51.483927,
+      -0.604389,
+      "Tarihî yapı · Windsor Kalesi ile arası yürüyerek 30 m."
+     ],
+     [
+      "Windsor Kent Müzesi",
+      51.482117,
+      -0.607005,
+      "Müze · Windsor Kalesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Eton Koleji Şapeli",
+      51.491583,
+      -0.608777,
+      "İbadethane · Windsor Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Eton Koleji",
+      51.494204,
+      -0.606326,
+      "Tarihî yapı · Windsor Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "St John the Baptist Kilisesi, Windsor",
+      51.481814,
+      -0.606208,
+      "İbadethane · Windsor Kalesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Windsor Kraliyet Tiyatrosu",
+      51.484477,
+      -0.607972,
+      "Tiyatro · Windsor Kalesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Eton Antik Eserler Müzesi",
+      51.490124,
+      -0.612879,
+      "Müze · Windsor Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Eton Doğa Tarihi Müzesi",
+      51.490901,
+      -0.611216,
+      "Müze · Windsor Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Magna Carta Anıtı",
+      51.444483,
+      -0.566048,
+      "Anıt · Savill Bahçesi ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Kennedy Anıtı, Runnymede",
+      51.445218,
+      -0.568548,
+      "Anıt · Savill Bahçesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Frogmore Konağı",
+      51.474393,
+      -0.594464,
+      "Tarihî yapı · Windsor Kalesi ile kuş uçuşu yaklaşık 1,2 km mesafede."
+     ],
+     [
+      "Legoland Windsor",
+      51.464145,
+      -0.651514,
+      "Gezi noktası · Windsor Kalesi ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Holy Trinity Kilisesi, Windsor",
+      51.478659,
+      -0.613733,
+      "İbadethane · Windsor Kalesi ile arası yürüyerek 890 m."
+     ],
+     [
+      "Kraliçe Victoria Heykeli, Windsor",
+      51.4826,
+      -0.6076,
+      "Anıt · Windsor Kalesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Ankerwycke Porsuğu",
+      51.444661,
+      -0.556533,
+      "Doğa alanı · Windsor Kalesi ile arası yürüyerek 8,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Clarence Brasserie",
+      51.482217,
+      -0.606359,
+      "Restoran · Windsor Kalesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Meat at the Parish",
+      51.481357,
+      -0.606711,
+      "Restoran · Windsor Kalesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "The Real Greek",
+      51.484482,
+      -0.608375,
+      "Restoran · Windsor Kalesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "The Fat Duck",
+      51.507917,
+      -0.701713,
+      "Restoran · Windsor Kalesi ile arası yürüyerek 8,7 km."
+     ],
+     [
+      "The Waterside Inn",
+      51.509054,
+      -0.699655,
+      "Restoran · Windsor Kalesi ile arası yürüyerek 8,6 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Nell Gwynn Tearoom",
+      51.48238,
+      -0.606465,
+      "Kafe · Windsor Kalesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Crooked House of Windsor",
+      51.482288,
+      -0.607076,
+      "Kafe · Windsor Kalesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Dr Chocs",
+      51.483961,
+      -0.608449,
+      "Kafe · Windsor Kalesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Badiani Windsor",
+      51.481974,
+      -0.60866,
+      "Dondurmacı · Windsor Kalesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Drury House",
+      51.482423,
+      -0.606525,
+      "Kafe · Windsor Kalesi ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Windsor Köprüsü",
+      51.485909,
+      -0.608318,
+      "Tarihî yapı · Windsor Kalesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Bakır At Heykeli",
+      51.445093,
+      -0.609326,
+      "Anıt · Savill Bahçesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Hava Kuvvetleri Anıtı, Runnymede",
+      51.437526,
+      -0.564835,
+      "Anıt · Savill Bahçesi ile arası yürüyerek 4,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Uzun Yol (Long Walk)",
+      51.45836,
+      -0.607129,
+      "Park · Windsor Kalesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Alexandra Bahçeleri",
+      51.484532,
+      -0.613883,
+      "Bahçe · Windsor Kalesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Savill Bahçesi",
+      51.428272,
+      -0.598782,
+      "Bahçe · Windsor Kalesi ile arası yürüyerek 7,0 km."
+     ],
+     [
+      "Virginia Water Gölü",
+      51.41111,
+      -0.60278,
+      "Doğa alanı · Savill Bahçesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Runnymede Çayırı",
+      51.441947,
+      -0.551208,
+      "Park · Savill Bahçesi ile arası yürüyerek 5,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Windsor Royal Çarşısı",
+      51.507599,
+      -0.586391,
+      "Alışveriş · Windsor Kalesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Historical Windsor",
+      51.482481,
+      -0.608012,
+      "Hediyelik eşya · Windsor Kalesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Fudge Kitchen",
+      51.483892,
+      -0.608618,
+      "Şekerleme dükkânı · Windsor Kalesi ile arası yürüyerek 320 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

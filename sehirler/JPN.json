@@ -3658,5 +3658,833 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Himeji",
+  "about": "Japonya’nın en iyi korunmuş kalesi, beyaz kulesi ve çevresindeki Edo bahçeleriyle hızlı tren durağı.",
+  "tour": [
+   "Himeji Kalesi",
+   "Kokoen Bahçesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Himeji Kalesi",
+      34.839331,
+      134.69402,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Engyo-ji Tapınağı",
+      34.890111,
+      134.657822,
+      "İbadethane · Shosha Dağı’nın eteğinden teleferikle çıkılır."
+     ],
+     [
+      "Himeji Kent Sanat Müzesi",
+      34.839376,
+      134.696476,
+      "Müze · Himeji Kalesi ile arası yürüyerek 960 m."
+     ],
+     [
+      "Hyogo Tarih Müzesi",
+      34.841115,
+      134.696872,
+      "Müze · Himeji Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Himeji Edebiyat Müzesi",
+      34.841566,
+      134.688401,
+      "Müze · Himeji Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Batı Burcu Koridoru",
+      34.838311,
+      134.691349,
+      "Müze · Himeji Kalesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Himeji Gokoku Mabedi",
+      34.835712,
+      134.694605,
+      "İbadethane · Himeji Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Osakabe Mabedi",
+      34.831466,
+      134.689947,
+      "İbadethane · Himeji Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Itatehyozu Mabedi (Sosha)",
+      34.833821,
+      134.695393,
+      "İbadethane · Himeji Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Himeji Barış Müzesi",
+      34.82189,
+      134.674153,
+      "Müze · Himeji Kalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Shosha Zanaat Müzesi",
+      34.880712,
+      134.666608,
+      "Müze · Himeji Kalesi ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Japon Oyuncak Müzesi",
+      34.907581,
+      134.745255,
+      "Müze · Himeji Kalesi ile arası arabayla 10,6 km."
+     ],
+     [
+      "Ichijo-ji Tapınağı",
+      34.859367,
+      134.818921,
+      "İbadethane · Himeji Kalesi ile arası arabayla 13,8 km."
+     ],
+     [
+      "Himeji Arkeoloji Merkezi",
+      34.816764,
+      134.719871,
+      "Müze · Himeji Kalesi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Otokoyama Hachimangu Mabedi",
+      34.84178,
+      134.68928,
+      "İbadethane · Himeji Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kashima Mabedi",
+      34.809352,
+      134.77484,
+      "İbadethane · Himeji Kalesi ile arası arabayla 12,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kassui-ken",
+      34.838076,
+      134.690363,
+      "Restoran · Himeji Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Yamayoshi",
+      34.828892,
+      134.692452,
+      "Restoran · Himeji Kalesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Bistrot Zebra",
+      34.831705,
+      134.69479,
+      "Restoran · Himeji Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Darbar",
+      34.833481,
+      134.691869,
+      "Restoran · Himeji Kalesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Hamamoto",
+      34.831411,
+      134.692503,
+      "Kafe · Himeji Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Castelo Coffee",
+      34.834147,
+      134.692724,
+      "Kafe · Himeji Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Gozasoro",
+      34.82692,
+      134.690671,
+      "Şekerleme dükkânı · Himeji Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Jidai Coffee",
+      34.833466,
+      134.691828,
+      "Kafe · Himeji Kalesi ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Otemae Kale Seyir Noktası",
+      34.837463,
+      134.695178,
+      "Seyir noktası · Himeji Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Çatıdan Himeji Kalesi Manzarası",
+      34.833761,
+      134.694209,
+      "Seyir noktası · Himeji Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Hendek Yansıması Seyir Noktası",
+      34.837526,
+      134.696077,
+      "Seyir noktası · Himeji Kalesi ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kokoen Bahçesi",
+      34.837969,
+      134.689613,
+      "Bahçe · Himeji Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Himeji Parkı",
+      34.839138,
+      134.694199,
+      "Park · Himeji Kalesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Himeji Hayvanat Bahçesi",
+      34.837123,
+      134.695068,
+      "Hayvanat bahçesi · Himeji Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Tegarayama Botanik Bahçesi",
+      34.818913,
+      134.675456,
+      "Bahçe · Himeji Kalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Otokoyama Parkı",
+      34.842127,
+      134.689318,
+      "Park · Himeji Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Himeji Central Park Safari",
+      34.870502,
+      134.757878,
+      "Park · Himeji Kalesi ile arası arabayla 10,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Piole Himeji",
+      34.827332,
+      134.691069,
+      "Alışveriş merkezi · Himeji Kalesi ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Terrasso Himeji",
+      34.827248,
+      134.693767,
+      "Alışveriş merkezi · Himeji Kalesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Miyuki-dori Çarşısı",
+      34.831147,
+      134.692318,
+      "Alışveriş · Himeji Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Junkudo",
+      34.826648,
+      134.689628,
+      "Kitapçı · Himeji Kalesi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Naha",
+  "about": "Ryukyu krallığının sarayı, pazarları ve yakındaki kumsallarıyla subtropikal Okinawa’nın merkezi.",
+  "tour": [
+   "Shuri Kalesi",
+   "Shureimon Kapısı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Shuri Kalesi",
+      26.217001,
+      127.719373,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Shureimon Kapısı",
+      26.218148,
+      127.71689,
+      "Tarihî yapı · Shuri Kalesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Sonohyan-utaki Taş Kapısı",
+      26.218097,
+      127.717327,
+      "Tarihî yapı · Shuri Kalesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Tamaudun Kraliyet Mezarları",
+      26.218102,
+      127.714696,
+      "Tarihî yapı · Shuri Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Naminoue Mabedi",
+      26.220458,
+      127.67118,
+      "İbadethane · Shuri Kalesi ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Tsuboya Çömlekçilik Müzesi",
+      26.213877,
+      127.690844,
+      "Müze · Shuri Kalesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Tsuboya Çömlekçiler Sokağı",
+      26.212911,
+      127.691807,
+      "Gezi noktası · Shuri Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Okinawa Müzesi",
+      26.227159,
+      127.693718,
+      "Müze · Shuri Kalesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Tsushima Maru Anıt Müzesi",
+      26.220068,
+      127.672786,
+      "Müze · Shuri Kalesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Eski Donanma Yer Altı Karargâhı",
+      26.186191,
+      127.676714,
+      "Müze · Shuri Kalesi ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Kume Konfüçyüs Tapınağı",
+      26.218284,
+      127.675026,
+      "İbadethane · Shuri Kalesi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Naha Geleneksel El Sanatları Merkezi",
+      26.216113,
+      127.689309,
+      "Müze · Shuri Kalesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Shikina Mabedi",
+      26.210173,
+      127.713431,
+      "İbadethane · Shuri Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Sueyoshi Mabedi",
+      26.229356,
+      127.714462,
+      "İbadethane · Shuri Kalesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Sogenji Taş Kapısı",
+      26.220563,
+      127.690621,
+      "Tarihî yapı · Shuri Kalesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Fukutsukan Müzesi",
+      26.222475,
+      127.67492,
+      "Müze · Shuri Kalesi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Okinawa Barış Anıt Müzesi",
+      26.096518,
+      127.725236,
+      "Müze · Shuri Kalesi ile arası arabayla 16,6 km."
+     ],
+     [
+      "Himeyuri Barış Müzesi",
+      26.096499,
+      127.69034,
+      "Müze · Shuri Kalesi ile arası arabayla 18,0 km."
+     ],
+     [
+      "Seifa-utaki Kutsal Alanı",
+      26.172358,
+      127.826373,
+      "Gezi noktası · Shuri Kalesi ile arası arabayla 19,7 km."
+     ],
+     [
+      "Kinjo Taş Döşeli Yolu",
+      26.214535,
+      127.714364,
+      "Gezi noktası · Shuri Kalesi ile arası yürüyerek 940 m."
+     ],
+     [
+      "Okinawa Ulusal Tiyatrosu",
+      26.246364,
+      127.688691,
+      "Tiyatro · Shuri Kalesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Urasoe Kalesi ve Yodore Mezarları",
+      26.248778,
+      127.72895,
+      "Müze · Shuri Kalesi ile arası yürüyerek 4,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Shuri Soba",
+      26.217547,
+      127.722785,
+      "Restoran · Shuri Kalesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Jack’s Steak House",
+      26.212898,
+      127.672459,
+      "Restoran · Shuri Kalesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Nankuru",
+      26.214996,
+      127.68321,
+      "Restoran · Shuri Kalesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Ichiran",
+      26.215629,
+      127.685665,
+      "Restoran · Shuri Kalesi ile arası yürüyerek 4,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Blue Seal Lick Bit",
+      26.215383,
+      127.685076,
+      "Dondurmacı · Shuri Kalesi ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Fukugiya",
+      26.214996,
+      127.68398,
+      "Şekerleme dükkânı · Shuri Kalesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Coffee Tea House Ilyala",
+      26.215935,
+      127.686784,
+      "Kafe · Shuri Kalesi ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Naminoue Plajı",
+      26.22126,
+      127.672045,
+      "Plaj · Shuri Kalesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Tomari Köprüsü",
+      26.226667,
+      127.679332,
+      "Tarihî yapı · Shuri Kalesi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Senaga Adası",
+      26.175313,
+      127.642389,
+      "Seyir noktası · Shuri Kalesi ile arası arabayla 14,7 km."
+     ],
+     [
+      "Amerikan Köyü, Chatan",
+      26.316521,
+      127.757364,
+      "Seyir noktası · Shuri Kalesi ile arası arabayla 19,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shikinaen Bahçesi",
+      26.203929,
+      127.715487,
+      "Bahçe · Shuri Kalesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Fukushu-en Çin Bahçesi",
+      26.217778,
+      127.675853,
+      "Bahçe · Shuri Kalesi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Onoyama Parkı",
+      26.203803,
+      127.675239,
+      "Park · Shuri Kalesi ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Shurijo Parkı",
+      26.21745,
+      127.718106,
+      "Park · Shuri Kalesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Sueyoshi Parkı",
+      26.228807,
+      127.714687,
+      "Park · Shuri Kalesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Yogi Parkı",
+      26.208569,
+      127.692597,
+      "Park · Shuri Kalesi ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Kokusai Caddesi",
+      26.213812,
+      127.68086,
+      "Alışveriş · Shuri Kalesi ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Makishi Halk Pazarı",
+      26.214546,
+      127.688288,
+      "Pazar · Shuri Kalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Ryukyu Folk Art Center",
+      26.214969,
+      127.68391,
+      "Hediyelik eşya · Shuri Kalesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Ryukyu Market",
+      26.21418,
+      127.6823,
+      "Hediyelik eşya · Shuri Kalesi ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Matsumoto",
+  "about": "Siyah ahşap kalesi ve Japon Alpleri’ne açılan yollarıyla zanaatkâr bir dağ kenti.",
+  "tour": [
+   "Matsumoto Kalesi",
+   "Eski Kaichi Okulu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Matsumoto Kalesi",
+      36.238634,
+      137.96889,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eski Kaichi Okulu",
+      36.243048,
+      137.968244,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Matsumoto Sanat Müzesi",
+      36.231688,
+      137.976656,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Matsumoto Kent Müzesi",
+      36.235277,
+      137.969018,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 550 m."
+     ],
+     [
+      "Saat Müzesi, Matsumoto",
+      36.233798,
+      137.96863,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Yohashira Mabedi",
+      36.23488,
+      137.970329,
+      "İbadethane · Matsumoto Kalesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Fukashi Mabedi",
+      36.229754,
+      137.973708,
+      "İbadethane · Matsumoto Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Japon Ukiyo-e Müzesi",
+      36.231885,
+      137.934618,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Genchi Pınarı",
+      36.232406,
+      137.972853,
+      "Anıt · Matsumoto Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Takahashi Samuray Evi",
+      36.243843,
+      137.97041,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Tsukama Mabedi",
+      36.226232,
+      137.982582,
+      "İbadethane · Matsumoto Kalesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Jorin-ji Tapınağı",
+      36.233731,
+      137.96556,
+      "İbadethane · Matsumoto Kalesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Azumino Modern Sanat Müzesi",
+      36.305435,
+      137.906457,
+      "Müze · Matsumoto Kalesi ile arası arabayla 14,1 km."
+     ],
+     [
+      "Chihiro Sanat Müzesi, Azumino",
+      36.41493,
+      137.844126,
+      "Müze · Matsumoto Kalesi ile arası arabayla 28,5 km."
+     ],
+     [
+      "Matsumoto Halk Sanatları Müzesi",
+      36.24267,
+      137.99478,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Matsumoto Gösteri Sanatları Merkezi",
+      36.230059,
+      137.974605,
+      "Gezi noktası · Matsumoto Kalesi ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kobayashi",
+      36.234927,
+      137.970072,
+      "Restoran · Matsumoto Kalesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Nagomi",
+      36.233574,
+      137.976692,
+      "Restoran · Matsumoto Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Matsumoto Public House",
+      36.233792,
+      137.972996,
+      "Restoran · Matsumoto Kalesi ile arası yürüyerek 900 m."
+     ],
+     [
+      "Hiro",
+      36.233692,
+      137.969911,
+      "Restoran · Matsumoto Kalesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "The Source",
+      36.235346,
+      137.972574,
+      "Restoran · Matsumoto Kalesi ile arası yürüyerek 710 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cha Noma",
+      36.236861,
+      137.97107,
+      "Kafe · Matsumoto Kalesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Matcha Stand Yagura",
+      36.23668,
+      137.97177,
+      "Kafe · Matsumoto Kalesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Cohiludo Matsumoto",
+      36.236381,
+      137.969736,
+      "Kafe · Matsumoto Kalesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Tipsy Coffee Place",
+      36.234596,
+      137.972174,
+      "Kafe · Matsumoto Kalesi ile arası yürüyerek 820 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Alpler Seyir Terası, Matsumoto",
+      36.255322,
+      137.954507,
+      "Seyir noktası · Matsumoto Kalesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Alps Parkı Kulesi ve Doğa Müzesi",
+      36.260422,
+      137.95322,
+      "Müze · Matsumoto Kalesi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Utsukushigahara Yaylası",
+      36.225833,
+      138.107444,
+      "Doğa alanı · Matsumoto Kalesi ile arası arabayla 33,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Matsumoto Kale Parkı",
+      36.238505,
+      137.969534,
+      "Park · Matsumoto Kalesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Agata no Mori Parkı",
+      36.230809,
+      137.983355,
+      "Park · Matsumoto Kalesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Joyama Parkı",
+      36.244495,
+      137.964875,
+      "Park · Matsumoto Kalesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Daio Wasabi Çiftliği",
+      36.338653,
+      137.910335,
+      "Park · Matsumoto Kalesi ile arası arabayla 17,6 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nawate Caddesi",
+      36.234613,
+      137.971992,
+      "Alışveriş · Matsumoto Kalesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Nakamachi Caddesi",
+      36.23379,
+      137.97149,
+      "Alışveriş · Matsumoto Kalesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Maruzen",
+      36.22966,
+      137.967302,
+      "Kitapçı · Matsumoto Kalesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

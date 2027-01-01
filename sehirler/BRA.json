@@ -2276,5 +2276,327 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Natal",
+  "about": "Kum tepeleri, buggy turları ve yıldız biçimli Portekiz kalesiyle Brezilya’nın güneşli köşesi.",
+  "tour": [
+   "Reis Magos Kalesi",
+   "Rampa Havacılık Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Reis Magos Kalesi",
+      -5.756299,
+      -35.194906,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Alberto Maranhão Tiyatrosu",
+      -5.779557,
+      -35.204443,
+      "Tiyatro · Reis Magos Kalesi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Câmara Cascudo Müzesi",
+      -5.802801,
+      -35.202787,
+      "Müze · Mango Korusu ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Câmara Cascudo’nun Evi",
+      -5.781733,
+      -35.206204,
+      "Müze · Reis Magos Kalesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Natal Metropol Katedrali",
+      -5.788086,
+      -35.203768,
+      "İbadethane · Mango Korusu ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Eski Katedral, Natal",
+      -5.785664,
+      -35.208797,
+      "İbadethane · Mango Korusu ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Rosário dos Pretos Kilisesi, Natal",
+      -5.783255,
+      -35.20869,
+      "İbadethane · Mango Korusu ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Potiguar Sanat Galerisi",
+      -5.785082,
+      -35.208509,
+      "Müze · Mango Korusu ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Turizm Merkezi (Eski Hapishane)",
+      -5.77932,
+      -35.197023,
+      "Tarihî yapı · Reis Magos Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Rampa Havacılık Müzesi",
+      -5.767482,
+      -35.203523,
+      "Müze · Reis Magos Kalesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Halk Kültürü Müzesi, Natal",
+      -5.779732,
+      -35.205648,
+      "Müze · Reis Magos Kalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Câmara Cascudo Anıt Müzesi",
+      -5.786043,
+      -35.209089,
+      "Müze · Mango Korusu ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Café Filho Müzesi",
+      -5.785334,
+      -35.208142,
+      "Müze · Mango Korusu ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Chile Caddesi, Ribeira",
+      -5.774993,
+      -35.205725,
+      "Gezi noktası · Reis Magos Kalesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Üç Kral Anıtı, Natal",
+      -5.865748,
+      -35.216432,
+      "Anıt · Ponta Negra Plajı ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Tarih ve Coğrafya Enstitüsü, Natal",
+      -5.785423,
+      -35.208722,
+      "Müze · Mango Korusu ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Bağımsızlık Anıtı, Natal",
+      -5.78447,
+      -35.208018,
+      "Anıt · Mango Korusu ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Barreira do Inferno Uzay Merkezi",
+      -5.923993,
+      -35.164454,
+      "Gezi noktası · Ponta Negra Plajı ile arası yürüyerek 6,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Camarões",
+      -5.811343,
+      -35.206735,
+      "Restoran · Mango Korusu ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Mangai",
+      -5.819909,
+      -35.212328,
+      "Restoran · Mango Korusu ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Cardume",
+      -5.787172,
+      -35.203223,
+      "Restoran · Mango Korusu ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Panela Velha",
+      -5.786105,
+      -35.207429,
+      "Restoran · Mango Korusu ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Restaurante Familiar",
+      -5.784781,
+      -35.207274,
+      "Restoran · Mango Korusu ile arası yürüyerek 4,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Cidadão",
+      -5.788005,
+      -35.207463,
+      "Kafe · Mango Korusu ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Colonial Café & Sabor",
+      -5.788905,
+      -35.197748,
+      "Kafe · Mango Korusu ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Casa do Bolo Paraíba",
+      -5.785065,
+      -35.206779,
+      "Fırın · Mango Korusu ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Morro do Careca",
+      -5.883797,
+      -35.164415,
+      "Doğa alanı · Ponta Negra Plajı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Ponta Negra Plajı",
+      -5.875531,
+      -35.173884,
+      "Plaj · Mango Korusu ile arası arabayla 9,9 km."
+     ],
+     [
+      "Mãe Luiza Feneri",
+      -5.795181,
+      -35.185315,
+      "Deniz feneri · Reis Magos Kalesi ile arası yürüyerek 5,4 km."
+     ],
+     [
+      "Newton Navarro Köprüsü",
+      -5.755922,
+      -35.202632,
+      "Tarihî yapı · Reis Magos Kalesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Artistas Plajı",
+      -5.780089,
+      -35.192971,
+      "Plaj · Reis Magos Kalesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Redinha Plajı",
+      -5.750645,
+      -35.202631,
+      "Plaj · Reis Magos Kalesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Genipabu Kumulları",
+      -5.687128,
+      -35.210315,
+      "Plaj · Reis Magos Kalesi ile arası arabayla 15,0 km."
+     ],
+     [
+      "Praia do Meio Seyir Noktası",
+      -5.783137,
+      -35.19359,
+      "Plaj · Reis Magos Kalesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Forte Plajı, Natal",
+      -5.760811,
+      -35.19557,
+      "Plaj · Reis Magos Kalesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Cotovelo Plajı",
+      -5.961267,
+      -35.147084,
+      "Plaj · Ponta Negra Plajı ile arası arabayla 12,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kumullar Parkı",
+      -5.8274,
+      -35.18836,
+      "Park · Mango Korusu ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Kent Parkı, Natal",
+      -5.851083,
+      -35.228122,
+      "Doğa alanı · Mango Korusu ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Çocuk Kenti Parkı",
+      -5.796276,
+      -35.202967,
+      "Park · Mango Korusu ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Pirangi Dev Kaju Ağacı",
+      -5.978427,
+      -35.123427,
+      "Doğa alanı · Ponta Negra Plajı ile arası arabayla 15,1 km."
+     ],
+     [
+      "Baobab Parkı, Natal",
+      -5.805118,
+      -35.209477,
+      "Park · Mango Korusu ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Mango Korusu",
+      -5.815671,
+      -35.216072,
+      "Park · Reis Magos Kalesi ile arası yürüyerek 8,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Alecrim Pazarı",
+      -5.797887,
+      -35.215547,
+      "Pazar · Mango Korusu ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "El Sanatları Çarşısı, Natal",
+      -5.865903,
+      -35.186572,
+      "Alışveriş merkezi · Ponta Negra Plajı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Sebo Vermelho",
+      -5.787644,
+      -35.207309,
+      "Kitapçı · Mango Korusu ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Midway Mall",
+      -5.811158,
+      -35.206234,
+      "Alışveriş merkezi · Mango Korusu ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

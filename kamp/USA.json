@@ -45,5 +45,14 @@
 {"name": "Columbia River RV Park", "kind": "Karavan", "at": [45.59987, -122.65451], "near": {"Portland": 9.1}, "yol": {"Portland": 13.1}},
 {"name": "Jantzen Beach RV Park", "kind": "Karavan", "at": [45.61634, -122.68856], "near": {"Portland": 10.8}, "yol": {"Portland": 12.4}},
 {"name": "Vancouver RV Park", "kind": "Karavan", "at": [45.67713, -122.65747], "near": {"Portland": 17.6}, "yol": {"Portland": 19.6}},
-{"name": "Roamers Rest RV Park", "kind": "Karavan", "at": [45.39278, -122.80192], "near": {"Portland": 17.1}, "yol": {"Portland": 21.4}}
+{"name": "Roamers Rest RV Park", "kind": "Karavan", "at": [45.39278, -122.80192], "near": {"Portland": 17.1}, "yol": {"Portland": 21.4}},
+{"name": "Rancho Sedona RV Park", "kind": "Karavan", "at": [34.86665, -111.75984], "near": {"Sedona": 0.4}, "yol": {"Sedona": 2.5}},
+{"name": "Manzanita Campground", "kind": "Kamp", "at": [34.93607, -111.74499], "near": {"Sedona": 7.8}, "yol": {"Sedona": 10.3}},
+{"name": "Pony Express RV Resort", "kind": "Karavan", "at": [40.8317, -111.93982], "near": {"Salt Lake City": 8.3}, "yol": {"Salt Lake City": 10.7}},
+{"name": "Leo’s Campground", "kind": "Kamp ve karavan", "at": [24.57184, -81.74325], "near": {"Key West": 6.1}, "yol": {"Key West": 6.9}},
+{"name": "Boyd’s Key West Campground", "kind": "Kamp ve karavan", "at": [24.57107, -81.7329], "near": {"Key West": 7.1}, "yol": {"Key West": 8.0}},
+{"name": "Los Sueños de Santa Fe RV Park", "kind": "Karavan", "at": [35.64396, -106.00574], "near": {"Santa Fe": 7.7}, "yol": {"Santa Fe": 8.8}},
+{"name": "Santa Fe Skies RV Park", "kind": "Karavan", "at": [35.5888, -106.04304], "near": {"Santa Fe": 14.4}, "yol": {"Santa Fe": 21.6}},
+{"name": "Black Canyon Campground", "kind": "Kamp", "at": [35.72639, -105.83633], "near": {"Santa Fe": 10.2}, "yol": {"Santa Fe": 12.8}},
+{"name": "Big Tesuque Campground", "kind": "Kamp", "at": [35.76917, -105.80861], "near": {"Santa Fe": 14.9}, "yol": {"Santa Fe": 19.8}}
 ]

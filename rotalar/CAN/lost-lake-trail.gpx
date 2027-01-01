@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lost Lake Trail</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lost Lake Trail</name><src>https://www.openstreetmap.org/relation/5489604</src><trkseg>
+<trkpt lat="50.12011" lon="-122.94824"/>
+<trkpt lat="50.12041" lon="-122.94698"/>
+<trkpt lat="50.12055" lon="-122.94666"/>
+<trkpt lat="50.12081" lon="-122.94633"/>
+<trkpt lat="50.12090" lon="-122.94605"/>
+<trkpt lat="50.12095" lon="-122.94576"/>
+<trkpt lat="50.12093" lon="-122.94486"/>
+<trkpt lat="50.12102" lon="-122.94447"/>
+<trkpt lat="50.12175" lon="-122.94396"/>
+<trkpt lat="50.12211" lon="-122.94341"/>
+<trkpt lat="50.12315" lon="-122.94094"/>
+<trkpt lat="50.12358" lon="-122.93960"/>
+<trkpt lat="50.12376" lon="-122.93922"/>
+<trkpt lat="50.12421" lon="-122.93871"/>
+<trkpt lat="50.12438" lon="-122.93858"/>
+<trkpt lat="50.12556" lon="-122.93822"/>
+<trkpt lat="50.12608" lon="-122.93790"/>
+<trkpt lat="50.12646" lon="-122.93784"/>
+<trkpt lat="50.12673" lon="-122.93799"/>
+<trkpt lat="50.12714" lon="-122.93853"/>
+<trkpt lat="50.12720" lon="-122.93878"/>
+<trkpt lat="50.12717" lon="-122.93933"/>
+<trkpt lat="50.12721" lon="-122.93962"/>
+<trkpt lat="50.12753" lon="-122.94004"/>
+<trkpt lat="50.12767" lon="-122.94014"/>
+<trkpt lat="50.12809" lon="-122.94003"/>
+<trkpt lat="50.12865" lon="-122.94029"/>
+<trkpt lat="50.13032" lon="-122.94047"/>
+<trkpt lat="50.13064" lon="-122.94042"/>
+<trkpt lat="50.13155" lon="-122.93897"/>
+<trkpt lat="50.13192" lon="-122.93885"/>
+<trkpt lat="50.13119" lon="-122.93813"/>
+<trkpt lat="50.13076" lon="-122.93755"/>
+<trkpt lat="50.13043" lon="-122.93654"/>
+<trkpt lat="50.12984" lon="-122.93554"/>
+<trkpt lat="50.12969" lon="-122.93513"/>
+<trkpt lat="50.12859" lon="-122.93394"/>
+<trkpt lat="50.12829" lon="-122.93396"/>
+<trkpt lat="50.12774" lon="-122.93425"/>
+<trkpt lat="50.12718" lon="-122.93429"/>
+<trkpt lat="50.12649" lon="-122.93455"/>
+<trkpt lat="50.12620" lon="-122.93474"/>
+</trkseg></trk>
+</gpx>

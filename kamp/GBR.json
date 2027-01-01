@@ -1,7 +1,7 @@
 [
 {"name": "Woollett Hall Farm", "kind": "Kamp ve karavan", "at": [51.43313, 0.14116], "near": {"Londra": 20.3}, "yol": {"Londra": 29.3}},
 {"name": "Abbey Wood Caravan Club Site", "kind": "Kamp ve karavan", "at": [51.48554, 0.11981], "near": {"Londra": 17.3}, "yol": {"Londra": 23.6}},
-{"name": "Walton-on-Thames Camping and Caravanning Club Site", "kind": "Karavan", "at": [51.3873, -0.37455], "near": {"Londra": 21.8}, "yol": {"Londra": 34.5}},
+{"name": "Walton-on-Thames Camping and Caravanning Club Site", "kind": "Karavan", "at": [51.3873, -0.37455], "near": {"Londra": 21.8, "Windsor": 19.3}, "yol": {"Londra": 34.5, "Windsor": 25.8}},
 {"name": "Lee Valley Campsite, Sewardstone", "kind": "Kamp", "at": [51.65524, -0.00855], "near": {"Londra": 18.3}, "yol": {"Londra": 22.9}},
 {"name": "Coombe view farm campsite", "kind": "Kamp", "at": [51.36649, -0.06657], "near": {"Londra": 16.2}, "yol": {"Londra": 20.4}},
 {"name": "Alderstead Heath Club Campsite", "kind": "Kamp", "at": [51.28469, -0.13665], "near": {"Londra": 24.8}, "yol": {"Londra": 29.3}},
@@ -64,5 +64,15 @@
 {"name": "Sunnyside Farm", "kind": "Kamp ve karavan", "at": [51.22693, 1.09233], "near": {"Canterbury": 5.9}, "yol": {"Canterbury": 9.9}},
 {"name": "Braggs Lane Farm Camping and Caravan Site", "kind": "Kamp ve karavan", "at": [51.33871, 1.11264], "near": {"Canterbury": 6.9}, "yol": {"Canterbury": 9.6}},
 {"name": "Homing Park", "kind": "Kamp ve karavan", "at": [51.34074, 1.00424], "near": {"Canterbury": 8.6}, "yol": {"Canterbury": 12.4}},
-{"name": "Hampton Bay Park", "kind": "Kamp", "at": [51.36487, 1.09109], "near": {"Canterbury": 9.5}, "yol": {"Canterbury": 13.4}}
+{"name": "Hampton Bay Park", "kind": "Kamp", "at": [51.36487, 1.09109], "near": {"Canterbury": 9.5}, "yol": {"Canterbury": 13.4}},
+{"name": "Stratford Touring Park", "kind": "Kamp", "at": [52.18297, -1.72847], "near": {"Stratford-upon-Avon": 1.8}, "yol": {"Stratford-upon-Avon": 2.2}},
+{"name": "Riverside Caravan Park, Stratford", "kind": "Karavan", "at": [52.20116, -1.68469], "near": {"Stratford-upon-Avon": 1.8}, "yol": {"Stratford-upon-Avon": 3.1}},
+{"name": "Island Meadow Caravan Park", "kind": "Kamp", "at": [52.23471, -1.80437], "near": {"Stratford-upon-Avon": 8.2}, "yol": {"Stratford-upon-Avon": 12.3}},
+{"name": "Dodwell Park", "kind": "Kamp ve karavan", "at": [52.18178, -1.75756], "near": {"Stratford-upon-Avon": 3.6}, "yol": {"Stratford-upon-Avon": 4.0}},
+{"name": "Newlands Camp Site", "kind": "Kamp", "at": [52.18841, -1.62201], "near": {"Stratford-upon-Avon": 5.8}, "yol": {"Stratford-upon-Avon": 8.8}},
+{"name": "Scotlands House Campsite", "kind": "Kamp", "at": [51.43586, -0.74735], "near": {"Windsor": 11.0}, "yol": {"Windsor": 14.4}},
+{"name": "Laleham Camping Club", "kind": "Kamp", "at": [51.40034, -0.49039], "near": {"Windsor": 12.2}, "yol": {"Windsor": 14.1}},
+{"name": "Amerden Caravan Park", "kind": "Karavan", "at": [51.50818, -0.68607], "near": {"Windsor": 6.2}, "yol": {"Windsor": 12.0}},
+{"name": "Hurley Riverside Park", "kind": "Kamp ve karavan", "at": [51.54822, -0.82006], "near": {"Windsor": 16.5}, "yol": {"Windsor": 21.7}},
+{"name": "Chertsey Camping and Caravanning Club Site", "kind": "Kamp ve karavan", "at": [51.39051, -0.48858], "near": {"Windsor": 13.1}, "yol": {"Windsor": 16.1}}
 ]

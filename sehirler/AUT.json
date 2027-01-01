@@ -978,5 +978,279 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Zell am See",
+  "about": "Karlı doruğun yansıdığı gölü, buzulu ve Grossglockner yolunun başlangıcıyla Salzburg Alpleri kasabası.",
+  "tour": [
+   "St. Hippolyt Kilisesi",
+   "Vogtturm Kule Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Hippolyt Kilisesi",
+      47.323078,
+      12.798553,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Vogtturm Kule Müzesi",
+      47.32361,
+      12.797875,
+      "Müze · St. Hippolyt Kilisesi ile arası yürüyerek 90 m."
+     ],
+     [
+      "Rosenberg Şatosu",
+      47.32334,
+      12.796449,
+      "Tarihî yapı · St. Hippolyt Kilisesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Kaprun Kalesi",
+      47.2744,
+      12.770849,
+      "Tarihî yapı · Vötter Klasik Otomobil Müzesi ile arası yürüyerek 660 m."
+     ],
+     [
+      "Vötter Klasik Otomobil Müzesi",
+      47.272481,
+      12.766143,
+      "Müze · St. Hippolyt Kilisesi ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Steinerbauer Çiftlik Müzesi",
+      47.272367,
+      12.755995,
+      "Müze · Vötter Klasik Otomobil Müzesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Prielau Şatosu",
+      47.342643,
+      12.805675,
+      "Tarihî yapı · St. Hippolyt Kilisesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Meryem Şapeli, Zell am See",
+      47.322833,
+      12.798665,
+      "İbadethane · St. Hippolyt Kilisesi ile arası yürüyerek 90 m."
+     ],
+     [
+      "Kaprun Baraj Bilgi Merkezi",
+      47.259321,
+      12.738493,
+      "Müze · Vötter Klasik Otomobil Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Kalvarienberg, Zell am See",
+      47.330851,
+      12.796662,
+      "Gezi noktası · St. Hippolyt Kilisesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Zeller Seezauber Su Gösterisi",
+      47.321269,
+      12.79972,
+      "Gezi noktası · St. Hippolyt Kilisesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Kaprun Kilisesi",
+      47.27222,
+      12.757373,
+      "İbadethane · Vötter Klasik Otomobil Müzesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Mühlauer Hızarı Müzesi",
+      47.225011,
+      12.822855,
+      "Müze · Vötter Klasik Otomobil Müzesi ile arası arabayla 13,8 km."
+     ],
+     [
+      "St. Leonhard Kilisesi, Bruck",
+      47.295693,
+      12.761281,
+      "İbadethane · Vötter Klasik Otomobil Müzesi ile arası yürüyerek 4,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Steinerwirt",
+      47.323492,
+      12.796843,
+      "Restoran · St. Hippolyt Kilisesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Zum Metzgerwirt",
+      47.324663,
+      12.799316,
+      "Restoran · St. Hippolyt Kilisesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Deins & Meins",
+      47.323225,
+      12.797384,
+      "Restoran · St. Hippolyt Kilisesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Jaga-Alm",
+      47.33088,
+      12.776787,
+      "Restoran · St. Hippolyt Kilisesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Kupferkessel",
+      47.320826,
+      12.795287,
+      "Restoran · St. Hippolyt Kilisesi ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe Konditorei Moßhammer",
+      47.323256,
+      12.798331,
+      "Kafe · St. Hippolyt Kilisesi ile arası yürüyerek 30 m."
+     ],
+     [
+      "Vanini",
+      47.322224,
+      12.797626,
+      "Dondurmacı · St. Hippolyt Kilisesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Seegasse",
+      47.323959,
+      12.799423,
+      "Kafe · St. Hippolyt Kilisesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Al Fotografo",
+      47.329271,
+      12.817024,
+      "Kafe · St. Hippolyt Kilisesi ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Sigmund Thun Boğazı",
+      47.259055,
+      12.738287,
+      "Doğa alanı · Vötter Klasik Otomobil Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Schmittenhöhe Tepesi",
+      47.329361,
+      12.737617,
+      "Tepe · Zell am See’den teleferikle çıkılır."
+     ],
+     [
+      "Kitzsteinhorn Buzulu",
+      47.224575,
+      12.712856,
+      "Seyir noktası · Kaprun’dan teleferikle çıkılır."
+     ],
+     [
+      "Kaiserblick Seyir Terası",
+      47.328776,
+      12.738611,
+      "Seyir noktası · St. Hippolyt Kilisesi ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Mooserboden Baraj Gölü",
+      47.159592,
+      12.715791,
+      "Seyir noktası · Kesselfall’dan servis otobüsüyle çıkılır."
+     ],
+     [
+      "Kitzloch Boğazı",
+      47.2857,
+      12.974119,
+      "Doğa alanı · Vötter Klasik Otomobil Müzesi ile arası arabayla 19,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Elisabeth Parkı",
+      47.320816,
+      12.7978,
+      "Park · St. Hippolyt Kilisesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Zell am See Kent Parkı",
+      47.325432,
+      12.800609,
+      "Park · St. Hippolyt Kilisesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Gül Bahçesi, Zell am See",
+      47.323166,
+      12.796408,
+      "Bahçe · St. Hippolyt Kilisesi ile arası yürüyerek 220 m."
+     ],
+     [
+      "Seespitz Plaj Parkı",
+      47.311692,
+      12.797057,
+      "Plaj · St. Hippolyt Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Thumersbach Parkı",
+      47.330385,
+      12.81179,
+      "Park · St. Hippolyt Kilisesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Zell Gölü",
+      47.326806,
+      12.798921,
+      "Doğa alanı · St. Hippolyt Kilisesi ile arası yürüyerek 540 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ellmauer",
+      47.322796,
+      12.798251,
+      "Kitapçı · St. Hippolyt Kilisesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Charisma am Stadtplatz",
+      47.323564,
+      12.798288,
+      "Hediyelik eşya · St. Hippolyt Kilisesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Manner Pop-up Shop",
+      47.323534,
+      12.797762,
+      "Şekerleme dükkânı · St. Hippolyt Kilisesi ile arası yürüyerek 90 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

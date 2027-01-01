@@ -31,5 +31,11 @@
 {"name": "Blue Lake Top 10 Holiday Park", "kind": "Karavan", "at": [-38.18567, 176.33326], "near": {"Rotorua": 7.6}, "yol": {"Rotorua": 10.6}},
 {"name": "Leith Valley Touring Park", "kind": "Kamp", "at": [-45.85095, 170.50353], "near": {"Dunedin": 2.6}, "yol": {"Dunedin": 3.5}},
 {"name": "Dunedin Holiday Park & Motels", "kind": "Kamp ve karavan", "at": [-45.90556, 170.51526], "near": {"Dunedin": 3.6}, "yol": {"Dunedin": 4.2}},
-{"name": "Portobello Village Tourist Park", "kind": "Kamp ve karavan", "at": [-45.84302, 170.65086], "near": {"Dunedin": 11.8}, "yol": {"Dunedin": 19.4}}
+{"name": "Portobello Village Tourist Park", "kind": "Kamp ve karavan", "at": [-45.84302, 170.65086], "near": {"Dunedin": 11.8}, "yol": {"Dunedin": 19.4}},
+{"name": "Wanaka Holiday Park", "kind": "Kamp ve karavan", "at": [-44.70189, 169.12724], "near": {"Wanaka": 0.9}, "yol": {"Wanaka": 1.2}},
+{"name": "Wānaka TOP 10 Holiday Park", "kind": "Kamp ve karavan", "at": [-44.70527, 169.10885], "near": {"Wanaka": 2.3}, "yol": {"Wanaka": 2.7}},
+{"name": "Mt Aspiring Holiday Park", "kind": "Kamp ve karavan", "at": [-44.70009, 169.10048], "near": {"Wanaka": 2.7}, "yol": {"Wanaka": 3.2}},
+{"name": "Outlet Camp Wānaka", "kind": "Kamp ve karavan", "at": [-44.66576, 169.15252], "near": {"Wanaka": 3.7}, "yol": {"Wanaka": 6.1}},
+{"name": "Glendhu Bay Holiday Park", "kind": "Kamp ve karavan", "at": [-44.67367, 169.0164], "near": {"Wanaka": 9.7}, "yol": {"Wanaka": 12.5}},
+{"name": "Albert Town Campground", "kind": "Kamp ve karavan", "at": [-44.67332, 169.20258], "near": {"Wanaka": 5.9}, "yol": {"Wanaka": 7.2}}
 ]

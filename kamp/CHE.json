@@ -48,5 +48,11 @@
 {"name": "TCS Camping Lugano", "kind": "Kamp ve karavan", "at": [45.99496, 8.90926], "near": {"Lugano": 3.3}, "yol": {"Lugano": 5.3}},
 {"name": "Camping Moretto", "kind": "Kamp ve karavan", "at": [46.03257, 8.94066], "near": {"Lugano": 3.4}, "yol": {"Lugano": 6.0}},
 {"name": "Camping La Palma", "kind": "Kamp ve karavan", "at": [45.99455, 8.90425], "near": {"Lugano": 3.7}, "yol": {"Lugano": 5.6}},
-{"name": "International Camping", "kind": "Kamp ve karavan", "at": [45.96047, 8.86334], "near": {"Lugano": 8.2}, "yol": {"Lugano": 11.6}}
+{"name": "International Camping", "kind": "Kamp ve karavan", "at": [45.96047, 8.86334], "near": {"Lugano": 8.2}, "yol": {"Lugano": 11.6}},
+{"name": "TCS Camping Samedan", "kind": "Kamp", "at": [46.50991, 9.87966], "near": {"St. Moritz": 3.4}, "yol": {"St. Moritz": 4.5}},
+{"name": "Stellplatz Silvaplana", "kind": "Karavan", "at": [46.45615, 9.81387], "near": {"St. Moritz": 5.0}, "yol": {"St. Moritz": 7.5}},
+{"name": "Camping Silvaplana", "kind": "Kamp ve karavan", "at": [46.4557, 9.79309], "near": {"St. Moritz": 5.8}, "yol": {"St. Moritz": 6.9}},
+{"name": "Camping Gravatscha", "kind": "Kamp ve karavan", "at": [46.5403, 9.89197], "near": {"St. Moritz": 6.2}, "yol": {"St. Moritz": 9.5}},
+{"name": "Campingplatz Morteratsch", "kind": "Kamp ve karavan", "at": [46.46111, 9.93424], "near": {"St. Moritz": 8.3}, "yol": {"St. Moritz": 12.2}},
+{"name": "Camping Madulain", "kind": "Kamp ve karavan", "at": [46.58731, 9.93936], "near": {"St. Moritz": 12.6}, "yol": {"St. Moritz": 15.0}}
 ]

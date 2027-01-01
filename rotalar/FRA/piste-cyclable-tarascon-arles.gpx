@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Piste cyclable Tarascon – Arles</name><desc>Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Piste cyclable Tarascon – Arles</name><src>https://www.openstreetmap.org/relation/12583913</src><trkseg>
+<trkpt lat="43.77757" lon="4.65029"/>
+<trkpt lat="43.77634" lon="4.65093"/>
+<trkpt lat="43.77611" lon="4.65124"/>
+<trkpt lat="43.77549" lon="4.65254"/>
+<trkpt lat="43.77537" lon="4.65263"/>
+<trkpt lat="43.77506" lon="4.65264"/>
+<trkpt lat="43.76783" lon="4.64951"/>
+<trkpt lat="43.76775" lon="4.64936"/>
+<trkpt lat="43.76782" lon="4.64876"/>
+<trkpt lat="43.76764" lon="4.64855"/>
+<trkpt lat="43.76744" lon="4.64851"/>
+<trkpt lat="43.76725" lon="4.64858"/>
+<trkpt lat="43.76701" lon="4.64907"/>
+<trkpt lat="43.76623" lon="4.64883"/>
+<trkpt lat="43.76157" lon="4.64682"/>
+<trkpt lat="43.76136" lon="4.64682"/>
+<trkpt lat="43.76094" lon="4.64664"/>
+<trkpt lat="43.76059" lon="4.64629"/>
+<trkpt lat="43.76009" lon="4.64603"/>
+<trkpt lat="43.75899" lon="4.64571"/>
+<trkpt lat="43.75439" lon="4.64372"/>
+<trkpt lat="43.75400" lon="4.64348"/>
+<trkpt lat="43.75381" lon="4.64297"/>
+<trkpt lat="43.75364" lon="4.64285"/>
+<trkpt lat="43.75344" lon="4.64284"/>
+<trkpt lat="43.75317" lon="4.64310"/>
+<trkpt lat="43.75283" lon="4.64303"/>
+<trkpt lat="43.74736" lon="4.64074"/>
+<trkpt lat="43.74632" lon="4.64010"/>
+<trkpt lat="43.74537" lon="4.63988"/>
+<trkpt lat="43.73698" lon="4.63628"/>
+<trkpt lat="43.73644" lon="4.63613"/>
+<trkpt lat="43.73556" lon="4.63515"/>
+<trkpt lat="43.73521" lon="4.63510"/>
+<trkpt lat="43.73467" lon="4.63529"/>
+<trkpt lat="43.72813" lon="4.63242"/>
+<trkpt lat="43.72419" lon="4.63051"/>
+<trkpt lat="43.71835" lon="4.62804"/>
+<trkpt lat="43.71746" lon="4.62788"/>
+<trkpt lat="43.71732" lon="4.62795"/>
+<trkpt lat="43.71419" lon="4.62663"/>
+<trkpt lat="43.71287" lon="4.62622"/>
+</trkseg></trk>
+</gpx>
