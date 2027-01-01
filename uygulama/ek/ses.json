@@ -8673,5 +8673,405 @@
     "tr": "twn-taichung-taichung-parki-tr-38678523.mp3"
    }
   }
+ },
+ "CHN/Chengdu": {
+  "bytes": {
+   "tr": 894144
+  },
+  "stops": {
+   "Jinsha Arkeoloji Müzesi": {
+    "tr": "chn-chengdu-jinsha-arkeoloji-muzesi-tr-6390dee3.mp3"
+   },
+   "Du Fu’nun Sazdan Evi": {
+    "tr": "chn-chengdu-du-fu-nun-sazdan-evi-tr-43eb3069.mp3"
+   },
+   "Wuhou Tapınağı": {
+    "tr": "chn-chengdu-wuhou-tapinagi-tr-a56dc79d.mp3"
+   },
+   "Jinli Sokağı": {
+    "tr": "chn-chengdu-jinli-sokagi-tr-50352341.mp3"
+   },
+   "Yongling Mezarı": {
+    "tr": "chn-chengdu-yongling-mezari-tr-744f37af.mp3"
+   },
+   "Wenshu Manastırı": {
+    "tr": "chn-chengdu-wenshu-manastiri-tr-fc33a8ee.mp3"
+   }
+  }
+ },
+ "CHN/Hangzhou": {
+  "bytes": {
+   "tr": 915456
+  },
+  "stops": {
+   "Liuhe Pagodası": {
+    "tr": "chn-hangzhou-liuhe-pagodasi-tr-632630f3.mp3"
+   },
+   "Leifeng Pagodası": {
+    "tr": "chn-hangzhou-leifeng-pagodasi-tr-88ee6c2c.mp3"
+   },
+   "Batı Gölü": {
+    "tr": "chn-hangzhou-bati-golu-tr-18a92558.mp3"
+   },
+   "Zhejiang Eyalet Müzesi": {
+    "tr": "chn-hangzhou-zhejiang-eyalet-muzesi-tr-872df79a.mp3"
+   },
+   "Yue Fei Tapınağı": {
+    "tr": "chn-hangzhou-yue-fei-tapinagi-tr-a4806628.mp3"
+   },
+   "Lingyin Tapınağı": {
+    "tr": "chn-hangzhou-lingyin-tapinagi-tr-8999652b.mp3"
+   }
+  }
+ },
+ "CHN/Suzhou": {
+  "bytes": {
+   "tr": 882048
+  },
+  "stops": {
+   "Mütevazı Yönetici Bahçesi": {
+    "tr": "chn-suzhou-mutevazi-yonetici-bahcesi-tr-ed89a6a5.mp3"
+   },
+   "Suzhou Müzesi": {
+    "tr": "chn-suzhou-suzhou-muzesi-tr-1f26d641.mp3"
+   },
+   "Oyalanma Bahçesi": {
+    "tr": "chn-suzhou-oyalanma-bahcesi-tr-b8adf4e7.mp3"
+   },
+   "Kaplan Tepesi ve Pagodası": {
+    "tr": "chn-suzhou-kaplan-tepesi-ve-pagodasi-tr-39cc1bad.mp3"
+   },
+   "Pingjiang Sokağı": {
+    "tr": "chn-suzhou-pingjiang-sokagi-tr-f5aa843b.mp3"
+   },
+   "Shantang Kanal Sokağı": {
+    "tr": "chn-suzhou-shantang-kanal-sokagi-tr-374a5e8e.mp3"
+   }
+  }
+ },
+ "CHN/Guilin": {
+  "bytes": {
+   "tr": 867456
+  },
+  "stops": {
+   "Fil Hortumu Tepesi": {
+    "tr": "chn-guilin-fil-hortumu-tepesi-tr-cafa9328.mp3"
+   },
+   "Kamış Flüt Mağarası": {
+    "tr": "chn-guilin-kamis-flut-magarasi-tr-eedbcbec.mp3"
+   },
+   "Güneş ve Ay Pagodaları": {
+    "tr": "chn-guilin-gunes-ve-ay-pagodalari-tr-c6320fed.mp3"
+   },
+   "Jingjiang Prens Sarayı": {
+    "tr": "chn-guilin-jingjiang-prens-sarayi-tr-24016a22.mp3"
+   },
+   "Yedi Yıldız Parkı": {
+    "tr": "chn-guilin-yedi-yildiz-parki-tr-22539132.mp3"
+   },
+   "Diecai Tepesi": {
+    "tr": "chn-guilin-diecai-tepesi-tr-d7e94ddc.mp3"
+   }
+  }
+ },
+ "CHN/Nanjing": {
+  "bytes": {
+   "tr": 910848
+  },
+  "stops": {
+   "Sun Yat-sen Anıt Mezarı": {
+    "tr": "chn-nanjing-sun-yat-sen-anit-mezari-tr-f9c952b5.mp3"
+   },
+   "Ming Xiaoling Anıt Mezarı": {
+    "tr": "chn-nanjing-ming-xiaoling-anit-mezari-tr-15181116.mp3"
+   },
+   "Nanjing Konfüçyüs Tapınağı": {
+    "tr": "chn-nanjing-nanjing-konfucyus-tapinagi-tr-a181025d.mp3"
+   },
+   "Zhonghua Kapısı": {
+    "tr": "chn-nanjing-zhonghua-kapisi-tr-a28fe2a2.mp3"
+   },
+   "Nanjing Başkanlık Sarayı": {
+    "tr": "chn-nanjing-nanjing-baskanlik-sarayi-tr-2b624106.mp3"
+   },
+   "Xuanwu Gölü Parkı": {
+    "tr": "chn-nanjing-xuanwu-golu-parki-tr-fdd900fa.mp3"
+   }
+  }
+ },
+ "CHN/Zhangjiajie": {
+  "bytes": {
+   "tr": 909024
+  },
+  "stops": {
+   "Tianmen Dağı": {
+    "tr": "chn-zhangjiajie-tianmen-dagi-tr-868dce1e.mp3"
+   },
+   "Yuanjiajie Seyir Terası": {
+    "tr": "chn-zhangjiajie-yuanjiajie-seyir-terasi-tr-eef97efc.mp3"
+   },
+   "Bailong Asansörü": {
+    "tr": "chn-zhangjiajie-bailong-asansoru-tr-33d36ee1.mp3"
+   },
+   "Altın Kırbaç Deresi": {
+    "tr": "chn-zhangjiajie-altin-kirbac-deresi-tr-54fa4c91.mp3"
+   },
+   "Tianzi Dağı": {
+    "tr": "chn-zhangjiajie-tianzi-dagi-tr-be2e7c44.mp3"
+   },
+   "Zhangjiajie Cam Köprüsü": {
+    "tr": "chn-zhangjiajie-zhangjiajie-cam-koprusu-tr-3ec85c78.mp3"
+   }
+  }
+ },
+ "THA/Krabi": {
+  "bytes": {
+   "tr": 895008
+  },
+  "stops": {
+   "Railay Batı Plajı": {
+    "tr": "tha-krabi-railay-bati-plaji-tr-8489194b.mp3"
+   },
+   "Phra Nang Plajı": {
+    "tr": "tha-krabi-phra-nang-plaji-tr-73f6091b.mp3"
+   },
+   "Ao Nang Plajı": {
+    "tr": "tha-krabi-ao-nang-plaji-tr-ccfdb8c2.mp3"
+   },
+   "Kaplan Mağarası Tapınağı": {
+    "tr": "tha-krabi-kaplan-magarasi-tapinagi-tr-223d30cc.mp3"
+   },
+   "Thale Waek Kum Yolu": {
+    "tr": "tha-krabi-thale-waek-kum-yolu-tr-2b2d82ef.mp3"
+   },
+   "Khao Khanap Nam Mağarası": {
+    "tr": "tha-krabi-khao-khanap-nam-magarasi-tr-ff459490.mp3"
+   }
+  }
+ },
+ "THA/Koh Samui": {
+  "bytes": {
+   "tr": 915648
+  },
+  "stops": {
+   "Chaweng Plajı": {
+    "tr": "tha-koh-samui-chaweng-plaji-tr-0ae898d9.mp3"
+   },
+   "Büyük Buda Tapınağı": {
+    "tr": "tha-koh-samui-buyuk-buda-tapinagi-tr-01ced5e8.mp3"
+   },
+   "Wat Plai Laem": {
+    "tr": "tha-koh-samui-wat-plai-laem-tr-61ddc6d1.mp3"
+   },
+   "Balıkçı Köyü, Bophut": {
+    "tr": "tha-koh-samui-balikci-koyu-bophut-tr-9b095208.mp3"
+   },
+   "Lamai Plajı": {
+    "tr": "tha-koh-samui-lamai-plaji-tr-bc7a4a30.mp3"
+   },
+   "Na Muang Şelalesi": {
+    "tr": "tha-koh-samui-na-muang-selalesi-tr-d23a05c2.mp3"
+   }
+  }
+ },
+ "VNM/Hue": {
+  "bytes": {
+   "tr": 933120
+  },
+  "stops": {
+   "Hue Kraliyet Güzel Sanatlar Müzesi": {
+    "tr": "vnm-hue-hue-kraliyet-guzel-sanatlar-muzesi-tr-a45b3c89.mp3"
+   },
+   "Hue İmparatorluk Şehri": {
+    "tr": "vnm-hue-hue-imparatorluk-sehri-tr-c9146180.mp3"
+   },
+   "Öğle Kapısı": {
+    "tr": "vnm-hue-ogle-kapisi-tr-9451d06c.mp3"
+   },
+   "Thiên Mụ Tapınağı": {
+    "tr": "vnm-hue-thien-mu-tapinagi-tr-c1d3d4ea.mp3"
+   },
+   "Tự Đức’ün Mezarı": {
+    "tr": "vnm-hue-tu-uc-un-mezari-tr-e0974ef6.mp3"
+   },
+   "Khải Định’in Mezarı": {
+    "tr": "vnm-hue-khai-inh-in-mezari-tr-a4e6eaba.mp3"
+   }
+  }
+ },
+ "VNM/Da Nang": {
+  "bytes": {
+   "tr": 927072
+  },
+  "stops": {
+   "Sơn Trà Yarımadası": {
+    "tr": "vnm-da-nang-son-tra-yarimadasi-tr-dab7025d.mp3"
+   },
+   "Hàn Nehri Köprüsü": {
+    "tr": "vnm-da-nang-han-nehri-koprusu-tr-5379aba6.mp3"
+   },
+   "Ejderha Köprüsü": {
+    "tr": "vnm-da-nang-ejderha-koprusu-tr-b49663ee.mp3"
+   },
+   "Çam Heykel Müzesi": {
+    "tr": "vnm-da-nang-cam-heykel-muzesi-tr-521f3afc.mp3"
+   },
+   "Trần Thị Lý Köprüsü": {
+    "tr": "vnm-da-nang-tran-thi-ly-koprusu-tr-23132fb1.mp3"
+   },
+   "Mermer Dağları": {
+    "tr": "vnm-da-nang-mermer-daglari-tr-fb719b8e.mp3"
+   }
+  }
+ },
+ "VNM/Ha Long": {
+  "bytes": {
+   "tr": 904128
+  },
+  "stops": {
+   "Sửng Sốt Mağarası": {
+    "tr": "vnm-ha-long-sung-sot-magarasi-tr-8fe3cd5b.mp3"
+   },
+   "Ti Tốp Adası": {
+    "tr": "vnm-ha-long-ti-top-adasi-tr-8b82ef14.mp3"
+   },
+   "Thiên Cung Mağarası": {
+    "tr": "vnm-ha-long-thien-cung-magarasi-tr-1c5467d8.mp3"
+   },
+   "Quảng Ninh Müzesi": {
+    "tr": "vnm-ha-long-quang-ninh-muzesi-tr-82e25d25.mp3"
+   },
+   "Bãi Cháy Plajı": {
+    "tr": "vnm-ha-long-bai-chay-plaji-tr-24a0b1a5.mp3"
+   },
+   "Long Tiên Tapınağı": {
+    "tr": "vnm-ha-long-long-tien-tapinagi-tr-6729b6d1.mp3"
+   }
+  }
+ },
+ "VNM/Ninh Binh": {
+  "bytes": {
+   "tr": 903840
+  },
+  "stops": {
+   "Tràng An Kayık Turu": {
+    "tr": "vnm-ninh-binh-trang-an-kayik-turu-tr-c5038804.mp3"
+   },
+   "Múa Mağarası ve Ejder Tepesi": {
+    "tr": "vnm-ninh-binh-mua-magarasi-ve-ejder-tepesi-tr-44729bc8.mp3"
+   },
+   "Tam Cốc": {
+    "tr": "vnm-ninh-binh-tam-coc-tr-a47e0310.mp3"
+   },
+   "Hoa Lư Eski Başkenti": {
+    "tr": "vnm-ninh-binh-hoa-lu-eski-baskenti-tr-428c416a.mp3"
+   },
+   "Bái Đính Tapınağı": {
+    "tr": "vnm-ninh-binh-bai-inh-tapinagi-tr-2fb9e054.mp3"
+   },
+   "Bích Động Tapınağı": {
+    "tr": "vnm-ninh-binh-bich-ong-tapinagi-tr-5cd7c1e5.mp3"
+   }
+  }
+ },
+ "VNM/Phu Quoc": {
+  "bytes": {
+   "tr": 946272
+  },
+  "stops": {
+   "Hon Thom Teleferiği": {
+    "tr": "vnm-phu-quoc-hon-thom-teleferigi-tr-a8145d8d.mp3"
+   },
+   "Sao Plajı": {
+    "tr": "vnm-phu-quoc-sao-plaji-tr-fee818f7.mp3"
+   },
+   "Phu Quoc Hapishanesi": {
+    "tr": "vnm-phu-quoc-phu-quoc-hapishanesi-tr-99685958.mp3"
+   },
+   "Dinh Cau Tapınağı": {
+    "tr": "vnm-phu-quoc-dinh-cau-tapinagi-tr-565914da.mp3"
+   },
+   "Phu Quoc Gece Pazarı": {
+    "tr": "vnm-phu-quoc-phu-quoc-gece-pazari-tr-43773db0.mp3"
+   },
+   "Ho Quoc Pagodası": {
+    "tr": "vnm-phu-quoc-ho-quoc-pagodasi-tr-32c72c6b.mp3"
+   }
+  }
+ },
+ "IDN/Ubud": {
+  "bytes": {
+   "tr": 926400
+  },
+  "stops": {
+   "Neka Sanat Müzesi": {
+    "tr": "idn-ubud-neka-sanat-muzesi-tr-b16edc1c.mp3"
+   },
+   "Puri Lukisan Müzesi": {
+    "tr": "idn-ubud-puri-lukisan-muzesi-tr-9cc4564f.mp3"
+   },
+   "Agung Rai Museum of Art": {
+    "tr": "idn-ubud-agung-rai-museum-of-art-tr-ac29fa6d.mp3"
+   },
+   "Ubud Sarayı": {
+    "tr": "idn-ubud-ubud-sarayi-tr-f7eb4a88.mp3"
+   },
+   "Ubud Maymun Ormanı": {
+    "tr": "idn-ubud-ubud-maymun-ormani-tr-3372e001.mp3"
+   },
+   "Goa Gajah (Fil Mağarası)": {
+    "tr": "idn-ubud-goa-gajah-fil-magarasi-tr-dbb86c42.mp3"
+   }
+  }
+ },
+ "IDN/Denpasar": {
+  "bytes": {
+   "tr": 932736
+  },
+  "stops": {
+   "Pura Maospahit": {
+    "tr": "idn-denpasar-pura-maospahit-tr-0231d1a3.mp3"
+   },
+   "Bali Müzesi": {
+    "tr": "idn-denpasar-bali-muzesi-tr-8bcdc1a3.mp3"
+   },
+   "Bajra Sandhi Anıtı": {
+    "tr": "idn-denpasar-bajra-sandhi-aniti-tr-90d6c69e.mp3"
+   },
+   "Kutsal Ruh Katedrali": {
+    "tr": "idn-denpasar-kutsal-ruh-katedrali-tr-37925c0a.mp3"
+   },
+   "Le Mayeur Müzesi": {
+    "tr": "idn-denpasar-le-mayeur-muzesi-tr-36ba087a.mp3"
+   },
+   "Sakenan Tapınağı": {
+    "tr": "idn-denpasar-sakenan-tapinagi-tr-646ec525.mp3"
+   }
+  }
+ },
+ "MYS/Langkawi": {
+  "bytes": {
+   "tr": 956064
+  },
+  "stops": {
+   "Langkawi Gökyüzü Köprüsü": {
+    "tr": "mys-langkawi-langkawi-gokyuzu-koprusu-tr-289cbc2b.mp3"
+   },
+   "Kilim Jeoparkı": {
+    "tr": "mys-langkawi-kilim-jeoparki-tr-3392b00e.mp3"
+   },
+   "Cenang Plajı": {
+    "tr": "mys-langkawi-cenang-plaji-tr-1d1d94d3.mp3"
+   },
+   "Yedi Kuyu Şelalesi": {
+    "tr": "mys-langkawi-yedi-kuyu-selalesi-tr-1e9157c7.mp3"
+   },
+   "Kartal Meydanı": {
+    "tr": "mys-langkawi-kartal-meydani-tr-7154f926.mp3"
+   },
+   "Tanjung Rhu Plajı": {
+    "tr": "mys-langkawi-tanjung-rhu-plaji-tr-5f0e0199.mp3"
+   }
+  }
  }
 }
