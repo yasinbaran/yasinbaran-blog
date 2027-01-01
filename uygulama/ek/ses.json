@@ -9298,5 +9298,330 @@
     "tr": "lie-vaduz-vaduz-kalesi-tr-7ecfc2d2.mp3"
    }
   }
+ },
+ "LTU/Klaipėda": {
+  "bytes": {
+   "tr": 995040
+  },
+  "stops": {
+   "Klaipėda Kalesi": {
+    "tr": "ltu-klaipeda-klaipeda-kalesi-tr-d49fe794.mp3"
+   },
+   "The History Museum of Lithuania Minor": {
+    "tr": "ltu-klaipeda-the-history-museum-of-lithuania-minor-tr-20109b33.mp3"
+   },
+   "The Blacksmith Museum": {
+    "tr": "ltu-klaipeda-the-blacksmith-museum-tr-c10d0aff.mp3"
+   },
+   "Pranas Domšaitis Gallery": {
+    "tr": "ltu-klaipeda-pranas-domsaitis-gallery-tr-35b340e5.mp3"
+   },
+   "Klaipėda Heykel Parkı": {
+    "tr": "ltu-klaipeda-klaipeda-heykel-parki-tr-d9a8e36a.mp3"
+   },
+   "Klaipėda Deniz Feneri": {
+    "tr": "ltu-klaipeda-klaipeda-deniz-feneri-tr-de8e40da.mp3"
+   }
+  }
+ },
+ "LVA/Liepāja": {
+  "bytes": {
+   "tr": 947712
+  },
+  "stops": {
+   "Liepāja Müzesi": {
+    "tr": "lva-liepaja-liepaja-muzesi-tr-082f8bee.mp3"
+   },
+   "Aziz Yusuf Katedrali": {
+    "tr": "lva-liepaja-aziz-yusuf-katedrali-tr-4e516afd.mp3"
+   },
+   "Kutsal Üçlü Katedrali": {
+    "tr": "lva-liepaja-kutsal-uclu-katedrali-tr-7f76ee2a.mp3"
+   },
+   "Liepāja Tiyatrosu": {
+    "tr": "lva-liepaja-liepaja-tiyatrosu-tr-1291aa52.mp3"
+   },
+   "Liepāja Deniz Feneri": {
+    "tr": "lva-liepaja-liepaja-deniz-feneri-tr-83892239.mp3"
+   },
+   "Aziz Nikola Deniz Katedrali": {
+    "tr": "lva-liepaja-aziz-nikola-deniz-katedrali-tr-ae992d6e.mp3"
+   }
+  }
+ },
+ "MCO/Monaco-Ville": {
+  "bytes": {
+   "tr": 949152
+  },
+  "stops": {
+   "Egzotik Bahçe": {
+    "tr": "mco-monaco-ville-egzotik-bahce-tr-adfac506.mp3"
+   },
+   "Prens'in Sarayı": {
+    "tr": "mco-monaco-ville-prens-in-sarayi-tr-3f4f218e.mp3"
+   },
+   "Monako Kayası": {
+    "tr": "mco-monaco-ville-monako-kayasi-tr-dc49ca9a.mp3"
+   },
+   "Monako Katedrali": {
+    "tr": "mco-monaco-ville-monako-katedrali-tr-0a07703a.mp3"
+   },
+   "Sainte-Dévote Şapeli": {
+    "tr": "mco-monaco-ville-sainte-devote-sapeli-tr-8c8a486a.mp3"
+   },
+   "Monte Carlo Operası": {
+    "tr": "mco-monaco-ville-monte-carlo-operasi-tr-4556157a.mp3"
+   }
+  }
+ },
+ "MDA/Kişinev": {
+  "bytes": {
+   "tr": 973632
+  },
+  "stops": {
+   "Kişinev Su Kulesi": {
+    "tr": "mda-kisinev-kisinev-su-kulesi-tr-39055f7c.mp3"
+   },
+   "Büyük Ștefan Anıtı": {
+    "tr": "mda-kisinev-buyuk-stefan-aniti-tr-b07bfcc4.mp3"
+   },
+   "İsa’nın Doğuşu Katedrali": {
+    "tr": "mda-kisinev-isa-nin-dogusu-katedrali-tr-2a9b89e8.mp3"
+   },
+   "Moldova Ulusal Tarih Müzesi": {
+    "tr": "mda-kisinev-moldova-ulusal-tarih-muzesi-tr-ae282a10.mp3"
+   },
+   "Moldova Ulusal Sanat Müzesi": {
+    "tr": "mda-kisinev-moldova-ulusal-sanat-muzesi-tr-610c0d57.mp3"
+   },
+   "Ciuflea Manastırı": {
+    "tr": "mda-kisinev-ciuflea-manastiri-tr-883c67de.mp3"
+   }
+  }
+ },
+ "NOR/Tromsø": {
+  "bytes": {
+   "tr": 968544
+  },
+  "stops": {
+   "Arktik Katedral": {
+    "tr": "nor-troms-arktik-katedral-tr-9ca572b9.mp3"
+   },
+   "Kuzey Norveç Sanat Müzesi": {
+    "tr": "nor-troms-kuzey-norvec-sanat-muzesi-tr-0a0bda26.mp3"
+   },
+   "Tromsø Katedrali": {
+    "tr": "nor-troms-troms-katedrali-tr-e88cae67.mp3"
+   },
+   "Polaria": {
+    "tr": "nor-troms-polaria-tr-8aa0352c.mp3"
+   },
+   "Tromsø Üniversitesi Müzesi": {
+    "tr": "nor-troms-troms-universitesi-muzesi-tr-dac11104.mp3"
+   },
+   "Arktik-Alp Botanik Bahçesi": {
+    "tr": "nor-troms-arktik-alp-botanik-bahcesi-tr-eb9beb07.mp3"
+   }
+  }
+ },
+ "NOR/Stavanger": {
+  "bytes": {
+   "tr": 960384
+  },
+  "stops": {
+   "Kayadaki Kılıçlar": {
+    "tr": "nor-stavanger-kayadaki-kiliclar-tr-bda49eb9.mp3"
+   },
+   "Stavanger Müzesi": {
+    "tr": "nor-stavanger-stavanger-muzesi-tr-db600aa2.mp3"
+   },
+   "Stavanger Katedrali": {
+    "tr": "nor-stavanger-stavanger-katedrali-tr-21eb4fcd.mp3"
+   },
+   "Aziz Petrus Kilisesi": {
+    "tr": "nor-stavanger-aziz-petrus-kilisesi-tr-b00a098b.mp3"
+   },
+   "Norveç Petrol Müzesi": {
+    "tr": "nor-stavanger-norvec-petrol-muzesi-tr-859a1af1.mp3"
+   },
+   "Stavanger Şehir Köprüsü": {
+    "tr": "nor-stavanger-stavanger-sehir-koprusu-tr-2134f924.mp3"
+   }
+  }
+ },
+ "PRT/Lagos (Algarve)": {
+  "bytes": {
+   "tr": 948000
+  },
+  "stops": {
+   "Ponta da Piedade": {
+    "tr": "prt-lagos-algarve-ponta-da-piedade-tr-142eed99.mp3"
+   },
+   "Camilo Plajı": {
+    "tr": "prt-lagos-algarve-camilo-plaji-tr-2f6086b9.mp3"
+   },
+   "Dona Ana Plajı": {
+    "tr": "prt-lagos-algarve-dona-ana-plaji-tr-205a9297.mp3"
+   },
+   "Ponta da Bandeira Kalesi": {
+    "tr": "prt-lagos-algarve-ponta-da-bandeira-kalesi-tr-bdfba3ac.mp3"
+   },
+   "Santo António Kilisesi": {
+    "tr": "prt-lagos-algarve-santo-antonio-kilisesi-tr-7df5f2fb.mp3"
+   },
+   "Meia Praia": {
+    "tr": "prt-lagos-algarve-meia-praia-tr-4ae9baa6.mp3"
+   }
+  }
+ },
+ "PRT/Funchal": {
+  "bytes": {
+   "tr": 974880
+  },
+  "stops": {
+   "Funchal Teleferiği": {
+    "tr": "prt-funchal-funchal-teleferigi-tr-df26902a.mp3"
+   },
+   "Monte Palace Tropik Bahçesi": {
+    "tr": "prt-funchal-monte-palace-tropik-bahcesi-tr-b9385919.mp3"
+   },
+   "Mercado dos Lavradores": {
+    "tr": "prt-funchal-mercado-dos-lavradores-tr-2b821eb5.mp3"
+   },
+   "Funchal Katedrali": {
+    "tr": "prt-funchal-funchal-katedrali-tr-f94264b6.mp3"
+   },
+   "Madeira Botanik Bahçesi": {
+    "tr": "prt-funchal-madeira-botanik-bahcesi-tr-101d651f.mp3"
+   },
+   "São Tiago Kalesi": {
+    "tr": "prt-funchal-sao-tiago-kalesi-tr-f65b7c91.mp3"
+   }
+  }
+ },
+ "PRT/Cascais": {
+  "bytes": {
+   "tr": 945600
+  },
+  "stops": {
+   "Boca do Inferno": {
+    "tr": "prt-cascais-boca-do-inferno-tr-cbf15b84.mp3"
+   },
+   "Paula Rego Müzesi": {
+    "tr": "prt-cascais-paula-rego-muzesi-tr-a140caea.mp3"
+   },
+   "Santa Marta Deniz Feneri": {
+    "tr": "prt-cascais-santa-marta-deniz-feneri-tr-a5a3a950.mp3"
+   },
+   "Condes de Castro Guimarães Müzesi": {
+    "tr": "prt-cascais-condes-de-castro-guimaraes-muzesi-tr-742adc5e.mp3"
+   },
+   "Guincho Plajı": {
+    "tr": "prt-cascais-guincho-plaji-tr-e04efb78.mp3"
+   },
+   "Cascais Kalesi": {
+    "tr": "prt-cascais-cascais-kalesi-tr-cfed4a29.mp3"
+   }
+  }
+ },
+ "ROU/Cluj-Napoca": {
+  "bytes": {
+   "tr": 992064
+  },
+  "stops": {
+   "Aziz Mihail Kilisesi, Cluj": {
+    "tr": "rou-cluj-napoca-aziz-mihail-kilisesi-cluj-tr-724d6ff6.mp3"
+   },
+   "Bánffy Sarayı": {
+    "tr": "rou-cluj-napoca-banffy-sarayi-tr-20af5287.mp3"
+   },
+   "Alexandru Borza Botanik Bahçesi": {
+    "tr": "rou-cluj-napoca-alexandru-borza-botanik-bahcesi-tr-a09a7589.mp3"
+   },
+   "Cetățuia Tepesi": {
+    "tr": "rou-cluj-napoca-cetatuia-tepesi-tr-83ecb40b.mp3"
+   },
+   "Terziler Burcu": {
+    "tr": "rou-cluj-napoca-terziler-burcu-tr-79f66049.mp3"
+   },
+   "Simion Bărnuțiu Merkez Parkı": {
+    "tr": "rou-cluj-napoca-simion-barnutiu-merkez-parki-tr-c01e7be6.mp3"
+   }
+  }
+ },
+ "SMR/San Marino": {
+  "bytes": {
+   "tr": 907008
+  },
+  "stops": {
+   "Özgürlük Heykeli": {
+    "tr": "smr-san-marino-ozgurluk-heykeli-tr-55b7ddd0.mp3"
+   },
+   "Halk Sarayı": {
+    "tr": "smr-san-marino-halk-sarayi-tr-3dbaacb3.mp3"
+   },
+   "San Marino Bazilikası": {
+    "tr": "smr-san-marino-san-marino-bazilikasi-tr-df4b2161.mp3"
+   },
+   "Guaita Kulesi": {
+    "tr": "smr-san-marino-guaita-kulesi-tr-527af6e6.mp3"
+   },
+   "Cesta Kulesi": {
+    "tr": "smr-san-marino-cesta-kulesi-tr-a581dca8.mp3"
+   },
+   "Montale Kulesi": {
+    "tr": "smr-san-marino-montale-kulesi-tr-7c019bf1.mp3"
+   }
+  }
+ },
+ "RUS/Kazan": {
+  "bytes": {
+   "tr": 965568
+  },
+  "stops": {
+   "Süyümbike Kulesi": {
+    "tr": "rus-kazan-suyumbike-kulesi-tr-87e9d996.mp3"
+   },
+   "Kazan Kremlini": {
+    "tr": "rus-kazan-kazan-kremlini-tr-467987bd.mp3"
+   },
+   "Kul Şerif Camii": {
+    "tr": "rus-kazan-kul-serif-camii-tr-5a90ecb7.mp3"
+   },
+   "Aziz Petrus ve Pavlus Katedrali": {
+    "tr": "rus-kazan-aziz-petrus-ve-pavlus-katedrali-tr-635be3f8.mp3"
+   },
+   "Mercani Camii": {
+    "tr": "rus-kazan-mercani-camii-tr-5f682d85.mp3"
+   },
+   "Kaban Gölleri": {
+    "tr": "rus-kazan-kaban-golleri-tr-10e0b820.mp3"
+   }
+  }
+ },
+ "RUS/Veliky Novgorod": {
+  "bytes": {
+   "tr": 965856
+  },
+  "stops": {
+   "Novgorod Kremlini": {
+    "tr": "rus-veliky-novgorod-novgorod-kremlini-tr-32bd6a9e.mp3"
+   },
+   "Aziz Sofya Katedrali": {
+    "tr": "rus-veliky-novgorod-aziz-sofya-katedrali-tr-54569c48.mp3"
+   },
+   "Rusya’nın Bininci Yılı Anıtı": {
+    "tr": "rus-veliky-novgorod-rusya-nin-bininci-yili-aniti-tr-06e1fc10.mp3"
+   },
+   "Yaroslav Avlusu": {
+    "tr": "rus-veliky-novgorod-yaroslav-avlusu-tr-a6381151.mp3"
+   },
+   "Ilyina Sokağı Tecelli Kilisesi": {
+    "tr": "rus-veliky-novgorod-ilyina-sokagi-tecelli-kilisesi-tr-fe574fd8.mp3"
+   },
+   "Yuriev Manastırı": {
+    "tr": "rus-veliky-novgorod-yuriev-manastiri-tr-70a3b43b.mp3"
+   }
+  }
  }
 }
