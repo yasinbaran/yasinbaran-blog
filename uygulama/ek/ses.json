@@ -7848,5 +7848,555 @@
     "tr": "gbr-brighton-devil-s-dyke-tr-2e7e0a44.mp3"
    }
   }
+ },
+ "DEU/Frankfurt": {
+  "bytes": {
+   "tr": 998016
+  },
+  "stops": {
+   "Römer": {
+    "tr": "deu-frankfurt-romer-tr-cb327083.mp3"
+   },
+   "Frankfurt Katedrali": {
+    "tr": "deu-frankfurt-frankfurt-katedrali-tr-ab872b29.mp3"
+   },
+   "Goethe Evi": {
+    "tr": "deu-frankfurt-goethe-evi-tr-cf3a8611.mp3"
+   },
+   "Eiserner Steg": {
+    "tr": "deu-frankfurt-eiserner-steg-tr-d1a612bd.mp3"
+   },
+   "Städel Müzesi": {
+    "tr": "deu-frankfurt-stadel-muzesi-tr-ab7f2720.mp3"
+   },
+   "Palmengarten": {
+    "tr": "deu-frankfurt-palmengarten-tr-7a23f44e.mp3"
+   }
+  }
+ },
+ "DEU/Heidelberg": {
+  "bytes": {
+   "tr": 1062048
+  },
+  "stops": {
+   "Heidelberg Kalesi": {
+    "tr": "deu-heidelberg-heidelberg-kalesi-tr-fba1beaa.mp3"
+   },
+   "Heiliggeistkirche": {
+    "tr": "deu-heidelberg-heiliggeistkirche-tr-95285ead.mp3"
+   },
+   "Eski Köprü, Heidelberg": {
+    "tr": "deu-heidelberg-eski-kopru-heidelberg-tr-69274883.mp3"
+   },
+   "Filozoflar Yolu": {
+    "tr": "deu-heidelberg-filozoflar-yolu-tr-c0cbc00b.mp3"
+   },
+   "Öğrenci Hapishanesi": {
+    "tr": "deu-heidelberg-ogrenci-hapishanesi-tr-3157b0c5.mp3"
+   },
+   "Königstuhl": {
+    "tr": "deu-heidelberg-konigstuhl-tr-8329f25e.mp3"
+   }
+  }
+ },
+ "DEU/Nürnberg": {
+  "bytes": {
+   "tr": 1098336
+  },
+  "stops": {
+   "Nürnberg Kalesi": {
+    "tr": "deu-nurnberg-nurnberg-kalesi-tr-79bb1636.mp3"
+   },
+   "Albrecht Dürer Evi": {
+    "tr": "deu-nurnberg-albrecht-durer-evi-tr-6850834a.mp3"
+   },
+   "Schöner Brunnen": {
+    "tr": "deu-nurnberg-schoner-brunnen-tr-adffcf7d.mp3"
+   },
+   "St. Lorenz Kilisesi": {
+    "tr": "deu-nurnberg-st-lorenz-kilisesi-tr-cd85afa6.mp3"
+   },
+   "Germen Ulusal Müzesi": {
+    "tr": "deu-nurnberg-germen-ulusal-muzesi-tr-302443f2.mp3"
+   },
+   "Nazi Parti Alanı Belgeleme Merkezi": {
+    "tr": "deu-nurnberg-nazi-parti-alani-belgeleme-merkezi-tr-46570b57.mp3"
+   }
+  }
+ },
+ "DEU/Potsdam": {
+  "bytes": {
+   "tr": 1080384
+  },
+  "stops": {
+   "Sanssouci Sarayı": {
+    "tr": "deu-potsdam-sanssouci-sarayi-tr-fda93252.mp3"
+   },
+   "Neues Palais": {
+    "tr": "deu-potsdam-neues-palais-tr-214cab5c.mp3"
+   },
+   "Cecilienhof Sarayı": {
+    "tr": "deu-potsdam-cecilienhof-sarayi-tr-6e74c908.mp3"
+   },
+   "Hollanda Mahallesi, Potsdam": {
+    "tr": "deu-potsdam-hollanda-mahallesi-potsdam-tr-434d507f.mp3"
+   },
+   "Barberini Müzesi, Potsdam": {
+    "tr": "deu-potsdam-barberini-muzesi-potsdam-tr-6ea30c6b.mp3"
+   },
+   "Glienicke Köprüsü": {
+    "tr": "deu-potsdam-glienicke-koprusu-tr-0bf8f8bc.mp3"
+   }
+  }
+ },
+ "CYN/Lefkoşa": {
+  "bytes": {
+   "tr": 1057824
+  },
+  "stops": {
+   "Girne Kapısı": {
+    "tr": "cyn-lefkosa-girne-kapisi-tr-5128cdc7.mp3"
+   },
+   "Derviş Paşa Konağı": {
+    "tr": "cyn-lefkosa-dervis-pasa-konagi-tr-5e7ccfbd.mp3"
+   },
+   "Büyük Han": {
+    "tr": "cyn-lefkosa-buyuk-han-tr-6d296104.mp3"
+   },
+   "Selimiye Camii (Ayasofya)": {
+    "tr": "cyn-lefkosa-selimiye-camii-ayasofya-tr-8276e67a.mp3"
+   },
+   "Taş Eserler Müzesi": {
+    "tr": "cyn-lefkosa-tas-eserler-muzesi-tr-dd15e170.mp3"
+   },
+   "Ledra Caddesi": {
+    "tr": "cyn-lefkosa-ledra-caddesi-tr-be5976ac.mp3"
+   }
+  }
+ },
+ "CYN/Gazimağusa": {
+  "bytes": {
+   "tr": 1120896
+  },
+  "stops": {
+   "Aziz Barnabas Manastırı": {
+    "tr": "cyn-gazimagusa-aziz-barnabas-manastiri-tr-4b4119bb.mp3"
+   },
+   "Salamis Harabeleri": {
+    "tr": "cyn-gazimagusa-salamis-harabeleri-tr-73ab521c.mp3"
+   },
+   "Othello Kulesi": {
+    "tr": "cyn-gazimagusa-othello-kulesi-tr-07f89e0b.mp3"
+   },
+   "Lala Mustafa Paşa Camii": {
+    "tr": "cyn-gazimagusa-lala-mustafa-pasa-camii-tr-d234396e.mp3"
+   },
+   "Venedik Sarayı": {
+    "tr": "cyn-gazimagusa-venedik-sarayi-tr-fb27e2f6.mp3"
+   },
+   "Ganchvor Ermeni Kilisesi": {
+    "tr": "cyn-gazimagusa-ganchvor-ermeni-kilisesi-tr-8a04cf1b.mp3"
+   }
+  }
+ },
+ "CYP/Larnaka": {
+  "bytes": {
+   "tr": 1114272
+  },
+  "stops": {
+   "Larnaka Arkeoloji Müzesi": {
+    "tr": "cyp-larnaka-larnaka-arkeoloji-muzesi-tr-15765364.mp3"
+   },
+   "Larnaka Kalesi": {
+    "tr": "cyp-larnaka-larnaka-kalesi-tr-604ecc32.mp3"
+   },
+   "Aziz Lazarus Kilisesi": {
+    "tr": "cyp-larnaka-aziz-lazarus-kilisesi-tr-2e24ef0f.mp3"
+   },
+   "Larnaka Tuz Gölü": {
+    "tr": "cyp-larnaka-larnaka-tuz-golu-tr-b92675a6.mp3"
+   },
+   "Hala Sultan Tekkesi": {
+    "tr": "cyp-larnaka-hala-sultan-tekkesi-tr-149faeb1.mp3"
+   },
+   "Kamares Su Kemeri": {
+    "tr": "cyp-larnaka-kamares-su-kemeri-tr-0191e60b.mp3"
+   }
+  }
+ },
+ "CYP/Baf": {
+  "bytes": {
+   "tr": 1101408
+  },
+  "stops": {
+   "Kral Mezarları": {
+    "tr": "cyp-baf-kral-mezarlari-tr-f7749e80.mp3"
+   },
+   "Baf Arkeoloji Parkı": {
+    "tr": "cyp-baf-baf-arkeoloji-parki-tr-6894a2cb.mp3"
+   },
+   "Baf Kalesi": {
+    "tr": "cyp-baf-baf-kalesi-tr-660da6e7.mp3"
+   },
+   "Saranta Kolones Kalesi": {
+    "tr": "cyp-baf-saranta-kolones-kalesi-tr-da4ce214.mp3"
+   },
+   "Panagia Chrysopolitissa Kilisesi": {
+    "tr": "cyp-baf-panagia-chrysopolitissa-kilisesi-tr-436642ce.mp3"
+   },
+   "Baf Arkeoloji Müzesi": {
+    "tr": "cyp-baf-baf-arkeoloji-muzesi-tr-e4433079.mp3"
+   }
+  }
+ },
+ "AZE/Gence": {
+  "bytes": {
+   "tr": 1090848
+  },
+  "stops": {
+   "Nizami Gencevi Gence Devlet Tarih ve Etnografya Müzesi": {
+    "tr": "aze-gence-nizami-gencevi-gence-devlet-tarih-ve-etnografya-muzesi-tr-90c1d59c.mp3"
+   },
+   "Aleksandr Nevski Kilisesi": {
+    "tr": "aze-gence-aleksandr-nevski-kilisesi-tr-9346c775.mp3"
+   },
+   "Gence Cuma Camii": {
+    "tr": "aze-gence-gence-cuma-camii-tr-c0389aee.mp3"
+   },
+   "Çökek Hamam": {
+    "tr": "aze-gence-cokek-hamam-tr-21c0f44a.mp3"
+   },
+   "Nizami Türbesi": {
+    "tr": "aze-gence-nizami-turbesi-tr-9b862179.mp3"
+   },
+   "İmamzade Külliyesi": {
+    "tr": "aze-gence-imamzade-kulliyesi-tr-eba1224f.mp3"
+   }
+  }
+ },
+ "AZE/Şeki": {
+  "bytes": {
+   "tr": 1115712
+  },
+  "stops": {
+   "Şeki Cuma Camii": {
+    "tr": "aze-seki-seki-cuma-camii-tr-713723db.mp3"
+   },
+   "Yukarı Kervansaray": {
+    "tr": "aze-seki-yukari-kervansaray-tr-4780754e.mp3"
+   },
+   "Şeki Tarih ve Yerel Kültür Müzesi": {
+    "tr": "aze-seki-seki-tarih-ve-yerel-kultur-muzesi-tr-c914e8bc.mp3"
+   },
+   "Şeki Kalesi": {
+    "tr": "aze-seki-seki-kalesi-tr-0b5efc80.mp3"
+   },
+   "Şeki Hanları Sarayı": {
+    "tr": "aze-seki-seki-hanlari-sarayi-tr-726acbc6.mp3"
+   },
+   "Kiş Kilisesi": {
+    "tr": "aze-seki-kis-kilisesi-tr-fcfda0a0.mp3"
+   }
+  }
+ },
+ "AZE/Guba": {
+  "bytes": {
+   "tr": 1068672
+  },
+  "stops": {
+   "Kubbeli Hamam": {
+    "tr": "aze-guba-kubbeli-hamam-tr-dba90406.mp3"
+   },
+   "Hacı Cafer Camii": {
+    "tr": "aze-guba-haci-cafer-camii-tr-26940cb0.mp3"
+   },
+   "Sekinehanım Camii": {
+    "tr": "aze-guba-sekinehanim-camii-tr-b2224aaa.mp3"
+   },
+   "Kuba Ulu Camii": {
+    "tr": "aze-guba-kuba-ulu-camii-tr-595edb19.mp3"
+   },
+   "Altı Kubbeli Sinagog": {
+    "tr": "aze-guba-alti-kubbeli-sinagog-tr-ba87d575.mp3"
+   },
+   "Dağ Yahudileri Müzesi": {
+    "tr": "aze-guba-dag-yahudileri-muzesi-tr-1dc8c03b.mp3"
+   }
+  }
+ },
+ "ARM/Erivan": {
+  "bytes": {
+   "tr": 1114656
+  },
+  "stops": {
+   "Cumhuriyet Meydanı": {
+    "tr": "arm-erivan-cumhuriyet-meydani-tr-dee9357e.mp3"
+   },
+   "Ermenistan Tarih Müzesi": {
+    "tr": "arm-erivan-ermenistan-tarih-muzesi-tr-f38264a4.mp3"
+   },
+   "Matenadaran": {
+    "tr": "arm-erivan-matenadaran-tr-50997a32.mp3"
+   },
+   "Cascades, Sculpture Park and Cafesjian Museum": {
+    "tr": "arm-erivan-cascades-sculpture-park-and-cafesjian-museum-tr-c3f04b62.mp3"
+   },
+   "Gök Cami": {
+    "tr": "arm-erivan-gok-cami-tr-abecf006.mp3"
+   },
+   "Erebuni Kalesi": {
+    "tr": "arm-erivan-erebuni-kalesi-tr-d53031c7.mp3"
+   }
+  }
+ },
+ "ARM/Gümrü": {
+  "bytes": {
+   "tr": 1129536
+  },
+  "stops": {
+   "Vartanants Meydanı": {
+    "tr": "arm-gumru-vartanants-meydani-tr-16650d9d.mp3"
+   },
+   "Kutsal Kurtarıcı Kilisesi, Gümrü": {
+    "tr": "arm-gumru-kutsal-kurtarici-kilisesi-gumru-tr-1b5ebe36.mp3"
+   },
+   "Yedi Yara Katedrali": {
+    "tr": "arm-gumru-yedi-yara-katedrali-tr-58498d11.mp3"
+   },
+   "Aslamazyan Kardeşler Galerisi": {
+    "tr": "arm-gumru-aslamazyan-kardesler-galerisi-tr-b1010b71.mp3"
+   },
+   "Dzitoghtsyan Müzesi": {
+    "tr": "arm-gumru-dzitoghtsyan-muzesi-tr-ea1a23c2.mp3"
+   },
+   "Kara Kale": {
+    "tr": "arm-gumru-kara-kale-tr-b31ac971.mp3"
+   }
+  }
+ },
+ "ARM/Eçmiadzin": {
+  "bytes": {
+   "tr": 1112256
+  },
+  "stops": {
+   "Eçmiadzin Katedrali": {
+    "tr": "arm-ecmiadzin-ecmiadzin-katedrali-tr-705a2032.mp3"
+   },
+   "Alex and Marie Manoogian Treasury House": {
+    "tr": "arm-ecmiadzin-alex-and-marie-manoogian-treasury-house-tr-24232bdf.mp3"
+   },
+   "Azize Gayane Kilisesi": {
+    "tr": "arm-ecmiadzin-azize-gayane-kilisesi-tr-d7b48320.mp3"
+   },
+   "Şoğakat Kilisesi": {
+    "tr": "arm-ecmiadzin-sogakat-kilisesi-tr-ec418fc9.mp3"
+   },
+   "Azize Hripsime Kilisesi": {
+    "tr": "arm-ecmiadzin-azize-hripsime-kilisesi-tr-1e090a59.mp3"
+   },
+   "Zvartnots Katedrali": {
+    "tr": "arm-ecmiadzin-zvartnots-katedrali-tr-77e4667a.mp3"
+   }
+  }
+ },
+ "CHE/Zermatt": {
+  "bytes": {
+   "tr": 1033536
+  },
+  "stops": {
+   "Matterhorn Müzesi": {
+    "tr": "che-zermatt-matterhorn-muzesi-tr-103c0642.mp3"
+   },
+   "Hinterdorf": {
+    "tr": "che-zermatt-hinterdorf-tr-ecbf6e54.mp3"
+   },
+   "Gorner Kanyonu": {
+    "tr": "che-zermatt-gorner-kanyonu-tr-41a4f139.mp3"
+   },
+   "Gornergrat": {
+    "tr": "che-zermatt-gornergrat-tr-b72237bb.mp3"
+   },
+   "Riffelsee": {
+    "tr": "che-zermatt-riffelsee-tr-4522ef52.mp3"
+   },
+   "Matterhorn glacier paradise": {
+    "tr": "che-zermatt-matterhorn-glacier-paradise-tr-16b6bfbb.mp3"
+   }
+  }
+ },
+ "CHE/Montrö": {
+  "bytes": {
+   "tr": 1128192
+  },
+  "stops": {
+   "Chillon Kalesi": {
+    "tr": "che-montro-chillon-kalesi-tr-97823224.mp3"
+   },
+   "Queen: The Studio Experience": {
+    "tr": "che-montro-queen-the-studio-experience-tr-70f9aece.mp3"
+   },
+   "Rochers-de-Naye": {
+    "tr": "che-montro-rochers-de-naye-tr-96210367.mp3"
+   },
+   "Freddie Mercury Heykeli": {
+    "tr": "che-montro-freddie-mercury-heykeli-tr-b0b7e990.mp3"
+   },
+   "Chaplin’s World Müzesi": {
+    "tr": "che-montro-chaplin-s-world-muzesi-tr-9d2c6257.mp3"
+   },
+   "Montrö Kapalı Pazarı": {
+    "tr": "che-montro-montro-kapali-pazari-tr-6f54c100.mp3"
+   }
+  }
+ },
+ "CHE/Lugano": {
+  "bytes": {
+   "tr": 1084128
+  },
+  "stops": {
+   "Ciani Parkı": {
+    "tr": "che-lugano-ciani-parki-tr-f2285384.mp3"
+   },
+   "San Salvatore Dağı": {
+    "tr": "che-lugano-san-salvatore-dagi-tr-d750f7f1.mp3"
+   },
+   "Brè Dağı": {
+    "tr": "che-lugano-bre-dagi-tr-cc2d3e3f.mp3"
+   },
+   "Santa Maria degli Angioli Kilisesi": {
+    "tr": "che-lugano-santa-maria-degli-angioli-kilisesi-tr-19e4dd94.mp3"
+   },
+   "LAC Lugano Sanat ve Kültür Merkezi": {
+    "tr": "che-lugano-lac-lugano-sanat-ve-kultur-merkezi-tr-29d65d8b.mp3"
+   },
+   "Swissminiatur": {
+    "tr": "che-lugano-swissminiatur-tr-e1f58049.mp3"
+   }
+  }
+ },
+ "HRV/Pula": {
+  "bytes": {
+   "tr": 1097472
+  },
+  "stops": {
+   "Pula Arenası": {
+    "tr": "hrv-pula-pula-arenasi-tr-61f1bbb8.mp3"
+   },
+   "Augustus Tapınağı, Pula": {
+    "tr": "hrv-pula-augustus-tapinagi-pula-tr-d1c5f6db.mp3"
+   },
+   "Sergii Zafer Takı": {
+    "tr": "hrv-pula-sergii-zafer-taki-tr-d2ec8c67.mp3"
+   },
+   "Pula Venedik Kalesi": {
+    "tr": "hrv-pula-pula-venedik-kalesi-tr-29b48c2b.mp3"
+   },
+   "Zerostrasse Tünelleri": {
+    "tr": "hrv-pula-zerostrasse-tunelleri-tr-290696da.mp3"
+   },
+   "Kamenjak Burnu": {
+    "tr": "hrv-pula-kamenjak-burnu-tr-d66f684b.mp3"
+   }
+  }
+ },
+ "HRV/Hvar": {
+  "bytes": {
+   "tr": 1104672
+  },
+  "stops": {
+   "Hvar Fortica Kalesi": {
+    "tr": "hrv-hvar-hvar-fortica-kalesi-tr-4bb3c7d5.mp3"
+   },
+   "Aziz Stefan Katedrali, Hvar": {
+    "tr": "hrv-hvar-aziz-stefan-katedrali-hvar-tr-753f8c1a.mp3"
+   },
+   "Pakleni Adaları": {
+    "tr": "hrv-hvar-pakleni-adalari-tr-e8f1f576.mp3"
+   },
+   "Hvar Tiyatrosu": {
+    "tr": "hrv-hvar-hvar-tiyatrosu-tr-551de4da.mp3"
+   },
+   "Dubovica Plajı": {
+    "tr": "hrv-hvar-dubovica-plaji-tr-bfa2e8fd.mp3"
+   },
+   "Tvrdalj Kalesi": {
+    "tr": "hrv-hvar-tvrdalj-kalesi-tr-2cb5d06a.mp3"
+   }
+  }
+ },
+ "SVN/Maribor": {
+  "bytes": {
+   "tr": 1152960
+  },
+  "stops": {
+   "Maribor Kalesi": {
+    "tr": "svn-maribor-maribor-kalesi-tr-a183045e.mp3"
+   },
+   "Vaftizci Yahya Katedrali, Maribor": {
+    "tr": "svn-maribor-vaftizci-yahya-katedrali-maribor-tr-45d6d767.mp3"
+   },
+   "Yargı Kulesi": {
+    "tr": "svn-maribor-yargi-kulesi-tr-3ff9bdb1.mp3"
+   },
+   "Asmalı Ev, Maribor": {
+    "tr": "svn-maribor-asmali-ev-maribor-tr-a0105ffb.mp3"
+   },
+   "Maribor Sinagogu": {
+    "tr": "svn-maribor-maribor-sinagogu-tr-9529d7fc.mp3"
+   },
+   "Su Kulesi": {
+    "tr": "svn-maribor-su-kulesi-tr-b716cca9.mp3"
+   }
+  }
+ },
+ "POL/Poznań": {
+  "bytes": {
+   "tr": 1178976
+  },
+  "stops": {
+   "İmparatorluk Şatosu": {
+    "tr": "pol-poznan-imparatorluk-satosu-tr-8b347aa4.mp3"
+   },
+   "Poznań Ulusal Müzesi": {
+    "tr": "pol-poznan-poznan-ulusal-muzesi-tr-88cf600b.mp3"
+   },
+   "Eski Pazar Meydanı": {
+    "tr": "pol-poznan-eski-pazar-meydani-tr-46661d09.mp3"
+   },
+   "Poznań Belediye Binası": {
+    "tr": "pol-poznan-poznan-belediye-binasi-tr-e46d85b8.mp3"
+   },
+   "Poznań Fara Kilisesi": {
+    "tr": "pol-poznan-poznan-fara-kilisesi-tr-0c0aa9f7.mp3"
+   },
+   "Poznań Katedrali": {
+    "tr": "pol-poznan-poznan-katedrali-tr-8fa076d7.mp3"
+   }
+  }
+ },
+ "POL/Zakopane": {
+  "bytes": {
+   "tr": 1194912
+  },
+  "stops": {
+   "Gubałówka Tepesi": {
+    "tr": "pol-zakopane-guba-owka-tepesi-tr-a8e245d8.mp3"
+   },
+   "Morskie Oko Gölü": {
+    "tr": "pol-zakopane-morskie-oko-golu-tr-198f0128.mp3"
+   },
+   "Kasprowy Wierch Zirvesi": {
+    "tr": "pol-zakopane-kasprowy-wierch-zirvesi-tr-7a87c3bc.mp3"
+   },
+   "Jaszczurówka Ahşap Şapeli": {
+    "tr": "pol-zakopane-jaszczurowka-ahsap-sapeli-tr-329359b2.mp3"
+   },
+   "Zakopane Üslubu Müzesi (Villa Koliba)": {
+    "tr": "pol-zakopane-zakopane-uslubu-muzesi-villa-koliba-tr-1bbab7a1.mp3"
+   },
+   "Gubałówka Pazarı": {
+    "tr": "pol-zakopane-guba-owka-pazari-tr-1b81b757.mp3"
+   }
+  }
  }
 }
