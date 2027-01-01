@@ -9073,5 +9073,230 @@
     "tr": "mys-langkawi-tanjung-rhu-plaji-tr-5f0e0199.mp3"
    }
   }
+ },
+ "AND/Andorra la Vella": {
+  "bytes": {
+   "tr": 937824
+  },
+  "stops": {
+   "Margineda Köprüsü": {
+    "tr": "and-andorra-la-vella-margineda-koprusu-tr-ffbe4a88.mp3"
+   },
+   "Santa Coloma Kilisesi": {
+    "tr": "and-andorra-la-vella-santa-coloma-kilisesi-tr-cdb4e849.mp3"
+   },
+   "Casa de la Vall": {
+    "tr": "and-andorra-la-vella-casa-de-la-vall-tr-a05665bd.mp3"
+   },
+   "Sant Esteve Kilisesi": {
+    "tr": "and-andorra-la-vella-sant-esteve-kilisesi-tr-f06939e6.mp3"
+   },
+   "Sant Miquel d’Engolasters Kilisesi": {
+    "tr": "and-andorra-la-vella-sant-miquel-d-engolasters-kilisesi-tr-cd19447e.mp3"
+   },
+   "Engolasters Gölü": {
+    "tr": "and-andorra-la-vella-engolasters-golu-tr-4936ca40.mp3"
+   }
+  }
+ },
+ "BGR/Varna": {
+  "bytes": {
+   "tr": 956832
+  },
+  "stops": {
+   "Meryem Ana Katedrali": {
+    "tr": "bgr-varna-meryem-ana-katedrali-tr-2edcda8d.mp3"
+   },
+   "Varna Arkeoloji Müzesi": {
+    "tr": "bgr-varna-varna-arkeoloji-muzesi-tr-970ae6c5.mp3"
+   },
+   "Roma Hamamları": {
+    "tr": "bgr-varna-roma-hamamlari-tr-0aa7ed56.mp3"
+   },
+   "Varna Aquarium": {
+    "tr": "bgr-varna-varna-aquarium-tr-d05e62d4.mp3"
+   },
+   "Drazki Müze Gemisi": {
+    "tr": "bgr-varna-drazki-muze-gemisi-tr-38f5bc60.mp3"
+   },
+   "Deniz Bahçesi": {
+    "tr": "bgr-varna-deniz-bahcesi-tr-86a91cc5.mp3"
+   }
+  }
+ },
+ "EST/Pärnu": {
+  "bytes": {
+   "tr": 972960
+  },
+  "stops": {
+   "Kızıl Kule": {
+    "tr": "est-parnu-kizil-kule-tr-eb95e2a5.mp3"
+   },
+   "Azize Elisabeth Kilisesi": {
+    "tr": "est-parnu-azize-elisabeth-kilisesi-tr-9715acb5.mp3"
+   },
+   "İsa’nın Başkalaşımı Kilisesi": {
+    "tr": "est-parnu-isa-nin-baskalasimi-kilisesi-tr-dbed088c.mp3"
+   },
+   "Azize Katerina Kilisesi": {
+    "tr": "est-parnu-azize-katerina-kilisesi-tr-22d3ab7c.mp3"
+   },
+   "Tallinn Kapısı": {
+    "tr": "est-parnu-tallinn-kapisi-tr-38fc0642.mp3"
+   },
+   "Ammende Villası": {
+    "tr": "est-parnu-ammende-villasi-tr-012aedfc.mp3"
+   }
+  }
+ },
+ "EST/Narva": {
+  "bytes": {
+   "tr": 952320
+  },
+  "stops": {
+   "Hermann Kalesi": {
+    "tr": "est-narva-hermann-kalesi-tr-d7ff260f.mp3"
+   },
+   "Narva Belediye Sarayı": {
+    "tr": "est-narva-narva-belediye-sarayi-tr-360dc905.mp3"
+   },
+   "İsveç Aslanı": {
+    "tr": "est-narva-isvec-aslani-tr-bb0c40c5.mp3"
+   },
+   "Aleksander Kilisesi": {
+    "tr": "est-narva-aleksander-kilisesi-tr-2b8914d6.mp3"
+   },
+   "Diriliş Katedrali": {
+    "tr": "est-narva-dirilis-katedrali-tr-9d69419c.mp3"
+   },
+   "Kreenholm Fabrikası": {
+    "tr": "est-narva-kreenholm-fabrikasi-tr-14290c0f.mp3"
+   }
+  }
+ },
+ "FIN/Rovaniemi": {
+  "bytes": {
+   "tr": 941664
+  },
+  "stops": {
+   "Rovaniemi Kilisesi": {
+    "tr": "fin-rovaniemi-rovaniemi-kilisesi-tr-2c4b0ea9.mp3"
+   },
+   "Lappia Salonu": {
+    "tr": "fin-rovaniemi-lappia-salonu-tr-7912c6c7.mp3"
+   },
+   "Lordi Meydanı": {
+    "tr": "fin-rovaniemi-lordi-meydani-tr-ee219c2b.mp3"
+   },
+   "Science Centre Pilke": {
+    "tr": "fin-rovaniemi-science-centre-pilke-tr-55cf733e.mp3"
+   },
+   "Arktikum": {
+    "tr": "fin-rovaniemi-arktikum-tr-b8de22a2.mp3"
+   },
+   "Noel Baba Köyü": {
+    "tr": "fin-rovaniemi-noel-baba-koyu-tr-38d9759f.mp3"
+   }
+  }
+ },
+ "IRL/Kilkenny": {
+  "bytes": {
+   "tr": 984864
+  },
+  "stops": {
+   "Kilkenny Kalesi": {
+    "tr": "irl-kilkenny-kilkenny-kalesi-tr-db06ce6c.mp3"
+   },
+   "Rothe Evi": {
+    "tr": "irl-kilkenny-rothe-evi-tr-25191971.mp3"
+   },
+   "St.Mary Katedrali, Kilkenny": {
+    "tr": "irl-kilkenny-st-mary-katedrali-kilkenny-tr-b08e1bc0.mp3"
+   },
+   "Kara Manastır": {
+    "tr": "irl-kilkenny-kara-manastir-tr-aca74dfb.mp3"
+   },
+   "Aziz Canice Katedrali": {
+    "tr": "irl-kilkenny-aziz-canice-katedrali-tr-f7b02eaf.mp3"
+   },
+   "Dunmore Mağarası": {
+    "tr": "irl-kilkenny-dunmore-magarasi-tr-b1bbd811.mp3"
+   }
+  }
+ },
+ "IRL/Limerick": {
+  "bytes": {
+   "tr": 949728
+  },
+  "stops": {
+   "King John Kalesi": {
+    "tr": "irl-limerick-king-john-kalesi-tr-879d8c97.mp3"
+   },
+   "Azize Meryem Katedrali": {
+    "tr": "irl-limerick-azize-meryem-katedrali-tr-916171e5.mp3"
+   },
+   "Hunt Müzesi": {
+    "tr": "irl-limerick-hunt-muzesi-tr-62eccb34.mp3"
+   },
+   "Aziz Yuhanna Katedrali": {
+    "tr": "irl-limerick-aziz-yuhanna-katedrali-tr-075aaa1f.mp3"
+   },
+   "The People's Museum of Limerick": {
+    "tr": "irl-limerick-the-people-s-museum-of-limerick-tr-addf06ba.mp3"
+   },
+   "Limerick Şehir Sanat Galerisi": {
+    "tr": "irl-limerick-limerick-sehir-sanat-galerisi-tr-0a57ede5.mp3"
+   }
+  }
+ },
+ "IRL/Killarney": {
+  "bytes": {
+   "tr": 947808
+  },
+  "stops": {
+   "Ross Kalesi": {
+    "tr": "irl-killarney-ross-kalesi-tr-0e852af0.mp3"
+   },
+   "Muckross Evi": {
+    "tr": "irl-killarney-muckross-evi-tr-5d6f2d4f.mp3"
+   },
+   "Muckross Manastırı": {
+    "tr": "irl-killarney-muckross-manastiri-tr-7e204f97.mp3"
+   },
+   "Torc Şelalesi": {
+    "tr": "irl-killarney-torc-selalesi-tr-9886ed4c.mp3"
+   },
+   "Dunloe Geçidi": {
+    "tr": "irl-killarney-dunloe-gecidi-tr-f624bb83.mp3"
+   },
+   "Ladies View": {
+    "tr": "irl-killarney-ladies-view-tr-df3f57f3.mp3"
+   }
+  }
+ },
+ "LIE/Vaduz": {
+  "bytes": {
+   "tr": 955488
+  },
+  "stops": {
+   "Vaduz Katedrali": {
+    "tr": "lie-vaduz-vaduz-katedrali-tr-b6c49cfb.mp3"
+   },
+   "Landtagsgebäude": {
+    "tr": "lie-vaduz-landtagsgebaude-tr-2974d1ed.mp3"
+   },
+   "Lihtenştayn Ulusal Müzesi": {
+    "tr": "lie-vaduz-lihtenstayn-ulusal-muzesi-tr-02366acd.mp3"
+   },
+   "Lihtenştayn Sanat Müzesi": {
+    "tr": "lie-vaduz-lihtenstayn-sanat-muzesi-tr-a4e8d412.mp3"
+   },
+   "Känzile": {
+    "tr": "lie-vaduz-kanzile-tr-d99127de.mp3"
+   },
+   "Vaduz Kalesi": {
+    "tr": "lie-vaduz-vaduz-kalesi-tr-7ecfc2d2.mp3"
+   }
+  }
  }
 }
