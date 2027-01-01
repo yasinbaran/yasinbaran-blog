@@ -9998,5 +9998,355 @@
     "tr": "btn-thimphu-buddha-dordenma-heykeli-tr-5f992502.mp3"
    }
   }
+ },
+ "BGD/Dakka": {
+  "bytes": {
+   "tr": 987744
+  },
+  "stops": {
+   "Bangladeş Ulusal Müzesi": {
+    "tr": "bgd-dakka-banglades-ulusal-muzesi-tr-f17c2d8e.mp3"
+   },
+   "Dhakeşvari Tapınağı": {
+    "tr": "bgd-dakka-dhakesvari-tapinagi-tr-f32978ad.mp3"
+   },
+   "Lalbağ Kalesi": {
+    "tr": "bgd-dakka-lalbag-kalesi-tr-3106ea28.mp3"
+   },
+   "Yıldız Camii (Tara Mescid)": {
+    "tr": "bgd-dakka-yildiz-camii-tara-mescid-tr-3ee42b58.mp3"
+   },
+   "Ermeni Kilisesi": {
+    "tr": "bgd-dakka-ermeni-kilisesi-tr-64fdcba1.mp3"
+   },
+   "Ahsan Manzil (Pembe Saray)": {
+    "tr": "bgd-dakka-ahsan-manzil-pembe-saray-tr-ed1ce122.mp3"
+   }
+  }
+ },
+ "BGD/Chittagong": {
+  "bytes": {
+   "tr": 969408
+  },
+  "stops": {
+   "Etnoloji Müzesi": {
+    "tr": "bgd-chittagong-etnoloji-muzesi-tr-c3635e01.mp3"
+   },
+   "Batali Tepesi": {
+    "tr": "bgd-chittagong-batali-tepesi-tr-843fc533.mp3"
+   },
+   "Savaş Mezarlığı": {
+    "tr": "bgd-chittagong-savas-mezarligi-tr-6801bbc5.mp3"
+   },
+   "Çatteşvari Tapınağı": {
+    "tr": "bgd-chittagong-cattesvari-tapinagi-tr-64c0ba5b.mp3"
+   },
+   "Çandanpura Camii": {
+    "tr": "bgd-chittagong-candanpura-camii-tr-2460a1b1.mp3"
+   },
+   "Anderkilla Ulu Camii": {
+    "tr": "bgd-chittagong-anderkilla-ulu-camii-tr-26d1cb38.mp3"
+   }
+  }
+ },
+ "IND/Udaipur": {
+  "bytes": {
+   "tr": 934176
+  },
+  "stops": {
+   "Udaipur Şehir Sarayı": {
+    "tr": "ind-udaipur-udaipur-sehir-sarayi-tr-5142cb89.mp3"
+   },
+   "Jagdish Tapınağı": {
+    "tr": "ind-udaipur-jagdish-tapinagi-tr-fd5cea01.mp3"
+   },
+   "Ambrai Ghat": {
+    "tr": "ind-udaipur-ambrai-ghat-tr-0c882cdb.mp3"
+   },
+   "Sajjangarh Muson Sarayı": {
+    "tr": "ind-udaipur-sajjangarh-muson-sarayi-tr-39a3979d.mp3"
+   },
+   "Saheliyon ki Bari Bahçesi": {
+    "tr": "ind-udaipur-saheliyon-ki-bari-bahcesi-tr-10c1e78a.mp3"
+   },
+   "Gangaur Ghat": {
+    "tr": "ind-udaipur-gangaur-ghat-tr-ad90ed42.mp3"
+   }
+  }
+ },
+ "IND/Goa (Panaji)": {
+  "bytes": {
+   "tr": 964800
+  },
+  "stops": {
+   "Fontainhas Mahallesi": {
+    "tr": "ind-goa-panaji-fontainhas-mahallesi-tr-c381ea2b.mp3"
+   },
+   "Bom Jesus Bazilikası": {
+    "tr": "ind-goa-panaji-bom-jesus-bazilikasi-tr-76245e22.mp3"
+   },
+   "Immaculate Conception Kilisesi": {
+    "tr": "ind-goa-panaji-immaculate-conception-kilisesi-tr-ee3991b8.mp3"
+   },
+   "Sé Katedrali": {
+    "tr": "ind-goa-panaji-se-katedrali-tr-6cbed1bc.mp3"
+   },
+   "Aguada Kalesi": {
+    "tr": "ind-goa-panaji-aguada-kalesi-tr-49452d9c.mp3"
+   },
+   "Calangute Plajı": {
+    "tr": "ind-goa-panaji-calangute-plaji-tr-909d8030.mp3"
+   }
+  }
+ },
+ "PAK/Islamabad": {
+  "bytes": {
+   "tr": 931200
+  },
+  "stops": {
+   "Faysal Camii": {
+    "tr": "pak-islamabad-faysal-camii-tr-e27a70ef.mp3"
+   },
+   "Daman-e-Koh": {
+    "tr": "pak-islamabad-daman-e-koh-tr-7193d95b.mp3"
+   },
+   "Saidpur Village": {
+    "tr": "pak-islamabad-saidpur-village-tr-35d54d2b.mp3"
+   },
+   "Pakistan Doğa Tarihi Müzesi": {
+    "tr": "pak-islamabad-pakistan-doga-tarihi-muzesi-tr-7377700c.mp3"
+   },
+   "Lok Virsa Müzesi": {
+    "tr": "pak-islamabad-lok-virsa-muzesi-tr-e477bdd4.mp3"
+   },
+   "Pakistan Anıtı": {
+    "tr": "pak-islamabad-pakistan-aniti-tr-c4ea98dd.mp3"
+   }
+  }
+ },
+ "PAK/Lahor": {
+  "bytes": {
+   "tr": 936384
+  },
+  "stops": {
+   "Şalemar Bahçeleri": {
+    "tr": "pak-lahor-salemar-bahceleri-tr-51fc9bc6.mp3"
+   },
+   "Vezir Han Camii": {
+    "tr": "pak-lahor-vezir-han-camii-tr-fe519e03.mp3"
+   },
+   "Şahı Hamam": {
+    "tr": "pak-lahor-sahi-hamam-tr-e3adf5a2.mp3"
+   },
+   "Lahor Kalesi": {
+    "tr": "pak-lahor-lahor-kalesi-tr-bbc18eb9.mp3"
+   },
+   "Badşahi Camii": {
+    "tr": "pak-lahor-badsahi-camii-tr-bda26f40.mp3"
+   },
+   "Lahor Müzesi": {
+    "tr": "pak-lahor-lahor-muzesi-tr-a771f44e.mp3"
+   }
+  }
+ },
+ "PAK/Karaçi": {
+  "bytes": {
+   "tr": 983712
+  },
+  "stops": {
+   "Cinnah Anıt Mezarı": {
+    "tr": "pak-karaci-cinnah-anit-mezari-tr-cb9035dd.mp3"
+   },
+   "Aziz Patrick Katedrali": {
+    "tr": "pak-karaci-aziz-patrick-katedrali-tr-91c5d2aa.mp3"
+   },
+   "Pakistan Ulusal Müzesi": {
+    "tr": "pak-karaci-pakistan-ulusal-muzesi-tr-7f688c8f.mp3"
+   },
+   "Frere Hall": {
+    "tr": "pak-karaci-frere-hall-tr-6e7dde4b.mp3"
+   },
+   "Cinnah’ın Evi": {
+    "tr": "pak-karaci-cinnah-in-evi-tr-02b172ec.mp3"
+   },
+   "Clifton Beach": {
+    "tr": "pak-karaci-clifton-beach-tr-01eef2fa.mp3"
+   }
+  }
+ },
+ "PAK/Multan": {
+  "bytes": {
+   "tr": 974592
+  },
+  "stops": {
+   "Ghanta Ghar Chowk": {
+    "tr": "pak-multan-ghanta-ghar-chowk-tr-b491d8bb.mp3"
+   },
+   "Şah Rükn-i Âlem Türbesi": {
+    "tr": "pak-multan-sah-rukn-i-alem-turbesi-tr-d73d5f7e.mp3"
+   },
+   "Multan Kalesi": {
+    "tr": "pak-multan-multan-kalesi-tr-3330758a.mp3"
+   },
+   "Vans Agnew Monument": {
+    "tr": "pak-multan-vans-agnew-monument-tr-020de238.mp3"
+   },
+   "Bahaeddin Zekeriya Türbesi": {
+    "tr": "pak-multan-bahaeddin-zekeriya-turbesi-tr-b49b4efc.mp3"
+   },
+   "Şahı İdgah Mescid": {
+    "tr": "pak-multan-sahi-idgah-mescid-tr-c8fecdfc.mp3"
+   }
+  }
+ },
+ "MMR/Yangon": {
+  "bytes": {
+   "tr": 960672
+  },
+  "stops": {
+   "Çaukhtatgyi Yatan Buda": {
+    "tr": "mmr-yangon-caukhtatgyi-yatan-buda-tr-aa3405b7.mp3"
+   },
+   "Şvedagon Pagodası": {
+    "tr": "mmr-yangon-svedagon-pagodasi-tr-4b73ab12.mp3"
+   },
+   "Myanmar Ulusal Müzesi": {
+    "tr": "mmr-yangon-myanmar-ulusal-muzesi-tr-f8875f9c.mp3"
+   },
+   "Maha Bandula Parkı": {
+    "tr": "mmr-yangon-maha-bandula-parki-tr-5848d3a5.mp3"
+   },
+   "Azize Meryem Katedrali": {
+    "tr": "mmr-yangon-azize-meryem-katedrali-tr-92659760.mp3"
+   },
+   "Botataung Pagodası": {
+    "tr": "mmr-yangon-botataung-pagodasi-tr-03f99476.mp3"
+   }
+  }
+ },
+ "LAO/Vientiane": {
+  "bytes": {
+   "tr": 986496
+  },
+  "stops": {
+   "That Dam (Kara Stupa)": {
+    "tr": "lao-vientiane-that-dam-kara-stupa-tr-b3da28c6.mp3"
+   },
+   "Wat Si Saket": {
+    "tr": "lao-vientiane-wat-si-saket-tr-3dbdd9ff.mp3"
+   },
+   "Hophakaew Museum": {
+    "tr": "lao-vientiane-hophakaew-museum-tr-cf0e4348.mp3"
+   },
+   "Başkanlık Sarayı": {
+    "tr": "lao-vientiane-baskanlik-sarayi-tr-6e26d271.mp3"
+   },
+   "COPE Visitor Centre": {
+    "tr": "lao-vientiane-cope-visitor-centre-tr-df92ebf0.mp3"
+   },
+   "Pha That Luang": {
+    "tr": "lao-vientiane-pha-that-luang-tr-a33ae8c2.mp3"
+   }
+  }
+ },
+ "MNG/Ulan Bator": {
+  "bytes": {
+   "tr": 983712
+  },
+  "stops": {
+   "Gandan Manastırı": {
+    "tr": "mng-ulan-bator-gandan-manastiri-tr-bb862935.mp3"
+   },
+   "Sühbatur Meydanı": {
+    "tr": "mng-ulan-bator-suhbatur-meydani-tr-1a7dd279.mp3"
+   },
+   "Çoycin Lama Tapınağı": {
+    "tr": "mng-ulan-bator-coycin-lama-tapinagi-tr-c100fb86.mp3"
+   },
+   "Moğolistan Ulusal Müzesi": {
+    "tr": "mng-ulan-bator-mogolistan-ulusal-muzesi-tr-80fa743c.mp3"
+   },
+   "Zanabazar Güzel Sanatlar Müzesi": {
+    "tr": "mng-ulan-bator-zanabazar-guzel-sanatlar-muzesi-tr-95ad58c9.mp3"
+   },
+   "Zaisan Anıtı": {
+    "tr": "mng-ulan-bator-zaisan-aniti-tr-8dfef972.mp3"
+   }
+  }
+ },
+ "KGZ/Bişkek": {
+  "bytes": {
+   "tr": 952128
+  },
+  "stops": {
+   "Oş Pazarı": {
+    "tr": "kgz-biskek-os-pazari-tr-cfacbd47.mp3"
+   },
+   "Frunze Müzesi": {
+    "tr": "kgz-biskek-frunze-muzesi-tr-be1bbeee.mp3"
+   },
+   "Kırgızistan Ulusal Tarih Müzesi": {
+    "tr": "kgz-biskek-kirgizistan-ulusal-tarih-muzesi-tr-94f92a72.mp3"
+   },
+   "Ala-Too Meydanı": {
+    "tr": "kgz-biskek-ala-too-meydani-tr-5e5e52b2.mp3"
+   },
+   "Fine Arts Museum \"Gapar Aitiev\"": {
+    "tr": "kgz-biskek-fine-arts-museum-gapar-aitiev-tr-b4ed03c9.mp3"
+   },
+   "Bişkek Merkez Camii": {
+    "tr": "kgz-biskek-biskek-merkez-camii-tr-2e0278f3.mp3"
+   }
+  }
+ },
+ "TJK/Duşanbe": {
+  "bytes": {
+   "tr": 997728
+  },
+  "stops": {
+   "Tacikistan Eski Eserler Müzesi": {
+    "tr": "tjk-dusanbe-tacikistan-eski-eserler-muzesi-tr-db1d1bcc.mp3"
+   },
+   "Ayni Opera ve Bale Tiyatrosu": {
+    "tr": "tjk-dusanbe-ayni-opera-ve-bale-tiyatrosu-tr-4c7a3a69.mp3"
+   },
+   "Rudaki Park": {
+    "tr": "tjk-dusanbe-rudaki-park-tr-3b81fd5d.mp3"
+   },
+   "Monument of Amir Ismail Samani": {
+    "tr": "tjk-dusanbe-monument-of-amir-ismail-samani-tr-ec2ba049.mp3"
+   },
+   "Tacikistan Ulusal Müzesi": {
+    "tr": "tjk-dusanbe-tacikistan-ulusal-muzesi-tr-6787f7aa.mp3"
+   },
+   "Hacı Yakub Camii": {
+    "tr": "tjk-dusanbe-haci-yakub-camii-tr-9106ca9e.mp3"
+   }
+  }
+ },
+ "TKM/Aşkabat": {
+  "bytes": {
+   "tr": 982656
+  },
+  "stops": {
+   "Güzel Sanatlar Müzesi": {
+    "tr": "tkm-askabat-guzel-sanatlar-muzesi-tr-1738100a.mp3"
+   },
+   "Rus Pazarı": {
+    "tr": "tkm-askabat-rus-pazari-tr-6e66fc07.mp3"
+   },
+   "Türkmen Halı Müzesi": {
+    "tr": "tkm-askabat-turkmen-hali-muzesi-tr-fe5fb632.mp3"
+   },
+   "Ertuğrul Gazi Camii": {
+    "tr": "tkm-askabat-ertugrul-gazi-camii-tr-dacda00c.mp3"
+   },
+   "Bağımsızlık Anıtı": {
+    "tr": "tkm-askabat-bagimsizlik-aniti-tr-385791d1.mp3"
+   },
+   "Tarafsızlık Anıtı": {
+    "tr": "tkm-askabat-tarafsizlik-aniti-tr-eef00d22.mp3"
+   }
+  }
  }
 }
