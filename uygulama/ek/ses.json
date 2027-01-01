@@ -9623,5 +9623,380 @@
     "tr": "rus-veliky-novgorod-yuriev-manastiri-tr-70a3b43b.mp3"
    }
   }
+ },
+ "AUS/Brisbane": {
+  "bytes": {
+   "tr": 990048
+  },
+  "stops": {
+   "Story Köprüsü": {
+    "tr": "aus-brisbane-story-koprusu-tr-bef1a3d9.mp3"
+   },
+   "Brisbane Şehir Botanik Bahçesi": {
+    "tr": "aus-brisbane-brisbane-sehir-botanik-bahcesi-tr-c7b7200d.mp3"
+   },
+   "South Bank Parkı": {
+    "tr": "aus-brisbane-south-bank-parki-tr-3227ef50.mp3"
+   },
+   "Queensland Müzesi": {
+    "tr": "aus-brisbane-queensland-muzesi-tr-4ca50538.mp3"
+   },
+   "Modern Sanat Galerisi (GOMA)": {
+    "tr": "aus-brisbane-modern-sanat-galerisi-goma-tr-5b6fd0a8.mp3"
+   },
+   "Lone Pine Koala Barınağı": {
+    "tr": "aus-brisbane-lone-pine-koala-barinagi-tr-58de854f.mp3"
+   }
+  }
+ },
+ "AUS/Perth": {
+  "bytes": {
+   "tr": 1016064
+  },
+  "stops": {
+   "Perth Darphanesi": {
+    "tr": "aus-perth-perth-darphanesi-tr-027d5392.mp3"
+   },
+   "Azize Meryem Katedrali": {
+    "tr": "aus-perth-azize-meryem-katedrali-tr-783c96ad.mp3"
+   },
+   "WA Museum Boola Bardip": {
+    "tr": "aus-perth-wa-museum-boola-bardip-tr-ce43b4fb.mp3"
+   },
+   "Batı Avustralya Sanat Galerisi": {
+    "tr": "aus-perth-bati-avustralya-sanat-galerisi-tr-3a5b8453.mp3"
+   },
+   "Kings Park": {
+    "tr": "aus-perth-kings-park-tr-84aa8f9c.mp3"
+   },
+   "Perth Hayvanat Bahçesi": {
+    "tr": "aus-perth-perth-hayvanat-bahcesi-tr-88b6f745.mp3"
+   }
+  }
+ },
+ "AUS/Adelaide": {
+  "bytes": {
+   "tr": 1014048
+  },
+  "stops": {
+   "Aziz Petrus Katedrali": {
+    "tr": "aus-adelaide-aziz-petrus-katedrali-tr-29d7c845.mp3"
+   },
+   "Göç Müzesi": {
+    "tr": "aus-adelaide-goc-muzesi-tr-c61a968a.mp3"
+   },
+   "Güney Avustralya Müzesi": {
+    "tr": "aus-adelaide-guney-avustralya-muzesi-tr-e1032017.mp3"
+   },
+   "Güney Avustralya Sanat Galerisi": {
+    "tr": "aus-adelaide-guney-avustralya-sanat-galerisi-tr-a14b7ef7.mp3"
+   },
+   "Adelaide Botanik Bahçesi": {
+    "tr": "aus-adelaide-adelaide-botanik-bahcesi-tr-51804957.mp3"
+   },
+   "Adelaide Hayvanat Bahçesi": {
+    "tr": "aus-adelaide-adelaide-hayvanat-bahcesi-tr-9943254b.mp3"
+   }
+  }
+ },
+ "AUS/Cairns": {
+  "bytes": {
+   "tr": 999840
+  },
+  "stops": {
+   "Cairns Sahil Lagünü": {
+    "tr": "aus-cairns-cairns-sahil-lagunu-tr-9a3dfe29.mp3"
+   },
+   "Skyrail Yağmur Ormanı Teleferiği": {
+    "tr": "aus-cairns-skyrail-yagmur-ormani-teleferigi-tr-ff4a1e7e.mp3"
+   },
+   "Kuranda Köyü": {
+    "tr": "aus-cairns-kuranda-koyu-tr-3d9ce80b.mp3"
+   },
+   "Cairns Botanik Bahçesi": {
+    "tr": "aus-cairns-cairns-botanik-bahcesi-tr-a75d96b8.mp3"
+   },
+   "Palm Cove Plajı": {
+    "tr": "aus-cairns-palm-cove-plaji-tr-6f61fb4c.mp3"
+   },
+   "Green Adası": {
+    "tr": "aus-cairns-green-adasi-tr-dc47431a.mp3"
+   }
+  }
+ },
+ "NZL/Christchurch": {
+  "bytes": {
+   "tr": 1012512
+  },
+  "stops": {
+   "Christchurch Botanik Bahçesi": {
+    "tr": "nzl-christchurch-christchurch-botanik-bahcesi-tr-ba420f23.mp3"
+   },
+   "Canterbury Müzesi": {
+    "tr": "nzl-christchurch-canterbury-muzesi-tr-1db6e9a0.mp3"
+   },
+   "Arts Centre": {
+    "tr": "nzl-christchurch-arts-centre-tr-2967d4ae.mp3"
+   },
+   "Christchurch Sanat Galerisi": {
+    "tr": "nzl-christchurch-christchurch-sanat-galerisi-tr-b5e794eb.mp3"
+   },
+   "Christchurch Katedrali": {
+    "tr": "nzl-christchurch-christchurch-katedrali-tr-ddd7d1b7.mp3"
+   },
+   "Karton Katedral": {
+    "tr": "nzl-christchurch-karton-katedral-tr-47cdd664.mp3"
+   }
+  }
+ },
+ "LKA/Colombo": {
+  "bytes": {
+   "tr": 1037472
+  },
+  "stops": {
+   "Jami Ul-Alfar Camii": {
+    "tr": "lka-colombo-jami-ul-alfar-camii-tr-b12e9970.mp3"
+   },
+   "Lotus Kulesi": {
+    "tr": "lka-colombo-lotus-kulesi-tr-e735f469.mp3"
+   },
+   "Galle Face Green": {
+    "tr": "lka-colombo-galle-face-green-tr-2e87a0d5.mp3"
+   },
+   "Seema Malaka": {
+    "tr": "lka-colombo-seema-malaka-tr-3f23b5ad.mp3"
+   },
+   "Gangaramaya Tapınağı": {
+    "tr": "lka-colombo-gangaramaya-tapinagi-tr-42601d95.mp3"
+   },
+   "Colombo Ulusal Müzesi": {
+    "tr": "lka-colombo-colombo-ulusal-muzesi-tr-17a6bdfc.mp3"
+   }
+  }
+ },
+ "LKA/Kandy": {
+  "bytes": {
+   "tr": 1027008
+  },
+  "stops": {
+   "Kutsal Diş Tapınağı": {
+    "tr": "lka-kandy-kutsal-dis-tapinagi-tr-13206820.mp3"
+   },
+   "Kandy Ulusal Müzesi": {
+    "tr": "lka-kandy-kandy-ulusal-muzesi-tr-44847027.mp3"
+   },
+   "Kandy Kraliyet Sarayı": {
+    "tr": "lka-kandy-kandy-kraliyet-sarayi-tr-e7c2b930.mp3"
+   },
+   "Degaldoruwa Mağara Tapınağı": {
+    "tr": "lka-kandy-degaldoruwa-magara-tapinagi-tr-249e97d9.mp3"
+   },
+   "Ceylon Tea Museum": {
+    "tr": "lka-kandy-ceylon-tea-museum-tr-27a7498b.mp3"
+   },
+   "Peradeniya Botanik Bahçesi": {
+    "tr": "lka-kandy-peradeniya-botanik-bahcesi-tr-2e952364.mp3"
+   }
+  }
+ },
+ "LKA/Galle": {
+  "bytes": {
+   "tr": 1076256
+  },
+  "stops": {
+   "Galle Meryem Ana Katedrali": {
+    "tr": "lka-galle-galle-meryem-ana-katedrali-tr-819bcc12.mp3"
+   },
+   "Galle Ulusal Müzesi": {
+    "tr": "lka-galle-galle-ulusal-muzesi-tr-2d1290e7.mp3"
+   },
+   "Galle Denizcilik Müzesi": {
+    "tr": "lka-galle-galle-denizcilik-muzesi-tr-6cc8a65c.mp3"
+   },
+   "Galle Deniz Feneri": {
+    "tr": "lka-galle-galle-deniz-feneri-tr-fda3fe1a.mp3"
+   },
+   "Meeran Camii": {
+    "tr": "lka-galle-meeran-camii-tr-78476e76.mp3"
+   },
+   "Galle Kalesi Surları": {
+    "tr": "lka-galle-galle-kalesi-surlari-tr-dddf6178.mp3"
+   }
+  }
+ },
+ "LKA/Anuradhapura": {
+  "bytes": {
+   "tr": 1044096
+  },
+  "stops": {
+   "Ranmasu Uyana Kraliyet Bahçeleri": {
+    "tr": "lka-anuradhapura-ranmasu-uyana-kraliyet-bahceleri-tr-4151dd1d.mp3"
+   },
+   "Dakkhina Stupası": {
+    "tr": "lka-anuradhapura-dakkhina-stupasi-tr-73b96cb4.mp3"
+   },
+   "Ruwanweliseya Stupası": {
+    "tr": "lka-anuradhapura-ruwanweliseya-stupasi-tr-9375892e.mp3"
+   },
+   "Thuparamaya Stupası": {
+    "tr": "lka-anuradhapura-thuparamaya-stupasi-tr-796ced70.mp3"
+   },
+   "Jetavana Stupası": {
+    "tr": "lka-anuradhapura-jetavana-stupasi-tr-33b5ce30.mp3"
+   },
+   "Samadhi Buda Heykeli": {
+    "tr": "lka-anuradhapura-samadhi-buda-heykeli-tr-b746bc76.mp3"
+   }
+  }
+ },
+ "LKA/Jaffna": {
+  "bytes": {
+   "tr": 1096800
+  },
+  "stops": {
+   "Jaffna Kalesi": {
+    "tr": "lka-jaffna-jaffna-kalesi-tr-fbab8c69.mp3"
+   },
+   "Jaffna Library": {
+    "tr": "lka-jaffna-jaffna-library-tr-782b9c53.mp3"
+   },
+   "Azize Meryem Katedrali": {
+    "tr": "lka-jaffna-azize-meryem-katedrali-tr-42324c48.mp3"
+   },
+   "Vaitheeswaran Tapınağı": {
+    "tr": "lka-jaffna-vaitheeswaran-tapinagi-tr-9aabcb21.mp3"
+   },
+   "Jaffna Arkeoloji Müzesi": {
+    "tr": "lka-jaffna-jaffna-arkeoloji-muzesi-tr-08b01c77.mp3"
+   },
+   "Nallur Kandaswamy Tapınağı": {
+    "tr": "lka-jaffna-nallur-kandaswamy-tapinagi-tr-7998313f.mp3"
+   }
+  }
+ },
+ "LKA/Sigiriya": {
+  "bytes": {
+   "tr": 1034688
+  },
+  "stops": {
+   "Sigiriya Aslan Kayası": {
+    "tr": "lka-sigiriya-sigiriya-aslan-kayasi-tr-ab2ab328.mp3"
+   },
+   "Pidurangala Kayası": {
+    "tr": "lka-sigiriya-pidurangala-kayasi-tr-22fd3e45.mp3"
+   },
+   "Sigiriya Su Bahçeleri": {
+    "tr": "lka-sigiriya-sigiriya-su-bahceleri-tr-b437e1ae.mp3"
+   },
+   "Sigiriya Müzesi": {
+    "tr": "lka-sigiriya-sigiriya-muzesi-tr-7b1b7811.mp3"
+   },
+   "Dambulla Mağara Tapınağı": {
+    "tr": "lka-sigiriya-dambulla-magara-tapinagi-tr-fd3810e5.mp3"
+   },
+   "Minneriya Millî Parkı": {
+    "tr": "lka-sigiriya-minneriya-milli-parki-tr-10f64369.mp3"
+   }
+  }
+ },
+ "MDV/Malé": {
+  "bytes": {
+   "tr": 1039968
+  },
+  "stops": {
+   "İslam Merkezi": {
+    "tr": "mdv-male-islam-merkezi-tr-0bf4ffc6.mp3"
+   },
+   "Maldivler Ulusal Müzesi": {
+    "tr": "mdv-male-maldivler-ulusal-muzesi-tr-8fd3f54c.mp3"
+   },
+   "Eski Cuma Camii": {
+    "tr": "mdv-male-eski-cuma-camii-tr-f662ed71.mp3"
+   },
+   "Kral Selman Camii": {
+    "tr": "mdv-male-kral-selman-camii-tr-5615a3ac.mp3"
+   },
+   "Sinamalé Köprüsü": {
+    "tr": "mdv-male-sinamale-koprusu-tr-e7352516.mp3"
+   },
+   "Hulhumalé": {
+    "tr": "mdv-male-hulhumale-tr-4ec8dba3.mp3"
+   }
+  }
+ },
+ "NPL/Kathmandu": {
+  "bytes": {
+   "tr": 1094496
+  },
+  "stops": {
+   "Swayambhunath": {
+    "tr": "npl-kathmandu-swayambhunath-tr-c723a6e6.mp3"
+   },
+   "Katmandu Durbar Meydanı": {
+    "tr": "npl-kathmandu-katmandu-durbar-meydani-tr-197999c9.mp3"
+   },
+   "Dharahara Kulesi": {
+    "tr": "npl-kathmandu-dharahara-kulesi-tr-db448bf3.mp3"
+   },
+   "Narayanhiti Sarayı Müzesi": {
+    "tr": "npl-kathmandu-narayanhiti-sarayi-muzesi-tr-9cd1a6ee.mp3"
+   },
+   "Pashupatinath Tapınağı": {
+    "tr": "npl-kathmandu-pashupatinath-tapinagi-tr-8a0c0ce2.mp3"
+   },
+   "Boudha Stupası": {
+    "tr": "npl-kathmandu-boudha-stupasi-tr-b682b047.mp3"
+   }
+  }
+ },
+ "NPL/Pokhara": {
+  "bytes": {
+   "tr": 1035936
+  },
+  "stops": {
+   "Tal Barahi Tapınağı": {
+    "tr": "npl-pokhara-tal-barahi-tapinagi-tr-76a3ef4a.mp3"
+   },
+   "Phewa Gölü": {
+    "tr": "npl-pokhara-phewa-golu-tr-18cd19bb.mp3"
+   },
+   "Dünya Barış Pagodası": {
+    "tr": "npl-pokhara-dunya-baris-pagodasi-tr-4a647c96.mp3"
+   },
+   "Davis Şelalesi": {
+    "tr": "npl-pokhara-davis-selalesi-tr-2ebf1eb8.mp3"
+   },
+   "Gupteshwor Mahadev Mağarası": {
+    "tr": "npl-pokhara-gupteshwor-mahadev-magarasi-tr-5109abdf.mp3"
+   },
+   "Uluslararası Dağ Müzesi": {
+    "tr": "npl-pokhara-uluslararasi-dag-muzesi-tr-271f8c55.mp3"
+   }
+  }
+ },
+ "BTN/Thimphu": {
+  "bytes": {
+   "tr": 1075296
+  },
+  "stops": {
+   "Takin Preserve": {
+    "tr": "btn-thimphu-takin-preserve-tr-a0c7924d.mp3"
+   },
+   "Tashichho Dzong": {
+    "tr": "btn-thimphu-tashichho-dzong-tr-5b90ee4e.mp3"
+   },
+   "Halk Mirası Müzesi": {
+    "tr": "btn-thimphu-halk-mirasi-muzesi-tr-d4f0c2ee.mp3"
+   },
+   "Changangkha Lhakhang": {
+    "tr": "btn-thimphu-changangkha-lhakhang-tr-07fe4014.mp3"
+   },
+   "Ulusal Anıt Stupası": {
+    "tr": "btn-thimphu-ulusal-anit-stupasi-tr-6660bbb0.mp3"
+   },
+   "Buddha Dordenma Heykeli": {
+    "tr": "btn-thimphu-buddha-dordenma-heykeli-tr-5f992502.mp3"
+   }
+  }
  }
 }
