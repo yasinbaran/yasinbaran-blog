@@ -63,3 +63,9 @@ Worker'da yalnızca Günlük ve gizlilik sayfası durur. Diğer blog adresleri b
 Türkçe sayfalar sitenin kökünde durur. İngilizce, İspanyolca, Almanca, Portekizce ve İtalyanca sayfaları `cloud/build.py --pages` yayın sırasında `/en/`, `/es/`, `/de/`, `/pt/` ve `/it/` klasörlerine üretir; depoda tutulmazlar. Yerelde görmek için komutu çalıştırıp `cloud/pages-dist` klasörünü aç.
 
 Çeviriler `diller/` klasöründedir: `Türkçe | İngilizce | İspanyolca | Almanca | Portekizce | İtalyanca`. Türkçe bir metni değiştirince ilgili satırı da değiştir. Menü ve sayfa metinlerinden biri çevrilmemişse yayın durur ve eksik metni yazar. Tanıtım metni çevrilmemiş ülke rehberleri o dilde aramaya kapalıdır. Günlük metinleri `diller/gunluk.txt` içindedir. Gizlilik metninin her dili `diller/gizlilik/` klasöründe ayrı dosyadır; `gizlilik.html` değişince hepsini güncelle. Günlük yanıtları her dilde aynı Türkçe değerlerle (`EVET`, `HAYIR`) saklanır, yalnızca ekranda çevrilir.
+
+## Gezi uygulamasının rehberi
+
+Her blog yayını `uygulama/rehber.mjs` ile sitenin `/uygulama/` klasörüne ülke, şehir, yer ve çeviri verisinden bir paket koyar. Uygulama `surum.json` dosyasına bakıp yalnızca değişen dosyaları indirir; rehbere eklenen şehir ayrı bir güncelleme olmadan telefonlara ulaşır. Paket hata verirse ya da sayılar beklenenden azsa blog yine yayınlanır ve sitedeki son paket korunur. `uygulama/ek/` içindeki listeler uygulama deposundan kopyalanır, elle değiştirilmez.
+
+Yerelde: `python3 cloud/build.py --pages`, `npm ci --prefix uygulama`, `node uygulama/rehber.mjs cloud/pages-dist`.

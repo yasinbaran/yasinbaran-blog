@@ -30,10 +30,19 @@ jobs:
         run: |
           python3 kontrol/veri.py
           node kontrol/sayfa.mjs
+      # Keşifler uygulamasının rehber paketi. Hata verirse blog yine yayınlanır, telefonlar eldeki rehberle sürer.
+      - name: Build app guide
+        id: guide
+        continue-on-error: true
+        run: |
+          export REHBER_TARIH=$(date -u -d @$(git log -1 --format=%ct) +%Y-%m-%dT%H:%M:%SZ)
+          npm ci --prefix uygulama --ignore-scripts --no-audit --no-fund
+          node uygulama/rehber.mjs cloud/pages-dist
       - name: Update GitHub Pages
         env:
           PUBLISH_KEY: ${{ secrets.BLOG_PAGES_DEPLOY_KEY }}
           GH_TOKEN: ${{ github.token }}
+          GUIDE: ${{ steps.guide.outcome }}
         run: |
           set -euo pipefail
           umask 077
@@ -44,7 +53,12 @@ jobs:
           curl --fail --silent --show-error -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/meta | jq -r '.ssh_keys[] | "github.com " + .' > "$RUNNER_TEMP/known_hosts"
           export GIT_SSH_COMMAND="ssh -o UserKnownHostsFile=$RUNNER_TEMP/known_hosts -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           git clone --single-branch --branch gh-pages git@github.com:yasinbaran/yasinbaran.github.io.git "$RUNNER_TEMP/site"
-          rsync -a --delete --exclude='.git' cloud/pages-dist/ "$RUNNER_TEMP/site/"
+          keep=()
+          if [ "$GUIDE" != success ]; then
+            echo "::warning::Uygulama rehberi üretilemedi, sitedeki son paket korundu."
+            keep=(--exclude='/uygulama')
+          fi
+          rsync -a --delete --exclude='.git' "${keep[@]}" cloud/pages-dist/ "$RUNNER_TEMP/site/"
           cd "$RUNNER_TEMP/site"
           git add -A
           if git diff --cached --quiet; then exit 0; fi
