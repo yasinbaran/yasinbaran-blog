@@ -10923,5 +10923,130 @@
     "tr": "isr-tel-aviv-yarkon-parki-tr-c43da237.mp3"
    }
   }
+ },
+ "ISR/Hayfa": {
+  "bytes": {
+   "tr": 1039008
+  },
+  "stops": {
+   "Stella Maris Manastırı": {
+    "tr": "isr-hayfa-stella-maris-manastiri-tr-8064d97c.mp3"
+   },
+   "Tikotin Japon Sanatı Müzesi": {
+    "tr": "isr-hayfa-tikotin-japon-sanati-muzesi-tr-5d79b483.mp3"
+   },
+   "Bab’ın Makamı ve Bahai Bahçeleri": {
+    "tr": "isr-hayfa-bab-in-makami-ve-bahai-bahceleri-tr-25e15daf.mp3"
+   },
+   "Hayfa Sanat Müzesi": {
+    "tr": "isr-hayfa-hayfa-sanat-muzesi-tr-a85b8509.mp3"
+   },
+   "National Museum of Science - MadaTech": {
+    "tr": "isr-hayfa-national-museum-of-science-madatech-tr-517e34bd.mp3"
+   },
+   "İsrail Demiryolu Müzesi": {
+    "tr": "isr-hayfa-israil-demiryolu-muzesi-tr-4949630e.mp3"
+   }
+  }
+ },
+ "ISR/Akka": {
+  "bytes": {
+   "tr": 1076736
+  },
+  "stops": {
+   "Bahaullah’ın Makamı": {
+    "tr": "isr-akka-bahaullah-in-makami-tr-21e890e9.mp3"
+   },
+   "Or Torah Sinagogu": {
+    "tr": "isr-akka-or-torah-sinagogu-tr-5cb6b644.mp3"
+   },
+   "Şövalye Salonları": {
+    "tr": "isr-akka-sovalye-salonlari-tr-20f3113a.mp3"
+   },
+   "Cezzar Ahmed Paşa Camii": {
+    "tr": "isr-akka-cezzar-ahmed-pasa-camii-tr-c6bed28e.mp3"
+   },
+   "Sütunlu Han": {
+    "tr": "isr-akka-sutunlu-han-tr-0cc4061c.mp3"
+   },
+   "Akka Feneri": {
+    "tr": "isr-akka-akka-feneri-tr-044a6d90.mp3"
+   }
+  }
+ },
+ "JOR/Petra (Vadi Musa)": {
+  "bytes": {
+   "tr": 1078176
+  },
+  "stops": {
+   "Siq Geçidi": {
+    "tr": "jor-petra-vadi-musa-siq-gecidi-tr-0960874f.mp3"
+   },
+   "Hazine (El-Hazne)": {
+    "tr": "jor-petra-vadi-musa-hazine-el-hazne-tr-f1a2d8bf.mp3"
+   },
+   "Büyük Tapınak": {
+    "tr": "jor-petra-vadi-musa-buyuk-tapinak-tr-d3f773ba.mp3"
+   },
+   "Kasr el-Bint": {
+    "tr": "jor-petra-vadi-musa-kasr-el-bint-tr-021c442a.mp3"
+   },
+   "Manastır (Ed-Deyr)": {
+    "tr": "jor-petra-vadi-musa-manastir-ed-deyr-tr-1d627584.mp3"
+   },
+   "Küçük Petra": {
+    "tr": "jor-petra-vadi-musa-kucuk-petra-tr-8e72cd48.mp3"
+   }
+  }
+ },
+ "JOR/Akabe": {
+  "bytes": {
+   "tr": 1124064
+  },
+  "stops": {
+   "Akabe Kilisesi": {
+    "tr": "jor-akabe-akabe-kilisesi-tr-f060bc2a.mp3"
+   },
+   "Ayla": {
+    "tr": "jor-akabe-ayla-tr-88e3a68a.mp3"
+   },
+   "Sharif Hussein bin Ali Mosque, Aqaba": {
+    "tr": "jor-akabe-sharif-hussein-bin-ali-mosque-aqaba-tr-d02baa8f.mp3"
+   },
+   "Akabe Arkeoloji Müzesi": {
+    "tr": "jor-akabe-akabe-arkeoloji-muzesi-tr-abd7740a.mp3"
+   },
+   "Akabe Kalesi": {
+    "tr": "jor-akabe-akabe-kalesi-tr-a38e1ffc.mp3"
+   },
+   "Hujayrat Al-Ghuzlan Höyüğü": {
+    "tr": "jor-akabe-hujayrat-al-ghuzlan-hoyugu-tr-2a3e1fa2.mp3"
+   }
+  }
+ },
+ "KEN/Mombasa": {
+  "bytes": {
+   "tr": 1087488
+  },
+  "stops": {
+   "Mbaraki Pillar": {
+    "tr": "ken-mombasa-mbaraki-pillar-tr-ab930363.mp3"
+   },
+   "Kutsal Ruh Katedrali": {
+    "tr": "ken-mombasa-kutsal-ruh-katedrali-tr-e695ba33.mp3"
+   },
+   "Fort Jesus": {
+    "tr": "ken-mombasa-fort-jesus-tr-b6c76996.mp3"
+   },
+   "Mandhry Camii": {
+    "tr": "ken-mombasa-mandhry-camii-tr-82083d66.mp3"
+   },
+   "Krapf Memorial": {
+    "tr": "ken-mombasa-krapf-memorial-tr-f723a876.mp3"
+   },
+   "Haller Parkı": {
+    "tr": "ken-mombasa-haller-parki-tr-2e722c47.mp3"
+   }
+  }
  }
 }
