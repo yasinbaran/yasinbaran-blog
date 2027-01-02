@@ -10623,5 +10623,305 @@
     "tr": "tls-dili-dili-isa-heykeli-tr-82c49cf4.mp3"
    }
   }
+ },
+ "AGO/Luanda": {
+  "bytes": {
+   "tr": 1039776
+  },
+  "stops": {
+   "Agostinho Neto Anıt Mezarı": {
+    "tr": "ago-luanda-agostinho-neto-anit-mezari-tr-4815320b.mp3"
+   },
+   "São Miguel Kalesi": {
+    "tr": "ago-luanda-sao-miguel-kalesi-tr-539c65c2.mp3"
+   },
+   "Ulusal Antropoloji Müzesi": {
+    "tr": "ago-luanda-ulusal-antropoloji-muzesi-tr-9d28d577.mp3"
+   },
+   "Remedios Meryem Ana Kilisesi": {
+    "tr": "ago-luanda-remedios-meryem-ana-kilisesi-tr-b90a8369.mp3"
+   },
+   "Iron Palace": {
+    "tr": "ago-luanda-iron-palace-tr-e35478ef.mp3"
+   },
+   "Ulusal Doğa Tarihi Müzesi": {
+    "tr": "ago-luanda-ulusal-doga-tarihi-muzesi-tr-c72dd026.mp3"
+   }
+  }
+ },
+ "ARE/Şarika": {
+  "bytes": {
+   "tr": 996384
+  },
+  "stops": {
+   "Aziz Filipus Rus Kilisesi": {
+    "tr": "are-sarika-aziz-filipus-rus-kilisesi-tr-210212c0.mp3"
+   },
+   "Sharjah Science Museum": {
+    "tr": "are-sarika-sharjah-science-museum-tr-7f74bb6a.mp3"
+   },
+   "Kral Faysal Camii": {
+    "tr": "are-sarika-kral-faysal-camii-tr-844c56de.mp3"
+   },
+   "Şarika Sanat Müzesi": {
+    "tr": "are-sarika-sarika-sanat-muzesi-tr-ed4b0d2d.mp3"
+   },
+   "Şarika İslam Medeniyeti Müzesi": {
+    "tr": "are-sarika-sarika-islam-medeniyeti-muzesi-tr-4d528616.mp3"
+   },
+   "Nur Camii": {
+    "tr": "are-sarika-nur-camii-tr-f3c1c774.mp3"
+   }
+  }
+ },
+ "ARE/El Ayn": {
+  "bytes": {
+   "tr": 1055136
+  },
+  "stops": {
+   "Al Ain Oasis": {
+    "tr": "are-el-ayn-al-ain-oasis-tr-c732f6a7.mp3"
+   },
+   "El Ayn Müzesi": {
+    "tr": "are-el-ayn-el-ayn-muzesi-tr-c9b3bb35.mp3"
+   },
+   "Cahili Kalesi": {
+    "tr": "are-el-ayn-cahili-kalesi-tr-ff4e6925.mp3"
+   },
+   "Muveyci Kalesi": {
+    "tr": "are-el-ayn-muveyci-kalesi-tr-2644b3a4.mp3"
+   },
+   "Hili Arkeoloji Parkı": {
+    "tr": "are-el-ayn-hili-arkeoloji-parki-tr-ea1cc25b.mp3"
+   },
+   "El Ayn Hayvanat Bahçesi": {
+    "tr": "are-el-ayn-el-ayn-hayvanat-bahcesi-tr-259e6551.mp3"
+   }
+  }
+ },
+ "BHR/Manama": {
+  "bytes": {
+   "tr": 1043424
+  },
+  "stops": {
+   "Manama Çarşısı": {
+    "tr": "bhr-manama-manama-carsisi-tr-e3f5e8d5.mp3"
+   },
+   "Beyt el-Kur’an": {
+    "tr": "bhr-manama-beyt-el-kur-an-tr-96a5f222.mp3"
+   },
+   "Bahreyn Ulusal Müzesi": {
+    "tr": "bhr-manama-bahreyn-ulusal-muzesi-tr-bbf73b69.mp3"
+   },
+   "El Fatih Ulu Camii": {
+    "tr": "bhr-manama-el-fatih-ulu-camii-tr-eb7ecebc.mp3"
+   },
+   "Hamis Camii": {
+    "tr": "bhr-manama-hamis-camii-tr-8af75ed5.mp3"
+   },
+   "Bahreyn Kalesi": {
+    "tr": "bhr-manama-bahreyn-kalesi-tr-e98e00fa.mp3"
+   }
+  }
+ },
+ "CPV/Praia": {
+  "bytes": {
+   "tr": 1083744
+  },
+  "stops": {
+   "Praia Etnografya Müzesi": {
+    "tr": "cpv-praia-praia-etnografya-muzesi-tr-7121be6f.mp3"
+   },
+   "Fundação Amílcar Cabral": {
+    "tr": "cpv-praia-fundacao-amilcar-cabral-tr-2cc0be6f.mp3"
+   },
+   "Praia Katedrali": {
+    "tr": "cpv-praia-praia-katedrali-tr-105ae464.mp3"
+   },
+   "Alexandre Albuquerque Meydanı": {
+    "tr": "cpv-praia-alexandre-albuquerque-meydani-tr-31c9ede1.mp3"
+   },
+   "Cumhurbaşkanlığı Sarayı": {
+    "tr": "cpv-praia-cumhurbaskanligi-sarayi-tr-b799c6cd.mp3"
+   },
+   "Maria Pia Feneri": {
+    "tr": "cpv-praia-maria-pia-feneri-tr-ba32423e.mp3"
+   }
+  }
+ },
+ "DZA/Cezayir": {
+  "bytes": {
+   "tr": 1038048
+  },
+  "stops": {
+   "Cezayir Kasbahı": {
+    "tr": "dza-cezayir-cezayir-kasbahi-tr-3affb3a5.mp3"
+   },
+   "Keçiova Camii": {
+    "tr": "dza-cezayir-keciova-camii-tr-4af616b6.mp3"
+   },
+   "Cezayir Ulu Camii": {
+    "tr": "dza-cezayir-cezayir-ulu-camii-tr-8255c8e9.mp3"
+   },
+   "Yeni Cami": {
+    "tr": "dza-cezayir-yeni-cami-tr-a381af56.mp3"
+   },
+   "Afrika Meryem Ana Bazilikası": {
+    "tr": "dza-cezayir-afrika-meryem-ana-bazilikasi-tr-866393e9.mp3"
+   },
+   "Şehitler Anıtı": {
+    "tr": "dza-cezayir-sehitler-aniti-tr-f17847dd.mp3"
+   }
+  }
+ },
+ "DZA/Oran": {
+  "bytes": {
+   "tr": 1029984
+  },
+  "stops": {
+   "Bey Sarayı": {
+    "tr": "dza-oran-bey-sarayi-tr-f8c7c061.mp3"
+   },
+   "Hasan Paşa Camii": {
+    "tr": "dza-oran-hasan-pasa-camii-tr-cfdc73fd.mp3"
+   },
+   "Ahmed Zabana Müzesi": {
+    "tr": "dza-oran-ahmed-zabana-muzesi-tr-f48c0036.mp3"
+   },
+   "Abdülhamid bin Badis Camii": {
+    "tr": "dza-oran-abdulhamid-bin-badis-camii-tr-2b019026.mp3"
+   },
+   "Santa Cruz Kalesi": {
+    "tr": "dza-oran-santa-cruz-kalesi-tr-c1df9c1f.mp3"
+   },
+   "Santa Cruz Kutsal Alanı": {
+    "tr": "dza-oran-santa-cruz-kutsal-alani-tr-42263cf4.mp3"
+   }
+  }
+ },
+ "DZA/Konstantin": {
+  "bytes": {
+   "tr": 1084704
+  },
+  "stops": {
+   "Emir Abdülkadir Camii": {
+    "tr": "dza-konstantin-emir-abdulkadir-camii-tr-ece71467.mp3"
+   },
+   "Sidi Raşid Viyadüğü": {
+    "tr": "dza-konstantin-sidi-rasid-viyadugu-tr-23ca910e.mp3"
+   },
+   "Slimane Mellah Köprüsü": {
+    "tr": "dza-konstantin-slimane-mellah-koprusu-tr-9110821f.mp3"
+   },
+   "Konstantin Ulu Camii": {
+    "tr": "dza-konstantin-konstantin-ulu-camii-tr-28d35f27.mp3"
+   },
+   "Bey Camii": {
+    "tr": "dza-konstantin-bey-camii-tr-86585001.mp3"
+   },
+   "Sidi M’Cid Köprüsü": {
+    "tr": "dza-konstantin-sidi-m-cid-koprusu-tr-3569f77f.mp3"
+   }
+  }
+ },
+ "DZA/Tlemsen": {
+  "bytes": {
+   "tr": 1033248
+  },
+  "stops": {
+   "Tilimsan Ulu Cami": {
+    "tr": "dza-tlemsen-tilimsan-ulu-cami-tr-67375d68.mp3"
+   },
+   "Sidi Belhasan Camii": {
+    "tr": "dza-tlemsen-sidi-belhasan-camii-tr-3039c5e4.mp3"
+   },
+   "El-Meşver Sarayı": {
+    "tr": "dza-tlemsen-el-mesver-sarayi-tr-a4d0acaf.mp3"
+   },
+   "Sidi el-Haluvi Camii": {
+    "tr": "dza-tlemsen-sidi-el-haluvi-camii-tr-042c835d.mp3"
+   },
+   "Sidi Ebu Medyen Camii": {
+    "tr": "dza-tlemsen-sidi-ebu-medyen-camii-tr-1db596b8.mp3"
+   },
+   "Ourit Şelalesi": {
+    "tr": "dza-tlemsen-ourit-selalesi-tr-ce4966e1.mp3"
+   }
+  }
+ },
+ "GHA/Akra": {
+  "bytes": {
+   "tr": 1018464
+  },
+  "stops": {
+   "Jamestown Deniz Feneri": {
+    "tr": "gha-akra-jamestown-deniz-feneri-tr-023b0746.mp3"
+   },
+   "Kwame Nkrumah Anıt Parkı": {
+    "tr": "gha-akra-kwame-nkrumah-anit-parki-tr-bff2681f.mp3"
+   },
+   "Kara Yıldız Meydanı": {
+    "tr": "gha-akra-kara-yildiz-meydani-tr-985d0936.mp3"
+   },
+   "Gana Ulusal Müzesi": {
+    "tr": "gha-akra-gana-ulusal-muzesi-tr-baa3a45e.mp3"
+   },
+   "Gana Ulusal Tiyatrosu": {
+    "tr": "gha-akra-gana-ulusal-tiyatrosu-tr-6d0cc6f2.mp3"
+   },
+   "Osu Kalesi": {
+    "tr": "gha-akra-osu-kalesi-tr-275e4fca.mp3"
+   }
+  }
+ },
+ "GHA/Kumasi": {
+  "bytes": {
+   "tr": 1092096
+  },
+  "stops": {
+   "Manhyia Saray Müzesi": {
+    "tr": "gha-kumasi-manhyia-saray-muzesi-tr-0a0819b8.mp3"
+   },
+   "Kejetia Pazarı": {
+    "tr": "gha-kumasi-kejetia-pazari-tr-332a37d1.mp3"
+   },
+   "Aziz Petrus Bazilikası": {
+    "tr": "gha-kumasi-aziz-petrus-bazilikasi-tr-03820007.mp3"
+   },
+   "Kumasi Kalesi": {
+    "tr": "gha-kumasi-kumasi-kalesi-tr-8d9c493d.mp3"
+   },
+   "Wesley Metodist Katedrali": {
+    "tr": "gha-kumasi-wesley-metodist-katedrali-tr-030a9b54.mp3"
+   },
+   "Prempeh II Jübile Müzesi": {
+    "tr": "gha-kumasi-prempeh-ii-jubile-muzesi-tr-ada64e60.mp3"
+   }
+  }
+ },
+ "ISR/Tel Aviv": {
+  "bytes": {
+   "tr": 1075392
+  },
+  "stops": {
+   "Hasan Bey Camii": {
+    "tr": "isr-tel-aviv-hasan-bey-camii-tr-b2894a35.mp3"
+   },
+   "Beyaz Şehir (Dizengoff Meydanı)": {
+    "tr": "isr-tel-aviv-beyaz-sehir-dizengoff-meydani-tr-a28947e2.mp3"
+   },
+   "Habima Tiyatrosu": {
+    "tr": "isr-tel-aviv-habima-tiyatrosu-tr-47ccfcc3.mp3"
+   },
+   "Tel Aviv Sanat Müzesi": {
+    "tr": "isr-tel-aviv-tel-aviv-sanat-muzesi-tr-2688ff31.mp3"
+   },
+   "Eretz Israel Müzesi (MUZA)": {
+    "tr": "isr-tel-aviv-eretz-israel-muzesi-muza-tr-d37236da.mp3"
+   },
+   "Yarkon Parkı": {
+    "tr": "isr-tel-aviv-yarkon-parki-tr-c43da237.mp3"
+   }
+  }
  }
 }
