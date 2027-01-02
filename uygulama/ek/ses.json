@@ -11723,5 +11723,230 @@
     "tr": "col-medellin-medellin-modern-sanat-muzesi-tr-0f1a34c5.mp3"
    }
   }
+ },
+ "CRI/San José": {
+  "bytes": {
+   "tr": 1126656
+  },
+  "stops": {
+   "Kosta Rika Sanat Müzesi": {
+    "tr": "cri-san-jose-kosta-rika-sanat-muzesi-tr-12b7b4a4.mp3"
+   },
+   "Merkez Çarşısı": {
+    "tr": "cri-san-jose-merkez-carsisi-tr-c7eed911.mp3"
+   },
+   "Kosta Rika Ulusal Tiyatrosu": {
+    "tr": "cri-san-jose-kosta-rika-ulusal-tiyatrosu-tr-44092081.mp3"
+   },
+   "Kolomb Öncesi Altın Müzesi": {
+    "tr": "cri-san-jose-kolomb-oncesi-altin-muzesi-tr-420de9ef.mp3"
+   },
+   "San José Metropolitan Katedrali": {
+    "tr": "cri-san-jose-san-jose-metropolitan-katedrali-tr-c62a589e.mp3"
+   },
+   "Kosta Rika Ulusal Müzesi": {
+    "tr": "cri-san-jose-kosta-rika-ulusal-muzesi-tr-4f678079.mp3"
+   }
+  }
+ },
+ "DOM/Santo Domingo": {
+  "bytes": {
+   "tr": 1195584
+  },
+  "stops": {
+   "San Francisco Manastırı": {
+    "tr": "dom-santo-domingo-san-francisco-manastiri-tr-04a0106d.mp3"
+   },
+   "Alcázar de Colón": {
+    "tr": "dom-santo-domingo-alcazar-de-colon-tr-20c8ae87.mp3"
+   },
+   "Ulusal Panteon": {
+    "tr": "dom-santo-domingo-ulusal-panteon-tr-cdc7343b.mp3"
+   },
+   "Santo Domingo Katedrali": {
+    "tr": "dom-santo-domingo-santo-domingo-katedrali-tr-49018f7c.mp3"
+   },
+   "Ozama Kalesi": {
+    "tr": "dom-santo-domingo-ozama-kalesi-tr-fb9f7e23.mp3"
+   },
+   "Kolomb Feneri": {
+    "tr": "dom-santo-domingo-kolomb-feneri-tr-15dca445.mp3"
+   }
+  }
+ },
+ "GTM/Antigua Guatemala": {
+  "bytes": {
+   "tr": 1203552
+  },
+  "stops": {
+   "La Merced Kilisesi": {
+    "tr": "gtm-antigua-guatemala-la-merced-kilisesi-tr-01fc8ebb.mp3"
+   },
+   "Santa Catalina Kemeri": {
+    "tr": "gtm-antigua-guatemala-santa-catalina-kemeri-tr-28502355.mp3"
+   },
+   "Capuchinas Manastırı": {
+    "tr": "gtm-antigua-guatemala-capuchinas-manastiri-tr-bfe03e14.mp3"
+   },
+   "Antigua Guatemala Katedrali": {
+    "tr": "gtm-antigua-guatemala-antigua-guatemala-katedrali-tr-88da62a2.mp3"
+   },
+   "Guatemala Ulusal Sanat Müzesi": {
+    "tr": "gtm-antigua-guatemala-guatemala-ulusal-sanat-muzesi-tr-4d73dadb.mp3"
+   },
+   "San Francisco Kilisesi": {
+    "tr": "gtm-antigua-guatemala-san-francisco-kilisesi-tr-b21422eb.mp3"
+   }
+  }
+ },
+ "GTM/Guatemala": {
+  "bytes": {
+   "tr": 1225440
+  },
+  "stops": {
+   "Guatemala Metropolitan Katedrali": {
+    "tr": "gtm-guatemala-guatemala-metropolitan-katedrali-tr-92558184.mp3"
+   },
+   "National Palace of Culture": {
+    "tr": "gtm-guatemala-national-palace-of-culture-tr-99a3e59a.mp3"
+   },
+   "Miraflores Museum": {
+    "tr": "gtm-guatemala-miraflores-museum-tr-3a88ef76.mp3"
+   },
+   "Kaminaljuyú": {
+    "tr": "gtm-guatemala-kaminaljuyu-tr-1f643352.mp3"
+   },
+   "Ixchel Museum of Indigenous Textiles and Clothing": {
+    "tr": "gtm-guatemala-ixchel-museum-of-indigenous-textiles-and-clothing-tr-bfd086b0.mp3"
+   },
+   "La Aurora Hayvanat Bahçesi": {
+    "tr": "gtm-guatemala-la-aurora-hayvanat-bahcesi-tr-4db0e4f8.mp3"
+   }
+  }
+ },
+ "GUY/Georgetown": {
+  "bytes": {
+   "tr": 1266720
+  },
+  "stops": {
+   "Aziz George Katedrali": {
+    "tr": "guy-georgetown-aziz-george-katedrali-tr-f70520de.mp3"
+   },
+   "Guyana Ulusal Müzesi": {
+    "tr": "guy-georgetown-guyana-ulusal-muzesi-tr-9e9e3d78.mp3"
+   },
+   "Georgetown City Hall": {
+    "tr": "guy-georgetown-georgetown-city-hall-tr-759ba738.mp3"
+   },
+   "Stabroek Pazarı": {
+    "tr": "guy-georgetown-stabroek-pazari-tr-f0326b97.mp3"
+   },
+   "Brickdam Katedrali": {
+    "tr": "guy-georgetown-brickdam-katedrali-tr-22ef8225.mp3"
+   },
+   "Castellani Evi": {
+    "tr": "guy-georgetown-castellani-evi-tr-1a5ad37a.mp3"
+   }
+  }
+ },
+ "JAM/Kingston": {
+  "bytes": {
+   "tr": 1217664
+  },
+  "stops": {
+   "Jamaika Ulusal Galerisi": {
+    "tr": "jam-kingston-jamaika-ulusal-galerisi-tr-b4f8c284.mp3"
+   },
+   "Liberty Hall, Marcus Garvey Museum": {
+    "tr": "jam-kingston-liberty-hall-marcus-garvey-museum-tr-d2fb5751.mp3"
+   },
+   "Shaare Shalom Sinagogu": {
+    "tr": "jam-kingston-shaare-shalom-sinagogu-tr-a266c853.mp3"
+   },
+   "Ulusal Kahramanlar Parkı": {
+    "tr": "jam-kingston-ulusal-kahramanlar-parki-tr-e26fa35c.mp3"
+   },
+   "Devon House": {
+    "tr": "jam-kingston-devon-house-tr-3ab7896e.mp3"
+   },
+   "Bob Marley Müzesi": {
+    "tr": "jam-kingston-bob-marley-muzesi-tr-14f411b5.mp3"
+   }
+  }
+ },
+ "MEX/Oaxaca": {
+  "bytes": {
+   "tr": 1209408
+  },
+  "stops": {
+   "Monte Albán": {
+    "tr": "mex-oaxaca-monte-alban-tr-b2286cfd.mp3"
+   },
+   "Soledad Bazilikası": {
+    "tr": "mex-oaxaca-soledad-bazilikasi-tr-9801c84e.mp3"
+   },
+   "Oaxaca Katedrali": {
+    "tr": "mex-oaxaca-oaxaca-katedrali-tr-ee53c128.mp3"
+   },
+   "Oaxaca Grafik Sanatlar Enstitüsü": {
+    "tr": "mex-oaxaca-oaxaca-grafik-sanatlar-enstitusu-tr-392c4ab2.mp3"
+   },
+   "Santo Domingo de Guzmán Kilisesi": {
+    "tr": "mex-oaxaca-santo-domingo-de-guzman-kilisesi-tr-f0bc5a9a.mp3"
+   },
+   "Museo de las Culturas de Oaxaca": {
+    "tr": "mex-oaxaca-museo-de-las-culturas-de-oaxaca-tr-09966e82.mp3"
+   }
+  }
+ },
+ "MEX/Guadalajara": {
+  "bytes": {
+   "tr": 1226688
+  },
+  "stops": {
+   "Zapopan Bazilikası": {
+    "tr": "mex-guadalajara-zapopan-bazilikasi-tr-6ae407fe.mp3"
+   },
+   "Minerva Çeşmesi": {
+    "tr": "mex-guadalajara-minerva-cesmesi-tr-8cd6574b.mp3"
+   },
+   "Guadalajara Katedrali": {
+    "tr": "mex-guadalajara-guadalajara-katedrali-tr-833e3f54.mp3"
+   },
+   "Degollado Tiyatrosu": {
+    "tr": "mex-guadalajara-degollado-tiyatrosu-tr-41f9bb26.mp3"
+   },
+   "Hospicio Cabañas": {
+    "tr": "mex-guadalajara-hospicio-cabanas-tr-7829d84c.mp3"
+   },
+   "Plaza de los Mariachis": {
+    "tr": "mex-guadalajara-plaza-de-los-mariachis-tr-863edfca.mp3"
+   }
+  }
+ },
+ "MEX/Puebla": {
+  "bytes": {
+   "tr": 1218528
+  },
+  "stops": {
+   "San Francisco Kilisesi": {
+    "tr": "mex-puebla-san-francisco-kilisesi-tr-35db58d9.mp3"
+   },
+   "Rosario Şapeli": {
+    "tr": "mex-puebla-rosario-sapeli-tr-709811ed.mp3"
+   },
+   "Puebla Katedrali": {
+    "tr": "mex-puebla-puebla-katedrali-tr-331883db.mp3"
+   },
+   "Biblioteca Palafoxiana": {
+    "tr": "mex-puebla-biblioteca-palafoxiana-tr-63aeb4a8.mp3"
+   },
+   "Amparo Müzesi": {
+    "tr": "mex-puebla-amparo-muzesi-tr-6ed95d07.mp3"
+   },
+   "Uluslararası Barok Müzesi": {
+    "tr": "mex-puebla-uluslararasi-barok-muzesi-tr-b4a31675.mp3"
+   }
+  }
  }
 }
