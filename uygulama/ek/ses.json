@@ -11948,5 +11948,255 @@
     "tr": "mex-puebla-uluslararasi-barok-muzesi-tr-b4a31675.mp3"
    }
   }
+ },
+ "MEX/Cancún": {
+  "bytes": {
+   "tr": 957312
+  },
+  "stops": {
+   "Delfines Plajı": {
+    "tr": "mex-cancun-delfines-plaji-tr-64c05d7d.mp3"
+   },
+   "Cancún Maya Müzesi": {
+    "tr": "mex-cancun-cancun-maya-muzesi-tr-c74a8173.mp3"
+   },
+   "El Rey Maya Kalıntıları": {
+    "tr": "mex-cancun-el-rey-maya-kalintilari-tr-b174d58d.mp3"
+   },
+   "Playa Norte, Isla Mujeres": {
+    "tr": "mex-cancun-playa-norte-isla-mujeres-tr-e69c8c53.mp3"
+   },
+   "Parque de las Palapas": {
+    "tr": "mex-cancun-parque-de-las-palapas-tr-cb46ffb3.mp3"
+   },
+   "Mercado 28": {
+    "tr": "mex-cancun-mercado-28-tr-971e080a.mp3"
+   }
+  }
+ },
+ "MEX/Playa del Carmen": {
+  "bytes": {
+   "tr": 948192
+  },
+  "stops": {
+   "Beşinci Cadde": {
+    "tr": "mex-playa-del-carmen-besinci-cadde-tr-22692ca6.mp3"
+   },
+   "Kurucular Parkı ve Maya Kapısı": {
+    "tr": "mex-playa-del-carmen-kurucular-parki-ve-maya-kapisi-tr-de17eb95.mp3"
+   },
+   "Mamitas Plajı": {
+    "tr": "mex-playa-del-carmen-mamitas-plaji-tr-015092a3.mp3"
+   },
+   "Xcaret Parkı": {
+    "tr": "mex-playa-del-carmen-xcaret-parki-tr-482d76d6.mp3"
+   },
+   "Cenote Azul": {
+    "tr": "mex-playa-del-carmen-cenote-azul-tr-d2060deb.mp3"
+   },
+   "Río Secreto Yeraltı Nehri": {
+    "tr": "mex-playa-del-carmen-rio-secreto-yeralti-nehri-tr-f73fa09d.mp3"
+   }
+  }
+ },
+ "NIC/Managua": {
+  "bytes": {
+   "tr": 1025568
+  },
+  "stops": {
+   "Acahualinca Ayak İzleri": {
+    "tr": "nic-managua-acahualinca-ayak-izleri-tr-ea69b214.mp3"
+   },
+   "Rubén Darío Ulusal Tiyatrosu": {
+    "tr": "nic-managua-ruben-dario-ulusal-tiyatrosu-tr-2e366fd3.mp3"
+   },
+   "Eski Katedral": {
+    "tr": "nic-managua-eski-katedral-tr-c7b55c68.mp3"
+   },
+   "Ulusal Kültür Sarayı": {
+    "tr": "nic-managua-ulusal-kultur-sarayi-tr-81b32077.mp3"
+   },
+   "Tiscapa Krater Gölü": {
+    "tr": "nic-managua-tiscapa-krater-golu-tr-d0403f0c.mp3"
+   },
+   "Yeni Katedral": {
+    "tr": "nic-managua-yeni-katedral-tr-22707cd6.mp3"
+   }
+  }
+ },
+ "PAN/Panama City": {
+  "bytes": {
+   "tr": 978816
+  },
+  "stops": {
+   "Panamá Viejo": {
+    "tr": "pan-panama-city-panama-viejo-tr-4a5d2add.mp3"
+   },
+   "Plaza de Francia - Las Bovedas": {
+    "tr": "pan-panama-city-plaza-de-francia-las-bovedas-tr-38c97342.mp3"
+   },
+   "Panama Metropolitan Katedrali": {
+    "tr": "pan-panama-city-panama-metropolitan-katedrali-tr-7dd0b97c.mp3"
+   },
+   "Panama Kanalı Müzesi": {
+    "tr": "pan-panama-city-panama-kanali-muzesi-tr-e6aaddfa.mp3"
+   },
+   "Ancón Tepesi": {
+    "tr": "pan-panama-city-ancon-tepesi-tr-4d939ccf.mp3"
+   },
+   "Biomuseo": {
+    "tr": "pan-panama-city-biomuseo-tr-6ed9e823.mp3"
+   }
+  }
+ },
+ "PER/Machu Picchu (Aguas Calientes)": {
+  "bytes": {
+   "tr": 976704
+  },
+  "stops": {
+   "Ay Tapınağı": {
+    "tr": "per-machu-picchu-aguas-calientes-ay-tapinagi-tr-2c9ae506.mp3"
+   },
+   "Huayna Picchu": {
+    "tr": "per-machu-picchu-aguas-calientes-huayna-picchu-tr-53f1d140.mp3"
+   },
+   "Machu Picchu": {
+    "tr": "per-machu-picchu-aguas-calientes-machu-picchu-tr-09f53322.mp3"
+   },
+   "Temple of the Condor": {
+    "tr": "per-machu-picchu-aguas-calientes-temple-of-the-condor-tr-ab71cb22.mp3"
+   },
+   "İnka Köprüsü": {
+    "tr": "per-machu-picchu-aguas-calientes-inka-koprusu-tr-39d8deb5.mp3"
+   },
+   "Güneş Kapısı": {
+    "tr": "per-machu-picchu-aguas-calientes-gunes-kapisi-tr-295ad532.mp3"
+   }
+  }
+ },
+ "PER/Trujillo": {
+  "bytes": {
+   "tr": 1011648
+  },
+  "stops": {
+   "Huaca del Dragón": {
+    "tr": "per-trujillo-huaca-del-dragon-tr-8b13f501.mp3"
+   },
+   "Chan Chan": {
+    "tr": "per-trujillo-chan-chan-tr-fea7907e.mp3"
+   },
+   "Trujillo Katedrali": {
+    "tr": "per-trujillo-trujillo-katedrali-tr-3bec7272.mp3"
+   },
+   "Özgürlük Anıtı": {
+    "tr": "per-trujillo-ozgurluk-aniti-tr-e41ad77d.mp3"
+   },
+   "Huaca de la Luna": {
+    "tr": "per-trujillo-huaca-de-la-luna-tr-9b53b2fc.mp3"
+   },
+   "Huaca del Sol": {
+    "tr": "per-trujillo-huaca-del-sol-tr-c4e9c8e3.mp3"
+   }
+  }
+ },
+ "PRY/Asunción": {
+  "bytes": {
+   "tr": 1035552
+  },
+  "stops": {
+   "López Sarayı": {
+    "tr": "pry-asuncion-lopez-sarayi-tr-f986989f.mp3"
+   },
+   "Cumhuriyet Kültür Merkezi": {
+    "tr": "pry-asuncion-cumhuriyet-kultur-merkezi-tr-f717b25f.mp3"
+   },
+   "Asunción Katedrali": {
+    "tr": "pry-asuncion-asuncion-katedrali-tr-f07303bd.mp3"
+   },
+   "Bağımsızlık Evi": {
+    "tr": "pry-asuncion-bagimsizlik-evi-tr-06bfe207.mp3"
+   },
+   "Ulusal Kahramanlar Panteonu": {
+    "tr": "pry-asuncion-ulusal-kahramanlar-panteonu-tr-7365b1a0.mp3"
+   },
+   "Asunción Ulusal Güzel Sanatlar Müzesi": {
+    "tr": "pry-asuncion-asuncion-ulusal-guzel-sanatlar-muzesi-tr-08324f07.mp3"
+   }
+  }
+ },
+ "SLV/San Salvador": {
+  "bytes": {
+   "tr": 972288
+  },
+  "stops": {
+   "San Salvador Katedrali": {
+    "tr": "slv-san-salvador-san-salvador-katedrali-tr-ca34f84a.mp3"
+   },
+   "National Palace": {
+    "tr": "slv-san-salvador-national-palace-tr-84420914.mp3"
+   },
+   "Ulusal Tiyatro": {
+    "tr": "slv-san-salvador-ulusal-tiyatro-tr-d67e5e43.mp3"
+   },
+   "Rosario Church": {
+    "tr": "slv-san-salvador-rosario-church-tr-97f556de.mp3"
+   },
+   "Kurtarıcı İsa Anıtı": {
+    "tr": "slv-san-salvador-kurtarici-isa-aniti-tr-b0c1f468.mp3"
+   },
+   "El Salvador Sanat Müzesi": {
+    "tr": "slv-san-salvador-el-salvador-sanat-muzesi-tr-57de830a.mp3"
+   }
+  }
+ },
+ "SUR/Paramaribo": {
+  "bytes": {
+   "tr": 1039392
+  },
+  "stops": {
+   "Zeelandia Kalesi": {
+    "tr": "sur-paramaribo-zeelandia-kalesi-tr-c7179586.mp3"
+   },
+   "Bağımsızlık Meydanı": {
+    "tr": "sur-paramaribo-bagimsizlik-meydani-tr-70959228.mp3"
+   },
+   "Palmiye Bahçesi": {
+    "tr": "sur-paramaribo-palmiye-bahcesi-tr-7b5cb373.mp3"
+   },
+   "Aziz Petrus ve Pavlus Katedrali": {
+    "tr": "sur-paramaribo-aziz-petrus-ve-pavlus-katedrali-tr-54ca8ce5.mp3"
+   },
+   "Keizerstraat Camii": {
+    "tr": "sur-paramaribo-keizerstraat-camii-tr-87e40281.mp3"
+   },
+   "Neveh Şalom Sinagogu": {
+    "tr": "sur-paramaribo-neveh-salom-sinagogu-tr-627a7f66.mp3"
+   }
+  }
+ },
+ "TTO/Port of Spain": {
+  "bytes": {
+   "tr": 977568
+  },
+  "stops": {
+   "Meryem Ana Katedrali": {
+    "tr": "tto-port-of-spain-meryem-ana-katedrali-tr-f6aac35b.mp3"
+   },
+   "Kutsal Üçleme Katedrali": {
+    "tr": "tto-port-of-spain-kutsal-ucleme-katedrali-tr-f85622d9.mp3"
+   },
+   "Queen’s Park Savannah": {
+    "tr": "tto-port-of-spain-queen-s-park-savannah-tr-6476ab08.mp3"
+   },
+   "The Magnificent Seven Houses": {
+    "tr": "tto-port-of-spain-the-magnificent-seven-houses-tr-f3789258.mp3"
+   },
+   "Emperor Valley Hayvanat Bahçesi": {
+    "tr": "tto-port-of-spain-emperor-valley-hayvanat-bahcesi-tr-b3e4c23f.mp3"
+   },
+   "Royal Botanic Gardens": {
+    "tr": "tto-port-of-spain-royal-botanic-gardens-tr-21a55854.mp3"
+   }
+  }
  }
 }
