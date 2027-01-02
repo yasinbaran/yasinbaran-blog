@@ -11498,5 +11498,230 @@
     "tr": "zaf-durban-ushaka-marine-world-tr-94706170.mp3"
    }
   }
+ },
+ "ZAF/Pretoria": {
+  "bytes": {
+   "tr": 1141632
+  },
+  "stops": {
+   "Union Buildings": {
+    "tr": "zaf-pretoria-union-buildings-tr-c93c23f8.mp3"
+   },
+   "Kilise Meydanı": {
+    "tr": "zaf-pretoria-kilise-meydani-tr-030f30ee.mp3"
+   },
+   "Ditsong Doğa Tarihi Müzesi": {
+    "tr": "zaf-pretoria-ditsong-doga-tarihi-muzesi-tr-8e5674a5.mp3"
+   },
+   "Melrose House": {
+    "tr": "zaf-pretoria-melrose-house-tr-73409cfa.mp3"
+   },
+   "Özgürlük Parkı": {
+    "tr": "zaf-pretoria-ozgurluk-parki-tr-88a8cfdd.mp3"
+   },
+   "Voortrekker Anıtı": {
+    "tr": "zaf-pretoria-voortrekker-aniti-tr-963bb97c.mp3"
+   }
+  }
+ },
+ "BHS/Nassau": {
+  "bytes": {
+   "tr": 1156224
+  },
+  "stops": {
+   "Bahamalar Ulusal Sanat Galerisi": {
+    "tr": "bhs-nassau-bahamalar-ulusal-sanat-galerisi-tr-1ed609b1.mp3"
+   },
+   "Fort Fincastle": {
+    "tr": "bhs-nassau-fort-fincastle-tr-7ff32f93.mp3"
+   },
+   "Montagu Kalesi": {
+    "tr": "bhs-nassau-montagu-kalesi-tr-fe468f1c.mp3"
+   },
+   "Paradise Adası": {
+    "tr": "bhs-nassau-paradise-adasi-tr-1a0b5a0c.mp3"
+   },
+   "Ardastra Bahçeleri": {
+    "tr": "bhs-nassau-ardastra-bahceleri-tr-2991e686.mp3"
+   },
+   "Cable Beach": {
+    "tr": "bhs-nassau-cable-beach-tr-20120378.mp3"
+   }
+  }
+ },
+ "BLZ/Belize City": {
+  "bytes": {
+   "tr": 1116384
+  },
+  "stops": {
+   "Belize Müzesi": {
+    "tr": "blz-belize-city-belize-muzesi-tr-04daed69.mp3"
+   },
+   "Kutsal Kurtarıcı Katedrali": {
+    "tr": "blz-belize-city-kutsal-kurtarici-katedrali-tr-f3f5a5f7.mp3"
+   },
+   "Baron Bliss Feneri": {
+    "tr": "blz-belize-city-baron-bliss-feneri-tr-87bd40d0.mp3"
+   },
+   "Image Factory Art Foundation": {
+    "tr": "blz-belize-city-image-factory-art-foundation-tr-6904450b.mp3"
+   },
+   "Bliss Sahne Sanatları Merkezi": {
+    "tr": "blz-belize-city-bliss-sahne-sanatlari-merkezi-tr-ac88798e.mp3"
+   },
+   "Aziz Yuhanna Katedrali": {
+    "tr": "blz-belize-city-aziz-yuhanna-katedrali-tr-f8421bec.mp3"
+   }
+  }
+ },
+ "BOL/La Paz": {
+  "bytes": {
+   "tr": 1152384
+  },
+  "stops": {
+   "Cadılar Çarşısı": {
+    "tr": "bol-la-paz-cadilar-carsisi-tr-a4cafdcd.mp3"
+   },
+   "San Francisco Bazilikası": {
+    "tr": "bol-la-paz-san-francisco-bazilikasi-tr-f572a66b.mp3"
+   },
+   "Bolivya Ulusal Sanat Müzesi": {
+    "tr": "bol-la-paz-bolivya-ulusal-sanat-muzesi-tr-db234627.mp3"
+   },
+   "Murillo Meydanı": {
+    "tr": "bol-la-paz-murillo-meydani-tr-4459cd1b.mp3"
+   },
+   "La Paz Katedrali": {
+    "tr": "bol-la-paz-la-paz-katedrali-tr-61f694cf.mp3"
+   },
+   "Ay Vadisi": {
+    "tr": "bol-la-paz-ay-vadisi-tr-a0f48da0.mp3"
+   }
+  }
+ },
+ "BRA/Salvador": {
+  "bytes": {
+   "tr": 1194816
+  },
+  "stops": {
+   "Salvador Katedrali": {
+    "tr": "bra-salvador-salvador-katedrali-tr-a5695b30.mp3"
+   },
+   "Largo do Pelourinho": {
+    "tr": "bra-salvador-largo-do-pelourinho-tr-391c27db.mp3"
+   },
+   "Elevador Lacerda": {
+    "tr": "bra-salvador-elevador-lacerda-tr-b918994e.mp3"
+   },
+   "Bahia Sanat Müzesi": {
+    "tr": "bra-salvador-bahia-sanat-muzesi-tr-91d9a200.mp3"
+   },
+   "Barra Feneri": {
+    "tr": "bra-salvador-barra-feneri-tr-2f255552.mp3"
+   },
+   "Bonfim Kilisesi": {
+    "tr": "bra-salvador-bonfim-kilisesi-tr-cc7be80b.mp3"
+   }
+  }
+ },
+ "BRA/Brasília": {
+  "bytes": {
+   "tr": 1115616
+  },
+  "stops": {
+   "JK Anıtı": {
+    "tr": "bra-brasilia-jk-aniti-tr-1d134a64.mp3"
+   },
+   "Brasilia Katedrali": {
+    "tr": "bra-brasilia-brasilia-katedrali-tr-64064e36.mp3"
+   },
+   "Üç Erk Meydanı": {
+    "tr": "bra-brasilia-uc-erk-meydani-tr-566a38a9.mp3"
+   },
+   "Palácio do Planalto": {
+    "tr": "bra-brasilia-palacio-do-planalto-tr-d0fcd61c.mp3"
+   },
+   "Palácio da Alvorada": {
+    "tr": "bra-brasilia-palacio-da-alvorada-tr-320a4cc5.mp3"
+   },
+   "JK Köprüsü": {
+    "tr": "bra-brasilia-jk-koprusu-tr-f6f7930f.mp3"
+   }
+  }
+ },
+ "BRB/Bridgetown": {
+  "bytes": {
+   "tr": 1168800
+  },
+  "stops": {
+   "Nidhe Israel Sinagogu": {
+    "tr": "brb-bridgetown-nidhe-israel-sinagogu-tr-a4fdb51a.mp3"
+   },
+   "Aziz Patrick Katedrali": {
+    "tr": "brb-bridgetown-aziz-patrick-katedrali-tr-7d7dbf45.mp3"
+   },
+   "Carlisle Körfezi": {
+    "tr": "brb-bridgetown-carlisle-korfezi-tr-792dea34.mp3"
+   },
+   "Needham’s Point Feneri": {
+    "tr": "brb-bridgetown-needham-s-point-feneri-tr-58fc5476.mp3"
+   },
+   "Garrison Savannah": {
+    "tr": "brb-bridgetown-garrison-savannah-tr-6ae15111.mp3"
+   },
+   "Barbados Müzesi": {
+    "tr": "brb-bridgetown-barbados-muzesi-tr-1628458f.mp3"
+   }
+  }
+ },
+ "CAN/Ottawa": {
+  "bytes": {
+   "tr": 1142400
+  },
+  "stops": {
+   "Kanada Savaş Müzesi": {
+    "tr": "can-ottawa-kanada-savas-muzesi-tr-0802133d.mp3"
+   },
+   "Parlamento Tepesi": {
+    "tr": "can-ottawa-parlamento-tepesi-tr-eea2cf34.mp3"
+   },
+   "Rideau Kanalı": {
+    "tr": "can-ottawa-rideau-kanali-tr-1a4e63ca.mp3"
+   },
+   "Kanada Ulusal Galerisi": {
+    "tr": "can-ottawa-kanada-ulusal-galerisi-tr-9d4128f4.mp3"
+   },
+   "Kanada Tarih Müzesi": {
+    "tr": "can-ottawa-kanada-tarih-muzesi-tr-0ad56650.mp3"
+   },
+   "Kanada Doğa Müzesi": {
+    "tr": "can-ottawa-kanada-doga-muzesi-tr-663a709f.mp3"
+   }
+  }
+ },
+ "COL/Medellín": {
+  "bytes": {
+   "tr": 1122336
+  },
+  "stops": {
+   "Medellín Botanik Bahçesi": {
+    "tr": "col-medellin-medellin-botanik-bahcesi-tr-4bd1037f.mp3"
+   },
+   "Parque Explora": {
+    "tr": "col-medellin-parque-explora-tr-088b1202.mp3"
+   },
+   "Medellín Metropolitan Katedrali": {
+    "tr": "col-medellin-medellin-metropolitan-katedrali-tr-5cdb753c.mp3"
+   },
+   "Antioquia Müzesi": {
+    "tr": "col-medellin-antioquia-muzesi-tr-ebc30c05.mp3"
+   },
+   "Nutibara Tepesi": {
+    "tr": "col-medellin-nutibara-tepesi-tr-fe3c2165.mp3"
+   },
+   "Medellín Modern Sanat Müzesi": {
+    "tr": "col-medellin-medellin-modern-sanat-muzesi-tr-0f1a34c5.mp3"
+   }
+  }
  }
 }
