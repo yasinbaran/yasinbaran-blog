@@ -11373,5 +11373,130 @@
     "tr": "sen-dakar-afrika-ronesansi-aniti-tr-3c04b1bf.mp3"
    }
   }
+ },
+ "TZA/Darüsselam": {
+  "bytes": {
+   "tr": 1105152
+  },
+  "stops": {
+   "Tanzanya Ulusal Müzesi": {
+    "tr": "tza-darusselam-tanzanya-ulusal-muzesi-tr-d1553e19.mp3"
+   },
+   "Askari Anıtı": {
+    "tr": "tza-darusselam-askari-aniti-tr-24be4556.mp3"
+   },
+   "Azania Front Kilisesi": {
+    "tr": "tza-darusselam-azania-front-kilisesi-tr-da0d37e0.mp3"
+   },
+   "Aziz Yusuf Katedrali": {
+    "tr": "tza-darusselam-aziz-yusuf-katedrali-tr-c485f4ac.mp3"
+   },
+   "Uhuru Anıtı": {
+    "tr": "tza-darusselam-uhuru-aniti-tr-8eaaf445.mp3"
+   },
+   "VI. Muhammed Camii": {
+    "tr": "tza-darusselam-vi-muhammed-camii-tr-a742ab7c.mp3"
+   }
+  }
+ },
+ "TZA/Zanzibar (Taş Şehir)": {
+  "bytes": {
+   "tr": 1116576
+  },
+  "stops": {
+   "Christ Church Katedrali": {
+    "tr": "tza-zanzibar-tas-sehir-christ-church-katedrali-tr-795a3d27.mp3"
+   },
+   "Hamamni İran Hamamı": {
+    "tr": "tza-zanzibar-tas-sehir-hamamni-iran-hamami-tr-669cb2f8.mp3"
+   },
+   "Aziz Yusuf Katedrali": {
+    "tr": "tza-zanzibar-tas-sehir-aziz-yusuf-katedrali-tr-051dd1d6.mp3"
+   },
+   "Eski Kale": {
+    "tr": "tza-zanzibar-tas-sehir-eski-kale-tr-8b2a901a.mp3"
+   },
+   "Harikalar Evi": {
+    "tr": "tza-zanzibar-tas-sehir-harikalar-evi-tr-3039877d.mp3"
+   },
+   "Sultan Sarayı": {
+    "tr": "tza-zanzibar-tas-sehir-sultan-sarayi-tr-0a74d9c1.mp3"
+   }
+  }
+ },
+ "UGA/Kampala": {
+  "bytes": {
+   "tr": 1150272
+  },
+  "stops": {
+   "Kasubi Mezarları": {
+    "tr": "uga-kampala-kasubi-mezarlari-tr-37c67c4f.mp3"
+   },
+   "Uganda National Mosque": {
+    "tr": "uga-kampala-uganda-national-mosque-tr-920cb1e4.mp3"
+   },
+   "Namirembe Katedrali": {
+    "tr": "uga-kampala-namirembe-katedrali-tr-52862988.mp3"
+   },
+   "Lubaga Katedrali": {
+    "tr": "uga-kampala-lubaga-katedrali-tr-e8cc131d.mp3"
+   },
+   "Nakasero Pazarı": {
+    "tr": "uga-kampala-nakasero-pazari-tr-33ffe9df.mp3"
+   },
+   "Independence Monument": {
+    "tr": "uga-kampala-independence-monument-tr-99edb2ad.mp3"
+   }
+  }
+ },
+ "ZAF/Johannesburg": {
+  "bytes": {
+   "tr": 1118976
+  },
+  "stops": {
+   "Constitution Hill, Johannesburg": {
+    "tr": "zaf-johannesburg-constitution-hill-johannesburg-tr-4a628541.mp3"
+   },
+   "Nelson Mandela Köprüsü": {
+    "tr": "zaf-johannesburg-nelson-mandela-koprusu-tr-2f176448.mp3"
+   },
+   "Market Theatre": {
+    "tr": "zaf-johannesburg-market-theatre-tr-037e16a4.mp3"
+   },
+   "Apartheid Müzesi": {
+    "tr": "zaf-johannesburg-apartheid-muzesi-tr-21f39a1a.mp3"
+   },
+   "Gold Reef City": {
+    "tr": "zaf-johannesburg-gold-reef-city-tr-651d1cab.mp3"
+   },
+   "The Munro Drive Viewpoint": {
+    "tr": "zaf-johannesburg-the-munro-drive-viewpoint-tr-71a6c85f.mp3"
+   }
+  }
+ },
+ "ZAF/Durban": {
+  "bytes": {
+   "tr": 1163808
+  },
+  "stops": {
+   "Durban Belediye Binası": {
+    "tr": "zaf-durban-durban-belediye-binasi-tr-2787ce00.mp3"
+   },
+   "KwaMuhle Museum": {
+    "tr": "zaf-durban-kwamuhle-museum-tr-85a20077.mp3"
+   },
+   "Cuma Camii": {
+    "tr": "zaf-durban-cuma-camii-tr-9f81a100.mp3"
+   },
+   "Durban Botanik Bahçesi": {
+    "tr": "zaf-durban-durban-botanik-bahcesi-tr-e40021a0.mp3"
+   },
+   "North Beach": {
+    "tr": "zaf-durban-north-beach-tr-ac43a292.mp3"
+   },
+   "uShaka Marine World": {
+    "tr": "zaf-durban-ushaka-marine-world-tr-94706170.mp3"
+   }
+  }
  }
 }
