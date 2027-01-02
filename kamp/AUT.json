@@ -37,5 +37,9 @@
 {"name": "Sportcamp Woferlgut", "kind": "Kamp ve karavan", "at": [47.28212, 12.81499], "near": {"Zell am See": 4.7}, "yol": {"Zell am See": 6.4}},
 {"name": "Campingplatz Glemmerhof", "kind": "Kamp ve karavan", "at": [47.36498, 12.76292], "near": {"Zell am See": 5.3}, "yol": {"Zell am See": 7.5}},
 {"name": "Camping zur Mühle", "kind": "Kamp ve karavan", "at": [47.26492, 12.74701], "near": {"Zell am See": 7.5}, "yol": {"Zell am See": 9.9}},
-{"name": "Fritzhof Almdorf Stellplatz", "kind": "Karavan", "at": [47.40819, 12.87417], "near": {"Zell am See": 11.1}, "yol": {"Zell am See": 17.3}}
+{"name": "Fritzhof Almdorf Stellplatz", "kind": "Karavan", "at": [47.40819, 12.87417], "near": {"Zell am See": 11.1}, "yol": {"Zell am See": 17.3}},
+{"name": "Camping Bruggerhof", "kind": "Kamp ve karavan", "at": [47.45979, 12.36267], "near": {"Kitzbühel": 2.6}, "yol": {"Kitzbühel": 4.5}},
+{"name": "Camping Michelnhof", "kind": "Kamp ve karavan", "at": [47.511, 12.40901], "near": {"Kitzbühel": 7.3}, "yol": {"Kitzbühel": 8.9}},
+{"name": "Campingwelt Brixen", "kind": "Kamp ve karavan", "at": [47.44582, 12.25878], "near": {"Kitzbühel": 10.0}, "yol": {"Kitzbühel": 13.0}},
+{"name": "Panoramacamping Westendorf", "kind": "Kamp ve karavan", "at": [47.4321, 12.20239], "near": {"Kitzbühel": 14.3}, "yol": {"Kitzbühel": 16.9}}
 ]

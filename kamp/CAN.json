@@ -44,5 +44,9 @@
 {"name": "Riverside Resort Campground", "kind": "Kamp", "at": [50.13834, -122.94949], "near": {"Whistler": 2.3}, "yol": {"Whistler": 2.8}},
 {"name": "Cal Cheak North Camp", "kind": "Kamp ve karavan", "at": [50.06437, -123.09491], "near": {"Whistler": 11.6}, "yol": {"Whistler": 16.4}},
 {"name": "Cal Cheak South Camp", "kind": "Kamp ve karavan", "at": [50.05947, -123.10068], "near": {"Whistler": 12.2}, "yol": {"Whistler": 16.5}},
-{"name": "Cal Cheak Callaghan Camp", "kind": "Kamp ve karavan", "at": [50.0639, -123.09993], "near": {"Whistler": 11.9}, "yol": {"Whistler": 15.9}}
+{"name": "Cal Cheak Callaghan Camp", "kind": "Kamp ve karavan", "at": [50.0639, -123.09993], "near": {"Whistler": 11.9}, "yol": {"Whistler": 15.9}},
+{"name": "Whistlers Campground", "kind": "Kamp ve karavan", "at": [52.84775, -118.08004], "near": {"Jasper": 3.1}, "yol": {"Jasper": 4.8}},
+{"name": "Wapiti Campground", "kind": "Kamp ve karavan", "at": [52.83808, -118.06363], "near": {"Jasper": 4.3}, "yol": {"Jasper": 5.5}},
+{"name": "Wabasso Campground", "kind": "Kamp", "at": [52.7665, -117.99095], "near": {"Jasper": 13.5}, "yol": {"Jasper": 17.8}},
+{"name": "Snaring River Campground", "kind": "Kamp ve karavan", "at": [53.01087, -118.09095], "near": {"Jasper": 15.1}, "yol": {"Jasper": 17.8}}
 ]

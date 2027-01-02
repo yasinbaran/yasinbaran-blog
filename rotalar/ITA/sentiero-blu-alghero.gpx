@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Sentiero Blu, Alghero</name><desc>Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Sentiero Blu, Alghero</name><src>https://www.openstreetmap.org/relation/8165320</src><trkseg>
+<trkpt lat="40.57466" lon="8.22040"/>
+<trkpt lat="40.57503" lon="8.22103"/>
+<trkpt lat="40.57545" lon="8.22151"/>
+<trkpt lat="40.57562" lon="8.22197"/>
+<trkpt lat="40.57565" lon="8.22292"/>
+<trkpt lat="40.57582" lon="8.22373"/>
+<trkpt lat="40.57518" lon="8.22526"/>
+<trkpt lat="40.57494" lon="8.22648"/>
+<trkpt lat="40.57474" lon="8.22722"/>
+<trkpt lat="40.57478" lon="8.22770"/>
+<trkpt lat="40.57463" lon="8.22843"/>
+<trkpt lat="40.57439" lon="8.22894"/>
+<trkpt lat="40.57337" lon="8.22897"/>
+<trkpt lat="40.57258" lon="8.22952"/>
+<trkpt lat="40.57092" lon="8.23468"/>
+<trkpt lat="40.57154" lon="8.23520"/>
+<trkpt lat="40.57229" lon="8.23570"/>
+<trkpt lat="40.57283" lon="8.23618"/>
+<trkpt lat="40.57352" lon="8.23569"/>
+<trkpt lat="40.57374" lon="8.23498"/>
+<trkpt lat="40.57400" lon="8.23469"/>
+<trkpt lat="40.57422" lon="8.23425"/>
+<trkpt lat="40.57469" lon="8.23359"/>
+<trkpt lat="40.57493" lon="8.23347"/>
+<trkpt lat="40.57534" lon="8.23227"/>
+<trkpt lat="40.57565" lon="8.23162"/>
+<trkpt lat="40.57576" lon="8.23099"/>
+<trkpt lat="40.57575" lon="8.23059"/>
+<trkpt lat="40.57544" lon="8.23042"/>
+<trkpt lat="40.57499" lon="8.22979"/>
+<trkpt lat="40.57463" lon="8.22843"/>
+</trkseg></trk>
+</gpx>

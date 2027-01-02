@@ -1288,5 +1288,267 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Taupo",
+  "about": "Yanardağ krateri gölü, gürleyen Huka Şelalesi ve kaplıcalarıyla Yeni Zelanda’nın ortası.",
+  "tour": [
+   "Taupo Müzesi ve Sanat Galerisi",
+   "Riverside Parkı, Taupo"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Taupo Müzesi ve Sanat Galerisi",
+      -38.687311,
+      176.067366,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Mine Bay Maori Kaya Oymaları",
+      -38.733144,
+      176.007545,
+      "Tarihî kalıntılar · Taupo’dan tekneyle gidilir."
+     ],
+     [
+      "Volkan Etkinliği Merkezi",
+      -38.633812,
+      176.093492,
+      "Gezi noktası · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Tapuaeharuru Tabyası",
+      -38.685634,
+      176.067308,
+      "Tarihî kalıntılar · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 400 m."
+     ],
+     [
+      "DC-3 Uçağı, Taupo",
+      -38.689627,
+      176.071683,
+      "Gezi noktası · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 560 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Incredible India",
+      -38.684626,
+      176.071393,
+      "Restoran · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Lotus Thai restaurant",
+      -38.684684,
+      176.070597,
+      "Restoran · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Cobb & Co.",
+      -38.688352,
+      176.069319,
+      "Restoran · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Sorrento Italian Dining",
+      -38.688837,
+      176.071235,
+      "Restoran · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Volcanic Kitchen",
+      -38.688743,
+      176.07075,
+      "Restoran · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Kebab Turka",
+      -38.688161,
+      176.069388,
+      "Restoran · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Vine Eatery",
+      -38.689104,
+      176.070726,
+      "Kafe · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Fusion Coffee & Kitchen",
+      -38.68689,
+      176.070246,
+      "Kafe · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Roots Waffle Café",
+      -38.686019,
+      176.070152,
+      "Kafe · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 380 m."
+     ],
+     [
+      "Robert Harris",
+      -38.687878,
+      176.07001,
+      "Kafe · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Huka Şelalesi",
+      -38.648754,
+      176.089919,
+      "Seyir noktası · Volkan Etkinliği Merkezi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Aratiatia Çağlayanı Seyir Noktası",
+      -38.617746,
+      176.141235,
+      "Seyir noktası · Volkan Etkinliği Merkezi ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Taupo Gölü Seyir Noktası",
+      -38.739016,
+      176.070812,
+      "Seyir noktası · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Sıcak Su Plajı, Taupo",
+      -38.641024,
+      176.091456,
+      "Plaj · Volkan Etkinliği Merkezi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Taupo Plajı",
+      -38.688261,
+      176.065491,
+      "Plaj · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Kinloch Plajı",
+      -38.662213,
+      175.917812,
+      "Plaj · Volkan Etkinliği Merkezi ile arası arabayla 24,5 km."
+     ],
+     [
+      "Wairakei Jeotermal Seyir Noktası",
+      -38.620362,
+      176.07341,
+      "Seyir noktası · Volkan Etkinliği Merkezi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Taupo Bungy Platformu",
+      -38.679223,
+      176.086921,
+      "Gezi noktası · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Göl Üstü Golf Atışı, Taupo",
+      -38.691632,
+      176.072256,
+      "Gezi noktası · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 730 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ay Kraterleri",
+      -38.6443,
+      176.071392,
+      "Doğa alanı · Volkan Etkinliği Merkezi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Spa Termal Parkı",
+      -38.673684,
+      176.088542,
+      "Park · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Orakei Korako Termal Alanı",
+      -38.474137,
+      176.142597,
+      "Doğa alanı · Volkan Etkinliği Merkezi ile arası arabayla 30,2 km."
+     ],
+     [
+      "Huka Karides Parkı",
+      -38.629866,
+      176.100539,
+      "Gezi noktası · Volkan Etkinliği Merkezi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Tongariro Kuzey Parkı",
+      -38.685031,
+      176.068943,
+      "Park · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Wairakei Terasları",
+      -38.616122,
+      176.083916,
+      "Doğa alanı · Volkan Etkinliği Merkezi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Craters Dağ Bisikleti Parkı",
+      -38.638675,
+      176.073257,
+      "Park · Volkan Etkinliği Merkezi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Riverside Parkı, Taupo",
+      -38.682998,
+      176.06829,
+      "Park · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 700 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Taupo Merkez Pazarı",
+      -38.692391,
+      176.075438,
+      "Pazar · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "New Zealand Corner",
+      -38.686122,
+      176.070124,
+      "Hediyelik eşya · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Paper Plus",
+      -38.688196,
+      176.071388,
+      "Kitapçı · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Whitcoulls",
+      -38.687091,
+      176.071103,
+      "Kitapçı · Taupo Müzesi ve Sanat Galerisi ile arası yürüyerek 410 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

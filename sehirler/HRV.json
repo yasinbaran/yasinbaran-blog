@@ -1776,5 +1776,285 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Trogir",
+  "about": "Köprüyle karaya bağlı küçük bir adada, taş ustalarının süslediği Dalmaçya kenti.",
+  "tour": [
+   "Aziz Lovro Katedrali, Trogir",
+   "Kamerlengo Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Lovro Katedrali, Trogir",
+      43.517047,
+      16.251426,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kamerlengo Kalesi",
+      43.515295,
+      16.247329,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 500 m."
+     ],
+     [
+      "Čipiko Sarayı",
+      43.517134,
+      16.250979,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 70 m."
+     ],
+     [
+      "Kent Locası ve Saat Kulesi",
+      43.516688,
+      16.251134,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 50 m."
+     ],
+     [
+      "Aziz Nikola Manastırı, Trogir",
+      43.513946,
+      16.251002,
+      "İbadethane · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 440 m."
+     ],
+     [
+      "Trogir Kent Müzesi",
+      43.51733,
+      16.250666,
+      "Müze · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 120 m."
+     ],
+     [
+      "Aziz Dominik Kilisesi, Trogir",
+      43.515787,
+      16.24904,
+      "İbadethane · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 310 m."
+     ],
+     [
+      "Trogir Kuzey Kapısı",
+      43.517573,
+      16.250542,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 140 m."
+     ],
+     [
+      "Küçük Loca, Trogir",
+      43.515857,
+      16.25105,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 180 m."
+     ],
+     [
+      "Aziz Marko Kulesi, Trogir",
+      43.516342,
+      16.246609,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 470 m."
+     ],
+     [
+      "Aziz Petar Kilisesi, Trogir",
+      43.51642,
+      16.249895,
+      "İbadethane · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 170 m."
+     ],
+     [
+      "Vaftizci Yahya Kilisesi, Trogir",
+      43.516506,
+      16.251599,
+      "İbadethane · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 70 m."
+     ],
+     [
+      "Aziz Mihovil Çan Kulesi, Trogir",
+      43.515897,
+      16.248032,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 350 m."
+     ],
+     [
+      "Kutsal Haç Manastırı, Čiovo",
+      43.514083,
+      16.29302,
+      "İbadethane · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Denizdeki Meryem Ana Kilisesi",
+      43.516055,
+      16.25829,
+      "İbadethane · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 760 m."
+     ],
+     [
+      "Kaštela Kent Müzesi",
+      43.550663,
+      16.363966,
+      "Müze · Aziz Lovro Katedrali, Trogir ile arası arabayla 12,5 km."
+     ],
+     [
+      "Vitturi Kalesi",
+      43.550659,
+      16.363959,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası arabayla 12,5 km."
+     ],
+     [
+      "Marina Kulesi",
+      43.512731,
+      16.112353,
+      "Tarihî yapı · Aziz Lovro Katedrali, Trogir ile arası arabayla 14,4 km."
+     ],
+     [
+      "Meštrović Kaşteleti",
+      43.503391,
+      16.413273,
+      "Müze · Aziz Lovro Katedrali, Trogir ile kuş uçuşu yaklaşık 13,1 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kaleta",
+      43.516022,
+      16.249824,
+      "Restoran · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 210 m."
+     ],
+     [
+      "Tinel",
+      43.51733,
+      16.250459,
+      "Restoran · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 130 m."
+     ],
+     [
+      "Don Dino",
+      43.516649,
+      16.249098,
+      "Restoran · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 250 m."
+     ],
+     [
+      "Martinino",
+      43.517472,
+      16.25024,
+      "Restoran · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 180 m."
+     ],
+     [
+      "Restoran Terazza",
+      43.516331,
+      16.249198,
+      "Restoran · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 240 m."
+     ],
+     [
+      "Konoba Monika",
+      43.516686,
+      16.250191,
+      "Restoran · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 130 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Caffe Trogir",
+      43.516889,
+      16.250992,
+      "Kafe · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 50 m."
+     ],
+     [
+      "Caffe Bar Valentino",
+      43.51764,
+      16.251223,
+      "Kafe · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 110 m."
+     ],
+     [
+      "Nik",
+      43.518204,
+      16.250283,
+      "Kafe · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Mujina Mağarası",
+      43.561548,
+      16.244733,
+      "Mağara · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Okrug Gornji Plajı",
+      43.506435,
+      16.259255,
+      "Plaj · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Pantan Plajı",
+      43.523491,
+      16.270866,
+      "Plaj · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Šaldun Koyu",
+      43.510827,
+      16.251217,
+      "Plaj · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 770 m."
+     ],
+     [
+      "Mavi Lagün, Trogir",
+      43.440943,
+      16.176641,
+      "Plaj · Trogir’den tekneyle gidilir."
+     ],
+     [
+      "Mavarštica Plajı",
+      43.493612,
+      16.272728,
+      "Plaj · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Garagnin-Fanfogna Parkı",
+      43.51941,
+      16.250733,
+      "Park · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 470 m."
+     ],
+     [
+      "Fortin Parkı",
+      43.517321,
+      16.248821,
+      "Park · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 290 m."
+     ],
+     [
+      "Pantan Sulak Alanı",
+      43.526717,
+      16.275288,
+      "Doğa alanı · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Murex",
+      43.515806,
+      16.250794,
+      "Hediyelik eşya · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 180 m."
+     ],
+     [
+      "Marcella Art Studio",
+      43.516078,
+      16.249292,
+      "Hediyelik eşya · Aziz Lovro Katedrali, Trogir ile arası yürüyerek 260 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

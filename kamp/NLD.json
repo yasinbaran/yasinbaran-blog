@@ -37,5 +37,10 @@
 {"name": "Camping Stochemhoeve", "kind": "Kamp ve karavan", "at": [52.14223, 4.49445], "near": {"Leiden": 1.9}, "yol": {"Leiden": 3.6}},
 {"name": "Camperplaats De Limes", "kind": "Karavan", "at": [52.14952, 4.5201], "near": {"Leiden": 2.3}, "yol": {"Leiden": 3.4}},
 {"name": "Camping Maaldrift", "kind": "Kamp ve karavan", "at": [52.15265, 4.43338], "near": {"Leiden": 3.9}, "yol": {"Leiden": 5.5}},
-{"name": "Hoeve Dijkzicht", "kind": "Kamp ve karavan", "at": [52.14243, 4.54667], "near": {"Leiden": 4.3}, "yol": {"Leiden": 6.0}}
+{"name": "Hoeve Dijkzicht", "kind": "Kamp ve karavan", "at": [52.14243, 4.54667], "near": {"Leiden": 4.3}, "yol": {"Leiden": 6.0}},
+{"name": "Camping Stadspark", "kind": "Kamp ve karavan", "at": [53.20194, 6.53624], "near": {"Groningen": 2.7}, "yol": {"Groningen": 5.3}},
+{"name": "Camping Engelbert", "kind": "Kamp", "at": [53.20505, 6.64344], "near": {"Groningen": 5.4}, "yol": {"Groningen": 8.3}},
+{"name": "Camping Groningen Internationaal", "kind": "Kamp", "at": [53.19155, 6.64585], "near": {"Groningen": 6.1}, "yol": {"Groningen": 8.6}},
+{"name": "Break Out Grunopark", "kind": "Kamp ve karavan", "at": [53.21283, 6.66334], "near": {"Groningen": 6.5}, "yol": {"Groningen": 9.0}},
+{"name": "Camping Pool", "kind": "Kamp ve karavan", "at": [53.19397, 6.44858], "near": {"Groningen": 8.3}, "yol": {"Groningen": 11.1}}
 ]

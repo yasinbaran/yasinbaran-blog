@@ -1,8 +1,8 @@
 [
-{"name": "Camping de Paris", "kind": "Kamp ve karavan", "at": [48.86963, 2.23635], "near": {"Paris": 7.7}, "yol": {"Paris": 10.1}},
-{"name": "Huttopia Versailles", "kind": "Kamp ve karavan", "at": [48.79468, 2.16247], "near": {"Paris": 14.5}, "yol": {"Paris": 26.6}},
+{"name": "Camping de Paris", "kind": "Kamp ve karavan", "at": [48.86963, 2.23635], "near": {"Paris": 7.7, "Versailles": 10.8}, "yol": {"Paris": 10.1, "Versailles": 13.7}},
+{"name": "Huttopia Versailles", "kind": "Kamp ve karavan", "at": [48.79468, 2.16247], "near": {"Paris": 14.5, "Versailles": 3.0}, "yol": {"Paris": 26.6, "Versailles": 9.8}},
 {"name": "Camping Les Rives de Paris - Neuilly-sur-Marne", "kind": "Kamp ve karavan", "at": [48.85416, 2.54191], "near": {"Paris": 14.9}, "yol": {"Paris": 22.0}},
-{"name": "Camping Sandaya Paris Maisons-Laffitte", "kind": "Kamp ve karavan", "at": [48.93995, 2.14694], "near": {"Paris": 16.9}, "yol": {"Paris": 19.8}},
+{"name": "Camping Sandaya Paris Maisons-Laffitte", "kind": "Kamp ve karavan", "at": [48.93995, 2.14694], "near": {"Paris": 16.9, "Versailles": 15.0}, "yol": {"Paris": 19.8, "Versailles": 18.0}},
 {"name": "Camping Paris-Est", "kind": "Kamp ve karavan", "at": [48.83025, 2.48039], "near": {"Paris": 10.7}, "yol": {"Paris": 15.0}},
 {"name": "Camping Le Beau Village De Paris", "kind": "Kamp ve karavan", "at": [48.65475, 2.30421], "near": {"Paris": 22.4}, "yol": {"Paris": 28.3}},
 {"name": "Camping de Strasbourg", "kind": "Kamp ve karavan", "at": [48.57517, 7.71667], "near": {"Strazburg": 2.6}, "yol": {"Strazburg": 5.0}},
@@ -112,5 +112,18 @@
 {"name": "Camping Les Acacias", "kind": "Kamp ve karavan", "at": [47.40216, 0.78014], "near": {"Tours": 7.0}, "yol": {"Tours": 7.6}},
 {"name": "Camping de Montlouis-sur-Loire", "kind": "Kamp ve karavan", "at": [47.39386, 0.8106], "near": {"Tours": 9.3}, "yol": {"Tours": 10.6}},
 {"name": "Camping Les Granges, Luynes", "kind": "Kamp ve karavan", "at": [47.38151, 0.55942], "near": {"Tours": 9.7}, "yol": {"Tours": 11.3}},
-{"name": "Aire Camping-Car Savonnières", "kind": "Karavan", "at": [47.35161, 0.5499], "near": {"Tours": 11.4}, "yol": {"Tours": 14.8}}
+{"name": "Aire Camping-Car Savonnières", "kind": "Karavan", "at": [47.35161, 0.5499], "near": {"Tours": 11.4}, "yol": {"Tours": 14.8}},
+{"name": "Camping Municipal Le Soleil", "kind": "Kamp ve karavan", "at": [46.15051, -1.15758], "near": {"La Rochelle": 1.1}, "yol": {"La Rochelle": 3.2}},
+{"name": "Aire de Camping-Cars de Port Neuf", "kind": "Karavan", "at": [46.16056, -1.18596], "near": {"La Rochelle": 2.6}, "yol": {"La Rochelle": 5.0}},
+{"name": "Camping Le Beaulieu", "kind": "Kamp ve karavan", "at": [46.17888, -1.11458], "near": {"La Rochelle": 3.6}, "yol": {"La Rochelle": 5.1}},
+{"name": "Camping Au Petit Port", "kind": "Kamp", "at": [46.19724, -1.18641], "near": {"La Rochelle": 5.0}, "yol": {"La Rochelle": 8.3}},
+{"name": "Camping Les Sables", "kind": "Kamp ve karavan", "at": [46.11829, -1.12052], "near": {"La Rochelle": 5.2}, "yol": {"La Rochelle": 7.8}},
+{"name": "Aire de Camping-Cars de Bayeux", "kind": "Karavan", "at": [49.28171, -0.69614], "near": {"Bayeux": 0.6}, "yol": {"Bayeux": 1.1}},
+{"name": "Camping des Bords de l’Aure", "kind": "Kamp ve karavan", "at": [49.28329, -0.69889], "near": {"Bayeux": 0.7}, "yol": {"Bayeux": 1.0}},
+{"name": "Camping Le Creulet", "kind": "Kamp ve karavan", "at": [49.27401, -0.80856], "near": {"Bayeux": 7.8}, "yol": {"Bayeux": 8.9}},
+{"name": "Camping du Château de Martragny", "kind": "Kamp ve karavan", "at": [49.24916, -0.60187], "near": {"Bayeux": 7.9}, "yol": {"Bayeux": 9.2}},
+{"name": "Camping Les 3 Pucelles", "kind": "Kamp ve karavan", "at": [45.16667, 5.6983], "near": {"Grenoble": 3.6}, "yol": {"Grenoble": 5.9}},
+{"name": "Aire de Camping-Cars de Sassenage", "kind": "Karavan", "at": [45.21373, 5.66863], "near": {"Grenoble": 5.3}, "yol": {"Grenoble": 8.0}},
+{"name": "Camping du Moulin de Tulette", "kind": "Kamp ve karavan", "at": [45.08507, 5.69885], "near": {"Grenoble": 12.1}, "yol": {"Grenoble": 17.7}},
+{"name": "Camping Le Bois de Cornage", "kind": "Kamp", "at": [45.08717, 5.76955], "near": {"Grenoble": 12.1}, "yol": {"Grenoble": 19.7}}
 ]

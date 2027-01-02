@@ -1538,5 +1538,279 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Groningen",
+  "about": "Kulesi, kanalları ve bisikletli öğrencileriyle Hollanda’nın genç kuzey kenti.",
+  "tour": [
+   "Martini Kulesi",
+   "Groningen Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Martini Kulesi",
+      53.219381,
+      6.568211,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Martini Kilisesi",
+      53.219522,
+      6.56885,
+      "İbadethane · Martini Kulesi ile arası yürüyerek 110 m."
+     ],
+     [
+      "Groningen Müzesi",
+      53.212282,
+      6.565994,
+      "Müze · Martini Kulesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Forum Groningen",
+      53.2189,
+      6.570345,
+      "Gezi noktası · Martini Kulesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "A Kıyısındaki Müze, Groningen",
+      53.216246,
+      6.56014,
+      "Müze · Martini Kulesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Üniversite Müzesi, Groningen",
+      53.218489,
+      6.563381,
+      "Müze · Martini Kulesi ile arası yürüyerek 400 m."
+     ],
+     [
+      "Storyworld Çizgi Roman Müzesi",
+      53.219009,
+      6.570639,
+      "Müze · Martini Kulesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Groningen Sinagogu",
+      53.214804,
+      6.565367,
+      "Müze · Martini Kulesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Altın Ofisi, Groningen",
+      53.218489,
+      6.56628,
+      "Tarihî yapı · Martini Kulesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Tahıl Borsası, Groningen",
+      53.216728,
+      6.563379,
+      "Tarihî yapı · Martini Kulesi ile arası yürüyerek 550 m."
+     ],
+     [
+      "Groningen Tren İstasyonu",
+      53.210933,
+      6.564083,
+      "Tarihî yapı · Martini Kulesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "A Kilisesi, Groningen",
+      53.216473,
+      6.562355,
+      "İbadethane · Martini Kulesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Yeni Kilise, Groningen",
+      53.223253,
+      6.561669,
+      "İbadethane · Martini Kulesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Pepergasthuis Avlusu",
+      53.217511,
+      6.571312,
+      "İbadethane · Martini Kulesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Prinsenhof Sarayı",
+      53.220898,
+      6.568882,
+      "Tarihî yapı · Martini Kulesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Wall House 2",
+      53.183169,
+      6.553517,
+      "Müze · Martini Kulesi ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Groningen Üniversitesi Ana Binası",
+      53.219678,
+      6.562515,
+      "Tarihî yapı · Martini Kulesi ile arası yürüyerek 570 m."
+     ],
+     [
+      "Groningen Kent Tiyatrosu",
+      53.220844,
+      6.572024,
+      "Gezi noktası · Martini Kulesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Groningen İl Konağı",
+      53.219886,
+      6.570017,
+      "Gezi noktası · Martini Kulesi ile arası yürüyerek 160 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Het Concerthuis",
+      53.218428,
+      6.570522,
+      "Restoran · Martini Kulesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Noor",
+      53.214413,
+      6.502241,
+      "Restoran · Martini Kulesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Semsom",
+      53.219009,
+      6.564665,
+      "Restoran · Martini Kulesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Konbu Jiro",
+      53.217977,
+      6.569086,
+      "Restoran · Martini Kulesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Smoke",
+      53.219179,
+      6.567219,
+      "Restoran · Martini Kulesi ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "World of Barista",
+      53.219001,
+      6.566434,
+      "Kafe · Martini Kulesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "DE Café",
+      53.219493,
+      6.565838,
+      "Kafe · Martini Kulesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Artsy Avenue",
+      53.218841,
+      6.565129,
+      "Kafe · Martini Kulesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Hooghoudt",
+      53.218137,
+      6.567565,
+      "Kafe · Martini Kulesi ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kijk in ’t Jat Köprüsü",
+      53.220773,
+      6.560853,
+      "Tarihî yapı · Martini Kulesi ile arası yürüyerek 750 m."
+     ],
+     [
+      "Groningen Kanal Turu İskelesi",
+      53.211783,
+      6.567179,
+      "Seyir noktası · Martini Kulesi ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Prensin Bahçesi, Groningen",
+      53.221354,
+      6.56894,
+      "Bahçe · Martini Kulesi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Noorderplantsoen Parkı",
+      53.223548,
+      6.555674,
+      "Park · Martini Kulesi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Kent Parkı, Groningen",
+      53.203543,
+      6.544124,
+      "Park · Martini Kulesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Haren Botanik Bahçesi",
+      53.179918,
+      6.600537,
+      "Bahçe · Martini Kulesi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Çay Köşkü, Groningen",
+      53.204985,
+      6.575012,
+      "Park · Martini Kulesi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Balık Pazarı Meydanı, Groningen",
+      53.217188,
+      6.564799,
+      "Pazar · Martini Kulesi ile arası yürüyerek 410 m."
+     ],
+     [
+      "Godert Walter",
+      53.220701,
+      6.566324,
+      "Kitapçı · Martini Kulesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Van der Velde",
+      53.218703,
+      6.566204,
+      "Kitapçı · Martini Kulesi ile arası yürüyerek 200 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

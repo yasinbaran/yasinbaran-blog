@@ -954,5 +954,219 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Bansko",
+  "about": "Pirin Dağları’nın eteğinde, taş evleri ve geleneksel meyhaneleriyle kayak kasabası.",
+  "tour": [
+   "Kutsal Üçleme Kilisesi, Bansko",
+   "Velyanov Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Kutsal Üçleme Kilisesi, Bansko",
+      41.835373,
+      23.487064,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Velyanov Evi",
+      41.835497,
+      23.488027,
+      "Müze · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 140 m."
+     ],
+     [
+      "Neofit Rilski Evi",
+      41.835105,
+      23.486659,
+      "Müze · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 70 m."
+     ],
+     [
+      "Nikola Vaptsarov Müzesi",
+      41.837502,
+      23.488802,
+      "Müze · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 330 m."
+     ],
+     [
+      "Radonova Evi",
+      41.833666,
+      23.485665,
+      "Müze · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 330 m."
+     ],
+     [
+      "Bansko İkona Sergisi",
+      41.836146,
+      23.488175,
+      "Müze · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 190 m."
+     ],
+     [
+      "Eski Türk Hamamı, Banya",
+      41.880059,
+      23.528746,
+      "Tarihî yapı · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Eski Kent Meydanı, Bansko",
+      41.833942,
+      23.488812,
+      "Gezi noktası · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dedo Pene",
+      41.835274,
+      23.487502,
+      "Restoran · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 100 m."
+     ],
+     [
+      "Mehana Momini Dvori",
+      41.837572,
+      23.488051,
+      "Restoran · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 330 m."
+     ],
+     [
+      "Matsurev Han",
+      41.834577,
+      23.486494,
+      "Restoran · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 190 m."
+     ],
+     [
+      "The House",
+      41.827734,
+      23.480893,
+      "Restoran · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Five M",
+      41.832609,
+      23.48414,
+      "Restoran · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 440 m."
+     ],
+     [
+      "El Torito",
+      41.82951,
+      23.4834,
+      "Restoran · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 790 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "New World Coffee",
+      41.831638,
+      23.481215,
+      "Kafe · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 710 m."
+     ],
+     [
+      "Black Honey Specialty Coffee",
+      41.830847,
+      23.481638,
+      "Kafe · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 730 m."
+     ],
+     [
+      "Chalet Yanitza",
+      41.83881,
+      23.487153,
+      "Kafe · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 480 m."
+     ],
+     [
+      "Eliz",
+      41.838147,
+      23.489115,
+      "Kafe · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pirin Şelalesi",
+      41.778905,
+      23.461381,
+      "Seyir noktası · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Vihren Zirvesi",
+      41.767332,
+      23.398844,
+      "Tepe · Baykuşev Karaçamı ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Bansko Teleferiği",
+      41.827085,
+      23.477498,
+      "Seyir noktası · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Baykuşev Karaçamı",
+      41.767043,
+      23.42287,
+      "Doğa alanı · Kutsal Üçleme Kilisesi, Bansko ile arası arabayla 14,3 km."
+     ],
+     [
+      "Yulen Koruma Alanı",
+      41.750655,
+      23.481557,
+      "Doğa alanı · Baykuşev Karaçamı ile kuş uçuşu yaklaşık 5,2 km mesafede."
+     ],
+     [
+      "Pirin Millî Parkı",
+      41.742031,
+      23.430358,
+      "Doğa alanı · Baykuşev Karaçamı ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Banya Sıcak Su Parkı",
+      41.880143,
+      23.528449,
+      "Park · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Belitsa Dans Eden Ayılar Parkı",
+      42.031114,
+      23.582544,
+      "Doğa alanı · Kutsal Üçleme Kilisesi, Bansko ile arası arabayla 31,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "MALL Bansko",
+      41.829507,
+      23.476358,
+      "Alışveriş merkezi · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Temenuga",
+      41.830837,
+      23.481413,
+      "Şekerleme dükkânı · Kutsal Üçleme Kilisesi, Bansko ile arası yürüyerek 740 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

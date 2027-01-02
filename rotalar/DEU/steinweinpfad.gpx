@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Steinweinpfad</name><desc>Büyük bölümü sert zeminli. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Steinweinpfad</name><src>https://www.openstreetmap.org/relation/4778599</src><trkseg>
+<trkpt lat="49.80549" lon="9.92830"/>
+<trkpt lat="49.80596" lon="9.92882"/>
+<trkpt lat="49.80764" lon="9.93153"/>
+<trkpt lat="49.80769" lon="9.93044"/>
+<trkpt lat="49.80763" lon="9.92883"/>
+<trkpt lat="49.80766" lon="9.92698"/>
+<trkpt lat="49.80752" lon="9.92511"/>
+<trkpt lat="49.80701" lon="9.92322"/>
+<trkpt lat="49.80652" lon="9.92059"/>
+<trkpt lat="49.80636" lon="9.91796"/>
+<trkpt lat="49.80640" lon="9.91761"/>
+<trkpt lat="49.80655" lon="9.91752"/>
+<trkpt lat="49.80650" lon="9.91696"/>
+<trkpt lat="49.80638" lon="9.91695"/>
+<trkpt lat="49.80636" lon="9.91674"/>
+<trkpt lat="49.80617" lon="9.91667"/>
+<trkpt lat="49.80603" lon="9.91465"/>
+<trkpt lat="49.80602" lon="9.91349"/>
+<trkpt lat="49.80608" lon="9.91313"/>
+<trkpt lat="49.80601" lon="9.91291"/>
+<trkpt lat="49.80592" lon="9.91125"/>
+<trkpt lat="49.80544" lon="9.90844"/>
+<trkpt lat="49.80496" lon="9.90650"/>
+<trkpt lat="49.80523" lon="9.90643"/>
+<trkpt lat="49.80486" lon="9.90544"/>
+<trkpt lat="49.80442" lon="9.90483"/>
+<trkpt lat="49.80429" lon="9.90475"/>
+<trkpt lat="49.80411" lon="9.90430"/>
+<trkpt lat="49.80410" lon="9.90474"/>
+<trkpt lat="49.80490" lon="9.90662"/>
+<trkpt lat="49.80496" lon="9.90735"/>
+<trkpt lat="49.80548" lon="9.91023"/>
+<trkpt lat="49.80556" lon="9.91105"/>
+<trkpt lat="49.80554" lon="9.91205"/>
+<trkpt lat="49.80574" lon="9.91345"/>
+<trkpt lat="49.80565" lon="9.91402"/>
+<trkpt lat="49.80570" lon="9.91460"/>
+<trkpt lat="49.80555" lon="9.91624"/>
+<trkpt lat="49.80520" lon="9.91870"/>
+<trkpt lat="49.80511" lon="9.92056"/>
+<trkpt lat="49.80486" lon="9.92202"/>
+<trkpt lat="49.80495" lon="9.92369"/>
+<trkpt lat="49.80530" lon="9.92616"/>
+<trkpt lat="49.80504" lon="9.92621"/>
+<trkpt lat="49.80511" lon="9.92757"/>
+<trkpt lat="49.80530" lon="9.92797"/>
+<trkpt lat="49.80550" lon="9.92818"/>
+<trkpt lat="49.80549" lon="9.92830"/>
+</trkseg></trk>
+</gpx>

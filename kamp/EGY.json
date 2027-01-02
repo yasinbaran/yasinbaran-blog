@@ -1,4 +1,5 @@
 [
 {"name": "Isis Garden Camp", "kind": "Kamp", "at": [29.96286, 31.15949], "near": {"Kahire": 12.0}, "yol": {"Kahire": 17.2}},
-{"name": "Rezeiky Camp", "kind": "Kamp", "at": [25.71106, 32.6487], "near": {"Luksor": 0.6}, "yol": {"Luksor": 2.2}}
+{"name": "Rezeiky Camp", "kind": "Kamp", "at": [25.71106, 32.6487], "near": {"Luksor": 0.6}, "yol": {"Luksor": 2.2}},
+{"name": "Osman Siwa Camp", "kind": "Kamp", "at": [29.16897, 25.55869], "near": {"Siva": 5.2}, "yol": {"Siva": 5.2}}
 ]

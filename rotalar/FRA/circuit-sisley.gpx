@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Circuit Sisley</name><desc>Rotanın kesintisiz ana bölümü. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Circuit Sisley</name><src>https://www.openstreetmap.org/relation/19818417</src><trkseg>
+<trkpt lat="48.87962" lon="2.10903"/>
+<trkpt lat="48.87971" lon="2.10905"/>
+<trkpt lat="48.87986" lon="2.10944"/>
+<trkpt lat="48.87984" lon="2.10953"/>
+<trkpt lat="48.88004" lon="2.10989"/>
+<trkpt lat="48.87997" lon="2.11000"/>
+<trkpt lat="48.88029" lon="2.11089"/>
+<trkpt lat="48.88022" lon="2.11109"/>
+<trkpt lat="48.88037" lon="2.11175"/>
+<trkpt lat="48.88126" lon="2.11083"/>
+<trkpt lat="48.88274" lon="2.11046"/>
+<trkpt lat="48.88357" lon="2.11009"/>
+<trkpt lat="48.88510" lon="2.10995"/>
+<trkpt lat="48.88715" lon="2.10919"/>
+<trkpt lat="48.88782" lon="2.10863"/>
+<trkpt lat="48.88832" lon="2.10842"/>
+<trkpt lat="48.88885" lon="2.10804"/>
+<trkpt lat="48.88911" lon="2.10768"/>
+<trkpt lat="48.88917" lon="2.10728"/>
+<trkpt lat="48.88945" lon="2.10697"/>
+<trkpt lat="48.88954" lon="2.10703"/>
+<trkpt lat="48.89120" lon="2.10661"/>
+<trkpt lat="48.89193" lon="2.10661"/>
+<trkpt lat="48.89489" lon="2.10716"/>
+<trkpt lat="48.89502" lon="2.10709"/>
+<trkpt lat="48.89513" lon="2.10691"/>
+<trkpt lat="48.89568" lon="2.10723"/>
+<trkpt lat="48.89568" lon="2.10734"/>
+<trkpt lat="48.89657" lon="2.10734"/>
+<trkpt lat="48.89754" lon="2.10732"/>
+<trkpt lat="48.89754" lon="2.10685"/>
+<trkpt lat="48.89782" lon="2.10678"/>
+<trkpt lat="48.89781" lon="2.11013"/>
+<trkpt lat="48.89780" lon="2.10994"/>
+<trkpt lat="48.89767" lon="2.10994"/>
+<trkpt lat="48.89767" lon="2.10985"/>
+<trkpt lat="48.89677" lon="2.10981"/>
+</trkseg></trk>
+</gpx>

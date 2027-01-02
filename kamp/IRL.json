@@ -21,5 +21,8 @@
 {"name": "Fleming’s White Bridge Caravan & Camping Park", "kind": "Kamp ve karavan", "at": [52.055, -9.47307], "near": {"Killarney": 2.5}, "yol": {"Killarney": 3.8}},
 {"name": "Fossa Caravan & Camping Park", "kind": "Kamp ve karavan", "at": [52.07105, -9.5854], "near": {"Killarney": 5.4}, "yol": {"Killarney": 6.4}},
 {"name": "Donoghue’s White Villa Farm Caravan Park", "kind": "Karavan", "at": [52.04689, -9.4534], "near": {"Killarney": 4.0}, "yol": {"Killarney": 5.1}},
-{"name": "Cronin’s Yard Camping", "kind": "Kamp", "at": [52.02614, -9.69709], "near": {"Killarney": 13.3}, "yol": {"Killarney": 18.1}}
+{"name": "Cronin’s Yard Camping", "kind": "Kamp", "at": [52.02614, -9.69709], "near": {"Killarney": 13.3}, "yol": {"Killarney": 18.1}},
+{"name": "Rainbow Hostel Camping", "kind": "Kamp", "at": [52.14779, -10.28824], "near": {"Dingle": 1.3}, "yol": {"Dingle": 2.3}},
+{"name": "Campail Teach an Aragail", "kind": "Kamp ve karavan", "at": [52.17343, -10.35593], "near": {"Dingle": 6.7}, "yol": {"Dingle": 7.9}},
+{"name": "O’Connor’s Campsite", "kind": "Kamp ve karavan", "at": [52.23441, -10.18138], "near": {"Dingle": 12.2}, "yol": {"Dingle": 15.8}}
 ]

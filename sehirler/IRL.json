@@ -984,5 +984,279 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Dingle",
+  "about": "Müzikli pub’ları ve Atlantik’e uzanan kıyı yoluyla İrlanda’nın batı ucu.",
+  "tour": [
+   "Azize Meryem Kilisesi, Dingle",
+   "Aziz Yakup Kilisesi, Dingle"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Azize Meryem Kilisesi, Dingle",
+      52.141624,
+      -10.271021,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Gallarus Şapeli",
+      52.172708,
+      -10.349356,
+      "Tarihî yapı · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Kilmalkedar Kilisesi",
+      52.18581,
+      -10.337115,
+      "İbadethane · Gallarus Şapeli ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Riasc Manastırı Kalıntıları",
+      52.16753,
+      -10.38761,
+      "Tarihî kalıntılar · Gallarus Şapeli ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Dunbeg Kalesi",
+      52.10363,
+      -10.408772,
+      "Tarihî kalıntılar · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Fahan Arı Kovanı Kulübeleri",
+      52.100717,
+      -10.424845,
+      "Tarihî kalıntılar · Gallarus Şapeli ile arası arabayla 15,6 km."
+     ],
+     [
+      "Aziz Yakup Kilisesi, Dingle",
+      52.141744,
+      -10.267363,
+      "İbadethane · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 310 m."
+     ],
+     [
+      "Corca Dhuibhne Müzesi",
+      52.166531,
+      -10.406099,
+      "Müze · Gallarus Şapeli ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Blasket Adaları Merkezi",
+      52.13227,
+      -10.462939,
+      "Müze · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Garfinny Köprüsü",
+      52.149825,
+      -10.22707,
+      "Tarihî yapı · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Kıtlık Kulübeleri",
+      52.105421,
+      -10.412087,
+      "Müze · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Cathair Deargáin Taş Kalesi",
+      52.179236,
+      -10.339488,
+      "Tarihî kalıntılar · Gallarus Şapeli ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Ballybowler Ogham Taşı",
+      52.176744,
+      -10.222527,
+      "Anıt · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Gallarus Kalesi",
+      52.175887,
+      -10.35588,
+      "Tarihî yapı · Gallarus Şapeli ile arası yürüyerek 670 m."
+     ],
+     [
+      "Rahinnane Kalesi",
+      52.143121,
+      -10.383138,
+      "Tarihî yapı · Gallarus Şapeli ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Minard Kalesi",
+      52.125972,
+      -10.110487,
+      "Tarihî yapı · Azize Meryem Kilisesi, Dingle ile arası arabayla 13,9 km."
+     ],
+     [
+      "Dún an Óir Kalesi",
+      52.190738,
+      -10.414551,
+      "Tarihî kalıntılar · Gallarus Şapeli ile arası yürüyerek 6,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Doyles Seafood Restaurant",
+      52.140629,
+      -10.266598,
+      "Restoran · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 390 m."
+     ],
+     [
+      "Lord Baker’s",
+      52.141552,
+      -10.268425,
+      "Restoran · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 230 m."
+     ],
+     [
+      "Fenton’s Restaurant",
+      52.140002,
+      -10.271599,
+      "Restoran · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 210 m."
+     ],
+     [
+      "The Blue Zone",
+      52.141438,
+      -10.27055,
+      "Restoran · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 40 m."
+     ],
+     [
+      "Danno’s Restaurant",
+      52.139445,
+      -10.27418,
+      "Restoran · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "My Boy Blue",
+      52.139692,
+      -10.270764,
+      "Kafe · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 310 m."
+     ],
+     [
+      "Strand House",
+      52.13954,
+      -10.272738,
+      "Kafe · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 330 m."
+     ],
+     [
+      "Café No. 3",
+      52.1385,
+      -10.27067,
+      "Kafe · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 450 m."
+     ],
+     [
+      "Penny’s Pottery",
+      52.133957,
+      -10.363997,
+      "Kafe · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 6,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Slea Head Seyir Noktası",
+      52.09809,
+      -10.455304,
+      "Seyir noktası · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Conor Geçidi",
+      52.181983,
+      -10.207751,
+      "Seyir noktası · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Dunquin İskelesi",
+      52.124155,
+      -10.460438,
+      "Seyir noktası · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 6,2 km."
+     ],
+     [
+      "Eask Kulesi",
+      52.115587,
+      -10.281666,
+      "Tarihî yapı · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Hussey Kulesi",
+      52.124839,
+      -10.261037,
+      "Tarihî yapı · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Dingle Deniz Feneri",
+      52.121682,
+      -10.258275,
+      "Deniz feneri · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Coumeenoole Plajı",
+      52.109414,
+      -10.463853,
+      "Plaj · Fahan Arı Kovanı Kulübeleri ile arası yürüyerek 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dingle Kent Parkı",
+      52.14065,
+      -10.26994,
+      "Park · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Dingle Bookshop",
+      52.141763,
+      -10.269978,
+      "Kitapçı · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 70 m."
+     ],
+     [
+      "Dingle Crystal",
+      52.141117,
+      -10.270955,
+      "Hediyelik eşya · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 80 m."
+     ],
+     [
+      "Original Kerry",
+      52.139755,
+      -10.271699,
+      "Hediyelik eşya · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 250 m."
+     ],
+     [
+      "Leac a Ré",
+      52.139475,
+      -10.274007,
+      "Hediyelik eşya · Azize Meryem Kilisesi, Dingle ile arası yürüyerek 410 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

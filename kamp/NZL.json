@@ -37,5 +37,10 @@
 {"name": "Mt Aspiring Holiday Park", "kind": "Kamp ve karavan", "at": [-44.70009, 169.10048], "near": {"Wanaka": 2.7}, "yol": {"Wanaka": 3.2}},
 {"name": "Outlet Camp Wānaka", "kind": "Kamp ve karavan", "at": [-44.66576, 169.15252], "near": {"Wanaka": 3.7}, "yol": {"Wanaka": 6.1}},
 {"name": "Glendhu Bay Holiday Park", "kind": "Kamp ve karavan", "at": [-44.67367, 169.0164], "near": {"Wanaka": 9.7}, "yol": {"Wanaka": 12.5}},
-{"name": "Albert Town Campground", "kind": "Kamp ve karavan", "at": [-44.67332, 169.20258], "near": {"Wanaka": 5.9}, "yol": {"Wanaka": 7.2}}
+{"name": "Albert Town Campground", "kind": "Kamp ve karavan", "at": [-44.67332, 169.20258], "near": {"Wanaka": 5.9}, "yol": {"Wanaka": 7.2}},
+{"name": "Taupo TOP 10 Holiday Park", "kind": "Kamp ve karavan", "at": [-38.6831, 176.08927], "near": {"Taupo": 1.6}, "yol": {"Taupo": 2.1}},
+{"name": "Great Lake Taupo Holiday Park", "kind": "Kamp ve karavan", "at": [-38.69075, 176.04556], "near": {"Taupo": 2.3}, "yol": {"Taupo": 3.6}},
+{"name": "Lake Taupo Holiday Resort", "kind": "Kamp", "at": [-38.67479, 176.09697], "near": {"Taupo": 2.5}, "yol": {"Taupo": 3.0}},
+{"name": "Taupo DeBretts Spa Resort", "kind": "Kamp", "at": [-38.70351, 176.09822], "near": {"Taupo": 3.1}, "yol": {"Taupo": 3.9}},
+{"name": "Hipapatua Reid’s Farm Campsite", "kind": "Kamp ve karavan", "at": [-38.66256, 176.08038], "near": {"Taupo": 2.7}, "yol": {"Taupo": 3.6}}
 ]

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Lade Braes Walk</name><desc>Rotanın kesintisiz ana bölümü. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Lade Braes Walk</name><src>https://www.openstreetmap.org/relation/3748014</src><trkseg>
+<trkpt lat="56.33629" lon="-2.79549"/>
+<trkpt lat="56.33699" lon="-2.79583"/>
+<trkpt lat="56.33695" lon="-2.79697"/>
+<trkpt lat="56.33678" lon="-2.79696"/>
+<trkpt lat="56.33676" lon="-2.79741"/>
+<trkpt lat="56.33682" lon="-2.79768"/>
+<trkpt lat="56.33707" lon="-2.79805"/>
+<trkpt lat="56.33745" lon="-2.79825"/>
+<trkpt lat="56.33765" lon="-2.80048"/>
+<trkpt lat="56.33795" lon="-2.80097"/>
+<trkpt lat="56.33781" lon="-2.80160"/>
+<trkpt lat="56.33795" lon="-2.80324"/>
+<trkpt lat="56.33777" lon="-2.80472"/>
+<trkpt lat="56.33788" lon="-2.80502"/>
+<trkpt lat="56.33776" lon="-2.80564"/>
+<trkpt lat="56.33707" lon="-2.80665"/>
+<trkpt lat="56.33672" lon="-2.80759"/>
+<trkpt lat="56.33632" lon="-2.80800"/>
+<trkpt lat="56.33577" lon="-2.80885"/>
+<trkpt lat="56.33470" lon="-2.81081"/>
+<trkpt lat="56.33458" lon="-2.81155"/>
+<trkpt lat="56.33416" lon="-2.81215"/>
+<trkpt lat="56.33410" lon="-2.81250"/>
+<trkpt lat="56.33396" lon="-2.81288"/>
+<trkpt lat="56.33374" lon="-2.81444"/>
+<trkpt lat="56.33325" lon="-2.81465"/>
+<trkpt lat="56.33246" lon="-2.81571"/>
+<trkpt lat="56.33222" lon="-2.81593"/>
+<trkpt lat="56.33199" lon="-2.81637"/>
+<trkpt lat="56.33162" lon="-2.81855"/>
+<trkpt lat="56.33138" lon="-2.81914"/>
+<trkpt lat="56.33155" lon="-2.81974"/>
+<trkpt lat="56.33161" lon="-2.82064"/>
+<trkpt lat="56.33175" lon="-2.82144"/>
+<trkpt lat="56.33169" lon="-2.82210"/>
+<trkpt lat="56.33186" lon="-2.82214"/>
+<trkpt lat="56.33191" lon="-2.82231"/>
+<trkpt lat="56.33284" lon="-2.82267"/>
+</trkseg></trk>
+</gpx>

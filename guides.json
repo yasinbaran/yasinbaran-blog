@@ -686,6 +686,10 @@
       {
         "city": "Leiden",
         "count": 44
+      },
+      {
+        "city": "Groningen",
+        "count": 38
       }
     ],
     "routes": true,
@@ -1725,6 +1729,42 @@
           "Plaka Venedik Kalesi",
           "Milos Katakompları",
           "Fyriplaka Plajı"
+        ]
+      },
+      {
+        "city": "Delfi",
+        "count": 27,
+        "top": [
+          "Apollon Tapınağı, Delfi",
+          "Delfi Arkeoloji Müzesi",
+          "Athena Pronaia Kutsal Alanı",
+          "Delfi Antik Tiyatrosu",
+          "Delfi Antik Stadyumu",
+          "Arahova Saat Kulesi"
+        ]
+      },
+      {
+        "city": "Midilli",
+        "count": 43,
+        "top": [
+          "Midilli Kalesi",
+          "Molivos Kalesi",
+          "Petra Meryem Ana Kilisesi",
+          "Agiasos Meryem Ana Kilisesi",
+          "Yeni Cami, Midilli",
+          "Teriade Müzesi"
+        ]
+      },
+      {
+        "city": "Sakız",
+        "count": 39,
+        "top": [
+          "Pyrgi Köyü",
+          "Mesta Köyü",
+          "Nea Moni Manastırı",
+          "Sakız Kalesi",
+          "Sakız Reçinesi Müzesi",
+          "Mavra Volia Plajı"
         ]
       }
     ],
@@ -3138,6 +3178,54 @@
           "San Giovanni Evangelista Manastırı, Parma",
           "Dükalık Parkı, Parma"
         ]
+      },
+      {
+        "city": "Agrigento",
+        "count": 30,
+        "top": [
+          "Concordia Tapınağı",
+          "Hera Tapınağı",
+          "Kolymbethra Bahçesi",
+          "Pietro Griffo Arkeoloji Müzesi",
+          "Scala dei Turchi",
+          "Agrigento Katedrali"
+        ]
+      },
+      {
+        "city": "Assisi",
+        "count": 33,
+        "top": [
+          "Aziz Francesco Bazilikası",
+          "Santa Chiara Bazilikası",
+          "Minerva Tapınağı, Assisi",
+          "San Rufino Katedrali",
+          "Rocca Maggiore Kalesi",
+          "Santa Maria degli Angeli Bazilikası"
+        ]
+      },
+      {
+        "city": "Alghero",
+        "count": 37,
+        "top": [
+          "Neptün Mağarası",
+          "Alghero Surları",
+          "Alghero Katedrali",
+          "Mercan Müzesi",
+          "Nuraghe di Palmavera",
+          "Bombarde Plajı"
+        ]
+      },
+      {
+        "city": "Polignano a Mare",
+        "count": 33,
+        "top": [
+          "Lama Monachile Plajı",
+          "Santo Stefano Terası",
+          "Domenico Modugno Heykeli",
+          "Pino Pascali Vakfı Müzesi",
+          "Castellana Mağaraları",
+          "Monopoli Eski Limanı"
+        ]
       }
     ],
     "routes": true,
@@ -3747,6 +3835,30 @@
       {
         "city": "Albufeira",
         "count": 40
+      },
+      {
+        "city": "Nazaré",
+        "count": 39,
+        "top": [
+          "São Miguel Arcanjo Kalesi",
+          "Praia do Norte Plajı",
+          "Suberco Seyir Noktası",
+          "Nazaré Füniküleri",
+          "Alcobaça Manastırı",
+          "Batalha Manastırı"
+        ]
+      },
+      {
+        "city": "Óbidos",
+        "count": 37,
+        "top": [
+          "Óbidos Surları",
+          "Porta da Vila Kapısı",
+          "Óbidos Kalesi",
+          "Santa Maria Kilisesi, Óbidos",
+          "Santiago Kitabevi",
+          "Peniche Kalesi"
+        ]
       }
     ],
     "routes": true,
@@ -4776,6 +4888,62 @@
       {
         "city": "Las Palmas",
         "count": 44
+      },
+      {
+        "city": "Ávila",
+        "count": 35,
+        "top": [
+          "Ávila Surları",
+          "Ávila Katedrali",
+          "San Vicente Bazilikası",
+          "Santa Teresa Manastırı",
+          "Santo Tomás Manastırı, Ávila",
+          "Los Cuatro Postes Seyir Noktası"
+        ]
+      },
+      {
+        "city": "León",
+        "count": 35
+      },
+      {
+        "city": "Santander",
+        "count": 37,
+        "top": [
+          "Magdalena Sarayı",
+          "Botín Sanat Merkezi",
+          "El Sardinero Plajı",
+          "Cabo Mayor Feneri",
+          "Santander Katedrali",
+          "Esperanza Pazarı"
+        ]
+      },
+      {
+        "city": "Oviedo",
+        "count": 33
+      },
+      {
+        "city": "Marbella",
+        "count": 37,
+        "top": [
+          "Portakal Meydanı",
+          "Encarnación Kilisesi",
+          "Marbella Kalesi Surları",
+          "İspanyol Çağdaş Gravür Müzesi",
+          "Puerto Banús Limanı",
+          "Cabopino Plajı"
+        ]
+      },
+      {
+        "city": "Santa Cruz de Tenerife",
+        "count": 38,
+        "top": [
+          "Tenerife Konser Salonu",
+          "Doğa ve Arkeoloji Müzesi, Tenerife",
+          "Las Teresitas Plajı",
+          "La Laguna Katedrali",
+          "García Sanabria Parkı",
+          "Nuestra Señora de África Pazarı"
+        ]
       }
     ],
     "routes": true,
@@ -5319,6 +5487,46 @@
       {
         "city": "Tours",
         "count": 38
+      },
+      {
+        "city": "La Rochelle",
+        "count": 37,
+        "top": [
+          "Chaîne Kulesi",
+          "Lanterne Kulesi",
+          "La Rochelle Eski Limanı",
+          "La Rochelle Akvaryumu",
+          "La Rochelle Denizcilik Müzesi",
+          "Saint-Martin-de-Ré Limanı"
+        ]
+      },
+      {
+        "city": "Versailles",
+        "count": 38,
+        "top": [
+          "Versailles Sarayı",
+          "Versailles Bahçeleri",
+          "Büyük Trianon",
+          "Kraliçe’nin Köyü",
+          "Notre-Dame Pazarı, Versailles",
+          "Kral’ın Sebze Bahçesi"
+        ]
+      },
+      {
+        "city": "Bayeux",
+        "count": 36,
+        "top": [
+          "Bayeux Katedrali",
+          "Normandiya Muharebesi Müzesi, Bayeux",
+          "Normandiya Amerikan Mezarlığı",
+          "Omaha Plajı",
+          "Çıkarma Müzesi, Arromanches",
+          "Longues-sur-Mer Bataryası"
+        ]
+      },
+      {
+        "city": "Grenoble",
+        "count": 36
       }
     ],
     "routes": true,
@@ -8786,6 +8994,22 @@
       {
         "city": "St. Moritz",
         "count": 42
+      },
+      {
+        "city": "Grindelwald",
+        "count": 36,
+        "top": [
+          "Jungfraujoch",
+          "First Uçurum Yürüyüşü",
+          "Bachalpsee Gölü",
+          "Grindelwald Buzul Boğazı",
+          "Staubbach Şelalesi",
+          "Männlichen"
+        ]
+      },
+      {
+        "city": "St. Gallen",
+        "count": 37
       }
     ],
     "routes": true,
@@ -10773,6 +10997,34 @@
       {
         "city": "Aachen",
         "count": 42
+      },
+      {
+        "city": "Würzburg",
+        "count": 40,
+        "top": [
+          "Würzburg Sarayı",
+          "Eski Main Köprüsü",
+          "Marienberg Kalesi",
+          "Würzburg Katedrali",
+          "Käppele Kilisesi",
+          "Juliusspital Şarap Mahzeni"
+        ]
+      },
+      {
+        "city": "Konstanz",
+        "count": 39,
+        "top": [
+          "Mainau Adası",
+          "Imperia Heykeli",
+          "Konstanz Katedrali",
+          "Meersburg Kalesi",
+          "Aziz Georg Kilisesi, Reichenau",
+          "Konzil Binası"
+        ]
+      },
+      {
+        "city": "Weimar",
+        "count": 37
       }
     ],
     "routes": true,
@@ -12048,6 +12300,10 @@
       {
         "city": "Zell am See",
         "count": 38
+      },
+      {
+        "city": "Kitzbühel",
+        "count": 32
       }
     ],
     "routes": true,
@@ -13108,6 +13364,14 @@
       {
         "city": "Windsor",
         "count": 39
+      },
+      {
+        "city": "Newcastle",
+        "count": 40
+      },
+      {
+        "city": "St Andrews",
+        "count": 40
       }
     ],
     "region": "Avrupa",
@@ -13459,6 +13723,18 @@
       {
         "city": "Nesebır",
         "count": 33
+      },
+      {
+        "city": "Bansko",
+        "count": 28,
+        "top": [
+          "Kutsal Üçleme Kilisesi, Bansko",
+          "Velyanov Evi",
+          "Neofit Rilski Evi",
+          "Baykuşev Karaçamı",
+          "Vihren Zirvesi",
+          "Belitsa Dans Eden Ayılar Parkı"
+        ]
       }
     ],
     "region": "Avrupa",
@@ -15352,6 +15628,10 @@
       {
         "city": "Gold Coast",
         "count": 38
+      },
+      {
+        "city": "Byron Bay",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -16704,6 +16984,10 @@
       {
         "city": "Whistler",
         "count": 44
+      },
+      {
+        "city": "Jasper",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -16963,6 +17247,14 @@
       {
         "city": "Luoyang",
         "count": 29
+      },
+      {
+        "city": "Xiamen",
+        "count": 39
+      },
+      {
+        "city": "Dali",
+        "count": 41
       }
     ],
     "atlasFile": true,
@@ -18163,6 +18455,18 @@
       {
         "city": "Şarm El-Şeyh",
         "count": 34
+      },
+      {
+        "city": "Siva",
+        "count": 14,
+        "top": [
+          "Şali Kalesi",
+          "Amon Kehanet Tapınağı",
+          "Kleopatra Pınarı",
+          "Ölüler Dağı",
+          "Fatnas Adası",
+          "Siva Tuz Gölleri"
+        ]
       }
     ],
     "atlasFile": true,
@@ -19358,6 +19662,18 @@
           "Badija Adası",
           "Vela Pržina Plajı"
         ]
+      },
+      {
+        "city": "Trogir",
+        "count": 39,
+        "top": [
+          "Aziz Lovro Katedrali, Trogir",
+          "Kamerlengo Kalesi",
+          "Čipiko Sarayı",
+          "Kent Locası ve Saat Kulesi",
+          "Aziz Nikola Manastırı, Trogir",
+          "Okrug Gornji Plajı"
+        ]
       }
     ],
     "atlasFile": true,
@@ -19723,6 +20039,26 @@
       {
         "city": "Mysuru",
         "count": 41
+      },
+      {
+        "city": "Leh",
+        "count": 37,
+        "top": [
+          "Leh Sarayı",
+          "Shanti Stupa",
+          "Thiksey Manastırı",
+          "Namgyal Tsemo Manastırı",
+          "Shey Sarayı",
+          "Leh Ana Çarşısı"
+        ]
+      },
+      {
+        "city": "Darjeeling",
+        "count": 36
+      },
+      {
+        "city": "Pushkar",
+        "count": 25
       }
     ],
     "atlasFile": true,
@@ -19841,6 +20177,10 @@
           "Dunloe Geçidi",
           "Ladies View"
         ]
+      },
+      {
+        "city": "Dingle",
+        "count": 38
       }
     ],
     "atlasFile": true,
@@ -20588,6 +20928,22 @@
       {
         "city": "Matsumoto",
         "count": 35
+      },
+      {
+        "city": "Hakodate",
+        "count": 39,
+        "top": [
+          "Hakodate Dağı",
+          "Hakodate Sabah Pazarı",
+          "Goryokaku Kalesi",
+          "Kanemori Kırmızı Tuğla Depoları",
+          "Eski Hakodate Halk Salonu",
+          "Hachimanzaka Yokuşu"
+        ]
+      },
+      {
+        "city": "Beppu",
+        "count": 38
       }
     ],
     "atlasFile": true,
@@ -22240,6 +22596,10 @@
       {
         "city": "Meknes",
         "count": 33
+      },
+      {
+        "city": "Ouarzazate",
+        "count": 26
       }
     ],
     "atlasFile": true,
@@ -22685,6 +23045,10 @@
       {
         "city": "Cabo San Lucas",
         "count": 40
+      },
+      {
+        "city": "Querétaro",
+        "count": 42
       }
     ],
     "atlasFile": true,
@@ -23758,6 +24122,10 @@
       {
         "city": "Svolvær",
         "count": 37
+      },
+      {
+        "city": "Flåm",
+        "count": 27
       }
     ],
     "atlasFile": true,
@@ -23997,6 +24365,10 @@
       {
         "city": "Wanaka",
         "count": 37
+      },
+      {
+        "city": "Taupo",
+        "count": 36
       }
     ],
     "atlasFile": true,
@@ -26498,6 +26870,10 @@
       {
         "city": "Sukhothai",
         "count": 36
+      },
+      {
+        "city": "Pai",
+        "count": 32
       }
     ],
     "atlasFile": true,
@@ -28062,6 +28438,18 @@
       {
         "city": "Santa Fe",
         "count": 45
+      },
+      {
+        "city": "Atlanta",
+        "count": 45
+      },
+      {
+        "city": "Monterey",
+        "count": 41
+      },
+      {
+        "city": "Moab",
+        "count": 34
       }
     ],
     "atlasFile": true,
@@ -28437,6 +28825,10 @@
           "Phu Quoc Gece Pazarı",
           "Ho Quoc Pagodası"
         ]
+      },
+      {
+        "city": "Mui Ne",
+        "count": 27
       }
     ],
     "atlasFile": true,

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Pinecone Trail</name><desc>Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Pinecone Trail</name><src>https://www.openstreetmap.org/relation/18970693</src><trkseg>
+<trkpt lat="56.40733" lon="-2.81712"/>
+<trkpt lat="56.42780" lon="-2.82068"/>
+<trkpt lat="56.42810" lon="-2.82104"/>
+<trkpt lat="56.42848" lon="-2.82203"/>
+<trkpt lat="56.43125" lon="-2.82386"/>
+</trkseg></trk>
+</gpx>

@@ -33,5 +33,9 @@
 {"name": "Hammerstad Camping", "kind": "Kamp ve karavan", "at": [68.28013, 14.66444], "near": {"Svolvær": 6.9}, "yol": {"Svolvær": 9.5}},
 {"name": "Rystad Lofoten Camping", "kind": "Kamp ve karavan", "at": [68.27777, 14.3032], "near": {"Svolvær": 11.9}, "yol": {"Svolvær": 27.0}},
 {"name": "Sandsletta Camping", "kind": "Kamp ve karavan", "at": [68.33524, 14.49712], "near": {"Svolvær": 11.9}, "yol": {"Svolvær": 26.6}},
-{"name": "Lyngvær Lofoten Bobilcamping", "kind": "Kamp ve karavan", "at": [68.22421, 14.21642], "near": {"Svolvær": 14.3}, "yol": {"Svolvær": 19.5}}
+{"name": "Lyngvær Lofoten Bobilcamping", "kind": "Kamp ve karavan", "at": [68.22421, 14.21642], "near": {"Svolvær": 14.3}, "yol": {"Svolvær": 19.5}},
+{"name": "Flåm Camping og Hostel", "kind": "Kamp ve karavan", "at": [60.86308, 7.10781], "near": {"Flåm": 0.4}, "yol": {"Flåm": 0.5}},
+{"name": "Lunde Camping", "kind": "Kamp ve karavan", "at": [60.89986, 7.2059], "near": {"Flåm": 6.4}, "yol": {"Flåm": 10.4}},
+{"name": "Undredal Camping", "kind": "Kamp ve karavan", "at": [60.95101, 7.10506], "near": {"Flåm": 9.7}, "yol": {"Flåm": 13.6}},
+{"name": "Nærøyfjorden Camping", "kind": "Kamp ve karavan", "at": [60.91767, 6.87018], "near": {"Flåm": 14.5}, "yol": {"Flåm": 24.6}}
 ]

@@ -102,5 +102,19 @@
 {"name": "Boerderijcamping Schrouff", "kind": "Kamp", "at": [50.77693, 5.97845], "near": {"Aachen": 7.5}, "yol": {"Aachen": 10.2}},
 {"name": "Natur-Camping Hammerbrücke", "kind": "Kamp ve karavan", "at": [50.70302, 6.04411], "near": {"Aachen": 8.5}, "yol": {"Aachen": 11.1}},
 {"name": "Camping Kon Tiki", "kind": "Kamp", "at": [50.74991, 5.95366], "near": {"Aachen": 9.6}, "yol": {"Aachen": 12.6}},
-{"name": "Camping Cottesserhoeve", "kind": "Kamp ve karavan", "at": [50.76059, 5.94185], "near": {"Aachen": 10.2}, "yol": {"Aachen": 14.4}}
+{"name": "Camping Cottesserhoeve", "kind": "Kamp ve karavan", "at": [50.76059, 5.94185], "near": {"Aachen": 10.2}, "yol": {"Aachen": 14.4}},
+{"name": "Wohnmobilstellplatz Friedensbrücke", "kind": "Karavan", "at": [49.79803, 9.92317], "near": {"Würzburg": 0.7}, "yol": {"Würzburg": 1.7}},
+{"name": "Camping Kanu-Club Würzburg", "kind": "Kamp ve karavan", "at": [49.77982, 9.92902], "near": {"Würzburg": 1.6}, "yol": {"Würzburg": 2.1}},
+{"name": "Wohnmobilstellplatz Gerbrunn", "kind": "Karavan", "at": [49.77965, 9.97619], "near": {"Würzburg": 3.6}, "yol": {"Würzburg": 5.4}},
+{"name": "Winzerhof Anton Schmachtenberger", "kind": "Karavan", "at": [49.75988, 9.97802], "near": {"Würzburg": 5.1}, "yol": {"Würzburg": 6.1}},
+{"name": "Campingplatz Kalte Quelle", "kind": "Kamp ve karavan", "at": [49.7437, 9.98458], "near": {"Würzburg": 6.8}, "yol": {"Würzburg": 8.7}},
+{"name": "Wohnmobilstellplatz Döbele", "kind": "Karavan", "at": [47.65809, 9.16929], "near": {"Konstanz": 0.8}, "yol": {"Konstanz": 1.9}},
+{"name": "Campingplatz Bruderhofer", "kind": "Kamp ve karavan", "at": [47.67418, 9.20982], "near": {"Konstanz": 2.7}, "yol": {"Konstanz": 3.4}},
+{"name": "Naturcampingplatz Litzelstetten-Mainau", "kind": "Kamp ve karavan", "at": [47.71149, 9.17994], "near": {"Konstanz": 5.4}, "yol": {"Konstanz": 8.7}},
+{"name": "Campingplatz Hegne am Bodensee", "kind": "Kamp ve karavan", "at": [47.70396, 9.09692], "near": {"Konstanz": 7.5}, "yol": {"Konstanz": 8.7}},
+{"name": "Ruderbaum Camping", "kind": "Kamp", "at": [47.6234, 9.26305], "near": {"Konstanz": 7.8}, "yol": {"Konstanz": 12.4}},
+{"name": "Wohnmobilstellplatz Hermann-Brill-Platz", "kind": "Karavan", "at": [50.98527, 11.31603], "near": {"Weimar": 1.2}, "yol": {"Weimar": 1.5}},
+{"name": "Camping Tiefurt", "kind": "Kamp", "at": [50.99276, 11.36572], "near": {"Weimar": 3.0}, "yol": {"Weimar": 4.2}},
+{"name": "Campingplatz Oettern", "kind": "Kamp ve karavan", "at": [50.92433, 11.34727], "near": {"Weimar": 6.2}, "yol": {"Weimar": 11.0}},
+{"name": "Campingplatz Ettersburg", "kind": "Kamp ve karavan", "at": [51.03503, 11.28645], "near": {"Weimar": 6.9}, "yol": {"Weimar": 8.5}}
 ]

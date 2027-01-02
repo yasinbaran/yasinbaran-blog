@@ -2,22 +2,17 @@
 
 python3 yuruyus.py  -> duraklar arası yürüyüş: yuru/ÜLKE.json ve durak açıklamaları
                        kamp alanı ve rotaların şehir merkezine kara yolu: kamp/ ve rotalar/ içinde "yol"
-Kaynak: FOSSGIS yönlendirme sunucusu. Koşulları tek bağlantı ve saniyede en çok bir istek ister.
+Kaynak: OpenStreetMap yolları. Hesap bu bilgisayarda yapılır (yol.py), sunucuya yalnızca yolları indirmek için sorulur.
 """
 import json
 import re
-import sys
-import time
 from hashlib import sha256
 from math import cos, hypot, radians
 from pathlib import Path
-from urllib.request import Request, urlopen
 
 from sayfalar import city_groups
 
 ROOT = Path(__file__).resolve().parent
-SERVER = 'https://routing.openstreetmap.de/routed-foot/table/v1/foot/'
-ROADS = 'https://routing.openstreetmap.de/routed-car/table/v1/driving/'
 FAR = 400  # Yola bundan (m) uzak durak için yol mesafesi yanıltır, boş bırakılır.
 FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve patikaya araba giremez.
 CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD', 'GBR', 'USA', 'CAN', 'MEX', 'BRA', 'ARG', 'JPN', 'CHN',
@@ -38,35 +33,13 @@ def key(points):
     return sha256(json.dumps(points).encode()).hexdigest()[:8]
 
 
-def ask(server, points, options=''):
-    url = server + ';'.join('%s,%s' % (lng, lat) for lat, lng in points) + '?annotations=distance' + options
-    with urlopen(Request(url, headers={'User-Agent': 'travel-guide-walk-table/1.0'}), timeout=90) as response:
-        data = json.load(response)
-    if data['code'] != 'Ok':
-        raise ValueError(data['code'])
-    return data
-
-
-def patient(work, name):
-    """Sunucu hata verirse bekleyip yeniden dener, saniyede birden çok istek göndermez."""
-    for attempt in range(4):
-        start = time.monotonic()
-        try:
-            found = work()
-            time.sleep(max(0, 1.2 - (time.monotonic() - start)))
-            return found
-        except Exception as error:
-            print(name, 'hata', error, flush=True)
-            time.sleep(30 * (attempt + 1))
-    sys.exit('Sunucu yanıt vermiyor, sonra yeniden çalıştır.')
-
-
 def air(a, b):
     return 111200 * hypot(a[0] - b[0], (a[1] - b[1]) * cos(radians((a[0] + b[0]) / 2)))
 
 
 def table(points):
-    data = ask(SERVER, points)
+    import yol  # scipy ister, yalnızca yeniden hesaplarken gerekir
+    data = yol.tablo(points)
     off = [place['distance'] > FAR for place in data['sources']]
     meters = []
     # Yürüyüşte gidiş ve dönüş aynıdır, her çift bir kez yazılır: (0,1) (0,2) … (1,2) …
@@ -85,7 +58,7 @@ def walks():
         saved = json.loads(file.read_text(encoding='utf-8')) if file.exists() else {}
         if saved.get(city, {}).get('key') == key(points):
             continue
-        meters = patient(lambda: table(points), code + ' ' + city)
+        meters = table(points)
         saved[city] = {'key': key(points), 'm': meters}
         file.write_text(json.dumps(saved, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(code, city, len(points), 'boş', meters.count(-1), flush=True)
@@ -101,36 +74,20 @@ def roads():
             rows, code = json.loads(file.read_text(encoding='utf-8')), file.stem
             tracks = {} if folder == 'kamp' else {row['file']: [(float(lat), float(lng)) for lat, lng in re.findall(r'<trkpt lat="([\d.-]+)" lon="([\d.-]+)"', (file.parent / code / row['file']).read_text(encoding='utf-8'))] for row in rows}
             left = sorted({city for row in rows for city in row['near'] if city not in row.get('yol', {})})
-            alone = set()
-            while left:
-                # Sunucu yavaş, ülkenin şehirleri sığdığı kadar tek istekte sorulur.
-                pairs, sources = [], []
-                while left and len(sources) < 30:
-                    centre = centres[code, left[0]]
-                    # Rotanın merkeze en yakın noktası ölçülür, "near" da öyledir.
-                    new = [(left[0], row, tuple(row['at'] if folder == 'kamp' else min(tracks[row['file']], key=lambda point: air(point, centre)))) for row in rows if left[0] in row['near']]
-                    if sources and (alone & {left[0], sources[-1]} or len(sources) + 1 + len({point for *_, point in pairs + new}) > 90):
-                        break
-                    pairs += new
-                    sources.append(left.pop(0))
-                points = list(dict.fromkeys(point for *_, point in pairs))
-                options = '&sources=%s&destinations=%s' % (';'.join(map(str, range(len(sources)))), ';'.join(str(len(sources) + i) for i in range(len(points))))
-                data = patient(lambda: ask(ROADS, [*(centres[code, city] for city in sources), *points], options), folder + ' ' + code)
-                # Ada ile anakara aynı istekte ölçülemez (Ponta Delgada, Las Palmas): adanın şehri tek başına yeniden sorulur.
-                lost = {city for city in sources if len(sources) > 1 and data['sources'][sources.index(city)]['distance'] > FAR_ROAD}
-                alone |= lost
-                left = sorted(lost) + left
-                for city, row, point in pairs:
-                    if city in lost:
-                        continue
-                    a, b = sources.index(city), points.index(point)
-                    length = data['distances'][a][b]
-                    gone = length is None or data['sources'][a]['distance'] > FAR_ROAD or data['destinations'][b]['distance'] > FAR_ROAD
+            for city in left:
+                centre = centres[code, city]
+                # Rotanın merkeze en yakın noktası ölçülür, "near" da öyledir.
+                pairs = [(row, tuple(row['at'] if folder == 'kamp' else min(tracks[row['file']], key=lambda point: air(point, centre)))) for row in rows if city in row['near']]
+                import yol
+                data = yol.tablo([centre, *(point for _, point in pairs)], car=True, sources=[0])
+                for i, (row, point) in enumerate(pairs, 1):
+                    length = data['distances'][0][i]
+                    gone = length is None or max(data['sources'][0]['distance'], data['sources'][i]['distance']) > FAR_ROAD
                     # null: yol yok, sitede kuş uçuşu yazar.
-                    row.setdefault('yol', {})[city] = None if gone else round(max(length, air(centres[code, city], point)) / 1000, 1)
+                    row.setdefault('yol', {})[city] = None if gone else round(max(length, air(centre, point)) / 1000, 1)
                 look = {'separators': (', ', ': ') if folder == 'kamp' else (',', ':')}
                 file.write_text('[\n' + ',\n'.join(json.dumps(row, ensure_ascii=False, **look) for row in rows) + '\n]\n', encoding='utf-8')
-                print(folder, code, sources, [row.get('yol', {}).get(city) for city, row, _ in pairs], flush=True)
+                print(folder, code, city, [row['yol'][city] for row, _ in pairs], flush=True)
 
 
 def notes():
@@ -198,7 +155,8 @@ def drive(groups, pairs, name, m):
         return {}
     places = [(place[1], place[2]) for group in groups for place in group[2]]
     used = sorted({i for pair in pairs for i in pair})
-    data = patient(lambda: ask(ROADS, [places[i] for i in used]), name)
+    import yol
+    data = yol.tablo([places[i] for i in used], car=True, yollar=yol.indir(places))
     found = {}
     for i, near in pairs:
         a, b = used.index(near), used.index(i)

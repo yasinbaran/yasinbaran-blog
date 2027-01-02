@@ -6346,5 +6346,987 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Agrigento",
+  "about": "Yunanistan’dakilerle yarışan Dor tapınaklarının denize baktığı Sicilya kenti.",
+  "tour": [
+   "Agrigento Katedrali",
+   "Santa Maria dei Greci Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Agrigento Katedrali",
+      37.314018,
+      13.576365,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Concordia Tapınağı",
+      37.289656,
+      13.592072,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Hera Tapınağı",
+      37.288596,
+      13.600147,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Herakles Tapınağı, Agrigento",
+      37.29019,
+      13.586292,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Zeus Tapınağı, Agrigento",
+      37.290828,
+      13.584213,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Dioskur Tapınağı",
+      37.291327,
+      13.58156,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Pietro Griffo Arkeoloji Müzesi",
+      37.297037,
+      13.589,
+      "Müze · Agrigento Katedrali ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Santa Maria dei Greci Kilisesi",
+      37.312903,
+      13.578055,
+      "İbadethane · Agrigento Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Santo Spirito Manastırı, Agrigento",
+      37.311326,
+      13.583812,
+      "İbadethane · Agrigento Katedrali ile arası yürüyerek 830 m."
+     ],
+     [
+      "San Lorenzo Kilisesi, Agrigento",
+      37.31188,
+      13.580462,
+      "İbadethane · Agrigento Katedrali ile arası yürüyerek 570 m."
+     ],
+     [
+      "Pirandello’nun Doğduğu Ev",
+      37.291243,
+      13.551994,
+      "Müze · Agrigento Katedrali ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Agrigento Halk Meclisi Kalıntısı",
+      37.296548,
+      13.588857,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Akragas Antik Tiyatrosu",
+      37.296128,
+      13.590907,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Demeter Kaya Tapınağı",
+      37.297241,
+      13.604284,
+      "Tarihî kalıntılar · Agrigento Katedrali ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Agrigento Piskoposluk Müzesi",
+      37.313694,
+      13.577407,
+      "Müze · Agrigento Katedrali ile arası yürüyerek 100 m."
+     ],
+     [
+      "Lucchesiana Kütüphanesi",
+      37.313618,
+      13.577761,
+      "Tarihî yapı · Agrigento Katedrali ile arası yürüyerek 130 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Le Bocerie",
+      37.311771,
+      13.580017,
+      "Restoran · Agrigento Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Ruga Reali",
+      37.31147,
+      13.576401,
+      "Restoran · Agrigento Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Üsta braci e aromi",
+      37.310425,
+      13.583387,
+      "Restoran · Agrigento Katedrali ile arası yürüyerek 890 m."
+     ],
+     [
+      "Sant’Arfo Enosteria",
+      37.313032,
+      13.577987,
+      "Restoran · Agrigento Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "L’Antica Panineria",
+      37.310611,
+      13.585084,
+      "Restoran · Agrigento Katedrali ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Avenue cafè",
+      37.311079,
+      13.576934,
+      "Kafe · Agrigento Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Bar La Piazzetta",
+      37.309109,
+      13.586253,
+      "Kafe · Agrigento Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Infurna",
+      37.310798,
+      13.582396,
+      "Fırın · Agrigento Katedrali ile arası yürüyerek 770 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Ponte Kapısı, Agrigento",
+      37.310046,
+      13.584947,
+      "Tarihî yapı · Agrigento Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Scala dei Turchi",
+      37.289918,
+      13.4727,
+      "Seyir noktası · Agrigento Katedrali ile arası arabayla 13,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Kolymbethra Bahçesi",
+      37.292007,
+      13.581394,
+      "Bahçe · Agrigento Katedrali ile arası yürüyerek 3,8 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Il mercante di libri",
+      37.310479,
+      13.58308,
+      "Kitapçı · Agrigento Katedrali ile arası yürüyerek 840 m."
+     ],
+     [
+      "Agrigento Pazartesi Pazarı",
+      37.27264,
+      13.62725,
+      "Pazar · Agrigento Katedrali ile arası yürüyerek 8,4 km."
+     ],
+     [
+      "Sikelia Art",
+      37.311537,
+      13.580565,
+      "Hediyelik eşya · Agrigento Katedrali ile arası yürüyerek 590 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Assisi",
+  "about": "Aziz Francesco’nun doğduğu pembe taşlı kent; freskli bazilikası Umbria ovasına bakar.",
+  "tour": [
+   "Aziz Francesco Bazilikası",
+   "Minerva Tapınağı, Assisi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Francesco Bazilikası",
+      43.074839,
+      12.605785,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Santa Chiara Bazilikası",
+      43.068843,
+      12.617076,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Minerva Tapınağı, Assisi",
+      43.071411,
+      12.61481,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 920 m."
+     ],
+     [
+      "San Rufino Katedrali",
+      43.070395,
+      12.61779,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Rocca Maggiore Kalesi",
+      43.073324,
+      12.615172,
+      "Tarihî yapı · Aziz Francesco Bazilikası ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Rocca Minore Kalesi",
+      43.070833,
+      12.622932,
+      "Tarihî yapı · Aziz Francesco Bazilikası ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Santa Maria degli Angeli Bazilikası",
+      43.058246,
+      12.580342,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Porziuncola Şapeli",
+      43.058322,
+      12.580444,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "San Damiano Manastırı",
+      43.061459,
+      12.618149,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Carceri İnziva Yeri",
+      43.063063,
+      12.652098,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Assisi Roma Forumu",
+      43.071333,
+      12.614141,
+      "Müze · Aziz Francesco Bazilikası ile arası yürüyerek 800 m."
+     ],
+     [
+      "San Pietro Kilisesi, Assisi",
+      43.071461,
+      12.608526,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 440 m."
+     ],
+     [
+      "Yeni Kilise, Assisi",
+      43.070434,
+      12.615309,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 970 m."
+     ],
+     [
+      "Propertius’un Evi",
+      43.069618,
+      12.614646,
+      "Tarihî kalıntılar · Aziz Francesco Bazilikası ile arası yürüyerek 920 m."
+     ],
+     [
+      "Assisi Resim Galerisi",
+      43.073109,
+      12.609099,
+      "Müze · Aziz Francesco Bazilikası ile arası yürüyerek 330 m."
+     ],
+     [
+      "Halk Kulesi, Assisi",
+      43.071367,
+      12.614642,
+      "Tarihî yapı · Aziz Francesco Bazilikası ile arası yürüyerek 840 m."
+     ],
+     [
+      "Bellek Müzesi, Assisi",
+      43.069486,
+      12.614302,
+      "Müze · Aziz Francesco Bazilikası ile arası yürüyerek 930 m."
+     ],
+     [
+      "Assisi Roma Amfitiyatrosu",
+      43.071067,
+      12.620445,
+      "Tarihî kalıntılar · Aziz Francesco Bazilikası ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Villa Fidelia, Spello",
+      42.999326,
+      12.663753,
+      "Tarihî yapı · Aziz Francesco Bazilikası ile arası arabayla 11,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Trattoria Pallotta",
+      43.071022,
+      12.614808,
+      "Restoran · Aziz Francesco Bazilikası ile arası yürüyerek 880 m."
+     ],
+     [
+      "Ristorante Medioevo",
+      43.070382,
+      12.614944,
+      "Restoran · Aziz Francesco Bazilikası ile arası yürüyerek 960 m."
+     ],
+     [
+      "Trattoria Da Erminio",
+      43.071009,
+      12.618078,
+      "Restoran · Aziz Francesco Bazilikası ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "A casa di Bacco",
+      43.07135,
+      12.612701,
+      "Restoran · Aziz Francesco Bazilikası ile arası yürüyerek 680 m."
+     ],
+     [
+      "La Rocca",
+      43.071771,
+      12.618639,
+      "Restoran · Aziz Francesco Bazilikası ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Piazzetta di Agnese",
+      43.070136,
+      12.615825,
+      "Kafe · Aziz Francesco Bazilikası ile arası yürüyerek 990 m."
+     ],
+     [
+      "Cibò",
+      43.069577,
+      12.616935,
+      "Kafe · Aziz Francesco Bazilikası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "La bottega del pasticciere",
+      43.071288,
+      12.614119,
+      "Fırın · Aziz Francesco Bazilikası ile arası yürüyerek 800 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Marcella Çeşmesi",
+      43.072122,
+      12.610579,
+      "Anıt · Aziz Francesco Bazilikası ile arası yürüyerek 490 m."
+     ],
+     [
+      "Madonna dell’Oliva Şapeli",
+      43.065044,
+      12.622971,
+      "İbadethane · Aziz Francesco Bazilikası ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Aziz Francesco Ormanı",
+      43.077583,
+      12.618421,
+      "Park · Aziz Francesco Bazilikası ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Libreria Fonteviva",
+      43.07255,
+      12.612069,
+      "Kitapçı · Aziz Francesco Bazilikası ile arası yürüyerek 690 m."
+     ],
+     [
+      "Arte Assisi",
+      43.072852,
+      12.607548,
+      "Hediyelik eşya · Aziz Francesco Bazilikası ile arası yürüyerek 260 m."
+     ],
+     [
+      "Assisi Lavanta Bahçesi",
+      43.072716,
+      12.607165,
+      "Hediyelik eşya · Aziz Francesco Bazilikası ile arası yürüyerek 340 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Alghero",
+  "about": "Surları denize inen, hâlâ Katalanca konuşulan Sardinya limanı.",
+  "tour": [
+   "Porta Terra Kulesi",
+   "Alghero Katedrali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Porta Terra Kulesi",
+      40.558519,
+      8.315397,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Alghero Katedrali",
+      40.559015,
+      8.312645,
+      "İbadethane · Porta Terra Kulesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "San Francesco Kilisesi, Alghero",
+      40.558203,
+      8.313928,
+      "İbadethane · Porta Terra Kulesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "San Michele Kilisesi, Alghero",
+      40.557229,
+      8.314409,
+      "İbadethane · Porta Terra Kulesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Mercan Müzesi",
+      40.557164,
+      8.316131,
+      "Müze · Porta Terra Kulesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Alghero Arkeoloji Müzesi",
+      40.557331,
+      8.31416,
+      "Müze · Porta Terra Kulesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Alghero Piskoposluk Müzesi",
+      40.559187,
+      8.313113,
+      "Müze · Porta Terra Kulesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Manno Evi Müzesi",
+      40.559399,
+      8.312051,
+      "Müze · Porta Terra Kulesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Sulis Kulesi",
+      40.5561,
+      8.31517,
+      "Tarihî yapı · Porta Terra Kulesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "San Giovanni Kulesi, Alghero",
+      40.557488,
+      8.315532,
+      "Tarihî yapı · Porta Terra Kulesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Barut Kulesi, Alghero",
+      40.560357,
+      8.311021,
+      "Tarihî yapı · Porta Terra Kulesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Albis Sarayı",
+      40.55932,
+      8.314208,
+      "Tarihî yapı · Porta Terra Kulesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Alghero Kent Tiyatrosu",
+      40.558326,
+      8.313031,
+      "Tarihî yapı · Porta Terra Kulesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Nuraghe di Palmavera",
+      40.594947,
+      8.242824,
+      "Tarihî kalıntılar · Porta Terra Kulesi ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Anghelu Ruju Nekropolü",
+      40.632551,
+      8.326541,
+      "Tarihî kalıntılar · Porta Terra Kulesi ile arası arabayla 9,3 km."
+     ],
+     [
+      "Saint-Exupéry Müzesi, Alghero",
+      40.593655,
+      8.20433,
+      "Müze · Nuraghe di Palmavera ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Valverde Meryem Ana Kilisesi",
+      40.551573,
+      8.396393,
+      "İbadethane · Porta Terra Kulesi ile arası yürüyerek 7,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Al Refettorio",
+      40.558456,
+      8.314613,
+      "Restoran · Porta Terra Kulesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Trattoria Caragol",
+      40.557653,
+      8.31368,
+      "Restoran · Porta Terra Kulesi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Ristorante Lu Furat",
+      40.559019,
+      8.314118,
+      "Restoran · Porta Terra Kulesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Quintilio",
+      40.544078,
+      8.321166,
+      "Restoran · Porta Terra Kulesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "aYo Goloso",
+      40.558572,
+      8.315148,
+      "Restoran · Porta Terra Kulesi ile arası yürüyerek 60 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ciro",
+      40.557614,
+      8.31616,
+      "Fırın · Porta Terra Kulesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Lo Jutge",
+      40.558285,
+      8.315186,
+      "Kafe · Porta Terra Kulesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "The Mill Inn",
+      40.558293,
+      8.313457,
+      "Kafe · Porta Terra Kulesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Gelateria Artigianale Tropic",
+      40.557895,
+      8.315188,
+      "Dondurmacı · Porta Terra Kulesi ile arası yürüyerek 110 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Alghero Surları",
+      40.559914,
+      8.314523,
+      "Tarihî yapı · Porta Terra Kulesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Neptün Mağarası",
+      40.564895,
+      8.160296,
+      "Mağara · Nuraghe di Palmavera ile arası arabayla 14,2 km."
+     ],
+     [
+      "Bombarde Plajı",
+      40.584271,
+      8.25773,
+      "Plaj · Nuraghe di Palmavera ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Maria Pia Plajı",
+      40.587656,
+      8.302989,
+      "Plaj · Porta Terra Kulesi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Lazzaretto Plajı",
+      40.5824,
+      8.247193,
+      "Plaj · Nuraghe di Palmavera ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Giuseppe Manno Bahçeleri",
+      40.559923,
+      8.316602,
+      "Bahçe · Porta Terra Kulesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Tarragona Parkı, Alghero",
+      40.555764,
+      8.319988,
+      "Park · Porta Terra Kulesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Balaguer Tepesi",
+      40.548308,
+      8.320655,
+      "Tepe · Porta Terra Kulesi ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Alghero Kent Pazarı",
+      40.558204,
+      8.316201,
+      "Pazar · Porta Terra Kulesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Libreria-Vineria Cirano",
+      40.558877,
+      8.316049,
+      "Kitapçı · Porta Terra Kulesi ile arası yürüyerek 70 m."
+     ],
+     [
+      "Il Labirinto",
+      40.556783,
+      8.314307,
+      "Kitapçı · Porta Terra Kulesi ile arası yürüyerek 350 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Polignano a Mare",
+  "about": "Beyaz evleri kireçtaşı yarların tepesine dizilmiş Puglia kasabası.",
+  "tour": [
+   "Eski Kapı, Polignano",
+   "Lama Monachile Plajı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eski Kapı, Polignano",
+      40.995496,
+      17.218691,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Pino Pascali Vakfı Müzesi",
+      40.994004,
+      17.228665,
+      "Müze · Eski Kapı, Polignano ile arası yürüyerek 910 m."
+     ],
+     [
+      "Monopoli Katedrali",
+      40.968412,
+      17.114755,
+      "İbadethane · Eski Kapı, Polignano ile arası arabayla 10,0 km."
+     ],
+     [
+      "Amalfililer Kilisesi, Monopoli",
+      40.953359,
+      17.302769,
+      "İbadethane · Monopoli Eski Limanı ile arası yürüyerek 150 m."
+     ],
+     [
+      "San Vito Manastırı, Polignano",
+      41.013319,
+      17.192196,
+      "İbadethane · Eski Kapı, Polignano ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Madonna del Soccorso Kaya Kilisesi",
+      40.951588,
+      17.302362,
+      "İbadethane · Monopoli Eski Limanı ile arası yürüyerek 330 m."
+     ],
+     [
+      "Monopoli Piskoposluk Müzesi",
+      40.95104,
+      17.303412,
+      "Müze · Monopoli Eski Limanı ile arası yürüyerek 420 m."
+     ],
+     [
+      "Franco Anelli Mağara Müzesi",
+      40.87572,
+      17.147853,
+      "Müze · Eski Kapı, Polignano ile arası arabayla 16,8 km."
+     ],
+     [
+      "Acquaviva Kontları Kalesi",
+      40.968665,
+      17.115481,
+      "Müze · Eski Kapı, Polignano ile arası arabayla 10,0 km."
+     ],
+     [
+      "San Domenico Burcu",
+      40.951291,
+      17.301767,
+      "Tarihî yapı · Monopoli Eski Limanı ile arası yürüyerek 500 m."
+     ],
+     [
+      "Incina Kulesi",
+      40.979129,
+      17.257978,
+      "Tarihî yapı · Eski Kapı, Polignano ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Domenico Modugno Heykeli",
+      40.997254,
+      17.217131,
+      "Anıt · Eski Kapı, Polignano ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Terrine cucina familiare",
+      40.994949,
+      17.220001,
+      "Restoran · Eski Kapı, Polignano ile arası yürüyerek 140 m."
+     ],
+     [
+      "Olio su pane",
+      40.995291,
+      17.220636,
+      "Restoran · Eski Kapı, Polignano ile arası yürüyerek 180 m."
+     ],
+     [
+      "La Locanda Picc",
+      40.995687,
+      17.22079,
+      "Restoran · Eski Kapı, Polignano ile arası yürüyerek 220 m."
+     ],
+     [
+      "Bella ’Mbriana",
+      40.996033,
+      17.219145,
+      "Restoran · Eski Kapı, Polignano ile arası yürüyerek 80 m."
+     ],
+     [
+      "Cove - Cliff Restaurant Bar",
+      40.995901,
+      17.217774,
+      "Restoran · Eski Kapı, Polignano ile arası yürüyerek 190 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gran Caffè Comes",
+      40.994838,
+      17.219401,
+      "Kafe · Eski Kapı, Polignano ile arası yürüyerek 130 m."
+     ],
+     [
+      "Caffè Minerva",
+      40.994423,
+      17.219601,
+      "Kafe · Eski Kapı, Polignano ile arası yürüyerek 180 m."
+     ],
+     [
+      "Caruso",
+      40.994844,
+      17.218924,
+      "Dondurmacı · Eski Kapı, Polignano ile arası yürüyerek 90 m."
+     ],
+     [
+      "Caffé dei Serafini",
+      40.996273,
+      17.220175,
+      "Kafe · Eski Kapı, Polignano ile arası yürüyerek 200 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Lama Monachile Plajı",
+      40.996401,
+      17.218146,
+      "Plaj · Eski Kapı, Polignano ile arası yürüyerek 230 m."
+     ],
+     [
+      "Santo Stefano Terası",
+      40.997268,
+      17.219091,
+      "Seyir noktası · Eski Kapı, Polignano ile arası yürüyerek 240 m."
+     ],
+     [
+      "Palazzese Mağarası Terası",
+      40.995963,
+      17.221222,
+      "Seyir noktası · Eski Kapı, Polignano ile arası yürüyerek 260 m."
+     ],
+     [
+      "Pietra Piatta Kayalıkları",
+      40.997471,
+      17.217399,
+      "Seyir noktası · Eski Kapı, Polignano ile arası yürüyerek 370 m."
+     ],
+     [
+      "Kırlangıç Mağarası",
+      41.0,
+      17.210646,
+      "Mağara · Eski Kapı, Polignano ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Castellana Mağaraları",
+      40.876228,
+      17.148496,
+      "Mağara · Eski Kapı, Polignano ile arası arabayla 16,7 km."
+     ],
+     [
+      "Porto Pino Plajı",
+      40.93238,
+      17.327623,
+      "Plaj · Monopoli Eski Limanı ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Monopoli Eski Limanı",
+      40.9539,
+      17.3033,
+      "Seyir noktası · Eski Kapı, Polignano ile arası yürüyerek 9,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ardito Meydanı",
+      40.996896,
+      17.223741,
+      "Seyir noktası · Eski Kapı, Polignano ile arası yürüyerek 530 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Polignano Meyve Pazarı",
+      40.991145,
+      17.22021,
+      "Pazar · Eski Kapı, Polignano ile arası yürüyerek 680 m."
+     ],
+     [
+      "Mondadori",
+      40.951384,
+      17.297049,
+      "Kitapçı · Monopoli Eski Limanı ile arası yürüyerek 680 m."
+     ],
+     [
+      "Salumeria Lepanto",
+      40.94843,
+      17.303373,
+      "Pazar · Monopoli Eski Limanı ile arası yürüyerek 730 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

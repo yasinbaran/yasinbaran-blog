@@ -3454,5 +3454,577 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Xiamen",
+  "about": "Arabasız Gulangyu Adası ve sahil bisiklet yoluyla Çin’in ferah liman kenti.",
+  "tour": [
+   "Güney Putuo Tapınağı",
+   "Denizaşırı Çinliler Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Güney Putuo Tapınağı",
+      24.443582,
+      118.09152,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Hulishan Top Kalesi",
+      24.431541,
+      118.101582,
+      "Tarihî yapı · Güney Putuo Tapınağı ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Gulangyu Piyano Müzesi",
+      24.441302,
+      118.064931,
+      "Müze · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Gulangyu Org Müzesi",
+      24.450126,
+      118.063234,
+      "Müze · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Koxinga Anı Müzesi",
+      24.445358,
+      118.061989,
+      "Müze · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Denizaşırı Çinliler Müzesi",
+      24.444558,
+      118.085306,
+      "Müze · Güney Putuo Tapınağı ile arası yürüyerek 800 m."
+     ],
+     [
+      "Eski İngiliz Konsolosluğu, Gulangyu",
+      24.447897,
+      118.06826,
+      "Tarihî yapı · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Eski Japon Konsolosluğu, Gulangyu",
+      24.447012,
+      118.067853,
+      "Tarihî yapı · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Huang Rongyuan Köşkü",
+      24.446119,
+      118.068373,
+      "Tarihî yapı · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Tan Kah Kee Anı Müzesi",
+      24.572624,
+      118.102397,
+      "Müze · Güney Putuo Tapınağı ile arası arabayla 21,3 km."
+     ],
+     [
+      "Xiamen Bilim ve Teknoloji Müzesi",
+      24.49339,
+      118.103254,
+      "Müze · Güney Putuo Tapınağı ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Çin Plak Müzesi",
+      24.446044,
+      118.068241,
+      "Müze · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Xiamen Balmumu Müzesi",
+      24.447143,
+      118.070163,
+      "Müze · Güney Putuo Tapınağı ile kuş uçuşu yaklaşık 2,2 km mesafede."
+     ],
+     [
+      "Yabancı Eserler Galerisi, Gulangyu",
+      24.454139,
+      118.062396,
+      "Müze · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Gulangyu Tarih ve Kültür Müzesi",
+      24.448133,
+      118.068103,
+      "Müze · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Dazhong Satay Noodles",
+      24.456544,
+      118.072024,
+      "Restoran · Güney Putuo Tapınağı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Zhongran Seafood Restaurant",
+      24.456489,
+      118.069855,
+      "Restoran · Güney Putuo Tapınağı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Yi Xi Shui Chan",
+      24.450028,
+      118.065448,
+      "Restoran · Güney Putuo Tapınağı ile kuş uçuşu yaklaşık 2,7 km mesafede."
+     ],
+     [
+      "Shacha Noodles",
+      24.459815,
+      118.075254,
+      "Restoran · Güney Putuo Tapınağı ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tox Coffee",
+      24.465383,
+      118.074299,
+      "Kafe · Güney Putuo Tapınağı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "C•D Coffee",
+      24.44819,
+      118.067798,
+      "Kafe · Güney Putuo Tapınağı ile kuş uçuşu yaklaşık 2,5 km mesafede."
+     ],
+     [
+      "River’s Cafe",
+      24.452212,
+      118.062689,
+      "Kafe · Güney Putuo Tapınağı ile kuş uçuşu yaklaşık 3,1 km mesafede."
+     ],
+     [
+      "Garden Coffee Shop",
+      24.458904,
+      118.087563,
+      "Kafe · Güney Putuo Tapınağı ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Güneş Işığı Kayası",
+      24.444632,
+      118.062257,
+      "Seyir noktası · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Parlak Ay Bahçesi",
+      24.4439,
+      118.071103,
+      "Bahçe · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Gangzaihou Plajı",
+      24.441942,
+      118.061803,
+      "Plaj · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Baicheng Plajı",
+      24.434017,
+      118.098117,
+      "Plaj · Güney Putuo Tapınağı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Xiamen Panorama Kulesi",
+      24.450268,
+      118.081247,
+      "Seyir noktası · Güney Putuo Tapınağı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Nanputuo Köşkü Seyir Noktası",
+      24.447783,
+      118.094136,
+      "Seyir noktası · Güney Putuo Tapınağı ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Shuzhuang Bahçesi",
+      24.441609,
+      118.064561,
+      "Bahçe · Xiamen’den feribotla Gulangyu Adası’na geçilir."
+     ],
+     [
+      "Sukulent Bahçesi, Xiamen",
+      24.452265,
+      118.096113,
+      "Bahçe · Güney Putuo Tapınağı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Yağmur Ormanı Bahçesi, Xiamen",
+      24.452222,
+      118.092847,
+      "Bahçe · Güney Putuo Tapınağı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Zhongshan Parkı, Xiamen",
+      24.461755,
+      118.084905,
+      "Park · Güney Putuo Tapınağı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Bailuzhou Parkı",
+      24.476852,
+      118.087352,
+      "Park · Güney Putuo Tapınağı ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Demiryolu Kültür Parkı, Xiamen",
+      24.456663,
+      118.088944,
+      "Park · Güney Putuo Tapınağı ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Sekizinci Pazar, Xiamen",
+      24.460957,
+      118.069711,
+      "Pazar · Güney Putuo Tapınağı ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Worm Hole Books",
+      24.445469,
+      118.068223,
+      "Kitapçı · Güney Putuo Tapınağı ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ],
+     [
+      "Since Co. Lee House",
+      24.444664,
+      118.066216,
+      "Hediyelik eşya · Güney Putuo Tapınağı ile kuş uçuşu yaklaşık 2,6 km mesafede."
+     ],
+     [
+      "SM Lifestyle Center",
+      24.502276,
+      118.120062,
+      "Alışveriş merkezi · Güney Putuo Tapınağı ile arası yürüyerek 9,1 km."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Dali",
+  "about": "Erhai Gölü ile Cang Dağı arasında, Bai halkının surlu eski kenti.",
+  "tour": [
+   "Wuhua Kulesi",
+   "Güney Kapısı, Dali"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wuhua Kulesi",
+      25.693905,
+      100.161102,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Üç Pagoda",
+      25.708641,
+      100.146564,
+      "İbadethane · Wuhua Kulesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Chongsheng Tapınağı",
+      25.707351,
+      100.14216,
+      "İbadethane · Wuhua Kulesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Güney Kapısı, Dali",
+      25.690788,
+      100.162677,
+      "Tarihî yapı · Wuhua Kulesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Dali Konfüçyüs Tapınağı",
+      25.69602,
+      100.159042,
+      "İbadethane · Wuhua Kulesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Dali Katolik Kilisesi",
+      25.696066,
+      100.162938,
+      "İbadethane · Wuhua Kulesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Dali Protestan Kilisesi",
+      25.701012,
+      100.157797,
+      "İbadethane · Wuhua Kulesi ile arası yürüyerek 870 m."
+     ],
+     [
+      "Dali Müzesi",
+      25.692402,
+      100.160932,
+      "Müze · Wuhua Kulesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Yita (Tek Pagoda)",
+      25.688202,
+      100.155408,
+      "Tarihî yapı · Wuhua Kulesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Kubilay Han’ın Yunnan Seferi Yazıtı",
+      25.694345,
+      100.148706,
+      "Anıt · Wuhua Kulesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Cangshan Jeoloji Müzesi",
+      25.684561,
+      100.145332,
+      "Müze · Wuhua Kulesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Guanyin Tapınağı, Dali",
+      25.655845,
+      100.181912,
+      "İbadethane · Dehua Yazıtı ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Yılan Kemiği Pagodası",
+      25.616534,
+      100.20373,
+      "Tarihî yapı · Dehua Yazıtı ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Dehua Yazıtı",
+      25.634761,
+      100.19778,
+      "Anıt · Wuhua Kulesi ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Taihe Antik Kenti",
+      25.639092,
+      100.204437,
+      "Tarihî kalıntılar · Dehua Yazıtı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Bai Halkı Müzesi",
+      25.600378,
+      100.23048,
+      "Müze · Dehua Yazıtı ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Yan Ailesi Konağı, Xizhou",
+      25.855434,
+      100.130747,
+      "Müze · Wuhua Kulesi ile arası arabayla 23,1 km."
+     ],
+     [
+      "General Jiang Konağı Müzesi",
+      25.698923,
+      100.159383,
+      "Müze · Wuhua Kulesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Dali Sanat Fabrikası",
+      25.692885,
+      100.164219,
+      "Gezi noktası · Wuhua Kulesi ile arası yürüyerek 440 m."
+     ],
+     [
+      "Bo’ai Kapısı",
+      25.690091,
+      100.160572,
+      "Tarihî yapı · Wuhua Kulesi ile arası yürüyerek 600 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Yang Yu Gin Restaurant",
+      25.692863,
+      100.160384,
+      "Restoran · Wuhua Kulesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Jinshan",
+      25.697258,
+      100.164058,
+      "Restoran · Wuhua Kulesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Tibetan Cafe",
+      25.695351,
+      100.159273,
+      "Restoran · Wuhua Kulesi ile arası yürüyerek 340 m."
+     ],
+     [
+      "De Hoop",
+      25.696857,
+      100.162719,
+      "Restoran · Wuhua Kulesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "One Table Pizza",
+      25.692946,
+      100.164111,
+      "Restoran · Wuhua Kulesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Namaste Indian",
+      25.696473,
+      100.158007,
+      "Restoran · Wuhua Kulesi ile arası yürüyerek 570 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Tang Cafe",
+      25.695061,
+      100.159638,
+      "Kafe · Wuhua Kulesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Blue Gecko Cafe",
+      25.692348,
+      100.158361,
+      "Kafe · Wuhua Kulesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Big Tree Park Café",
+      25.700169,
+      100.159629,
+      "Kafe · Wuhua Kulesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Patio",
+      25.697111,
+      100.163344,
+      "Kafe · Wuhua Kulesi ile arası yürüyerek 580 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Anka Gözü Mağarası",
+      25.675755,
+      100.135369,
+      "Mağara · Wuhua Kulesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Erhai Gölü Tekne İskelesi",
+      25.721642,
+      100.192615,
+      "Seyir noktası · Wuhua Kulesi ile arası yürüyerek 5,0 km."
+     ],
+     [
+      "Yedi Ejder Kızı Gölcükleri",
+      25.660144,
+      100.130295,
+      "Seyir noktası · Wuhua Kulesi ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Cangshan Kapısı, Dali",
+      25.697143,
+      100.155391,
+      "Seyir noktası · Wuhua Kulesi ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Üç Pagoda Yansıma Parkı",
+      25.705018,
+      100.149349,
+      "Park · Wuhua Kulesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Yu’er Parkı",
+      25.699568,
+      100.159979,
+      "Park · Wuhua Kulesi ile arası yürüyerek 770 m."
+     ],
+     [
+      "Tianlong Babu Film Kenti",
+      25.683021,
+      100.14786,
+      "Gezi noktası · Wuhua Kulesi ile arası yürüyerek 2,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Üçüncü Ay Panayırı Alanı",
+      25.693474,
+      100.149036,
+      "Pazar · Wuhua Kulesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Chai Mondo Yaşam Pazarı",
+      25.698543,
+      100.165089,
+      "Pazar · Wuhua Kulesi ile arası yürüyerek 890 m."
+     ],
+     [
+      "Mandarin Books",
+      25.696822,
+      100.158804,
+      "Kitapçı · Wuhua Kulesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Dali Blue",
+      25.697374,
+      100.162338,
+      "Hediyelik eşya · Wuhua Kulesi ile arası yürüyerek 600 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

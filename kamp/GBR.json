@@ -74,5 +74,15 @@
 {"name": "Laleham Camping Club", "kind": "Kamp", "at": [51.40034, -0.49039], "near": {"Windsor": 12.2}, "yol": {"Windsor": 14.1}},
 {"name": "Amerden Caravan Park", "kind": "Karavan", "at": [51.50818, -0.68607], "near": {"Windsor": 6.2}, "yol": {"Windsor": 12.0}},
 {"name": "Hurley Riverside Park", "kind": "Kamp ve karavan", "at": [51.54822, -0.82006], "near": {"Windsor": 16.5}, "yol": {"Windsor": 21.7}},
-{"name": "Chertsey Camping and Caravanning Club Site", "kind": "Kamp ve karavan", "at": [51.39051, -0.48858], "near": {"Windsor": 13.1}, "yol": {"Windsor": 16.1}}
+{"name": "Chertsey Camping and Caravanning Club Site", "kind": "Kamp ve karavan", "at": [51.39051, -0.48858], "near": {"Windsor": 13.1}, "yol": {"Windsor": 16.1}},
+{"name": "Bobby Shafto Caravan Park", "kind": "Karavan", "at": [54.88357, -1.6415], "near": {"Newcastle": 10.2}, "yol": {"Newcastle": 14.2}},
+{"name": "Sandhaven Caravan Site", "kind": "Karavan", "at": [54.99809, -1.41554], "near": {"Newcastle": 12.8}, "yol": {"Newcastle": 19.2}},
+{"name": "Old Hartley Caravan Club", "kind": "Karavan", "at": [55.07583, -1.46404], "near": {"Newcastle": 14.8}, "yol": {"Newcastle": 19.5}},
+{"name": "High Hermitage Caravan Park", "kind": "Kamp", "at": [54.97426, -1.85081], "near": {"Newcastle": 15.2}, "yol": {"Newcastle": 21.8}},
+{"name": "St Andrews Holiday Park", "kind": "Kamp ve karavan", "at": [56.33061, -2.77283], "near": {"St Andrews": 1.7}, "yol": {"St Andrews": 2.4}},
+{"name": "Cairnsmill Caravan Park", "kind": "Karavan", "at": [56.32294, -2.81505], "near": {"St Andrews": 2.3}, "yol": {"St Andrews": 3.0}},
+{"name": "Craigtoun Meadows Holiday Park", "kind": "Karavan", "at": [56.3245, -2.83948], "near": {"St Andrews": 3.3}, "yol": {"St Andrews": 4.0}},
+{"name": "Clayton Caravan Park", "kind": "Karavan", "at": [56.35228, -2.91987], "near": {"St Andrews": 7.8}, "yol": {"St Andrews": 9.7}},
+{"name": "Larick Campsite", "kind": "Kamp ve karavan", "at": [56.44191, -2.8706], "near": {"St Andrews": 12.2}, "yol": {"St Andrews": 18.4}},
+{"name": "Tayport Links Caravan Park", "kind": "Karavan", "at": [56.44427, -2.86947], "near": {"St Andrews": 12.4}, "yol": {"St Andrews": 18.6}}
 ]

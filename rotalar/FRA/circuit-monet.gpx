@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Circuit Monet</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Circuit Monet</name><src>https://www.openstreetmap.org/relation/15060793</src><trkseg>
+<trkpt lat="48.88502" lon="2.15993"/>
+<trkpt lat="48.88499" lon="2.16003"/>
+<trkpt lat="48.88529" lon="2.16236"/>
+<trkpt lat="48.88522" lon="2.16263"/>
+<trkpt lat="48.88555" lon="2.16283"/>
+<trkpt lat="48.88608" lon="2.16246"/>
+<trkpt lat="48.88673" lon="2.16219"/>
+<trkpt lat="48.88732" lon="2.16224"/>
+<trkpt lat="48.88744" lon="2.16210"/>
+<trkpt lat="48.88814" lon="2.16229"/>
+<trkpt lat="48.88822" lon="2.16240"/>
+<trkpt lat="48.88827" lon="2.16229"/>
+<trkpt lat="48.88826" lon="2.16213"/>
+<trkpt lat="48.88833" lon="2.16203"/>
+<trkpt lat="48.88875" lon="2.15969"/>
+<trkpt lat="48.88871" lon="2.15949"/>
+<trkpt lat="48.88840" lon="2.15945"/>
+<trkpt lat="48.88830" lon="2.15961"/>
+<trkpt lat="48.88822" lon="2.16010"/>
+<trkpt lat="48.88803" lon="2.16000"/>
+<trkpt lat="48.88536" lon="2.15816"/>
+<trkpt lat="48.88363" lon="2.15733"/>
+<trkpt lat="48.88209" lon="2.15648"/>
+<trkpt lat="48.87930" lon="2.15478"/>
+<trkpt lat="48.87743" lon="2.15338"/>
+<trkpt lat="48.87643" lon="2.15203"/>
+<trkpt lat="48.87475" lon="2.15006"/>
+<trkpt lat="48.87367" lon="2.14846"/>
+<trkpt lat="48.87188" lon="2.14530"/>
+<trkpt lat="48.87142" lon="2.14410"/>
+<trkpt lat="48.87101" lon="2.14265"/>
+<trkpt lat="48.87082" lon="2.14138"/>
+<trkpt lat="48.87074" lon="2.13978"/>
+<trkpt lat="48.87080" lon="2.13781"/>
+<trkpt lat="48.87100" lon="2.13800"/>
+<trkpt lat="48.87115" lon="2.13801"/>
+<trkpt lat="48.87159" lon="2.13791"/>
+<trkpt lat="48.87210" lon="2.13795"/>
+<trkpt lat="48.87210" lon="2.13785"/>
+<trkpt lat="48.87182" lon="2.13767"/>
+<trkpt lat="48.87117" lon="2.13747"/>
+<trkpt lat="48.86899" lon="2.13735"/>
+<trkpt lat="48.86890" lon="2.13747"/>
+<trkpt lat="48.86879" lon="2.13809"/>
+<trkpt lat="48.86967" lon="2.13796"/>
+</trkseg></trk>
+</gpx>

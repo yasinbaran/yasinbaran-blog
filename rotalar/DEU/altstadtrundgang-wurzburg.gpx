@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Altstadtrundgang Würzburg</name><desc>Büyük bölümü sert zeminli. Başlangıca aynı noktadan ulaşıp tur sonunda oraya dönersin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Altstadtrundgang Würzburg</name><src>https://www.openstreetmap.org/relation/3968140</src><trkseg>
+<trkpt lat="49.79247" lon="9.93640"/>
+<trkpt lat="49.79294" lon="9.93663"/>
+<trkpt lat="49.79352" lon="9.93709"/>
+<trkpt lat="49.79366" lon="9.93717"/>
+<trkpt lat="49.79370" lon="9.93706"/>
+<trkpt lat="49.79395" lon="9.93725"/>
+<trkpt lat="49.79406" lon="9.93695"/>
+<trkpt lat="49.79457" lon="9.93628"/>
+<trkpt lat="49.79599" lon="9.93474"/>
+<trkpt lat="49.79609" lon="9.93470"/>
+<trkpt lat="49.79632" lon="9.93483"/>
+<trkpt lat="49.79670" lon="9.93467"/>
+<trkpt lat="49.79773" lon="9.93514"/>
+<trkpt lat="49.79780" lon="9.93506"/>
+<trkpt lat="49.79775" lon="9.93422"/>
+<trkpt lat="49.79748" lon="9.93356"/>
+<trkpt lat="49.79749" lon="9.93342"/>
+<trkpt lat="49.79763" lon="9.93321"/>
+<trkpt lat="49.79724" lon="9.93103"/>
+<trkpt lat="49.79678" lon="9.93122"/>
+<trkpt lat="49.79482" lon="9.93095"/>
+<trkpt lat="49.79467" lon="9.92921"/>
+<trkpt lat="49.79504" lon="9.92916"/>
+<trkpt lat="49.79591" lon="9.92862"/>
+<trkpt lat="49.79572" lon="9.92718"/>
+<trkpt lat="49.79623" lon="9.92696"/>
+<trkpt lat="49.79631" lon="9.92651"/>
+<trkpt lat="49.79653" lon="9.92614"/>
+<trkpt lat="49.79645" lon="9.92577"/>
+<trkpt lat="49.79486" lon="9.92636"/>
+<trkpt lat="49.79488" lon="9.92672"/>
+<trkpt lat="49.79430" lon="9.92671"/>
+<trkpt lat="49.79338" lon="9.92713"/>
+<trkpt lat="49.79345" lon="9.92750"/>
+<trkpt lat="49.79325" lon="9.92770"/>
+<trkpt lat="49.79324" lon="9.92814"/>
+<trkpt lat="49.79316" lon="9.92819"/>
+<trkpt lat="49.79336" lon="9.93096"/>
+<trkpt lat="49.79303" lon="9.93100"/>
+<trkpt lat="49.79261" lon="9.93123"/>
+<trkpt lat="49.79253" lon="9.93043"/>
+<trkpt lat="49.79186" lon="9.93022"/>
+<trkpt lat="49.79031" lon="9.93078"/>
+<trkpt lat="49.79033" lon="9.93195"/>
+<trkpt lat="49.79077" lon="9.93206"/>
+<trkpt lat="49.79122" lon="9.93196"/>
+<trkpt lat="49.79120" lon="9.93283"/>
+<trkpt lat="49.79070" lon="9.93456"/>
+<trkpt lat="49.79067" lon="9.93495"/>
+<trkpt lat="49.79072" lon="9.93551"/>
+<trkpt lat="49.79086" lon="9.93551"/>
+<trkpt lat="49.79247" lon="9.93640"/>
+</trkseg></trk>
+</gpx>

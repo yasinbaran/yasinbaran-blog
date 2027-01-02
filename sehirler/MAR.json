@@ -1680,5 +1680,207 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Ouarzazate",
+  "about": "Kerpiç kasbahları ve film stüdyolarıyla Sahra’ya açılan Fas kapısı.",
+  "tour": [
+   "Taourirt Kasbahı",
+   "Ouarzazate Sinema Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Taourirt Kasbahı",
+      30.920124,
+      -6.899434,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Amridil Kasbahı",
+      31.0462917,
+      -6.5813007,
+      "Tarihî yapı · Taourirt Kasbahı ile arası arabayla 38,9 km."
+     ],
+     [
+      "Atlas Film Stüdyoları",
+      30.941782,
+      -6.966913,
+      "Gezi noktası · Taourirt Kasbahı ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Ouarzazate Sinema Müzesi",
+      30.921576,
+      -6.900019,
+      "Müze · Taourirt Kasbahı ile arası yürüyerek 220 m."
+     ],
+     [
+      "Aït Ben Haddou Ksarı",
+      31.046436,
+      -7.129,
+      "Tarihî yapı · Taourirt Kasbahı ile arası arabayla 32,2 km."
+     ],
+     [
+      "Aït Ougram Kasbahı",
+      31.046654,
+      -7.129091,
+      "Müze · Aït Ben Haddou Ksarı ile arası yürüyerek 50 m."
+     ],
+     [
+      "Tifoultoute Kasbahı",
+      30.926595,
+      -6.990421,
+      "Tarihî yapı · Taourirt Kasbahı ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Direniş Müzesi, Ouarzazate",
+      30.929908,
+      -6.92016,
+      "Müze · Taourirt Kasbahı ile arası yürüyerek 2,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Kasbah",
+      30.920889,
+      -6.899885,
+      "Restoran · Taourirt Kasbahı ile arası yürüyerek 150 m."
+     ],
+     [
+      "Le Petit Gourmand",
+      30.923701,
+      -6.896262,
+      "Restoran · Taourirt Kasbahı ile arası yürüyerek 590 m."
+     ],
+     [
+      "Accord majeur",
+      30.923507,
+      -6.910283,
+      "Restoran · Taourirt Kasbahı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "La Grilla",
+      30.926015,
+      -6.910301,
+      "Restoran · Taourirt Kasbahı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Galas Café Restaurant",
+      30.920362,
+      -6.912248,
+      "Restoran · Taourirt Kasbahı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Jardin des Aromes",
+      30.920242,
+      -6.915414,
+      "Restoran · Taourirt Kasbahı ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Valencia",
+      30.928107,
+      -6.89996,
+      "Kafe · Taourirt Kasbahı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Amaziz",
+      30.927529,
+      -6.904449,
+      "Kafe · Taourirt Kasbahı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Pâtisserie CTM",
+      30.920539,
+      -6.911792,
+      "Fırın · Taourirt Kasbahı ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Café Tamda",
+      30.920565,
+      -6.914765,
+      "Kafe · Taourirt Kasbahı ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "El Mansour Eddahbi Baraj Gölü",
+      30.912477,
+      -6.759944,
+      "Seyir noktası · Taourirt Kasbahı ile arası arabayla 25,1 km."
+     ],
+     [
+      "Aït Ben Haddou Seyir Noktası",
+      31.040138,
+      -7.127023,
+      "Seyir noktası · Aït Ben Haddou Ksarı ile arası yürüyerek 870 m."
+     ],
+     [
+      "Fint Vahası",
+      30.8210563,
+      -6.949417,
+      "Seyir noktası · Taourirt Kasbahı ile arası arabayla 16,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ouarzazate Açık Alan Parkı",
+      30.929317,
+      -6.884815,
+      "Park · Taourirt Kasbahı ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ouarzazate Merkez Pazarı",
+      30.921196,
+      -6.915401,
+      "Pazar · Taourirt Kasbahı ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Rabab Bazaar",
+      30.920216,
+      -6.915168,
+      "Pazar · Taourirt Kasbahı ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Poterie et Produits de Roses",
+      30.926406,
+      -6.92556,
+      "Hediyelik eşya · Taourirt Kasbahı ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Ouarzazate Haftalık Pazarı",
+      30.936031,
+      -6.935245,
+      "Pazar · Taourirt Kasbahı ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

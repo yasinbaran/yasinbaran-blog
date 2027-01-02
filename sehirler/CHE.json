@@ -2044,5 +2044,535 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Grindelwald",
+  "about": "Eiger’in kuzey duvarının dibinde, Jungfraujoch trenine binilen dağ köyü.",
+  "tour": [
+   "Grindelwald Köy Kilisesi",
+   "Grindelwald Buzul Boğazı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grindelwald Köy Kilisesi",
+      46.624815,
+      8.045735,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jungfraujoch Buz Sarayı",
+      46.54793,
+      7.981111,
+      "Tarihî yapı · Grindelwald’dan trenle çıkılır."
+     ],
+     [
+      "Grindelwald Yöre Müzesi",
+      46.624972,
+      8.046226,
+      "Müze · Grindelwald Köy Kilisesi ile arası yürüyerek 40 m."
+     ],
+     [
+      "Lauterbrunnen Vadi Müzesi",
+      46.593368,
+      7.909096,
+      "Müze · Staubbach Şelalesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Schynige Platte Demiryolu",
+      46.652305,
+      7.911138,
+      "Müze · Wilderswil’den trenle çıkılır."
+     ],
+     [
+      "Eiger Kuzey Duvarı Sergisi",
+      46.578798,
+      7.968047,
+      "Gezi noktası · Staubbach Şelalesi ile kuş uçuşu yaklaşık 4,9 km mesafede."
+     ],
+     [
+      "Ringgenberg Kalesi Kalıntısı",
+      46.700958,
+      7.896823,
+      "Tarihî yapı · Staubbach Şelalesi ile arası arabayla 16,1 km."
+     ],
+     [
+      "Mürren Kilisesi",
+      46.561252,
+      7.895264,
+      "İbadethane · Stechelberg’den teleferikle çıkılır."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Berghaus Bäregg",
+      46.600454,
+      8.060039,
+      "Restoran · Grindelwald Köy Kilisesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Barrys Restaurant",
+      46.62341,
+      8.038182,
+      "Restoran · Grindelwald Köy Kilisesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Bergrestaurant Bort",
+      46.64641,
+      8.052309,
+      "Restoran · Grindelwald Köy Kilisesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Golden India",
+      46.624477,
+      8.043234,
+      "Restoran · Grindelwald Köy Kilisesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Pfingstegg",
+      46.617553,
+      8.056633,
+      "Restoran · Grindelwald Köy Kilisesi ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café 3692",
+      46.629582,
+      8.038813,
+      "Kafe · Grindelwald Köy Kilisesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Lindt",
+      46.624791,
+      8.019311,
+      "Şekerleme dükkânı · Grindelwald Köy Kilisesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Swiss Chocolate Chalet",
+      46.62451,
+      8.034312,
+      "Şekerleme dükkânı · Grindelwald Köy Kilisesi ile arası yürüyerek 990 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "First Uçurum Yürüyüşü",
+      46.659897,
+      8.053343,
+      "Seyir noktası · Grindelwald’dan teleferikle çıkılır."
+     ],
+     [
+      "Staubbach Şelalesi",
+      46.589776,
+      7.905429,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası arabayla 17,3 km."
+     ],
+     [
+      "Trümmelbach Şelaleleri",
+      46.570006,
+      7.913207,
+      "Seyir noktası · Staubbach Şelalesi ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Männlichen",
+      46.612913,
+      7.942419,
+      "Seyir noktası · Grindelwald’dan teleferikle çıkılır."
+     ],
+     [
+      "Giessbach Şelaleleri",
+      46.733552,
+      8.023823,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası arabayla 33,3 km."
+     ],
+     [
+      "Rosenlaui Buzul Boğazı",
+      46.677285,
+      8.157927,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası arabayla 56,7 km."
+     ],
+     [
+      "Abbach Şelalesi",
+      46.639536,
+      8.012645,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Aellfluh Seyir Noktası",
+      46.635025,
+      8.026383,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Leiterhorn Seyir Noktası",
+      46.620654,
+      7.913947,
+      "Tepe · Staubbach Şelalesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Bachläger Şelalesi",
+      46.65633,
+      8.045716,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Grindelwald Mermer Ocağı",
+      46.613917,
+      8.04919,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Daube Seyir Noktası",
+      46.656087,
+      7.907013,
+      "Seyir noktası · Schynige Platte durağından patikayla yürünür."
+     ],
+     [
+      "Jungfraujoch",
+      46.547579,
+      7.978974,
+      "Seyir noktası · Grindelwald’dan trenle çıkılır."
+     ],
+     [
+      "Bachalpsee Gölü",
+      46.669581,
+      8.020953,
+      "Seyir noktası · First teleferik durağından patikayla yürünür."
+     ],
+     [
+      "Grindelwald Buzul Boğazı",
+      46.613296,
+      8.048079,
+      "Seyir noktası · Grindelwald Köy Kilisesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Kleine Scheidegg",
+      46.585246,
+      7.961313,
+      "Seyir noktası · Grindelwald’dan trenle çıkılır."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pfingstegg Yaz Kızağı",
+      46.617188,
+      8.05697,
+      "Gezi noktası · Grindelwald’dan teleferikle çıkılır."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grand Bazar",
+      46.623905,
+      8.036149,
+      "Hediyelik eşya · Grindelwald Köy Kilisesi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Top of Europe Shop",
+      46.624706,
+      8.018866,
+      "Hediyelik eşya · Grindelwald Köy Kilisesi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Trudi’s Bazar",
+      46.595976,
+      7.907578,
+      "Hediyelik eşya · Staubbach Şelalesi ile arası yürüyerek 910 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "St. Gallen",
+  "about": "Barok manastır kütüphanesi ve oymalı cumbalı evleriyle Doğu İsviçre kenti.",
+  "tour": [
+   "St. Gallen Katedrali",
+   "St. Gallen Sanat Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St. Gallen Katedrali",
+      47.423144,
+      9.376722,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St. Gallen Manastır Kütüphanesi",
+      47.422749,
+      9.37646,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "St. Gallen Tekstil Müzesi",
+      47.423386,
+      9.373591,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "St. Gallen Sanat Müzesi",
+      47.427792,
+      9.381591,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 760 m."
+     ],
+     [
+      "St. Gallen Kültür Müzesi",
+      47.428683,
+      9.383204,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 920 m."
+     ],
+     [
+      "St. Gallen Doğa Müzesi",
+      47.439482,
+      9.408716,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "St. Laurenzen Kilisesi",
+      47.42437,
+      9.37707,
+      "İbadethane · St. Gallen Katedrali ile arası yürüyerek 170 m."
+     ],
+     [
+      "St. Mangen Kilisesi",
+      47.427703,
+      9.376161,
+      "İbadethane · St. Gallen Katedrali ile arası yürüyerek 560 m."
+     ],
+     [
+      "Karl Kapısı",
+      47.423584,
+      9.378966,
+      "Tarihî yapı · St. Gallen Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Lokremise Kültür Merkezi",
+      47.421599,
+      9.366021,
+      "Gezi noktası · St. Gallen Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Open Art Museum",
+      47.419659,
+      9.367108,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 930 m."
+     ],
+     [
+      "St. Gallen Sinagogu",
+      47.422357,
+      9.372681,
+      "İbadethane · St. Gallen Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "Appenzell Halk Kültürü Müzesi",
+      47.372914,
+      9.344609,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 7,4 km."
+     ],
+     [
+      "Appenzell Müzesi",
+      47.330891,
+      9.409855,
+      "Müze · St. Gallen Katedrali ile arası arabayla 16,7 km."
+     ],
+     [
+      "Arbon Kalesi Müzesi",
+      47.515882,
+      9.436651,
+      "Müze · St. Gallen Katedrali ile arası arabayla 15,5 km."
+     ],
+     [
+      "Saurer Kamyon Müzesi",
+      47.517347,
+      9.437661,
+      "Müze · St. Gallen Katedrali ile arası arabayla 15,9 km."
+     ],
+     [
+      "St. Gallen Sanat Salonu",
+      47.419873,
+      9.367748,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 890 m."
+     ],
+     [
+      "Henry Dunant Müzesi",
+      47.443316,
+      9.531332,
+      "Müze · St. Gallen Katedrali ile arası arabayla 16,2 km."
+     ],
+     [
+      "Bira Şişesi Müzesi",
+      47.430297,
+      9.379015,
+      "Müze · St. Gallen Katedrali ile arası yürüyerek 990 m."
+     ],
+     [
+      "St. Gallen Tiyatrosu",
+      47.426938,
+      9.380557,
+      "Gezi noktası · St. Gallen Katedrali ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Restaurant am Gallusplatz",
+      47.42288,
+      9.375759,
+      "Restoran · St. Gallen Katedrali ile arası yürüyerek 90 m."
+     ],
+     [
+      "Wirtshaus Bären",
+      47.395831,
+      9.320932,
+      "Restoran · St. Gallen Katedrali ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Gasthaus zum Gupf",
+      47.43053,
+      9.491162,
+      "Restoran · St. Gallen Katedrali ile arası arabayla 13,7 km."
+     ],
+     [
+      "Neue Blumenau",
+      47.494227,
+      9.353132,
+      "Restoran · St. Gallen Katedrali ile arası yürüyerek 9,2 km."
+     ],
+     [
+      "Bierfalken",
+      47.424956,
+      9.377258,
+      "Restoran · St. Gallen Katedrali ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Blum Kaffee",
+      47.424666,
+      9.378411,
+      "Kafe · St. Gallen Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "SOMA",
+      47.424691,
+      9.376709,
+      "Kafe · St. Gallen Katedrali ile arası yürüyerek 180 m."
+     ],
+     [
+      "Confiserie Scherrer",
+      47.424239,
+      9.376665,
+      "Kafe · St. Gallen Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Cafe Olé",
+      47.424774,
+      9.377434,
+      "Kafe · St. Gallen Katedrali ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Appenzell Peynir Evi",
+      47.373391,
+      9.344706,
+      "Seyir noktası · St. Gallen Katedrali ile arası yürüyerek 7,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Drei Weieren Göletleri",
+      47.421498,
+      9.387474,
+      "Park · St. Gallen Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Peter ve Paul Yaban Hayatı Parkı",
+      47.448538,
+      9.389012,
+      "Hayvanat bahçesi · St. Gallen Katedrali ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "St. Gallen Botanik Bahçesi",
+      47.440455,
+      9.407354,
+      "Bahçe · St. Gallen Katedrali ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Kent Parkı, St. Gallen",
+      47.427728,
+      9.382379,
+      "Park · St. Gallen Katedrali ile arası yürüyerek 800 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Buchhandlung zur Rose",
+      47.423485,
+      9.375841,
+      "Kitapçı · St. Gallen Katedrali ile arası yürüyerek 80 m."
+     ],
+     [
+      "’s Fachl",
+      47.423971,
+      9.375854,
+      "Hediyelik eşya · St. Gallen Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "Sprüngli",
+      47.424185,
+      9.375442,
+      "Şekerleme dükkânı · St. Gallen Katedrali ile arası yürüyerek 220 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

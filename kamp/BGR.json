@@ -16,5 +16,7 @@
 {"name": "Zlatna ribka", "kind": "Kamp", "at": [42.40756, 27.67296], "near": {"Burgaz": 19.0}, "yol": {"Burgaz": 32.1}},
 {"name": "Ofşor kamp Sozopol", "kind": "Kamp", "at": [42.4078, 27.6639], "near": {"Burgaz": 18.3}, "yol": {"Burgaz": 33.4}},
 {"name": "Kamping \"Aheloy\"", "kind": "Kamp", "at": [42.63288, 27.63887], "near": {"Burgaz": 20.3, "Nesebır": 8.2}, "yol": {"Burgaz": 26.0, "Nesebır": 9.8}},
-{"name": "Nomad camp", "kind": "Kamp", "at": [42.64368, 27.6816], "near": {"Burgaz": 23.6, "Nesebır": 4.5}, "yol": {"Burgaz": 32.3, "Nesebır": 5.4}}
+{"name": "Nomad camp", "kind": "Kamp", "at": [42.64368, 27.6816], "near": {"Burgaz": 23.6, "Nesebır": 4.5}, "yol": {"Burgaz": 32.3, "Nesebır": 5.4}},
+{"name": "Camping Between the Mountains", "kind": "Kamp ve karavan", "at": [41.82223, 23.4707], "near": {"Bansko": 1.8}, "yol": {"Bansko": 2.5}},
+{"name": "Camping Spa Vita Springs", "kind": "Kamp ve karavan", "at": [41.86955, 23.51391], "near": {"Bansko": 4.6}, "yol": {"Bansko": 5.1}}
 ]

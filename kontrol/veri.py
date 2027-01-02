@@ -84,7 +84,8 @@ def guides():
 
 
 # Şehrin asıl gezilme nedeni olan, bilerek eklenmiş uzak duraklar.
-UZAK = {'Terra Nostra Parkı', 'Akdamar Kilisesi', 'Hoşap Kalesi', 'Garmravank Manastırı', 'Akdamar Seyir Terası', 'Stony Point Penguen Kolonisi', 'San José del Cabo Misyonu', 'San José Lagünü',
+UZAK = {'Beyaz Kum Tepeleri', 'Molivos Kalesi', 'Vareltzidena Konağı', 'Limonos Manastırı', 'Klopedi Tapınağı Kalıntıları', 'Molivos Osmanlı Hamamı', 'Kremasti Köprüsü', 'Myrsiniotissa Manastırı', 'Petra Meryem Ana Kilisesi', 'Molivos Seyir Noktası', 'Molivos Plajı', 'Vatera Plajı', 'Amridil Kasbahı', 'Mesa Kemeri', 'Grand View Noktası', 'Maligne Gölü Dağ Evi', 'Maligne Gölü', 'Keçiler ve Buzullar Seyir Noktası', 'Bald Hills Zirvesi', 'Miette Kaplıcaları', 'Hemis Manastırı',
+        'Terra Nostra Parkı', 'Akdamar Kilisesi', 'Hoşap Kalesi', 'Garmravank Manastırı', 'Akdamar Seyir Terası', 'Stony Point Penguen Kolonisi', 'San José del Cabo Misyonu', 'San José Lagünü',
         'Jerome Eyalet Tarih Parkı', 'Antelope Adası', 'Peggy’s Cove Feneri', 'Harran', 'Ani Harabeleri', 'Sümela Manastırı', 'Çatalhöyük', 'Akumal Plajı', 'Tianmen Dağı', 'Kefalos Köyü',
         'Agios Stefanos Plajı ve Bazilikası', 'Khao Sam Roi Yot Millî Parkı', 'Laoshan Dağı', 'Desierto Gölü', 'Padar Adası Seyir Noktası',
         'Pembe Plaj, Komodo', 'Komodo Adası, Loh Liang', 'Gili Lawa Seyir Noktası', 'Batu Bolong Dalış Noktası', 'Komodo Millî Parkı'}

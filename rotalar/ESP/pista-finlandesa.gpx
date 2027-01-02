@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Pista Finlandesa</name><desc>Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Pista Finlandesa</name><src>https://www.openstreetmap.org/relation/2444749</src><trkseg>
+<trkpt lat="43.37221" lon="-5.85962"/>
+<trkpt lat="43.37320" lon="-5.86128"/>
+<trkpt lat="43.37424" lon="-5.86171"/>
+<trkpt lat="43.37510" lon="-5.86271"/>
+<trkpt lat="43.37566" lon="-5.86325"/>
+<trkpt lat="43.37627" lon="-5.86344"/>
+<trkpt lat="43.37654" lon="-5.86326"/>
+<trkpt lat="43.37661" lon="-5.86300"/>
+<trkpt lat="43.37643" lon="-5.86219"/>
+<trkpt lat="43.37628" lon="-5.86066"/>
+<trkpt lat="43.37619" lon="-5.85918"/>
+<trkpt lat="43.37623" lon="-5.85872"/>
+<trkpt lat="43.37636" lon="-5.85845"/>
+<trkpt lat="43.37654" lon="-5.85832"/>
+<trkpt lat="43.37711" lon="-5.85835"/>
+<trkpt lat="43.37733" lon="-5.85820"/>
+<trkpt lat="43.37814" lon="-5.85599"/>
+<trkpt lat="43.37807" lon="-5.85556"/>
+<trkpt lat="43.37762" lon="-5.85503"/>
+<trkpt lat="43.37753" lon="-5.85484"/>
+<trkpt lat="43.37728" lon="-5.85359"/>
+<trkpt lat="43.37731" lon="-5.85298"/>
+<trkpt lat="43.37777" lon="-5.85174"/>
+<trkpt lat="43.37795" lon="-5.85158"/>
+<trkpt lat="43.37842" lon="-5.85147"/>
+<trkpt lat="43.37856" lon="-5.85130"/>
+<trkpt lat="43.37867" lon="-5.85087"/>
+<trkpt lat="43.37869" lon="-5.85029"/>
+<trkpt lat="43.37879" lon="-5.84984"/>
+<trkpt lat="43.37902" lon="-5.84924"/>
+<trkpt lat="43.37919" lon="-5.84758"/>
+<trkpt lat="43.37931" lon="-5.84722"/>
+<trkpt lat="43.37943" lon="-5.84704"/>
+<trkpt lat="43.37982" lon="-5.84702"/>
+<trkpt lat="43.38002" lon="-5.84687"/>
+<trkpt lat="43.38049" lon="-5.84600"/>
+<trkpt lat="43.38066" lon="-5.84609"/>
+<trkpt lat="43.38052" lon="-5.84591"/>
+<trkpt lat="43.38054" lon="-5.84578"/>
+<trkpt lat="43.38058" lon="-5.84586"/>
+<trkpt lat="43.38089" lon="-5.84562"/>
+<trkpt lat="43.38181" lon="-5.84537"/>
+<trkpt lat="43.38186" lon="-5.84524"/>
+<trkpt lat="43.38188" lon="-5.84442"/>
+<trkpt lat="43.38206" lon="-5.84406"/>
+<trkpt lat="43.38205" lon="-5.84399"/>
+</trkseg></trk>
+</gpx>

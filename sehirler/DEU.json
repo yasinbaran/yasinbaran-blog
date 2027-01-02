@@ -4998,5 +4998,839 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Würzburg",
+  "about": "Tiepolo’nun dev tavanlı sarayı, şarap bağları ve tepe kalesiyle Romantik Yol’un başlangıcı.",
+  "tour": [
+   "Würzburg Katedrali",
+   "Würzburg Sarayı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Würzburg Katedrali",
+      49.793406,
+      9.932353,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Würzburg Sarayı",
+      49.792764,
+      9.938833,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Marienberg Kalesi",
+      49.789733,
+      9.920299,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Eski Main Köprüsü",
+      49.792999,
+      9.925979,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Käppele Kilisesi",
+      49.784319,
+      9.921981,
+      "İbadethane · Würzburg Katedrali ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Neumünster Kilisesi",
+      49.793917,
+      9.931607,
+      "İbadethane · Würzburg Katedrali ile arası yürüyerek 90 m."
+     ],
+     [
+      "Meryem Ana Şapeli, Würzburg",
+      49.794837,
+      9.929517,
+      "İbadethane · Würzburg Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "Falkenhaus (Şahin Evi)",
+      49.795021,
+      9.930183,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 340 m."
+     ],
+     [
+      "Saray Kilisesi, Würzburg",
+      49.792226,
+      9.938045,
+      "İbadethane · Würzburg Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Grafeneckart Belediye Kulesi",
+      49.793492,
+      9.928463,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Eski Vinç, Würzburg",
+      49.795951,
+      9.926159,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 720 m."
+     ],
+     [
+      "Franken Müzesi",
+      49.789914,
+      9.917663,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Kulturspeicher Müzesi",
+      49.801212,
+      9.922577,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Katedral Müzesi, Würzburg",
+      49.793655,
+      9.931587,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 70 m."
+     ],
+     [
+      "Martin von Wagner Müzesi",
+      49.792147,
+      9.938743,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 590 m."
+     ],
+     [
+      "Röntgen Anı Odaları",
+      49.800064,
+      9.930852,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Siebold Müzesi, Würzburg",
+      49.793703,
+      9.894374,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Shalom Europa Yahudi Müzesi",
+      49.789987,
+      9.945788,
+      "Müze · Würzburg Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Veitshöchheim Sarayı",
+      49.831695,
+      9.874648,
+      "Tarihî yapı · Würzburg Katedrali ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Fransisken Kilisesi, Würzburg",
+      49.791313,
+      9.930889,
+      "İbadethane · Würzburg Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "Mainfranken Tiyatrosu",
+      49.79524,
+      9.936825,
+      "Gezi noktası · Würzburg Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Juliusspital Şarap Mahzeni",
+      49.80258,
+      9.923037,
+      "Gezi noktası · Würzburg Katedrali ile arası yürüyerek 1,6 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Weinhaus Spielberg",
+      49.758484,
+      9.982003,
+      "Restoran · Würzburg Katedrali ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Schloss Steinburg",
+      49.806188,
+      9.914013,
+      "Restoran · Würzburg Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Bistro Mars",
+      49.78786,
+      9.923265,
+      "Restoran · Würzburg Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Lenz",
+      49.795046,
+      9.934657,
+      "Restoran · Würzburg Katedrali ile arası yürüyerek 280 m."
+     ],
+     [
+      "Schönborn",
+      49.794649,
+      9.930012,
+      "Restoran · Würzburg Katedrali ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Teewicht",
+      49.792824,
+      9.929876,
+      "Kafe · Würzburg Katedrali ile arası yürüyerek 260 m."
+     ],
+     [
+      "Ciao Jetë",
+      49.793036,
+      9.930876,
+      "Kafe · Würzburg Katedrali ile arası yürüyerek 160 m."
+     ],
+     [
+      "il buon gelato",
+      49.795333,
+      9.933824,
+      "Dondurmacı · Würzburg Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Lavazza",
+      49.794005,
+      9.930095,
+      "Kafe · Würzburg Katedrali ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Frankenwarte Kulesi",
+      49.781819,
+      9.90691,
+      "Seyir noktası · Würzburg Katedrali ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Würzburg Şarap Terası (terroir f)",
+      49.807632,
+      9.931195,
+      "Seyir noktası · Würzburg Katedrali ile arası yürüyerek 2,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ring Parkı, Würzburg",
+      49.793637,
+      9.938107,
+      "Park · Würzburg Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Würzburg Botanik Bahçesi",
+      49.764958,
+      9.93156,
+      "Bahçe · Würzburg Katedrali ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Lusam Bahçesi",
+      49.794118,
+      9.93167,
+      "Bahçe · Würzburg Katedrali ile arası yürüyerek 140 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Yeşil Pazar, Würzburg",
+      49.794327,
+      9.929269,
+      "Pazar · Würzburg Katedrali ile arası yürüyerek 380 m."
+     ],
+     [
+      "Osthoff",
+      49.794221,
+      9.932067,
+      "Kitapçı · Würzburg Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "Hugendubel",
+      49.794325,
+      9.931176,
+      "Kitapçı · Würzburg Katedrali ile arası yürüyerek 210 m."
+     ],
+     [
+      "Kerzen Jakob",
+      49.794719,
+      9.929554,
+      "Hediyelik eşya · Würzburg Katedrali ile arası yürüyerek 340 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Konstanz",
+  "about": "İsviçre sınırında, çiçek adası Mainau’ya komşu göl kenti.",
+  "tour": [
+   "Konstanz Katedrali",
+   "Imperia Heykeli"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Konstanz Katedrali",
+      47.663956,
+      9.176071,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Konzil Binası",
+      47.660956,
+      9.178188,
+      "Tarihî yapı · Konstanz Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Meersburg Kalesi",
+      47.693855,
+      9.27072,
+      "Tarihî yapı · Konstanz’tan feribotla Meersburg’a geçilir."
+     ],
+     [
+      "Yeni Saray, Meersburg",
+      47.693592,
+      9.272045,
+      "Tarihî yapı · Konstanz’tan feribotla Meersburg’a geçilir."
+     ],
+     [
+      "Rosgarten Müzesi",
+      47.65979,
+      9.174765,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 560 m."
+     ],
+     [
+      "Jan Hus Evi",
+      47.658897,
+      9.170944,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 710 m."
+     ],
+     [
+      "Wessenberg Galerisi",
+      47.663305,
+      9.175074,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 130 m."
+     ],
+     [
+      "Baden-Württemberg Arkeoloji Müzesi",
+      47.667882,
+      9.17922,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 670 m."
+     ],
+     [
+      "Konstanz Gölü Doğa Müzesi",
+      47.657108,
+      9.180583,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Ren Kapısı Kulesi",
+      47.666008,
+      9.177411,
+      "Tarihî yapı · Konstanz Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Laube Çeşmesi",
+      47.66304,
+      9.172803,
+      "Anıt · Konstanz Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Kazıklı Evler Müzesi",
+      47.726147,
+      9.228184,
+      "Müze · Droste Müzesi, Meersburg ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Birnau Bazilikası",
+      47.746172,
+      9.219251,
+      "İbadethane · Droste Müzesi, Meersburg ile arası yürüyerek 8,1 km."
+     ],
+     [
+      "Droste Müzesi, Meersburg",
+      47.694496,
+      9.27539,
+      "Müze · Konstanz’tan feribotla Meersburg’a geçilir."
+     ],
+     [
+      "Zeplin Müzesi, Meersburg",
+      47.693982,
+      9.271503,
+      "Müze · Konstanz’tan feribotla Meersburg’a geçilir."
+     ],
+     [
+      "Vineum Şarap Müzesi",
+      47.693833,
+      9.273152,
+      "Müze · Konstanz’tan feribotla Meersburg’a geçilir."
+     ],
+     [
+      "Göl Müzesi, Kreuzlingen",
+      47.648819,
+      9.18908,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Konstanz Karnaval Müzesi",
+      47.665988,
+      9.177425,
+      "Müze · Konstanz Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Meersburg Saray Değirmeni",
+      47.693964,
+      9.271315,
+      "Tarihî yapı · Konstanz’tan feribotla Meersburg’a geçilir."
+     ],
+     [
+      "Imperia Heykeli",
+      47.66075,
+      9.181109,
+      "Anıt · Konstanz Katedrali ile arası yürüyerek 700 m."
+     ],
+     [
+      "Aziz Georg Kilisesi, Reichenau",
+      47.689273,
+      9.082017,
+      "İbadethane · Konstanz Katedrali ile arası yürüyerek 9,0 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tavernaa Pan",
+      47.661604,
+      9.175249,
+      "Restoran · Konstanz Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Burghof",
+      47.75592,
+      9.120126,
+      "Restoran · Konstanz Katedrali ile arası arabayla 14,0 km."
+     ],
+     [
+      "Heinrich",
+      47.662486,
+      9.175115,
+      "Restoran · Konstanz Katedrali ile arası yürüyerek 200 m."
+     ],
+     [
+      "La Piazza",
+      47.660716,
+      9.177451,
+      "Restoran · Konstanz Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Schiff",
+      47.674721,
+      9.017552,
+      "Restoran · Konstanz Katedrali ile arası arabayla 13,2 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Die Eisbar",
+      47.661589,
+      9.174253,
+      "Dondurmacı · Konstanz Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Frida & Fred",
+      47.662094,
+      9.174228,
+      "Kafe · Konstanz Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "helga",
+      47.661176,
+      9.174845,
+      "Kafe · Konstanz Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Voglhaus",
+      47.661222,
+      9.174234,
+      "Kafe · Konstanz Katedrali ile arası yürüyerek 370 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Konstanz Dönme Dolabı",
+      47.656604,
+      9.178101,
+      "Seyir noktası · Konstanz Katedrali ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Mainau Büyük Dük Terası",
+      47.705213,
+      9.194795,
+      "Bahçe · Konstanz Katedrali ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Mainau Çiçekli Su Merdiveni",
+      47.703132,
+      9.19935,
+      "Bahçe · Konstanz Katedrali ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Mainau Arboretumu",
+      47.70474,
+      9.196919,
+      "Bahçe · Konstanz Katedrali ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Kent Bahçesi, Konstanz",
+      47.662266,
+      9.178688,
+      "Park · Konstanz Katedrali ile arası yürüyerek 450 m."
+     ],
+     [
+      "Mainau Adası",
+      47.706249,
+      9.191556,
+      "Bahçe · Konstanz Katedrali ile arası yürüyerek 6,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Osiander",
+      47.660369,
+      9.174348,
+      "Kitapçı · Konstanz Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Zur Schwarzen Geiss",
+      47.661173,
+      9.173118,
+      "Kitapçı · Konstanz Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Konstanzer Bücherschiff",
+      47.660887,
+      9.17292,
+      "Kitapçı · Konstanz Katedrali ile arası yürüyerek 460 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Weimar",
+  "about": "Goethe ile Schiller’in evi, Bauhaus’un doğduğu küçük kültür başkenti.",
+  "tour": [
+   "Goethe’nin Evi",
+   "Schiller’in Evi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Goethe’nin Evi",
+      50.977515,
+      11.328664,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Goethe Ulusal Müzesi",
+      50.977564,
+      11.328743,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 10 m."
+     ],
+     [
+      "Schiller’in Evi",
+      50.979132,
+      11.327856,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 290 m."
+     ],
+     [
+      "Anna Amalia Kütüphanesi",
+      50.978662,
+      11.332106,
+      "Tarihî yapı · Goethe’nin Evi ile arası yürüyerek 340 m."
+     ],
+     [
+      "Weimar Bauhaus Müzesi",
+      50.984774,
+      11.324381,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Goethe ve Schiller Anıtı",
+      50.979837,
+      11.325651,
+      "Anıt · Goethe’nin Evi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Haus am Horn (Bauhaus Evi)",
+      50.973835,
+      11.33942,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Goethe’nin Bahçe Evi",
+      50.976013,
+      11.336748,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 850 m."
+     ],
+     [
+      "Herder Kilisesi",
+      50.981234,
+      11.329242,
+      "İbadethane · Goethe’nin Evi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Prensler Mezarı, Weimar",
+      50.972641,
+      11.325669,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 620 m."
+     ],
+     [
+      "Liszt’in Evi, Weimar",
+      50.97488,
+      11.329991,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Nietzsche Arşivi",
+      50.971651,
+      11.318107,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Yeni Weimar Müzesi",
+      50.986181,
+      11.32635,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Weimar Cumhuriyeti Evi",
+      50.98005,
+      11.326344,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Wittum Sarayı",
+      50.979673,
+      11.32661,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 330 m."
+     ],
+     [
+      "Roma Evi, Weimar",
+      50.971228,
+      11.335493,
+      "Tarihî yapı · Goethe’nin Evi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Belvedere Sarayı, Weimar",
+      50.947807,
+      11.350263,
+      "Tarihî yapı · Goethe’nin Evi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Tiefurt Sarayı",
+      50.994107,
+      11.36365,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Cranach Evi",
+      50.979369,
+      11.330341,
+      "Tarihî yapı · Goethe’nin Evi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Weimar Kent Müzesi",
+      50.983361,
+      11.32551,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 830 m."
+     ],
+     [
+      "Park Mağarası, Weimar",
+      50.975044,
+      11.331036,
+      "Mağara · Goethe’nin Evi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Henry van de Velde Evi",
+      50.959341,
+      11.341681,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Türingiya Tarih Öncesi Müzesi",
+      50.975513,
+      11.326025,
+      "Müze · Goethe’nin Evi ile arası yürüyerek 360 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Zum schwarzen Bären",
+      50.979015,
+      11.329929,
+      "Restoran · Goethe’nin Evi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Felsenkeller",
+      50.972259,
+      11.31995,
+      "Restoran · Goethe’nin Evi ile arası yürüyerek 920 m."
+     ],
+     [
+      "Sächsischer Hof",
+      50.980861,
+      11.328794,
+      "Restoran · Goethe’nin Evi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Frauentor Café",
+      50.978759,
+      11.329162,
+      "Restoran · Goethe’nin Evi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Franz & Willi",
+      50.980257,
+      11.327727,
+      "Restoran · Goethe’nin Evi ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Goethes Schokolädchen",
+      50.977716,
+      11.328272,
+      "Şekerleme dükkânı · Goethe’nin Evi ile arası yürüyerek 50 m."
+     ],
+     [
+      "Biebereis",
+      50.979615,
+      11.327653,
+      "Dondurmacı · Goethe’nin Evi ile arası yürüyerek 340 m."
+     ],
+     [
+      "arko",
+      50.978547,
+      11.328894,
+      "Şekerleme dükkânı · Goethe’nin Evi ile arası yürüyerek 170 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tapınak Şövalyeleri Evi",
+      50.975781,
+      11.332229,
+      "Tarihî kalıntılar · Goethe’nin Evi ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ilm Parkı",
+      50.973531,
+      11.33514,
+      "Park · Goethe’nin Evi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Weimarhalle Parkı",
+      50.983947,
+      11.322762,
+      "Park · Goethe’nin Evi ile arası yürüyerek 1,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Weimar Pazar Meydanı",
+      50.979351,
+      11.329796,
+      "Pazar · Goethe’nin Evi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Eckermann-Buchhandlung",
+      50.98012,
+      11.329463,
+      "Kitapçı · Goethe’nin Evi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Ginkgo Weimar",
+      50.978421,
+      11.328648,
+      "Hediyelik eşya · Goethe’nin Evi ile arası yürüyerek 150 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

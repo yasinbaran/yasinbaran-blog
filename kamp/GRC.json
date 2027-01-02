@@ -40,5 +40,9 @@
 {"name": "Camping Batis", "kind": "Kamp", "at": [40.91535, 24.37761], "near": {"Kavala": 3.4}, "yol": {"Kavala": 5.1}},
 {"name": "Camping Alexandros", "kind": "Kamp", "at": [40.95883, 24.51611], "near": {"Kavala": 9.5}, "yol": {"Kavala": 11.7}},
 {"name": "Camping Paradiso, Kavala", "kind": "Kamp", "at": [40.87029, 24.31339], "near": {"Kavala": 10.7}, "yol": {"Kavala": 19.5}},
-{"name": "Camping Milos Achivadolimni", "kind": "Kamp ve karavan", "at": [36.68747, 24.44873], "near": {"Milos": 5.5}, "yol": {"Milos": 7.8}}
+{"name": "Camping Milos Achivadolimni", "kind": "Kamp ve karavan", "at": [36.68747, 24.44873], "near": {"Milos": 5.5}, "yol": {"Milos": 7.8}},
+{"name": "Apollon Camping", "kind": "Kamp ve karavan", "at": [38.48304, 22.47579], "near": {"Delfi": 2.2}, "yol": {"Delfi": 3.0}},
+{"name": "Delphi Camping", "kind": "Kamp ve karavan", "at": [38.47867, 22.47406], "near": {"Delfi": 2.4}, "yol": {"Delfi": 5.3}},
+{"name": "Chrissa Camping", "kind": "Kamp", "at": [38.4734, 22.45886], "near": {"Delfi": 3.8}, "yol": {"Delfi": 10.4}},
+{"name": "Ayannis Camping", "kind": "Kamp", "at": [38.42334, 22.45983], "near": {"Delfi": 7.4}, "yol": {"Delfi": 19.9}}
 ]

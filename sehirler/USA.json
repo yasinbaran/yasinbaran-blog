@@ -6358,5 +6358,863 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Atlanta",
+  "about": "Martin Luther King’in doğduğu mahalle, dev akvaryumu ve yeşil yürüyüş yoluyla Güney’in başkenti.",
+  "tour": [
+   "Georgia Akvaryumu",
+   "Ulusal Medeni ve İnsan Hakları Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Georgia Akvaryumu",
+      33.763237,
+      -84.394946,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Martin Luther King Jr. Ulusal Tarih Parkı",
+      33.756344,
+      -84.373471,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Martin Luther King’in Doğduğu Ev",
+      33.755227,
+      -84.371164,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Ebenezer Baptist Kilisesi",
+      33.755136,
+      -84.374208,
+      "İbadethane · Georgia Akvaryumu ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Ulusal Medeni ve İnsan Hakları Merkezi",
+      33.764038,
+      -84.39305,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 250 m."
+     ],
+     [
+      "Coca-Cola Dünyası",
+      33.762892,
+      -84.392734,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 210 m."
+     ],
+     [
+      "High Sanat Müzesi",
+      33.789731,
+      -84.385959,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Atlanta Tarih Merkezi",
+      33.84181,
+      -84.386034,
+      "Müze · Georgia Akvaryumu ile arası arabayla 10,6 km."
+     ],
+     [
+      "Jimmy Carter Başkanlık Kütüphanesi",
+      33.766985,
+      -84.356954,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Fernbank Doğa Tarihi Müzesi",
+      33.773924,
+      -84.327729,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 9,9 km."
+     ],
+     [
+      "Margaret Mitchell’in Evi",
+      33.781393,
+      -84.384592,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Üniversite Futbolu Onur Müzesi",
+      33.759916,
+      -84.395316,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 500 m."
+     ],
+     [
+      "Kukla Sanatları Merkezi, Atlanta",
+      33.792762,
+      -84.389813,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Michael C. Carlos Müzesi",
+      33.790448,
+      -84.324174,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 8,5 km."
+     ],
+     [
+      "Wren’s Nest Evi",
+      33.737708,
+      -84.422164,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "APEX Müzesi",
+      33.755434,
+      -84.383103,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Herndon Evi",
+      33.755806,
+      -84.406783,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Breman Yahudi Mirası Müzesi",
+      33.794122,
+      -84.389946,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Fox Tiyatrosu",
+      33.772598,
+      -84.385606,
+      "Tarihî yapı · Georgia Akvaryumu ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Rhodes Hall",
+      33.795963,
+      -84.388339,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Atlanta Tasarım Müzesi",
+      33.79072,
+      -84.384566,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Atlanta Çocuk Müzesi",
+      33.762471,
+      -84.391741,
+      "Müze · Georgia Akvaryumu ile arası yürüyerek 310 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "The Vortex",
+      33.779032,
+      -84.384458,
+      "Restoran · Georgia Akvaryumu ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Mary Mac’s Tea Room",
+      33.7728433,
+      -84.3798952,
+      "Restoran · Georgia Akvaryumu ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Hudson Grille",
+      33.757327,
+      -84.393318,
+      "Restoran · Georgia Akvaryumu ile arası yürüyerek 770 m."
+     ],
+     [
+      "Glide Pizza",
+      33.751573,
+      -84.393938,
+      "Restoran · Georgia Akvaryumu ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Aamar Indian Cuisine",
+      33.757339,
+      -84.389838,
+      "Restoran · Georgia Akvaryumu ile arası yürüyerek 940 m."
+     ],
+     [
+      "The Varsity",
+      33.771707,
+      -84.389315,
+      "Restoran · Georgia Akvaryumu ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Land of 1000 Hills",
+      33.755797,
+      -84.388922,
+      "Kafe · Georgia Akvaryumu ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Spiller Park",
+      33.752306,
+      -84.395287,
+      "Kafe · Georgia Akvaryumu ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "The Little Tart Bakeshop",
+      33.746078,
+      -84.372796,
+      "Kafe · Georgia Akvaryumu ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Xocolatl",
+      33.756668,
+      -84.364047,
+      "Şekerleme dükkânı · Georgia Akvaryumu ile arası yürüyerek 3,4 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Olimpiyat Halkaları Çeşmesi",
+      33.759496,
+      -84.392887,
+      "Anıt · Georgia Akvaryumu ile arası yürüyerek 550 m."
+     ],
+     [
+      "Jackson Sokağı Köprüsü",
+      33.760336,
+      -84.374301,
+      "Tarihî yapı · Georgia Akvaryumu ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Olimpiyat Parkı, Atlanta",
+      33.76037,
+      -84.393339,
+      "Park · Georgia Akvaryumu ile arası yürüyerek 400 m."
+     ],
+     [
+      "Atlanta Botanik Bahçesi",
+      33.790457,
+      -84.373686,
+      "Bahçe · Georgia Akvaryumu ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Piedmont Parkı",
+      33.786578,
+      -84.373308,
+      "Park · Georgia Akvaryumu ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Oakland Mezarlığı",
+      33.74869,
+      -84.372163,
+      "Park · Georgia Akvaryumu ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "Stone Mountain Parkı",
+      33.808193,
+      -84.141714,
+      "Park · Georgia Akvaryumu ile arası arabayla 28,9 km."
+     ],
+     [
+      "Woodruff Parkı",
+      33.755526,
+      -84.388454,
+      "Park · Georgia Akvaryumu ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ponce City Market",
+      33.772551,
+      -84.365623,
+      "Alışveriş · Georgia Akvaryumu ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Krog Street Market",
+      33.756992,
+      -84.364015,
+      "Pazar · Georgia Akvaryumu ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Atlanta Belediye Pazarı",
+      33.754029,
+      -84.379866,
+      "Pazar · Georgia Akvaryumu ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "For Keeps Books",
+      33.755451,
+      -84.381857,
+      "Kitapçı · Georgia Akvaryumu ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Coca‑Cola Store",
+      33.763204,
+      -84.393069,
+      "Hediyelik eşya · Georgia Akvaryumu ile arası yürüyerek 170 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Monterey",
+  "about": "Ünlü akvaryumu, deniz samurları ve 17 Mil Yolu’yla Kaliforniya kıyısı.",
+  "tour": [
+   "Eski Gümrük Binası, Monterey",
+   "Colton Hall Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Eski Gümrük Binası, Monterey",
+      36.603245,
+      -121.893575,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Monterey Körfezi Akvaryumu",
+      36.618084,
+      -121.901631,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Colton Hall Müzesi",
+      36.59776,
+      -121.897543,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 840 m."
+     ],
+     [
+      "Monterey Tarih Müzesi",
+      36.602394,
+      -121.8933,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 210 m."
+     ],
+     [
+      "Monterey Sanat Müzesi",
+      36.597451,
+      -121.896565,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 800 m."
+     ],
+     [
+      "Carmel Misyonu",
+      36.543007,
+      -121.919681,
+      "Müze · Tor House ve Hawk Kulesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Pacific House Müzesi",
+      36.602596,
+      -121.894094,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 100 m."
+     ],
+     [
+      "Larkin Evi",
+      36.598107,
+      -121.896181,
+      "Tarihî yapı · Eski Gümrük Binası, Monterey ile arası yürüyerek 680 m."
+     ],
+     [
+      "Pacific Grove Doğa Tarihi Müzesi",
+      36.621742,
+      -121.9172,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Monterey Presidio Müzesi",
+      36.606699,
+      -121.89706,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 780 m."
+     ],
+     [
+      "Eski Monterey Hapishanesi",
+      36.597574,
+      -121.897615,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 860 m."
+     ],
+     [
+      "Pinos Burnu Feneri",
+      36.63336,
+      -121.933233,
+      "Deniz feneri · Eski Gümrük Binası, Monterey ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Tor House ve Hawk Kulesi",
+      36.542086,
+      -121.932328,
+      "Tarihî yapı · Eski Gümrük Binası, Monterey ile arası arabayla 10,8 km."
+     ],
+     [
+      "Fotoğraf Sanatı Merkezi, Carmel",
+      36.551348,
+      -121.921383,
+      "Müze · Tor House ve Hawk Kulesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Motosiklet Müzesi, Monterey",
+      36.619477,
+      -121.918259,
+      "Müze · Eski Gümrük Binası, Monterey ile arası yürüyerek 3,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Old Fisherman’s Grotto",
+      36.604374,
+      -121.892928,
+      "Restoran · Eski Gümrük Binası, Monterey ile arası yürüyerek 150 m."
+     ],
+     [
+      "Montrio Bistro",
+      36.599774,
+      -121.895457,
+      "Restoran · Eski Gümrük Binası, Monterey ile arası yürüyerek 490 m."
+     ],
+     [
+      "La Bicyclette",
+      36.553877,
+      -121.9228,
+      "Restoran · Tor House ve Hawk Kulesi ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Bistro Moulin",
+      36.6172,
+      -121.902685,
+      "Restoran · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Sardine Factory",
+      36.615637,
+      -121.901626,
+      "Restoran · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Ambrosia India Bistro",
+      36.597088,
+      -121.892277,
+      "Restoran · Eski Gümrük Binası, Monterey ile arası yürüyerek 820 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Old Monterey Café",
+      36.598013,
+      -121.894659,
+      "Kafe · Eski Gümrük Binası, Monterey ile arası yürüyerek 610 m."
+     ],
+     [
+      "The Bagel Bakery",
+      36.598847,
+      -121.894895,
+      "Kafe · Eski Gümrük Binası, Monterey ile arası yürüyerek 530 m."
+     ],
+     [
+      "Carousel Candies",
+      36.604256,
+      -121.893024,
+      "Şekerleme dükkânı · Eski Gümrük Binası, Monterey ile arası yürüyerek 130 m."
+     ],
+     [
+      "T Zone",
+      36.598645,
+      -121.894934,
+      "Kafe · Eski Gümrük Binası, Monterey ile arası yürüyerek 550 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Eski Balıkçı İskelesi, Monterey",
+      36.604495,
+      -121.892672,
+      "Seyir noktası · Eski Gümrük Binası, Monterey ile arası yürüyerek 170 m."
+     ],
+     [
+      "Cannery Row",
+      36.611348,
+      -121.89808,
+      "Seyir noktası · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Yalnız Servi",
+      36.568771,
+      -121.965269,
+      "Seyir noktası · Tor House ve Hawk Kulesi ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "McAbee Plajı",
+      36.61581,
+      -121.899478,
+      "Plaj · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "San Carlos Plajı, Monterey",
+      36.61002,
+      -121.895576,
+      "Plaj · Eski Gümrük Binası, Monterey ile arası yürüyerek 950 m."
+     ],
+     [
+      "Fok Kayası, 17 Mil Yolu",
+      36.588314,
+      -121.966248,
+      "Seyir noktası · Tor House ve Hawk Kulesi ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Carmel Plajı",
+      36.551668,
+      -121.929695,
+      "Plaj · Tor House ve Hawk Kulesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Balina Gözlem İskelesi, Monterey",
+      36.60482,
+      -121.892113,
+      "Seyir noktası · Eski Gümrük Binası, Monterey ile arası yürüyerek 260 m."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Point Lobos Doğa Koruma Alanı",
+      36.521435,
+      -121.9531,
+      "Park · Tor House ve Hawk Kulesi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Lovers Point Parkı",
+      36.625777,
+      -121.916503,
+      "Park · Eski Gümrük Binası, Monterey ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "El Estero Parkı",
+      36.597627,
+      -121.88561,
+      "Park · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Aşağı Presidio Parkı",
+      36.606406,
+      -121.89682,
+      "Park · Eski Gümrük Binası, Monterey ile arası yürüyerek 730 m."
+     ],
+     [
+      "Asilomar Sahili",
+      36.623354,
+      -121.940069,
+      "Plaj · Eski Gümrük Binası, Monterey ile arası yürüyerek 5,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Enterprise Cannery",
+      36.610715,
+      -121.897253,
+      "Alışveriş merkezi · Eski Gümrük Binası, Monterey ile arası yürüyerek 990 m."
+     ],
+     [
+      "Monterey Book Buyers",
+      36.613774,
+      -121.90163,
+      "Kitapçı · Eski Gümrük Binası, Monterey ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Pirates Cove Gifts",
+      36.604283,
+      -121.89269,
+      "Hediyelik eşya · Eski Gümrük Binası, Monterey ile arası yürüyerek 150 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Moab",
+  "about": "Arches ve Canyonlands millî parklarının arasında, kızıl kayalarda bisiklet sürülen kasaba.",
+  "tour": [
+   "Moab Müzesi",
+   "Morning Glory Doğal Köprüsü"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Moab Müzesi",
+      38.573046,
+      -109.548343,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Potash Yolu Kaya Resimleri",
+      38.544418,
+      -109.600654,
+      "Tarihî kalıntılar · Moab Müzesi ile arası arabayla 15,0 km."
+     ],
+     [
+      "Doğum Sahnesi Kaya Resmi",
+      38.522009,
+      -109.602839,
+      "Tarihî kalıntılar · Moab Müzesi ile arası arabayla 10,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Miguel’s Baja Grill",
+      38.574054,
+      -109.551008,
+      "Restoran · Moab Müzesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Sabaku Sushi",
+      38.573094,
+      -109.549231,
+      "Restoran · Moab Müzesi ile arası yürüyerek 80 m."
+     ],
+     [
+      "The Spoke on Center",
+      38.573482,
+      -109.551031,
+      "Restoran · Moab Müzesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Spitfire Smokehouse",
+      38.573347,
+      -109.552973,
+      "Restoran · Moab Müzesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Jailhouse Cafe",
+      38.574989,
+      -109.551011,
+      "Restoran · Moab Müzesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Broken Oar",
+      38.579031,
+      -109.551897,
+      "Restoran · Moab Müzesi ile arası yürüyerek 950 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Moab Coffee Roasters",
+      38.574507,
+      -109.550351,
+      "Kafe · Moab Müzesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Love Muffin Cafe",
+      38.575438,
+      -109.550965,
+      "Kafe · Moab Müzesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Hōkūlià",
+      38.574659,
+      -109.551584,
+      "Dondurmacı · Moab Müzesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "MOYO",
+      38.578441,
+      -109.550991,
+      "Dondurmacı · Moab Müzesi ile arası yürüyerek 810 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Delicate Kemeri",
+      38.743471,
+      -109.499288,
+      "Seyir noktası · Çifte Kemer ile kuş uçuşu yaklaşık 6,8 km mesafede."
+     ],
+     [
+      "Dengedeki Kaya",
+      38.701019,
+      -109.564619,
+      "Seyir noktası · Çifte Kemer ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Çifte Kemer",
+      38.691545,
+      -109.540289,
+      "Seyir noktası · Moab Müzesi ile arası arabayla 26,6 km."
+     ],
+     [
+      "Kuzey Pencere Kemeri",
+      38.685716,
+      -109.532815,
+      "Seyir noktası · Çifte Kemer ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Turret Kemeri",
+      38.684377,
+      -109.534905,
+      "Seyir noktası · Çifte Kemer ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Park Avenue Seyir Noktası",
+      38.629858,
+      -109.600971,
+      "Seyir noktası · Çifte Kemer ile arası arabayla 12,6 km."
+     ],
+     [
+      "Corona Kemeri",
+      38.580008,
+      -109.620076,
+      "Seyir noktası · Moab Müzesi ile kuş uçuşu yaklaşık 6,3 km mesafede."
+     ],
+     [
+      "Mesa Kemeri",
+      38.388039,
+      -109.863443,
+      "Seyir noktası · Moab Müzesi ile arası arabayla 62,0 km."
+     ],
+     [
+      "Landscape Kemeri",
+      38.790472,
+      -109.607179,
+      "Seyir noktası · Çifte Kemer ile kuş uçuşu yaklaşık 12,4 km mesafede."
+     ],
+     [
+      "Morning Glory Doğal Köprüsü",
+      38.59357,
+      -109.508791,
+      "Tarihî yapı · Moab Müzesi ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Grand View Noktası",
+      38.310154,
+      -109.856773,
+      "Seyir noktası · Moab Müzesi ile arası arabayla 72,1 km."
+     ],
+     [
+      "Courthouse Kayaları",
+      38.633595,
+      -109.606544,
+      "Seyir noktası · Moab Müzesi ile kuş uçuşu yaklaşık 8,4 km mesafede."
+     ],
+     [
+      "Pritchett Kemeri",
+      38.506262,
+      -109.559371,
+      "Seyir noktası · Moab Müzesi ile kuş uçuşu yaklaşık 7,5 km mesafede."
+     ],
+     [
+      "Hell’s Revenge Arazi Yolu",
+      38.575331,
+      -109.522677,
+      "Gezi noktası · Moab Müzesi ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Fisher Kuleleri",
+      38.728069,
+      -109.327078,
+      "Seyir noktası · Moab Müzesi ile kuş uçuşu yaklaşık 25,8 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dead Horse Point Parkı",
+      38.508834,
+      -109.729195,
+      "Doğa alanı · Moab Müzesi ile arası arabayla 49,6 km."
+     ],
+     [
+      "Arches Millî Parkı",
+      38.722787,
+      -109.586389,
+      "Doğa alanı · Çifte Kemer ile kuş uçuşu yaklaşık 5,3 km mesafede."
+     ],
+     [
+      "Mill Creek Şelalesi",
+      38.564408,
+      -109.503603,
+      "Doğa alanı · Moab Müzesi ile arası yürüyerek 5,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Back of Beyond Books",
+      38.574497,
+      -109.550992,
+      "Kitapçı · Moab Müzesi ile arası yürüyerek 370 m."
+     ],
+     [
+      "Moab Rock Shop",
+      38.582329,
+      -109.552293,
+      "Hediyelik eşya · Moab Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Red Rock Trading Company",
+      38.573786,
+      -109.551028,
+      "Hediyelik eşya · Moab Müzesi ile arası yürüyerek 290 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

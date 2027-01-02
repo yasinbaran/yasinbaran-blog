@@ -4884,5 +4884,1571 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Ávila",
+  "about": "Seksenden fazla kuleli surlarının içinde tam bir orta çağ kenti.",
+  "tour": [
+   "Ávila Katedrali",
+   "Ávila Surları"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Ávila Katedrali",
+      40.655812,
+      -4.697223,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Ávila Surları",
+      40.654393,
+      -4.697396,
+      "Tarihî yapı · Ávila Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "San Vicente Bazilikası",
+      40.657996,
+      -4.695997,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 840 m."
+     ],
+     [
+      "Santa Teresa Manastırı",
+      40.655482,
+      -4.70277,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Santa Teresa Müzesi",
+      40.655554,
+      -4.702904,
+      "Müze · Ávila Katedrali ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Santo Tomás Manastırı, Ávila",
+      40.650247,
+      -4.688517,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Encarnación Manastırı, Ávila",
+      40.662872,
+      -4.699291,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "San José Manastırı, Ávila",
+      40.655312,
+      -4.692331,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 730 m."
+     ],
+     [
+      "San Pedro Kilisesi, Ávila",
+      40.654193,
+      -4.695242,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Ávila İl Müzesi",
+      40.656091,
+      -4.695634,
+      "Müze · Ávila Katedrali ile arası yürüyerek 580 m."
+     ],
+     [
+      "Superunda Sarayı",
+      40.655438,
+      -4.70187,
+      "Tarihî yapı · Ávila Katedrali ile arası yürüyerek 880 m."
+     ],
+     [
+      "Guzmán Kulesi",
+      40.655476,
+      -4.701493,
+      "Tarihî yapı · Ávila Katedrali ile arası yürüyerek 870 m."
+     ],
+     [
+      "Dávila Sarayı",
+      40.654733,
+      -4.700655,
+      "Tarihî yapı · Ávila Katedrali ile arası yürüyerek 770 m."
+     ],
+     [
+      "Mosén Rubí Şapeli",
+      40.657694,
+      -4.699954,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 750 m."
+     ],
+     [
+      "San Segundo Şapeli",
+      40.658885,
+      -4.707745,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Carmen Kapısı, Ávila",
+      40.658616,
+      -4.702754,
+      "Tarihî yapı · Ávila Katedrali ile arası yürüyerek 960 m."
+     ],
+     [
+      "Verdugo Sarayı",
+      40.65732,
+      -4.697994,
+      "Tarihî yapı · Ávila Katedrali ile arası yürüyerek 720 m."
+     ],
+     [
+      "San Segundo Tabakhaneleri",
+      40.657881,
+      -4.70824,
+      "Tarihî kalıntılar · Ávila Katedrali ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Doğu Sanatı Müzesi, Ávila",
+      40.650495,
+      -4.688402,
+      "Müze · Ávila Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Sonsoles Şapeli",
+      40.621245,
+      -4.675716,
+      "İbadethane · Ávila Katedrali ile arası yürüyerek 5,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Alcaravea",
+      40.655899,
+      -4.698185,
+      "Restoran · Ávila Katedrali ile arası yürüyerek 100 m."
+     ],
+     [
+      "Mesón del Rastro",
+      40.654599,
+      -4.701173,
+      "Restoran · Ávila Katedrali ile arası yürüyerek 780 m."
+     ],
+     [
+      "Posada de la Fruta",
+      40.655212,
+      -4.700667,
+      "Restoran · Ávila Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Restaurante Siglo Doce",
+      40.656184,
+      -4.696961,
+      "Restoran · Ávila Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "El Rincón de Jabugo",
+      40.655661,
+      -4.696519,
+      "Restoran · Ávila Katedrali ile arası yürüyerek 450 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Comedia",
+      40.655671,
+      -4.700316,
+      "Kafe · Ávila Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "Café Fortaleza",
+      40.655887,
+      -4.699144,
+      "Kafe · Ávila Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "Chuchi",
+      40.655465,
+      -4.696596,
+      "Fırın · Ávila Katedrali ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Los Cuatro Postes Seyir Noktası",
+      40.659936,
+      -4.711064,
+      "Seyir noktası · Ávila Katedrali ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Rastro Parkı, Ávila",
+      40.654293,
+      -4.701442,
+      "Park · Ávila Katedrali ile arası yürüyerek 780 m."
+     ],
+     [
+      "San Vicente Bahçesi",
+      40.657214,
+      -4.696647,
+      "Bahçe · Ávila Katedrali ile arası yürüyerek 640 m."
+     ],
+     [
+      "Eski Un Fabrikası Bahçesi",
+      40.656907,
+      -4.708113,
+      "Bahçe · Ávila Katedrali ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ávila Kent Pazarı",
+      40.656418,
+      -4.699139,
+      "Pazar · Ávila Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Iselma",
+      40.656554,
+      -4.70043,
+      "Şekerleme dükkânı · Ávila Katedrali ile arası yürüyerek 690 m."
+     ],
+     [
+      "Librería de los Incomprendidos",
+      40.654634,
+      -4.695518,
+      "Kitapçı · Ávila Katedrali ile arası yürüyerek 440 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "León",
+  "about": "Vitrayları duvarlardan büyük katedrali ve bedava tapas veren barlarıyla Camino durağı.",
+  "tour": [
+   "León Katedrali",
+   "San Isidoro Bazilikası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "León Katedrali",
+      42.599479,
+      -5.566627,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "San Isidoro Bazilikası",
+      42.600802,
+      -5.570799,
+      "İbadethane · León Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "San Isidoro Müzesi ve Kraliyet Mezarları",
+      42.600501,
+      -5.57122,
+      "Müze · León Katedrali ile arası yürüyerek 690 m."
+     ],
+     [
+      "Casa Botines (Gaudí)",
+      42.598402,
+      -5.570741,
+      "Müze · León Katedrali ile arası yürüyerek 490 m."
+     ],
+     [
+      "San Marcos Manastırı, León",
+      42.601785,
+      -5.582127,
+      "Tarihî yapı · León Katedrali ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "MUSAC Çağdaş Sanat Müzesi",
+      42.606658,
+      -5.582333,
+      "Müze · León Katedrali ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Guzmanes Sarayı",
+      42.598444,
+      -5.570136,
+      "Tarihî yapı · León Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "León Müzesi",
+      42.598623,
+      -5.571157,
+      "Müze · León Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "León Surları",
+      42.599714,
+      -5.569371,
+      "Tarihî yapı · León Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Pazar Meryemi Kilisesi, León",
+      42.59504,
+      -5.568916,
+      "İbadethane · León Katedrali ile arası yürüyerek 680 m."
+     ],
+     [
+      "Luna Kontu Sarayı",
+      42.597206,
+      -5.569389,
+      "Tarihî yapı · León Katedrali ile arası yürüyerek 480 m."
+     ],
+     [
+      "Sierra Pambley Müzesi",
+      42.599428,
+      -5.567755,
+      "Müze · León Katedrali ile arası yürüyerek 150 m."
+     ],
+     [
+      "Roma León’u Merkezi",
+      42.602382,
+      -5.569592,
+      "Müze · León Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "León Katedral Müzesi",
+      42.599659,
+      -5.567028,
+      "Müze · León Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "Navatejera Roma Villası",
+      42.631828,
+      -5.561022,
+      "Tarihî kalıntılar · León Katedrali ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Virgen del Camino Bazilikası",
+      42.580046,
+      -5.641349,
+      "İbadethane · León Katedrali ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "León Konser Salonu",
+      42.602661,
+      -5.579046,
+      "Gezi noktası · León Katedrali ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "San Marcelo Kilisesi, León",
+      42.597819,
+      -5.571216,
+      "İbadethane · León Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Cárcel Kemeri",
+      42.602471,
+      -5.569745,
+      "Tarihî yapı · León Katedrali ile arası yürüyerek 530 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Parrilla del Húmedo",
+      42.597259,
+      -5.567909,
+      "Restoran · León Katedrali ile arası yürüyerek 420 m."
+     ],
+     [
+      "Bodegón Astur Leonés",
+      42.597139,
+      -5.567391,
+      "Restoran · León Katedrali ile arası yürüyerek 370 m."
+     ],
+     [
+      "Restaurante Pablo",
+      42.600701,
+      -5.566647,
+      "Restoran · León Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "La Pintona",
+      42.59708,
+      -5.567836,
+      "Restoran · León Katedrali ile arası yürüyerek 400 m."
+     ],
+     [
+      "El Tizón",
+      42.597015,
+      -5.567899,
+      "Restoran · León Katedrali ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Funky coffee",
+      42.598782,
+      -5.565781,
+      "Kafe · León Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "La pañería",
+      42.597523,
+      -5.566975,
+      "Kafe · León Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "Sanvy",
+      42.600886,
+      -5.570448,
+      "Fırın · León Katedrali ile arası yürüyerek 530 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Büyük Meydan, León",
+      42.597306,
+      -5.566523,
+      "Seyir noktası · León Katedrali ile arası yürüyerek 290 m."
+     ],
+     [
+      "San Marcos Köprüsü, León",
+      42.601167,
+      -5.583254,
+      "Tarihî yapı · León Katedrali ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Cid Parkı",
+      42.599317,
+      -5.570428,
+      "Park · León Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "San Francisco Bahçeleri, León",
+      42.593268,
+      -5.571535,
+      "Bahçe · León Katedrali ile arası yürüyerek 970 m."
+     ],
+     [
+      "Quevedo Parkı",
+      42.601612,
+      -5.585987,
+      "Park · León Katedrali ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Luna Kontu Pazarı",
+      42.597471,
+      -5.56892,
+      "Pazar · León Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "Librería Pastor",
+      42.59799,
+      -5.572401,
+      "Kitapçı · León Katedrali ile arası yürüyerek 660 m."
+     ],
+     [
+      "Tula Varona",
+      42.599705,
+      -5.570946,
+      "Kitapçı · León Katedrali ile arası yürüyerek 560 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santander",
+  "about": "Uzun kumsalları, deniz kıyısındaki sarayı ve modern sanat merkeziyle Kantabria başkenti.",
+  "tour": [
+   "Santander Katedrali",
+   "Botín Sanat Merkezi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Santander Katedrali",
+      43.460676,
+      -3.807251,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Magdalena Sarayı",
+      43.469183,
+      -3.766281,
+      "Anıt · Santander Katedrali ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Botín Sanat Merkezi",
+      43.460266,
+      -3.80414,
+      "Gezi noktası · Santander Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Tarih Öncesi ve Arkeoloji Müzesi, Santander",
+      43.462263,
+      -3.804107,
+      "Müze · Santander Katedrali ile arası yürüyerek 460 m."
+     ],
+     [
+      "Kantabria Denizcilik Müzesi",
+      43.463302,
+      -3.783574,
+      "Müze · Santander Katedrali ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Santander Modern Sanat Müzesi",
+      43.462436,
+      -3.812357,
+      "Müze · Santander Katedrali ile arası yürüyerek 800 m."
+     ],
+     [
+      "Menéndez Pelayo Evi",
+      43.462868,
+      -3.812718,
+      "Müze · Santander Katedrali ile arası yürüyerek 880 m."
+     ],
+     [
+      "Santander Hava Saldırısı Sığınağı",
+      43.462346,
+      -3.805619,
+      "Gezi noktası · Santander Katedrali ile arası yürüyerek 390 m."
+     ],
+     [
+      "Santander Suru Merkezi",
+      43.462098,
+      -3.805991,
+      "Müze · Santander Katedrali ile arası yürüyerek 360 m."
+     ],
+     [
+      "Faro Santander Sanat Merkezi",
+      43.462082,
+      -3.803448,
+      "Müze · Santander Katedrali ile arası yürüyerek 470 m."
+     ],
+     [
+      "Cabo Mayor Sanat Merkezi",
+      43.490297,
+      -3.790596,
+      "Müze · Santander Katedrali ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Kantabria Festival Sarayı",
+      43.46289,
+      -3.789514,
+      "Tarihî yapı · Santander Katedrali ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Kantabria Etnografya Müzesi",
+      43.421379,
+      -3.854078,
+      "Müze · Santander Katedrali ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Kantabria Demiryolu Müzesi",
+      43.456148,
+      -3.818909,
+      "Müze · Santander Katedrali ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Anunciación Kilisesi, Santander",
+      43.462441,
+      -3.80741,
+      "İbadethane · Santander Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "İnsan ve Deniz Müzesi, Santander",
+      43.470599,
+      -3.770795,
+      "Müze · Santander Katedrali ile arası yürüyerek 3,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Cenador de Amós",
+      43.412521,
+      -3.699199,
+      "Restoran · Santander Katedrali ile arası arabayla 23,5 km."
+     ],
+     [
+      "La Conveniente",
+      43.463608,
+      -3.802404,
+      "Restoran · Santander Katedrali ile arası yürüyerek 720 m."
+     ],
+     [
+      "Agua Salada",
+      43.464213,
+      -3.802568,
+      "Restoran · Santander Katedrali ile arası yürüyerek 760 m."
+     ],
+     [
+      "Masamadre",
+      43.462948,
+      -3.804413,
+      "Restoran · Santander Katedrali ile arası yürüyerek 530 m."
+     ],
+     [
+      "Doña Tomasa",
+      43.462304,
+      -3.804563,
+      "Restoran · Santander Katedrali ile arası yürüyerek 440 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Gallofa",
+      43.462599,
+      -3.80456,
+      "Kafe · Santander Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "Heladerías Regma",
+      43.46188,
+      -3.804626,
+      "Dondurmacı · Santander Katedrali ile arası yürüyerek 400 m."
+     ],
+     [
+      "El Cafetuco",
+      43.462851,
+      -3.807227,
+      "Kafe · Santander Katedrali ile arası yürüyerek 540 m."
+     ],
+     [
+      "Santa&Co",
+      43.463575,
+      -3.803842,
+      "Kafe · Santander Katedrali ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Cabo Mayor Feneri",
+      43.490319,
+      -3.790559,
+      "Deniz feneri · Santander Katedrali ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "El Sardinero Plajı",
+      43.47291,
+      -3.781912,
+      "Plaj · Santander Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Peligros Plajı",
+      43.465787,
+      -3.778486,
+      "Plaj · Santander Katedrali ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Taş Vinç",
+      43.460777,
+      -3.803007,
+      "Seyir noktası · Santander Katedrali ile arası yürüyerek 520 m."
+     ],
+     [
+      "İngiliz Anıtı Seyir Noktası",
+      43.493099,
+      -3.806087,
+      "Seyir noktası · Santander Katedrali ile arası yürüyerek 4,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pereda Bahçeleri",
+      43.460859,
+      -3.804626,
+      "Bahçe · Santander Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Piquío Bahçeleri",
+      43.473938,
+      -3.784034,
+      "Bahçe · Santander Katedrali ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Las Llamas Parkı",
+      43.47378,
+      -3.802048,
+      "Park · Santander Katedrali ile arası yürüyerek 2,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Doğu Pazarı, Santander",
+      43.462339,
+      -3.804405,
+      "Pazar · Santander Katedrali ile arası yürüyerek 500 m."
+     ],
+     [
+      "Librería Gil",
+      43.462829,
+      -3.802097,
+      "Kitapçı · Santander Katedrali ile arası yürüyerek 650 m."
+     ],
+     [
+      "Pastelería María Luisa",
+      43.462672,
+      -3.808301,
+      "Şekerleme dükkânı · Santander Katedrali ile arası yürüyerek 510 m."
+     ],
+     [
+      "Esperanza Pazarı",
+      43.462788,
+      -3.809979,
+      "Pazar · Santander Katedrali ile arası yürüyerek 670 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Oviedo",
+  "about": "Dağ yamacındaki 9. yüzyıl kiliseleri ve elma şarabı sokağıyla Asturias başkenti.",
+  "tour": [
+   "Oviedo Katedrali",
+   "San Julián de los Prados Kilisesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Oviedo Katedrali",
+      43.362582,
+      -5.843269,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Kutsal Oda (Cámara Santa)",
+      43.362551,
+      -5.84292,
+      "Müze · Oviedo Katedrali ile arası yürüyerek 70 m."
+     ],
+     [
+      "Santa María del Naranco Kilisesi",
+      43.379054,
+      -5.865989,
+      "İbadethane · Oviedo Katedrali ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "San Miguel de Lillo Kilisesi",
+      43.380303,
+      -5.868362,
+      "İbadethane · Oviedo Katedrali ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "San Julián de los Prados Kilisesi",
+      43.367694,
+      -5.837284,
+      "İbadethane · Oviedo Katedrali ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Asturias Güzel Sanatlar Müzesi",
+      43.361839,
+      -5.844282,
+      "Müze · Oviedo Katedrali ile arası yürüyerek 120 m."
+     ],
+     [
+      "Asturias Arkeoloji Müzesi",
+      43.362725,
+      -5.842521,
+      "Müze · Oviedo Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Oviedo Üniversitesi Tarihî Binası",
+      43.36172,
+      -5.846323,
+      "Tarihî yapı · Oviedo Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "Campoamor Tiyatrosu",
+      43.363031,
+      -5.847806,
+      "Tarihî yapı · Oviedo Katedrali ile arası yürüyerek 460 m."
+     ],
+     [
+      "San Juan el Real Bazilikası, Oviedo",
+      43.365043,
+      -5.850884,
+      "İbadethane · Oviedo Katedrali ile arası yürüyerek 810 m."
+     ],
+     [
+      "San Isidoro Kilisesi, Oviedo",
+      43.3605,
+      -5.845612,
+      "İbadethane · Oviedo Katedrali ile arası yürüyerek 350 m."
+     ],
+     [
+      "San Pelayo Manastırı, Oviedo",
+      43.363348,
+      -5.843315,
+      "İbadethane · Oviedo Katedrali ile arası yürüyerek 240 m."
+     ],
+     [
+      "Foncalada Çeşmesi",
+      43.365302,
+      -5.845974,
+      "Tarihî kalıntılar · Oviedo Katedrali ile arası yürüyerek 430 m."
+     ],
+     [
+      "Rúa Evi",
+      43.362032,
+      -5.844831,
+      "Tarihî yapı · Oviedo Katedrali ile arası yürüyerek 140 m."
+     ],
+     [
+      "San Feliz Markisi Sarayı",
+      43.359238,
+      -5.846292,
+      "Tarihî yapı · Oviedo Katedrali ile arası yürüyerek 660 m."
+     ],
+     [
+      "Los Pilares Su Kemeri",
+      43.364975,
+      -5.858004,
+      "Tarihî yapı · Oviedo Katedrali ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Fernando Alonso Müzesi",
+      43.428729,
+      -5.831542,
+      "Müze · Oviedo Katedrali ile arası yürüyerek 9,3 km."
+     ],
+     [
+      "Oviedo Jeoloji Müzesi",
+      43.358718,
+      -5.855183,
+      "Müze · Oviedo Katedrali ile arası yürüyerek 1,2 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Casa Fermín",
+      43.362042,
+      -5.846939,
+      "Restoran · Oviedo Katedrali ile arası yürüyerek 310 m."
+     ],
+     [
+      "La Corte de Pelayo",
+      43.361741,
+      -5.847724,
+      "Restoran · Oviedo Katedrali ile arası yürüyerek 400 m."
+     ],
+     [
+      "El Más Antiguo",
+      43.360919,
+      -5.844682,
+      "Restoran · Oviedo Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "La Leyenda del Gallo",
+      43.361501,
+      -5.845384,
+      "Restoran · Oviedo Katedrali ile arası yürüyerek 220 m."
+     ],
+     [
+      "Gascona Elma Şarabı Sokağı",
+      43.364175,
+      -5.844415,
+      "Restoran · Oviedo Katedrali ile arası yürüyerek 250 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ópera Café",
+      43.362633,
+      -5.847515,
+      "Kafe · Oviedo Katedrali ile arası yürüyerek 410 m."
+     ],
+     [
+      "Magdalena",
+      43.359918,
+      -5.84495,
+      "Kafe · Oviedo Katedrali ile arası yürüyerek 330 m."
+     ],
+     [
+      "Confitería Rialto",
+      43.362,
+      -5.847255,
+      "Şekerleme dükkânı · Oviedo Katedrali ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "İspanya Meydanı, Oviedo",
+      43.360381,
+      -5.85304,
+      "Seyir noktası · Oviedo Katedrali ile arası yürüyerek 890 m."
+     ],
+     [
+      "Naranco Dağı İsa Anıtı",
+      43.384776,
+      -5.86391,
+      "Anıt · Oviedo Katedrali ile arası yürüyerek 4,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "San Francisco Parkı, Oviedo",
+      43.361511,
+      -5.850705,
+      "Park · Oviedo Katedrali ile arası yürüyerek 660 m."
+     ],
+     [
+      "Kış Parkı, Oviedo",
+      43.350902,
+      -5.848928,
+      "Park · Oviedo Katedrali ile arası yürüyerek 1,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Fontán Pazarı",
+      43.36019,
+      -5.845675,
+      "Pazar · Oviedo Katedrali ile arası yürüyerek 440 m."
+     ],
+     [
+      "La Amasería",
+      43.360649,
+      -5.845293,
+      "Şekerleme dükkânı · Oviedo Katedrali ile arası yürüyerek 320 m."
+     ],
+     [
+      "Librería Matadero Uno",
+      43.361194,
+      -5.845377,
+      "Kitapçı · Oviedo Katedrali ile arası yürüyerek 310 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Marbella",
+  "about": "Portakal ağaçlı eski kenti ve yat limanıyla Costa del Sol’un gösterişli yüzü.",
+  "tour": [
+   "Encarnación Kilisesi",
+   "Portakal Meydanı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Encarnación Kilisesi",
+      36.509803,
+      -4.883899,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Marbella Kalesi Surları",
+      36.511062,
+      -4.883839,
+      "Tarihî yapı · Encarnación Kilisesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "İspanyol Çağdaş Gravür Müzesi",
+      36.510224,
+      -4.882909,
+      "Müze · Encarnación Kilisesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Corregidor Evi",
+      36.510104,
+      -4.885352,
+      "Tarihî yapı · Encarnación Kilisesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Santiago Şapeli, Marbella",
+      36.509974,
+      -4.885091,
+      "İbadethane · Encarnación Kilisesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Santo Cristo Şapeli, Marbella",
+      36.512475,
+      -4.885111,
+      "İbadethane · Encarnación Kilisesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Ralli Müzesi, Marbella",
+      36.498064,
+      -4.940975,
+      "Müze · Puerto Banús Limanı ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Miraflores Çiftlik Evi",
+      36.515943,
+      -4.889239,
+      "Müze · Encarnación Kilisesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Río Verde Roma Villası",
+      36.495716,
+      -4.944444,
+      "Tarihî kalıntılar · Puerto Banús Limanı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Vega del Mar Erken Hristiyan Bazilikası",
+      36.471966,
+      -4.990355,
+      "İbadethane · Puerto Banús Limanı ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Bóvedas Roma Hamamı",
+      36.468061,
+      -4.993667,
+      "Tarihî kalıntılar · Puerto Banús Limanı ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Ladrones Gözetleme Kulesi",
+      36.485247,
+      -4.743311,
+      "Tarihî yapı · Encarnación Kilisesi ile kuş uçuşu yaklaşık 12,9 km mesafede."
+     ],
+     [
+      "Marbella Camii",
+      36.50429,
+      -4.927678,
+      "İbadethane · Puerto Banús Limanı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Prado Şeker Değirmeni",
+      36.526382,
+      -4.888656,
+      "Tarihî kalıntılar · Encarnación Kilisesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "San Pedro de Alcántara Kilisesi",
+      36.486739,
+      -4.990064,
+      "İbadethane · Puerto Banús Limanı ile arası yürüyerek 4,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Taberna El Bordón",
+      36.509947,
+      -4.885486,
+      "Restoran · Encarnación Kilisesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "El Patio de Mariscal",
+      36.510921,
+      -4.884817,
+      "Restoran · Encarnación Kilisesi ile arası yürüyerek 170 m."
+     ],
+     [
+      "Casanis Bistrot",
+      36.511494,
+      -4.88525,
+      "Restoran · Encarnación Kilisesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Zozoï",
+      36.50964,
+      -4.883304,
+      "Restoran · Encarnación Kilisesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Kava",
+      36.508118,
+      -4.887485,
+      "Restoran · Encarnación Kilisesi ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Churrería Ramón",
+      36.510021,
+      -4.885135,
+      "Kafe · Encarnación Kilisesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Gioelia",
+      36.509098,
+      -4.886766,
+      "Dondurmacı · Encarnación Kilisesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Goyo",
+      36.509598,
+      -4.88966,
+      "Fırın · Encarnación Kilisesi ile arası yürüyerek 640 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Marbella Deniz Feneri",
+      36.507279,
+      -4.889988,
+      "Deniz feneri · Encarnación Kilisesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Fontanilla Plajı",
+      36.505114,
+      -4.910022,
+      "Plaj · Encarnación Kilisesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Venus Plajı",
+      36.506671,
+      -4.884865,
+      "Plaj · Encarnación Kilisesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Nagüeles Plajı",
+      36.502934,
+      -4.919069,
+      "Plaj · Encarnación Kilisesi ile arası yürüyerek 3,5 km."
+     ],
+     [
+      "Portakal Meydanı",
+      36.510233,
+      -4.884986,
+      "Gezi noktası · Encarnación Kilisesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Puerto Banús Limanı",
+      36.4862,
+      -4.954,
+      "Seyir noktası · Encarnación Kilisesi ile arası yürüyerek 7,6 km."
+     ],
+     [
+      "Cabopino Plajı",
+      36.484231,
+      -4.741882,
+      "Plaj · Encarnación Kilisesi ile kuş uçuşu yaklaşık 13,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Alameda Parkı, Marbella",
+      36.508703,
+      -4.885679,
+      "Park · Encarnación Kilisesi ile arası yürüyerek 280 m."
+     ],
+     [
+      "Anayasa Parkı, Marbella",
+      36.508104,
+      -4.891695,
+      "Park · Encarnación Kilisesi ile arası yürüyerek 980 m."
+     ],
+     [
+      "Represa Parkı",
+      36.514216,
+      -4.883868,
+      "Park · Encarnación Kilisesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Kaplumbağa Gölü, Marbella",
+      36.522132,
+      -4.966265,
+      "Park · Puerto Banús Limanı ile arası yürüyerek 5,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Marbella Merkez Pazarı",
+      36.511398,
+      -4.886771,
+      "Pazar · Encarnación Kilisesi ile arası yürüyerek 500 m."
+     ],
+     [
+      "Marbella Açık Hava Pazarı",
+      36.513334,
+      -4.872333,
+      "Pazar · Encarnación Kilisesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Delibros",
+      36.511135,
+      -4.8927,
+      "Kitapçı · Encarnación Kilisesi ile arası yürüyerek 940 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Santa Cruz de Tenerife",
+  "about": "Karnavalı, dalga biçimli konser salonu ve altın kumlu plajıyla Tenerife’nin başkenti.",
+  "tour": [
+   "Concepción Kilisesi, Santa Cruz",
+   "Tenerife Konser Salonu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Concepción Kilisesi, Santa Cruz",
+      28.464415,
+      -16.248953,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Tenerife Konser Salonu",
+      28.456121,
+      -16.251298,
+      "Gezi noktası · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Doğa ve Arkeoloji Müzesi, Tenerife",
+      28.463865,
+      -16.249478,
+      "Müze · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 160 m."
+     ],
+     [
+      "TEA Sanat Merkezi",
+      28.463886,
+      -16.250827,
+      "Gezi noktası · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 300 m."
+     ],
+     [
+      "Santa Cruz Güzel Sanatlar Müzesi",
+      28.468303,
+      -16.249686,
+      "Müze · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 620 m."
+     ],
+     [
+      "Kanarya Askerî Tarih Müzesi",
+      28.475441,
+      -16.247714,
+      "Müze · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Karnaval Evi",
+      28.464642,
+      -16.256037,
+      "Müze · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "San Francisco Kilisesi, Santa Cruz",
+      28.467972,
+      -16.249489,
+      "İbadethane · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 520 m."
+     ],
+     [
+      "San Juan Bautista Kalesi",
+      28.455419,
+      -16.252391,
+      "Tarihî yapı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "San Cristóbal Kalesi Merkezi",
+      28.46687,
+      -16.246779,
+      "Tarihî yapı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 450 m."
+     ],
+     [
+      "Mason Tapınağı, Santa Cruz",
+      28.468733,
+      -16.252821,
+      "Tarihî yapı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 860 m."
+     ],
+     [
+      "Guimerá Tiyatrosu",
+      28.465946,
+      -16.25066,
+      "Tarihî yapı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 340 m."
+     ],
+     [
+      "Carta Sarayı",
+      28.467204,
+      -16.24876,
+      "Tarihî yapı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 510 m."
+     ],
+     [
+      "Bilim ve Evren Müzesi, La Laguna",
+      28.475679,
+      -16.308968,
+      "Müze · La Laguna Katedrali ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Tenerife Tarih Müzesi",
+      28.489533,
+      -16.314967,
+      "Müze · La Laguna Katedrali ile arası yürüyerek 230 m."
+     ],
+     [
+      "Barut Evi, Santa Cruz",
+      28.4553,
+      -16.25376,
+      "Tarihî yapı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "La Recova Sanat Merkezi",
+      28.465528,
+      -16.250763,
+      "Gezi noktası · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 340 m."
+     ],
+     [
+      "La Laguna Katedrali",
+      28.488871,
+      -16.316197,
+      "İbadethane · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 8,4 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "La Bodeguita Canaria",
+      28.465955,
+      -16.249516,
+      "Restoran · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 280 m."
+     ],
+     [
+      "El Turpial",
+      28.466053,
+      -16.248097,
+      "Restoran · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 290 m."
+     ],
+     [
+      "Tasca La Luna",
+      28.46579,
+      -16.248418,
+      "Restoran · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 270 m."
+     ],
+     [
+      "De Bocados",
+      28.466427,
+      -16.249554,
+      "Restoran · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 350 m."
+     ],
+     [
+      "La Cuadra del Palmero",
+      28.465895,
+      -16.250041,
+      "Restoran · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 330 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Café Palmelita",
+      28.466863,
+      -16.249875,
+      "Kafe · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 420 m."
+     ],
+     [
+      "La Esquina Príncipe",
+      28.468762,
+      -16.250429,
+      "Kafe · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 720 m."
+     ],
+     [
+      "Café Caramba",
+      28.467178,
+      -16.247988,
+      "Kafe · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 430 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "César Manrique Deniz Parkı",
+      28.454192,
+      -16.254022,
+      "Seyir noktası · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Las Mesas Parkı ve Seyir Noktası",
+      28.484281,
+      -16.27001,
+      "Seyir noktası · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Farola del Mar Feneri",
+      28.469352,
+      -16.245808,
+      "Deniz feneri · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Las Teresitas Plajı",
+      28.507932,
+      -16.187372,
+      "Plaj · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 8,9 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "García Sanabria Parkı",
+      28.472175,
+      -16.254002,
+      "Park · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Palmetum Palmiye Bahçesi",
+      28.452063,
+      -16.256298,
+      "Bahçe · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Prens Meydanı, Santa Cruz",
+      28.468316,
+      -16.250342,
+      "Park · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 640 m."
+     ],
+     [
+      "Viera y Clavijo Parkı",
+      28.464695,
+      -16.261513,
+      "Park · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Librería Islátika",
+      28.467875,
+      -16.253056,
+      "Kitapçı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 820 m."
+     ],
+     [
+      "Parque Bulevar",
+      28.47068,
+      -16.251777,
+      "Alışveriş merkezi · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Librería de Mujeres",
+      28.469172,
+      -16.253574,
+      "Kitapçı · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 950 m."
+     ],
+     [
+      "Nuestra Señora de África Pazarı",
+      28.462979,
+      -16.251677,
+      "Pazar · Concepción Kilisesi, Santa Cruz ile arası yürüyerek 460 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

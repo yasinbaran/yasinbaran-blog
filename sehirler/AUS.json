@@ -1788,5 +1788,267 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Byron Bay",
+  "about": "Avustralya’nın en doğu ucundaki deniz feneri ve sörf plajlarıyla rahat sahil kasabası.",
+  "tour": [
+   "Byron Burnu Feneri",
+   "Wategos Plajı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Byron Burnu Feneri",
+      -28.638561,
+      153.636334,
+      "Deniz feneri · Şehir turunun başlangıcı."
+     ],
+     [
+      "Byron Feneri Müzesi",
+      -28.638742,
+      153.636277,
+      "Deniz feneri · Byron Burnu Feneri ile arası yürüyerek 20 m."
+     ],
+     [
+      "Bangalow Tarih Müzesi",
+      -28.686667,
+      153.527967,
+      "Müze · Byron Burnu Feneri ile arası arabayla 15,1 km."
+     ],
+     [
+      "Kristal Kale ve Bahçeleri",
+      -28.591943,
+      153.459276,
+      "Bahçe · Byron Burnu Feneri ile arası arabayla 25,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Betty‘s Burgers",
+      -28.642496,
+      153.612828,
+      "Restoran · Byron Burnu Feneri ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Karkalla",
+      -28.642054,
+      153.613947,
+      "Restoran · Byron Burnu Feneri ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Fish Mongers",
+      -28.64175,
+      153.613045,
+      "Restoran · Byron Burnu Feneri ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Japonaise Kitchen",
+      -28.642391,
+      153.614272,
+      "Restoran · Byron Burnu Feneri ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Miss Margarita",
+      -28.641366,
+      153.612604,
+      "Restoran · Byron Burnu Feneri ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "The Loft",
+      -28.64145,
+      153.612578,
+      "Restoran · Byron Burnu Feneri ile arası yürüyerek 3,1 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Byron Fresh Café",
+      -28.641678,
+      153.612714,
+      "Kafe · Byron Burnu Feneri ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Mokha",
+      -28.642175,
+      153.612894,
+      "Kafe · Byron Burnu Feneri ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "In the pink Gelati",
+      -28.642523,
+      153.612102,
+      "Dondurmacı · Byron Burnu Feneri ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Fundies Wholefoods Cafe",
+      -28.644139,
+      153.612668,
+      "Kafe · Byron Burnu Feneri ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Beaches & Cream",
+      -28.641521,
+      153.614087,
+      "Dondurmacı · Byron Burnu Feneri ile arası yürüyerek 2,9 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Avustralya Anakarasının En Doğu Noktası",
+      -28.636063,
+      153.638636,
+      "Seyir noktası · Byron Burnu Feneri ile arası yürüyerek 360 m."
+     ],
+     [
+      "Main Plajı, Byron Bay",
+      -28.640772,
+      153.614943,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Wategos Plajı",
+      -28.636022,
+      153.633975,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 840 m."
+     ],
+     [
+      "Little Wategos Plajı",
+      -28.634162,
+      153.637218,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 650 m."
+     ],
+     [
+      "The Pass Sörf Noktası",
+      -28.636848,
+      153.628741,
+      "Seyir noktası · Byron Burnu Feneri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Clarkes Plajı",
+      -28.641166,
+      153.620288,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Tallow Plajı",
+      -28.670043,
+      153.621667,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Belongil Plajı",
+      -28.619982,
+      153.588557,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Broken Head Plajı",
+      -28.701693,
+      153.614684,
+      "Plaj · Byron Burnu Feneri ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Kaptan Cook Seyir Noktası",
+      -28.641834,
+      153.625957,
+      "Seyir noktası · Byron Burnu Feneri ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Minyon Şelalesi",
+      -28.61269,
+      153.389979,
+      "Seyir noktası · Byron Burnu Feneri ile arası arabayla 38,0 km."
+     ],
+     [
+      "St Helena Seyir Noktası",
+      -28.654229,
+      153.536527,
+      "Seyir noktası · Byron Burnu Feneri ile arası arabayla 12,9 km."
+     ],
+     [
+      "Balıkçı Seyir Noktası, Byron Bay",
+      -28.636442,
+      153.628378,
+      "Seyir noktası · Byron Burnu Feneri ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "The Farm Çiftliği",
+      -28.635674,
+      153.55382,
+      "Park · Byron Burnu Feneri ile arası yürüyerek 9,4 km."
+     ],
+     [
+      "Julian Kayalıkları Koruma Alanı",
+      -28.61153,
+      153.628878,
+      "Doğa alanı · Byron Bay’den tekneyle gidilir."
+     ],
+     [
+      "Apex Parkı",
+      -28.640907,
+      153.613793,
+      "Park · Byron Burnu Feneri ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Broken Head Doğa Koruma Alanı",
+      -28.715198,
+      153.615306,
+      "Doğa alanı · Byron Burnu Feneri ile arası arabayla 12,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Byron Çiftçi Pazarı",
+      -28.64365,
+      153.610065,
+      "Pazar · Byron Burnu Feneri ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "The Book Room",
+      -28.644004,
+      153.613721,
+      "Kitapçı · Byron Burnu Feneri ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Bangalow Pazarı",
+      -28.683705,
+      153.526604,
+      "Pazar · Byron Burnu Feneri ile arası arabayla 15,5 km."
+     ],
+     [
+      "Mercato on Byron",
+      -28.647185,
+      153.612294,
+      "Alışveriş merkezi · Byron Burnu Feneri ile arası yürüyerek 3,2 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

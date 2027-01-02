@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>La Rochelle – Ré</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Aynı yoldan dönebilirsin.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>La Rochelle – Ré</name><src>https://www.openstreetmap.org/relation/19594658</src><trkseg>
+<trkpt lat="46.17063" lon="-1.19529"/>
+<trkpt lat="46.17105" lon="-1.19562"/>
+<trkpt lat="46.17069" lon="-1.19544"/>
+<trkpt lat="46.17048" lon="-1.19544"/>
+<trkpt lat="46.17044" lon="-1.19528"/>
+<trkpt lat="46.17055" lon="-1.19518"/>
+<trkpt lat="46.17064" lon="-1.19534"/>
+<trkpt lat="46.17053" lon="-1.19547"/>
+<trkpt lat="46.17044" lon="-1.19528"/>
+<trkpt lat="46.16732" lon="-1.19506"/>
+<trkpt lat="46.16713" lon="-1.19424"/>
+<trkpt lat="46.16700" lon="-1.19282"/>
+<trkpt lat="46.16682" lon="-1.19199"/>
+<trkpt lat="46.16658" lon="-1.19140"/>
+<trkpt lat="46.16657" lon="-1.19119"/>
+<trkpt lat="46.16641" lon="-1.19094"/>
+<trkpt lat="46.16575" lon="-1.18820"/>
+<trkpt lat="46.16579" lon="-1.18839"/>
+<trkpt lat="46.16558" lon="-1.18823"/>
+<trkpt lat="46.16562" lon="-1.18806"/>
+<trkpt lat="46.16573" lon="-1.18809"/>
+<trkpt lat="46.16572" lon="-1.18827"/>
+<trkpt lat="46.16561" lon="-1.18837"/>
+<trkpt lat="46.16559" lon="-1.18826"/>
+<trkpt lat="46.16552" lon="-1.18833"/>
+<trkpt lat="46.16558" lon="-1.18801"/>
+<trkpt lat="46.16557" lon="-1.18749"/>
+<trkpt lat="46.16495" lon="-1.18458"/>
+<trkpt lat="46.16478" lon="-1.18348"/>
+<trkpt lat="46.16480" lon="-1.18324"/>
+<trkpt lat="46.16457" lon="-1.18207"/>
+<trkpt lat="46.16438" lon="-1.18193"/>
+<trkpt lat="46.16438" lon="-1.18187"/>
+<trkpt lat="46.16453" lon="-1.18192"/>
+<trkpt lat="46.16447" lon="-1.18185"/>
+<trkpt lat="46.16452" lon="-1.18174"/>
+<trkpt lat="46.16460" lon="-1.18184"/>
+<trkpt lat="46.16455" lon="-1.18192"/>
+<trkpt lat="46.16438" lon="-1.18187"/>
+<trkpt lat="46.16438" lon="-1.18180"/>
+<trkpt lat="46.16449" lon="-1.18177"/>
+<trkpt lat="46.16456" lon="-1.18151"/>
+<trkpt lat="46.16451" lon="-1.18174"/>
+<trkpt lat="46.16457" lon="-1.18175"/>
+<trkpt lat="46.16460" lon="-1.17880"/>
+<trkpt lat="46.16415" lon="-1.17613"/>
+<trkpt lat="46.16262" lon="-1.16100"/>
+<trkpt lat="46.16208" lon="-1.15514"/>
+</trkseg></trk>
+</gpx>

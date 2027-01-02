@@ -47,5 +47,12 @@
 {"name": "Sul Park", "kind": "Karavan", "at": [37.11943, -8.22668], "near": {"Albufeira": 4.3}, "yol": {"Albufeira": 7.1}},
 {"name": "Algarve Motorhome Park Falésia", "kind": "Karavan", "at": [37.08948, -8.16141], "near": {"Albufeira": 8.1}, "yol": {"Albufeira": 11.9}},
 {"name": "Parque de Campismo de Armação de Pêra", "kind": "Kamp ve karavan", "at": [37.10855, -8.35189], "near": {"Albufeira": 9.1}, "yol": {"Albufeira": 12.0}},
-{"name": "Parque de Campismo de Canelas", "kind": "Kamp ve karavan", "at": [37.12069, -8.35131], "near": {"Albufeira": 9.5}, "yol": {"Albufeira": 11.0}}
+{"name": "Parque de Campismo de Canelas", "kind": "Kamp ve karavan", "at": [37.12069, -8.35131], "near": {"Albufeira": 9.5}, "yol": {"Albufeira": 11.0}},
+{"name": "Camping Orbitur Valado", "kind": "Kamp", "at": [39.59898, -9.05586], "near": {"Nazaré": 1.4}, "yol": {"Nazaré": 2.3}},
+{"name": "Parque de Campismo Baía Azul", "kind": "Kamp ve karavan", "at": [39.50415, -9.13495], "near": {"Nazaré": 12.1, "Óbidos": 16.0}, "yol": {"Nazaré": 15.5, "Óbidos": 22.3}},
+{"name": "ASA de Pataias", "kind": "Karavan", "at": [39.66049, -9.0155], "near": {"Nazaré": 8.2}, "yol": {"Nazaré": 8.6}},
+{"name": "Casa Azzurra", "kind": "Karavan", "at": [39.3922, -9.16939], "near": {"Óbidos": 3.6}, "yol": {"Óbidos": 4.5}},
+{"name": "Huttopia Óbidos", "kind": "Kamp", "at": [39.41483, -9.22634], "near": {"Óbidos": 8.4}, "yol": {"Óbidos": 14.2}},
+{"name": "Camping Orbitur Foz do Arelho", "kind": "Kamp", "at": [39.42963, -9.20228], "near": {"Óbidos": 8.5}, "yol": {"Óbidos": 13.3}},
+{"name": "Parque de Campismo Municipal de Peniche", "kind": "Kamp", "at": [39.35519, -9.35979], "near": {"Óbidos": 17.4}, "yol": {"Óbidos": 23.6}}
 ]

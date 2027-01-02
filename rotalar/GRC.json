@@ -23,5 +23,7 @@
 {"name":"Tripodes – Aziz Yorgi Kulesi","kind":"Yürüyüş","place":"Nakşa çevresi","km":4.6,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"tripodes-aziz-yorgi-kulesi.gpx","osm":[14782792],"near":{"Nakşa":5.6},"yol":{"Nakşa":7.1}},
 {"name":"Kinidaros – Apano Milos Köprüsü","kind":"Yürüyüş","place":"Nakşa çevresi","km":6.8,"loop":false,"note":"Dönüş ulaşımını önceden planla.","file":"kinidaros-apano-milos-koprusu.gpx","osm":[14781212],"near":{"Nakşa":5.4},"yol":{"Nakşa":9.6}},
 {"name":"Milos Route 6: Sarakiniko","kind":"Yürüyüş","place":"Milos","km":4.6,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"milos-route-6-sarakiniko.gpx","osm":[18086217],"near":{"Milos":1.2},"yol":{"Milos":1.8}},
-{"name":"Kavala – Stavros Trail","kind":"Yürüyüş","place":"Kavala","km":4.3,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"kavala-stavros-trail.gpx","osm":[15871242],"near":{"Kavala":1.1},"yol":{"Kavala":2.4}}
+{"name":"Kavala – Stavros Trail","kind":"Yürüyüş","place":"Kavala","km":4.3,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"kavala-stavros-trail.gpx","osm":[15871242],"near":{"Kavala":1.1},"yol":{"Kavala":2.4}},
+{"name":"Korykos Mağarası Patikası","kind":"Yürüyüş","place":"Delfi çevresi","km":3.3,"loop":false,"note":"Aynı yoldan dönebilirsin.","file":"korykos-magarasi-patikasi.gpx","osm":[19680934],"near":{"Delfi":4.2},"yol":{"Delfi":null}},
+{"name":"Delfi – Kroki Seyir Noktası","kind":"Yürüyüş","place":"Delfi","km":3.7,"loop":false,"note":"Büyük bölümü toprak veya taşlı zemin. Aynı yoldan dönebilirsin.","file":"delfi-kroki-seyir-noktasi.gpx","osm":[19680910],"near":{"Delfi":0.4},"yol":{"Delfi":0.4}}
 ]

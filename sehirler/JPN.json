@@ -4486,5 +4486,559 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Hakodate",
+  "about": "Gece manzarası, sabah balık pazarı ve yıldız biçimli kalesiyle Hokkaido limanı.",
+  "tour": [
+   "Motomachi Katolik Kilisesi",
+   "Eski Hakodate Halk Salonu"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Motomachi Katolik Kilisesi",
+      41.763257,
+      140.71316,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eski Hakodate Halk Salonu",
+      41.765038,
+      140.708921,
+      "Tarihî yapı · Motomachi Katolik Kilisesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Goryokaku Kalesi",
+      41.796985,
+      140.756919,
+      "Tarihî yapı · Motomachi Katolik Kilisesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Hakodate Valilik Konağı",
+      41.796934,
+      140.756872,
+      "Tarihî yapı · Motomachi Katolik Kilisesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Mashu-maru Feribot Müzesi",
+      41.772947,
+      140.721918,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Rus Ortodoks Kilisesi, Hakodate",
+      41.762823,
+      140.712227,
+      "İbadethane · Motomachi Katolik Kilisesi ile arası yürüyerek 130 m."
+     ],
+     [
+      "Aziz Yuhanna Kilisesi, Hakodate",
+      41.762551,
+      140.712804,
+      "İbadethane · Motomachi Katolik Kilisesi ile arası yürüyerek 90 m."
+     ],
+     [
+      "Eski İngiliz Konsolosluğu, Hakodate",
+      41.765979,
+      140.710706,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Hakodate Kent Müzesi",
+      41.755955,
+      140.714656,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Kuzey Halkları Müzesi, Hakodate",
+      41.767205,
+      140.71185,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 670 m."
+     ],
+     [
+      "Sakamoto Ryoma Müzesi, Hakodate",
+      41.763926,
+      140.718629,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 590 m."
+     ],
+     [
+      "Hakodate Çin Evi",
+      41.768088,
+      140.709377,
+      "Tarihî yapı · Motomachi Katolik Kilisesi ile arası yürüyerek 800 m."
+     ],
+     [
+      "Hakodate Hachimangu Tapınağı",
+      41.753725,
+      140.710507,
+      "İbadethane · Motomachi Katolik Kilisesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Koryuji Tapınağı",
+      41.768619,
+      140.699607,
+      "İbadethane · Motomachi Katolik Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Soma Konağı",
+      41.76532,
+      140.710775,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Hokkaido Hakodate Sanat Müzesi",
+      41.79343,
+      140.754644,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Yukura Tapınağı",
+      41.782083,
+      140.791015,
+      "İbadethane · Motomachi Katolik Kilisesi ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Takadaya Kahei Müzesi",
+      41.765849,
+      140.717692,
+      "Müze · Motomachi Katolik Kilisesi ile arası yürüyerek 620 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ryuho",
+      41.772502,
+      140.730034,
+      "Restoran · Motomachi Katolik Kilisesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Jiyoken",
+      41.773014,
+      140.730964,
+      "Restoran · Motomachi Katolik Kilisesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Uni Murakami",
+      41.771938,
+      140.724383,
+      "Restoran · Motomachi Katolik Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kikuyo Shokudo",
+      41.772374,
+      140.724407,
+      "Restoran · Motomachi Katolik Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Hakodate Beer Hall",
+      41.768328,
+      140.721335,
+      "Restoran · Motomachi Katolik Kilisesi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Chamu Seafood Restaurant",
+      41.772778,
+      140.725268,
+      "Restoran · Motomachi Katolik Kilisesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Misuzu Coffee Hakodate",
+      41.772152,
+      140.730191,
+      "Kafe · Motomachi Katolik Kilisesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Tully’s Coffee",
+      41.773695,
+      140.726297,
+      "Kafe · Motomachi Katolik Kilisesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Senshuan",
+      41.774499,
+      140.727614,
+      "Şekerleme dükkânı · Motomachi Katolik Kilisesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Hakodate Dağı",
+      41.75943,
+      140.704641,
+      "Seyir noktası · Motomachi Katolik Kilisesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Hachimanzaka Yokuşu",
+      41.763794,
+      140.711773,
+      "Seyir noktası · Motomachi Katolik Kilisesi ile arası yürüyerek 210 m."
+     ],
+     [
+      "Goryokaku Kulesi",
+      41.794635,
+      140.753959,
+      "Seyir noktası · Motomachi Katolik Kilisesi ile arası yürüyerek 5,2 km."
+     ],
+     [
+      "Tachimachi Burnu",
+      41.74503,
+      140.721185,
+      "Seyir noktası · Motomachi Katolik Kilisesi ile arası yürüyerek 2,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Hakodate Parkı",
+      41.756146,
+      140.715644,
+      "Park · Motomachi Katolik Kilisesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Motomachi Parkı",
+      41.765529,
+      140.709537,
+      "Park · Motomachi Katolik Kilisesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Miharashi Parkı",
+      41.793151,
+      140.803302,
+      "Park · Motomachi Katolik Kilisesi ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Shinoridate Kalesi Alanı",
+      41.76576,
+      140.82223,
+      "Park · Motomachi Katolik Kilisesi ile arası arabayla 10,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Hakodate Sabah Pazarı",
+      41.772459,
+      140.724837,
+      "Pazar · Motomachi Katolik Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kanemori Kırmızı Tuğla Depoları",
+      41.766498,
+      140.71704,
+      "Alışveriş merkezi · Motomachi Katolik Kilisesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Hakodate Meijikan",
+      41.766633,
+      140.718793,
+      "Hediyelik eşya · Motomachi Katolik Kilisesi ile arası yürüyerek 720 m."
+     ],
+     [
+      "Hakodate Orgel Hall",
+      41.766946,
+      140.717872,
+      "Hediyelik eşya · Motomachi Katolik Kilisesi ile arası yürüyerek 790 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Beppu",
+  "about": "Sokaklarından buhar tüten, renkli kaynar gölcükleriyle Japonya’nın kaplıca başkenti.",
+  "tour": [
+   "Takegawara Kaplıcası",
+   "Kitahama Kaplıcası"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Takegawara Kaplıcası",
+      33.277449,
+      131.505976,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Deniz Cehennemi (Umi Jigoku)",
+      33.316832,
+      131.468732,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Kan Gölü Cehennemi",
+      33.327182,
+      131.478138,
+      "Gezi noktası · Takegawara Kaplıcası ile arası yürüyerek 7,7 km."
+     ],
+     [
+      "Oniishi Bozu Çamur Cehennemi",
+      33.315184,
+      131.469034,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Kazan Cehennemi (Kamado)",
+      33.316448,
+      131.472446,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Beyaz Göl Cehennemi",
+      33.315324,
+      131.474137,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Oniyama Cehennemi",
+      33.316137,
+      131.473357,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Tatsumaki Gayzeri",
+      33.327134,
+      131.479375,
+      "Doğa alanı · Kan Gölü Cehennemi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Beppu Kum Banyosu",
+      33.311893,
+      131.50148,
+      "Plaj · Kan Gölü Cehennemi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Shibaseki Kaplıcası",
+      33.325775,
+      131.473003,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 810 m."
+     ],
+     [
+      "Kitahama Kaplıcası",
+      33.28603,
+      131.505066,
+      "Gezi noktası · Takegawara Kaplıcası ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Jigoku Onsen Müzesi",
+      33.315658,
+      131.474062,
+      "Müze · Kan Gölü Cehennemi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Takasakiyama Maymun Parkı",
+      33.258385,
+      131.530798,
+      "Gezi noktası · Takegawara Kaplıcası ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Umitamago Akvaryumu",
+      33.258922,
+      131.535689,
+      "Müze · Takegawara Kaplıcası ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Oita Sanat Müzesi",
+      33.239413,
+      131.601348,
+      "Müze · Takegawara Kaplıcası ile arası arabayla 10,7 km."
+     ],
+     [
+      "Oita Koku Müzesi",
+      33.311952,
+      131.488853,
+      "Müze · Kan Gölü Cehennemi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Yu no Hana Kulübeleri, Myoban",
+      33.319424,
+      131.454123,
+      "Gezi noktası · Kan Gölü Cehennemi ile arası yürüyerek 7,3 km."
+     ],
+     [
+      "Beppu Katolik Kilisesi",
+      33.274546,
+      131.501958,
+      "İbadethane · Takegawara Kaplıcası ile arası yürüyerek 630 m."
+     ],
+     [
+      "Hirano Müzesi",
+      33.277752,
+      131.505547,
+      "Müze · Takegawara Kaplıcası ile arası yürüyerek 80 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ichiriki",
+      33.280108,
+      131.502249,
+      "Restoran · Takegawara Kaplıcası ile arası yürüyerek 620 m."
+     ],
+     [
+      "Jinde",
+      33.278883,
+      131.502348,
+      "Restoran · Takegawara Kaplıcası ile arası yürüyerek 500 m."
+     ],
+     [
+      "Oedo",
+      33.278291,
+      131.50249,
+      "Restoran · Takegawara Kaplıcası ile arası yürüyerek 440 m."
+     ],
+     [
+      "Ten",
+      33.278588,
+      131.502524,
+      "Restoran · Takegawara Kaplıcası ile arası yürüyerek 470 m."
+     ],
+     [
+      "Warai dō",
+      33.279047,
+      131.502168,
+      "Restoran · Takegawara Kaplıcası ile arası yürüyerek 530 m."
+     ],
+     [
+      "Sumita",
+      33.278474,
+      131.50228,
+      "Restoran · Takegawara Kaplıcası ile arası yürüyerek 470 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ranzu Cafe Beppu",
+      33.279059,
+      131.501193,
+      "Kafe · Takegawara Kaplıcası ile arası yürüyerek 630 m."
+     ],
+     [
+      "Italian Tomato cafe",
+      33.27986,
+      131.50046,
+      "Kafe · Takegawara Kaplıcası ile arası yürüyerek 810 m."
+     ],
+     [
+      "Toraya",
+      33.275096,
+      131.504082,
+      "Şekerleme dükkânı · Takegawara Kaplıcası ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Beppu Kulesi",
+      33.281711,
+      131.505924,
+      "Seyir noktası · Takegawara Kaplıcası ile arası yürüyerek 570 m."
+     ],
+     [
+      "Global Tower",
+      33.283032,
+      131.486292,
+      "Seyir noktası · Takegawara Kaplıcası ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Yufuin Çiçek Köyü",
+      33.267473,
+      131.36562,
+      "Seyir noktası · Takegawara Kaplıcası ile arası arabayla 22,8 km."
+     ],
+     [
+      "Kinrin Gölü",
+      33.26672,
+      131.369039,
+      "Seyir noktası · Takegawara Kaplıcası ile arası arabayla 22,7 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Beppu Parkı",
+      33.282017,
+      131.491115,
+      "Park · Takegawara Kaplıcası ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Kitahama Parkı",
+      33.278785,
+      131.506862,
+      "Park · Takegawara Kaplıcası ile arası yürüyerek 270 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Beppu İstasyon Çarşısı",
+      33.276418,
+      131.499063,
+      "Alışveriş merkezi · Takegawara Kaplıcası ile arası yürüyerek 720 m."
+     ],
+     [
+      "Tokiwa",
+      33.280141,
+      131.505395,
+      "Alışveriş merkezi · Takegawara Kaplıcası ile arası yürüyerek 380 m."
+     ],
+     [
+      "Sol Paseo Ginza Çarşısı",
+      33.278981,
+      131.504485,
+      "Alışveriş · Takegawara Kaplıcası ile arası yürüyerek 290 m."
+     ],
+     [
+      "youme Town Beppu",
+      33.276288,
+      131.507732,
+      "Alışveriş merkezi · Takegawara Kaplıcası ile arası yürüyerek 230 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

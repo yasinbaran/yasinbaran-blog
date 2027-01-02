@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Yasin Baran Maps" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Doorfietsroute Bedum – Groningen</name><desc>Rotanın kesintisiz ana bölümü. Büyük bölümü sert zeminli. Dönüş ulaşımını önceden planla.</desc><copyright author="OpenStreetMap contributors"><year>2027</year><license>https://opendatacommons.org/licenses/odbl/1-0/</license></copyright><link href="https://www.openstreetmap.org/copyright"><text>© OpenStreetMap contributors, ODbL 1.0</text></link></metadata>
+<trk><name>Doorfietsroute Bedum – Groningen</name><src>https://www.openstreetmap.org/relation/13402962</src><trkseg>
+<trkpt lat="53.29342" lon="6.59841"/>
+<trkpt lat="53.29326" lon="6.59837"/>
+<trkpt lat="53.29250" lon="6.59854"/>
+<trkpt lat="53.28598" lon="6.60022"/>
+<trkpt lat="53.27797" lon="6.60195"/>
+<trkpt lat="53.27792" lon="6.60160"/>
+<trkpt lat="53.27777" lon="6.60161"/>
+<trkpt lat="53.27716" lon="6.60066"/>
+<trkpt lat="53.27677" lon="6.60026"/>
+<trkpt lat="53.27086" lon="6.59545"/>
+<trkpt lat="53.27058" lon="6.59521"/>
+<trkpt lat="53.27012" lon="6.59449"/>
+<trkpt lat="53.26976" lon="6.59485"/>
+<trkpt lat="53.26413" lon="6.59031"/>
+<trkpt lat="53.26385" lon="6.59030"/>
+<trkpt lat="53.26367" lon="6.58992"/>
+<trkpt lat="53.26136" lon="6.58810"/>
+<trkpt lat="53.26039" lon="6.58772"/>
+<trkpt lat="53.25650" lon="6.58696"/>
+<trkpt lat="53.25535" lon="6.58650"/>
+<trkpt lat="53.24895" lon="6.57948"/>
+<trkpt lat="53.24444" lon="6.57530"/>
+<trkpt lat="53.24377" lon="6.57454"/>
+<trkpt lat="53.24272" lon="6.57316"/>
+<trkpt lat="53.24250" lon="6.57364"/>
+<trkpt lat="53.24276" lon="6.57322"/>
+</trkseg></trk>
+</gpx>

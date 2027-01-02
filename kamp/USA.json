@@ -54,5 +54,17 @@
 {"name": "Los Sueños de Santa Fe RV Park", "kind": "Karavan", "at": [35.64396, -106.00574], "near": {"Santa Fe": 7.7}, "yol": {"Santa Fe": 8.8}},
 {"name": "Santa Fe Skies RV Park", "kind": "Karavan", "at": [35.5888, -106.04304], "near": {"Santa Fe": 14.4}, "yol": {"Santa Fe": 21.6}},
 {"name": "Black Canyon Campground", "kind": "Kamp", "at": [35.72639, -105.83633], "near": {"Santa Fe": 10.2}, "yol": {"Santa Fe": 12.8}},
-{"name": "Big Tesuque Campground", "kind": "Kamp", "at": [35.76917, -105.80861], "near": {"Santa Fe": 14.9}, "yol": {"Santa Fe": 19.8}}
+{"name": "Big Tesuque Campground", "kind": "Kamp", "at": [35.76917, -105.80861], "near": {"Santa Fe": 14.9}, "yol": {"Santa Fe": 19.8}},
+{"name": "Veterans Memorial Park Campground", "kind": "Kamp", "at": [36.59945, -121.91177], "near": {"Monterey": 1.3}, "yol": {"Monterey": 2.1}},
+{"name": "Monterey Fairgrounds RV Park", "kind": "Karavan", "at": [36.59465, -121.86155], "near": {"Monterey": 3.4}, "yol": {"Monterey": 4.4}},
+{"name": "Monterey Pines RV Campground", "kind": "Karavan", "at": [36.59031, -121.86103], "near": {"Monterey": 3.6}, "yol": {"Monterey": 4.8}},
+{"name": "Marina Dunes RV Park", "kind": "Karavan", "at": [36.70202, -121.80297], "near": {"Monterey": 13.9}, "yol": {"Monterey": 18.1}},
+{"name": "Laguna Seca Campground", "kind": "Kamp", "at": [36.58958, -121.75106], "near": {"Monterey": 13.2}, "yol": {"Monterey": 18.3}},
+{"name": "Up the Creek Campground", "kind": "Kamp", "at": [38.56783, -109.54687], "near": {"Moab": 0.9}, "yol": {"Moab": 1.2}},
+{"name": "Sun Outdoors Moab Downtown", "kind": "Kamp ve karavan", "at": [38.56418, -109.54821], "near": {"Moab": 1.3}, "yol": {"Moab": 1.4}},
+{"name": "Sun Outdoors North Moab", "kind": "Kamp ve karavan", "at": [38.59316, -109.56854], "near": {"Moab": 2.5}, "yol": {"Moab": 2.9}},
+{"name": "King’s Bottom Campground", "kind": "Kamp", "at": [38.55623, -109.58587], "near": {"Moab": 3.7}, "yol": {"Moab": 5.1}},
+{"name": "Moonflower Campground", "kind": "Kamp", "at": [38.55424, -109.58709], "near": {"Moab": 3.9}, "yol": {"Moab": 5.4}},
+{"name": "Jaycee Park Campground", "kind": "Kamp", "at": [38.55641, -109.59067], "near": {"Moab": 4.0}, "yol": {"Moab": 12.8}},
+{"name": "Goose Island Campground", "kind": "Kamp ve karavan", "at": [38.61109, -109.55803], "near": {"Moab": 4.0}, "yol": {"Moab": 6.4}}
 ]

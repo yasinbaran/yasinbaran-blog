@@ -3830,5 +3830,725 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Leh",
+  "about": "3.500 metrede, tepelerinde Budist manastırları olan eski kervan kenti.",
+  "tour": [
+   "Leh Sarayı",
+   "Namgyal Tsemo Manastırı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Leh Sarayı",
+      34.165938,
+      77.586194,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Shanti Stupa",
+      34.173756,
+      77.574938,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Namgyal Tsemo Manastırı",
+      34.167317,
+      77.59,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 700 m."
+     ],
+     [
+      "Thiksey Manastırı",
+      34.056567,
+      77.666742,
+      "İbadethane · Leh Sarayı ile arası arabayla 20,4 km."
+     ],
+     [
+      "Shey Sarayı",
+      34.071617,
+      77.632758,
+      "Tarihî yapı · Leh Sarayı ile arası arabayla 14,3 km."
+     ],
+     [
+      "Hemis Manastırı",
+      33.912688,
+      77.703154,
+      "İbadethane · Leh Sarayı ile arası arabayla 36,9 km."
+     ],
+     [
+      "Spituk Manastırı",
+      34.125481,
+      77.526376,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 8,0 km."
+     ],
+     [
+      "Stok Sarayı",
+      34.073027,
+      77.548652,
+      "Tarihî yapı · Leh Sarayı ile arası arabayla 15,5 km."
+     ],
+     [
+      "Phyang Manastırı",
+      34.186517,
+      77.489406,
+      "İbadethane · Leh Sarayı ile arası arabayla 21,7 km."
+     ],
+     [
+      "Stakna Manastırı",
+      34.005108,
+      77.684947,
+      "İbadethane · Leh Sarayı ile arası arabayla 23,8 km."
+     ],
+     [
+      "Sankar Manastırı",
+      34.17418,
+      77.585377,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Soma Manastırı",
+      34.164394,
+      77.584696,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 310 m."
+     ],
+     [
+      "Chandazik Manastırı",
+      34.165809,
+      77.587922,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 200 m."
+     ],
+     [
+      "Orta Asya Müzesi, Leh",
+      34.165237,
+      77.584895,
+      "Müze · Leh Sarayı ile arası yürüyerek 160 m."
+     ],
+     [
+      "Ladakh Taş ve Mineral Müzesi",
+      34.174284,
+      77.585688,
+      "Müze · Leh Sarayı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Takthok Manastırı",
+      34.005621,
+      77.820211,
+      "İbadethane · Leh Sarayı ile arası arabayla 49,7 km."
+     ],
+     [
+      "Thiksey Müzesi",
+      34.056361,
+      77.667228,
+      "Müze · Leh Sarayı ile arası arabayla 20,5 km."
+     ],
+     [
+      "Tisseru Stupa",
+      34.181691,
+      77.584061,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Kayaya Oyulmuş Buda, Shey",
+      34.087613,
+      77.608279,
+      "Anıt · Leh Sarayı ile arası arabayla 10,4 km."
+     ],
+     [
+      "Leh Mani Duvarı",
+      34.15718,
+      77.585023,
+      "İbadethane · Leh Sarayı ile arası yürüyerek 1,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ladakhi kitchen",
+      34.164835,
+      77.584072,
+      "Restoran · Leh Sarayı ile arası yürüyerek 290 m."
+     ],
+     [
+      "Chefs kitchen",
+      34.163557,
+      77.585376,
+      "Restoran · Leh Sarayı ile arası yürüyerek 370 m."
+     ],
+     [
+      "Asian Corner",
+      34.164673,
+      77.585623,
+      "Restoran · Leh Sarayı ile arası yürüyerek 240 m."
+     ],
+     [
+      "Apple Tree",
+      34.164971,
+      77.584038,
+      "Restoran · Leh Sarayı ile arası yürüyerek 300 m."
+     ],
+     [
+      "Ghulam Restaurant",
+      34.165028,
+      77.586011,
+      "Restoran · Leh Sarayı ile arası yürüyerek 150 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ladakhi women’s cafe",
+      34.16467,
+      77.585109,
+      "Kafe · Leh Sarayı ile arası yürüyerek 260 m."
+     ],
+     [
+      "Lehvenda Cafe",
+      34.164832,
+      77.585426,
+      "Kafe · Leh Sarayı ile arası yürüyerek 220 m."
+     ],
+     [
+      "Mountain Brew",
+      34.164919,
+      77.584584,
+      "Kafe · Leh Sarayı ile arası yürüyerek 230 m."
+     ],
+     [
+      "Yum Yum Food & Cafe",
+      34.16483,
+      77.584107,
+      "Kafe · Leh Sarayı ile arası yürüyerek 280 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Spituk Seyir Noktası",
+      34.107034,
+      77.542031,
+      "Seyir noktası · Leh Sarayı ile arası arabayla 10,4 km."
+     ],
+     [
+      "İndus Vadisi Seyir Noktası",
+      34.147455,
+      77.470834,
+      "Seyir noktası · Leh Sarayı ile arası arabayla 15,1 km."
+     ],
+     [
+      "Stupa Seyir Noktası, Leh",
+      34.188002,
+      77.593616,
+      "Seyir noktası · Leh Sarayı ile arası yürüyerek 4,2 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Leh Ana Çarşısı",
+      34.162135,
+      77.583981,
+      "Pazar · Leh Sarayı ile arası yürüyerek 650 m."
+     ],
+     [
+      "Moti Pazarı",
+      34.159839,
+      77.586191,
+      "Pazar · Leh Sarayı ile arası yürüyerek 760 m."
+     ],
+     [
+      "Tibet Mülteci Pazarı, Leh",
+      34.162499,
+      77.584942,
+      "Pazar · Leh Sarayı ile arası yürüyerek 530 m."
+     ],
+     [
+      "Ladakh Bookshop",
+      34.164857,
+      77.584758,
+      "Kitapçı · Leh Sarayı ile arası yürüyerek 260 m."
+     ],
+     [
+      "Himalayan Books",
+      34.165286,
+      77.583909,
+      "Kitapçı · Leh Sarayı ile arası yürüyerek 290 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Darjeeling",
+  "about": "Çay bahçeleri, buharlı dağ treni ve Kangchenjunga manzarasıyla Himalaya kasabası.",
+  "tour": [
+   "Himalaya Tibet Müzesi",
+   "Dhirdham Tapınağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Himalaya Tibet Müzesi",
+      27.039443,
+      88.265887,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Himalaya Dağcılık Enstitüsü",
+      27.05837,
+      88.253939,
+      "Müze · Himalaya Tibet Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Barış Pagodası, Darjeeling",
+      27.027564,
+      88.259,
+      "İbadethane · Himalaya Tibet Müzesi ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Bhutia Busty Manastırı",
+      27.050264,
+      88.269954,
+      "İbadethane · Himalaya Tibet Müzesi ile arası yürüyerek 1,7 km."
+     ],
+     [
+      "Dhirdham Tapınağı",
+      27.037537,
+      88.262074,
+      "İbadethane · Himalaya Tibet Müzesi ile arası yürüyerek 710 m."
+     ],
+     [
+      "Ghum Demiryolu Müzesi",
+      27.00832,
+      88.253885,
+      "Müze · Himalaya Tibet Müzesi ile arası arabayla 7,0 km."
+     ],
+     [
+      "Bengal Doğa Tarihi Müzesi",
+      27.057635,
+      88.254674,
+      "Müze · Himalaya Tibet Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "St Andrew Kilisesi, Darjeeling",
+      27.037553,
+      88.264952,
+      "İbadethane · Himalaya Tibet Müzesi ile arası yürüyerek 240 m."
+     ],
+     [
+      "Tenzing Norgay Anıtı",
+      27.058571,
+      88.253909,
+      "Anıt · Himalaya Tibet Müzesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Druk Müzesi",
+      27.023721,
+      88.254344,
+      "Müze · Himalaya Tibet Müzesi ile arası arabayla 2,7 km."
+     ],
+     [
+      "Ava Sanat Galerisi",
+      27.029159,
+      88.257425,
+      "Müze · Himalaya Tibet Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Deshbandhu Müzesi",
+      27.046631,
+      88.268739,
+      "Müze · Himalaya Tibet Müzesi ile arası yürüyerek 870 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Glenary’s",
+      27.043009,
+      88.266931,
+      "Restoran · Himalaya Tibet Müzesi ile arası yürüyerek 420 m."
+     ],
+     [
+      "Keventers",
+      27.042187,
+      88.266636,
+      "Restoran · Himalaya Tibet Müzesi ile arası yürüyerek 320 m."
+     ],
+     [
+      "Kunga restaurant",
+      27.041717,
+      88.266579,
+      "Restoran · Himalaya Tibet Müzesi ile arası yürüyerek 270 m."
+     ],
+     [
+      "Park Restaurant",
+      27.040441,
+      88.265465,
+      "Restoran · Himalaya Tibet Müzesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Sonam’s Kitchen",
+      27.042513,
+      88.267923,
+      "Restoran · Himalaya Tibet Müzesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Tashi Doma Momo Shop",
+      27.043601,
+      88.267905,
+      "Restoran · Himalaya Tibet Müzesi ile arası yürüyerek 680 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Himalayan Java Coffee",
+      27.042457,
+      88.266878,
+      "Kafe · Himalaya Tibet Müzesi ile arası yürüyerek 360 m."
+     ],
+     [
+      "Golden Tips",
+      27.051128,
+      88.258732,
+      "Kafe · Himalaya Tibet Müzesi ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Nathmulls",
+      27.044502,
+      88.267927,
+      "Kafe · Himalaya Tibet Müzesi ile arası yürüyerek 610 m."
+     ],
+     [
+      "Toy Train Cafe",
+      27.038446,
+      88.263366,
+      "Kafe · Himalaya Tibet Müzesi ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kaplan Tepesi",
+      26.994896,
+      88.285331,
+      "Tepe · Himalaya Tibet Müzesi ile arası arabayla 11,1 km."
+     ],
+     [
+      "Chowrasta Meydanı",
+      27.044688,
+      88.267737,
+      "Seyir noktası · Himalaya Tibet Müzesi ile arası yürüyerek 630 m."
+     ],
+     [
+      "Tenzing Kayası",
+      27.057936,
+      88.256564,
+      "Seyir noktası · Himalaya Tibet Müzesi ile arası yürüyerek 3,1 km."
+     ],
+     [
+      "Mall Yolu, Darjeeling",
+      27.044862,
+      88.267652,
+      "Seyir noktası · Himalaya Tibet Müzesi ile arası yürüyerek 650 m."
+     ],
+     [
+      "Batasia Tren Halkası",
+      27.01668,
+      88.247097,
+      "Seyir noktası · Himalaya Tibet Müzesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Darjeeling Seyir Noktası",
+      27.053631,
+      88.257688,
+      "Seyir noktası · Himalaya Tibet Müzesi ile arası yürüyerek 2,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Padmaja Naidu Himalaya Hayvanat Bahçesi",
+      27.056799,
+      88.255243,
+      "Hayvanat bahçesi · Himalaya Tibet Müzesi ile arası yürüyerek 2,6 km."
+     ],
+     [
+      "Kaya Bahçesi, Darjeeling",
+      27.025083,
+      88.238027,
+      "Bahçe · Himalaya Tibet Müzesi ile arası arabayla 6,4 km."
+     ],
+     [
+      "Nightingale Parkı",
+      27.053717,
+      88.259824,
+      "Park · Himalaya Tibet Müzesi ile arası yürüyerek 2,0 km."
+     ],
+     [
+      "Shrubbery Parkı",
+      27.053521,
+      88.260169,
+      "Park · Himalaya Tibet Müzesi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Mall Pazarı, Darjeeling",
+      27.045154,
+      88.267375,
+      "Pazar · Himalaya Tibet Müzesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Mahakal Pazarı",
+      27.040187,
+      88.264979,
+      "Alışveriş merkezi · Himalaya Tibet Müzesi ile arası yürüyerek 160 m."
+     ],
+     [
+      "Rink Mall",
+      27.03959,
+      88.264818,
+      "Alışveriş merkezi · Himalaya Tibet Müzesi ile arası yürüyerek 120 m."
+     ],
+     [
+      "Mandala Souvenirs",
+      27.040113,
+      88.266068,
+      "Hediyelik eşya · Himalaya Tibet Müzesi ile arası yürüyerek 80 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Pushkar",
+  "about": "Kutsal gölü, basamaklı ghatları ve deve panayırıyla Racastan kasabası.",
+  "tour": [
+   "Brahma Tapınağı",
+   "Rangji Tapınağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Brahma Tapınağı",
+      26.487335,
+      74.548937,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Eski Pushkar",
+      26.518804,
+      74.586486,
+      "Gezi noktası · Brahma Tapınağı ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Ajmer Türbesi (Dargah)",
+      26.456234,
+      74.627934,
+      "İbadethane · Brahma Tapınağı ile arası arabayla 14,0 km."
+     ],
+     [
+      "Savitri Tapınağı",
+      26.485967,
+      74.546074,
+      "İbadethane · Brahma Tapınağı ile arası yürüyerek 370 m."
+     ],
+     [
+      "Varaha Tapınağı",
+      26.490606,
+      74.557716,
+      "İbadethane · Brahma Tapınağı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Rangji Tapınağı",
+      26.490223,
+      74.554912,
+      "İbadethane · Brahma Tapınağı ile arası yürüyerek 860 m."
+     ],
+     [
+      "Adhai Din Ka Jhonpra Camii",
+      26.455247,
+      74.625184,
+      "İbadethane · Ajmer Türbesi (Dargah) ile arası yürüyerek 290 m."
+     ],
+     [
+      "Taragarh Kalesi, Ajmer",
+      26.441927,
+      74.617863,
+      "Tarihî yapı · Ajmer Türbesi (Dargah) ile arası yürüyerek 8,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Out of the Blue",
+      26.488817,
+      74.552167,
+      "Restoran · Brahma Tapınağı ile arası yürüyerek 450 m."
+     ],
+     [
+      "Pawan Restaurant",
+      26.489616,
+      74.555068,
+      "Restoran · Brahma Tapınağı ile arası yürüyerek 750 m."
+     ],
+     [
+      "Tibetan Kitchen",
+      26.48909,
+      74.557136,
+      "Restoran · Brahma Tapınağı ile arası yürüyerek 980 m."
+     ],
+     [
+      "Nirvana rooftop",
+      26.489858,
+      74.556103,
+      "Restoran · Brahma Tapınağı ile arası yürüyerek 850 m."
+     ],
+     [
+      "Shiva Buffet",
+      26.488229,
+      74.557461,
+      "Restoran · Brahma Tapınağı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Day & Night Rooftop",
+      26.488572,
+      74.552497,
+      "Restoran · Brahma Tapınağı ile arası yürüyerek 490 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "La Manjaare Café",
+      26.48894,
+      74.553315,
+      "Kafe · Brahma Tapınağı ile arası yürüyerek 580 m."
+     ],
+     [
+      "Sunset Cafe",
+      26.486837,
+      74.556214,
+      "Kafe · Brahma Tapınağı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Pink Floyd Cafe",
+      26.490261,
+      74.557504,
+      "Kafe · Brahma Tapınağı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Coffee Temple",
+      26.489354,
+      74.555872,
+      "Kafe · Brahma Tapınağı ile arası yürüyerek 860 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Pushkar Gölü",
+      26.487634,
+      74.554048,
+      "Seyir noktası · Brahma Tapınağı ile arası yürüyerek 600 m."
+     ],
+     [
+      "Deve Panayırı Alanı",
+      26.481652,
+      74.532243,
+      "Seyir noktası · Brahma Tapınağı ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Ana Sagar Gölü",
+      26.477214,
+      74.622875,
+      "Seyir noktası · Ajmer Türbesi (Dargah) ile kuş uçuşu yaklaşık 2,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dhamma Pushkar Meditasyon Merkezi",
+      26.559195,
+      74.555948,
+      "İbadethane · Brahma Tapınağı ile arası arabayla 9,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pushkar Deve Pazarı",
+      26.488278,
+      74.54348,
+      "Pazar · Brahma Tapınağı ile arası yürüyerek 760 m."
+     ],
+     [
+      "Chiloom",
+      26.488981,
+      74.557325,
+      "Hediyelik eşya · Brahma Tapınağı ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Shiv Misthan Bhandar",
+      26.477181,
+      74.647648,
+      "Şekerleme dükkânı · Ajmer Türbesi (Dargah) ile arası yürüyerek 3,9 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

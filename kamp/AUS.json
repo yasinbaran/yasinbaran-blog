@@ -47,5 +47,10 @@
 {"name": "Broadwater Tourist Park", "kind": "Karavan", "at": [-27.95693, 153.41129], "near": {"Gold Coast": 5.2}, "yol": {"Gold Coast": 5.7}},
 {"name": "Southport Tourist Park", "kind": "Karavan", "at": [-27.95437, 153.40745], "near": {"Gold Coast": 5.6}, "yol": {"Gold Coast": 6.0}},
 {"name": "Ocean Beach Tourist Park", "kind": "Kamp ve karavan", "at": [-28.06949, 153.44361], "near": {"Gold Coast": 7.7}, "yol": {"Gold Coast": 8.9}},
-{"name": "Treasure Island Holiday Park", "kind": "Karavan", "at": [-27.93421, 153.39361], "near": {"Gold Coast": 8.2}, "yol": {"Gold Coast": 9.2}}
+{"name": "Treasure Island Holiday Park", "kind": "Karavan", "at": [-27.93421, 153.39361], "near": {"Gold Coast": 8.2}, "yol": {"Gold Coast": 9.2}},
+{"name": "Glen Villa Resort", "kind": "Karavan", "at": [-28.64759, 153.60976], "near": {"Byron Bay": 0.8}, "yol": {"Byron Bay": 1.3}},
+{"name": "Reflections Byron Bay Holiday Park", "kind": "Kamp ve karavan", "at": [-28.6427, 153.62449], "near": {"Byron Bay": 1.1}, "yol": {"Byron Bay": 1.4}},
+{"name": "Discovery Parks Byron Bay", "kind": "Karavan", "at": [-28.63558, 153.59417], "near": {"Byron Bay": 2.0}, "yol": {"Byron Bay": 2.7}},
+{"name": "First Sun Holiday Park", "kind": "Karavan", "at": [-28.64098, 153.61129], "near": {"Byron Bay": 0.3}, "yol": {"Byron Bay": 0.6}},
+{"name": "Suffolk Beachfront Holiday Park", "kind": "Kamp ve karavan", "at": [-28.69115, 153.61287], "near": {"Byron Bay": 5.5}, "yol": {"Byron Bay": 6.4}}
 ]

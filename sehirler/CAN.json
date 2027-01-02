@@ -2462,5 +2462,255 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Jasper",
+  "about": "Buzul gölleri, şelaleler ve kasabada gezinen geyiklerle Kanada Kayalıkları.",
+  "tour": [
+   "Jasper Tren İstasyonu",
+   "Jasper Yellowhead Müzesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Jasper Tren İstasyonu",
+      52.876189,
+      -118.07964,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Jasper Yellowhead Müzesi",
+      52.879131,
+      -118.086408,
+      "Müze · Jasper Tren İstasyonu ile arası yürüyerek 780 m."
+     ],
+     [
+      "Jasper Park Danışma Binası",
+      52.877327,
+      -118.080832,
+      "Tarihî yapı · Jasper Tren İstasyonu ile arası yürüyerek 200 m."
+     ],
+     [
+      "6015 Numaralı Buharlı Lokomotif",
+      52.875187,
+      -118.080093,
+      "Gezi noktası · Jasper Tren İstasyonu ile arası yürüyerek 120 m."
+     ],
+     [
+      "Jasper Gökevi",
+      52.88628,
+      -118.057112,
+      "Müze · Jasper Tren İstasyonu ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Maligne Gölü Dağ Evi",
+      52.728892,
+      -117.642364,
+      "Tarihî yapı · Jasper Tren İstasyonu ile arası arabayla 48,3 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Raven bistro",
+      52.87677,
+      -118.081515,
+      "Restoran · Jasper Tren İstasyonu ile arası yürüyerek 180 m."
+     ],
+     [
+      "Evil Dave’s Grill",
+      52.874323,
+      -118.08287,
+      "Restoran · Jasper Tren İstasyonu ile arası yürüyerek 350 m."
+     ],
+     [
+      "Jasper China Restaurant",
+      52.875216,
+      -118.081381,
+      "Restoran · Jasper Tren İstasyonu ile arası yürüyerek 180 m."
+     ],
+     [
+      "Kimchi House",
+      52.878625,
+      -118.080447,
+      "Restoran · Jasper Tren İstasyonu ile arası yürüyerek 340 m."
+     ],
+     [
+      "Famoso",
+      52.875827,
+      -118.081398,
+      "Restoran · Jasper Tren İstasyonu ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Soft Rock Cafe",
+      52.874109,
+      -118.081731,
+      "Kafe · Jasper Tren İstasyonu ile arası yürüyerek 300 m."
+     ],
+     [
+      "Lostlands Cafe",
+      52.875585,
+      -118.08051,
+      "Kafe · Jasper Tren İstasyonu ile arası yürüyerek 100 m."
+     ],
+     [
+      "Basecamp Coffee",
+      52.851431,
+      -118.123696,
+      "Kafe · Jasper Tren İstasyonu ile arası yürüyerek 6,9 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jasper Teleferiği",
+      52.851506,
+      -118.123677,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Athabasca Şelalesi",
+      52.664419,
+      -117.883516,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası arabayla 32,5 km."
+     ],
+     [
+      "Maligne Gölü",
+      52.728954,
+      -117.640038,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası arabayla 48,3 km."
+     ],
+     [
+      "Pyramid Adası",
+      52.92512,
+      -118.098063,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Pyramid Gölü Plajı",
+      52.916044,
+      -118.100903,
+      "Plaj · Jasper Tren İstasyonu ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Patricia Gölü",
+      52.9081,
+      -118.092703,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası yürüyerek 4,6 km."
+     ],
+     [
+      "Old Fort Tepesi",
+      52.869341,
+      -118.05812,
+      "Tepe · Jasper Tren İstasyonu ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Edith Cavell Buzul Gölü",
+      52.682571,
+      -118.04998,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası arabayla 27,8 km."
+     ],
+     [
+      "Maligne Kanyonu",
+      52.919782,
+      -118.010161,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Medicine Gölü",
+      52.858694,
+      -117.763812,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası arabayla 28,9 km."
+     ],
+     [
+      "Keçiler ve Buzullar Seyir Noktası",
+      52.616622,
+      -117.846372,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası arabayla 38,3 km."
+     ],
+     [
+      "Bald Hills Zirvesi",
+      52.708268,
+      -117.693885,
+      "Tepe · Jasper Tren İstasyonu ile kuş uçuşu yaklaşık 32,0 km mesafede."
+     ],
+     [
+      "Signal Dağı Seyir Noktası",
+      52.867251,
+      -117.985345,
+      "Seyir noktası · Jasper Tren İstasyonu ile kuş uçuşu yaklaşık 6,4 km mesafede."
+     ],
+     [
+      "Annette Gölü",
+      52.901564,
+      -118.048779,
+      "Seyir noktası · Jasper Tren İstasyonu ile arası yürüyerek 7,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Centennial Parkı, Jasper",
+      52.876789,
+      -118.086617,
+      "Park · Jasper Tren İstasyonu ile arası yürüyerek 690 m."
+     ],
+     [
+      "Miette Kaplıcaları",
+      53.130191,
+      -117.769537,
+      "Doğa alanı · Jasper Tren İstasyonu ile arası arabayla 60,5 km."
+     ],
+     [
+      "Beş Göl Vadisi",
+      52.808055,
+      -118.022201,
+      "Doğa alanı · Jasper Tren İstasyonu ile arası arabayla 10,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Tangle Creek",
+      52.873515,
+      -118.08216,
+      "Hediyelik eşya · Jasper Tren İstasyonu ile arası yürüyerek 350 m."
+     ],
+     [
+      "Golden Mountain Gifts",
+      52.8752,
+      -118.080717,
+      "Hediyelik eşya · Jasper Tren İstasyonu ile arası yürüyerek 130 m."
+     ],
+     [
+      "Jasper Gift Ltd",
+      52.87823,
+      -118.079745,
+      "Hediyelik eşya · Jasper Tren İstasyonu ile arası yürüyerek 230 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

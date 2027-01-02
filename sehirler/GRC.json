@@ -3662,5 +3662,785 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Delfi",
+  "about": "Antik dünyanın merkezi sayılan kehanet tapınağı, Parnassos yamacında.",
+  "tour": [
+   "Delfi Arkeoloji Müzesi",
+   "Apollon Tapınağı, Delfi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Delfi Arkeoloji Müzesi",
+      38.480235,
+      22.4997,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Apollon Tapınağı, Delfi",
+      38.48228,
+      22.501165,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 640 m."
+     ],
+     [
+      "Athena Pronaia Kutsal Alanı",
+      38.480152,
+      22.507869,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Delfi Antik Tiyatrosu",
+      38.482559,
+      22.500489,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Delfi Antik Stadyumu",
+      38.482584,
+      22.497779,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Atinalıların Hazine Evi",
+      38.481818,
+      22.501263,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Sifnosluların Hazine Evi",
+      38.48162,
+      22.501497,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Atinalıların Stoası",
+      38.48227,
+      22.501643,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 550 m."
+     ],
+     [
+      "Omphalos Taşı",
+      38.481689,
+      22.501301,
+      "Anıt · Delfi Arkeoloji Müzesi ile arası yürüyerek 480 m."
+     ],
+     [
+      "Sibylla Kayası",
+      38.482083,
+      22.501501,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 530 m."
+     ],
+     [
+      "Kastalia Pınarı",
+      38.483018,
+      22.505304,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Delfi Avrupa Kültür Merkezi",
+      38.483188,
+      22.486343,
+      "Gezi noktası · Delfi Arkeoloji Müzesi ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Amfissa Arkeoloji Müzesi",
+      38.529669,
+      22.375292,
+      "Müze · Delfi Arkeoloji Müzesi ile arası arabayla 21,1 km."
+     ],
+     [
+      "Amfissa Kalesi",
+      38.531586,
+      22.373348,
+      "Tarihî yapı · Amfissa Arkeoloji Müzesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "Sikyonluların Hazine Evi",
+      38.481652,
+      22.501666,
+      "Tarihî kalıntılar · Delfi Arkeoloji Müzesi ile arası yürüyerek 450 m."
+     ],
+     [
+      "Arahova Saat Kulesi",
+      38.480127,
+      22.586135,
+      "Tarihî yapı · Delfi Arkeoloji Müzesi ile arası arabayla 10,8 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Pomodori",
+      38.480519,
+      22.584957,
+      "Restoran · Arahova Saat Kulesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Aggelos Taverna - Grill",
+      38.476357,
+      22.635864,
+      "Restoran · Arahova Saat Kulesi ile arası yürüyerek 6,5 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Agora",
+      38.479228,
+      22.492994,
+      "Kafe · Delfi Arkeoloji Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Phileo",
+      38.478222,
+      22.495545,
+      "Kafe · Delfi Arkeoloji Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Belleview",
+      38.480126,
+      22.584569,
+      "Kafe · Arahova Saat Kulesi ile arası yürüyerek 230 m."
+     ],
+     [
+      "Cafe Apxontikon",
+      38.430925,
+      22.426545,
+      "Kafe · Delfi Arkeoloji Müzesi ile arası arabayla 17,8 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Korykos Mağarası",
+      38.515921,
+      22.521527,
+      "Mağara · Arahova Saat Kulesi ile arası arabayla 13,2 km."
+     ],
+     [
+      "Kirra Körfezi Seyir Noktası",
+      38.477002,
+      22.596469,
+      "Seyir noktası · Arahova Saat Kulesi ile arası yürüyerek 1,7 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pytho Room",
+      38.478878,
+      22.493706,
+      "Hediyelik eşya · Delfi Arkeoloji Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Prometheus",
+      38.478388,
+      22.496366,
+      "Hediyelik eşya · Delfi Arkeoloji Müzesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Anazitisi",
+      38.528158,
+      22.376629,
+      "Kitapçı · Amfissa Arkeoloji Müzesi ile arası yürüyerek 230 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Midilli",
+  "about": "Ayvalık’ın karşısında, kaleleri, zeytinlikleri ve uzosuyla bilinen Ege adası.",
+  "tour": [
+   "Aziz Therapon Kilisesi",
+   "Midilli Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Aziz Therapon Kilisesi",
+      39.105103,
+      26.554784,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Midilli Kalesi",
+      39.111446,
+      26.562424,
+      "Tarihî yapı · Aziz Therapon Kilisesi ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Molivos Kalesi",
+      39.368237,
+      26.177358,
+      "Tarihî yapı · Klopedi Tapınağı Kalıntıları ile arası arabayla 23,4 km."
+     ],
+     [
+      "Yeni Cami, Midilli",
+      39.110377,
+      26.557801,
+      "İbadethane · Aziz Therapon Kilisesi ile arası yürüyerek 690 m."
+     ],
+     [
+      "Valide Camii, Midilli",
+      39.111894,
+      26.554167,
+      "Müze · Aziz Therapon Kilisesi ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Midilli Arkeoloji Müzesi",
+      39.106837,
+      26.561544,
+      "Müze · Aziz Therapon Kilisesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Theophilos Müzesi",
+      39.074768,
+      26.574518,
+      "Müze · Aziz Therapon Kilisesi ile arası yürüyerek 4,4 km."
+     ],
+     [
+      "Bizans Müzesi, Midilli",
+      39.105155,
+      26.554203,
+      "Müze · Aziz Therapon Kilisesi ile arası yürüyerek 60 m."
+     ],
+     [
+      "Halim Bey Konağı Sanat Galerisi",
+      39.110756,
+      26.55959,
+      "Müze · Aziz Therapon Kilisesi ile arası yürüyerek 930 m."
+     ],
+     [
+      "Lambou Mili Su Kemeri",
+      39.13765,
+      26.390246,
+      "Tarihî yapı · Aziz Therapon Kilisesi ile arası arabayla 20,0 km."
+     ],
+     [
+      "Midilli Belediye Tiyatrosu",
+      39.103746,
+      26.555353,
+      "Gezi noktası · Aziz Therapon Kilisesi ile arası yürüyerek 180 m."
+     ],
+     [
+      "Zeytinyağı Üretim Müzesi, Agia Paraskevi",
+      39.244365,
+      26.268332,
+      "Müze · Klopedi Tapınağı Kalıntıları ile arası yürüyerek 4,1 km."
+     ],
+     [
+      "Vareltzidena Konağı",
+      39.32722,
+      26.175043,
+      "Müze · Molivos Kalesi ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Limonos Manastırı",
+      39.247902,
+      26.172086,
+      "İbadethane · Klopedi Tapınağı Kalıntıları ile arası yürüyerek 7,8 km."
+     ],
+     [
+      "Klopedi Tapınağı Kalıntıları",
+      39.252313,
+      26.243037,
+      "Tarihî kalıntılar · Molivos Kalesi ile arası arabayla 23,4 km."
+     ],
+     [
+      "Thermi Antik Yerleşimi",
+      39.17688,
+      26.503216,
+      "Tarihî kalıntılar · Aziz Therapon Kilisesi ile arası arabayla 11,3 km."
+     ],
+     [
+      "Molivos Osmanlı Hamamı",
+      39.367898,
+      26.174894,
+      "Müze · Molivos Kalesi ile arası yürüyerek 430 m."
+     ],
+     [
+      "Kremasti Köprüsü",
+      39.270485,
+      26.253186,
+      "Tarihî yapı · Klopedi Tapınağı Kalıntıları ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Myrsiniotissa Manastırı",
+      39.250524,
+      26.201497,
+      "İbadethane · Klopedi Tapınağı Kalıntıları ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Petra Meryem Ana Kilisesi",
+      39.326792,
+      26.176057,
+      "İbadethane · Molivos Kalesi ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Agiasos Meryem Ana Kilisesi",
+      39.081848,
+      26.372315,
+      "İbadethane · Aziz Therapon Kilisesi ile arası arabayla 27,1 km."
+     ],
+     [
+      "Teriade Müzesi",
+      39.075281,
+      26.575312,
+      "Müze · Aziz Therapon Kilisesi ile arası yürüyerek 4,5 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kalderimi",
+      39.106937,
+      26.556479,
+      "Restoran · Aziz Therapon Kilisesi ile arası yürüyerek 310 m."
+     ],
+     [
+      "Palmira",
+      39.110177,
+      26.557704,
+      "Restoran · Aziz Therapon Kilisesi ile arası yürüyerek 680 m."
+     ],
+     [
+      "John",
+      39.10506,
+      26.553295,
+      "Restoran · Aziz Therapon Kilisesi ile arası yürüyerek 150 m."
+     ],
+     [
+      "Valhalla",
+      39.107382,
+      26.558156,
+      "Restoran · Aziz Therapon Kilisesi ile arası yürüyerek 490 m."
+     ],
+     [
+      "Eataly",
+      39.104423,
+      26.552552,
+      "Restoran · Aziz Therapon Kilisesi ile arası yürüyerek 270 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "19 Espresso Gastro Bar",
+      39.106857,
+      26.557007,
+      "Kafe · Aziz Therapon Kilisesi ile arası yürüyerek 350 m."
+     ],
+     [
+      "Coffee factory",
+      39.105246,
+      26.555424,
+      "Kafe · Aziz Therapon Kilisesi ile arası yürüyerek 190 m."
+     ],
+     [
+      "Gounaris",
+      39.10563,
+      26.555604,
+      "Şekerleme dükkânı · Aziz Therapon Kilisesi ile arası yürüyerek 140 m."
+     ],
+     [
+      "Be happy",
+      39.106908,
+      26.557557,
+      "Kafe · Aziz Therapon Kilisesi ile arası yürüyerek 420 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Molivos Seyir Noktası",
+      39.351713,
+      26.173841,
+      "Seyir noktası · Molivos Kalesi ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Molivos Plajı",
+      39.362145,
+      26.174789,
+      "Plaj · Molivos Kalesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Vatera Plajı",
+      39.017229,
+      26.217659,
+      "Plaj · Klopedi Tapınağı Kalıntıları ile arası arabayla 45,1 km."
+     ],
+     [
+      "Agios Isidoros Plajı",
+      38.967692,
+      26.391758,
+      "Plaj · Aziz Therapon Kilisesi ile arası arabayla 39,1 km."
+     ],
+     [
+      "Agios Ermogenis Plajı",
+      39.016481,
+      26.542519,
+      "Plaj · Aziz Therapon Kilisesi ile arası arabayla 13,2 km."
+     ],
+     [
+      "Haramida Plajı",
+      39.017882,
+      26.557812,
+      "Plaj · Aziz Therapon Kilisesi ile arası arabayla 13,5 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Karapanagioti Parkı",
+      39.099319,
+      26.555124,
+      "Park · Aziz Therapon Kilisesi ile arası yürüyerek 840 m."
+     ],
+     [
+      "Thermi Kaplıcası",
+      39.119601,
+      26.486129,
+      "Gezi noktası · Aziz Therapon Kilisesi ile arası yürüyerek 7,9 km."
+     ],
+     [
+      "Theophilos’un Çınarı",
+      39.11919,
+      26.388478,
+      "Doğa alanı · Aziz Therapon Kilisesi ile arası arabayla 19,9 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Book and art",
+      39.107211,
+      26.558551,
+      "Kitapçı · Aziz Therapon Kilisesi ile arası yürüyerek 510 m."
+     ],
+     [
+      "Mandi",
+      39.104662,
+      26.559669,
+      "Hediyelik eşya · Aziz Therapon Kilisesi ile arası yürüyerek 730 m."
+     ],
+     [
+      "Flokaki",
+      39.106782,
+      26.556356,
+      "Şekerleme dükkânı · Aziz Therapon Kilisesi ile arası yürüyerek 280 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Sakız",
+  "about": "Çeşme’nin karşısında, sakız ağaçları ve siyah beyaz desenli köyleriyle bilinen ada.",
+  "tour": [
+   "Sakız Kalesi",
+   "Bizans Müzesi, Sakız (Mecidiye Camii)"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Sakız Kalesi",
+      38.373669,
+      26.136048,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Nea Moni Manastırı",
+      38.374199,
+      26.055108,
+      "İbadethane · Sakız Kalesi ile arası arabayla 11,1 km."
+     ],
+     [
+      "Sakız Reçinesi Müzesi",
+      38.21521,
+      26.012632,
+      "Müze · Agios Minas Manastırı ile arası arabayla 19,4 km."
+     ],
+     [
+      "Sakız Arkeoloji Müzesi",
+      38.365093,
+      26.139051,
+      "Müze · Sakız Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Bizans Müzesi, Sakız (Mecidiye Camii)",
+      38.370493,
+      26.136251,
+      "Müze · Sakız Kalesi ile arası yürüyerek 470 m."
+     ],
+     [
+      "Sakız Denizcilik Müzesi",
+      38.367067,
+      26.133857,
+      "Müze · Sakız Kalesi ile arası yürüyerek 910 m."
+     ],
+     [
+      "Korais Kütüphanesi",
+      38.367692,
+      26.136958,
+      "Müze · Sakız Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Kale Hamamı, Sakız",
+      38.375183,
+      26.137254,
+      "Müze · Sakız Kalesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Citrus Narenciye Müzesi",
+      38.323188,
+      26.124946,
+      "Müze · Agios Minas Manastırı ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Daskalopetra (Homeros’un Taşı)",
+      38.422223,
+      26.13425,
+      "Tarihî kalıntılar · Sakız Kalesi ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Agios Minas Manastırı",
+      38.301956,
+      26.119008,
+      "İbadethane · Sakız Kalesi ile arası yürüyerek 8,9 km."
+     ],
+     [
+      "Agios Markos Manastırı, Sakız",
+      38.380302,
+      26.071358,
+      "İbadethane · Sakız Kalesi ile arası arabayla 10,5 km."
+     ],
+     [
+      "Kallimasia Halk Kültürü Müzesi",
+      38.292164,
+      26.104131,
+      "Müze · Agios Minas Manastırı ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Emporio Antik Yerleşimi",
+      38.193495,
+      26.029745,
+      "Tarihî kalıntılar · Sakız Reçinesi Müzesi ile arası yürüyerek 4,2 km."
+     ],
+     [
+      "Dotia Kulesi",
+      38.178812,
+      26.010561,
+      "Tarihî yapı · Sakız Reçinesi Müzesi ile arası yürüyerek 6,4 km."
+     ],
+     [
+      "Aziz Nikolaos Kilisesi, Sakız",
+      38.372697,
+      26.131687,
+      "İbadethane · Sakız Kalesi ile arası yürüyerek 520 m."
+     ],
+     [
+      "Delphinion Kalıntıları",
+      38.488403,
+      26.132772,
+      "Tarihî kalıntılar · Sakız Kalesi ile kuş uçuşu yaklaşık 12,8 km mesafede."
+     ],
+     [
+      "Pyrgi Köyü",
+      38.227214,
+      25.998926,
+      "Gezi noktası · Sakız Reçinesi Müzesi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Mesta Köyü",
+      38.26003,
+      25.922685,
+      "Gezi noktası · Sakız Reçinesi Müzesi ile arası arabayla 12,6 km."
+     ],
+     [
+      "Anavatos Köyü",
+      38.402661,
+      26.020027,
+      "Gezi noktası · Sakız Kalesi ile arası arabayla 20,7 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Kafenes Frourio",
+      38.372283,
+      26.136189,
+      "Restoran · Sakız Kalesi ile arası yürüyerek 200 m."
+     ],
+     [
+      "Karatzas",
+      38.321148,
+      26.153567,
+      "Restoran · Agios Minas Manastırı ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Mamalicious",
+      38.367538,
+      26.134941,
+      "Restoran · Sakız Kalesi ile arası yürüyerek 790 m."
+     ],
+     [
+      "Karanti",
+      38.367361,
+      26.139089,
+      "Restoran · Sakız Kalesi ile arası yürüyerek 790 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "The Grind",
+      38.369577,
+      26.136104,
+      "Kafe · Sakız Kalesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "Meli the Black Bee",
+      38.369612,
+      26.137359,
+      "Kafe · Sakız Kalesi ile arası yürüyerek 560 m."
+     ],
+     [
+      "Mood",
+      38.382438,
+      26.137629,
+      "Kafe · Sakız Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Pastry Sinners",
+      38.36797,
+      26.134834,
+      "Fırın · Sakız Kalesi ile arası yürüyerek 770 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Tabakhane Yel Değirmenleri",
+      38.382356,
+      26.138246,
+      "Tarihî yapı · Sakız Kalesi ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Mavra Volia Plajı",
+      38.184832,
+      26.028754,
+      "Plaj · Sakız Reçinesi Müzesi ile arası yürüyerek 4,8 km."
+     ],
+     [
+      "Karfas Plajı",
+      38.321444,
+      26.154083,
+      "Plaj · Agios Minas Manastırı ile arası yürüyerek 4,9 km."
+     ],
+     [
+      "Elinta Plajı",
+      38.391498,
+      25.990375,
+      "Plaj · Sakız Reçinesi Müzesi ile arası arabayla 25,9 km."
+     ],
+     [
+      "Komi Plajı",
+      38.200733,
+      26.042253,
+      "Plaj · Sakız Reçinesi Müzesi ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Lithi Plajı",
+      38.340988,
+      25.992918,
+      "Plaj · Sakız Reçinesi Müzesi ile arası arabayla 18,2 km."
+     ],
+     [
+      "Profitis Ilias Seyir Noktası",
+      38.298707,
+      26.065134,
+      "Seyir noktası · Agios Minas Manastırı ile arası yürüyerek 7,3 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "book café",
+      38.369255,
+      26.135303,
+      "Kitapçı · Sakız Kalesi ile arası yürüyerek 600 m."
+     ],
+     [
+      "Mano & Vasilis Souvenirs",
+      38.226864,
+      26.000258,
+      "Hediyelik eşya · Sakız Reçinesi Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Angel Handmade Stuff",
+      38.369568,
+      26.13534,
+      "Hediyelik eşya · Sakız Kalesi ile arası yürüyerek 580 m."
+     ],
+     [
+      "Mesta Project",
+      38.259688,
+      25.922954,
+      "Hediyelik eşya · Sakız Reçinesi Müzesi ile arası arabayla 12,6 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

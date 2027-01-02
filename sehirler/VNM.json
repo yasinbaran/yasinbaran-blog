@@ -2216,5 +2216,207 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Mui Ne",
+  "about": "Kırmızı ve beyaz kumulları ile uçurtma sörfüne uygun rüzgârıyla Vietnam kıyısı.",
+  "tour": [
+   "Peri Deresi",
+   "Peri Deresi Şelalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Po Sah Inu Cham Kuleleri",
+      10.936054,
+      108.146122,
+      "Tarihî kalıntılar · Van Thuy Tu Balina Tapınağı ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Van Thuy Tu Balina Tapınağı",
+      10.923189,
+      108.100051,
+      "İbadethane · Peri Deresi ile arası arabayla 20,7 km."
+     ],
+     [
+      "Phan Thiet Tarih Müzesi",
+      10.929984,
+      108.097897,
+      "Müze · Van Thuy Tu Balina Tapınağı ile arası yürüyerek 940 m."
+     ],
+     [
+      "Aziz Nikola Ruhban Okulu, Phan Thiet",
+      10.921594,
+      108.094667,
+      "İbadethane · Van Thuy Tu Balina Tapınağı ile arası yürüyerek 760 m."
+     ],
+     [
+      "Bong Lai Tien Canh",
+      10.955356,
+      108.306903,
+      "Gezi noktası · Peri Deresi ile arası yürüyerek 6,9 km."
+     ],
+     [
+      "Phan Thiet Askerî Müzesi",
+      10.929354,
+      108.100729,
+      "Müze · Van Thuy Tu Balina Tapınağı ile arası yürüyerek 900 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Sindbad",
+      10.95522,
+      108.232719,
+      "Restoran · Peri Deresi ile arası yürüyerek 2,8 km."
+     ],
+     [
+      "Bờ Kè Thỏ",
+      10.954988,
+      108.235264,
+      "Restoran · Peri Deresi ile arası yürüyerek 2,5 km."
+     ],
+     [
+      "Bờ Kè Hồng Hào",
+      10.954545,
+      108.222538,
+      "Restoran · Peri Deresi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Hương Dừa",
+      10.954967,
+      108.224262,
+      "Restoran · Peri Deresi ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Pit Stop Food Court",
+      10.954894,
+      108.223568,
+      "Restoran · Peri Deresi ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Yentown Mui Ne",
+      10.954653,
+      108.22296,
+      "Restoran · Peri Deresi ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Cô Gạo",
+      10.954622,
+      108.239875,
+      "Restoran · Peri Deresi ile arası yürüyerek 2,0 km."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Feed your soul",
+      10.955067,
+      108.225646,
+      "Kafe · Peri Deresi ile arası yürüyerek 3,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Peri Deresi",
+      10.952008,
+      108.256701,
+      "Seyir noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "Peri Deresi Şelalesi",
+      10.958269,
+      108.262472,
+      "Seyir noktası · Peri Deresi ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Mui Ne Balıkçı Limanı",
+      10.934463,
+      108.282518,
+      "Seyir noktası · Peri Deresi ile arası yürüyerek 4,0 km."
+     ],
+     [
+      "Kırmızı Kum Tepeleri",
+      10.949658,
+      108.295693,
+      "Doğa alanı · Peri Deresi ile arası yürüyerek 5,5 km."
+     ],
+     [
+      "Beyaz Kum Tepeleri",
+      11.067884,
+      108.427303,
+      "Doğa alanı · Peri Deresi ile arası arabayla 29,8 km."
+     ],
+     [
+      "Ham Tien Plajı",
+      10.945777,
+      108.222197,
+      "Plaj · Peri Deresi ile kuş uçuşu yaklaşık 3,8 km mesafede."
+     ],
+     [
+      "Giua Plajı",
+      10.914537,
+      108.288517,
+      "Plaj · Peri Deresi ile arası yürüyerek 6,7 km."
+     ],
+     [
+      "Ganh Tao Plajı",
+      10.916228,
+      108.284335,
+      "Plaj · Peri Deresi ile arası yürüyerek 6,3 km."
+     ],
+     [
+      "Mui Ne Gün Doğumu Noktası",
+      10.927709,
+      108.295446,
+      "Seyir noktası · Peri Deresi ile arası yürüyerek 5,3 km."
+     ],
+     [
+      "Ba Vang Plajı",
+      10.916784,
+      108.2946,
+      "Plaj · Peri Deresi ile arası yürüyerek 6,5 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Ham Tien Pazarı",
+      10.954117,
+      108.24514,
+      "Pazar · Peri Deresi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Dong Vui Meydanı",
+      10.953798,
+      108.247156,
+      "Pazar · Peri Deresi ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Sankara",
+      10.951283,
+      108.210569,
+      "Hediyelik eşya · Peri Deresi ile arası yürüyerek 5,3 km."
+     ]
+    ]
+   ]
+  ]
  }
 ]

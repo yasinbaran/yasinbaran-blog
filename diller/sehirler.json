@@ -462,5 +462,15 @@
 "GRC/Milos": ["Milos", "Milo", "Milos", "Milos", "Milo"],
 "HRV/Korčula": ["Korčula", "Korčula", "Korčula", "Korčula", "Curzola"],
 "NLD/Leiden": ["Leiden", "Leiden", "Leiden", "Leiden", "Leida"],
-"IND/Haydarabad": ["Hyderabad", "Hyderabad", "Hyderabad", "Hyderabad", "Hyderabad"]
+"IND/Haydarabad": ["Hyderabad", "Hyderabad", "Hyderabad", "Hyderabad", "Hyderabad"],
+"ITA/Assisi": ["Assisi", "Asís", "Assisi", "Assis", "Assisi"],
+"FRA/Versailles": ["Versailles", "Versalles", "Versailles", "Versalhes", "Versailles"],
+"DEU/Würzburg": ["Würzburg", "Wurzburgo", "Würzburg", "Würzburg", "Würzburg"],
+"DEU/Konstanz": ["Konstanz", "Constanza", "Konstanz", "Constança", "Costanza"],
+"GRC/Delfi": ["Delphi", "Delfos", "Delphi", "Delfos", "Delfi"],
+"GRC/Midilli": ["Mytilene", "Mitilene", "Mytilini", "Mitilene", "Mitilene"],
+"GRC/Sakız": ["Chios", "Quíos", "Chios", "Quios", "Chio"],
+"NLD/Groningen": ["Groningen", "Groninga", "Groningen", "Groninga", "Groninga"],
+"CHE/St. Gallen": ["St. Gallen", "San Galo", "St. Gallen", "São Galo", "San Gallo"],
+"EGY/Siva": ["Siwa", "Siwa", "Siwa", "Siuá", "Siwa"]
 }

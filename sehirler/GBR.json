@@ -3706,5 +3706,577 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Newcastle",
+  "about": "Tyne üstündeki köprüleri, eski un değirmenindeki sanat merkezi ve canlı geceleriyle kuzeyin kenti.",
+  "tour": [
+   "Grey Anıtı",
+   "Newcastle Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Grey Anıtı",
+      54.973832,
+      -1.613128,
+      "Anıt · Şehir turunun başlangıcı."
+     ],
+     [
+      "Newcastle Kalesi",
+      54.969072,
+      -1.610565,
+      "Müze · Grey Anıtı ile arası yürüyerek 640 m."
+     ],
+     [
+      "Kara Kapı, Newcastle",
+      54.969342,
+      -1.610799,
+      "Müze · Grey Anıtı ile arası yürüyerek 650 m."
+     ],
+     [
+      "BALTIC Çağdaş Sanat Merkezi",
+      54.969275,
+      -1.597823,
+      "Gezi noktası · Grey Anıtı ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "The Glasshouse Konser Salonu",
+      54.96771,
+      -1.601983,
+      "Gezi noktası · Grey Anıtı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Great North Müzesi",
+      54.980561,
+      -1.613223,
+      "Müze · Grey Anıtı ile arası yürüyerek 860 m."
+     ],
+     [
+      "Discovery Müzesi, Newcastle",
+      54.969251,
+      -1.624807,
+      "Müze · Grey Anıtı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Laing Sanat Galerisi",
+      54.975035,
+      -1.609408,
+      "Müze · Grey Anıtı ile arası yürüyerek 320 m."
+     ],
+     [
+      "Yaşam Bilimleri Merkezi, Newcastle",
+      54.967036,
+      -1.620963,
+      "Müze · Grey Anıtı ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "Seven Stories Çocuk Kitapları Müzesi",
+      54.974656,
+      -1.59203,
+      "Müze · Grey Anıtı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Newcastle Katedrali",
+      54.970084,
+      -1.611203,
+      "İbadethane · Grey Anıtı ile arası yürüyerek 500 m."
+     ],
+     [
+      "Newcastle Kraliyet Tiyatrosu",
+      54.97274,
+      -1.612162,
+      "Tarihî yapı · Grey Anıtı ile arası yürüyerek 150 m."
+     ],
+     [
+      "Victoria Tüneli",
+      54.972273,
+      -1.590559,
+      "Gezi noktası · Grey Anıtı ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Segedunum Roma Kalesi",
+      54.988236,
+      -1.530817,
+      "Müze · Grey Anıtı ile arası yürüyerek 5,8 km."
+     ],
+     [
+      "Beamish Açık Hava Müzesi",
+      54.885435,
+      -1.659716,
+      "Müze · Grey Anıtı ile arası arabayla 19,7 km."
+     ],
+     [
+      "Tynemouth Manastırı ve Kalesi",
+      55.017811,
+      -1.417669,
+      "Tarihî yapı · Grey Anıtı ile arası arabayla 15,7 km."
+     ],
+     [
+      "Stephenson Demiryolu Müzesi",
+      55.016538,
+      -1.497305,
+      "Müze · Grey Anıtı ile arası arabayla 10,5 km."
+     ],
+     [
+      "Çin Mahallesi Kapısı, Newcastle",
+      54.973514,
+      -1.619673,
+      "Gezi noktası · Grey Anıtı ile arası yürüyerek 500 m."
+     ],
+     [
+      "Madencilik Enstitüsü, Newcastle",
+      54.969396,
+      -1.614214,
+      "Müze · Grey Anıtı ile arası yürüyerek 610 m."
+     ],
+     [
+      "Hatton Galerisi",
+      54.979669,
+      -1.615129,
+      "Müze · Grey Anıtı ile arası yürüyerek 800 m."
+     ],
+     [
+      "Morden Kulesi",
+      54.972547,
+      -1.620398,
+      "Tarihî yapı · Grey Anıtı ile arası yürüyerek 630 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "House Of Tides",
+      54.967953,
+      -1.610213,
+      "Restoran · Grey Anıtı ile arası yürüyerek 830 m."
+     ],
+     [
+      "The Boathouse",
+      54.981687,
+      -1.744142,
+      "Restoran · Grey Anıtı ile arası yürüyerek 9,5 km."
+     ],
+     [
+      "Cafe Andaluz",
+      54.973008,
+      -1.612863,
+      "Restoran · Grey Anıtı ile arası yürüyerek 130 m."
+     ],
+     [
+      "The Alchemist",
+      54.973678,
+      -1.614218,
+      "Restoran · Grey Anıtı ile arası yürüyerek 90 m."
+     ],
+     [
+      "Banyan",
+      54.974141,
+      -1.613265,
+      "Restoran · Grey Anıtı ile arası yürüyerek 50 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Flower Cafe",
+      54.973397,
+      -1.613301,
+      "Kafe · Grey Anıtı ile arası yürüyerek 80 m."
+     ],
+     [
+      "The Coffee Trader",
+      54.974789,
+      -1.611361,
+      "Kafe · Grey Anıtı ile arası yürüyerek 210 m."
+     ],
+     [
+      "Olive and Bean",
+      54.973299,
+      -1.615354,
+      "Kafe · Grey Anıtı ile arası yürüyerek 210 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Gateshead Milenyum Köprüsü",
+      54.969698,
+      -1.599608,
+      "Tarihî yapı · Grey Anıtı ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Tyne Köprüsü",
+      54.967957,
+      -1.606069,
+      "Tarihî yapı · Grey Anıtı ile arası yürüyerek 870 m."
+     ],
+     [
+      "Kuzeyin Meleği",
+      54.914119,
+      -1.589521,
+      "Anıt · Grey Anıtı ile arası yürüyerek 7,1 km."
+     ],
+     [
+      "Northumberlandia Kadın Tepesi",
+      55.088002,
+      -1.628299,
+      "Seyir noktası · Grey Anıtı ile arası arabayla 13,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Ouseburn Çiftliği",
+      54.975428,
+      -1.591302,
+      "Park · Grey Anıtı ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Saltwell Parkı",
+      54.944351,
+      -1.604586,
+      "Park · Grey Anıtı ile arası yürüyerek 3,8 km."
+     ],
+     [
+      "Jesmond Dene Vadisi",
+      54.994561,
+      -1.595514,
+      "Park · Grey Anıtı ile arası yürüyerek 3,2 km."
+     ],
+     [
+      "Leazes Parkı",
+      54.97894,
+      -1.625365,
+      "Park · Grey Anıtı ile arası yürüyerek 1,4 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Grainger Pazarı",
+      54.972819,
+      -1.614942,
+      "Pazar · Grey Anıtı ile arası yürüyerek 250 m."
+     ],
+     [
+      "Fenwick",
+      54.974862,
+      -1.613365,
+      "Alışveriş merkezi · Grey Anıtı ile arası yürüyerek 170 m."
+     ],
+     [
+      "Waterstones",
+      54.974209,
+      -1.613684,
+      "Kitapçı · Grey Anıtı ile arası yürüyerek 80 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "St Andrews",
+  "about": "Golfün doğduğu çayırları, yıkık katedrali ve eski üniversitesiyle İskoç kıyı kasabası.",
+  "tour": [
+   "St Andrews Katedrali Kalıntıları",
+   "St Andrews Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "St Andrews Katedrali Kalıntıları",
+      56.340069,
+      -2.787828,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "St Andrews Kalesi",
+      56.342153,
+      -2.790347,
+      "Tarihî kalıntılar · St Andrews Katedrali Kalıntıları ile arası yürüyerek 330 m."
+     ],
+     [
+      "Dünya Golf Müzesi",
+      56.343925,
+      -2.801513,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası yürüyerek 1,1 km."
+     ],
+     [
+      "St Salvator Şapeli",
+      56.341376,
+      -2.794327,
+      "İbadethane · St Andrews Katedrali Kalıntıları ile arası yürüyerek 490 m."
+     ],
+     [
+      "Wardlaw Müzesi",
+      56.342939,
+      -2.793989,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası yürüyerek 560 m."
+     ],
+     [
+      "St Andrews Müzesi",
+      56.339686,
+      -2.805335,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "St Andrews Miras Müzesi",
+      56.340488,
+      -2.790374,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası yürüyerek 250 m."
+     ],
+     [
+      "St Andrews Akvaryumu",
+      56.343688,
+      -2.799732,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Kutsal Üçleme Kilisesi, St Andrews",
+      56.339668,
+      -2.795514,
+      "İbadethane · St Andrews Katedrali Kalıntıları ile arası yürüyerek 640 m."
+     ],
+     [
+      "Din Şehitleri Anıtı, St Andrews",
+      56.343332,
+      -2.80074,
+      "Anıt · St Andrews Katedrali Kalıntıları ile arası yürüyerek 990 m."
+     ],
+     [
+      "The Pends Kapısı",
+      56.339619,
+      -2.789156,
+      "Tarihî kalıntılar · St Andrews Katedrali Kalıntıları ile arası yürüyerek 190 m."
+     ],
+     [
+      "Blackfriars Şapeli Kalıntısı",
+      56.338879,
+      -2.797999,
+      "Tarihî kalıntılar · St Andrews Katedrali Kalıntıları ile arası yürüyerek 730 m."
+     ],
+     [
+      "Kayadaki Azize Meryem Kilisesi",
+      56.339832,
+      -2.785055,
+      "İbadethane · St Andrews Katedrali Kalıntıları ile arası yürüyerek 210 m."
+     ],
+     [
+      "İskoçya’nın Gizli Sığınağı",
+      56.270388,
+      -2.697465,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası arabayla 11,9 km."
+     ],
+     [
+      "Kellie Kalesi",
+      56.237222,
+      -2.77592,
+      "Tarihî yapı · St Andrews Katedrali Kalıntıları ile arası arabayla 16,6 km."
+     ],
+     [
+      "Earlshall Kalesi",
+      56.378931,
+      -2.868244,
+      "Tarihî yapı · St Andrews Katedrali Kalıntıları ile arası arabayla 10,6 km."
+     ],
+     [
+      "St Athernase Kilisesi",
+      56.381673,
+      -2.883401,
+      "İbadethane · St Andrews Katedrali Kalıntıları ile arası yürüyerek 9,7 km."
+     ],
+     [
+      "Bell Pettigrew Doğa Tarihi Müzesi",
+      56.337724,
+      -2.793631,
+      "Müze · St Andrews Katedrali Kalıntıları ile arası yürüyerek 700 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Tailend Restaurant",
+      56.340203,
+      -2.79799,
+      "Restoran · St Andrews Katedrali Kalıntıları ile arası yürüyerek 720 m."
+     ],
+     [
+      "Mitchell",
+      56.340272,
+      -2.797059,
+      "Restoran · St Andrews Katedrali Kalıntıları ile arası yürüyerek 660 m."
+     ],
+     [
+      "Little Italy",
+      56.339979,
+      -2.796158,
+      "Restoran · St Andrews Katedrali Kalıntıları ile arası yürüyerek 660 m."
+     ],
+     [
+      "Jahangir",
+      56.339072,
+      -2.796799,
+      "Restoran · St Andrews Katedrali Kalıntıları ile arası yürüyerek 660 m."
+     ],
+     [
+      "Tulsi",
+      56.340221,
+      -2.794264,
+      "Restoran · St Andrews Katedrali Kalıntıları ile arası yürüyerek 480 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Jannettas Gelateria",
+      56.339739,
+      -2.791576,
+      "Dondurmacı · St Andrews Katedrali Kalıntıları ile arası yürüyerek 540 m."
+     ],
+     [
+      "Northpoint Cafe",
+      56.340607,
+      -2.790931,
+      "Kafe · St Andrews Katedrali Kalıntıları ile arası yürüyerek 230 m."
+     ],
+     [
+      "Palompo’s",
+      56.339273,
+      -2.794916,
+      "Kafe · St Andrews Katedrali Kalıntıları ile arası yürüyerek 540 m."
+     ],
+     [
+      "Old Union Coffee Shop",
+      56.341396,
+      -2.794994,
+      "Kafe · St Andrews Katedrali Kalıntıları ile arası yürüyerek 510 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "St Rule Kulesi",
+      56.339727,
+      -2.786455,
+      "Tarihî yapı · St Andrews Katedrali Kalıntıları ile arası yürüyerek 100 m."
+     ],
+     [
+      "West Sands Plajı",
+      56.361104,
+      -2.811742,
+      "Plaj · St Andrews Katedrali Kalıntıları ile arası yürüyerek 3,4 km."
+     ],
+     [
+      "East Sands Plajı",
+      56.33572,
+      -2.779523,
+      "Plaj · St Andrews Katedrali Kalıntıları ile arası yürüyerek 800 m."
+     ],
+     [
+      "Castle Sands Plajı",
+      56.341919,
+      -2.789097,
+      "Plaj · St Andrews Katedrali Kalıntıları ile arası yürüyerek 350 m."
+     ],
+     [
+      "Swilcan Köprüsü",
+      56.343148,
+      -2.80703,
+      "Tarihî yapı · St Andrews Katedrali Kalıntıları ile arası yürüyerek 1,3 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "St Andrews Botanik Bahçesi",
+      56.335398,
+      -2.806213,
+      "Bahçe · St Andrews Katedrali Kalıntıları ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Kinburn Parkı",
+      56.339576,
+      -2.805551,
+      "Park · St Andrews Katedrali Kalıntıları ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Craigtoun Parkı",
+      56.317543,
+      -2.840794,
+      "Park · St Andrews Katedrali Kalıntıları ile arası yürüyerek 5,1 km."
+     ],
+     [
+      "Dunino Den Ormanı",
+      56.288356,
+      -2.744681,
+      "Doğa alanı · St Andrews Katedrali Kalıntıları ile arası yürüyerek 6,8 km."
+     ],
+     [
+      "Tentsmuir Doğa Koruma Alanı",
+      56.438204,
+      -2.792034,
+      "Doğa alanı · St Andrews Katedrali Kalıntıları ile kuş uçuşu yaklaşık 10,9 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Topping and Company",
+      56.340963,
+      -2.798745,
+      "Kitapçı · St Andrews Katedrali Kalıntıları ile arası yürüyerek 830 m."
+     ],
+     [
+      "Bouquiniste",
+      56.340337,
+      -2.793077,
+      "Kitapçı · St Andrews Katedrali Kalıntıları ile arası yürüyerek 400 m."
+     ],
+     [
+      "St Andrews Golf Store",
+      56.340216,
+      -2.799284,
+      "Hediyelik eşya · St Andrews Katedrali Kalıntıları ile arası yürüyerek 810 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

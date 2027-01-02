@@ -1138,5 +1138,135 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Siva",
+  "about": "Çölün ortasında hurmalıkları, tuz gölleri ve kerpiç kalesiyle Mısır vahası.",
+  "tour": [
+   "Şali Kalesi",
+   "Ölüler Dağı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Şali Kalesi",
+      29.20119,
+      25.517929,
+      "Tarihî yapı · Şehir turunun başlangıcı."
+     ],
+     [
+      "Amon Kehanet Tapınağı",
+      29.205163,
+      25.543428,
+      "Tarihî kalıntılar · Şali Kalesi ile arası yürüyerek 2,9 km."
+     ],
+     [
+      "Ölüler Dağı",
+      29.211441,
+      25.525135,
+      "Tarihî kalıntılar · Şali Kalesi ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Siva Evi Müzesi",
+      29.203772,
+      25.518037,
+      "Müze · Şali Kalesi ile arası yürüyerek 340 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Shahrazad Restaurant",
+      29.20256,
+      25.520312,
+      "Restoran · Şali Kalesi ile arası yürüyerek 390 m."
+     ],
+     [
+      "Ola restaurant",
+      29.201033,
+      25.521662,
+      "Restoran · Şali Kalesi ile arası yürüyerek 460 m."
+     ],
+     [
+      "Abdu",
+      29.202326,
+      25.520534,
+      "Restoran · Şali Kalesi ile arası yürüyerek 410 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Ana Maria Café",
+      29.203526,
+      25.519384,
+      "Kafe · Şali Kalesi ile arası yürüyerek 390 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Kleopatra Pınarı",
+      29.196957,
+      25.550101,
+      "Gezi noktası · Şali Kalesi ile arası yürüyerek 3,6 km."
+     ],
+     [
+      "Fatnas Adası",
+      29.192554,
+      25.479378,
+      "Seyir noktası · Şali Kalesi ile arası yürüyerek 4,3 km."
+     ],
+     [
+      "Siva Tuz Gölleri",
+      29.18451,
+      25.585223,
+      "Seyir noktası · Şali Kalesi ile arası yürüyerek 7,2 km."
+     ],
+     [
+      "Dakrur Dağı",
+      29.190165,
+      25.552915,
+      "Tepe · Şali Kalesi ile arası yürüyerek 5,4 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Bir Vahed Pınarı",
+      29.127362,
+      25.439312,
+      "Doğa alanı · Şali Kalesi ile kuş uçuşu yaklaşık 11,2 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Siva Pazarı",
+      29.203466,
+      25.519227,
+      "Pazar · Şali Kalesi ile arası yürüyerek 350 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

@@ -1300,5 +1300,213 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Flåm",
+  "about": "Dik dağ treni ve dar fiyort turlarının başladığı küçük Norveç köyü.",
+  "tour": [
+   "Flåm Demiryolu Müzesi",
+   "Brekkefossen Şelalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Flåm Demiryolu Müzesi",
+      60.862654,
+      7.113263,
+      "Müze · Şehir turunun başlangıcı."
+     ],
+     [
+      "Flåm Demiryolu",
+      60.863081,
+      7.114534,
+      "Gezi noktası · Flåm Demiryolu Müzesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Otternes Çiftlik Köyü",
+      60.87548,
+      7.148958,
+      "Müze · Stegastein Seyir Terası ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Undredal Ahşap Kilisesi",
+      60.950883,
+      7.102349,
+      "İbadethane · Flåm Demiryolu Müzesi ile arası arabayla 13,6 km."
+     ],
+     [
+      "Aurland Vangen Kilisesi",
+      60.906059,
+      7.187894,
+      "İbadethane · Stegastein Seyir Terası ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Flåm Kilisesi",
+      60.837674,
+      7.121453,
+      "İbadethane · Flåm Demiryolu Müzesi ile arası yürüyerek 3,3 km."
+     ],
+     [
+      "Bakka Kilisesi",
+      60.917254,
+      6.870276,
+      "İbadethane · Njardarheimr Viking Köyü ile arası yürüyerek 4,7 km."
+     ],
+     [
+      "Flåm Dikili Taşı",
+      60.851833,
+      7.112265,
+      "Anıt · Flåm Demiryolu Müzesi ile arası yürüyerek 1,5 km."
+     ],
+     [
+      "Njardarheimr Viking Köyü",
+      60.88106,
+      6.842635,
+      "Gezi noktası · Flåm Demiryolu Müzesi ile arası arabayla 20,1 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ægir Bryggeri",
+      60.863785,
+      7.117113,
+      "Restoran · Flåm Demiryolu Müzesi ile arası yürüyerek 300 m."
+     ],
+     [
+      "Viking Diner",
+      60.878844,
+      6.842582,
+      "Restoran · Njardarheimr Viking Köyü ile arası yürüyerek 380 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Marianne Bakeri & Kafe",
+      60.905351,
+      7.186666,
+      "Kafe · Stegastein Seyir Terası ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Bakkastova",
+      60.861217,
+      7.114071,
+      "Kafe · Flåm Demiryolu Müzesi ile arası yürüyerek 250 m."
+     ],
+     [
+      "Waffle & Ice Cream",
+      60.863467,
+      7.116258,
+      "Dondurmacı · Flåm Demiryolu Müzesi ile arası yürüyerek 230 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Stegastein Seyir Terası",
+      60.908634,
+      7.211773,
+      "Tarihî yapı · Flåm Demiryolu Müzesi ile arası arabayla 17,4 km."
+     ],
+     [
+      "Brekkefossen Şelalesi",
+      60.852295,
+      7.099288,
+      "Seyir noktası · Flåm Demiryolu Müzesi ile arası yürüyerek 2,7 km."
+     ],
+     [
+      "Rjoandefossen Şelalesi",
+      60.824711,
+      7.107303,
+      "Seyir noktası · Flåm Demiryolu Müzesi ile arası yürüyerek 5,6 km."
+     ],
+     [
+      "Kjosfossen Şelalesi",
+      60.747014,
+      7.135845,
+      "Seyir noktası · Flåm Demiryolu’nun treniyle gidilir."
+     ],
+     [
+      "Kjelfossen Şelalesi",
+      60.874138,
+      6.857065,
+      "Seyir noktası · Njardarheimr Viking Köyü ile kuş uçuşu yaklaşık 1,1 km mesafede."
+     ],
+     [
+      "Prest Zirvesi",
+      60.930695,
+      7.230003,
+      "Tepe · Stegastein Seyir Terası ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Leina Boğazı",
+      60.83085,
+      7.116908,
+      "Seyir noktası · Flåm Demiryolu Müzesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Fiyort Turu İskelesi, Flåm",
+      60.862605,
+      7.114101,
+      "Seyir noktası · Flåm Demiryolu Müzesi ile arası yürüyerek 50 m."
+     ],
+     [
+      "Flåm Zipline",
+      60.742302,
+      7.127474,
+      "Gezi noktası · Flåm Demiryolu Müzesi ile arası arabayla 17,1 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Geitanosi Koruma Alanı",
+      60.947352,
+      6.97968,
+      "Doğa alanı · Njardarheimr Viking Köyü ile kuş uçuşu yaklaşık 10,4 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Saga Souvenir",
+      60.86329,
+      7.115197,
+      "Hediyelik eşya · Flåm Demiryolu Müzesi ile arası yürüyerek 260 m."
+     ],
+     [
+      "Mall of Norway",
+      60.906488,
+      7.186613,
+      "Hediyelik eşya · Stegastein Seyir Terası ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Sweater shop",
+      60.862332,
+      7.113427,
+      "Hediyelik eşya · Flåm Demiryolu Müzesi ile arası yürüyerek 70 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

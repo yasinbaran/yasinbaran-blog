@@ -2258,5 +2258,243 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Pai",
+  "about": "Kaplıcaları, kanyonu ve pirinç tarlalarıyla kuzey Tayland’ın rahat dağ kasabası.",
+  "tour": [
+   "Wat Klang",
+   "Wat Luang"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Wat Klang",
+      19.360086,
+      98.442842,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Wat Phra That Mae Yen",
+      19.349916,
+      98.454449,
+      "İbadethane · Wat Klang ile arası yürüyerek 2,1 km."
+     ],
+     [
+      "Beyaz Buda, Pai",
+      19.350126,
+      98.45615,
+      "İbadethane · Wat Klang ile arası yürüyerek 2,3 km."
+     ],
+     [
+      "Wat Luang",
+      19.359913,
+      98.438644,
+      "İbadethane · Wat Klang ile arası yürüyerek 540 m."
+     ],
+     [
+      "Santichon Yunnan Köyü",
+      19.371013,
+      98.402635,
+      "Gezi noktası · Mo Paeng Şelalesi ile arası yürüyerek 4,5 km."
+     ],
+     [
+      "Pai Savaş Köprüsü",
+      19.297879,
+      98.464819,
+      "Anıt · Wat Klang ile arası yürüyerek 8,8 km."
+     ],
+     [
+      "Al-Israa Camii, Pai",
+      19.360198,
+      98.440138,
+      "İbadethane · Wat Klang ile arası yürüyerek 320 m."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Duang Pai",
+      19.359871,
+      98.441577,
+      "Restoran · Wat Klang ile arası yürüyerek 170 m."
+     ],
+     [
+      "Na’s Kitchen",
+      19.357591,
+      98.441467,
+      "Restoran · Wat Klang ile arası yürüyerek 310 m."
+     ],
+     [
+      "Pai Siam Bistro",
+      19.360296,
+      98.440881,
+      "Restoran · Wat Klang ile arası yürüyerek 230 m."
+     ],
+     [
+      "Nong Beer",
+      19.360806,
+      98.439886,
+      "Restoran · Wat Klang ile arası yürüyerek 350 m."
+     ],
+     [
+      "1 in Pai",
+      19.361056,
+      98.439805,
+      "Restoran · Wat Klang ile arası yürüyerek 370 m."
+     ],
+     [
+      "Centrico Pai",
+      19.35885,
+      98.443662,
+      "Restoran · Wat Klang ile arası yürüyerek 220 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Cafe de Pai",
+      19.358866,
+      98.443564,
+      "Kafe · Wat Klang ile arası yürüyerek 220 m."
+     ],
+     [
+      "Madam Ju Coffee",
+      19.360836,
+      98.439721,
+      "Kafe · Wat Klang ile arası yürüyerek 370 m."
+     ],
+     [
+      "Cake Go O",
+      19.358889,
+      98.44094,
+      "Kafe · Wat Klang ile arası yürüyerek 280 m."
+     ],
+     [
+      "The Sun",
+      19.361125,
+      98.439633,
+      "Kafe · Wat Klang ile arası yürüyerek 390 m."
+     ],
+     [
+      "Taruka",
+      19.356744,
+      98.439606,
+      "Kafe · Wat Klang ile arası yürüyerek 590 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Yun Lai Seyir Noktası",
+      19.368926,
+      98.395546,
+      "Seyir noktası · Mo Paeng Şelalesi ile arası yürüyerek 5,7 km."
+     ],
+     [
+      "Mo Paeng Şelalesi",
+      19.379007,
+      98.375454,
+      "Seyir noktası · Wat Klang ile arası yürüyerek 8,3 km."
+     ],
+     [
+      "Pam Bok Şelalesi",
+      19.320846,
+      98.403947,
+      "Seyir noktası · Pai Savaş Köprüsü ile arası yürüyerek 9,0 km."
+     ],
+     [
+      "Pai Toprak Yarığı",
+      19.321426,
+      98.423445,
+      "Seyir noktası · Pai Savaş Köprüsü ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Pam Bok Bambu Köprüsü",
+      19.322927,
+      98.394454,
+      "Tarihî yapı · Pai Savaş Köprüsü ile arası arabayla 11,0 km."
+     ],
+     [
+      "Pai Kanyonu",
+      19.303178,
+      98.450647,
+      "Seyir noktası · Pai Savaş Köprüsü ile arası yürüyerek 2,2 km."
+     ],
+     [
+      "Doi Mieng Zirvesi",
+      19.326134,
+      98.345285,
+      "Tepe · Mo Paeng Şelalesi ile kuş uçuşu yaklaşık 6,7 km mesafede."
+     ],
+     [
+      "Pai Nehri Sal İskelesi",
+      19.358905,
+      98.456219,
+      "Seyir noktası · Wat Klang ile arası yürüyerek 1,8 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Tha Pai Kaplıcaları",
+      19.307411,
+      98.475983,
+      "Doğa alanı · Pai Savaş Köprüsü ile arası yürüyerek 2,4 km."
+     ],
+     [
+      "Pai Ağaç Ev",
+      19.315482,
+      98.458403,
+      "Gezi noktası · Pai Savaş Köprüsü ile arası yürüyerek 3,0 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Pai Gece Pazarı",
+      19.360498,
+      98.440677,
+      "Pazar · Wat Klang ile arası yürüyerek 260 m."
+     ],
+     [
+      "Saeng Thong Aram Pazarı",
+      19.356914,
+      98.438195,
+      "Pazar · Wat Klang ile arası yürüyerek 740 m."
+     ],
+     [
+      "Rim Pai Pazarı",
+      19.351206,
+      98.441036,
+      "Pazar · Wat Klang ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "This & That",
+      19.35849,
+      98.444684,
+      "Hediyelik eşya · Wat Klang ile arası yürüyerek 400 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

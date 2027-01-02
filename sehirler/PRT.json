@@ -2872,5 +2872,553 @@
     ]
    ]
   ]
+ },
+ {
+  "city": "Nazaré",
+  "about": "Dünyanın en yüksek sörf dalgalarının vurduğu balıkçı kasabası.",
+  "tour": [
+   "Nazaré Füniküleri",
+   "Nazaré Plajı"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Nazaré Füniküleri",
+      39.602877,
+      -9.07348,
+      "Gezi noktası · Şehir turunun başlangıcı."
+     ],
+     [
+      "São Miguel Arcanjo Kalesi",
+      39.604451,
+      -9.085098,
+      "Müze · Nazaré Füniküleri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Nazaré Meryem Ana Kilisesi",
+      39.605458,
+      -9.076868,
+      "İbadethane · Nazaré Füniküleri ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Anı Şapeli, Nazaré",
+      39.604605,
+      -9.076129,
+      "İbadethane · Nazaré Füniküleri ile arası yürüyerek 930 m."
+     ],
+     [
+      "Doktor Joaquim Manso Müzesi",
+      39.606457,
+      -9.076441,
+      "Müze · Nazaré Füniküleri ile arası yürüyerek 1,0 km."
+     ],
+     [
+      "Geleneksel Tekneler Sergisi, Nazaré",
+      39.596416,
+      -9.072602,
+      "Müze · Nazaré Füniküleri ile arası yürüyerek 830 m."
+     ],
+     [
+      "Nazaré Boğa Güreşi Arenası",
+      39.606722,
+      -9.0733,
+      "Gezi noktası · Nazaré Füniküleri ile arası yürüyerek 980 m."
+     ],
+     [
+      "Pederneira Misericórdia Kilisesi",
+      39.595772,
+      -9.064748,
+      "İbadethane · Nazaré Füniküleri ile arası yürüyerek 1,9 km."
+     ],
+     [
+      "Pederneira Sütunu",
+      39.597622,
+      -9.064415,
+      "Anıt · Nazaré Füniküleri ile arası yürüyerek 1,4 km."
+     ],
+     [
+      "Alcobaça Manastırı",
+      39.548453,
+      -8.978876,
+      "İbadethane · Nazaré Füniküleri ile arası arabayla 15,3 km."
+     ],
+     [
+      "Alcobaça Kalesi",
+      39.550474,
+      -8.982437,
+      "Tarihî yapı · Alcobaça Manastırı ile arası yürüyerek 580 m."
+     ],
+     [
+      "Alcobaça Şarap Müzesi",
+      39.547332,
+      -8.965699,
+      "Müze · Alcobaça Manastırı ile arası yürüyerek 1,3 km."
+     ],
+     [
+      "Aljubarrota Savaşı Merkezi",
+      39.639184,
+      -8.84428,
+      "Müze · Batalha Manastırı ile arası yürüyerek 3,7 km."
+     ],
+     [
+      "Porto de Mós Kalesi",
+      39.603469,
+      -8.818708,
+      "Tarihî yapı · Batalha Manastırı ile arası yürüyerek 7,5 km."
+     ],
+     [
+      "Batalha Halk Müzesi",
+      39.657482,
+      -8.824961,
+      "Müze · Batalha Manastırı ile arası yürüyerek 410 m."
+     ],
+     [
+      "Batalha Ana Kilisesi",
+      39.657882,
+      -8.824037,
+      "İbadethane · Batalha Manastırı ile arası yürüyerek 380 m."
+     ],
+     [
+      "São Gião Vizigot Kilisesi",
+      39.563027,
+      -9.089518,
+      "İbadethane · Nazaré Füniküleri ile arası yürüyerek 6,1 km."
+     ],
+     [
+      "Konuşan Makineler Müzesi",
+      39.549745,
+      -8.978614,
+      "Müze · Alcobaça Manastırı ile arası yürüyerek 150 m."
+     ],
+     [
+      "Batalha Manastırı",
+      39.65921,
+      -8.825828,
+      "İbadethane · Alcobaça Manastırı ile kuş uçuşu yaklaşık 18,0 km mesafede."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "A Lanterna",
+      39.60167,
+      -9.0718,
+      "Restoran · Nazaré Füniküleri ile arası yürüyerek 290 m."
+     ],
+     [
+      "Estrela do Mar",
+      39.601532,
+      -9.071993,
+      "Restoran · Nazaré Füniküleri ile arası yürüyerek 300 m."
+     ],
+     [
+      "Casa Palhaça",
+      39.600443,
+      -9.072391,
+      "Restoran · Nazaré Füniküleri ile arası yürüyerek 430 m."
+     ],
+     [
+      "O Pucador",
+      39.601652,
+      -9.072679,
+      "Restoran · Nazaré Füniküleri ile arası yürüyerek 220 m."
+     ],
+     [
+      "Rosa dos Ventos",
+      39.600883,
+      -9.071232,
+      "Restoran · Nazaré Füniküleri ile arası yürüyerek 440 m."
+     ],
+     [
+      "A Tipico",
+      39.601948,
+      -9.072992,
+      "Restoran · Nazaré Füniküleri ile arası yürüyerek 150 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "Sabor’art",
+      39.600402,
+      -9.071031,
+      "Kafe · Nazaré Füniküleri ile arası yürüyerek 490 m."
+     ],
+     [
+      "Pastelaria Arcádia",
+      39.601864,
+      -9.072292,
+      "Kafe · Nazaré Füniküleri ile arası yürüyerek 240 m."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Suberco Seyir Noktası",
+      39.604496,
+      -9.076246,
+      "Seyir noktası · Nazaré Füniküleri ile arası yürüyerek 930 m."
+     ],
+     [
+      "Praia do Norte Plajı",
+      39.620078,
+      -9.082815,
+      "Plaj · Nazaré Füniküleri ile arası yürüyerek 3,0 km."
+     ],
+     [
+      "Nazaré Plajı",
+      39.596724,
+      -9.074096,
+      "Plaj · Nazaré Füniküleri ile arası yürüyerek 920 m."
+     ],
+     [
+      "Nazaré Deniz Feneri",
+      39.604423,
+      -9.085285,
+      "Deniz feneri · Nazaré Füniküleri ile arası yürüyerek 1,8 km."
+     ],
+     [
+      "Ladeira Panorama Salıncağı",
+      39.604623,
+      -9.072981,
+      "Seyir noktası · Nazaré Füniküleri ile arası yürüyerek 570 m."
+     ],
+     [
+      "São Martinho do Porto Koyu",
+      39.506358,
+      -9.139081,
+      "Plaj · Nazaré Füniküleri ile arası arabayla 15,8 km."
+     ],
+     [
+      "São Brás Seyir Noktası",
+      39.60475,
+      -9.075424,
+      "Seyir noktası · Nazaré Füniküleri ile arası yürüyerek 840 m."
+     ],
+     [
+      "Vale Furado Plajı",
+      39.684686,
+      -9.058424,
+      "Plaj · Nazaré Füniküleri ile arası arabayla 12,6 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Pedralva Parkı",
+      39.600303,
+      -9.06654,
+      "Park · Nazaré Füniküleri ile arası yürüyerek 930 m."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Nazaré Kent Pazarı",
+      39.598466,
+      -9.070428,
+      "Pazar · Nazaré Füniküleri ile arası yürüyerek 710 m."
+     ],
+     [
+      "Livraria Maré",
+      39.60168,
+      -9.072181,
+      "Kitapçı · Nazaré Füniküleri ile arası yürüyerek 260 m."
+     ],
+     [
+      "Nazaré Lovers",
+      39.601105,
+      -9.07313,
+      "Hediyelik eşya · Nazaré Füniküleri ile arası yürüyerek 320 m."
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "city": "Óbidos",
+  "about": "Surların içindeki beyaz kasaba; ikramı, çikolata kadehinde vişne likörü.",
+  "tour": [
+   "Santa Maria Kilisesi, Óbidos",
+   "Óbidos Kalesi"
+  ],
+  "groups": [
+   [
+    "Tarih ve kültür",
+    "#1565C0",
+    [
+     [
+      "Santa Maria Kilisesi, Óbidos",
+      39.361962,
+      -9.156809,
+      "İbadethane · Şehir turunun başlangıcı."
+     ],
+     [
+      "Porta da Vila Kapısı",
+      39.359527,
+      -9.157879,
+      "Tarihî yapı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 320 m."
+     ],
+     [
+      "Óbidos Kalesi",
+      39.363429,
+      -9.15695,
+      "Tarihî yapı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 270 m."
+     ],
+     [
+      "São Pedro Kilisesi, Óbidos",
+      39.36087,
+      -9.15705,
+      "İbadethane · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 160 m."
+     ],
+     [
+      "Misericórdia Kilisesi, Óbidos",
+      39.361569,
+      -9.156723,
+      "İbadethane · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 50 m."
+     ],
+     [
+      "Senhor da Pedra Kilisesi",
+      39.3646,
+      -9.149952,
+      "İbadethane · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 980 m."
+     ],
+     [
+      "Óbidos Belediye Müzesi",
+      39.361692,
+      -9.157256,
+      "Müze · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 100 m."
+     ],
+     [
+      "Abílio de Mattos e Silva Müzesi",
+      39.36167,
+      -9.156734,
+      "Müze · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 50 m."
+     ],
+     [
+      "Usseira Su Kemeri",
+      39.349372,
+      -9.156263,
+      "Tarihî yapı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Eburobrittium Roma Kenti",
+      39.36437,
+      -9.140981,
+      "Tarihî kalıntılar · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 1,6 km."
+     ],
+     [
+      "Óbidos Sütunu",
+      39.361961,
+      -9.157307,
+      "Anıt · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 70 m."
+     ],
+     [
+      "José Malhoa Müzesi",
+      39.400834,
+      -9.133968,
+      "Müze · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Seramik Müzesi, Caldas da Rainha",
+      39.399485,
+      -9.130495,
+      "Müze · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 5,9 km."
+     ],
+     [
+      "Pópulo Meryem Ana Kilisesi",
+      39.403357,
+      -9.131965,
+      "İbadethane · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 6,6 km."
+     ],
+     [
+      "Albarrã Kulesi",
+      39.363037,
+      -9.157463,
+      "Tarihî yapı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 270 m."
+     ],
+     [
+      "António Duarte Atölye Müzesi",
+      39.398595,
+      -9.131006,
+      "Müze · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 6,0 km."
+     ],
+     [
+      "Carmo Şapeli, Óbidos",
+      39.363209,
+      -9.158757,
+      "İbadethane · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 350 m."
+     ],
+     [
+      "Óbidos Surları",
+      39.3597,
+      -9.158,
+      "Tarihî yapı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 340 m."
+     ],
+     [
+      "Peniche Kalesi",
+      39.353363,
+      -9.381302,
+      "Tarihî yapı · Santa Maria Kilisesi, Óbidos ile arası arabayla 25,9 km."
+     ]
+    ]
+   ],
+   [
+    "Yeme içme",
+    "#C62828",
+    [
+     [
+      "Ilustre Casa de Ramiro",
+      39.361278,
+      -9.155846,
+      "Restoran · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 250 m."
+     ],
+     [
+      "Pretensioso",
+      39.361316,
+      -9.156372,
+      "Restoran · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 160 m."
+     ],
+     [
+      "Muralhas",
+      39.360146,
+      -9.157023,
+      "Restoran · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 290 m."
+     ],
+     [
+      "Arco da Cadeia",
+      39.361666,
+      -9.156586,
+      "Restoran · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 110 m."
+     ],
+     [
+      "Poço dos Sabores",
+      39.331309,
+      -9.15784,
+      "Restoran · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 3,9 km."
+     ],
+     [
+      "Ja mon Ja mon",
+      39.358972,
+      -9.157595,
+      "Restoran · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 400 m."
+     ]
+    ]
+   ],
+   [
+    "Kahve ve tatlı",
+    "#7B1FA2",
+    [
+     [
+      "O Tubas",
+      39.359772,
+      -9.157956,
+      "Kafe · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 310 m."
+     ],
+     [
+      "JOCEL",
+      39.356124,
+      -9.162779,
+      "Kafe · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 1,2 km."
+     ],
+     [
+      "Contradição",
+      39.405424,
+      -9.135956,
+      "Fırın · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 6,6 km."
+     ]
+    ]
+   ],
+   [
+    "Manzara",
+    "#F57C00",
+    [
+     [
+      "Jogo da Bola Seyir Noktası",
+      39.361098,
+      -9.158193,
+      "Seyir noktası · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 390 m."
+     ],
+     [
+      "Porta da Vila Seyir Noktası",
+      39.359549,
+      -9.157893,
+      "Seyir noktası · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 320 m."
+     ],
+     [
+      "Óbidos Panorama Salıncağı",
+      39.362544,
+      -9.155855,
+      "Seyir noktası · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 200 m."
+     ],
+     [
+      "Rei Cortiço Plajı Salıncağı",
+      39.420789,
+      -9.246192,
+      "Plaj · Santa Maria Kilisesi, Óbidos ile arası arabayla 14,2 km."
+     ]
+    ]
+   ],
+   [
+    "Parklar",
+    "#2E7D32",
+    [
+     [
+      "Dom Carlos I Parkı",
+      39.401138,
+      -9.133427,
+      "Park · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 6,1 km."
+     ]
+    ]
+   ],
+   [
+    "Alışveriş",
+    "#D81B60",
+    [
+     [
+      "Santiago Kitabevi",
+      39.363226,
+      -9.157382,
+      "Kitapçı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 210 m."
+     ],
+     [
+      "Pazar Kitabevi, Óbidos",
+      39.360212,
+      -9.157861,
+      "Kitapçı · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 260 m."
+     ],
+     [
+      "Meyve Meydanı Pazarı, Caldas da Rainha",
+      39.40392,
+      -9.133595,
+      "Pazar · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 6,5 km."
+     ],
+     [
+      "Oporáo",
+      39.359844,
+      -9.157772,
+      "Hediyelik eşya · Santa Maria Kilisesi, Óbidos ile arası yürüyerek 280 m."
+     ]
+    ]
+   ]
+  ]
  }
 ]

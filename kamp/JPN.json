@@ -24,5 +24,7 @@
 {"name": "NEOS Outdoor Park Nanjo", "kind": "Kamp", "at": [26.14806, 127.80463], "near": {"Naha": 13.8}, "yol": {"Naha": 18.0}},
 {"name": "Misuzu Lake Campground", "kind": "Kamp", "at": [36.25925, 138.01027], "near": {"Matsumoto": 4.5}, "yol": {"Matsumoto": 9.1}},
 {"name": "Shisuien Auto Camp", "kind": "Kamp", "at": [36.2206, 137.88571], "near": {"Matsumoto": 7.8}, "yol": {"Matsumoto": 9.0}},
-{"name": "Hata River Park Campground", "kind": "Kamp", "at": [36.21696, 137.87526], "near": {"Matsumoto": 8.8}, "yol": {"Matsumoto": 11.2}}
+{"name": "Hata River Park Campground", "kind": "Kamp", "at": [36.21696, 137.87526], "near": {"Matsumoto": 8.8}, "yol": {"Matsumoto": 11.2}},
+{"name": "Shiraishi Park Hakodate Auto Camp", "kind": "Kamp", "at": [41.75696, 140.90085], "near": {"Hakodate": 15.1}, "yol": {"Hakodate": 17.4}},
+{"name": "Suzurangaoka Camp", "kind": "Kamp", "at": [41.80976, 140.80794], "near": {"Hakodate": 8.8}, "yol": {"Hakodate": 11.2}}
 ]
