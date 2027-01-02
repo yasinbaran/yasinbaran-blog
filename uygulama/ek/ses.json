@@ -11048,5 +11048,205 @@
     "tr": "ken-mombasa-haller-parki-tr-2e722c47.mp3"
    }
   }
+ },
+ "KWT/Kuveyt": {
+  "bytes": {
+   "tr": 1087968
+  },
+  "stops": {
+   "Şeyh Cabir Kültür Merkezi": {
+    "tr": "kwt-kuveyt-seyh-cabir-kultur-merkezi-tr-5f6edd78.mp3"
+   },
+   "Kuveyt Ulusal Müzesi": {
+    "tr": "kwt-kuveyt-kuveyt-ulusal-muzesi-tr-954968b2.mp3"
+   },
+   "Seif Palace": {
+    "tr": "kwt-kuveyt-seif-palace-tr-c76052e8.mp3"
+   },
+   "Kuveyt Ulu Camii": {
+    "tr": "kwt-kuveyt-kuveyt-ulu-camii-tr-e53484d0.mp3"
+   },
+   "Al Shaheed Park": {
+    "tr": "kwt-kuveyt-al-shaheed-park-tr-b93f3bd8.mp3"
+   },
+   "Kuveyt Kuleleri": {
+    "tr": "kwt-kuveyt-kuveyt-kuleleri-tr-28677296.mp3"
+   }
+  }
+ },
+ "LBN/Cübeyl (Biblos)": {
+  "bytes": {
+   "tr": 1116864
+  },
+  "stops": {
+   "Dikilitaşlar Tapınağı": {
+    "tr": "lbn-cubeyl-biblos-dikilitaslar-tapinagi-tr-6223b7aa.mp3"
+   },
+   "Haçlı Kalesi": {
+    "tr": "lbn-cubeyl-biblos-hacli-kalesi-tr-60d298ea.mp3"
+   },
+   "Baalat Gebal Tapınağı": {
+    "tr": "lbn-cubeyl-biblos-baalat-gebal-tapinagi-tr-c340f76e.mp3"
+   },
+   "Kral Mezarları": {
+    "tr": "lbn-cubeyl-biblos-kral-mezarlari-tr-aea7aa3c.mp3"
+   },
+   "Aziz Yuhanna Katedrali": {
+    "tr": "lbn-cubeyl-biblos-aziz-yuhanna-katedrali-tr-c87dfd40.mp3"
+   },
+   "Port de Pêche": {
+    "tr": "lbn-cubeyl-biblos-port-de-peche-tr-ec7516b2.mp3"
+   }
+  }
+ },
+ "MAR/Essaouira": {
+  "bytes": {
+   "tr": 1071840
+  },
+  "stops": {
+   "Haim Pinto Sinagogu": {
+    "tr": "mar-essaouira-haim-pinto-sinagogu-tr-544b8a02.mp3"
+   },
+   "Bayt Dakira": {
+    "tr": "mar-essaouira-bayt-dakira-tr-b344cda7.mp3"
+   },
+   "Essaouira Ramparts": {
+    "tr": "mar-essaouira-essaouira-ramparts-tr-d1e782d5.mp3"
+   },
+   "Sidi Muhammed bin Abdullah Müzesi": {
+    "tr": "mar-essaouira-sidi-muhammed-bin-abdullah-muzesi-tr-216240ec.mp3"
+   },
+   "Essaouira Medinası": {
+    "tr": "mar-essaouira-essaouira-medinasi-tr-e5ec65c3.mp3"
+   },
+   "Port of Essaouira": {
+    "tr": "mar-essaouira-port-of-essaouira-tr-de6f9943.mp3"
+   }
+  }
+ },
+ "MAR/Tanca": {
+  "bytes": {
+   "tr": 1105920
+  },
+  "stops": {
+   "Kasbah Müzesi": {
+    "tr": "mar-tanca-kasbah-muzesi-tr-afa1e18a.mp3"
+   },
+   "Café Hafa": {
+    "tr": "mar-tanca-cafe-hafa-tr-354e6299.mp3"
+   },
+   "Grand Socco": {
+    "tr": "mar-tanca-grand-socco-tr-aa1c8166.mp3"
+   },
+   "Herkül Mağaraları": {
+    "tr": "mar-tanca-herkul-magaralari-tr-b9928f50.mp3"
+   },
+   "Spartel Burnu Feneri": {
+    "tr": "mar-tanca-spartel-burnu-feneri-tr-fae9760c.mp3"
+   },
+   "Amerikan Elçiliği Müzesi": {
+    "tr": "mar-tanca-amerikan-elciligi-muzesi-tr-e5cab0f4.mp3"
+   }
+  }
+ },
+ "MDG/Antananarivo": {
+  "bytes": {
+   "tr": 1120032
+  },
+  "stops": {
+   "Rova Kraliyet Sarayı": {
+    "tr": "mdg-antananarivo-rova-kraliyet-sarayi-tr-da6ae4d1.mp3"
+   },
+   "Andafiavaratra Sarayı": {
+    "tr": "mdg-antananarivo-andafiavaratra-sarayi-tr-fa5eb63d.mp3"
+   },
+   "Andohalo Katedrali": {
+    "tr": "mdg-antananarivo-andohalo-katedrali-tr-ab4ad9bb.mp3"
+   },
+   "Sanat ve Arkeoloji Müzesi": {
+    "tr": "mdg-antananarivo-sanat-ve-arkeoloji-muzesi-tr-e03e2da8.mp3"
+   },
+   "Anosy Gölü": {
+    "tr": "mdg-antananarivo-anosy-golu-tr-a22a7cda.mp3"
+   },
+   "Tsimbazaza Botanik ve Hayvanat Bahçesi": {
+    "tr": "mdg-antananarivo-tsimbazaza-botanik-ve-hayvanat-bahcesi-tr-0a1e42e2.mp3"
+   }
+  }
+ },
+ "MOZ/Maputo": {
+  "bytes": {
+   "tr": 1105248
+  },
+  "stops": {
+   "Museum of Natural History": {
+    "tr": "moz-maputo-museum-of-natural-history-tr-76cfc931.mp3"
+   },
+   "Maputo Katedrali": {
+    "tr": "moz-maputo-maputo-katedrali-tr-9369999b.mp3"
+   },
+   "Belediye Binası": {
+    "tr": "moz-maputo-belediye-binasi-tr-71be814a.mp3"
+   },
+   "Samora Machel Heykeli": {
+    "tr": "moz-maputo-samora-machel-heykeli-tr-82f3eab6.mp3"
+   },
+   "Demir Ev": {
+    "tr": "moz-maputo-demir-ev-tr-e4c35302.mp3"
+   },
+   "Tunduru Bahçesi": {
+    "tr": "moz-maputo-tunduru-bahcesi-tr-e6a7a51a.mp3"
+   }
+  }
+ },
+ "MUS/Port Louis": {
+  "bytes": {
+   "tr": 1097568
+  },
+  "stops": {
+   "Aapravasi Ghat": {
+    "tr": "mus-port-louis-aapravasi-ghat-tr-b8d43d6c.mp3"
+   },
+   "Mauritius Posta Müzesi": {
+    "tr": "mus-port-louis-mauritius-posta-muzesi-tr-320709a0.mp3"
+   },
+   "Blue Penny Müzesi": {
+    "tr": "mus-port-louis-blue-penny-muzesi-tr-ac580a64.mp3"
+   },
+   "Aziz Louis Katedrali": {
+    "tr": "mus-port-louis-aziz-louis-katedrali-tr-30cd4999.mp3"
+   },
+   "Citadelle": {
+    "tr": "mus-port-louis-citadelle-tr-fe92f4d9.mp3"
+   },
+   "Pamplemousses Botanik Bahçesi": {
+    "tr": "mus-port-louis-pamplemousses-botanik-bahcesi-tr-dbc68484.mp3"
+   }
+  }
+ },
+ "NAM/Windhoek": {
+  "bytes": {
+   "tr": 1111392
+  },
+  "stops": {
+   "Windhoek İsa Kilisesi": {
+    "tr": "nam-windhoek-windhoek-isa-kilisesi-tr-bc28e79a.mp3"
+   },
+   "Alte Feste": {
+    "tr": "nam-windhoek-alte-feste-tr-a72b9179.mp3"
+   },
+   "Bağımsızlık Anıt Müzesi": {
+    "tr": "nam-windhoek-bagimsizlik-anit-muzesi-tr-52c78318.mp3"
+   },
+   "Parlamento Bahçeleri": {
+    "tr": "nam-windhoek-parlamento-bahceleri-tr-62121d14.mp3"
+   },
+   "Azize Meryem Katedrali": {
+    "tr": "nam-windhoek-azize-meryem-katedrali-tr-a8a91f9e.mp3"
+   },
+   "Zoo Park": {
+    "tr": "nam-windhoek-zoo-park-tr-fd873b0e.mp3"
+   }
+  }
  }
 }
