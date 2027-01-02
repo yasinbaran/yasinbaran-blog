@@ -11248,5 +11248,130 @@
     "tr": "nam-windhoek-zoo-park-tr-fd873b0e.mp3"
    }
   }
+ },
+ "NGA/Lagos": {
+  "bytes": {
+   "tr": 1082400
+  },
+  "stops": {
+   "Shitta-Bey Mosque": {
+    "tr": "nga-lagos-shitta-bey-mosque-tr-4bc752e0.mp3"
+   },
+   "Lagos Merkez Camii": {
+    "tr": "nga-lagos-lagos-merkez-camii-tr-858f58af.mp3"
+   },
+   "Kutsal Haç Katedrali": {
+    "tr": "nga-lagos-kutsal-hac-katedrali-tr-0966b651.mp3"
+   },
+   "Özgürlük Parkı": {
+    "tr": "nga-lagos-ozgurluk-parki-tr-2ec2cb1d.mp3"
+   },
+   "Nijerya Ulusal Müzesi": {
+    "tr": "nga-lagos-nijerya-ulusal-muzesi-tr-f57558a7.mp3"
+   },
+   "Nike Sanat Galerisi": {
+    "tr": "nga-lagos-nike-sanat-galerisi-tr-4a99e65d.mp3"
+   }
+  }
+ },
+ "OMN/Maskat": {
+  "bytes": {
+   "tr": 1080288
+  },
+  "stops": {
+   "Maskat Kapısı Müzesi": {
+    "tr": "omn-maskat-maskat-kapisi-muzesi-tr-fd0bc303.mp3"
+   },
+   "Beyt ez-Zübeyr Müzesi": {
+    "tr": "omn-maskat-beyt-ez-zubeyr-muzesi-tr-e840cc50.mp3"
+   },
+   "Umman Ulusal Müzesi": {
+    "tr": "omn-maskat-umman-ulusal-muzesi-tr-5c12b65e.mp3"
+   },
+   "El-Alem Sarayı": {
+    "tr": "omn-maskat-el-alem-sarayi-tr-a0f9c414.mp3"
+   },
+   "El-Mirani Kalesi": {
+    "tr": "omn-maskat-el-mirani-kalesi-tr-0ebea5cc.mp3"
+   },
+   "Corniche": {
+    "tr": "omn-maskat-corniche-tr-aced4641.mp3"
+   }
+  }
+ },
+ "QAT/Doha": {
+  "bytes": {
+   "tr": 1094688
+  },
+  "stops": {
+   "Katar Ulusal Müzesi": {
+    "tr": "qat-doha-katar-ulusal-muzesi-tr-9d00915a.mp3"
+   },
+   "İslam Sanatları Müzesi": {
+    "tr": "qat-doha-islam-sanatlari-muzesi-tr-7403a2a7.mp3"
+   },
+   "Fanar İslam Kültür Merkezi": {
+    "tr": "qat-doha-fanar-islam-kultur-merkezi-tr-e289739b.mp3"
+   },
+   "Vakıf Çarşısı": {
+    "tr": "qat-doha-vakif-carsisi-tr-0ab17b7b.mp3"
+   },
+   "Katar Devlet Camii": {
+    "tr": "qat-doha-katar-devlet-camii-tr-c1ae03f5.mp3"
+   },
+   "Katar Ulusal Kütüphanesi": {
+    "tr": "qat-doha-katar-ulusal-kutuphanesi-tr-0b955529.mp3"
+   }
+  }
+ },
+ "RWA/Kigali": {
+  "bytes": {
+   "tr": 1090464
+  },
+  "stops": {
+   "Kigali Soykırım Anıtı": {
+    "tr": "rwa-kigali-kigali-soykirim-aniti-tr-23ff07fc.mp3"
+   },
+   "Kandt Evi Müzesi": {
+    "tr": "rwa-kigali-kandt-evi-muzesi-tr-cb2a7308.mp3"
+   },
+   "Sainte-Famille Kilisesi": {
+    "tr": "rwa-kigali-sainte-famille-kilisesi-tr-368ae46e.mp3"
+   },
+   "Inema Arts Centre": {
+    "tr": "rwa-kigali-inema-arts-centre-tr-842f28bf.mp3"
+   },
+   "Kigali Kongre Merkezi": {
+    "tr": "rwa-kigali-kigali-kongre-merkezi-tr-3a78cf51.mp3"
+   },
+   "Nyandungu Sulak Alan Parkı": {
+    "tr": "rwa-kigali-nyandungu-sulak-alan-parki-tr-3a3ab74c.mp3"
+   }
+  }
+ },
+ "SEN/Dakar": {
+  "bytes": {
+   "tr": 1156128
+  },
+  "stops": {
+   "Gorée Adası": {
+    "tr": "sen-dakar-goree-adasi-tr-4a5957c7.mp3"
+   },
+   "Köle Evi": {
+    "tr": "sen-dakar-kole-evi-tr-a11fad24.mp3"
+   },
+   "Théodore Monod Afrika Sanatı Müzesi": {
+    "tr": "sen-dakar-theodore-monod-afrika-sanati-muzesi-tr-8fe6ab4e.mp3"
+   },
+   "Siyah Medeniyetler Müzesi": {
+    "tr": "sen-dakar-siyah-medeniyetler-muzesi-tr-77703fb6.mp3"
+   },
+   "Dakar Ulu Camii": {
+    "tr": "sen-dakar-dakar-ulu-camii-tr-00304c21.mp3"
+   },
+   "Afrika Rönesansı Anıtı": {
+    "tr": "sen-dakar-afrika-ronesansi-aniti-tr-3c04b1bf.mp3"
+   }
+  }
  }
 }
