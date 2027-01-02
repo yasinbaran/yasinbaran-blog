@@ -22,6 +22,7 @@ OVERPASS = 'https://overpass-api.de/api/interpreter'
 GENIS = 'motorway|motorway_link|trunk|trunk_link|primary|primary_link|secondary|secondary_link|tertiary|tertiary_link|unclassified|residential|living_street|road|pedestrian|path|track'
 ARABA = GENIS.removesuffix('|pedestrian|path|track')
 DAR = 'footway|service|steps|cycleway'  # Yalnızca durakların çevresinde iner, şehrin kalanında dosyayı büyütür.
+KUCUK_YOL = {'residential', 'living_street', 'pedestrian', 'path', 'track'}
 YAYA = {'primary', 'primary_link', 'secondary', 'secondary_link', 'tertiary', 'tertiary_link', 'unclassified', 'residential', 'living_street', 'road', 'pedestrian', 'path', 'track', 'footway', 'service', 'steps'}
 HIZ = {'motorway': 90, 'motorway_link': 45, 'trunk': 85, 'trunk_link': 40, 'primary': 65, 'primary_link': 30, 'secondary': 55, 'secondary_link': 25, 'tertiary': 40, 'tertiary_link': 20, 'unclassified': 25, 'residential': 25, 'living_street': 10, 'road': 25, 'service': 15}
 KAPALI = {'no', 'private', 'agricultural', 'forestry', 'delivery', 'customers', 'military', 'emergency', 'psv'}
@@ -36,8 +37,13 @@ def indir(points, car=False):
         lats, lngs = zip(*points)
         pay = max(.03, .15 * (max(lats) - min(lats)), .15 * (max(lngs) - min(lngs)))
         box = (min(lats) - pay, min(lngs) - pay / cos(radians(lats[0])), max(lats) + pay, max(lngs) + pay / cos(radians(lats[0])))
-        near = ''.join('way(around:1200,%.5f,%.5f)[highway~"^(%s)$"];' % (*point, 'service' if car else DAR) for point in points)
-        query = '[out:json][timeout:180][maxsize:1000000000];(way[highway~"^(%s)$"](%.5f,%.5f,%.5f,%.5f);%s);out body geom qt;' % (ARABA if car else GENIS, *box, near)
+        wide, narrow = ARABA if car else GENIS, 'service' if car else DAR
+        near = ''.join('way(around:1200,%.5f,%.5f)[highway~"^(%s)$"];' % (*point, narrow) for point in points)
+        if max(box[2] - box[0], box[3] - box[1]) > .7:  # İl genişliği: küçük sokak ve patikalar yalnızca durakların çevresinde iner.
+            small = [kind for kind in wide.split('|') if kind in KUCUK_YOL]
+            wide = '|'.join(kind for kind in wide.split('|') if kind not in KUCUK_YOL)
+            near += ''.join('way(around:5000,%.5f,%.5f)[highway~"^(%s)$"];' % (*point, '|'.join(small)) for point in points)
+        query = '[out:json][timeout:180][maxsize:1000000000];(way[highway~"^(%s)$"](%.5f,%.5f,%.5f,%.5f);%s);out body geom qt;' % (wide, *box, near)
         for attempt in range(7):
             try:
                 request = Request(OVERPASS, urlencode({'data': query}).encode(), {'User-Agent': 'travel-guide-walk-table/1.0', 'Accept-Encoding': 'gzip'})

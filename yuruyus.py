@@ -18,6 +18,21 @@ FAR_ROAD = 1000  # Kamp alanı ve rota için aynı sınır: yaya merkezine ve pa
 CARS = {'TUR', 'ITA', 'ESP', 'FRA', 'DEU', 'PRT', 'GRC', 'CHE', 'NLD', 'GBR', 'USA', 'CAN', 'MEX', 'BRA', 'ARG', 'JPN', 'CHN',
         'KOR', 'IND', 'THA', 'VNM', 'AUS', 'EGY', 'MAR', 'POL', 'AUT', 'CZE', 'BEL', 'ROU', 'HRV', 'BGR', 'IRL', 'NOR', 'GEO', 'MYS', 'PHL', 'LKA', 'TUN', 'PER', 'CRI', 'NZL', 'IDN', 'CHL', 'COL', 'SVN', 'ZAF', 'TWN'}  # Bu ülkelerde DRIVE'dan uzak duraklar araba yoluyla yazılır.
 DRIVE = 10000  # Kimse bundan (m) uzağa yürümez.
+# İl rehberlerinde duraklar ilçelere dağılır, ortanca kırsala düşer: merkez, il merkezinin kendisidir.
+MERKEZ = {
+    'Adıyaman': (37.7603, 38.2773), 'Afyonkarahisar': (38.75686, 30.5387), 'Aksaray': (38.37054, 34.02691), 'Ardahan': (41.1103, 42.70356), 'Artvin':
+    (41.18308, 41.82874), 'Aydın': (37.84838, 27.84359), 'Ağrı': (39.71912, 43.05049), 'Bartın': (41.63505, 32.33662), 'Batman': (37.88357, 41.12776),
+    'Bayburt': (40.25516, 40.2205), 'Bilecik': (40.14351, 29.97529), 'Bingöl': (38.88613, 40.49723), 'Bitlis': (38.40205, 42.10846), 'Bolu': (40.7333,
+    31.61105), 'Burdur': (37.72484, 30.28873), 'Düzce': (40.83915, 31.15954), 'Elazığ': (38.6745, 39.223), 'Erzincan': (39.74676, 39.49103),
+    'Erzurum': (39.90632, 41.27277), 'Giresun': (40.91763, 38.38415), 'Gümüşhane': (40.46178, 39.47573), 'Hakkâri': (37.5767, 43.73779), 'Hatay':
+    (36.20365, 36.16376), 'Isparta': (37.76367, 30.55506), 'Iğdır': (39.92188, 44.0468), 'Kahramanmaraş': (37.58127, 36.92751), 'Karaman': (37.18085,
+    33.21946), 'Kastamonu': (41.37654, 33.77701), 'Kilis': (36.71656, 37.11461), 'Kocaeli': (40.77211, 29.95056), 'Kütahya': (39.41991, 29.98579),
+    'Kırklareli': (41.73702, 27.22355), 'Kırıkkale': (39.84105, 33.50585), 'Kırşehir': (39.14611, 34.16056), 'Malatya': (38.34868, 38.31913),
+    'Manisa': (38.61258, 27.4334), 'Mersin': (36.79784, 34.62984), 'Muş': (38.73222, 41.48989), 'Niğde': (37.96985, 34.67645), 'Ordu': (40.98523,
+    37.87977), 'Osmaniye': (37.07336, 36.25077), 'Sakarya': (40.77552, 30.40203), 'Samsun': (41.29461, 36.33206), 'Siirt': (37.92736, 41.94218),
+    'Tekirdağ': (40.97812, 27.51078), 'Tokat': (40.32335, 36.55216), 'Tunceli': (39.10606, 39.54827), 'Uşak': (38.67404, 29.40584), 'Yalova':
+    (40.65825, 29.26999), 'Yozgat': (39.8222, 34.8081), 'Zonguldak': (41.45268, 31.7876), 'Çankırı': (40.59719, 33.62127), 'Çorum': (40.54991,
+    34.95373), 'Şırnak': (37.52196, 42.45703)}
 LONG = 3000  # Yürüyerek bundan (m) uzaksa durağa daha yakın bir komşu aranır.
 DETAIL = re.compile(r'(.* · |^)([^·]+?) ile (?:kuş uçuşu yaklaşık [\d,]+ k?m mesafede|arası (?:yürüyerek|arabayla) [\d,]+ k?m)\.')
 
@@ -68,7 +83,7 @@ def roads():
     """Kamp alanlarının ve rotaların şehir merkezine kara yolu (km). Merkez, durakların ortancasıdır."""
     centres = {}
     for code, city, points in cities():
-        centres[code, city] = tuple(sorted(side)[len(side) // 2] for side in zip(*points))
+        centres[code, city] = MERKEZ.get(city) if code == 'TUR' and city in MERKEZ else tuple(sorted(side)[len(side) // 2] for side in zip(*points))
     for folder in ('kamp', 'rotalar'):
         for file in sorted((ROOT / folder).glob('*.json')):
             rows, code = json.loads(file.read_text(encoding='utf-8')), file.stem
@@ -163,7 +178,9 @@ def drive(groups, pairs, name, m):
         length = data['distances'][a][b]
         x, y = sorted((i, near))
         # Yürüyerek de ulaşılamayan durak yola yakın olmalı, yoksa patikanın başına kadar ölçülmüş olur.
-        limit = FAR if m[x * len(places) - x * (x + 1) // 2 + y - x - 1] < 0 else FAR_ROAD
+        gap = air(places[i], places[near])
+        # Göl, dağ, kanyon: uzun yolculukta yolun bittiği yer ölçülür, eksik kalan en çok sekizde birdir.
+        limit = max(gap / 8, FAR if m[x * len(places) - x * (x + 1) // 2 + y - x - 1] < 0 else FAR_ROAD)
         if length is not None and max(data['sources'][a]['distance'], data['sources'][b]['distance']) <= limit:
             found['%d-%d' % (i, near)] = round(max(length, air(places[i], places[near])))
     return found
@@ -186,6 +203,10 @@ def texts():
             if code in CARS and 'araba' not in walk:
                 need = []
                 describe(groups, walk['m'], None, need)
+                if code == 'TUR' and row['city'] in MERKEZ:  # İlde öne çıkan duraklar arası da arabayla gidilir.
+                    walk['il'] = 1
+                    names = [place[0] for group in groups for place in group[2]]
+                    need += [(names.index(a), names.index(b)) for k, a in enumerate(row['top']) for b in row['top'][:k]]
                 walk['araba'] = drive(groups, need, code + ' ' + row['city'], walk['m'])
                 (ROOT / 'yuru' / (code + '.json')).write_text(json.dumps(known, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
             total = [a + b for a, b in zip(total, describe(groups, walk['m'], walk.get('araba')))]

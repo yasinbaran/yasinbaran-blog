@@ -209,13 +209,18 @@ def fill(template, title, summary, head, body, words, attrs):
 def walks(code, city, groups):
     """Şehrin durakları ve iki durağın adından yürüyüş mesafesini (m) veren işlev; ölçülemeyen ara None döner."""
     places = {place[0]: (group[0], place) for group in groups for place in group[2]}
-    names, meters = list(places), json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))[city]['m']
+    walk = json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))[city]
+    names, meters, drives = list(places), walk['m'], walk.get('araba', {})
 
     def far(a, b):
         i, j = sorted((names.index(a), names.index(b)))
         value = meters[i * len(names) - i * (i + 1) // 2 + j - i - 1]
         return None if value < 0 else value * 10
-    return places, far
+
+    def road(a, b):
+        i, j = names.index(a), names.index(b)
+        return drives.get('%d-%d' % (i, j)) or drives.get('%d-%d' % (j, i))
+    return places, far, road, walk.get('il')
 
 
 def far_text(meters, dil):
@@ -254,11 +259,14 @@ def city_article(code, guide, city, groups, dil):
     from yazilar import DATES, MONTHS
     t, root, info = dil.t, '../' + dil.base, CITIES[code + '/' + city]
     name, country, place = dil.city(city, code), dil.country(code, guide['name']), lambda text: escape(dil.place(text, code))
-    places, far = walks(code, city, groups)
+    places, far, road, wide = walks(code, city, groups)
     top = next(row['top'] for row in guide['maps'] if row['city'] == city)
     if set(info['stops']) != set(top):
         raise ValueError('sehir.txt: %s durakları guides.json içindeki öne çıkanlarla aynı değil' % city)
-    order = min(permutations(top), key=lambda way: sum(10 ** 6 if (leg := far(a, b)) is None else leg for a, b in zip(way, way[1:])))
+    # Ölçülemeyen ara: illerde araba yolu ya da kuş uçuşunun bir buçuk katı, ötekilerde en sona bırakılır.
+    gap = lambda a, b: 16680 * 10 * hypot(places[a][1][1] - places[b][1][1], (places[a][1][2] - places[b][1][2]) * cos(radians(places[a][1][1]))) if wide else 10 ** 6
+    leg = {(a, b): next((away for away in (far(a, b), road(a, b) if wide else None) if away is not None), None) or gap(a, b) for a in top for b in top if a != b}
+    order = min(permutations(top), key=lambda way: sum(leg[pair] for pair in zip(way, way[1:])))
     if top.index(order[-1]) < top.index(order[0]):
         order = order[::-1]
     legs = [far(a, b) for a, b in zip(order, order[1:])]
@@ -280,6 +288,8 @@ def city_article(code, guide, city, groups, dil):
         (a, b), (c, d) = (places[stop][1][1:3] for stop in order[i:i + 2])
         bird = round(11120 * hypot(a - c, (b - d) * cos(radians(a)))) * 10
         # Yürüyüş yolu çok dolanıyorsa araç başka yerden gider (Havana'da liman tüneli); o sayı araca uymaz.
+        if (drive := road(*order[i:i + 2])) and drive > WALK:
+            return t('Sonraki durak {km} uzakta, araçla git', km=far_text(drive, dil))
         if legs[i] and legs[i] < 4 * bird:
             return t('Sonraki durak {km} uzakta, araçla git', km=far_text(legs[i], dil))
         if tuple(sorted(order[i:i + 2])) in YAKIN:
@@ -311,11 +321,15 @@ def city_article(code, guide, city, groups, dil):
     out.append('</ol>%s<p class="stop-links">%s</p></section>' % ('<p>%s</p>' % escape(info['more'][dil.lang]) if info['more'] else '', t('Durak bilgileri son kontrol: {day}. Saatler ve ücretler değişebilir.', day=DATES[dil.lang].format(d=day[2], m=t(MONTHS[day[1] - 1]), y=day[0]))))
     out.append('<section id="haritalar"><h2>%s</h2><p>%s</p><div class="map-body"></div></section>' % (t('Harita ve otelinden rota'), t('Haritada {n} nokta var. Otelini yazarsan gezme sırası otelinden başlayarak yeniden kurulur.', n=len(places))))
     out.append('<section id="tatlar"><h2>%s</h2>' % t('Yeme içme'))
+    lists = []
     for kind in ('Yeme içme', 'Kahve ve tatlı'):
         close = {eat: min(((away, i) for i, stop in enumerate(order) if (away := far(stop, eat)) is not None), default=(9999, 0)) for eat in eats if places[eat][0] == kind}
-        rows = sorted((found, eat) for eat, found in close.items() if found[0] <= 1500)
-        if rows:
-            out.append('<ul class="city-list">%s</ul>' % ''.join('<li><strong>%s</strong><span>%s · %s</span></li>' % (place(eat), t(places[eat][1][3].split(' · ')[0]), '%s: %s' % (place(order[i]), far_text(away, dil))) for (away, i), eat in rows))
+        lists.append(sorted((found, eat) for eat, found in close.items() if found[0] <= 1500))
+    if sum(map(len, lists)) < 3:  # Duraklar dağınıksa yakında yer çıkmaz: şehrin bütün yerleri yazılır, uzak olanın mesafesi yazılmaz.
+        shown = {eat: found for rows in lists for found, eat in rows}
+        lists = [[(shown.get(eat, (None, 0)), eat) for eat in eats if places[eat][0] == kind] for kind in ('Yeme içme', 'Kahve ve tatlı')]
+    for rows in filter(None, lists):
+        out.append('<ul class="city-list">%s</ul>' % ''.join('<li><strong>%s</strong><span>%s</span></li>' % (place(eat), ' · '.join([t(places[eat][1][3].split(' · ')[0])] + ([] if away is None else ['%s: %s' % (place(order[i]), far_text(away, dil))]))) for (away, i), eat in rows))
     out.append('<p class="stop-links">%s</p></section>' % t('Yürüyüş mesafesi en yakın öne çıkan durağa göredir. Yerler açık harita verilerinden derlendi, gitmeden önce açık olduklarını kontrol et.'))
     around = lambda row: t('merkezde') if row['near'][city] < 1 else t('merkeze yoldan {km} km', km=int(row['yol'][city] + .5)) if row['yol'][city] else t('merkeze kuş uçuşu {km} km', km=int(row['near'][city] + .5))
     osm = link('https://www.openstreetmap.org/copyright', t('OpenStreetMap katkıcıları'))

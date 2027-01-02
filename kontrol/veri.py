@@ -90,6 +90,9 @@ UZAK = {'Beyaz Kum Tepeleri', 'Molivos Kalesi', 'Vareltzidena Konağı', 'Limono
         'Agios Stefanos Plajı ve Bazilikası', 'Khao Sam Roi Yot Millî Parkı', 'Laoshan Dağı', 'Desierto Gölü', 'Padar Adası Seyir Noktası',
         'Pembe Plaj, Komodo', 'Komodo Adası, Loh Liang', 'Gili Lawa Seyir Noktası', 'Batu Bolong Dalış Noktası', 'Komodo Millî Parkı'}
 
+# İl olarak hazırlanan şehirler: ilçelerdeki duraklar da haritada yer alır.
+IL = {'Adıyaman', 'Afyonkarahisar', 'Ağrı', 'Aksaray', 'Ardahan', 'Artvin', 'Aydın', 'Bartın', 'Batman', 'Bayburt', 'Bilecik', 'Bingöl', 'Bitlis', 'Bolu', 'Burdur', 'Çankırı', 'Çorum', 'Düzce', 'Elazığ', 'Erzincan', 'Erzurum', 'Giresun', 'Gümüşhane', 'Hakkâri', 'Hatay', 'Iğdır', 'Isparta', 'Kahramanmaraş', 'Karaman', 'Kastamonu', 'Kırıkkale', 'Kırklareli', 'Kırşehir', 'Kilis', 'Kocaeli', 'Kütahya', 'Malatya', 'Manisa', 'Mersin', 'Muş', 'Niğde', 'Ordu', 'Osmaniye', 'Sakarya', 'Samsun', 'Siirt', 'Şırnak', 'Tekirdağ', 'Tokat', 'Tunceli', 'Uşak', 'Yalova', 'Yozgat', 'Zonguldak'}
+
 
 def cities(code, guide, where):
     names = [city['city'] for city in guide['maps']]
@@ -109,7 +112,7 @@ def cities(code, guide, where):
         check(len(set(city['tour'])) == 2 and set(city['tour']) <= {place[0] for place in places}, at + 'günlük öneri haritada yok')
         for name, lat, lng, text in places:
             km = 111.2 * hypot(lat - places[0][1], (lng - places[0][2]) * cos(radians(lat)))
-            check(name.strip() and text.strip() and km < (46 if name in UZAK else 30), at + 'konum hatalı ' + name)
+            check(name.strip() and text.strip() and km < (130 if code == 'TUR' and city['city'] in IL else 46 if name in UZAK else 30), at + 'konum hatalı ' + name)
 
     walks = json.loads((ROOT / 'yuru' / (code + '.json')).read_text(encoding='utf-8'))
     known = json.loads((ROOT / 'maps' / (code + '.json')).read_text(encoding='utf-8')) if guide.get('atlasFile') else []
@@ -127,7 +130,7 @@ def camps(code, where, cities):
     for camp in json.loads((ROOT / 'kamp' / (code + '.json')).read_text(encoding='utf-8')):
         lat, lng = camp['at']
         check(camp['name'].strip() and camp['kind'] in ('Kamp', 'Kamp ve karavan', 'Karavan') and -90 <= lat <= 90 and -180 <= lng <= 180, where + 'kamp bilgisi hatalı ' + camp['name'])
-        check(camp['near'] and set(camp['near']) <= cities and all(0 <= away <= 25 for away in camp['near'].values()), where + 'kamp şehirleri hatalı ' + camp['name'])
+        check(camp['near'] and set(camp['near']) <= cities and all(0 <= away <= (130 if name in IL else 25) for name, away in camp['near'].items()), where + 'kamp şehirleri hatalı ' + camp['name'])
         check(set(camp.get('yol', {})) == set(camp['near']), where + 'yol mesafesi eksik, python3 yuruyus.py çalıştır ' + camp['name'])
 
 
@@ -139,7 +142,7 @@ def routes(code, where, cities):
         km = sum(111.2 * hypot(a[0] - b[0], (a[1] - b[1]) * cos(radians(a[0]))) for a, b in zip(points, points[1:]))
         check(abs(km - route['km']) < max(0.2, km * .02), where + 'rota uzunluğu dosyayla uyuşmuyor ' + route['name'])
         check(route['kind'] in ('Yürüyüş', 'Bisiklet', 'Koşu') and route['note'], where + 'rota bilgisi eksik ' + route['name'])
-        check(set(route['near']) <= cities and all(0 <= away <= 15 for away in route['near'].values()), where + 'rota şehirleri hatalı ' + route['name'])
+        check(set(route['near']) <= cities and all(0 <= away <= (130 if name in IL else 15) for name, away in route['near'].items()), where + 'rota şehirleri hatalı ' + route['name'])
         check(set(route.get('yol', {})) == set(route['near']), where + 'yol mesafesi eksik, python3 yuruyus.py çalıştır ' + route['name'])
         check('opendatacommons.org/licenses/odbl' in text, where + 'GPX içinde lisans yok ' + route['file'])
 
